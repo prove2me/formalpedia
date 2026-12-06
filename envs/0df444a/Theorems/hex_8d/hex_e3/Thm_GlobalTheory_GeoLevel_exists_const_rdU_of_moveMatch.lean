@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e3.Thm_GlobalTheory_GeoLevel_exists_const_rdU_of_moveMatch
 -- name    : GlobalTheory.GeoLevel.exists_const_rdU_of_moveMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:43.636897+00:00
 -- url     : https://prove2.me/theorems/8de34913-e023-58cc-8e8d-1e788adb55da

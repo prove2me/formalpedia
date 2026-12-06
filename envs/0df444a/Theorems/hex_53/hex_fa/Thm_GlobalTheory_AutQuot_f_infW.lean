@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fa.Thm_GlobalTheory_AutQuot_f_infW
 -- name    : GlobalTheory.AutQuot.f_infW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:16:19.463784+00:00
 -- url     : https://prove2.me/theorems/53fa3cf9-558e-5fa9-8109-21e254c0e1f0

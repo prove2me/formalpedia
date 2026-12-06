@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4a.Thm_GlobalTheory_HolDict_IntoCusp_isHolCusp_of_zCusp
 -- name    : GlobalTheory.HolDict.IntoCusp.isHolCusp_of_zCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:53.996723+00:00
 -- url     : https://prove2.me/theorems/e44acb21-8244-5203-a54a-e4147c507047

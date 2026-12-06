@@ -98575,9 +98575,9 @@
 {"parent": "BayesRouting.Adoption.sizeIndepSet_eq_argmin", "child": "BayesRouting_Adoption_SizeSets", "via": ["solution", "statement"]}
 {"parent": "BayesRouting.VOI.bwe_iff_optimal", "child": "BayesRouting_VOI_Game", "via": ["statement"]}
 {"parent": "BayesRouting.VOI.bwe_iff_optimal", "child": "BayesRouting_VOI_Potential", "via": ["solution", "statement"]}
-{"parent": "BayesRouting.VOI.eqFlows_eq_argmin", "child": "BayesRouting_VOI_Flows", "via": ["statement"]}
-{"parent": "BayesRouting.VOI.eqFlows_eq_argmin", "child": "BayesRouting_VOI_Game", "via": ["statement"]}
-{"parent": "BayesRouting.VOI.eqFlows_eq_argmin", "child": "BayesRouting_VOI_Potential", "via": ["statement"]}
+{"parent": "BayesRouting.VOI.eqFlows_eq_argmin", "child": "BayesRouting_VOI_Flows", "via": ["solution", "statement"]}
+{"parent": "BayesRouting.VOI.eqFlows_eq_argmin", "child": "BayesRouting_VOI_Game", "via": ["solution", "statement"]}
+{"parent": "BayesRouting.VOI.eqFlows_eq_argmin", "child": "BayesRouting_VOI_Potential", "via": ["solution", "statement"]}
 {"parent": "BayesRouting.VOI.eqPotential_convex_dirDeriv", "child": "BayesRouting_VOI_Flows", "via": ["solution", "statement"]}
 {"parent": "BayesRouting.VOI.eqPotential_convex_dirDeriv", "child": "BayesRouting_VOI_Game", "via": ["solution", "statement"]}
 {"parent": "BayesRouting.VOI.eqPotential_convex_dirDeriv", "child": "BayesRouting_VOI_Pairwise", "via": ["solution", "statement"]}

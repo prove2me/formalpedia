@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_60.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_stage2
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.stage2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:17.400394+00:00
 -- url     : https://prove2.me/theorems/ac60b6ba-8068-5886-a34c-59bb5aed9ffc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fc.Thm_GlobalTheory_CoefActIo_om_fock_of_vac
 -- name    : GlobalTheory.CoefActIo.om_fock_of_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:17:34.445457+00:00
 -- url     : https://prove2.me/theorems/03fc6d5a-7568-59fb-9a6c-dc32e9b361f7

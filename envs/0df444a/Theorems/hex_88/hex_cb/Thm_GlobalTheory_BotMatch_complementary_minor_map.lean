@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cb.Thm_GlobalTheory_BotMatch_complementary_minor_map
 -- name    : GlobalTheory.BotMatch.complementary_minor_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:21.428587+00:00
 -- url     : https://prove2.me/theorems/88cb5a1e-3076-5830-97f9-d59fa5b3bfe4

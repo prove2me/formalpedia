@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_17.Thm_GlobalTheory_ThetaNeZero_exists_thGen_ne_zero
 -- name    : GlobalTheory.ThetaNeZero.exists_thGen_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:49.499912+00:00
 -- url     : https://prove2.me/theorems/3e17a446-1b48-57a2-a86f-fe38afc1bb75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4c.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_injective_succ
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.injective_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:20.107831+00:00
 -- url     : https://prove2.me/theorems/564cf27f-fc15-5186-8386-dca887a2089e

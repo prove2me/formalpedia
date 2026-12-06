@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a4.Thm_GlobalTheory_T_span_infinitePlacesWeightRepresentation_eq_top
 -- name    : GlobalTheory.T.span_infinitePlacesWeightRepresentation_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:36.603157+00:00
 -- url     : https://prove2.me/theorems/98a46b3c-3f34-5407-972f-46af1cef14db

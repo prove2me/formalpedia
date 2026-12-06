@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e3.Thm_PositivityTheory_RgUd_Form_U_Eig_uEig
 -- name    : PositivityTheory.RgUd.Form.U.Eig.uEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:25:51.850424+00:00
 -- url     : https://prove2.me/theorems/e2e3ef33-4059-5caf-8b3e-c30221dad207

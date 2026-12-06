@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2d.Thm_GlobalTheory_GaugeEx_isXbetaMeasure_iff_smul_std
 -- name    : GlobalTheory.GaugeEx.isXbetaMeasure_iff_smul_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:49.012645+00:00
 -- url     : https://prove2.me/theorems/452deb3f-b589-5e35-990c-151a4e12f3b3

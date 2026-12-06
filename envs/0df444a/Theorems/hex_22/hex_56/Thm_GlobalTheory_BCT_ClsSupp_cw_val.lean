@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_56.Thm_GlobalTheory_BCT_ClsSupp_cw_val
 -- name    : GlobalTheory.BCT.ClsSupp.cw_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:13.343069+00:00
 -- url     : https://prove2.me/theorems/2256c2b2-8f7a-5779-8995-c48c4b95f7a5

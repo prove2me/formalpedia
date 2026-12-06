@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_87.Thm_GlobalTheory_QDom_countable_ratU
 -- name    : GlobalTheory.QDom.countable_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:35:39.80242+00:00
 -- url     : https://prove2.me/theorems/3d87c967-37a6-5f57-9a17-b10384e43988

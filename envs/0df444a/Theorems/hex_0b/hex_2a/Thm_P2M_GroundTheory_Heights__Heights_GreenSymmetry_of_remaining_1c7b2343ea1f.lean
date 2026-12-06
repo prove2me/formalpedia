@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_GreenSymmetry_of_remaining_1c7b2343ea1f
 -- name    : P2M_GroundTheory_Heights__Heights_GreenSymmetry_of_remaining_1c7b2343ea1f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:26:40.142532+00:00
 -- url     : https://prove2.me/theorems/0b2adee8-2a32-5863-bcb8-74caaa8241a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5b.Thm_GlobalTheory_CompHt_IndepPoint_exists_corr
 -- name    : GlobalTheory.CompHt.IndepPoint.exists_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:08.770774+00:00
 -- url     : https://prove2.me/theorems/bf5b830a-ce87-5a3e-9836-763a71bf908d

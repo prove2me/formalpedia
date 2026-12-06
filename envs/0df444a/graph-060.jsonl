@@ -38636,14 +38636,14 @@
 {"parent": "GlobalTheory.CompanionTheory.CatPieces.sigmaH", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_MapHComp", "via": ["solution", "statement"]}
 {"parent": "GroundTheory_PAdicHodge_BdRAlg", "child": "GroundTheory.PAdicHodge.IsPerfectoidField.thetaBDeRhamPlusField_wittToBDeRhamPlus", "via": ["statement"]}
 {"parent": "GroundTheory_PAdicHodge_BdRAlg", "child": "GroundTheory_PAdicHodge_ThetaPlus", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OmFConnPf", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfJ", "via": ["statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OmFConnPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfC", "via": ["statement"]}
-{"parent": "GlobalTheory.kronSolve", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_WeightContDiffOn", "via": ["statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.kronSolve", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_WeightContDiffOn", "via": ["solution", "statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_InitialLevelMonoWeights", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_EdgeFamOf", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_InitialLevelMonoWeights", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_NumericProductInequality", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_InitialLevelMonoWeights", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_ScaleZpowMono", "via": ["statement"]}
@@ -99127,12 +99127,12 @@
 {"parent": "GroundTheory.LocalField.exists_le_lubinTateField_sup", "child": "GroundTheory_LocalFields_LocalArtinMap", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.exists_le_lubinTateField_sup", "child": "GroundTheory_LocalFields_ConductorReciprocity", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.exists_le_lubinTateField_sup", "child": "GroundTheory_LocalFields_ConductorLubinTate", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_ConstantZeroFirstThenZero", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_ConstantZeroDoubleMultiplicationPair", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePAddCvSelf", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_UncurryLinearCombination", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelfCuts", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_RankMaximalSelfCore", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_ConstantZeroFirstThenZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_ConstantZeroDoubleMultiplicationPair", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePAddCvSelf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_UncurryLinearCombination", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelfCuts", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.rank_maximal_self_core", "child": "Formalism_LocalToGlobal_CharacterGerms_RankMaximalSelfCore", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.NX.thK_spec", "child": "Formalism_SharpRestriction_LevelLetterCocycles_IntegralHeckeForms", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.NX.thK_spec", "child": "Formalism_LocalToGlobal_IndefiniteReal_DoubleCosetOperators_Objects", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.NX.thK_spec", "child": "Formalism_LocalToGlobal_IndefiniteReal_GramCEqTranspose", "via": ["solution", "statement"]}

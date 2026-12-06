@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_52.Thm_GlobalTheory_DetInv_FinrankMapAddFinrankInf_shift_eq_of_isTie
 -- name    : GlobalTheory.DetInv.FinrankMapAddFinrankInf.shift_eq_of_isTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:05:12.154397+00:00
 -- url     : https://prove2.me/theorems/d4520be8-25aa-519b-a753-f3ae5e84db37

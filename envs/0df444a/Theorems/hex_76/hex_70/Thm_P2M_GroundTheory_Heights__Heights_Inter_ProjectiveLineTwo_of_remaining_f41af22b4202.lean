@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_70.Thm_P2M_GroundTheory_Heights__Heights_Inter_ProjectiveLineTwo_of_remaining_f41af22b4202
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ProjectiveLineTwo_of_remaining_f41af22b4202
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:37:11.621893+00:00
 -- url     : https://prove2.me/theorems/7670e6af-992e-577c-b254-eee13762da65

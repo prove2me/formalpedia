@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c6.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Reg_point_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Reg.point_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:54:51.672593+00:00
 -- url     : https://prove2.me/theorems/fbc63ba4-173d-524d-b4b0-aa809412c848

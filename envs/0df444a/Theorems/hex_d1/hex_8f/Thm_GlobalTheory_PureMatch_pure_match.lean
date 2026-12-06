@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8f.Thm_GlobalTheory_PureMatch_pure_match
 -- name    : GlobalTheory.PureMatch.pure_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:12:46.605208+00:00
 -- url     : https://prove2.me/theorems/d18f34e5-2c76-5115-b49b-eb3181e3525d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c4.Thm_GlobalTheory_Mem_Col2_OneLevel_stepBefore_oneLevel
 -- name    : GlobalTheory.Mem.Col2.OneLevel.stepBefore_oneLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:41:39.375735+00:00
 -- url     : https://prove2.me/theorems/0cc45106-2b84-5c5d-b803-aab3aa146479

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_17.Thm_Formalism_L2_SG_Pf_ZsVolIn_stabInCZ_of
 -- name    : Formalism.L2.SG.Pf.ZsVolIn.stabInCZ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:20:04.111352+00:00
 -- url     : https://prove2.me/theorems/2917489a-33fb-5ea2-b202-89bcaf5cad93

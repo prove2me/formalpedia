@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1c.Thm_Formalism_L2_Col_weylFunct
 -- name    : Formalism.L2.Col.weylFunct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:50.203811+00:00
 -- url     : https://prove2.me/theorems/dc1c6652-45e4-56d8-ba5d-6c56c9ab1656

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5e.Thm_GlobalTheory_RealFockAction_om_fock_vecAt
 -- name    : GlobalTheory.RealFockAction.om_fock_vecAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:47:11.317261+00:00
 -- url     : https://prove2.me/theorems/5d5e2685-b9d7-5e1e-8f81-6de13689e113

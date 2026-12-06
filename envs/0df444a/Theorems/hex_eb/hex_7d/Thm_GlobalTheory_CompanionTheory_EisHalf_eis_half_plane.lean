@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7d.Thm_GlobalTheory_CompanionTheory_EisHalf_eis_half_plane
 -- name    : GlobalTheory.CompanionTheory.EisHalf.eis_half_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:48.653002+00:00
 -- url     : https://prove2.me/theorems/eb7d0ec5-d25a-50b1-a16b-22841907169e

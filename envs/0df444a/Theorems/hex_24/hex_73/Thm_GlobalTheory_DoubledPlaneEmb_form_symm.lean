@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_73.Thm_GlobalTheory_DoubledPlaneEmb_form_symm
 -- name    : GlobalTheory.DoubledPlaneEmb.form_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:37.35104+00:00
 -- url     : https://prove2.me/theorems/2473c042-ae1c-5b72-9d94-44c4f4367ba4

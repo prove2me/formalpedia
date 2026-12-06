@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c6.Thm_GlobalTheory_MixedLagrXW_orth_pieces
 -- name    : GlobalTheory.MixedLagrXW.orth_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:29.045776+00:00
 -- url     : https://prove2.me/theorems/19c6202a-5ef3-52dc-943a-d97b86496535

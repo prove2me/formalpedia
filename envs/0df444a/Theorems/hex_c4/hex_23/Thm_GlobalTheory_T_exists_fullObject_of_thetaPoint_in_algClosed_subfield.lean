@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_23.Thm_GlobalTheory_T_exists_fullObject_of_thetaPoint_in_algClosed_subfield
 -- name    : GlobalTheory.T.exists_fullObject_of_thetaPoint_in_algClosed_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:47.343153+00:00
 -- url     : https://prove2.me/theorems/c4239ad4-10a0-5958-a2d8-63df91fd7c5c

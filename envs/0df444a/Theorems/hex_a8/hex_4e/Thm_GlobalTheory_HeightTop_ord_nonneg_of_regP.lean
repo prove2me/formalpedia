@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4e.Thm_GlobalTheory_HeightTop_ord_nonneg_of_regP
 -- name    : GlobalTheory.HeightTop.ord_nonneg_of_regP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:05.184511+00:00
 -- url     : https://prove2.me/theorems/a84e4643-68af-59b8-950a-fe45f83bc564

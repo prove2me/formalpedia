@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a8.Thm_GlobalTheory_MixedLagrXW_sCA
 -- name    : GlobalTheory.MixedLagrXW.sCA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:03:33.186975+00:00
 -- url     : https://prove2.me/theorems/58a83b55-69d9-5f0c-9a4d-e9660c1d9b3a

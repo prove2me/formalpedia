@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b4.Thm_GlobalTheory_SplitPrimeData_exists_deltaDat_large_coeff
 -- name    : GlobalTheory.SplitPrimeData.exists_deltaDat_large_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:48:28.916699+00:00
 -- url     : https://prove2.me/theorems/b4b4306e-b4fb-534a-8d31-26ba096d1bd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c6.Thm_GlobalTheory_Core_Rk_TopLift_valAt_of_hasMat
 -- name    : GlobalTheory.Core.Rk.TopLift.valAt_of_hasMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:32.855072+00:00
 -- url     : https://prove2.me/theorems/e7c66d1e-5746-59b8-ae5c-f993ebe2c133

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_60.Thm_GlobalTheory_NL_ZgAll_zg_formula_let
 -- name    : GlobalTheory.NL.ZgAll.zg_formula_let
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:18:44.374388+00:00
 -- url     : https://prove2.me/theorems/66607277-6a48-5110-bba2-ed88d0dfa10f

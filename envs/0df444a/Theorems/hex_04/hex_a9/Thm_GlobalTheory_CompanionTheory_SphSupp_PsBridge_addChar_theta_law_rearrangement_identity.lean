@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a9.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_addChar_theta_law_rearrangement_identity
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.addChar_theta_law_rearrangement_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:20.950386+00:00
 -- url     : https://prove2.me/theorems/04a96462-5eb4-5a08-8804-143ab0df749f

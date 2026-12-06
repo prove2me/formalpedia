@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f5.Thm_GlobalTheory_ThK_CuspTransfer_actsOnFlag_unip
 -- name    : GlobalTheory.ThK.CuspTransfer.actsOnFlag_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:31.983017+00:00
 -- url     : https://prove2.me/theorems/09f5a855-b7a7-584f-8e2e-8db7ac29c7d1

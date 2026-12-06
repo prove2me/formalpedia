@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ca.Thm_Formalism_L2_Col_col_orthMax
 -- name    : Formalism.L2.Col.col_orthMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:16:24.772063+00:00
 -- url     : https://prove2.me/theorems/14ca64ea-6a17-5744-8e56-5f22f00521c5

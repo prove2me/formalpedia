@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b0.Thm_GlobalTheory_HatNF_RadBound_word_bound
 -- name    : GlobalTheory.HatNF.RadBound.word_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:18:20.806499+00:00
 -- url     : https://prove2.me/theorems/fdb06cfd-0196-53eb-8e30-6995eb1fa394

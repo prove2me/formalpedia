@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2d.Thm_DetConnSketch_Main_claim_2_5
 -- name    : DetConnSketch.Main.claim_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:42:23.385975+00:00
 -- url     : https://prove2.me/theorems/8e2d5058-17b7-45ed-8643-dff4d4ea7b11

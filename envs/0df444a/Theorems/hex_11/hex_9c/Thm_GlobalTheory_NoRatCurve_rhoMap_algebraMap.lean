@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9c.Thm_GlobalTheory_NoRatCurve_rhoMap_algebraMap
 -- name    : GlobalTheory.NoRatCurve.rhoMap_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:42.238415+00:00
 -- url     : https://prove2.me/theorems/119cf84a-819a-5bed-a074-79913822307b

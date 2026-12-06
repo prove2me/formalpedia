@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4f.Thm_GlobalTheory_PluckerStar_eval_bottomMinors
 -- name    : GlobalTheory.PluckerStar.eval_bottomMinors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:05.287292+00:00
 -- url     : https://prove2.me/theorems/204f9301-67fb-58c0-a1b8-823cdb62efe6

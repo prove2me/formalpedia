@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_15.Thm_GlobalTheory_RawLiftTrans_sq_int_tr
 -- name    : GlobalTheory.RawLiftTrans.sq_int_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:09.133262+00:00
 -- url     : https://prove2.me/theorems/ac15c3f3-eb3d-57fb-a05d-faa5db6f46e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3b.Thm_GlobalTheory_TwU_KerMove_kerTh_move
 -- name    : GlobalTheory.TwU.KerMove.kerTh_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:21.70093+00:00
 -- url     : https://prove2.me/theorems/6e3b7e12-32d8-5ead-871c-1bd6ba0133af

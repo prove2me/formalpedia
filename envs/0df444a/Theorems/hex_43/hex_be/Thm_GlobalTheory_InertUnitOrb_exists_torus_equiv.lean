@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_be.Thm_GlobalTheory_InertUnitOrb_exists_torus_equiv
 -- name    : GlobalTheory.InertUnitOrb.exists_torus_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:27.571975+00:00
 -- url     : https://prove2.me/theorems/43be4008-f019-5666-b51d-41f9465a1ad7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_47.Thm_GlobalTheory_GraphNorm_graphNormFinite
 -- name    : GlobalTheory.GraphNorm.graphNormFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:25:53.014619+00:00
 -- url     : https://prove2.me/theorems/2d47f7fa-46ed-5aed-898b-e3a89b8d6815

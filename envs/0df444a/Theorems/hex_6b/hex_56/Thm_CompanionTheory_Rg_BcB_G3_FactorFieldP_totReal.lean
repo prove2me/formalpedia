@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_CompanionTheory_Rg_BcB_G3_FactorFieldP_totReal
 -- name    : CompanionTheory.Rg.BcB.G3.FactorFieldP.totReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:17:56.314485+00:00
 -- url     : https://prove2.me/theorems/6b56965f-53ac-528f-93ea-4502b8dc2d50

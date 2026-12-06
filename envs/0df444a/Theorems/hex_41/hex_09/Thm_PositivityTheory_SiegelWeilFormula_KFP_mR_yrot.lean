@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_09.Thm_PositivityTheory_SiegelWeilFormula_KFP_mR_yrot
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.mR_yrot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:00.208861+00:00
 -- url     : https://prove2.me/theorems/4109bcb9-be67-5435-b9d9-bc8a91979712

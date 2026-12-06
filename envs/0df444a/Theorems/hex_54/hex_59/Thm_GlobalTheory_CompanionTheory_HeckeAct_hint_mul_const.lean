@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_59.Thm_GlobalTheory_CompanionTheory_HeckeAct_hint_mul_const
 -- name    : GlobalTheory.CompanionTheory.HeckeAct.hint_mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:08.121654+00:00
 -- url     : https://prove2.me/theorems/54593f37-90fc-5f9e-859e-dc9ef1169b76

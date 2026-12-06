@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_40.Thm_GlobalTheory_CompanionTheory_LevelU_step
 -- name    : GlobalTheory.CompanionTheory.LevelU.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:45.580835+00:00
 -- url     : https://prove2.me/theorems/69401d78-99c3-5e2f-8d54-ade40676ec95

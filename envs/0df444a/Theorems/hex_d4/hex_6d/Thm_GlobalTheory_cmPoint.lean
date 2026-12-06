@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6d.Thm_GlobalTheory_cmPoint
 -- name    : GlobalTheory.cmPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:32:35.713643+00:00
 -- url     : https://prove2.me/theorems/d46d19d0-3a2e-53e6-8405-ff450075bfd7

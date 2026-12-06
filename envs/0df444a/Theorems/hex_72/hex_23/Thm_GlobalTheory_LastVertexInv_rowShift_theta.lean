@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_23.Thm_GlobalTheory_LastVertexInv_rowShift_theta
 -- name    : GlobalTheory.LastVertexInv.rowShift_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:08.800106+00:00
 -- url     : https://prove2.me/theorems/722388f6-32b4-5646-93b5-97e8e46a91f2

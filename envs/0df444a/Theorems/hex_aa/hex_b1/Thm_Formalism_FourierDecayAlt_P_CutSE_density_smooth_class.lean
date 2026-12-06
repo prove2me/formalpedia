@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b1.Thm_Formalism_FourierDecayAlt_P_CutSE_density_smooth_class
 -- name    : Formalism.FourierDecayAlt.P.CutSE.density_smooth_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:13:06.780609+00:00
 -- url     : https://prove2.me/theorems/aab18597-fa98-531e-999d-f18115b1494e

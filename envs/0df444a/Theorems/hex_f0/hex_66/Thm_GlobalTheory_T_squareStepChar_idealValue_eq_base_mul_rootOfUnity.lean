@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_66.Thm_GlobalTheory_T_squareStepChar_idealValue_eq_base_mul_rootOfUnity
 -- name    : GlobalTheory.T.squareStepChar_idealValue_eq_base_mul_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:27.221363+00:00
 -- url     : https://prove2.me/theorems/f066e71c-c320-5e6b-ade8-233131045ac7

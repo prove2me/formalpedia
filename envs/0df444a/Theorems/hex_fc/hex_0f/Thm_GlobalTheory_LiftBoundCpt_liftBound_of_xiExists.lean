@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0f.Thm_GlobalTheory_LiftBoundCpt_liftBound_of_xiExists
 -- name    : GlobalTheory.LiftBoundCpt.liftBound_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:39:55.082016+00:00
 -- url     : https://prove2.me/theorems/fc0f2cc2-9d3d-5ade-8f7f-86815640e8cd

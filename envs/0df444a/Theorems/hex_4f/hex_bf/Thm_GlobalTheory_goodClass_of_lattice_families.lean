@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bf.Thm_GlobalTheory_goodClass_of_lattice_families
 -- name    : GlobalTheory.goodClass_of_lattice_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:16.032678+00:00
 -- url     : https://prove2.me/theorems/4fbfdbf2-6430-5c3d-99b0-8a1e1432b571

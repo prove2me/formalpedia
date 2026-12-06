@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ed.Thm_GlobalTheory_DownLift_GenFinite_Inert_exists_ext
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:25:38.78624+00:00
 -- url     : https://prove2.me/theorems/5fed161f-56f5-5f31-8e6e-401f57970222

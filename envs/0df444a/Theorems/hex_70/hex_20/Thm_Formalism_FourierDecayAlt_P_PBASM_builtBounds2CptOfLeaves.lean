@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_20.Thm_Formalism_FourierDecayAlt_P_PBASM_builtBounds2CptOfLeaves
 -- name    : Formalism.FourierDecayAlt.P.PBASM.builtBounds2CptOfLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:19.25868+00:00
 -- url     : https://prove2.me/theorems/70206d51-b346-5395-9476-d51652e53c8a

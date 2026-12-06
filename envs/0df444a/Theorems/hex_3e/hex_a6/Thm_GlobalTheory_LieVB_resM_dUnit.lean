@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a6.Thm_GlobalTheory_LieVB_resM_dUnit
 -- name    : GlobalTheory.LieVB.resM_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:35.883337+00:00
 -- url     : https://prove2.me/theorems/3ea666b2-2576-5a51-b66c-8359fb4b1006

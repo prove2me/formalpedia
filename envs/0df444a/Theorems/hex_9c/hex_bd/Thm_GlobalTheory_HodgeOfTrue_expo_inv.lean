@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bd.Thm_GlobalTheory_HodgeOfTrue_expo_inv
 -- name    : GlobalTheory.HodgeOfTrue.expo_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:23.661188+00:00
 -- url     : https://prove2.me/theorems/9cbdb730-bf60-5018-9bdc-bcd01f2903ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1e.Thm_GlobalTheory_TwOrbFin_Bnd_inv
 -- name    : GlobalTheory.TwOrbFin.Bnd.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:47.885515+00:00
 -- url     : https://prove2.me/theorems/8d1e39f1-c633-5fe6-abbe-73e2dc9de28b

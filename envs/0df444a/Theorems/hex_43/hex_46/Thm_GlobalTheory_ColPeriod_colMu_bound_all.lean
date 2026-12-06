@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_46.Thm_GlobalTheory_ColPeriod_colMu_bound_all
 -- name    : GlobalTheory.ColPeriod.colMu_bound_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:08.682478+00:00
 -- url     : https://prove2.me/theorems/43462a34-28bf-5a86-81c3-c302023f84c8

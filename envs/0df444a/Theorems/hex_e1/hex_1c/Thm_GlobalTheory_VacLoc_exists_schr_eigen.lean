@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1c.Thm_GlobalTheory_VacLoc_exists_schr_eigen
 -- name    : GlobalTheory.VacLoc.exists_schr_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:39.352701+00:00
 -- url     : https://prove2.me/theorems/e11cebef-105c-5284-919b-cdf540b47397

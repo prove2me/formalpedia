@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fa.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_cast_eq_exp
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.cast_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:09.030479+00:00
 -- url     : https://prove2.me/theorems/f9fa0d16-b61e-5dbb-924c-50c631dac65f

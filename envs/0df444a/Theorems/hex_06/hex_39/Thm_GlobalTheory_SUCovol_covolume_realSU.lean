@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_39.Thm_GlobalTheory_SUCovol_covolume_realSU
 -- name    : GlobalTheory.SUCovol.covolume_realSU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T13:31:57.938903+00:00
 -- url     : https://prove2.me/theorems/06392a01-c084-5e6e-9515-3d9447110c7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_49.Thm_GlobalTheory_UpTie_jetInj
 -- name    : GlobalTheory.UpTie.jetInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:15.046961+00:00
 -- url     : https://prove2.me/theorems/9b49729c-2d62-5efa-ad23-a50b36a360ab

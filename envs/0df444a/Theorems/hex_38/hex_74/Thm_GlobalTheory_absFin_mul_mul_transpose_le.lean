@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_74.Thm_GlobalTheory_absFin_mul_mul_transpose_le
 -- name    : GlobalTheory.absFin_mul_mul_transpose_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:09.69023+00:00
 -- url     : https://prove2.me/theorems/38746ff5-033e-55fc-9ba6-4d26a9f58a8e

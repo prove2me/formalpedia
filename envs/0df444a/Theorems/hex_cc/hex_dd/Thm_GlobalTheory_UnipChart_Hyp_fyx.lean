@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dd.Thm_GlobalTheory_UnipChart_Hyp_fyx
 -- name    : GlobalTheory.UnipChart.Hyp.fyx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:48.382722+00:00
 -- url     : https://prove2.me/theorems/ccddd429-694d-5aa5-b09c-622283bdb717

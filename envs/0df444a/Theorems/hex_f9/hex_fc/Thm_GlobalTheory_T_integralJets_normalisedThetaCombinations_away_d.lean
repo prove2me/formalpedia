@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fc.Thm_GlobalTheory_T_integralJets_normalisedThetaCombinations_away_d
 -- name    : GlobalTheory.T.integralJets_normalisedThetaCombinations_away_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:25:45.848993+00:00
 -- url     : https://prove2.me/theorems/f9fcab37-cd35-5b3c-8806-dda4c8bc6cd8

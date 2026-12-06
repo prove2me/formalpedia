@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_60.Thm_GlobalTheory_MomOneGap_lev_zero_of_wt
 -- name    : GlobalTheory.MomOneGap.lev_zero_of_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:19:05.329545+00:00
 -- url     : https://prove2.me/theorems/87605f6f-9a23-5377-8588-312718220f91

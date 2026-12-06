@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8d.Thm_GlobalTheory_TupleCover_exists_covers
 -- name    : GlobalTheory.TupleCover.exists_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:42:08.3737+00:00
 -- url     : https://prove2.me/theorems/fd8dbb14-c656-5963-9eea-a5d4232089d0

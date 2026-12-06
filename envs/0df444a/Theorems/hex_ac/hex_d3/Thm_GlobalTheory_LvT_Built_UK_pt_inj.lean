@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d3.Thm_GlobalTheory_LvT_Built_UK_pt_inj
 -- name    : GlobalTheory.LvT.Built.UK.pt_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:07:47.018631+00:00
 -- url     : https://prove2.me/theorems/acd31296-65ab-56d3-af44-d032a757381c

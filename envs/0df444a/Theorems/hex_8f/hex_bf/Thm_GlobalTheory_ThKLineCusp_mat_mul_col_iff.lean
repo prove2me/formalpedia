@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bf.Thm_GlobalTheory_ThKLineCusp_mat_mul_col_iff
 -- name    : GlobalTheory.ThKLineCusp.mat_mul_col_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:57:27.545075+00:00
 -- url     : https://prove2.me/theorems/8fbfda5b-0d7d-5607-a117-6a9ab622e473

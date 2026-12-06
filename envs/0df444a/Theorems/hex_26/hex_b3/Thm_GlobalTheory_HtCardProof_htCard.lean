@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b3.Thm_GlobalTheory_HtCardProof_htCard
 -- name    : GlobalTheory.HtCardProof.htCard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:21.678997+00:00
 -- url     : https://prove2.me/theorems/26b338fb-a2bd-5958-aafb-7b510184f402

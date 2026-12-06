@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_af.Thm_GlobalTheory_LeviGenZFin_zfin
 -- name    : GlobalTheory.LeviGenZFin.zfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:21.802613+00:00
 -- url     : https://prove2.me/theorems/ccaf8488-3386-5904-9fe2-ee513c3e8f15

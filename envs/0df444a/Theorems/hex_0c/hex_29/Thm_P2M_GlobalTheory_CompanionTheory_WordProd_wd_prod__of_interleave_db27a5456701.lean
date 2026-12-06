@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_29.Thm_P2M_GlobalTheory_CompanionTheory_WordProd_wd_prod__of_interleave_db27a5456701
 -- name    : P2M_GlobalTheory_CompanionTheory_WordProd_wd_prod__of_interleave_db27a5456701
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:40.9631+00:00
 -- url     : https://prove2.me/theorems/0c293ec6-4d3a-5266-97ec-966987fb67f1

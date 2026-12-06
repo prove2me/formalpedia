@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_aa.Thm_GlobalTheory_SplitPlaceRed_splitRed_frame
 -- name    : GlobalTheory.SplitPlaceRed.splitRed_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:28:32.920812+00:00
 -- url     : https://prove2.me/theorems/c8aa43a2-0595-5c35-9326-49e83c41c890

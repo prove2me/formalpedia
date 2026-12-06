@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9f.Thm_GlobalTheory_T_exists_extension_all_models_uniformized
 -- name    : GlobalTheory.T.exists_extension_all_models_uniformized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:47:30.176912+00:00
 -- url     : https://prove2.me/theorems/b49ffb97-2c24-539e-bbf8-86663ca3574e

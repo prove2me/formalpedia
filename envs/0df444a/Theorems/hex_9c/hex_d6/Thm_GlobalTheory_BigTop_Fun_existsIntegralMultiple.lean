@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d6.Thm_GlobalTheory_BigTop_Fun_existsIntegralMultiple
 -- name    : GlobalTheory.BigTop.Fun.existsIntegralMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:53.363354+00:00
 -- url     : https://prove2.me/theorems/9cd6455f-f50c-5ed1-9557-0fb9e1382fac

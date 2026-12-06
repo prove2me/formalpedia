@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_59.Thm_GlobalTheory_TwFour_symplOH_sub
 -- name    : GlobalTheory.TwFour.symplOH_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:54:56.722163+00:00
 -- url     : https://prove2.me/theorems/b5591fbc-6616-54cd-96d4-32de52d5835d

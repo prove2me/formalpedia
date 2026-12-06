@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f1.Thm_GlobalTheory_TorsionJets_jet_translate_le
 -- name    : GlobalTheory.TorsionJets.jet_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:11:32.858297+00:00
 -- url     : https://prove2.me/theorems/18f1ee40-34e4-5c50-8086-0f0cddcb125e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_77.Thm_GlobalTheory_OneBasis_exists_isFrame_pow_sq
 -- name    : GlobalTheory.OneBasis.exists_isFrame_pow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:13.909495+00:00
 -- url     : https://prove2.me/theorems/8b773f9f-ef06-517b-be18-b587e0cd2ba8

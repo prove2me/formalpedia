@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_5c.Thm_GlobalTheory_T_fockVectors_overVacua_dense_thetaFunctions
 -- name    : GlobalTheory.T.fockVectors_overVacua_dense_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:32.089075+00:00
 -- url     : https://prove2.me/theorems/b35c0c00-22af-5944-9614-03bb17442b17

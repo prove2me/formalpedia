@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_43.Thm_GlobalTheory_Mem_R3_Res_kapNew_eq
 -- name    : GlobalTheory.Mem.R3.Res.kapNew_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:32.919489+00:00
 -- url     : https://prove2.me/theorems/9c43a1da-9bee-5190-8c7e-ed6422cd21e8

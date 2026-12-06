@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9f.Thm_GlobalTheory_QuotNoMax_no_pos_max
 -- name    : GlobalTheory.QuotNoMax.no_pos_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:04:12.049032+00:00
 -- url     : https://prove2.me/theorems/049f4b05-2a2a-598e-8f32-a686ca520cd6

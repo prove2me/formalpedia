@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fd.Thm_GlobalTheory_MixedLagr_symplectic_isotropic_plane_vanishes
 -- name    : GlobalTheory.MixedLagr.symplectic_isotropic_plane_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:56.206699+00:00
 -- url     : https://prove2.me/theorems/90fd1a5a-ea0b-5d16-a1db-6beb2981faf1

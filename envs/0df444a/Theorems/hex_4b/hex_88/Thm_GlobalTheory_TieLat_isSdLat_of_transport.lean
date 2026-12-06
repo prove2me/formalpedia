@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_88.Thm_GlobalTheory_TieLat_isSdLat_of_transport
 -- name    : GlobalTheory.TieLat.isSdLat_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:14.560039+00:00
 -- url     : https://prove2.me/theorems/4b887ca3-ccaa-5457-b42e-a61b151f8933

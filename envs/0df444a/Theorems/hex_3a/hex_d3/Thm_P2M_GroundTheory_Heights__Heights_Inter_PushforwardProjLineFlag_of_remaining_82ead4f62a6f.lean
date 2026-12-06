@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d3.Thm_P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjLineFlag_of_remaining_82ead4f62a6f
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjLineFlag_of_remaining_82ead4f62a6f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:37:13.062833+00:00
 -- url     : https://prove2.me/theorems/3ad34239-ce29-5a08-ac10-8f262a9e1bff

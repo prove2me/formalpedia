@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_04.Thm_GlobalTheory_ThKOrthVInt_isHermND_smul_of_skew
 -- name    : GlobalTheory.ThKOrthVInt.isHermND_smul_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:48.09448+00:00
 -- url     : https://prove2.me/theorems/73041ec9-d97f-57b9-943e-ced0c630395f

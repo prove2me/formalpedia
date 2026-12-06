@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6e.Thm_GlobalTheory_HeckeModel_exists_heckeOps
 -- name    : GlobalTheory.HeckeModel.exists_heckeOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:09.93664+00:00
 -- url     : https://prove2.me/theorems/466ea3e0-00cf-57f5-90d0-6b59debd18c9

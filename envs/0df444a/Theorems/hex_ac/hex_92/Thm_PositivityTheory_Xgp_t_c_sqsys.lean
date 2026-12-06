@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_92.Thm_PositivityTheory_Xgp_t_c_sqsys
 -- name    : PositivityTheory.Xgp.t_c_sqsys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:19:07.28698+00:00
 -- url     : https://prove2.me/theorems/ac921619-fb4d-5c2f-a097-4af8b2e0a277

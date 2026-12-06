@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8d.Thm_GlobalTheory_MtInType_bwd_ad
 -- name    : GlobalTheory.MtInType.bwd_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:57.089078+00:00
 -- url     : https://prove2.me/theorems/2a8df24e-cdf3-5e1f-9c6f-71606da8a768

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3e.Thm_GlobalTheory_LocalPure_wAt_two
 -- name    : GlobalTheory.LocalPure.wAt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:07.678148+00:00
 -- url     : https://prove2.me/theorems/333edffb-2bc7-58ae-9351-878d472a98e6

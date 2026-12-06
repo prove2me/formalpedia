@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_aa.Thm_GlobalTheory_TermLat_LamStd_fg
 -- name    : GlobalTheory.TermLat.LamStd_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:06.587824+00:00
 -- url     : https://prove2.me/theorems/36aa4bd1-235b-512b-a59a-5e5498c9d13b

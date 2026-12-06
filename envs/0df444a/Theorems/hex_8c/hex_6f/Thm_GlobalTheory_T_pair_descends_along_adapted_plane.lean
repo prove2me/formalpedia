@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_GlobalTheory_T_pair_descends_along_adapted_plane
 -- name    : GlobalTheory.T.pair_descends_along_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:02:49.033544+00:00
 -- url     : https://prove2.me/theorems/8c6f54a5-8ec5-5e76-8dec-9da654ca0c42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7f.Thm_GlobalTheory_PluckerStar_exists_star
 -- name    : GlobalTheory.PluckerStar.exists_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:38.391544+00:00
 -- url     : https://prove2.me/theorems/ed7f00fb-3dca-5e3e-bbd0-b1f5f331d2d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_07.Thm_P2M_GlobalTheory_Vert_Model_FlagPair___grIso_hom_594bc3dcfcba
 -- name    : P2M_GlobalTheory_Vert_Model_FlagPair___grIso_hom_594bc3dcfcba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:10.436634+00:00
 -- url     : https://prove2.me/theorems/ce078ccf-3ba0-59d8-abbf-8079ee2124bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8a.Thm_GlobalTheory_UJUnimod_unimodular_of_unipotent
 -- name    : GlobalTheory.UJUnimod.unimodular_of_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:34.463265+00:00
 -- url     : https://prove2.me/theorems/fd8a9715-52be-5028-b50e-942164665564

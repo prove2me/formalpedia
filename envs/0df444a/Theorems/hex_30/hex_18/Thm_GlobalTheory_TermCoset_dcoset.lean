@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_18.Thm_GlobalTheory_TermCoset_dcoset
 -- name    : GlobalTheory.TermCoset.dcoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:12:52.121318+00:00
 -- url     : https://prove2.me/theorems/30187909-4788-512f-bb7e-25ef0b19a0fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b8.Thm_GlobalTheory_ExportSeries_DualType_levFn_eq
 -- name    : GlobalTheory.ExportSeries.DualType.levFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:04.284035+00:00
 -- url     : https://prove2.me/theorems/73b85960-d699-5a07-aae4-e295297efd08

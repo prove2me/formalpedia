@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_df.Thm_GroundTheory_Automorphic_Parabolic_hasFiniteLength_parabolicInd_of_isIrreducible
 -- name    : GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:56:10.789574+00:00
 -- url     : https://prove2.me/theorems/17df7a8b-07a1-52bb-8333-37c212606dd4

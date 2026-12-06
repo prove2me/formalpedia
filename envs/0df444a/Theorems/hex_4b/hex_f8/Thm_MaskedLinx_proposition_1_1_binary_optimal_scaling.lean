@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f8.Thm_MaskedLinx_proposition_1_1_binary_optimal_scaling
 -- name    : MaskedLinx.proposition_1_1_binary_optimal_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:42:20.447874+00:00
 -- url     : https://prove2.me/theorems/4bf802a8-fbf8-4227-9c6d-f00574c4a55f

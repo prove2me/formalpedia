@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_25.Thm_GlobalTheory_SiegelComparison_siegelCompare
 -- name    : GlobalTheory.SiegelComparison.siegelCompare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:57:40.151137+00:00
 -- url     : https://prove2.me/theorems/d9252084-cd10-5eb3-92fc-da7cc760a4b6

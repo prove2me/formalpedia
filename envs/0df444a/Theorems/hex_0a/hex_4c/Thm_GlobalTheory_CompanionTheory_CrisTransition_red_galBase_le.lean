@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4c.Thm_GlobalTheory_CompanionTheory_CrisTransition_red_galBase_le
 -- name    : GlobalTheory.CompanionTheory.CrisTransition.red_galBase_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:15:31.014477+00:00
 -- url     : https://prove2.me/theorems/0a4cd110-25a2-59c2-9691-31506daa2f46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f8.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_blkU_val_apply
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.blkU_val_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:58.503712+00:00
 -- url     : https://prove2.me/theorems/0af86518-923c-5689-8249-073ebe9292c2

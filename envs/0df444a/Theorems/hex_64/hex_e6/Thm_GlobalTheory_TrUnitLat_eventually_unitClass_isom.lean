@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e6.Thm_GlobalTheory_TrUnitLat_eventually_unitClass_isom
 -- name    : GlobalTheory.TrUnitLat.eventually_unitClass_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:18.32915+00:00
 -- url     : https://prove2.me/theorems/64e61b81-b8c2-523e-80b0-067d56ea2004

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ee.Thm_GlobalTheory_Mem_Col2_StepZero_lamT_eq
 -- name    : GlobalTheory.Mem.Col2.StepZero.lamT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:42.426265+00:00
 -- url     : https://prove2.me/theorems/00ee76f1-4291-5f54-a780-03217b81c032

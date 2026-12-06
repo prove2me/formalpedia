@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_41.Thm_GlobalTheory_SmoothCrit_crit_nat
 -- name    : GlobalTheory.SmoothCrit.crit_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:49.93996+00:00
 -- url     : https://prove2.me/theorems/e54142e9-a6d6-50cd-9989-3d12f26b2209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_83.Thm_GlobalTheory_ThetaLower_thetaRule_sum_lower
 -- name    : GlobalTheory.ThetaLower.thetaRule_sum_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:36:37.292248+00:00
 -- url     : https://prove2.me/theorems/8383118f-5eb0-5eda-881d-913ddd4fdb82

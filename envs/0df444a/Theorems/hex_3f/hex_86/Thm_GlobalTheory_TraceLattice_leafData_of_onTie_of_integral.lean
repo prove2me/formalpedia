@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_86.Thm_GlobalTheory_TraceLattice_leafData_of_onTie_of_integral
 -- name    : GlobalTheory.TraceLattice.leafData_of_onTie_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:53.786384+00:00
 -- url     : https://prove2.me/theorems/3f86729f-8235-5b3d-bfa5-85625948171a

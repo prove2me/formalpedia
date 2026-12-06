@@ -94208,8 +94208,8 @@
 {"parent": "WildeQIT.Compression.Supplement.theorem_20_4_3", "child": "WildeQIT_Compression_Supplement_depolarizingChannel", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_20_4_3", "child": "WildeQIT_Degradable_holevoInfoChannel", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_20_4_3", "child": "WildeQIT_ErasureClassical_classicalCapacity", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_21_3_1", "child": "WildeQIT_EADamping_IsAchievableEARate", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_21_3_1", "child": "WildeQIT_EADamping_channelMutualInfo", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_21_3_1", "child": "WildeQIT_EADamping_IsAchievableEARate", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_21_3_1", "child": "WildeQIT_EADamping_channelMutualInfo", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_21_5_2", "child": "WildeQIT_Compression_Supplement_IsAchievableQFeedbackRate", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_21_5_2", "child": "WildeQIT_EADamping_channelMutualInfo", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_23_2_1", "child": "WildeQIT_Compression_Supplement_privateCapacity", "via": ["statement"]}
@@ -94404,10 +94404,10 @@
 {"parent": "WildeQIT.Feedback.theorem_10_2_1", "child": "WildeQIT_entropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_7_2", "child": "WildeQIT_IsMarkovChain", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_7_2", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}
-{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_ZhangAudenaert_probNe", "via": ["statement"]}
-{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_condEntropy", "via": ["statement"]}
+{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_IsMarkovChain", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_ZhangAudenaert_probNe", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_condEntropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Feedback.theorem_14_10_1", "child": "WildeQIT_channelCode", "via": ["statement"]}
 {"parent": "WildeQIT.Feedback.theorem_21_5_1", "child": "WildeQIT.Feedback.eq_21_123", "via": ["solution"]}
 {"parent": "WildeQIT.Feedback.theorem_21_5_1", "child": "WildeQIT.ShannonCapacity.theorem_14_10_1_direct", "via": ["solution"]}
@@ -94685,10 +94685,10 @@
 {"parent": "WildeQIT.ShannonCapacity.property_14_5_4", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_10_7_2", "child": "WildeQIT_IsMarkovChain", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_10_7_2", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_ZhangAudenaert_probNe", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_condEntropy", "via": ["statement"]}
+{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_IsMarkovChain", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_ZhangAudenaert_probNe", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_condEntropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_14_10_1", "child": "WildeQIT.ShannonCapacity.theorem_14_10_1_converse", "via": ["solution"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_14_10_1", "child": "WildeQIT.ShannonCapacity.theorem_14_10_1_direct", "via": ["solution"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_14_10_1", "child": "WildeQIT_channelCode", "via": ["solution", "statement"]}

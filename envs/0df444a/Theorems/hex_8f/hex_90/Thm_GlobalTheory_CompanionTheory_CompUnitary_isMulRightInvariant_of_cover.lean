@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_90.Thm_GlobalTheory_CompanionTheory_CompUnitary_isMulRightInvariant_of_cover
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.isMulRightInvariant_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:55.20308+00:00
 -- url     : https://prove2.me/theorems/8f902a5d-6472-55af-a259-6d911d196009

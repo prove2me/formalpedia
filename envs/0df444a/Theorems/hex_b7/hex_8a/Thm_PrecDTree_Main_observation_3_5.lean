@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8a.Thm_PrecDTree_Main_observation_3_5
 -- name    : PrecDTree.Main.observation_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:52:40.748635+00:00
 -- url     : https://prove2.me/theorems/b78a68cc-a2ba-487a-bde7-cf0dd65f6118

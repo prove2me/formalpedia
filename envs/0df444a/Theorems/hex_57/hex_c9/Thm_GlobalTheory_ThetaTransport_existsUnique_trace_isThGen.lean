@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c9.Thm_GlobalTheory_ThetaTransport_existsUnique_trace_isThGen
 -- name    : GlobalTheory.ThetaTransport.existsUnique_trace_isThGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:19.404473+00:00
 -- url     : https://prove2.me/theorems/57c94148-aa01-50a2-a8bc-7cb493f1b5e7

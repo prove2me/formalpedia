@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_98.Thm_GlobalTheory_RayInFrac_isGalois_fieldRange_of_isRay
 -- name    : GlobalTheory.RayInFrac.isGalois_fieldRange_of_isRay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:02.036602+00:00
 -- url     : https://prove2.me/theorems/6298e611-0893-5585-9643-4b5400ee7133

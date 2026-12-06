@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d3.Thm_GlobalTheory_CompanionTheory_RmHol_HW_exists_hw
 -- name    : GlobalTheory.CompanionTheory.RmHol.HW.exists_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:45.760242+00:00
 -- url     : https://prove2.me/theorems/c5d36039-a810-57d5-ba7a-082fb7fda772

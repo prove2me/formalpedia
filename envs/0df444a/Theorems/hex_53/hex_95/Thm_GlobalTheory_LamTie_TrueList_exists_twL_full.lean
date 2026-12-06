@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_95.Thm_GlobalTheory_LamTie_TrueList_exists_twL_full
 -- name    : GlobalTheory.LamTie.TrueList.exists_twL_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:23.207989+00:00
 -- url     : https://prove2.me/theorems/5395acad-0b58-599a-b56e-9f5915f37076

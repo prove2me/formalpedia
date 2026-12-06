@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_51.Thm_P2M_GlobalTheory_CentreCusp_poleSolve__547d5a3a8fe5
 -- name    : P2M_GlobalTheory_CentreCusp_poleSolve__547d5a3a8fe5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:45.751756+00:00
 -- url     : https://prove2.me/theorems/535139f4-bbaf-50e0-8438-36ff0df7ed2a

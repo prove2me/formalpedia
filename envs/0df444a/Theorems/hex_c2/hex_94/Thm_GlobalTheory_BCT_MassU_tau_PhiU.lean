@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_94.Thm_GlobalTheory_BCT_MassU_tau_PhiU
 -- name    : GlobalTheory.BCT.MassU.tau_PhiU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:29:03.974627+00:00
 -- url     : https://prove2.me/theorems/c2940303-b63c-55b5-bb30-8bd799ce61dd

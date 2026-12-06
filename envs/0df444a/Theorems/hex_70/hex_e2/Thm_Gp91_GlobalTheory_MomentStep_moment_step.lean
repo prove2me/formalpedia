@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e2.Thm_Gp91_GlobalTheory_MomentStep_moment_step
 -- name    : Gp91.GlobalTheory.MomentStep.moment_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:28.44546+00:00
 -- url     : https://prove2.me/theorems/70e2b7d6-3f49-5e95-b6bd-8764f174b526

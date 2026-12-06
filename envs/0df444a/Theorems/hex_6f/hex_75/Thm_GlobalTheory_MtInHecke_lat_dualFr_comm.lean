@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_75.Thm_GlobalTheory_MtInHecke_lat_dualFr_comm
 -- name    : GlobalTheory.MtInHecke.lat_dualFr_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:46.030262+00:00
 -- url     : https://prove2.me/theorems/6f759b2f-3c4f-54a3-98d5-37d823faf877

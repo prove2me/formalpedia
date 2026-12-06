@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_10.Thm_GlobalTheory_exists_hdim_twist_lbPow_zero_le
 -- name    : GlobalTheory.exists_hdim_twist_lbPow_zero_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:53:50.691637+00:00
 -- url     : https://prove2.me/theorems/dc10cb16-74d9-5252-811d-c457aa492cbe

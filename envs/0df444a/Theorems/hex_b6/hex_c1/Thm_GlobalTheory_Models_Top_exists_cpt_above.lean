@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c1.Thm_GlobalTheory_Models_Top_exists_cpt_above
 -- name    : GlobalTheory.Models.Top.exists_cpt_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:53.295631+00:00
 -- url     : https://prove2.me/theorems/b6c18d0a-8dfb-5a0f-8898-e62cb8c62d08

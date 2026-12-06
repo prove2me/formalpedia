@@ -8231,10 +8231,10 @@
 {"parent": "Formalism.MainNotions.LeviCoordinates.ffg_equiv_symm", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_FfHasInfChar", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.coverF_m4F9I4_c371", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.coverF_m4F9I4_c371", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["solution", "statement"]}
 {"parent": "OpenProblems.QEDE113.claim", "child": "QED_E113", "via": ["statement"]}
 {"parent": "UpperTheory.V.Hi.GlAx.mem_low", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LduDecompositionExists", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Hi.GlAx.mem_low", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_HeckeAlgebras_OrdinaryHeckeCharacters_IndexNeZero", "via": ["solution", "statement"]}
@@ -19455,11 +19455,11 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumMixedExpansionStatement", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumMixedExpansion", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumMixedExpansionStatement", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_BundleChernComparison", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumMixedExpansionStatement", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfK", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfM", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfK", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfM", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfL", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfL", "via": ["solution", "statement"]}
 {"parent": "CyclicForrelation.Even.cartesian_mean_square_error", "child": "CyclicForrelation_Even_sampling", "via": ["statement"]}
 {"parent": "CyclicForrelation.Even.cartesian_mean_square_error", "child": "CyclicForrelation_Even_complexity", "via": ["statement"]}
 {"parent": "GlobalTheory.HTW.winClusters", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CyclicWordMarkedClustersOfAtMostTwoInWindow", "via": ["solution", "statement"]}
@@ -69841,30 +69841,30 @@
 {"parent": "SphereOddDegree.degreePos_homotopy", "child": "NRR_OddSphereDegree_UnconditionalDegree", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.degreePos_homotopy", "child": "NRR_OddSphereDegree_AlgebraicTopology_DegreeHomotopyInvariance", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.degreePos_homotopy", "child": "NRR_OddSphereDegree_FinalOddMapComparison", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPartDenseProOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GoodPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueLiftOfDensePart", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleLatticeTorsionHom", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_AbelianLocusFiniteEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrimeToPartLevelExistsUniqueMono", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CmModelsSiegelFamilyComparison", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelDataPullbackOfLevelMap", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MonoOfUnramifiedOfPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EtaleOfSemilocalDedekindOfBirational", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsClosedImmersionRestrict", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["statement"]}
-{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsFiniteLiftRestrict", "via": ["statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPartDenseProOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GoodPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueLiftOfDensePart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleLatticeTorsionHom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_AbelianLocusFiniteEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrimeToPartLevelExistsUniqueMono", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CmModelsSiegelFamilyComparison", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelDataPullbackOfLevelMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MonoOfUnramifiedOfPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EtaleOfSemilocalDedekindOfBirational", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsClosedImmersionRestrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SiegelComparison.siegelCompare", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsFiniteLiftRestrict", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.An.GoodLarge.norm_zsum_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_RayPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.An.GoodLarge.norm_zsum_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SumIndicatorLeZsumR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.An.GoodLarge.norm_zsum_le", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ZeroCount_7adbd364936f9fe0", "via": ["solution", "statement"]}

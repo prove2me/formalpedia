@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_70.Thm_GlobalTheory_ThK_InducedCons_ParGrp_isLevi_inv
 -- name    : GlobalTheory.ThK.InducedCons.ParGrp.isLevi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:02.013657+00:00
 -- url     : https://prove2.me/theorems/cc70532f-1a7a-5405-8dbd-c7557ec9b4eb

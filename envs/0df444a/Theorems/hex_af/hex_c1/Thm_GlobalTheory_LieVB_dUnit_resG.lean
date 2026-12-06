@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c1.Thm_GlobalTheory_LieVB_dUnit_resG
 -- name    : GlobalTheory.LieVB.dUnit_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:53.987611+00:00
 -- url     : https://prove2.me/theorems/afc138ce-a369-5123-8492-0c2c18ce7176

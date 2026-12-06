@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f1.Thm_CrystallineSemistableComparison_B_P_ch_gal
 -- name    : CrystallineSemistableComparison.B.P.ch_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:49:19.813942+00:00
 -- url     : https://prove2.me/theorems/8ff13910-d0c4-5b2c-8cc2-396bdd551149

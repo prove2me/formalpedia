@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ab.Thm_GlobalTheory_Ggeo_KerShapeD_thetaKernelShapeAtD_ofKer_of_hyp_adapted
 -- name    : GlobalTheory.Ggeo.KerShapeD.thetaKernelShapeAtD_ofKer_of_hyp_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:33:15.018065+00:00
 -- url     : https://prove2.me/theorems/a8ab1c37-65d5-52de-923f-8dd675b3264c

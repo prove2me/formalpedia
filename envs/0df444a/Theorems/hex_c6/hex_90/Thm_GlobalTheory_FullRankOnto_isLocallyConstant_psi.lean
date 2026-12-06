@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_90.Thm_GlobalTheory_FullRankOnto_isLocallyConstant_psi
 -- name    : GlobalTheory.FullRankOnto.isLocallyConstant_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:16:35.923787+00:00
 -- url     : https://prove2.me/theorems/c69091c3-4bcc-5ee7-b147-7724f329ba7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_15.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_stepConvG_holds
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.stepConvG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:45.860352+00:00
 -- url     : https://prove2.me/theorems/9f15a573-0918-5dbb-81de-dd558d076c9f

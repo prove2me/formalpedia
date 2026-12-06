@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c3.Thm_GlobalTheory_AdTh_CoverVal_cover_value
 -- name    : GlobalTheory.AdTh.CoverVal.cover_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:54.310041+00:00
 -- url     : https://prove2.me/theorems/28c30b8e-fe34-5823-b3cd-0c20ecdf5513

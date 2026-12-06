@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0c.Thm_GlobalTheory_T_exists_siegelFamily_over_numberField
 -- name    : GlobalTheory.T.exists_siegelFamily_over_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:29.515963+00:00
 -- url     : https://prove2.me/theorems/7a0c82fc-7597-56e5-8892-215f247d04b9

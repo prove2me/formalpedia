@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_57.Thm_GlobalTheory_IndCap_infChar_sub_eq_of_line
 -- name    : GlobalTheory.IndCap.infChar_sub_eq_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:24.125485+00:00
 -- url     : https://prove2.me/theorems/8d57163d-8a68-5449-b28d-9e97788561ca

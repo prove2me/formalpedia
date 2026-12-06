@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_piK_repl
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.piK_repl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:32.076746+00:00
 -- url     : https://prove2.me/theorems/a5bded18-a2da-5e8e-931c-a6374d845174

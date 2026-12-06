@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b5.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_theta_measure_locally_finite
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.theta_measure_locally_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T15:02:11.333154+00:00
 -- url     : https://prove2.me/theorems/eab52d8a-f7dc-54ae-8ab6-9c2b2a7cd2eb

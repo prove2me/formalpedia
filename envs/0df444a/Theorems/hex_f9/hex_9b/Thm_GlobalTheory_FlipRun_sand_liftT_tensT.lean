@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9b.Thm_GlobalTheory_FlipRun_sand_liftT_tensT
 -- name    : GlobalTheory.FlipRun.sand_liftT_tensT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:29.877539+00:00
 -- url     : https://prove2.me/theorems/f99b8dff-1b1a-5e3c-a6cf-6fca38d4ed4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_27.Thm_GlobalTheory_Mem_GroupLoc_Dual_colCond_iff_condAt
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.colCond_iff_condAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:26:12.853408+00:00
 -- url     : https://prove2.me/theorems/5c27d37e-706a-5474-843d-0b5ef7d7042e

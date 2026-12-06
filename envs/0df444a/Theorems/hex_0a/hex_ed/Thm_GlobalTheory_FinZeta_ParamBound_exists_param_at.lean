@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ed.Thm_GlobalTheory_FinZeta_ParamBound_exists_param_at
 -- name    : GlobalTheory.FinZeta.ParamBound.exists_param_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:31:02.219939+00:00
 -- url     : https://prove2.me/theorems/0aedb493-6e65-51e2-a35e-119509439b57

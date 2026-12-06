@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_32.Thm_GlobalTheory_MixedForm_proj_tens
 -- name    : GlobalTheory.MixedForm.proj_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:03.556302+00:00
 -- url     : https://prove2.me/theorems/c5323115-7022-5067-a745-ff80aaaa5ad9

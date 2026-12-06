@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_30.Thm_GlobalTheory_BrPairLocal_finLocal
 -- name    : GlobalTheory.BrPairLocal.finLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:01:11.758775+00:00
 -- url     : https://prove2.me/theorems/833085bf-460e-5ba8-b945-a49e5ca3f1fe

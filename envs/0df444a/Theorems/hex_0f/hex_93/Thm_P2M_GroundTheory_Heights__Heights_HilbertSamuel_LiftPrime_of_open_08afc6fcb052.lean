@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_93.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LiftPrime_of_open_08afc6fcb052
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_LiftPrime_of_open_08afc6fcb052
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:01.256479+00:00
 -- url     : https://prove2.me/theorems/0f934530-8fe6-5616-9329-b8df0b99f6cf

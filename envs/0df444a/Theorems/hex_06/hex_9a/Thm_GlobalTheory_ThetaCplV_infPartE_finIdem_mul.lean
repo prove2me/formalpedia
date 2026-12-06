@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9a.Thm_GlobalTheory_ThetaCplV_infPartE_finIdem_mul
 -- name    : GlobalTheory.ThetaCplV.infPartE_finIdem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:39.137601+00:00
 -- url     : https://prove2.me/theorems/069af923-54d9-5aa2-a4d8-a027dfc59796

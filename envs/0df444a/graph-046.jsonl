@@ -58265,8 +58265,8 @@
 {"parent": "ScutaruFid.fidelity_gaussian", "child": "ScutaruFid_L2R", "via": ["statement"]}
 {"parent": "ScutaruFid.fidelity_gaussian", "child": "ScutaruFid_fidelity", "via": ["statement"]}
 {"parent": "ScutaruFid.fidelity_gaussian", "child": "ScutaruFid_stateKernel", "via": ["statement"]}
-{"parent": "ScutaruFid.fidelity_unitary_invariant", "child": "ScutaruFid_IsDensityOperator", "via": ["statement"]}
-{"parent": "ScutaruFid.fidelity_unitary_invariant", "child": "ScutaruFid_fidelity", "via": ["statement"]}
+{"parent": "ScutaruFid.fidelity_unitary_invariant", "child": "ScutaruFid_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "ScutaruFid.fidelity_unitary_invariant", "child": "ScutaruFid_fidelity", "via": ["solution", "statement"]}
 {"parent": "ScutaruFid.kernel_comp", "child": "ScutaruFid_IsDensityOperator", "via": ["statement"]}
 {"parent": "ScutaruFid.kernel_comp", "child": "ScutaruFid_IsKernelOperator", "via": ["statement"]}
 {"parent": "ScutaruFid.kernel_comp", "child": "ScutaruFid_L2R", "via": ["statement"]}
@@ -58274,7 +58274,7 @@
 {"parent": "ScutaruFid.reduction_to_thermal", "child": "ScutaruFid_IsKernelOperator", "via": ["statement"]}
 {"parent": "ScutaruFid.reduction_to_thermal", "child": "ScutaruFid_L2R", "via": ["statement"]}
 {"parent": "ScutaruFid.reduction_to_thermal", "child": "ScutaruFid_stateKernel", "via": ["statement"]}
-{"parent": "ScutaruFid.rule_R1", "child": "ScutaruFid_gaussKernel", "via": ["statement"]}
+{"parent": "ScutaruFid.rule_R1", "child": "ScutaruFid_gaussKernel", "via": ["solution", "statement"]}
 {"parent": "ScutaruFid.rule_R2", "child": "ScutaruFid_IsDensityOperator", "via": ["statement"]}
 {"parent": "ScutaruFid.rule_R2", "child": "ScutaruFid_IsKernelOperator", "via": ["statement"]}
 {"parent": "ScutaruFid.rule_R2", "child": "ScutaruFid_L2R", "via": ["statement"]}
@@ -71167,7 +71167,7 @@
 {"parent": "Sendov_Reduction_Simplified", "child": "Sendov_Reduction_Stat", "via": ["statement"]}
 {"parent": "Sendov_Reduction_Stat", "child": "Sendov_Reduction_BetaBound", "via": ["statement"]}
 {"parent": "Sendov_Solution", "child": "Sendov_Conjecture", "via": ["statement"]}
-{"parent": "Sennott1989.AvgCost.corollary_prop_5", "child": "Sennott1989_AvgCost_Assumptions", "via": ["statement"]}
+{"parent": "Sennott1989.AvgCost.corollary_prop_5", "child": "Sennott1989_AvgCost_Assumptions", "via": ["solution", "statement"]}
 {"parent": "Sennott1989.AvgCost.lemma_A1", "child": "Sennott1989_AvgCost_Assumptions", "via": ["solution", "statement"]}
 {"parent": "Sennott1989.AvgCost.lemma_A1", "child": "SennottDP.SEN.lemma_7_2_1_acoi_bound", "via": ["solution"]}
 {"parent": "Sennott1989.AvgCost.lemma_A2", "child": "Sennott1989_AvgCost_Assumptions", "via": ["solution", "statement"]}

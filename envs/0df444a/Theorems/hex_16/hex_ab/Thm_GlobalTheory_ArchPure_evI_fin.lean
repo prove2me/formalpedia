@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ab.Thm_GlobalTheory_ArchPure_evI_fin
 -- name    : GlobalTheory.ArchPure.evI_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:20.252458+00:00
 -- url     : https://prove2.me/theorems/16ab4555-d0f2-534b-ad99-dc45875319a7

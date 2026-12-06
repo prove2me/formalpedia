@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0f.Thm_GlobalTheory_BCT_LocCompU_isOpen_isCompact_KL
 -- name    : GlobalTheory.BCT.LocCompU.isOpen_isCompact_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:56:34.57246+00:00
 -- url     : https://prove2.me/theorems/770f0fb7-ee2d-574d-9692-1914dc1bb440

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_22.Thm_GlobalTheory_ThetaAllChar_thetaFacts
 -- name    : GlobalTheory.ThetaAllChar.thetaFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:32:50.765182+00:00
 -- url     : https://prove2.me/theorems/f422bfa9-3ba7-58b7-9033-aff42357be50

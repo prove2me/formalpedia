@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9c.Thm_GlobalTheory_T_fockCoefficientMap_extremal_eq_phase_smul_letters
 -- name    : GlobalTheory.T.fockCoefficientMap_extremal_eq_phase_smul_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:32.064155+00:00
 -- url     : https://prove2.me/theorems/6f9c55ed-8f78-573f-a9bb-129897ced67d

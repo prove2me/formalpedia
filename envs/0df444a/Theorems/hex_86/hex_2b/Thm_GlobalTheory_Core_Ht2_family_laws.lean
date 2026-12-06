@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2b.Thm_GlobalTheory_Core_Ht2_family_laws
 -- name    : GlobalTheory.Core.Ht2.family_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:08:05.973833+00:00
 -- url     : https://prove2.me/theorems/862b3f83-53c8-50bc-9fcd-34089e6c1758

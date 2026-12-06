@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f2.Thm_GlobalTheory_ThKLineCusp_formA_mat
 -- name    : GlobalTheory.ThKLineCusp.formA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:04.292047+00:00
 -- url     : https://prove2.me/theorems/daf22dce-1283-5efa-8db3-e7984d4af8cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_27.Thm_PositivityTheory_HtPt_Ge_triv_flag_mod_of_hodge_tate_free_of_root_lines
 -- name    : PositivityTheory.HtPt.Ge.triv_flag_mod_of_hodge_tate_free_of_root_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:56:53.91258+00:00
 -- url     : https://prove2.me/theorems/8d27eea9-70c8-5778-878f-46f26a05a834

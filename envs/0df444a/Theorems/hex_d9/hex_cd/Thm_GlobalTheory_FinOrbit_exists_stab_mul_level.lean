@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cd.Thm_GlobalTheory_FinOrbit_exists_stab_mul_level
 -- name    : GlobalTheory.FinOrbit.exists_stab_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:52:00.273758+00:00
 -- url     : https://prove2.me/theorems/d9cd0503-b27e-5f9e-ad5d-b9cfe3d15662

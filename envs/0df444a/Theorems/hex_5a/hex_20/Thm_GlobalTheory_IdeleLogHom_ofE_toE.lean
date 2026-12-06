@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_20.Thm_GlobalTheory_IdeleLogHom_ofE_toE
 -- name    : GlobalTheory.IdeleLogHom.ofE_toE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:35.998571+00:00
 -- url     : https://prove2.me/theorems/5a20f8e0-b131-58c5-b0a5-ff5e581db527

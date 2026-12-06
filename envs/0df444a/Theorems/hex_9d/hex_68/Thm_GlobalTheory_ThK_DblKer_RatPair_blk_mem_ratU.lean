@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_68.Thm_GlobalTheory_ThK_DblKer_RatPair_blk_mem_ratU
 -- name    : GlobalTheory.ThK.DblKer.RatPair.blk_mem_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:57:03.872898+00:00
 -- url     : https://prove2.me/theorems/9d6866b2-42a8-5cec-8ab3-e033c434d9f4

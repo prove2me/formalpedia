@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_25.Thm_GlobalTheory_HeightTop_nonempty_place
 -- name    : GlobalTheory.HeightTop.nonempty_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:59.202133+00:00
 -- url     : https://prove2.me/theorems/08253f0a-11a5-56a8-be81-67862e6b2c7e

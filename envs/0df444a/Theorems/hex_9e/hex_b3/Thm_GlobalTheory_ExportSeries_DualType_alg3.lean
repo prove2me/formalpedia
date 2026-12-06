@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b3.Thm_GlobalTheory_ExportSeries_DualType_alg3
 -- name    : GlobalTheory.ExportSeries.DualType.alg3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:27.830979+00:00
 -- url     : https://prove2.me/theorems/9eb31462-a76e-55ed-8584-10494dabd6dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_31.Thm_GlobalTheory_veryDense_objPrimes_of_minimalPrimes
 -- name    : GlobalTheory.veryDense_objPrimes_of_minimalPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:53:52.978928+00:00
 -- url     : https://prove2.me/theorems/ac31b909-6bbc-5949-8d19-e124a0b30e00

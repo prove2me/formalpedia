@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_02.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_det_cont
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.det_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:01.929735+00:00
 -- url     : https://prove2.me/theorems/a4020e8b-468b-5d50-b348-0b7f944f2530

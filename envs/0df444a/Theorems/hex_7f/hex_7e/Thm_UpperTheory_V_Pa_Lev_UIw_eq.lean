@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7e.Thm_UpperTheory_V_Pa_Lev_UIw_eq
 -- name    : UpperTheory.V.Pa.Lev.UIw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:57.400322+00:00
 -- url     : https://prove2.me/theorems/7f7e1a5c-fd3f-59a4-937a-63a56fb6c88c

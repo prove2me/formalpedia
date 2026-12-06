@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b1.Thm_GlobalTheory_LeviPlaneHom_levi_section_hom
 -- name    : GlobalTheory.LeviPlaneHom.levi_section_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:59.053584+00:00
 -- url     : https://prove2.me/theorems/66b1059e-f113-5709-9fa0-da4e93d38103

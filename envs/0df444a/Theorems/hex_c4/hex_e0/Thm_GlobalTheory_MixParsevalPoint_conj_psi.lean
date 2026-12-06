@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e0.Thm_GlobalTheory_MixParsevalPoint_conj_psi
 -- name    : GlobalTheory.MixParsevalPoint.conj_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:05.732902+00:00
 -- url     : https://prove2.me/theorems/c4e009fe-ddb3-53e6-894b-5901ac5f8391

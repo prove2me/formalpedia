@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0b.Thm_GlobalTheory_SharpGood_goodClass_sharpClass
 -- name    : GlobalTheory.SharpGood.goodClass_sharpClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:06.127993+00:00
 -- url     : https://prove2.me/theorems/700b748c-f65d-5f4c-8bd7-ec58747abcf9

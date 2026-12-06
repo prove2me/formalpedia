@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_Inter_PFCoord_of_remaining_ef8487389773
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PFCoord_of_remaining_ef8487389773
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:36:54.812884+00:00
 -- url     : https://prove2.me/theorems/ffd15e9f-03d4-5480-8ad2-681d0bcc4142

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_86.Thm_GlobalTheory_MovedWeights_isHolFam_relabel
 -- name    : GlobalTheory.MovedWeights.isHolFam_relabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:17.190363+00:00
 -- url     : https://prove2.me/theorems/fc864068-5f6f-525b-8cd2-2a76493d9abe

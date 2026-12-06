@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_50.Thm_GlobalTheory_MtInHecke_inv_smul_locP
 -- name    : GlobalTheory.MtInHecke.inv_smul_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:00.236702+00:00
 -- url     : https://prove2.me/theorems/ee508792-b8e5-5578-80e6-8b6371ab5d21

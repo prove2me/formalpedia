@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_dc.Thm_GlobalTheory_WachPlace_exists_positions_global
 -- name    : GlobalTheory.WachPlace.exists_positions_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:00.185569+00:00
 -- url     : https://prove2.me/theorems/5cdc51d8-ef5b-5523-9e3b-5f48fefa08d3

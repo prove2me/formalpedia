@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_da.Thm_CompactRouting_Labeled_eq_1
 -- name    : CompactRouting.Labeled.eq_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:07:39.238416+00:00
 -- url     : https://prove2.me/theorems/54dab28f-295e-4e6d-b6c5-4e28e6470c0b

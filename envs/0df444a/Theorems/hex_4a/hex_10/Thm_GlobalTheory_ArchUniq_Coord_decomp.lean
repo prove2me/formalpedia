@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_10.Thm_GlobalTheory_ArchUniq_Coord_decomp
 -- name    : GlobalTheory.ArchUniq.Coord.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:31:52.536926+00:00
 -- url     : https://prove2.me/theorems/4a1047f9-c1bc-5de9-84b4-1503a0014ce6

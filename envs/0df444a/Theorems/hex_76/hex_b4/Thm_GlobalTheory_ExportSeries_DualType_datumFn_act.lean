@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b4.Thm_GlobalTheory_ExportSeries_DualType_datumFn_act
 -- name    : GlobalTheory.ExportSeries.DualType.datumFn_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:46.068486+00:00
 -- url     : https://prove2.me/theorems/76b49226-1c2f-5b6d-b8a2-84ed9f48967c

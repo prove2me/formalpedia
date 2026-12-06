@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_02.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_indSp_mem_principalSeriesSpace
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.indSp_mem_principalSeriesSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:15.738036+00:00
 -- url     : https://prove2.me/theorems/d802175f-75cc-5185-b956-5d6df4832705

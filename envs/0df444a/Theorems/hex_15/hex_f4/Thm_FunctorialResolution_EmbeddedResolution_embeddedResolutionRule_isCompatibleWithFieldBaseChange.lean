@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f4.Thm_FunctorialResolution_EmbeddedResolution_embeddedResolutionRule_isCompatibleWithFieldBaseChange
 -- name    : FunctorialResolution.EmbeddedResolution.embeddedResolutionRule_isCompatibleWithFieldBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:26:33.180715+00:00
 -- url     : https://prove2.me/theorems/15f45d7e-e304-593f-b06f-e74405b15470

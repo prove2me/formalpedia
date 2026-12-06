@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3a.Thm_GlobalTheory_LengthTie_order_at_point_eq_of_values_at_realisation
 -- name    : GlobalTheory.LengthTie.order_at_point_eq_of_values_at_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:29.523569+00:00
 -- url     : https://prove2.me/theorems/013a02e6-d35a-575a-8281-0b74b984077d

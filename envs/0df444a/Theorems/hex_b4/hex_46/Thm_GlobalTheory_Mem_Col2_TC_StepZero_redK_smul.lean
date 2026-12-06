@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_46.Thm_GlobalTheory_Mem_Col2_TC_StepZero_redK_smul
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.redK_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:45.053968+00:00
 -- url     : https://prove2.me/theorems/b446e970-9793-59dc-97d4-2c4733164467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ee.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_kronHolPsi_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.IW.kronHolPsi_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:38:03.106313+00:00
 -- url     : https://prove2.me/theorems/93eea474-fa4c-5939-9815-cfa1b1cde845

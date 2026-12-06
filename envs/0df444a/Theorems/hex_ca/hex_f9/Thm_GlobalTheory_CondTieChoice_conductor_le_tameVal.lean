@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f9.Thm_GlobalTheory_CondTieChoice_conductor_le_tameVal
 -- name    : GlobalTheory.CondTieChoice.conductor_le_tameVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:19:20.21274+00:00
 -- url     : https://prove2.me/theorems/caf97e25-da55-503d-9af5-94a1b325339f

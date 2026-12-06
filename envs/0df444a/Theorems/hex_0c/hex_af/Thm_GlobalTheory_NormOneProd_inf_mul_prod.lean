@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_af.Thm_GlobalTheory_NormOneProd_inf_mul_prod
 -- name    : GlobalTheory.NormOneProd.inf_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:25.861064+00:00
 -- url     : https://prove2.me/theorems/0cafea5b-2fb0-5507-8624-24f2c642f3f3

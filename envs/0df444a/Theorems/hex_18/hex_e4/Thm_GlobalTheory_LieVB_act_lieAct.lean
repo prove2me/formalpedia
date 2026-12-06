@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e4.Thm_GlobalTheory_LieVB_act_lieAct
 -- name    : GlobalTheory.LieVB.act_lieAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:25.139621+00:00
 -- url     : https://prove2.me/theorems/18e4213d-a501-52c3-8155-c44ce9d1302c

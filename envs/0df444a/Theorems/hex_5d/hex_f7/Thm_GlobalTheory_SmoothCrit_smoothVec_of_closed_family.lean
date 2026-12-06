@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f7.Thm_GlobalTheory_SmoothCrit_smoothVec_of_closed_family
 -- name    : GlobalTheory.SmoothCrit.smoothVec_of_closed_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:53.395528+00:00
 -- url     : https://prove2.me/theorems/5df7f9f1-14e3-50bc-a81f-5cee6f206cc0

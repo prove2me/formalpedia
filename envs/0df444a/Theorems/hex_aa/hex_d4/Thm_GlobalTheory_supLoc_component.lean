@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d4.Thm_GlobalTheory_supLoc_component
 -- name    : GlobalTheory.supLoc_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:46.553198+00:00
 -- url     : https://prove2.me/theorems/aad41295-73c4-5d57-ae14-9ef8b7c5cecb

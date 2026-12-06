@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_86.Thm_GlobalTheory_SplitSign_conj_conj
 -- name    : GlobalTheory.SplitSign.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:36.484432+00:00
 -- url     : https://prove2.me/theorems/a0861f92-d026-5043-b42f-7b42e6a9f757

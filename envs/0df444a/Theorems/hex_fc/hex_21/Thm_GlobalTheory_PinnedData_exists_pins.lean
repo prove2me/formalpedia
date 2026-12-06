@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_21.Thm_GlobalTheory_PinnedData_exists_pins
 -- name    : GlobalTheory.PinnedData.exists_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:02.566081+00:00
 -- url     : https://prove2.me/theorems/fc213dd8-b3ef-525d-9e0e-08d3b37e942c

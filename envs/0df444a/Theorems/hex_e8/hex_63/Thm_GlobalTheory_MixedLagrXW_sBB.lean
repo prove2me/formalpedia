@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_63.Thm_GlobalTheory_MixedLagrXW_sBB
 -- name    : GlobalTheory.MixedLagrXW.sBB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:01:59.850061+00:00
 -- url     : https://prove2.me/theorems/e8638bdb-ba61-5242-97b1-7f049a1de786

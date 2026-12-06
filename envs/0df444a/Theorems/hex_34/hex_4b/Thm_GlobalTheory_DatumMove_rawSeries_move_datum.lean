@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4b.Thm_GlobalTheory_DatumMove_rawSeries_move_datum
 -- name    : GlobalTheory.DatumMove.rawSeries_move_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:24:06.068582+00:00
 -- url     : https://prove2.me/theorems/344bb738-ad40-57eb-b8f2-b33ab85d3f2d

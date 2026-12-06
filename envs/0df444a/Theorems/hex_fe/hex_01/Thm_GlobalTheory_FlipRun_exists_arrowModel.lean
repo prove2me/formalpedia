@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_01.Thm_GlobalTheory_FlipRun_exists_arrowModel
 -- name    : GlobalTheory.FlipRun.exists_arrowModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:48:46.012617+00:00
 -- url     : https://prove2.me/theorems/fe01b1b7-26f7-5ba3-87dc-5e4336051034

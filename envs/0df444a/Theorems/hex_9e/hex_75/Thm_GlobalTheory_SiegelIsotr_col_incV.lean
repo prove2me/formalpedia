@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_75.Thm_GlobalTheory_SiegelIsotr_col_incV
 -- name    : GlobalTheory.SiegelIsotr.col_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:37.981619+00:00
 -- url     : https://prove2.me/theorems/9e75f027-bce3-5e0b-ba4a-37a0834e5f10

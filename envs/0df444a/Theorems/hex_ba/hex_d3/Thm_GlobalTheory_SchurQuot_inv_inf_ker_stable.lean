@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d3.Thm_GlobalTheory_SchurQuot_inv_inf_ker_stable
 -- name    : GlobalTheory.SchurQuot.inv_inf_ker_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:09.723076+00:00
 -- url     : https://prove2.me/theorems/bad3bf71-7322-505e-a1a5-960e7748f094

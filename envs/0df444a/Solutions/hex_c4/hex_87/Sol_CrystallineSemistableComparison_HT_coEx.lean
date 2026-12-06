@@ -1,0 +1,61 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.HT.coEx
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T06:46:51.7633+00:00
+-- url     : https://prove2.me/submissions/84e49fdb-8bd3-4f78-93a2-6250902bd6b3
+
+import Mathlib
+import Definitions.hex_09.hex_14.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_FirstChernHodgeTateCompatAlt
+import Definitions.hex_70.hex_64.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_OneTmul
+import Definitions.hex_52.hex_68.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_TfBaseField
+import Definitions.hex_d1.hex_77.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_ResMIncl
+import Definitions.hex_df.hex_ca.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_BcOnFalse
+import Definitions.hex_56.hex_98.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AdicTorsionCup_PrimOfOver
+import Definitions.hex_fe.hex_31.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_DiffMem
+import Theorems.hex_09.hex_ad.Thm_CrystallineSemistableComparison_HT_CoB_main
+import Theorems.hex_5b.hex_59.Thm_CrystallineSemistableComparison_AdicGeo_proper_p
+import Theorems.hex_cd.hex_d8.Thm_CrystallineSemistableComparison_Pb_cov_ex
+import Theorems.hex_34.hex_2d.Thm_CrystallineSemistableComparison_RL_gr
+import Theorems.hex_c1.hex_c1.Thm_GlobalTheory_CompanionTheory_BaseAcris_main
+import Theorems.hex_8e.hex_d1.Thm_GlobalTheory_CompanionTheory_BasisBase_main
+import Theorems.hex_a5.hex_bc.Thm_GlobalTheory_CompanionTheory_ContFn_main
+import Theorems.hex_b3.hex_fd.Thm_GlobalTheory_CompanionTheory_CoordRes_main
+import Theorems.hex_33.hex_80.Thm_GlobalTheory_CompanionTheory_FilMul_main
+import Theorems.hex_2b.hex_ba.Thm_GlobalTheory_CompanionTheory_GlobBc_main
+import Theorems.hex_42.hex_4b.Thm_GlobalTheory_CompanionTheory_GrForm_main
+import Theorems.hex_3a.hex_a5.Thm_GlobalTheory_CompanionTheory_GrPiece_main
+import Theorems.hex_89.hex_9d.Thm_GlobalTheory_CompanionTheory_GrTens_main
+import Theorems.hex_15.hex_72.Thm_GlobalTheory_CompanionTheory_GrVB_main
+import Theorems.hex_aa.hex_6a.Thm_GlobalTheory_CompanionTheory_KFin_main
+import Theorems.hex_5b.hex_3e.Thm_GlobalTheory_CompanionTheory_LocAic_main
+import Theorems.hex_85.hex_3e.Thm_GlobalTheory_CompanionTheory_LocBC_main
+import Theorems.hex_b6.hex_32.Thm_GlobalTheory_CompanionTheory_PerfFil_Expand_main
+import Theorems.hex_9d.hex_7b.Thm_GlobalTheory_CompanionTheory_SecRules_main
+import Theorems.hex_d1.hex_b9.Thm_GlobalTheory_CompanionTheory_TensOne_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.LogCris DividedPowers TensorProduct
+open CrystallineSemistableComparison CrystallineSemistableComparison.HT
+open Pb
+variable (l : ℕ) [Fact l.Prime] (K : IntermediateField ℚ_[l] (PadicAlgCl l))
+namespace CrystallineSemistableComparison.HT
+theorem _root_.solution : CoEx l K := by
+  intro Y m L M hM r j hr
+  haveI := AdicGeo.proper_p hM.1
+  haveI := hM.2
+  obtain ⟨U⟩ := (cov_ex M.q).1 inferInstance
+  exact CoB.main L.γB M.q L.θ U L.tB_mem m L.ker_θ L.pdB L.nil L.gr r j hr
+end CrystallineSemistableComparison.HT

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bb.Thm_P2M_GlobalTheory_IterBochner_mat_mul_inv__3aa1d571ba8b
 -- name    : P2M_GlobalTheory_IterBochner_mat_mul_inv__3aa1d571ba8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:04.794452+00:00
 -- url     : https://prove2.me/theorems/16bb5568-cfd5-56fc-b19b-d060274c0468

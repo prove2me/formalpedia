@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bb.Thm_GlobalTheory_PeakOrbit_vanish_translate
 -- name    : GlobalTheory.PeakOrbit.vanish_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:38.020928+00:00
 -- url     : https://prove2.me/theorems/01bb1838-e7e1-52e6-9a1b-b70e298df4ab

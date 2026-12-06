@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f7.Thm_PositivityTheory_RgUd_Form_U_Eig_uAdm
 -- name    : PositivityTheory.RgUd.Form.U.Eig.uAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:29.151619+00:00
 -- url     : https://prove2.me/theorems/24f728e9-f19c-53e7-b447-249102236c2f

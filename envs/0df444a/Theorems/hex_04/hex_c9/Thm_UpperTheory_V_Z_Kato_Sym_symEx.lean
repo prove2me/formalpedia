@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c9.Thm_UpperTheory_V_Z_Kato_Sym_symEx
 -- name    : UpperTheory.V.Z.Kato.Sym.symEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:44:02.220361+00:00
 -- url     : https://prove2.me/theorems/04c97156-ac36-5060-9cf6-4188066dcf47

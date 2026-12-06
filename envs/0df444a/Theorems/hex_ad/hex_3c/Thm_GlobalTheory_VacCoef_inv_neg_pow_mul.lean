@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_GlobalTheory_VacCoef_inv_neg_pow_mul
 -- name    : GlobalTheory.VacCoef.inv_neg_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:04.59342+00:00
 -- url     : https://prove2.me/theorems/ad3c85db-6de3-5b2d-bd6e-c2178a39c99f

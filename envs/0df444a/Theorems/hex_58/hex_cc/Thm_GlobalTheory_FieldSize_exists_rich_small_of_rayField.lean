@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_cc.Thm_GlobalTheory_FieldSize_exists_rich_small_of_rayField
 -- name    : GlobalTheory.FieldSize.exists_rich_small_of_rayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:45:02.804614+00:00
 -- url     : https://prove2.me/theorems/58cc5907-ddd6-5be9-8fdb-792ab99bc936

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9c.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__of__62072fa8ab60
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__of__62072fa8ab60
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:54.715815+00:00
 -- url     : https://prove2.me/theorems/ee9c5ab8-128e-591c-bc29-22e84b3b5837

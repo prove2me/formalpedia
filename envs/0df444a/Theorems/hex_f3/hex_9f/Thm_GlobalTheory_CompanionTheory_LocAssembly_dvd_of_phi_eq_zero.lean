@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9f.Thm_GlobalTheory_CompanionTheory_LocAssembly_dvd_of_phi_eq_zero
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.dvd_of_phi_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:24:30.691875+00:00
 -- url     : https://prove2.me/theorems/f39f177d-96d8-59e8-a301-b1e1c031edd0

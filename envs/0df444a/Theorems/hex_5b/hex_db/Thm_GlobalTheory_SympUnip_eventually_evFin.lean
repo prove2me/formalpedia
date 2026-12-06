@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_db.Thm_GlobalTheory_SympUnip_eventually_evFin
 -- name    : GlobalTheory.SympUnip.eventually_evFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:53.620422+00:00
 -- url     : https://prove2.me/theorems/5bdb852e-76e9-5886-8a00-c982dfc68e9e

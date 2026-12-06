@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_36.hex_52.Thm_ssc_d1_machine_leaf_assignment
+-- name    : ssc_d1_machine_leaf_assignment
+-- status  : Proved
+-- author  : @Soh Kumabe
+-- created : 2026-12-05T05:16:30.462957+00:00
+-- url     : https://prove2.me/theorems/3652c0f2-2b9c-540f-aa76-35ebca62e341
+-- title:
+--   Accumulate one assignment
+-- statement:
+--   One iteration adds the product of the vertices for a Boolean edge assignment to the current block.
+-- source:
+--   OpenAI, The Exponential Time Hypothesis is False (October 25, 2026), computational ingredients of the contraction theorem and its Boolean specialization. https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex
+
+import Definitions.hex_67.hex_2e.Def_SscLeafContext
+
+open Ssc Ssc.D1 Ssc.D1.LeafProduct Ssc.D1.LeafSumMachine Ssc.WordCode Ssc.WordCode.Resources Ssc.StackCode Ssc.StackCode.Workflow
+open OAI.Algorithms.SubexponentialSAT
+
+theorem ssc_d1_machine_leaf_assignment {states} (M : Machine states) : ∃ D : ℕ,∀ {n d k q A b W : ℕ}
+    (I : Input) (entry : Entry I) (ev : Evaluates M A b I entry) (w : Fin (d+1)→Bool) (mon : (wordPolynomial (R:=ℤ) w).Monic)
+    (rows : List (Row n I.left I.right d k)) (tail : List Bool) (E j : ℕ) (s : Store LeafProduct.Size) (B : ℕ),
+    let c := TapeCodec.block d k q
+    0<I.prec → I.ell=k+1 → (A:ℝ)*(I.s:ℝ)^(9/10:ℝ)≤(W:ℝ) → (I.s+(encode I).length+2)^b≤B →
+    2≤B → Fits s B → Header I w q rows tail s →
+    (∀r∈rows,VertexCall.WellFormed I r.1.length r.2 ∧ VertexCall.exponent W r.2≤E) →
+    s (reg 4)=c.write (prefixSum I entry w mon q rows j) → (s (extra 3)).length=n → bitsValue (s (extra 3))=j →
+    ∃ (t : ℕ) (out : Store LeafProduct.Size),t≤B^D*2^E ∧
+      (term M).Returns (B^D) (ListRegisterProgram.wordStore s) t (ListRegisterProgram.wordStore out) ∧
+      Fits out B ∧ Header I w q rows tail out ∧ out (data 0)=tail ∧ out (extra 3)=s (extra 3) ∧
+      out (reg 4)=c.write (prefixSum I entry w mon q rows (j+1)) := by sorry

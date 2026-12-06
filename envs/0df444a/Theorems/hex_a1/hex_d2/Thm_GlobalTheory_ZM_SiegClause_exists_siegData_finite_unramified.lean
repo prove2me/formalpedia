@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d2.Thm_GlobalTheory_ZM_SiegClause_exists_siegData_finite_unramified
 -- name    : GlobalTheory.ZM.SiegClause.exists_siegData_finite_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:11:05.020085+00:00
 -- url     : https://prove2.me/theorems/a1d2d1da-5bfe-5da1-abe1-77bcaa5a6ea6

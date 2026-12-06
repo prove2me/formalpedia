@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_db.Thm_GlobalTheory_AutQuot_main_gen
 -- name    : GlobalTheory.AutQuot.main_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:56:03.966721+00:00
 -- url     : https://prove2.me/theorems/68db612e-4d95-5316-8fab-301b81d2dc60

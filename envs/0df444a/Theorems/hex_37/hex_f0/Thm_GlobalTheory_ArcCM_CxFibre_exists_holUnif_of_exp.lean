@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_GlobalTheory_ArcCM_CxFibre_exists_holUnif_of_exp
 -- name    : GlobalTheory.ArcCM.CxFibre.exists_holUnif_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:07:33.626669+00:00
 -- url     : https://prove2.me/theorems/37f0a28c-a890-51da-84db-b8ac52424b61

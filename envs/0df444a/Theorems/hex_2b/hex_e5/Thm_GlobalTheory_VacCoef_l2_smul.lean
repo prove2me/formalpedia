@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e5.Thm_GlobalTheory_VacCoef_l2_smul
 -- name    : GlobalTheory.VacCoef.l2_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:59.424064+00:00
 -- url     : https://prove2.me/theorems/2be5b445-669b-5a1f-b5e1-ff880a3fd847

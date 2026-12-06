@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_bc.Thm_GlobalTheory_IoExtremal_delta_weights
 -- name    : GlobalTheory.IoExtremal.delta_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:11:46.440105+00:00
 -- url     : https://prove2.me/theorems/18bca4c9-a588-5465-92ef-6372ae907b32

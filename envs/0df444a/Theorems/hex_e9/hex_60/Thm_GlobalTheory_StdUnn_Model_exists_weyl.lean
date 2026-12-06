@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_60.Thm_GlobalTheory_StdUnn_Model_exists_weyl
 -- name    : GlobalTheory.StdUnn.Model.exists_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:26.968333+00:00
 -- url     : https://prove2.me/theorems/e960b884-786f-512a-901c-284b77dcc368

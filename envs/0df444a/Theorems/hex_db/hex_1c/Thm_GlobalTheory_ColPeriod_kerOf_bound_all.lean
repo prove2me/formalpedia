@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1c.Thm_GlobalTheory_ColPeriod_kerOf_bound_all
 -- name    : GlobalTheory.ColPeriod.kerOf_bound_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:20:23.315113+00:00
 -- url     : https://prove2.me/theorems/db1cc4f6-9419-53a9-a472-27461433437b

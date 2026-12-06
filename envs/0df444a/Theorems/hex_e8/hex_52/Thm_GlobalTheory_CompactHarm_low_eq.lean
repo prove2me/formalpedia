@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_52.Thm_GlobalTheory_CompactHarm_low_eq
 -- name    : GlobalTheory.CompactHarm.low_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:05.5186+00:00
 -- url     : https://prove2.me/theorems/e852dd9f-142b-517e-95ca-cc27e8183d69

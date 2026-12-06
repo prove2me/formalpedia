@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a4.Thm_GlobalTheory_Mem_Col2_MemChart_ya_deco
 -- name    : GlobalTheory.Mem.Col2.MemChart.ya_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:22.427671+00:00
 -- url     : https://prove2.me/theorems/7fa4541e-27e1-5d53-8df0-0886f03fe4ff

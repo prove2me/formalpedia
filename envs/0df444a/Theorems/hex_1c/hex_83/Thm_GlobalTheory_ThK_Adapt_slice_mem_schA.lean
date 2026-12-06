@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_83.Thm_GlobalTheory_ThK_Adapt_slice_mem_schA
 -- name    : GlobalTheory.ThK.Adapt.slice_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:59.848674+00:00
 -- url     : https://prove2.me/theorems/1c835544-8b4b-5dc5-bdc3-1fb0f10496d7

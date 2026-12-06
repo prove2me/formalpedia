@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_dd.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_det_diff
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.det_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:56.521422+00:00
 -- url     : https://prove2.me/theorems/84dd2b8c-a55e-53ad-99d1-fc04208be1e2

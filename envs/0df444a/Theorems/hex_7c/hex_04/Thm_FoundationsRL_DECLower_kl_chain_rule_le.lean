@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_04.Thm_FoundationsRL_DECLower_kl_chain_rule_le
 -- name    : FoundationsRL.DECLower.kl_chain_rule_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:16:04.209664+00:00
 -- url     : https://prove2.me/theorems/7c048701-c372-4cc0-988d-ec69cb3f6874

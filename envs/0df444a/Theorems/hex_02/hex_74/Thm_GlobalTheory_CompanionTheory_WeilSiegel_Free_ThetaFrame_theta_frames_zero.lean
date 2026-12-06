@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_74.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_ThetaFrame_theta_frames_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.ThetaFrame.theta_frames_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:42.850167+00:00
 -- url     : https://prove2.me/theorems/0274feaf-f0d3-5843-b0a5-5e495c595dd8

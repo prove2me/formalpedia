@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_eb.Thm_GlobalTheory_Mem_Col2_TC_bw_tie
 -- name    : GlobalTheory.Mem.Col2.TC.bw_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:19:35.454626+00:00
 -- url     : https://prove2.me/theorems/9feb0500-5ebf-51b6-af18-240f3adbe204

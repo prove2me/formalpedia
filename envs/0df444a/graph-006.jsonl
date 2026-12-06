@@ -56938,23 +56938,23 @@
 {"parent": "DynSort.claim_20", "child": "DynSort_any2End", "via": ["statement"]}
 {"parent": "DynSort.claim_21", "child": "DynSort_Inv", "via": ["statement"]}
 {"parent": "DynSort.claim_21", "child": "DynSort_any2End", "via": ["statement"]}
-{"parent": "DynSort.claim_22", "child": "DynSort_ADST", "via": ["statement"]}
-{"parent": "DynSort.claim_22", "child": "DynSort_Inv", "via": ["statement"]}
-{"parent": "DynSort.claim_22", "child": "DynSort_cost", "via": ["statement"]}
-{"parent": "DynSort.claim_22", "child": "DynSort_cross", "via": ["statement"]}
+{"parent": "DynSort.claim_22", "child": "DynSort_ADST", "via": ["solution", "statement"]}
+{"parent": "DynSort.claim_22", "child": "DynSort_Inv", "via": ["solution", "statement"]}
+{"parent": "DynSort.claim_22", "child": "DynSort_cost", "via": ["solution", "statement"]}
+{"parent": "DynSort.claim_22", "child": "DynSort_cross", "via": ["solution", "statement"]}
 {"parent": "DynSort.claim_24", "child": "DynSort_ADST", "via": ["statement"]}
 {"parent": "DynSort.claim_26", "child": "DynSort_ADST", "via": ["statement"]}
 {"parent": "DynSort.claim_27", "child": "DynSort_ADST", "via": ["statement"]}
 {"parent": "DynSort.claim_27", "child": "DynSort_Inv", "via": ["statement"]}
-{"parent": "DynSort.claims_6_7", "child": "DynSort_Inv", "via": ["statement"]}
-{"parent": "DynSort.eq_1", "child": "DynSort_cost", "via": ["statement"]}
-{"parent": "DynSort.eq_1", "child": "DynSort_cross", "via": ["statement"]}
+{"parent": "DynSort.claims_6_7", "child": "DynSort_Inv", "via": ["solution", "statement"]}
+{"parent": "DynSort.eq_1", "child": "DynSort_cost", "via": ["solution", "statement"]}
+{"parent": "DynSort.eq_1", "child": "DynSort_cross", "via": ["solution", "statement"]}
 {"parent": "DynSort.lemma_29", "child": "DynSort_ADST", "via": ["statement"]}
-{"parent": "DynSort.lemma_5", "child": "DynSort_cost", "via": ["statement"]}
-{"parent": "DynSort.lemma_5", "child": "DynSort_cross", "via": ["statement"]}
-{"parent": "DynSort.lemma_8", "child": "DynSort_Inv", "via": ["statement"]}
-{"parent": "DynSort.lemma_8", "child": "DynSort_cost", "via": ["statement"]}
-{"parent": "DynSort.lemma_8", "child": "DynSort_cross", "via": ["statement"]}
+{"parent": "DynSort.lemma_5", "child": "DynSort_cost", "via": ["solution", "statement"]}
+{"parent": "DynSort.lemma_5", "child": "DynSort_cross", "via": ["solution", "statement"]}
+{"parent": "DynSort.lemma_8", "child": "DynSort_Inv", "via": ["solution", "statement"]}
+{"parent": "DynSort.lemma_8", "child": "DynSort_cost", "via": ["solution", "statement"]}
+{"parent": "DynSort.lemma_8", "child": "DynSort_cross", "via": ["solution", "statement"]}
 {"parent": "DynSort.theorem_1", "child": "DynSort_OnlineAlg", "via": ["statement"]}
 {"parent": "DynSort_ADST", "child": "DynSort_any2End", "via": ["statement"]}
 {"parent": "DynSort_Inv", "child": "DynSort_Sec", "via": ["statement"]}

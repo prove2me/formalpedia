@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_aa.Thm_GlobalTheory_TrueTheta_idele_ideal_laws
 -- name    : GlobalTheory.TrueTheta.idele_ideal_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:50.040514+00:00
 -- url     : https://prove2.me/theorems/12aa21b3-9134-59ca-ad9b-9aea10703277

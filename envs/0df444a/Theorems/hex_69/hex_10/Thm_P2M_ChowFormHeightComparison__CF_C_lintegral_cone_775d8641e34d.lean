@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_10.Thm_P2M_ChowFormHeightComparison__CF_C_lintegral_cone_775d8641e34d
 -- name    : P2M_ChowFormHeightComparison__CF_C_lintegral_cone_775d8641e34d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:02:37.435348+00:00
 -- url     : https://prove2.me/theorems/691037ee-380b-522b-b752-bb0e655fb01d

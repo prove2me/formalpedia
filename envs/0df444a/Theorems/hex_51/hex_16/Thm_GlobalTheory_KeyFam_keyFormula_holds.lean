@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_16.Thm_GlobalTheory_KeyFam_keyFormula_holds
 -- name    : GlobalTheory.KeyFam.keyFormula_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:25:50.843219+00:00
 -- url     : https://prove2.me/theorems/51169946-6963-53c3-9535-22a36f59cd43

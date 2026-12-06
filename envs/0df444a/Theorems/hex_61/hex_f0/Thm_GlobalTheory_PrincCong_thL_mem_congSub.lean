@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f0.Thm_GlobalTheory_PrincCong_thL_mem_congSub
 -- name    : GlobalTheory.PrincCong.thL_mem_congSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:47:20.036044+00:00
 -- url     : https://prove2.me/theorems/61f01821-dbff-5735-820c-f9963110652b

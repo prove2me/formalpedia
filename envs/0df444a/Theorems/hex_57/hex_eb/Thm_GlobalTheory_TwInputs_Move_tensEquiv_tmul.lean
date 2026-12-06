@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_eb.Thm_GlobalTheory_TwInputs_Move_tensEquiv_tmul
 -- name    : GlobalTheory.TwInputs.Move.tensEquiv_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:21.210742+00:00
 -- url     : https://prove2.me/theorems/57eb60a1-6d3b-5031-8de3-ddf98abccf2e

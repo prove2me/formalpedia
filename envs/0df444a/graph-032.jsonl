@@ -75922,7 +75922,7 @@
 {"parent": "OnlineBinCover.Supplement.theorem_1_4", "child": "OnlineBinCover_Supplement_Prophet", "via": ["statement"]}
 {"parent": "OnlineBinCover.Supplement.theorem_1_5", "child": "OnlineBinCover_Supplement_InfoAlg", "via": ["statement"]}
 {"parent": "OnlineBinCover.Supplement.theorem_1_6", "child": "OnlineBinCover_Supplement_InfoAlg", "via": ["statement"]}
-{"parent": "OnlineBinCover.eq_5", "child": "OnlineBinCover_Basic", "via": ["statement"]}
+{"parent": "OnlineBinCover.eq_5", "child": "OnlineBinCover_Basic", "via": ["solution", "statement"]}
 {"parent": "OnlineBinCover.lemma_2_2", "child": "OnlineBinCover_LPOutput", "via": ["statement"]}
 {"parent": "OnlineBinCover.lemma_2_2", "child": "OnlineBinCover_Online", "via": ["statement"]}
 {"parent": "OnlineBinCover.lemma_3_3", "child": "OnlineBinCover_Blueprint", "via": ["statement"]}

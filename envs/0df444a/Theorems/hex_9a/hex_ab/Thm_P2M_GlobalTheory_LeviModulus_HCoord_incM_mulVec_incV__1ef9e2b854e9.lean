@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ab.Thm_P2M_GlobalTheory_LeviModulus_HCoord_incM_mulVec_incV__1ef9e2b854e9
 -- name    : P2M_GlobalTheory_LeviModulus_HCoord_incM_mulVec_incV__1ef9e2b854e9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:46.190922+00:00
 -- url     : https://prove2.me/theorems/9aabbdab-f10c-5d29-b79b-8ecfd8200490

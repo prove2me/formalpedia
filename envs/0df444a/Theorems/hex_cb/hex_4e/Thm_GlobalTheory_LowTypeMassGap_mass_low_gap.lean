@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_LowTypeMassGap_mass_low_gap
 -- name    : GlobalTheory.LowTypeMassGap.mass_low_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:08.233781+00:00
 -- url     : https://prove2.me/theorems/cb4e02d2-0366-574a-963b-8fd83f7c18e8

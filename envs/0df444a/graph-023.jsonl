@@ -16490,13 +16490,13 @@
 {"parent": "MasekPaterson_Necessity_example", "child": "MasekPaterson_Shared_editDist", "via": ["statement"]}
 {"parent": "MasekPaterson_Shared_steps", "child": "MasekPaterson_Shared_editDist", "via": ["statement"]}
 {"parent": "MaskedLinx.corollary_3_7_finite_optimal_scaling", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
-{"parent": "MaskedLinx.lemma_2_3_diagonal_monotone_concave", "child": "MaskedLinx_linxObjective", "via": ["statement"]}
+{"parent": "MaskedLinx.lemma_2_3_diagonal_monotone_concave", "child": "MaskedLinx_linxObjective", "via": ["solution", "statement"]}
 {"parent": "MaskedLinx.lemma_2_9_eigenvalue_lower_bound", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
-{"parent": "MaskedLinx.proposition_1_1_binary_optimal_scaling", "child": "MaskedLinx_IsOptimalSolution", "via": ["statement"]}
-{"parent": "MaskedLinx.proposition_1_1_binary_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
-{"parent": "MaskedLinx.proposition_3_1_diagonal_optimal_scaling", "child": "MaskedLinx_IsOptimalSolution", "via": ["statement"]}
-{"parent": "MaskedLinx.proposition_3_1_diagonal_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
-{"parent": "MaskedLinx.theorem_2_8_diagonal_optimal_solution", "child": "MaskedLinx_IsOptimalSolution", "via": ["statement"]}
+{"parent": "MaskedLinx.proposition_1_1_binary_optimal_scaling", "child": "MaskedLinx_IsOptimalSolution", "via": ["solution", "statement"]}
+{"parent": "MaskedLinx.proposition_1_1_binary_optimal_scaling", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
+{"parent": "MaskedLinx.proposition_3_1_diagonal_optimal_scaling", "child": "MaskedLinx_IsOptimalSolution", "via": ["solution", "statement"]}
+{"parent": "MaskedLinx.proposition_3_1_diagonal_optimal_scaling", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
+{"parent": "MaskedLinx.theorem_2_8_diagonal_optimal_solution", "child": "MaskedLinx_IsOptimalSolution", "via": ["solution", "statement"]}
 {"parent": "MaskedLinx.theorem_3_6_limits", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
 {"parent": "MaskedLinx.theorem_4_1_linear_gap_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
 {"parent": "MaskedLinx_IsOptimalSolution", "child": "MaskedLinx_feasibleSet", "via": ["statement"]}
@@ -55610,7 +55610,7 @@
 {"parent": "MinCostArbPacking.Main.Supplement.theorem_6_1", "child": "MinCostArbPacking_Main_Supplement_Weighted", "via": ["statement"]}
 {"parent": "MinCostArbPacking.Main.lemma_3_1", "child": "MinCostArbPacking_Main_Graph", "via": ["statement"]}
 {"parent": "MinCostArbPacking.Main.lemma_3_2", "child": "MinCostArbPacking_Main_Graph", "via": ["statement"]}
-{"parent": "MinCostArbPacking.Main.lemma_3_3", "child": "MinCostArbPacking_Main_Graph", "via": ["statement"]}
+{"parent": "MinCostArbPacking.Main.lemma_3_3", "child": "MinCostArbPacking_Main_Graph", "via": ["solution", "statement"]}
 {"parent": "MinCostArbPacking.Main.lemma_3_4", "child": "MinCostArbPacking_Main_IO", "via": ["statement"]}
 {"parent": "MinCostArbPacking.Main.lemma_3_6", "child": "MinCostArbPacking_Main_IO", "via": ["statement"]}
 {"parent": "MinCostArbPacking.Main.lemma_3_7", "child": "MinCostArbPacking_Main_IO", "via": ["statement"]}

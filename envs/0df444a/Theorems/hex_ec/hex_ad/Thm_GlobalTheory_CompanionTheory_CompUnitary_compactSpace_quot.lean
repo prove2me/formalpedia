@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ad.Thm_GlobalTheory_CompanionTheory_CompUnitary_compactSpace_quot
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.compactSpace_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:55.637937+00:00
 -- url     : https://prove2.me/theorems/ecadaca6-62ea-53b1-b3cc-a163fabd35e5

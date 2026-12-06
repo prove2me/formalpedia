@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cf.Thm_GlobalTheory_SeriesTie_heckeAt_of_scaled
 -- name    : GlobalTheory.SeriesTie.heckeAt_of_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:12.909529+00:00
 -- url     : https://prove2.me/theorems/bdcfbf4a-ca6b-5e67-8b0f-fbc6d98436fe

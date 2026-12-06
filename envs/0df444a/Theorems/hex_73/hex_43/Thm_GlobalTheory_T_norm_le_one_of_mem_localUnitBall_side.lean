@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_43.Thm_GlobalTheory_T_norm_le_one_of_mem_localUnitBall_side
 -- name    : GlobalTheory.T.norm_le_one_of_mem_localUnitBall_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:25.278486+00:00
 -- url     : https://prove2.me/theorems/73437790-f8db-5152-a5c5-b2cae7550173

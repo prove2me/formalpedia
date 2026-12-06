@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_66.Thm_GlobalTheory_DistRel_series_add
 -- name    : GlobalTheory.DistRel.series_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:18.996608+00:00
 -- url     : https://prove2.me/theorems/4a660d6b-e8b4-5be4-9d34-42fa2d3c5862

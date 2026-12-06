@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_Top_testRest_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.testRest_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:57:34.098122+00:00
 -- url     : https://prove2.me/theorems/f2b83aef-05a2-4ace-b457-c37c41808dab

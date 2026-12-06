@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3f.Thm_UnitaryQIPPSPACE_lemma_4_11
 -- name    : UnitaryQIPPSPACE.lemma_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:31:07.928544+00:00
 -- url     : https://prove2.me/theorems/e73fb306-eb6f-442d-9e5b-1d0693b87f4c

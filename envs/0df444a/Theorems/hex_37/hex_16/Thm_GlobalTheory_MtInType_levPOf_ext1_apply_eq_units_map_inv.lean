@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_16.Thm_GlobalTheory_MtInType_levPOf_ext1_apply_eq_units_map_inv
 -- name    : GlobalTheory.MtInType.levPOf_ext1_apply_eq_units_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:33.115109+00:00
 -- url     : https://prove2.me/theorems/3716ac1c-b221-5e2c-8697-7a64cf9d01f9

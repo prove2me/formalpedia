@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_Top_eval_rho_antisymDelta_ne
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.eval_rho_antisymDelta_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:57.853333+00:00
 -- url     : https://prove2.me/theorems/207f9472-dd75-5f69-b8b3-7b7fea1d7927

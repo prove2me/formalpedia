@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a0.Thm_Formalism_FourierDecayAlt_P_PBJoint_real_inputs_closed_model_place_two_of
 -- name    : Formalism.FourierDecayAlt.P.PBJoint.real_inputs_closed_model_place_two_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:57:25.932413+00:00
 -- url     : https://prove2.me/theorems/0ca09dfb-1ef3-5a5d-bec2-0cd2bcb61b30

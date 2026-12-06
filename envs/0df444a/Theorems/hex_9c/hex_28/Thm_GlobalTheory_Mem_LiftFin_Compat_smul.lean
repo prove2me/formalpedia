@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_28.Thm_GlobalTheory_Mem_LiftFin_Compat_smul
 -- name    : GlobalTheory.Mem.LiftFin.Compat.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:53:41.513714+00:00
 -- url     : https://prove2.me/theorems/9c289343-2f5d-534f-a55c-3e7eba49b66b

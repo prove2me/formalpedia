@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9c.Thm_GlobalTheory_TorusMat_piInf_infScale
 -- name    : GlobalTheory.TorusMat.piInf_infScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:10.171087+00:00
 -- url     : https://prove2.me/theorems/4c9c0bf6-f8a4-554f-a94b-78f711d007c3

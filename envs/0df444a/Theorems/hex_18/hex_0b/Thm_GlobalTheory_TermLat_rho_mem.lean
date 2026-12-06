@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0b.Thm_GlobalTheory_TermLat_rho_mem
 -- name    : GlobalTheory.TermLat.rho_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:15:35.292806+00:00
 -- url     : https://prove2.me/theorems/180b9fba-7d6b-57e7-af34-5a3469b02a7b

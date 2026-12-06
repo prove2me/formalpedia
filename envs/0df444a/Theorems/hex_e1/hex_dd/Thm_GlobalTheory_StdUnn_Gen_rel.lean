@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_dd.Thm_GlobalTheory_StdUnn_Gen_rel
 -- name    : GlobalTheory.StdUnn.Gen.rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:38:19.456656+00:00
 -- url     : https://prove2.me/theorems/e1ddf73d-b634-5eb3-8b04-1ed5e30cbe24

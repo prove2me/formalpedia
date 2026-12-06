@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_50.Thm_GlobalTheory_LoopC_Partner_partners_le
 -- name    : GlobalTheory.LoopC.Partner.partners_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:34:28.494231+00:00
 -- url     : https://prove2.me/theorems/df5074ad-59ed-5b3a-8bf9-7c8c0981f262

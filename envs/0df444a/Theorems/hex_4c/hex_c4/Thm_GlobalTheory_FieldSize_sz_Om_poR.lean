@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c4.Thm_GlobalTheory_FieldSize_sz_Om_poR
 -- name    : GlobalTheory.FieldSize.sz_Om_poR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:48.195981+00:00
 -- url     : https://prove2.me/theorems/4cc4e6e9-9c3c-57c2-a7bf-6c94e3ae379c

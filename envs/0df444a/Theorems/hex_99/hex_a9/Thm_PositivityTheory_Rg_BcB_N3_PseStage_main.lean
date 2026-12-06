@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a9.Thm_PositivityTheory_Rg_BcB_N3_PseStage_main
 -- name    : PositivityTheory.Rg.BcB.N3.PseStage.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:23:02.35121+00:00
 -- url     : https://prove2.me/theorems/99a99e81-f41d-5e28-b9b3-c2dfc1e9a8d5

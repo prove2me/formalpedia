@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ae.Thm_LevelTowerAlt_Lin_exists_lin
 -- name    : LevelTowerAlt.Lin.exists_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:40.8991+00:00
 -- url     : https://prove2.me/theorems/94aea0a8-e2a5-5c66-96f9-b972cdfaa3ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4a.Thm_GlobalTheory_T_exists_theta_scheme_sections_good_fibres
 -- name    : GlobalTheory.T.exists_theta_scheme_sections_good_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:45.47829+00:00
 -- url     : https://prove2.me/theorems/bb4aee0c-454d-5fb3-8d2e-075d851d3a8c

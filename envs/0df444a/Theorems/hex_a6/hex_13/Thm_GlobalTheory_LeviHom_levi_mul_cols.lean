@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_13.Thm_GlobalTheory_LeviHom_levi_mul_cols
 -- name    : GlobalTheory.LeviHom.levi_mul_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:33.100644+00:00
 -- url     : https://prove2.me/theorems/a6132594-f3b6-525f-be5d-c5088950c16c

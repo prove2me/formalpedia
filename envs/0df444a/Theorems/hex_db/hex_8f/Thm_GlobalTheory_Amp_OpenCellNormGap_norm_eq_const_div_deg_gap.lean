@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8f.Thm_GlobalTheory_Amp_OpenCellNormGap_norm_eq_const_div_deg_gap
 -- name    : GlobalTheory.Amp.OpenCellNormGap.norm_eq_const_div_deg_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:32:25.141541+00:00
 -- url     : https://prove2.me/theorems/db8f1723-b990-514a-9363-fb0547fcdc4f

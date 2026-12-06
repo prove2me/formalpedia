@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f2.Thm_GlobalTheory_GaussFockJ_mul_liftA
 -- name    : GlobalTheory.GaussFockJ.mul_liftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:59.308427+00:00
 -- url     : https://prove2.me/theorems/e9f22148-e656-501e-ae15-32f021917295

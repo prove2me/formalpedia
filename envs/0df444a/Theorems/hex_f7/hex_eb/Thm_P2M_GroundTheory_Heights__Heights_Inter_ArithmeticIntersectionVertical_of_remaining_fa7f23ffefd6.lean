@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_eb.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionVertical_of_remaining_fa7f23ffefd6
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionVertical_of_remaining_fa7f23ffefd6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:37:13.085814+00:00
 -- url     : https://prove2.me/theorems/f7ebc7c9-b051-544d-88ef-86a998f77f53

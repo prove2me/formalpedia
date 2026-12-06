@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ed.Thm_GlobalTheory_T_rayClassField_inf_modulus_eq_sup
 -- name    : GlobalTheory.T.rayClassField_inf_modulus_eq_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:49.476997+00:00
 -- url     : https://prove2.me/theorems/1fedbb02-5910-57a4-9d6b-11620a3e6210

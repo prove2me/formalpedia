@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ac.Thm_GlobalTheory_DivisionVolume_margin_iff
 -- name    : GlobalTheory.DivisionVolume.margin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:29:20.550463+00:00
 -- url     : https://prove2.me/theorems/acac7071-1a05-58d2-8971-afcaee4f44fe

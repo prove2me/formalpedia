@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_85.Thm_GlobalTheory_MomT_type_bar
 -- name    : GlobalTheory.MomT.type_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:29:46.183919+00:00
 -- url     : https://prove2.me/theorems/2785a7f1-270a-5a6a-be18-6d72285ec5ef

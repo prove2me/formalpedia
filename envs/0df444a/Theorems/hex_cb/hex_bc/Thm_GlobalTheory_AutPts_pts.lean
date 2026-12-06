@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_bc.Thm_GlobalTheory_AutPts_pts
 -- name    : GlobalTheory.AutPts.pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:51.8645+00:00
 -- url     : https://prove2.me/theorems/cbbce6af-f572-54c2-a4ea-63c49a1b3b7d

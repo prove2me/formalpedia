@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bd.Thm_GlobalTheory_ThLoc_algTAll
 -- name    : GlobalTheory.ThLoc.algTAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:37.421045+00:00
 -- url     : https://prove2.me/theorems/aabd1c7d-96bb-5e7e-a5aa-e65aa72d93b8

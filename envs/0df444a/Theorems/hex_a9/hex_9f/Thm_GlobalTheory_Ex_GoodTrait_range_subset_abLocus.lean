@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9f.Thm_GlobalTheory_Ex_GoodTrait_range_subset_abLocus
 -- name    : GlobalTheory.Ex.GoodTrait.range_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:06:33.755053+00:00
 -- url     : https://prove2.me/theorems/a99f3870-23a3-52b7-8106-987b4ce87096

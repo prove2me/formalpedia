@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_37.Thm_GlobalTheory_TermLat_term_lat
 -- name    : GlobalTheory.TermLat.term_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:26.723876+00:00
 -- url     : https://prove2.me/theorems/a837e3fa-a84a-5dde-8076-6df39dbd7439

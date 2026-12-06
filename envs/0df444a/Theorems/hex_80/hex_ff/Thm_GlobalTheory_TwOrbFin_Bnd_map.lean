@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ff.Thm_GlobalTheory_TwOrbFin_Bnd_map
 -- name    : GlobalTheory.TwOrbFin.Bnd.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:51.073484+00:00
 -- url     : https://prove2.me/theorems/80ff9564-db08-5f2f-915b-a3ad7534c6fc

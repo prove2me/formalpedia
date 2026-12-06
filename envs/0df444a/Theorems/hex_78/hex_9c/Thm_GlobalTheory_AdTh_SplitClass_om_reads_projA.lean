@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9c.Thm_GlobalTheory_AdTh_SplitClass_om_reads_projA
 -- name    : GlobalTheory.AdTh.SplitClass.om_reads_projA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:56:03.942486+00:00
 -- url     : https://prove2.me/theorems/789c2254-d80c-5509-a349-61260fc818db

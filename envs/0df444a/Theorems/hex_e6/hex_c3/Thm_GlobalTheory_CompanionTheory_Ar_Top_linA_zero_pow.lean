@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c3.Thm_GlobalTheory_CompanionTheory_Ar_Top_linA_zero_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.linA_zero_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:03.471909+00:00
 -- url     : https://prove2.me/theorems/e6c3fe17-4085-549b-9fa7-43607d7a9900

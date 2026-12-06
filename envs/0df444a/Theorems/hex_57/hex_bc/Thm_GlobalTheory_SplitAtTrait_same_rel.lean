@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bc.Thm_GlobalTheory_SplitAtTrait_same_rel
 -- name    : GlobalTheory.SplitAtTrait.same_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:56.919878+00:00
 -- url     : https://prove2.me/theorems/57bc2305-491b-5716-805d-f7be96794072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ca.Thm_PositivityTheory_SiegelWeilFormula_Khead_eisStrong_of
 -- name    : PositivityTheory.SiegelWeilFormula.Khead.eisStrong_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:01:09.072479+00:00
 -- url     : https://prove2.me/theorems/edca2451-7bdd-504c-a9d7-e0c419f3bf52

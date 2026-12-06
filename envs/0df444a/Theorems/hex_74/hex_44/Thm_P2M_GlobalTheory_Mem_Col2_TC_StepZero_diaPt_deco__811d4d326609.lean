@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_44.Thm_P2M_GlobalTheory_Mem_Col2_TC_StepZero_diaPt_deco__811d4d326609
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_StepZero_diaPt_deco__811d4d326609
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:51.762991+00:00
 -- url     : https://prove2.me/theorems/744443d1-fef1-5828-b88b-c65967efb947

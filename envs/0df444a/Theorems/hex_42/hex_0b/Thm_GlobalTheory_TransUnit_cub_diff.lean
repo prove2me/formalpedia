@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0b.Thm_GlobalTheory_TransUnit_cub_diff
 -- name    : GlobalTheory.TransUnit.cub_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:00.21701+00:00
 -- url     : https://prove2.me/theorems/420bfe60-d108-5fe5-a155-9ca078f0d862

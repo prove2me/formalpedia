@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cd.Thm_GlobalTheory_VacFactor_eq_smul_vacProd
 -- name    : GlobalTheory.VacFactor.eq_smul_vacProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:02:58.856692+00:00
 -- url     : https://prove2.me/theorems/22cd1c4b-2f83-5660-a2df-3f44f50f2961

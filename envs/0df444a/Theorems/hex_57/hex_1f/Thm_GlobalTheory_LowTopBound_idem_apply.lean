@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1f.Thm_GlobalTheory_LowTopBound_idem_apply
 -- name    : GlobalTheory.LowTopBound.idem_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:19.703751+00:00
 -- url     : https://prove2.me/theorems/571f1210-dd4a-5f1b-bd1d-9b4efab655a5

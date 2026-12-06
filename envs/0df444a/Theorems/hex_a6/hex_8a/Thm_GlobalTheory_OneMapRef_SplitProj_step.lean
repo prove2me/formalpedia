@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8a.Thm_GlobalTheory_OneMapRef_SplitProj_step
 -- name    : GlobalTheory.OneMapRef.SplitProj.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:04:54.794942+00:00
 -- url     : https://prove2.me/theorems/a68a3844-b0e3-5afd-9b4a-815594b227aa

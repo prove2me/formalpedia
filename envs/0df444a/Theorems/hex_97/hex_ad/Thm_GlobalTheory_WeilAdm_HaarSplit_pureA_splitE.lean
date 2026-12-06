@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ad.Thm_GlobalTheory_WeilAdm_HaarSplit_pureA_splitE
 -- name    : GlobalTheory.WeilAdm.HaarSplit.pureA_splitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:55:08.851408+00:00
 -- url     : https://prove2.me/theorems/97ad520e-952d-461a-92c9-336b931532e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8b.Thm_GlobalTheory_HeightTop_Ties_exists_unit_of_vV_eq_zero
 -- name    : GlobalTheory.HeightTop.Ties.exists_unit_of_vV_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:35:25.573731+00:00
 -- url     : https://prove2.me/theorems/728bccf3-a5ca-5c6a-a503-f15223247bea

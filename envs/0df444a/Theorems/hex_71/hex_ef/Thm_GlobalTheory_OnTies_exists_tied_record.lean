@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ef.Thm_GlobalTheory_OnTies_exists_tied_record
 -- name    : GlobalTheory.OnTies.exists_tied_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:14.204554+00:00
 -- url     : https://prove2.me/theorems/71efd423-6a9b-5b19-a48c-02f29fa3f50d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c7.Thm_GlobalTheory_KFiDat_termLaw_of_xi
 -- name    : GlobalTheory.KFiDat.termLaw_of_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:31.850767+00:00
 -- url     : https://prove2.me/theorems/acc76257-70a9-5b61-8b7e-76035547fbec

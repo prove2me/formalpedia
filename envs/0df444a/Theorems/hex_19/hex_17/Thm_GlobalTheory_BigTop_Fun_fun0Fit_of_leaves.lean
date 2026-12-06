@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_17.Thm_GlobalTheory_BigTop_Fun_fun0Fit_of_leaves
 -- name    : GlobalTheory.BigTop.Fun.fun0Fit_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:18:20.374854+00:00
 -- url     : https://prove2.me/theorems/19172164-bccb-58c3-a257-adb42a5c223b

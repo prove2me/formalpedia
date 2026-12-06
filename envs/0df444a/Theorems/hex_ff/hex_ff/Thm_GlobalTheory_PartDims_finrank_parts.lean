@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ff.Thm_GlobalTheory_PartDims_finrank_parts
 -- name    : GlobalTheory.PartDims.finrank_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:33:06.211414+00:00
 -- url     : https://prove2.me/theorems/ffffcf4f-f02a-5d94-8bf3-592e863bc1b9

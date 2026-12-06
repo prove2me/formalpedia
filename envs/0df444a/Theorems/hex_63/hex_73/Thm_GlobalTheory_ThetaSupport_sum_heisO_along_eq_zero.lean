@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_73.Thm_GlobalTheory_ThetaSupport_sum_heisO_along_eq_zero
 -- name    : GlobalTheory.ThetaSupport.sum_heisO_along_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:06.729316+00:00
 -- url     : https://prove2.me/theorems/63737803-0109-5aeb-a5b8-756d4d4ea647

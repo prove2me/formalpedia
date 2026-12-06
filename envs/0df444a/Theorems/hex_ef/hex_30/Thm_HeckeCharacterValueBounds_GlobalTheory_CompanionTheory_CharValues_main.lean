@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_30.Thm_HeckeCharacterValueBounds_GlobalTheory_CompanionTheory_CharValues_main
 -- name    : HeckeCharacterValueBounds.GlobalTheory.CompanionTheory.CharValues.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:01.596244+00:00
 -- url     : https://prove2.me/theorems/ef30a374-0691-537f-b513-76fdc00a9c9e

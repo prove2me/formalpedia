@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b2.Thm_GlobalTheory_OneMapRef_SplitProj_om_th
 -- name    : GlobalTheory.OneMapRef.SplitProj.om_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:39.457483+00:00
 -- url     : https://prove2.me/theorems/c3b2e43c-c6b2-5032-afc8-2e6d5a742045

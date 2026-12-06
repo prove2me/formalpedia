@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b4.Thm_GlobalTheory_MtInHecke_swap_toGf
 -- name    : GlobalTheory.MtInHecke.swap_toGf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:10.03675+00:00
 -- url     : https://prove2.me/theorems/1eb46e8e-8d03-5c48-b825-4a77f00b67ae

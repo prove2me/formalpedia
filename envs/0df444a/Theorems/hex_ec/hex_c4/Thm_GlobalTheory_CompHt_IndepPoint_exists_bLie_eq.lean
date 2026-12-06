@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c4.Thm_GlobalTheory_CompHt_IndepPoint_exists_bLie_eq
 -- name    : GlobalTheory.CompHt.IndepPoint.exists_bLie_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:04.85248+00:00
 -- url     : https://prove2.me/theorems/ecc4c60c-3c41-5a72-a56b-36b353c4b052

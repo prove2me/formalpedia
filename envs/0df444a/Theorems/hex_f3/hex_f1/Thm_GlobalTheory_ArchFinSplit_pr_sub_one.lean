@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f1.Thm_GlobalTheory_ArchFinSplit_pr_sub_one
 -- name    : GlobalTheory.ArchFinSplit.pr_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:32.61404+00:00
 -- url     : https://prove2.me/theorems/f3f18f0a-b4f8-5260-b76b-0a39b1e25fcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_21.Thm_GlobalTheory_T_localComponent_levelFixedVectors_ne_bot
 -- name    : GlobalTheory.T.localComponent_levelFixedVectors_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:56:56.587945+00:00
 -- url     : https://prove2.me/theorems/e32194cc-f714-5dfe-b5ee-420cb5398501

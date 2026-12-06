@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_34.Thm_CompanionTheory_Rg_BcB_G3_FactorFieldP_sig_sig
 -- name    : CompanionTheory.Rg.BcB.G3.FactorFieldP.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:17:47.328481+00:00
 -- url     : https://prove2.me/theorems/7234494d-2a91-50c3-90e0-db33cd97fe27

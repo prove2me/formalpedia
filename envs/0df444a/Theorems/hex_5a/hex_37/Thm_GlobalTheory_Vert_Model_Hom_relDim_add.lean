@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_37.Thm_GlobalTheory_Vert_Model_Hom_relDim_add
 -- name    : GlobalTheory.Vert.Model.Hom.relDim_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:18.56685+00:00
 -- url     : https://prove2.me/theorems/5a3761e1-7d49-5272-b046-b39452cb6882

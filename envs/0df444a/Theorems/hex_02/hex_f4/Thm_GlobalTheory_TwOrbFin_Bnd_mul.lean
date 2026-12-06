@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f4.Thm_GlobalTheory_TwOrbFin_Bnd_mul
 -- name    : GlobalTheory.TwOrbFin.Bnd.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:03.29854+00:00
 -- url     : https://prove2.me/theorems/02f454e8-66dc-58cc-969d-ec9a5ad88453

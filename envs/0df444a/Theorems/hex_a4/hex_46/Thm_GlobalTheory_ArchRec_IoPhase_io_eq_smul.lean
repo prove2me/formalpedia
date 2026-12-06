@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_46.Thm_GlobalTheory_ArchRec_IoPhase_io_eq_smul
 -- name    : GlobalTheory.ArchRec.IoPhase.io_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:24.685087+00:00
 -- url     : https://prove2.me/theorems/a4466360-6951-5bd8-b7c4-f1113417c07c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6a.Thm_GlobalTheory_CompanionTheory_InvStep_spherical_cell
 -- name    : GlobalTheory.CompanionTheory.InvStep.spherical_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:33.809596+00:00
 -- url     : https://prove2.me/theorems/df6a9c2b-2855-5a88-8b3b-0f0fcca01d99

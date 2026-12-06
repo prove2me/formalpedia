@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bf.Thm_GlobalTheory_TorsionAnyChar_existsAut_any
 -- name    : GlobalTheory.TorsionAnyChar.existsAut_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:35.313035+00:00
 -- url     : https://prove2.me/theorems/c6bf17fd-a7ea-58a5-94ed-4103a30337d3

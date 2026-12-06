@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b6.Thm_GlobalTheory_BSP_Res_exists_witt_residue
 -- name    : GlobalTheory.BSP.Res.exists_witt_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:08.059485+00:00
 -- url     : https://prove2.me/theorems/5cb6750d-c56c-51d7-8b8e-08ce9dbb5260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_25.Thm_GlobalTheory_LatHatClosed_incV_zero
 -- name    : GlobalTheory.LatHatClosed.incV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:32.125118+00:00
 -- url     : https://prove2.me/theorems/b725d842-2956-579c-be94-d40b98f4a997

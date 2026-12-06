@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c5.Thm_PositivityTheory_ThKR_inv_rIdU
 -- name    : PositivityTheory.ThKR.inv_rIdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:58.92882+00:00
 -- url     : https://prove2.me/theorems/81c54a1a-f61f-50d5-96f9-ff9997775ffe

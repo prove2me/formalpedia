@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_89.Thm_GlobalTheory_ThetaPrimeHecke_transfer_and_heckePoly
 -- name    : GlobalTheory.ThetaPrimeHecke.transfer_and_heckePoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:57:26.765477+00:00
 -- url     : https://prove2.me/theorems/e689a30e-f556-5e2f-8527-9ab078474c22

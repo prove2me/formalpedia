@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_65.Thm_GlobalTheory_SgInf_reg_main
 -- name    : GlobalTheory.SgInf.reg_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:50:52.198332+00:00
 -- url     : https://prove2.me/theorems/6f65635e-2b77-571c-99de-5570a4fa2125

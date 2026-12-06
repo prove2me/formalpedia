@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_60.Thm_GlobalTheory_MtInProd_eA_mem
 -- name    : GlobalTheory.MtInProd.eA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:00.246148+00:00
 -- url     : https://prove2.me/theorems/e4603fbe-b883-5676-9c8b-643bbca03db0

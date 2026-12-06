@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_76.Thm_PositivityTheory_ThKCT_Ad_pureA_pt
 -- name    : PositivityTheory.ThKCT.Ad.pureA_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:55.602719+00:00
 -- url     : https://prove2.me/theorems/2176485f-09e6-5bc3-a3f8-0fe86a6ead92

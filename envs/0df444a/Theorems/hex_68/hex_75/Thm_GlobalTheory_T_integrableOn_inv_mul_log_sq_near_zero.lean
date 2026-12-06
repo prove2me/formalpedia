@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_75.Thm_GlobalTheory_T_integrableOn_inv_mul_log_sq_near_zero
 -- name    : GlobalTheory.T.integrableOn_inv_mul_log_sq_near_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:26.117389+00:00
 -- url     : https://prove2.me/theorems/6875ca8c-804b-52b7-aad3-740c86455931

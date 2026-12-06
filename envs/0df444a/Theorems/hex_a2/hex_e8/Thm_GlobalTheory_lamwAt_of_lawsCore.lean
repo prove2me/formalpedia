@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e8.Thm_GlobalTheory_lamwAt_of_lawsCore
 -- name    : GlobalTheory.lamwAt_of_lawsCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:35.222843+00:00
 -- url     : https://prove2.me/theorems/a2e8f5e2-8544-583d-96cf-49d46fba17da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_03.Thm_GlobalTheory_ThK_Dbl_frameConj
 -- name    : GlobalTheory.ThK.Dbl.frameConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:44.500872+00:00
 -- url     : https://prove2.me/theorems/7703ec54-eb25-557b-899f-a8e635ea431f

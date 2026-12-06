@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ec.Thm_GlobalTheory_LieVB_isVB_omega_of_isGrpPullback
 -- name    : GlobalTheory.LieVB.isVB_omega_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:34.737822+00:00
 -- url     : https://prove2.me/theorems/6aec2f5d-3d44-52bb-a8c1-cec23842d140

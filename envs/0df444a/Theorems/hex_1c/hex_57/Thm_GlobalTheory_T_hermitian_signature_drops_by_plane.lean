@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_57.Thm_GlobalTheory_T_hermitian_signature_drops_by_plane
 -- name    : GlobalTheory.T.hermitian_signature_drops_by_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:09:11.549751+00:00
 -- url     : https://prove2.me/theorems/1c579469-05f0-5d41-956f-941f10541f65

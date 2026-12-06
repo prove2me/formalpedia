@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ab.Thm_GlobalTheory_VacCoef_val_inert
 -- name    : GlobalTheory.VacCoef.val_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:47.293549+00:00
 -- url     : https://prove2.me/theorems/b1abcc80-0176-5313-ab7f-a5ff1db154c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b5.Thm_GlobalTheory_T_adelicLinearCoordinates_continuous_keep_parts
 -- name    : GlobalTheory.T.adelicLinearCoordinates_continuous_keep_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:28.361143+00:00
 -- url     : https://prove2.me/theorems/87b5eeaf-8e6b-5eac-a62d-b33a221a97a8

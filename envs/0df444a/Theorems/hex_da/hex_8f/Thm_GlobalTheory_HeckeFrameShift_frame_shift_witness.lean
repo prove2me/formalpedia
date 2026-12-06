@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8f.Thm_GlobalTheory_HeckeFrameShift_frame_shift_witness
 -- name    : GlobalTheory.HeckeFrameShift.frame_shift_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:59.175471+00:00
 -- url     : https://prove2.me/theorems/da8f8aec-a53d-590b-8973-fe686d9a1062

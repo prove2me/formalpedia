@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9f.Thm_GlobalTheory_ZH_WeightZeroUnit_main
 -- name    : GlobalTheory.ZH.WeightZeroUnit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:50.242108+00:00
 -- url     : https://prove2.me/theorems/909fce79-8d1f-5d9b-9030-26ea9aa124a4

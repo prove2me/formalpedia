@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ae.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Sup_mean_log_sup
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Sup.mean_log_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:50:18.032797+00:00
 -- url     : https://prove2.me/theorems/2aae102e-36ac-51ec-8fad-a29177deddf1

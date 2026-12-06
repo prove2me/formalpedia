@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_29.Thm_GlobalTheory_HeckeNormal_sum_semisimple
 -- name    : GlobalTheory.HeckeNormal.sum_semisimple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:19.878432+00:00
 -- url     : https://prove2.me/theorems/f129bff3-381d-5721-8367-83f1f0039afb

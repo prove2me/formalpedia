@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_11.Thm_GlobalTheory_ArcQ_isArcFr_eq_of_overBase
 -- name    : GlobalTheory.ArcQ.isArcFr_eq_of_overBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:20:12.931371+00:00
 -- url     : https://prove2.me/theorems/c111b49d-cc04-5f98-ae0f-06c7aa9dd9b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_14.Thm_GlobalTheory_ThetaMove_moveStep_of_family
 -- name    : GlobalTheory.ThetaMove.moveStep_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:19.941502+00:00
 -- url     : https://prove2.me/theorems/8e148b66-8ed9-5888-8797-de98c0a31986

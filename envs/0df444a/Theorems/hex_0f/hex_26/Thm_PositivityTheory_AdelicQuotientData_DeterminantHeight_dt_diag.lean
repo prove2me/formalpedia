@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_26.Thm_PositivityTheory_AdelicQuotientData_DeterminantHeight_dt_diag
 -- name    : PositivityTheory.AdelicQuotientData.DeterminantHeight.dt_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:55.051945+00:00
 -- url     : https://prove2.me/theorems/0f26ddce-0b38-5f61-916e-6a5e189162be

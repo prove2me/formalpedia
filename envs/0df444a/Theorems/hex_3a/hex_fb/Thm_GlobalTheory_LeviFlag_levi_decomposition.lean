@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fb.Thm_GlobalTheory_LeviFlag_levi_decomposition
 -- name    : GlobalTheory.LeviFlag.levi_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:36.675698+00:00
 -- url     : https://prove2.me/theorems/3afb9d68-f436-5a8c-bfe7-89c10eab44a2

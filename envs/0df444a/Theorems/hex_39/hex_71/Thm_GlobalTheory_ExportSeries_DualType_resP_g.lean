@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_71.Thm_GlobalTheory_ExportSeries_DualType_resP_g
 -- name    : GlobalTheory.ExportSeries.DualType.resP_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:33.301403+00:00
 -- url     : https://prove2.me/theorems/39711c1f-1d91-528b-b0ce-15f1d15c076e

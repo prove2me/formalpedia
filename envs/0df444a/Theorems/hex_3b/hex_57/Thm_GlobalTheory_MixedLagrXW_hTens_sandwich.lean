@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_57.Thm_GlobalTheory_MixedLagrXW_hTens_sandwich
 -- name    : GlobalTheory.MixedLagrXW.hTens_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:04:07.956921+00:00
 -- url     : https://prove2.me/theorems/3b5705a0-eb46-5d80-9ada-e1d60218976e

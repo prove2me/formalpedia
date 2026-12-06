@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9a.Thm_GlobalTheory_CTLawRat_leviVec_form
 -- name    : GlobalTheory.CTLawRat.leviVec_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:43.225039+00:00
 -- url     : https://prove2.me/theorems/d99ab802-1b3d-5ef4-a6f2-adcb06042e7c

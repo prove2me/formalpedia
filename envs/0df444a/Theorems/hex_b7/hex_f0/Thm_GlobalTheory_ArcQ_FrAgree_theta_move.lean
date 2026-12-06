@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f0.Thm_GlobalTheory_ArcQ_FrAgree_theta_move
 -- name    : GlobalTheory.ArcQ.FrAgree.theta_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:54:12.424606+00:00
 -- url     : https://prove2.me/theorems/b7f0a099-6a6e-5e9c-af7d-169a8515ebbd

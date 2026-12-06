@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c2.Thm_GlobalTheory_ArchSch_lagL_dar_add_right
 -- name    : GlobalTheory.ArchSch.lagL_dar_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:36.533811+00:00
 -- url     : https://prove2.me/theorems/26c2984b-754b-53a5-a908-49d665d7d245

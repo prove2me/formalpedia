@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_94.Thm_MaskedLinx_proposition_3_1_diagonal_optimal_scaling
 -- name    : MaskedLinx.proposition_3_1_diagonal_optimal_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:42:03.247007+00:00
 -- url     : https://prove2.me/theorems/1494deaa-e55e-44c4-9c2f-6ee5d367c92a

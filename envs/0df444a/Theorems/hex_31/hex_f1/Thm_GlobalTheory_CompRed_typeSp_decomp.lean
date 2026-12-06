@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f1.Thm_GlobalTheory_CompRed_typeSp_decomp
 -- name    : GlobalTheory.CompRed.typeSp_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:35.97663+00:00
 -- url     : https://prove2.me/theorems/31f15f8a-8966-552d-9116-3e969f56c31d

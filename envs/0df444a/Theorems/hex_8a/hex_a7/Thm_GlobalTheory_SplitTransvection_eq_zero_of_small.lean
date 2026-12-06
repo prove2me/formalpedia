@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a7.Thm_GlobalTheory_SplitTransvection_eq_zero_of_small
 -- name    : GlobalTheory.SplitTransvection.eq_zero_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:55:57.245355+00:00
 -- url     : https://prove2.me/theorems/8aa73b0a-6f7a-5531-9794-e0b2cc273f10

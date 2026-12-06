@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_77.Thm_GlobalTheory_StabUnfold_gaugeUnfold
 -- name    : GlobalTheory.StabUnfold.gaugeUnfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:39.235072+00:00
 -- url     : https://prove2.me/theorems/f8772f81-d19f-51a8-a637-9c023b87aacb

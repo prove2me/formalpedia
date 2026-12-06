@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d8.Thm_GlobalTheory_BCT_UnitStable_eventually_int
 -- name    : GlobalTheory.BCT.UnitStable.eventually_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:03.006534+00:00
 -- url     : https://prove2.me/theorems/ddd8cc60-2105-56f3-b445-c75faf8c7ea9

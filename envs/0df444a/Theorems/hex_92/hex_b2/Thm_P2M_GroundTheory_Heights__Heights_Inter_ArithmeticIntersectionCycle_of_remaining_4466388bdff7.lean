@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionCycle_of_remaining_4466388bdff7
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionCycle_of_remaining_4466388bdff7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:20.845266+00:00
 -- url     : https://prove2.me/theorems/92b26311-8153-5f1e-976b-665a7b1a2832

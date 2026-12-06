@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_63.Thm_FunctorialResolution_EmbeddedResolution_embeddedResolutionRule_isCompatibleWithSmoothAmbientMaps
 -- name    : FunctorialResolution.EmbeddedResolution.embeddedResolutionRule_isCompatibleWithSmoothAmbientMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:45:00.087486+00:00
 -- url     : https://prove2.me/theorems/8d6398e9-fd85-5e05-b401-edf814b4efff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b6.Thm_GlobalTheory_TorsionAnyChar_exists_qkToAkU
 -- name    : GlobalTheory.TorsionAnyChar.exists_qkToAkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:25.692385+00:00
 -- url     : https://prove2.me/theorems/ecb6ad39-75c7-5778-90c1-7b7b903f2d23

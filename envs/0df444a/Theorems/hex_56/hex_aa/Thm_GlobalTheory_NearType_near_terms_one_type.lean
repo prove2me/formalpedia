@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_aa.Thm_GlobalTheory_NearType_near_terms_one_type
 -- name    : GlobalTheory.NearType.near_terms_one_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:56:11.073807+00:00
 -- url     : https://prove2.me/theorems/56aae174-572c-5e47-ae55-a4cd7c9dd82c

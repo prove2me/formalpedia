@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_60.Thm_GlobalTheory_LevelGroup_exists_group_action
 -- name    : GlobalTheory.LevelGroup.exists_group_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:29:34.785961+00:00
 -- url     : https://prove2.me/theorems/bc60c40c-71b0-567c-8578-fc3c88ebe8e5

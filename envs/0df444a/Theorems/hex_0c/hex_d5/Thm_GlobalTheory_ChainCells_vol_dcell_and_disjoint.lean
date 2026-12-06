@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d5.Thm_GlobalTheory_ChainCells_vol_dcell_and_disjoint
 -- name    : GlobalTheory.ChainCells.vol_dcell_and_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:42:52.310245+00:00
 -- url     : https://prove2.me/theorems/0cd5c110-0c94-59f3-9513-5c2e6157a17c

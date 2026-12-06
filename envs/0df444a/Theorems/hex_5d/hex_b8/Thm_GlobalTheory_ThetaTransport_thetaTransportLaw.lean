@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_GlobalTheory_ThetaTransport_thetaTransportLaw
 -- name    : GlobalTheory.ThetaTransport.thetaTransportLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:53:01.631181+00:00
 -- url     : https://prove2.me/theorems/5db86b5c-4df4-5353-8473-d8480dd70fa2

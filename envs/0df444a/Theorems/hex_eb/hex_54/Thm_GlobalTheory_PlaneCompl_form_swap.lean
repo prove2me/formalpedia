@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_54.Thm_GlobalTheory_PlaneCompl_form_swap
 -- name    : GlobalTheory.PlaneCompl.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:35.528432+00:00
 -- url     : https://prove2.me/theorems/eb540a5d-1da1-50d6-b5a4-a9413b61d5b5

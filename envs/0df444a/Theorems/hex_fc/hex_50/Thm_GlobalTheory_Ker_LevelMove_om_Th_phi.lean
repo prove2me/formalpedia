@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_50.Thm_GlobalTheory_Ker_LevelMove_om_Th_phi
 -- name    : GlobalTheory.Ker.LevelMove.om_Th_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:25:44.053009+00:00
 -- url     : https://prove2.me/theorems/fc50ba24-2e26-55c1-9d3d-4b80f8523996

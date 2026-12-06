@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_33.Thm_GlobalTheory_LamT_exists_good_cmPt_at_frame
 -- name    : GlobalTheory.LamT.exists_good_cmPt_at_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:59:06.706069+00:00
 -- url     : https://prove2.me/theorems/6c3323a5-e5ed-527b-89ac-61c78a4945ff

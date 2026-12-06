@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a2.Thm_GlobalTheory_T_haar_measure_weyl_cell_odd_unitary
 -- name    : GlobalTheory.T.haar_measure_weyl_cell_odd_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:56.632159+00:00
 -- url     : https://prove2.me/theorems/01a28d8f-c52f-5f24-b18b-a9cd0fb2a555

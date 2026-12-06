@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_TimeSpaceMA_parameter_bounds
 -- name    : TimeSpaceMA.parameter_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:57:27.20865+00:00
 -- url     : https://prove2.me/theorems/a9379a24-7ecd-463e-9331-a9caf66d4c37

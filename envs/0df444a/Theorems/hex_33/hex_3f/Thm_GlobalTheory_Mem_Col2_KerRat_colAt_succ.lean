@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3f.Thm_GlobalTheory_Mem_Col2_KerRat_colAt_succ
 -- name    : GlobalTheory.Mem.Col2.KerRat.colAt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:26.157096+00:00
 -- url     : https://prove2.me/theorems/333fb7e0-bc80-5ef9-b203-cd5a82fe1c76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e6.Thm_GlobalTheory_CompanionTheory_Ar_Top_swapWt_uncurry
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.swapWt_uncurry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:52.59378+00:00
 -- url     : https://prove2.me/theorems/f0e6d063-2838-5ae6-822c-10e56e73ebdd

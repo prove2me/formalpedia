@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ff.Thm_GlobalTheory_IsoPlaneProj_frame_of_gram
 -- name    : GlobalTheory.IsoPlaneProj.frame_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:33:27.682965+00:00
 -- url     : https://prove2.me/theorems/a7ff5306-a61b-5782-86ac-cd98ba83ec2d

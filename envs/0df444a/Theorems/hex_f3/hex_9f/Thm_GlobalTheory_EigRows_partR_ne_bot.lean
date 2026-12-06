@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9f.Thm_GlobalTheory_EigRows_partR_ne_bot
 -- name    : GlobalTheory.EigRows.partR_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:42.691086+00:00
 -- url     : https://prove2.me/theorems/f39f5913-b18b-50be-a5cb-455c1a7d4513

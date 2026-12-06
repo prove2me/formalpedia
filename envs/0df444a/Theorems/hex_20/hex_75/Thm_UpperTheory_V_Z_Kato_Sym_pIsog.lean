@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_75.Thm_UpperTheory_V_Z_Kato_Sym_pIsog
 -- name    : UpperTheory.V.Z.Kato.Sym.pIsog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:46.820764+00:00
 -- url     : https://prove2.me/theorems/20759b3a-519f-569c-9c42-852c7227f32d

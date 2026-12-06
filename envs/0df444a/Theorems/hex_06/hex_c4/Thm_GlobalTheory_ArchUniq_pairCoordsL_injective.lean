@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c4.Thm_GlobalTheory_ArchUniq_pairCoordsL_injective
 -- name    : GlobalTheory.ArchUniq.pairCoordsL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:29.21902+00:00
 -- url     : https://prove2.me/theorems/06c464df-5d91-5116-a7ab-d9b42622cd0e

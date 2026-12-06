@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d1.Thm_GlobalTheory_ZM_exists_family_over_MMPre
 -- name    : GlobalTheory.ZM.exists_family_over_MMPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:25.862902+00:00
 -- url     : https://prove2.me/theorems/6dd17b44-57fb-57f6-85f5-dbdccad3d2d7

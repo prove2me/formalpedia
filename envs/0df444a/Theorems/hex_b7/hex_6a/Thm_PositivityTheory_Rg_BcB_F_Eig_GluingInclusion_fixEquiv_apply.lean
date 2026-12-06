@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6a.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_fixEquiv_apply
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.fixEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:53.953738+00:00
 -- url     : https://prove2.me/theorems/b76ab973-8344-578a-83a7-332601cea871

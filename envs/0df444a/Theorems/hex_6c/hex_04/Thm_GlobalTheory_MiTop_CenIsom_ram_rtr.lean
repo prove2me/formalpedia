@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_04.Thm_GlobalTheory_MiTop_CenIsom_ram_rtr
 -- name    : GlobalTheory.MiTop.CenIsom.ram_rtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:20:27.062499+00:00
 -- url     : https://prove2.me/theorems/6c043fc4-5203-52f3-94fb-876f0a98777c

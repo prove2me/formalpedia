@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fe.Thm_GlobalTheory_T_card_group_elements_chart_return_le
 -- name    : GlobalTheory.T.card_group_elements_chart_return_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:11.882392+00:00
 -- url     : https://prove2.me/theorems/b9fe4237-f60c-5373-97c5-0e26bffee7d5

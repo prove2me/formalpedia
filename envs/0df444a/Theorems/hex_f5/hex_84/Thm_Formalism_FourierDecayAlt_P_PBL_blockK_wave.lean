@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_84.Thm_Formalism_FourierDecayAlt_P_PBL_blockK_wave
 -- name    : Formalism.FourierDecayAlt.P.PBL.blockK_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:51.591964+00:00
 -- url     : https://prove2.me/theorems/f584490f-3ea5-5e3e-adfe-e55a0de247ff

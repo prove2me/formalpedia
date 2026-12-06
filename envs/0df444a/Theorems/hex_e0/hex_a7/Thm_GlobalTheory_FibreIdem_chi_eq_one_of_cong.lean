@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a7.Thm_GlobalTheory_FibreIdem_chi_eq_one_of_cong
 -- name    : GlobalTheory.FibreIdem.chi_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:14.079797+00:00
 -- url     : https://prove2.me/theorems/e0a78f3a-f399-547d-afc2-12282ba7e504

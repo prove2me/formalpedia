@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.NodeSep.prodInv_prodFn
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T07:26:34.238719+00:00
+-- url     : https://prove2.me/submissions/3e43c6e4-7b02-49a4-937f-16c33ece712d
+
+import Mathlib
+import Definitions.hex_fa.hex_79.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_ReadMod
+import Definitions.hex_f0.hex_d8.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatTw
+import Definitions.hex_b0.hex_b8.Def_Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PIndMap
+import Definitions.hex_4c.hex_68.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemRangeOfKer
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Matrix
+open scoped TensorProduct
+open GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC GlobalTheory.BCT GlobalTheory.LFun Formalism.L2.Host GlobalTheory.SmGL GlobalTheory.DiscSpec GlobalTheory.CompanionTheory.CTFin
+open PositivityTheory.Rg.Rs PositivityTheory.Rg.Rs.InducedTensorMap PositivityTheory.Rg.BcB.E PositivityTheory.Rg.BcB.SpectralAccumulation PositivityTheory.Rg.BcB.G8 PositivityTheory.Rg.BcB.F.RS
+open scoped Classical
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.NodeSep
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E] {r s : ℕ}
+namespace GlobalTheory.CompanionTheory.NodeSep
+theorem _root_.solution (S₁ : Submodule ℂ (Sm E r)) (S₂ : Submodule ℂ (Sm E s)) (x : S₁ ⊗[ℂ] S₂) :
+    prodInv S₁ S₂ (prodFn S₁ S₂ x) = x :=
+  LinearMap.congr_fun (LinearMap.exists_leftInverse_of_injective (prodFn S₁ S₂)
+    (LinearMap.ker_eq_bot.2 (prodFn_injective S₁ S₂))).choose_spec x
+end GlobalTheory.CompanionTheory.NodeSep

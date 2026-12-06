@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a2.Thm_GlobalTheory_ClassPet_classSum_eq_pet
 -- name    : GlobalTheory.ClassPet.classSum_eq_pet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:16:39.126793+00:00
 -- url     : https://prove2.me/theorems/b9a26197-54f4-5034-b38c-6c97f1cefa91

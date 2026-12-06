@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_50.Thm_PositivityTheory_AdelicQuotientData_TorusPowerExponential_torusPow_zero
 -- name    : PositivityTheory.AdelicQuotientData.TorusPowerExponential.torusPow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:28.69978+00:00
 -- url     : https://prove2.me/theorems/fe5051ac-64f1-5a34-9ec6-643cc48f11c6

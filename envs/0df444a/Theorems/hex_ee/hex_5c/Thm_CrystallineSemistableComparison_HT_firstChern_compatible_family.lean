@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5c.Thm_CrystallineSemistableComparison_HT_firstChern_compatible_family
 -- name    : CrystallineSemistableComparison.HT.firstChern_compatible_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:30.041455+00:00
 -- url     : https://prove2.me/theorems/ee5c5c3c-4a9c-58b8-8564-dd069f164b90

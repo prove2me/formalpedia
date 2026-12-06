@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c0.Thm_GlobalTheory_T_jetOperator_characterScaledTable
 -- name    : GlobalTheory.T.jetOperator_characterScaledTable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:25.191037+00:00
 -- url     : https://prove2.me/theorems/a5c0cd92-ab68-5a8f-803f-9a20be352d5d

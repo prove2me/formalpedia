@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0a.Thm_GlobalTheory_nonempty_levelQuot
 -- name    : GlobalTheory.nonempty_levelQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:33.363011+00:00
 -- url     : https://prove2.me/theorems/970aa098-694b-5d21-bc5c-122901ca662f

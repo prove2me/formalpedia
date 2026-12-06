@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7a.Thm_GlobalTheory_WeylLatDualPf_stmt_holds
 -- name    : GlobalTheory.WeylLatDualPf.stmt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:36.268728+00:00
 -- url     : https://prove2.me/theorems/c87a5524-9608-5fc2-8ca6-d7c41c2fd2e4

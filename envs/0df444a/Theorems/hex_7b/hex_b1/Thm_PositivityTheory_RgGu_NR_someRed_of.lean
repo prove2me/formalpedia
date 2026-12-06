@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b1.Thm_PositivityTheory_RgGu_NR_someRed_of
 -- name    : PositivityTheory.RgGu.NR.someRed_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:04.872844+00:00
 -- url     : https://prove2.me/theorems/7bb18bb3-6f70-50e0-8b24-b40935ec9527

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1b.Thm_PositivityTheory_LocInh_fil_quotient
 -- name    : PositivityTheory.LocInh.fil_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:14:55.233489+00:00
 -- url     : https://prove2.me/theorems/7e1bcc5e-7bc4-559b-a7f4-02ed3d19fc48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f7.Thm_GlobalTheory_RaisedTransition_exists_isTransition
 -- name    : GlobalTheory.RaisedTransition.exists_isTransition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:36.784158+00:00
 -- url     : https://prove2.me/theorems/aaf73293-079d-5b0b-872f-014843222622

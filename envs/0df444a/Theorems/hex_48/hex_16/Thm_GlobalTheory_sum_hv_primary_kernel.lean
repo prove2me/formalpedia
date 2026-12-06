@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_16.Thm_GlobalTheory_sum_hv_primary_kernel
 -- name    : GlobalTheory.sum_hv_primary_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:31.864478+00:00
 -- url     : https://prove2.me/theorems/4816b2ef-de2f-5cf4-8493-871ef8015071

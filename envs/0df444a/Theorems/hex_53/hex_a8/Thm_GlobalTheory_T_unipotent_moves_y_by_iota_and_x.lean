@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a8.Thm_GlobalTheory_T_unipotent_moves_y_by_iota_and_x
 -- name    : GlobalTheory.T.unipotent_moves_y_by_iota_and_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:43:20.123567+00:00
 -- url     : https://prove2.me/theorems/53a84f25-1d1f-564c-8400-854c6e33de3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ea.Thm_GlobalTheory_ThK_Dbl_Frame_exists_loc
 -- name    : GlobalTheory.ThK.Dbl.Frame.exists_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:40.029484+00:00
 -- url     : https://prove2.me/theorems/60eaa5e4-4ee5-544e-9339-3c35f9caa8cd

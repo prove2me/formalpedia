@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7e.Thm_GlobalTheory_ZM_GoodFibre_exists_fibData
 -- name    : GlobalTheory.ZM.GoodFibre.exists_fibData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:08.374654+00:00
 -- url     : https://prove2.me/theorems/1a7e6d33-7bd0-5784-828a-4751f4f0394b

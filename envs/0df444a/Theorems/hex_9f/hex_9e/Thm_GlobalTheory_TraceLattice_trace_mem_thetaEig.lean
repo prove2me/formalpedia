@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9e.Thm_GlobalTheory_TraceLattice_trace_mem_thetaEig
 -- name    : GlobalTheory.TraceLattice.trace_mem_thetaEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:45:27.202598+00:00
 -- url     : https://prove2.me/theorems/9f9e38e9-51df-52bf-9f05-087f3fe18902

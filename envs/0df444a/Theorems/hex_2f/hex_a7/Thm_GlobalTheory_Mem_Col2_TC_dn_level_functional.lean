@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a7.Thm_GlobalTheory_Mem_Col2_TC_dn_level_functional
 -- name    : GlobalTheory.Mem.Col2.TC.dn_level_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:36.160702+00:00
 -- url     : https://prove2.me/theorems/2fa7fb7d-8996-5990-b4d5-ad67277b4ea0

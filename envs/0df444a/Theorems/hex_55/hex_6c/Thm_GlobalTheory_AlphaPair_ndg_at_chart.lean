@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6c.Thm_GlobalTheory_AlphaPair_ndg_at_chart
 -- name    : GlobalTheory.AlphaPair.ndg_at_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:23.362489+00:00
 -- url     : https://prove2.me/theorems/556c3991-3202-5a4c-bd4b-7f0b6045bb85

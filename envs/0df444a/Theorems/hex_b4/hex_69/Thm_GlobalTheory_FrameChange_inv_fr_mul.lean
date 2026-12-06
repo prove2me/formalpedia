@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_69.Thm_GlobalTheory_FrameChange_inv_fr_mul
 -- name    : GlobalTheory.FrameChange.inv_fr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:37.983798+00:00
 -- url     : https://prove2.me/theorems/b469fa5a-b627-5e65-a3b1-39cc5455fac5

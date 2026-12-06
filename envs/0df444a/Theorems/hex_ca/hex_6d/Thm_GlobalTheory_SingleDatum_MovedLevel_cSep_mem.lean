@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6d.Thm_GlobalTheory_SingleDatum_MovedLevel_cSep_mem
 -- name    : GlobalTheory.SingleDatum.MovedLevel.cSep_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:57.927221+00:00
 -- url     : https://prove2.me/theorems/ca6d8958-ad50-5473-a11e-d70040b94a0f

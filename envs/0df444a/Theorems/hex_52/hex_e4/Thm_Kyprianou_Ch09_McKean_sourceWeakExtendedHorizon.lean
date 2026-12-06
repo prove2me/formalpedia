@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e4.Thm_Kyprianou_Ch09_McKean_sourceWeakExtendedHorizon
 -- name    : Kyprianou.Ch09.McKean.sourceWeakExtendedHorizon
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-06T04:25:40.225669+00:00
 -- url     : https://prove2.me/theorems/52e49b3b-eb79-590c-83ad-8dd9010c85e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4c.Thm_GlobalTheory_FlipMatch_complMap_apply_under
 -- name    : GlobalTheory.FlipMatch.complMap_apply_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:18.099946+00:00
 -- url     : https://prove2.me/theorems/a84c263f-be1f-5590-bddd-a11dc1ea7615

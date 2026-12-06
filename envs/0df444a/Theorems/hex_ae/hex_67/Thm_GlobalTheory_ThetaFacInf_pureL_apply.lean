@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_GlobalTheory_ThetaFacInf_pureL_apply
 -- name    : GlobalTheory.ThetaFacInf.pureL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:54.98198+00:00
 -- url     : https://prove2.me/theorems/ae67f458-63e5-55bb-b745-e6f52b1959a1

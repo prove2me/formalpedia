@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_83.Thm_P2M_GlobalTheory_StabLineLevi_mat_mul__57d837d37687
 -- name    : P2M_GlobalTheory_StabLineLevi_mat_mul__57d837d37687
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:29.608822+00:00
 -- url     : https://prove2.me/theorems/c4830c5d-e181-55b7-9f03-0fc93aa9a9a2

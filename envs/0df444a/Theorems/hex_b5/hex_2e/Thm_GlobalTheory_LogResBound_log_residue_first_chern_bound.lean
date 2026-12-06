@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2e.Thm_GlobalTheory_LogResBound_log_residue_first_chern_bound
 -- name    : GlobalTheory.LogResBound.log_residue_first_chern_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:40.949814+00:00
 -- url     : https://prove2.me/theorems/b52ecbc4-d6b7-55f2-b95d-4e33bd66e166

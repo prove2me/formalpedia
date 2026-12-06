@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_43.Thm_GlobalTheory_HalfIndex_relIndex_nsmul_half
 -- name    : GlobalTheory.HalfIndex.relIndex_nsmul_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:56.027883+00:00
 -- url     : https://prove2.me/theorems/f64343bd-2362-5fbc-8428-6f1fdf8365ca

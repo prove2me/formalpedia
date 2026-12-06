@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e2.Thm_GlobalTheory_BcSpehProof_isUnitarisable_of_isLocComp
 -- name    : GlobalTheory.BcSpehProof.isUnitarisable_of_isLocComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:34.854668+00:00
 -- url     : https://prove2.me/theorems/37e2d2dc-6e03-5e46-a676-2ea089007fcb

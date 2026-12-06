@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8d.Thm_GlobalTheory_T_exists_levi_element_adapted
 -- name    : GlobalTheory.T.exists_levi_element_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:10.81114+00:00
 -- url     : https://prove2.me/theorems/a88da4ba-989d-54d6-a4bc-1399c286c834

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_Inter_WellDefined_of_remaining_dbdbc9dd3df4
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_WellDefined_of_remaining_dbdbc9dd3df4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:36:34.388152+00:00
 -- url     : https://prove2.me/theorems/b42afe8a-9c72-56d1-8fea-c7e8648e733c

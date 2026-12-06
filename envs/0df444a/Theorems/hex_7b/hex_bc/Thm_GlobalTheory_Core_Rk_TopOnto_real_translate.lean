@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bc.Thm_GlobalTheory_Core_Rk_TopOnto_real_translate
 -- name    : GlobalTheory.Core.Rk.TopOnto.real_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:44:52.342415+00:00
 -- url     : https://prove2.me/theorems/7bbc1ddf-d33e-5e78-a4f2-e994e63ef8a2

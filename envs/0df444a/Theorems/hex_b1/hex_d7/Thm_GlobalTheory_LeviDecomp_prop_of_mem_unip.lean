@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d7.Thm_GlobalTheory_LeviDecomp_prop_of_mem_unip
 -- name    : GlobalTheory.LeviDecomp.prop_of_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:47.497361+00:00
 -- url     : https://prove2.me/theorems/b1d7042f-17f7-5456-862b-4217bb7d5dda

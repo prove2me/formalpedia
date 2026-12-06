@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_83.Thm_GlobalTheory_SymBridge_phiTopAgree_of_tie
 -- name    : GlobalTheory.SymBridge.phiTopAgree_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:28.842504+00:00
 -- url     : https://prove2.me/theorems/e5836794-816a-5764-ad42-2beb32856b00

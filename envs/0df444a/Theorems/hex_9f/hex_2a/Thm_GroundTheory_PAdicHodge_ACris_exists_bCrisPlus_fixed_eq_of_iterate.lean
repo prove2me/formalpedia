@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2a.Thm_GroundTheory_PAdicHodge_ACris_exists_bCrisPlus_fixed_eq_of_iterate
 -- name    : GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq_of_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:32:00.405818+00:00
 -- url     : https://prove2.me/theorems/9f2ade35-7dde-53f5-88e7-641729e2b8ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e4.Thm_GlobalTheory_BCT_TrKer_splitFin_fin
 -- name    : GlobalTheory.BCT.TrKer.splitFin_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:34.256814+00:00
 -- url     : https://prove2.me/theorems/97e49681-6024-5641-9dc4-21610918a230

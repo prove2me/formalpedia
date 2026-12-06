@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_26.Thm_GlobalTheory_tameRep_residue
 -- name    : GlobalTheory.tameRep_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:27.719577+00:00
 -- url     : https://prove2.me/theorems/0726bced-3587-5527-b616-fcb0a2ffcd9e

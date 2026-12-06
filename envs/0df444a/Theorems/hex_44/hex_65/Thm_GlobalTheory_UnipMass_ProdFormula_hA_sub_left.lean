@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_65.Thm_GlobalTheory_UnipMass_ProdFormula_hA_sub_left
 -- name    : GlobalTheory.UnipMass.ProdFormula.hA_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:09.269008+00:00
 -- url     : https://prove2.me/theorems/44650a89-ee27-551a-a9da-f702e0bb6577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4d.Thm_GlobalTheory_FinApprox_mem_closure_mat
 -- name    : GlobalTheory.FinApprox.mem_closure_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:24:23.274062+00:00
 -- url     : https://prove2.me/theorems/524d9d31-2beb-56ca-9186-f0e8bc372126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_91.Thm_GlobalTheory_T_charInCuspidalSupport_of_jacquet_subquotient_factor
 -- name    : GlobalTheory.T.charInCuspidalSupport_of_jacquet_subquotient_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:01.701305+00:00
 -- url     : https://prove2.me/theorems/4e91e48b-9b3c-5c6f-9be3-20580b077ca1

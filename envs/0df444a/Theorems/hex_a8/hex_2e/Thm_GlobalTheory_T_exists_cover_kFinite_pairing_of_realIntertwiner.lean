@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2e.Thm_GlobalTheory_T_exists_cover_kFinite_pairing_of_realIntertwiner
 -- name    : GlobalTheory.T.exists_cover_kFinite_pairing_of_realIntertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:13.117227+00:00
 -- url     : https://prove2.me/theorems/a82e96e9-3a57-5330-ab02-eaadb32f80fc

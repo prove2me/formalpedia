@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e5.Thm_GlobalTheory_CompanionTheory_UnitaryContraction_main
 -- name    : GlobalTheory.CompanionTheory.UnitaryContraction.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:04:05.397544+00:00
 -- url     : https://prove2.me/theorems/b7e51bbe-6843-568a-88e1-2cb9a54f77bd

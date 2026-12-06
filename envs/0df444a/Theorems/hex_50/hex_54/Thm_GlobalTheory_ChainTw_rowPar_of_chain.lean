@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_54.Thm_GlobalTheory_ChainTw_rowPar_of_chain
 -- name    : GlobalTheory.ChainTw.rowPar_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:11.475053+00:00
 -- url     : https://prove2.me/theorems/5054eefb-e8ce-5b8c-b262-ae72d07a439e

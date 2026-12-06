@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f9.Thm_Formalism_L2_Col_cols_nondegenerate
 -- name    : Formalism.L2.Col.cols_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:00:44.625343+00:00
 -- url     : https://prove2.me/theorems/93f900f2-476b-580c-875a-99150249fc1c

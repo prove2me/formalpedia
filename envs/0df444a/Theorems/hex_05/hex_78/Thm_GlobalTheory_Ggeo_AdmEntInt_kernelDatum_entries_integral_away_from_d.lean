@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_78.Thm_GlobalTheory_Ggeo_AdmEntInt_kernelDatum_entries_integral_away_from_d
 -- name    : GlobalTheory.Ggeo.AdmEntInt.kernelDatum_entries_integral_away_from_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:45:48.396942+00:00
 -- url     : https://prove2.me/theorems/05782ced-8a45-5401-94ce-222cbd1195e7

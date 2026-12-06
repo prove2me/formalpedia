@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2c.Thm_PositivityTheory_BCUSide_HermitianLocalForms_locPhi_atPl
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.locPhi_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:06:20.723967+00:00
 -- url     : https://prove2.me/theorems/c12c9062-8bc2-56bf-9ee2-2d9c2c3435f2

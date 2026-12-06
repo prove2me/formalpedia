@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a7.Thm_GlobalTheory_T_eventually_localIntegralPoints_mem_openSubgroup_definiteUnitary
 -- name    : GlobalTheory.T.eventually_localIntegralPoints_mem_openSubgroup_definiteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:14.260894+00:00
 -- url     : https://prove2.me/theorems/a1a7f2ab-359c-5596-9b11-38b56ffe6a40

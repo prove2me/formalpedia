@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_46.Thm_GlobalTheory_polAV_iso_descends_of_ratTors
 -- name    : GlobalTheory.polAV_iso_descends_of_ratTors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:24.01284+00:00
 -- url     : https://prove2.me/theorems/0246de98-76ad-5b6a-a9de-e030b0a5cba9

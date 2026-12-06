@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3e.Thm_GlobalTheory_ArchSch_lagL_evI_realAd_mul
 -- name    : GlobalTheory.ArchSch.lagL_evI_realAd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:33.77885+00:00
 -- url     : https://prove2.me/theorems/043e4d80-6661-5722-80b6-1648465e3388

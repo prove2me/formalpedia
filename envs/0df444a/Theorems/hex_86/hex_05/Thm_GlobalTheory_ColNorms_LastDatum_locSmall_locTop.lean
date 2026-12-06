@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_05.Thm_GlobalTheory_ColNorms_LastDatum_locSmall_locTop
 -- name    : GlobalTheory.ColNorms.LastDatum.locSmall_locTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:21:12.718484+00:00
 -- url     : https://prove2.me/theorems/86051dee-b10a-5df3-bfa0-bdacb2626cec

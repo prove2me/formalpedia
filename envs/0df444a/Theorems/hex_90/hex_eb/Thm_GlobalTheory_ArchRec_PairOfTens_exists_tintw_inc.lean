@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_eb.Thm_GlobalTheory_ArchRec_PairOfTens_exists_tintw_inc
 -- name    : GlobalTheory.ArchRec.PairOfTens.exists_tintw_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:27:39.366681+00:00
 -- url     : https://prove2.me/theorems/90eb5877-1c30-5841-86ad-b3beb3d48f23

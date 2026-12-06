@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9e.Thm_GlobalTheory_RowAt_supply_pairs
 -- name    : GlobalTheory.RowAt.supply_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:43:23.948215+00:00
 -- url     : https://prove2.me/theorems/749eee33-f893-5530-a7c9-31b01e71f744

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4e.Thm_FunctorialResolution_EmbeddedResolution_embeddedResolutionRule_isStrictPullbackBlowupSeq_baseChange
 -- name    : FunctorialResolution.EmbeddedResolution.embeddedResolutionRule_isStrictPullbackBlowupSeq_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:27:06.20328+00:00
 -- url     : https://prove2.me/theorems/364e097c-258d-588b-899b-69c9d5e0199e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d7.Thm_GlobalTheory_MeanGenus_mean_rows_eq_mean_genus
 -- name    : GlobalTheory.MeanGenus.mean_rows_eq_mean_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:34.718557+00:00
 -- url     : https://prove2.me/theorems/62d7ca2d-5030-501a-a56b-840b3207bc5c

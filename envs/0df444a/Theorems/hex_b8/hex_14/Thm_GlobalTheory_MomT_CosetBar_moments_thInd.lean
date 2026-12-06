@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_14.Thm_GlobalTheory_MomT_CosetBar_moments_thInd
 -- name    : GlobalTheory.MomT.CosetBar.moments_thInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:15.708879+00:00
 -- url     : https://prove2.me/theorems/b814e2fa-fdff-587c-8dc9-1e258ac7d70b

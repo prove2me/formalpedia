@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_GlobalTheory_T_eq_smul_one_of_commute_irreducible_of_countable_rank
 -- name    : GlobalTheory.T.eq_smul_one_of_commute_irreducible_of_countable_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:59.084631+00:00
 -- url     : https://prove2.me/theorems/b93493de-c258-5a07-a7de-d3fd70957bb3

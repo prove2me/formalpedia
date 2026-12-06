@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cc.Thm_P2M_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_qF_eq__9d5761169a13
 -- name    : P2M_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_qF_eq__9d5761169a13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:54.680422+00:00
 -- url     : https://prove2.me/theorems/26cc6bf7-d06c-58d8-8b2d-4ea54f546169

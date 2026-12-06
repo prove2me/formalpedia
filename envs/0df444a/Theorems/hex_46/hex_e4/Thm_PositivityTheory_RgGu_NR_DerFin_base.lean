@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e4.Thm_PositivityTheory_RgGu_NR_DerFin_base
 -- name    : PositivityTheory.RgGu.NR.DerFin.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:44:32.963142+00:00
 -- url     : https://prove2.me/theorems/46e415f0-80ed-5bdc-9818-b311354de13a

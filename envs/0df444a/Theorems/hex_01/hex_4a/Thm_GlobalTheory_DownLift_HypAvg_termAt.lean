@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4a.Thm_GlobalTheory_DownLift_HypAvg_termAt
 -- name    : GlobalTheory.DownLift.HypAvg.termAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:55.997605+00:00
 -- url     : https://prove2.me/theorems/014a260b-1ce4-5abc-b807-ce44fd94865a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_23.Thm_GlobalTheory_T_coboundary_deRham_of_coboundary_semistable
 -- name    : GlobalTheory.T.coboundary_deRham_of_coboundary_semistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:47:18.688397+00:00
 -- url     : https://prove2.me/theorems/dd2363ed-d663-5163-9303-c6ce99cc11d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9a.Thm_GlobalTheory_ExportSeries_DualType_omegaG_levT_of
 -- name    : GlobalTheory.ExportSeries.DualType.omegaG_levT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:13.826783+00:00
 -- url     : https://prove2.me/theorems/d09a09a6-e3a4-5f79-9c30-c54b4c0423c2

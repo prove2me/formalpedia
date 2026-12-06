@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4a.Thm_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_disint_inner
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.StageAbs.disint_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:52.144481+00:00
 -- url     : https://prove2.me/theorems/154a96f1-d0c7-5e30-b6fd-fe0269784999

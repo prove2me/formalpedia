@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a5.Thm_GlobalTheory_IndLineGL_leviTgt_apply
 -- name    : GlobalTheory.IndLineGL.leviTgt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:21.952437+00:00
 -- url     : https://prove2.me/theorems/7da5604e-251f-59c9-a042-3bf24f9b9ea4

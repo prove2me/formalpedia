@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f4.Thm_GlobalTheory_CellMinorLineGap_side_kappa
 -- name    : GlobalTheory.CellMinorLineGap.side_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:28:49.84026+00:00
 -- url     : https://prove2.me/theorems/95f4e723-dc23-5e9d-8337-9b2049120469

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0d.Thm_GlobalTheory_MeanGenus_rows_sum
 -- name    : GlobalTheory.MeanGenus.rows_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:12.243505+00:00
 -- url     : https://prove2.me/theorems/310da198-6c39-5185-9255-2f8e1a1c38d6

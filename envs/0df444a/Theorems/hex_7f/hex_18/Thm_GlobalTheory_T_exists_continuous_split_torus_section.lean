@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_18.Thm_GlobalTheory_T_exists_continuous_split_torus_section
 -- name    : GlobalTheory.T.exists_continuous_split_torus_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:09:43.856517+00:00
 -- url     : https://prove2.me/theorems/7f187318-c079-5642-b2d9-04da3e444beb

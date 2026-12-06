@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5e.Thm_GlobalTheory_LieVB_isVB_omega
 -- name    : GlobalTheory.LieVB.isVB_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:44.266567+00:00
 -- url     : https://prove2.me/theorems/c75e5885-7e4c-527c-97a5-0ef7b927c22d

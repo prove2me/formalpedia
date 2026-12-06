@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_bd.Thm_GlobalTheory_FrameTransport_sph_eigen_frame_indep
 -- name    : GlobalTheory.FrameTransport.sph_eigen_frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:01:13.833032+00:00
 -- url     : https://prove2.me/theorems/b5bdfb38-1b45-5f3b-a793-7a543aa7e655

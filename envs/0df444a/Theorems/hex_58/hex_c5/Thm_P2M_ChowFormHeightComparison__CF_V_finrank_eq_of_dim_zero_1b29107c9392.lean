@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c5.Thm_P2M_ChowFormHeightComparison__CF_V_finrank_eq_of_dim_zero_1b29107c9392
 -- name    : P2M_ChowFormHeightComparison__CF_V_finrank_eq_of_dim_zero_1b29107c9392
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:44.132921+00:00
 -- url     : https://prove2.me/theorems/58c5175a-cf6d-590e-bb11-f7b4a989e1a8

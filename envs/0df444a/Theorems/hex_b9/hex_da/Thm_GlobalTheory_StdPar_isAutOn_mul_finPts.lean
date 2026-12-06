@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_da.Thm_GlobalTheory_StdPar_isAutOn_mul_finPts
 -- name    : GlobalTheory.StdPar.isAutOn_mul_finPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:32.655485+00:00
 -- url     : https://prove2.me/theorems/b9da90d2-ddb5-57af-8907-f20680522b83

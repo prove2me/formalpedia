@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_97.Thm_PositivityTheory_KReal_star_th
 -- name    : PositivityTheory.KReal.star_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:07:49.77491+00:00
 -- url     : https://prove2.me/theorems/df97c37c-e6ce-5768-886a-2cb7957368c2

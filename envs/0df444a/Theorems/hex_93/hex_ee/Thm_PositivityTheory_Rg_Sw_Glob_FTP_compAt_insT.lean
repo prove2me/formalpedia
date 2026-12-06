@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ee.Thm_PositivityTheory_Rg_Sw_Glob_FTP_compAt_insT
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.compAt_insT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:49.78943+00:00
 -- url     : https://prove2.me/theorems/93ee7a7c-e03a-5a68-9c1a-b30987a9b021

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ec.Thm_GlobalTheory_MtInHecke_heckeD_mem
 -- name    : GlobalTheory.MtInHecke.heckeD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:22.219007+00:00
 -- url     : https://prove2.me/theorems/faec78e7-cc34-5dd0-81e3-3b15b562008a

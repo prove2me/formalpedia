@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_46.Thm_GlobalTheory_ArchSch_lagL_at_smul
 -- name    : GlobalTheory.ArchSch.lagL_at_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:28.045718+00:00
 -- url     : https://prove2.me/theorems/0746630d-29a8-5358-a8e9-b6feb4b093a5

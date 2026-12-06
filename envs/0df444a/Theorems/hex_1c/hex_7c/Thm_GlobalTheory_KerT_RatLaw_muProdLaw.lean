@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7c.Thm_GlobalTheory_KerT_RatLaw_muProdLaw
 -- name    : GlobalTheory.KerT.RatLaw.muProdLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:57.793214+00:00
 -- url     : https://prove2.me/theorems/1c7c2fbb-2cd1-5cd2-9d4a-75e6670ecee9

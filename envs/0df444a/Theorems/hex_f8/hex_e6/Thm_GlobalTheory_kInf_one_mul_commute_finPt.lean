@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e6.Thm_GlobalTheory_kInf_one_mul_commute_finPt
 -- name    : GlobalTheory.kInf_one_mul_commute_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:28.281046+00:00
 -- url     : https://prove2.me/theorems/f8e602f7-2b24-56d7-9255-43fcf7b93795

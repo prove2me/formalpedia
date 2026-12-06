@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_be.Thm_StreamingWeightedSetCover1523_LowerBound_lemma_3_1
 -- name    : StreamingWeightedSetCover1523.LowerBound.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:08:20.157629+00:00
 -- url     : https://prove2.me/theorems/9fbe1afa-5862-4563-bd6c-ead3dc98f79f

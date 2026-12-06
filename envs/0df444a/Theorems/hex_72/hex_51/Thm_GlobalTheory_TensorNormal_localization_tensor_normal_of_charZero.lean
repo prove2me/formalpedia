@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_51.Thm_GlobalTheory_TensorNormal_localization_tensor_normal_of_charZero
 -- name    : GlobalTheory.TensorNormal.localization_tensor_normal_of_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:31.702346+00:00
 -- url     : https://prove2.me/theorems/7251bb4e-a9d0-5210-a3ac-9e5d61f65a73

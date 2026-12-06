@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_82.Thm_GlobalTheory_TopStep_Model_locTop_invQ
 -- name    : GlobalTheory.TopStep.Model.locTop_invQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:34:42.555099+00:00
 -- url     : https://prove2.me/theorems/2d823b86-9e9e-5f8b-8751-7e30d2458b5b

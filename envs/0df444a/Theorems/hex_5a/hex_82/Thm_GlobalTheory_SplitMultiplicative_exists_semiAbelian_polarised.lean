@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_82.Thm_GlobalTheory_SplitMultiplicative_exists_semiAbelian_polarised
 -- name    : GlobalTheory.SplitMultiplicative.exists_semiAbelian_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:18.988505+00:00
 -- url     : https://prove2.me/theorems/5a8202ff-214e-5161-a345-9c9ea94ac56e

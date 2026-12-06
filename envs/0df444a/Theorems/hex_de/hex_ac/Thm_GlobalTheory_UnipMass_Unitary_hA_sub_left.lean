@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ac.Thm_GlobalTheory_UnipMass_Unitary_hA_sub_left
 -- name    : GlobalTheory.UnipMass.Unitary.hA_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:36.523923+00:00
 -- url     : https://prove2.me/theorems/deacd500-19e4-502e-b01c-fdefac8a530c

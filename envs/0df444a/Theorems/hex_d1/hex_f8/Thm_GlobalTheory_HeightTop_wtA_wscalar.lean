@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f8.Thm_GlobalTheory_HeightTop_wtA_wscalar
 -- name    : GlobalTheory.HeightTop.wtA_wscalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:13.293181+00:00
 -- url     : https://prove2.me/theorems/d1f85678-473d-537a-8f61-0c1f71535601

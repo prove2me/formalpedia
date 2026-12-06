@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d1.Thm_GlobalTheory_BSP_TopBasis_eq_zero_of_coeff
 -- name    : GlobalTheory.BSP.TopBasis.eq_zero_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:35.801557+00:00
 -- url     : https://prove2.me/theorems/e2d1b946-55c6-5f34-b822-4780b24c5402

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c6.Thm_PositivityTheory_Xgf_family_pure_periods_span
 -- name    : PositivityTheory.Xgf.family_pure_periods_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:05:06.634413+00:00
 -- url     : https://prove2.me/theorems/3ec697a4-93a0-52bd-b0c6-dadc2bb45b04

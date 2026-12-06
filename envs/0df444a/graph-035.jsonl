@@ -25120,8 +25120,8 @@
 {"parent": "PathCount2k.Supplement.theorem_1_3", "child": "CapacitatedAssort_General_Work", "via": ["statement"]}
 {"parent": "PathCount2k.Supplement.theorem_1_3", "child": "PathCount2k_Supplement_Circuit", "via": ["statement"]}
 {"parent": "PathCount2k.Supplement.theorem_1_3", "child": "PathCount2k_Supplement_CircuitAlgorithm", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_1", "child": "PathCount2k_Exterior", "via": ["statement"]}
-{"parent": "PathCount2k.lemma_2_1", "child": "PathCount2k_Graph", "via": ["statement"]}
+{"parent": "PathCount2k.lemma_2_1", "child": "PathCount2k_Exterior", "via": ["solution", "statement"]}
+{"parent": "PathCount2k.lemma_2_1", "child": "PathCount2k_Graph", "via": ["solution", "statement"]}
 {"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Exterior", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Gaussian", "via": ["statement"]}
 {"parent": "PathCount2k.lemma_2_11", "child": "PathCount2k_Graph", "via": ["statement"]}
@@ -34970,11 +34970,11 @@
 {"parent": "PharmaEPR.Welfare.region_optima", "child": "PharmaEPR_Welfare_Model", "via": ["statement"]}
 {"parent": "PharmaEPR.Welfare.sr_replication", "child": "PharmaEPR_Welfare_Model", "via": ["statement"]}
 {"parent": "PhaseCut.Stable.Vpar_isMin14", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
-{"parent": "PhaseCut.Stable.eq_21", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
-{"parent": "PhaseCut.Stable.eq_22", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
-{"parent": "PhaseCut.Stable.lemma_4_1", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
-{"parent": "PhaseCut.Stable.lemma_A_1", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
-{"parent": "PhaseCut.Stable.lemma_A_2", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
+{"parent": "PhaseCut.Stable.eq_21", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
+{"parent": "PhaseCut.Stable.eq_22", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
+{"parent": "PhaseCut.Stable.lemma_4_1", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
+{"parent": "PhaseCut.Stable.lemma_A_1", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
+{"parent": "PhaseCut.Stable.lemma_A_2", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
 {"parent": "PhaseCut.Stable.trace_split", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
 {"parent": "PhaseCut.Tight.Mmat_posSemidef", "child": "PhaseCut_Tight_Defs", "via": ["solution", "statement"]}
 {"parent": "PhaseCut.Tight.corollary_4_3", "child": "PhaseCut_Tight_Defs", "via": ["solution", "statement"]}
@@ -48005,9 +48005,9 @@
 {"parent": "PositivityTheory.KReal.star_sb_refl", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_sb_refl", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_sb_refl", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.star_th", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
@@ -66045,20 +66045,20 @@
 {"parent": "PreAwardInvest.WinWin.theorem_1a", "child": "PreAwardInvest_WinWin_Model", "via": ["statement"]}
 {"parent": "PreAwardInvest.WinWin.theorem_2", "child": "PreAwardInvest_WinWin_Model", "via": ["solution", "statement"]}
 {"parent": "PreAwardInvest.WinWin.top_type_zero_profit", "child": "PreAwardInvest_WinWin_Model", "via": ["solution", "statement"]}
-{"parent": "PrecDTree.Main.claim_4_3", "child": "PrecDTree_Main_RBSC", "via": ["statement"]}
+{"parent": "PrecDTree.Main.claim_4_3", "child": "PrecDTree_Main_RBSC", "via": ["solution", "statement"]}
 {"parent": "PrecDTree.Main.claim_4_4", "child": "PrecDTree_Main_Rounding", "via": ["statement"]}
 {"parent": "PrecDTree.Main.claim_4_5", "child": "PrecDTree_Main_Rounding", "via": ["statement"]}
 {"parent": "PrecDTree.Main.claim_4_6", "child": "PrecDTree_Main_Rounding", "via": ["statement"]}
 {"parent": "PrecDTree.Main.claim_4_7", "child": "PrecDTree_Main_Rounding", "via": ["statement"]}
 {"parent": "PrecDTree.Main.claim_4_8", "child": "PrecDTree_Main_Machine", "via": ["statement"]}
 {"parent": "PrecDTree.Main.corollary_4_10", "child": "PrecDTree_Main_Machine", "via": ["statement"]}
-{"parent": "PrecDTree.Main.lemma_3_1", "child": "PrecDTree_Main_DecisionTree", "via": ["statement"]}
-{"parent": "PrecDTree.Main.lemma_3_4", "child": "PrecDTree_Main_Xi", "via": ["statement"]}
-{"parent": "PrecDTree.Main.lemma_3_6", "child": "PrecDTree_Main_Sepcover", "via": ["statement"]}
-{"parent": "PrecDTree.Main.lemma_3_6", "child": "PrecDTree_Main_Xi", "via": ["statement"]}
-{"parent": "PrecDTree.Main.observation_3_5", "child": "PrecDTree_Main_Sepcover", "via": ["statement"]}
-{"parent": "PrecDTree.Main.observation_3_7", "child": "PrecDTree_Main_Sepcover", "via": ["statement"]}
-{"parent": "PrecDTree.Main.observation_3_7", "child": "PrecDTree_Main_Xi", "via": ["statement"]}
+{"parent": "PrecDTree.Main.lemma_3_1", "child": "PrecDTree_Main_DecisionTree", "via": ["solution", "statement"]}
+{"parent": "PrecDTree.Main.lemma_3_4", "child": "PrecDTree_Main_Xi", "via": ["solution", "statement"]}
+{"parent": "PrecDTree.Main.lemma_3_6", "child": "PrecDTree_Main_Sepcover", "via": ["solution", "statement"]}
+{"parent": "PrecDTree.Main.lemma_3_6", "child": "PrecDTree_Main_Xi", "via": ["solution", "statement"]}
+{"parent": "PrecDTree.Main.observation_3_5", "child": "PrecDTree_Main_Sepcover", "via": ["solution", "statement"]}
+{"parent": "PrecDTree.Main.observation_3_7", "child": "PrecDTree_Main_Sepcover", "via": ["solution", "statement"]}
+{"parent": "PrecDTree.Main.observation_3_7", "child": "PrecDTree_Main_Xi", "via": ["solution", "statement"]}
 {"parent": "PrecDTree.Main.theorem_3_8", "child": "PrecDTree_Main_Machine", "via": ["statement"]}
 {"parent": "PrecDTree.Main.theorem_4_2", "child": "PrecDTree_Main_Machine", "via": ["statement"]}
 {"parent": "PrecDTree.Main.theorem_4_9", "child": "PrecDTree_Main_Machine", "via": ["statement"]}
@@ -88022,19 +88022,19 @@
 {"parent": "ProcessingNetworks.CTMCFoster.theorem_D_27", "child": "ProcessingNetworks_CTMCFoster_DriftConditionAt", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.CTMCFoster.theorem_D_27", "child": "ProcessingNetworks_CTMCFoster_jumpPMF", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.CTMCFoster.theorem_D_27", "child": "ProcessingNetworks_Stability_StabilityConditions", "via": ["solution", "statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_drift_iff", "child": "MatrixAnalytic_ProductForm_Chain", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_drift_iff", "child": "ProcessingNetworks_CTMCFoster_DriftConditionAt", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_drift_iff", "child": "ProcessingNetworks_CTMCFoster_uniformizedPMF", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "KellyStochasticNetworks_MaxWeight_Chain", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "MatrixAnalytic_ProductForm_Chain", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "ProcessingNetworks_CTMCFoster_jumpPMF", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "ProcessingNetworks_CTMCFoster_uniformizedPMF", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "ProcessingNetworks_Stability_MarkovRepresentation", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "MatrixAnalytic_ProductForm_Chain", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_CTMCFoster_IsStationaryChain", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_CTMCFoster_jumpPMF", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_CTMCFoster_uniformizedPMF", "via": ["statement"]}
-{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_Stability_StabilityConditions", "via": ["statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_drift_iff", "child": "MatrixAnalytic_ProductForm_Chain", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_drift_iff", "child": "ProcessingNetworks_CTMCFoster_DriftConditionAt", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_drift_iff", "child": "ProcessingNetworks_CTMCFoster_uniformizedPMF", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "KellyStochasticNetworks_MaxWeight_Chain", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "MatrixAnalytic_ProductForm_Chain", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "ProcessingNetworks_CTMCFoster_jumpPMF", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "ProcessingNetworks_CTMCFoster_uniformizedPMF", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_irreducible", "child": "ProcessingNetworks_Stability_MarkovRepresentation", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "MatrixAnalytic_ProductForm_Chain", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_CTMCFoster_IsStationaryChain", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_CTMCFoster_jumpPMF", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_CTMCFoster_uniformizedPMF", "via": ["solution", "statement"]}
+{"parent": "ProcessingNetworks.CTMCFoster.uniformized_stationary_iff", "child": "ProcessingNetworks_Stability_StabilityConditions", "via": ["solution", "statement"]}
 {"parent": "ProcessingNetworks.DTMCFoster.lemma_C_23", "child": "KellyRSN_PartialBalance_IsStationaryProb", "via": ["statement"]}
 {"parent": "ProcessingNetworks.DTMCFoster.lemma_C_23", "child": "KellyStochasticNetworks_MaxWeight_Chain", "via": ["statement"]}
 {"parent": "ProcessingNetworks.DTMCFoster.lemma_C_24", "child": "KellyStochasticNetworks_MaxWeight_Chain", "via": ["statement"]}

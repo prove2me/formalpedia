@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d5.Thm_GlobalTheory_GalOne_PhaseAt_toG_C
 -- name    : GlobalTheory.GalOne.PhaseAt.toG_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:59:12.558047+00:00
 -- url     : https://prove2.me/theorems/2cd5a292-79e4-5aba-8e2c-7aee2d1a8eb9

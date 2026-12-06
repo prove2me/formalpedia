@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c4.Thm_GlobalTheory_ThLoc_LocStd_latAt_std
 -- name    : GlobalTheory.ThLoc.LocStd.latAt_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:50.523739+00:00
 -- url     : https://prove2.me/theorems/b2c4d69e-32ab-52a6-bd8d-bc51a2eba478

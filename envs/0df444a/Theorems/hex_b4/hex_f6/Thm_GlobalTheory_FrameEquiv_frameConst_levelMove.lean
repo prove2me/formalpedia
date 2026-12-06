@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f6.Thm_GlobalTheory_FrameEquiv_frameConst_levelMove
 -- name    : GlobalTheory.FrameEquiv.frameConst_levelMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:16:59.392408+00:00
 -- url     : https://prove2.me/theorems/b4f6f90e-c8f1-5dd1-bc2c-0b29b114cd7e

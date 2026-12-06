@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ba.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_local_step
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.local_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:08:24.860495+00:00
 -- url     : https://prove2.me/theorems/e5ba559f-556c-5fdc-8308-22b42ec48d8a

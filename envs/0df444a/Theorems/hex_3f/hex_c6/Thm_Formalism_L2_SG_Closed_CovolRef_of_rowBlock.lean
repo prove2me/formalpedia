@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c6.Thm_Formalism_L2_SG_Closed_CovolRef_of_rowBlock
 -- name    : Formalism.L2.SG.Closed.CovolRef_of_rowBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:47:48.045212+00:00
 -- url     : https://prove2.me/theorems/3fc62740-5c82-5224-97d2-9a0e070e1427

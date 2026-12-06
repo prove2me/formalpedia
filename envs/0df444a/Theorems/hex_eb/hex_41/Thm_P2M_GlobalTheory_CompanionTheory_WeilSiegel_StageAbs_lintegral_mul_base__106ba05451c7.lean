@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_41.Thm_P2M_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_lintegral_mul_base__106ba05451c7
 -- name    : P2M_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_lintegral_mul_base__106ba05451c7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:42.451258+00:00
 -- url     : https://prove2.me/theorems/eb41af21-8607-54bd-906b-edb5ce4aacd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_de.Thm_GlobalTheory_CoordUnfold_integral_fundamentalDomain_eq_iterated_split
 -- name    : GlobalTheory.CoordUnfold.integral_fundamentalDomain_eq_iterated_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:19.42658+00:00
 -- url     : https://prove2.me/theorems/1bde1bff-d1b5-5643-9209-1412cbe53e55

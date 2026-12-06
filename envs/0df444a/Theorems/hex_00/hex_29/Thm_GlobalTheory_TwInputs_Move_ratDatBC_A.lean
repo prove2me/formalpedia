@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_29.Thm_GlobalTheory_TwInputs_Move_ratDatBC_A
 -- name    : GlobalTheory.TwInputs.Move.ratDatBC_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:23.888098+00:00
 -- url     : https://prove2.me/theorems/00293df9-3933-51ea-bb29-74ccbcc3d6ad

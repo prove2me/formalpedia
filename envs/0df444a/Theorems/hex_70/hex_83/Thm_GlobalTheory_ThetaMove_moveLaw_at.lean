@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_83.Thm_GlobalTheory_ThetaMove_moveLaw_at
 -- name    : GlobalTheory.ThetaMove.moveLaw_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:43.805584+00:00
 -- url     : https://prove2.me/theorems/7083afda-ecc9-5270-bdd1-008420d36368

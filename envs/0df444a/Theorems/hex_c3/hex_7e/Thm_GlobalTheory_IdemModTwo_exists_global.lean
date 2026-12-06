@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7e.Thm_GlobalTheory_IdemModTwo_exists_global
 -- name    : GlobalTheory.IdemModTwo.exists_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:07:09.35056+00:00
 -- url     : https://prove2.me/theorems/c37e184b-4385-53ae-beb4-57d51af206cd

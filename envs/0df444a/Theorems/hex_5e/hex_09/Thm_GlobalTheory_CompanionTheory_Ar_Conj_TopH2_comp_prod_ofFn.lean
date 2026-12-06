@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_comp_prod_ofFn
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.comp_prod_ofFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:18.133488+00:00
 -- url     : https://prove2.me/theorems/5e09944a-5d0a-504d-a628-05311bd076bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b4.Thm_GlobalTheory_FinApprox_exists_approx
 -- name    : GlobalTheory.FinApprox.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:46.925489+00:00
 -- url     : https://prove2.me/theorems/0eb46ebd-1790-5d57-a0d2-4748f99a2933

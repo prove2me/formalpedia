@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c4.Thm_GlobalTheory_TwInputs_Move_RealMove_fixedEmbedding_comp
 -- name    : GlobalTheory.TwInputs.Move.RealMove.fixedEmbedding_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:00.437653+00:00
 -- url     : https://prove2.me/theorems/13c485ac-2b78-5f88-a632-25e10a4fa62b

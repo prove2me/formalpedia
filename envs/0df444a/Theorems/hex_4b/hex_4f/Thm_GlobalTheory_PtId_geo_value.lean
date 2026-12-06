@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4f.Thm_GlobalTheory_PtId_geo_value
 -- name    : GlobalTheory.PtId.geo_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:32:38.532094+00:00
 -- url     : https://prove2.me/theorems/4b4fdef3-1c46-515a-bca9-2bfd10263cd4

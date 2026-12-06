@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_33.Thm_GlobalTheory_SeriesCompare_exists_pullDeg
 -- name    : GlobalTheory.SeriesCompare.exists_pullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:19.757487+00:00
 -- url     : https://prove2.me/theorems/a2339793-1f70-5249-af0c-d29bd69b8366

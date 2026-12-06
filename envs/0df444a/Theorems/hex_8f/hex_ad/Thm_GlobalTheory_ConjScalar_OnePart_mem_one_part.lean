@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ad.Thm_GlobalTheory_ConjScalar_OnePart_mem_one_part
 -- name    : GlobalTheory.ConjScalar.OnePart.mem_one_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:54:30.973322+00:00
 -- url     : https://prove2.me/theorems/8fadf7c4-8a39-5d68-b664-8d07e1b7d28d

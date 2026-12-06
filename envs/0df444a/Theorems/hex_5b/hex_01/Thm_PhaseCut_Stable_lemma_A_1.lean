@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_01.Thm_PhaseCut_Stable_lemma_A_1
 -- name    : PhaseCut.Stable.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:39:37.786568+00:00
 -- url     : https://prove2.me/theorems/5b010710-3c06-4a78-820d-a7ca672c72de

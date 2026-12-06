@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6f.Thm_UpperTheory_FlipInt_flips_mem
 -- name    : UpperTheory.FlipInt.flips_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:01.905691+00:00
 -- url     : https://prove2.me/theorems/ca6f8528-89a9-5d99-aa1c-c960d8785e25

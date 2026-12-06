@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5c.Thm_GlobalTheory_FockKFin_pureL_apply
 -- name    : GlobalTheory.FockKFin.pureL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:53.545556+00:00
 -- url     : https://prove2.me/theorems/815c9761-4cc6-5679-b50c-92cbadb20570

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_34.Thm_GlobalTheory_ThK_Dbl_Herm_cpt_sig
 -- name    : GlobalTheory.ThK.Dbl.Herm.cpt_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:38.718057+00:00
 -- url     : https://prove2.me/theorems/54344d29-d5a4-5146-988c-ef65af427b20

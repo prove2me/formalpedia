@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_03.Thm_GlobalTheory_Mem_Th_EEat_le_triv
 -- name    : GlobalTheory.Mem.Th.EEat_le_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:35.258645+00:00
 -- url     : https://prove2.me/theorems/280378c4-ee14-584f-ac23-b811c07ac0b1

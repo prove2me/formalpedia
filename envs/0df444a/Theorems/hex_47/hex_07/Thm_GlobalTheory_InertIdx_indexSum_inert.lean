@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_07.Thm_GlobalTheory_InertIdx_indexSum_inert
 -- name    : GlobalTheory.InertIdx.indexSum_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:19.706588+00:00
 -- url     : https://prove2.me/theorems/470721bb-0c9e-5232-80b1-e75f3b8c2710

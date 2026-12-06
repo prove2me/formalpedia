@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_72.Thm_GlobalTheory_TwoPlanes_glue_apply
 -- name    : GlobalTheory.TwoPlanes.glue_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:23.85268+00:00
 -- url     : https://prove2.me/theorems/75727742-a6ee-537c-824a-465f58afebb6

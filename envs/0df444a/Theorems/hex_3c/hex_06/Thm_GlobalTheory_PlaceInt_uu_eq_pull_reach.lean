@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_06.Thm_GlobalTheory_PlaceInt_uu_eq_pull_reach
 -- name    : GlobalTheory.PlaceInt.uu_eq_pull_reach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:44.755424+00:00
 -- url     : https://prove2.me/theorems/3c06394d-371f-5f94-a975-f9cc640af2f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a7.Thm_GlobalTheory_SignsAtTypePrimes_core
 -- name    : GlobalTheory.SignsAtTypePrimes.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:35:11.863849+00:00
 -- url     : https://prove2.me/theorems/1aa78aaa-6b3a-5330-9860-18a802ae0d41

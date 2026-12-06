@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_aa.Thm_GlobalTheory_ArchSch_lagL_smul_vmv
 -- name    : GlobalTheory.ArchSch.lagL_smul_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:02.042383+00:00
 -- url     : https://prove2.me/theorems/20aa5751-9973-5c5e-8474-afa78690c92d

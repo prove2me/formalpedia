@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1f.Thm_GlobalTheory_SplitAtTrait_bc_rel
 -- name    : GlobalTheory.SplitAtTrait.bc_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:18.118044+00:00
 -- url     : https://prove2.me/theorems/081fa5b0-fbde-582d-930b-e04b2ff77df8

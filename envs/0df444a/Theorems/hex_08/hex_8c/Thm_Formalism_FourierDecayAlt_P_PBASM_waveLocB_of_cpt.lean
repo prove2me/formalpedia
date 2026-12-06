@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8c.Thm_Formalism_FourierDecayAlt_P_PBASM_waveLocB_of_cpt
 -- name    : Formalism.FourierDecayAlt.P.PBASM.waveLocB_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:47.081187+00:00
 -- url     : https://prove2.me/theorems/088c0a56-870c-5e42-b5b5-f9da14866013

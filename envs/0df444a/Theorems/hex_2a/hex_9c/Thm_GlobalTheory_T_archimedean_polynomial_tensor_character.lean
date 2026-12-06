@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_9c.Thm_GlobalTheory_T_archimedean_polynomial_tensor_character
 -- name    : GlobalTheory.T.archimedean_polynomial_tensor_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:12.176172+00:00
 -- url     : https://prove2.me/theorems/2a9ce883-811a-5fba-bcf8-be45ab1014e4

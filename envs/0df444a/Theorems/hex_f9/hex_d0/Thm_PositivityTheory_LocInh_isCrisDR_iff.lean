@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d0.Thm_PositivityTheory_LocInh_isCrisDR_iff
 -- name    : PositivityTheory.LocInh.isCrisDR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:00.050727+00:00
 -- url     : https://prove2.me/theorems/f9d00120-a4cd-57d3-a3f9-ca1ad15bbd21

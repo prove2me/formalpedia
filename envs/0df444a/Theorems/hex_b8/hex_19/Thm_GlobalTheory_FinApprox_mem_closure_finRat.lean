@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_19.Thm_GlobalTheory_FinApprox_mem_closure_finRat
 -- name    : GlobalTheory.FinApprox.mem_closure_finRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:26:00.149111+00:00
 -- url     : https://prove2.me/theorems/b819bb33-8c10-575f-9e0a-5bfa57141160

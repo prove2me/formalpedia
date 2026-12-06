@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d7.Thm_GlobalTheory_JointDict_term_ge
 -- name    : GlobalTheory.JointDict.term_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:04:12.488726+00:00
 -- url     : https://prove2.me/theorems/0bd7fa79-00c1-5e4c-9fbb-b738dbe122d9

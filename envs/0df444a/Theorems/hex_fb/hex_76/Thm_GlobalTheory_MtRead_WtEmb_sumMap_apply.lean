@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_76.Thm_GlobalTheory_MtRead_WtEmb_sumMap_apply
 -- name    : GlobalTheory.MtRead.WtEmb.sumMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:59.625485+00:00
 -- url     : https://prove2.me/theorems/fb761b69-8c80-53f0-b2d8-ebd8b0362741

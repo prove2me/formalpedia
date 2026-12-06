@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_marking
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_marking
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:36:26.6063+00:00
 -- url     : https://prove2.me/theorems/68156870-9ce8-5599-9952-356b327c6bc1

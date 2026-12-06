@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a2.Thm_GlobalTheory_GL_exists_perm_rows_leading_minors_ne_zero
 -- name    : GlobalTheory.GL_exists_perm_rows_leading_minors_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:54:13.075716+00:00
 -- url     : https://prove2.me/theorems/43a29505-d770-5fec-a0f2-cb979b72efb3

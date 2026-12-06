@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f2.Thm_GlobalTheory_MtInType_fwd_law
 -- name    : GlobalTheory.MtInType.fwd_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:52.429647+00:00
 -- url     : https://prove2.me/theorems/92f2ed11-8e73-5c95-a9fb-a6418f90c9b4

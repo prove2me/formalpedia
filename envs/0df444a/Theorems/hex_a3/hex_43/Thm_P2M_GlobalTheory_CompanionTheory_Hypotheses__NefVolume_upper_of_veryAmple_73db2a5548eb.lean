@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_43.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_upper_of_veryAmple_73db2a5548eb
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_upper_of_veryAmple_73db2a5548eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:04:42.059095+00:00
 -- url     : https://prove2.me/theorems/a3433155-bfd9-5409-9ab1-879e4879a40d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_93.Thm_GlobalTheory_HeckeVacuum_om_elt
 -- name    : GlobalTheory.HeckeVacuum.om_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:49.957867+00:00
 -- url     : https://prove2.me/theorems/0e934b5b-ebab-59d2-a681-23d17e164d91

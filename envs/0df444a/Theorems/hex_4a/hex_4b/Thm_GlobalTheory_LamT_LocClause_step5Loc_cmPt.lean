@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4b.Thm_GlobalTheory_LamT_LocClause_step5Loc_cmPt
 -- name    : GlobalTheory.LamT.LocClause.step5Loc_cmPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:36:15.36384+00:00
 -- url     : https://prove2.me/theorems/4a4be08e-80d5-5887-aed0-1859f804211d

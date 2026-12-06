@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9e.Thm_PositivityTheory_Groth_GrothendieckSingleMultiplication_mulR_sg_left_comm
 -- name    : PositivityTheory.Groth.GrothendieckSingleMultiplication.mulR_sg_left_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:31:37.363198+00:00
 -- url     : https://prove2.me/theorems/369edcba-bc94-5503-b786-846f4ace83f1

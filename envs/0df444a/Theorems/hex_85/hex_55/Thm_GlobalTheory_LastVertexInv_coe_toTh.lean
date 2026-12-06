@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_55.Thm_GlobalTheory_LastVertexInv_coe_toTh
 -- name    : GlobalTheory.LastVertexInv.coe_toTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:18.432827+00:00
 -- url     : https://prove2.me/theorems/85558c59-a269-5c3e-9967-bb890edb55f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ea.Thm_GlobalTheory_ThK_Adapt_exists_slice
 -- name    : GlobalTheory.ThK.Adapt.exists_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:20.412474+00:00
 -- url     : https://prove2.me/theorems/dfea3758-86d3-5a90-a529-865c947e3017

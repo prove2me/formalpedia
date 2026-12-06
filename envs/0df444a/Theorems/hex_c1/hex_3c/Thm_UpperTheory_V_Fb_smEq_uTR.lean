@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3c.Thm_UpperTheory_V_Fb_smEq_uTR
 -- name    : UpperTheory.V.Fb.smEq_uTR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:47.823456+00:00
 -- url     : https://prove2.me/theorems/c13c07a6-c121-5882-8aa8-51b98c2992e7

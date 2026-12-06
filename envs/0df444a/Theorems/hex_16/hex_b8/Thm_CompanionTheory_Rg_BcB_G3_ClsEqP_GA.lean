@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b8.Thm_CompanionTheory_Rg_BcB_G3_ClsEqP_GA
 -- name    : CompanionTheory.Rg.BcB.G3.ClsEqP.GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:44:14.760705+00:00
 -- url     : https://prove2.me/theorems/16b8083b-a302-5808-85fb-8bd6ac865c4b

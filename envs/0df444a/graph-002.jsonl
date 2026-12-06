@@ -55689,20 +55689,20 @@
 {"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_eventuallyEq", "child": "ChapterSqSumOuterFamily", "via": ["solution", "statement"]}
 {"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_eventuallyEq", "child": "ChapterSqSumOuterSingleTime", "via": ["solution", "statement"]}
 {"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_eventuallyEq", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterComplexShiftCore", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterDirectSumEsa", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterFarisLavineCore", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSirkSingleTimeShift", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSqSumOuterFamily", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSqSumOuterSingleTime", "via": ["statement"]}
-{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterStoneBridge", "via": ["statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterFarisLavineCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSirkSingleTimeShift", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSqSumOuterFamily", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterSqSumOuterSingleTime", "via": ["solution", "statement"]}
+{"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_tendsto", "child": "BookProof.SqSumOuterFamily.SqFamily.truncHam_eventuallyEq", "via": ["solution"]}
 {"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_tendsto", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.SqSumOuterFamily.SqFamily.truncHam_tendsto", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}

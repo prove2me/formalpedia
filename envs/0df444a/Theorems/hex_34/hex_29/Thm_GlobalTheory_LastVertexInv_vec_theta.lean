@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_29.Thm_GlobalTheory_LastVertexInv_vec_theta
 -- name    : GlobalTheory.LastVertexInv.vec_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:38.46556+00:00
 -- url     : https://prove2.me/theorems/3429fbb9-f287-5710-94f6-1905b964ce55

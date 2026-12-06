@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f8.Thm_GlobalTheory_TwInputs_Move_sameTwist_dn
 -- name    : GlobalTheory.TwInputs.Move.sameTwist_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:58.087253+00:00
 -- url     : https://prove2.me/theorems/fcf8565a-9199-5030-8d10-b3d018824be5

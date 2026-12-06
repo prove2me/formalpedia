@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a5.Thm_PositivityTheory_ThKW_SplitChar_mt_rfA_rat
 -- name    : PositivityTheory.ThKW.SplitChar.mt_rfA_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:33.354628+00:00
 -- url     : https://prove2.me/theorems/15a5b6f6-98a0-419c-bb30-b9090256ef11

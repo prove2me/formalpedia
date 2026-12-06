@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d3.Thm_GlobalTheory_IsoMeanAnnih_finPart_mem_compact
 -- name    : GlobalTheory.IsoMeanAnnih.finPart_mem_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:36.927237+00:00
 -- url     : https://prove2.me/theorems/fdd3a5b3-3cad-510d-884a-34c64693206d

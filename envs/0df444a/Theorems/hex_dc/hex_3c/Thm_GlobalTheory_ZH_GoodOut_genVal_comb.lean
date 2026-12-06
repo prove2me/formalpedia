@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_3c.Thm_GlobalTheory_ZH_GoodOut_genVal_comb
 -- name    : GlobalTheory.ZH.GoodOut.genVal_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:09.072165+00:00
 -- url     : https://prove2.me/theorems/dc3c47f0-45f6-54ea-9507-1d64815f7966

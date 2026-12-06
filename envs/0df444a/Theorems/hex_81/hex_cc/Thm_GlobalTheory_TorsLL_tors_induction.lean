@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cc.Thm_GlobalTheory_TorsLL_tors_induction
 -- name    : GlobalTheory.TorsLL.tors_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:01.84972+00:00
 -- url     : https://prove2.me/theorems/81ccf6c4-2dc0-5c4d-95db-2835696b6a6a

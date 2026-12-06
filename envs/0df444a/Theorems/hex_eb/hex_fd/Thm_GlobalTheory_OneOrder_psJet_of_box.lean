@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fd.Thm_GlobalTheory_OneOrder_psJet_of_box
 -- name    : GlobalTheory.OneOrder.psJet_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:37.026488+00:00
 -- url     : https://prove2.me/theorems/ebfdcee5-0206-57d8-a6b2-c890295456ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4a.Thm_GlobalTheory_CentralShift_scalar_mem_St
 -- name    : GlobalTheory.CentralShift.scalar_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:38.73635+00:00
 -- url     : https://prove2.me/theorems/1f4adb92-377e-556c-bbdd-183f4764d6be

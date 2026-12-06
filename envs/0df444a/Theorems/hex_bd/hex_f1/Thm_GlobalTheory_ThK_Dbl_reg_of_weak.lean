@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f1.Thm_GlobalTheory_ThK_Dbl_reg_of_weak
 -- name    : GlobalTheory.ThK.Dbl.reg_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:40:21.487648+00:00
 -- url     : https://prove2.me/theorems/bdf164ec-271a-547a-897a-d279b7342517

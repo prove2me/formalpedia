@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_47.Thm_GlobalTheory_TraceLattice_leafData_of_pins
 -- name    : GlobalTheory.TraceLattice.leafData_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:46:38.636748+00:00
 -- url     : https://prove2.me/theorems/76476337-82af-5600-87dd-a1c55ef8be09

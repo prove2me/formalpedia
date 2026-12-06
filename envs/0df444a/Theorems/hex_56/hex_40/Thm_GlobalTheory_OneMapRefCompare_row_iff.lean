@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_40.Thm_GlobalTheory_OneMapRefCompare_row_iff
 -- name    : GlobalTheory.OneMapRefCompare.row_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:39.762738+00:00
 -- url     : https://prove2.me/theorems/5640e49b-6dca-5c2c-af7d-d1832fc007cf

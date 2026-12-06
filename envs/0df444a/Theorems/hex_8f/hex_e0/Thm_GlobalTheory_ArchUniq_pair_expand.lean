@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e0.Thm_GlobalTheory_ArchUniq_pair_expand
 -- name    : GlobalTheory.ArchUniq.pair_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:05.177204+00:00
 -- url     : https://prove2.me/theorems/8fe0ea37-9aed-5943-a743-5b446746b8fd

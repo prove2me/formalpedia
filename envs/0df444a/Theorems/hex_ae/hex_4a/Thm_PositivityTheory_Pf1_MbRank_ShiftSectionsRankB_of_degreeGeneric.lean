@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4a.Thm_PositivityTheory_Pf1_MbRank_ShiftSectionsRankB_of_degreeGeneric
 -- name    : PositivityTheory.Pf1.MbRank.ShiftSectionsRankB.of_degreeGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:01.893133+00:00
 -- url     : https://prove2.me/theorems/ae4abfde-edff-59cb-a666-002f136e4d36

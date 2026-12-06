@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e5.Thm_GlobalTheory_MtInType_stdX_eq
 -- name    : GlobalTheory.MtInType.stdX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:29.350077+00:00
 -- url     : https://prove2.me/theorems/76e578ba-aabc-594b-8830-bc36dea7116f

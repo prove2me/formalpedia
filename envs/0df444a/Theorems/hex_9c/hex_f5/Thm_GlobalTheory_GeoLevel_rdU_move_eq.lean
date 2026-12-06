@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f5.Thm_GlobalTheory_GeoLevel_rdU_move_eq
 -- name    : GlobalTheory.GeoLevel.rdU_move_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:19:32.774759+00:00
 -- url     : https://prove2.me/theorems/9cf5f67b-8899-5467-96ca-b43c1aae2c62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_05.Thm_UpperTheory_V_Z_Kato_Sym_pDist
 -- name    : UpperTheory.V.Z.Kato.Sym.pDist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:48:13.338656+00:00
 -- url     : https://prove2.me/theorems/a005e858-61e3-5f29-ac06-9f3eb438b8bf

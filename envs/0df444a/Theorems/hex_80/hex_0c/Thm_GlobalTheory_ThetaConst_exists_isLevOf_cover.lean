@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0c.Thm_GlobalTheory_ThetaConst_exists_isLevOf_cover
 -- name    : GlobalTheory.ThetaConst.exists_isLevOf_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:24.986321+00:00
 -- url     : https://prove2.me/theorems/800cd858-1ef6-5c04-b720-f913d603c590

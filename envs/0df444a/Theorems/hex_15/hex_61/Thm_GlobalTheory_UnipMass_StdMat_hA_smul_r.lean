@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_61.Thm_GlobalTheory_UnipMass_StdMat_hA_smul_r
 -- name    : GlobalTheory.UnipMass.StdMat.hA_smul_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:10.438203+00:00
 -- url     : https://prove2.me/theorems/1561cc2b-eb80-532b-a2d3-88f4cea2cead

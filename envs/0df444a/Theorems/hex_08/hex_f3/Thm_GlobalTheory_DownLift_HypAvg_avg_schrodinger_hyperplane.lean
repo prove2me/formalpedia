@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f3.Thm_GlobalTheory_DownLift_HypAvg_avg_schrodinger_hyperplane
 -- name    : GlobalTheory.DownLift.HypAvg.avg_schrodinger_hyperplane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:59.619457+00:00
 -- url     : https://prove2.me/theorems/08f32713-1534-5c8e-9488-6272400cbf5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_62.Thm_GlobalTheory_Vert_Model_GenIso_genEquiv_eqn_div
 -- name    : GlobalTheory.Vert.Model.GenIso.genEquiv_eqn_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:39.724215+00:00
 -- url     : https://prove2.me/theorems/e962be13-fa74-5ec6-9318-a4d613e2457b

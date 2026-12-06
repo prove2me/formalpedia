@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_20.Thm_GlobalTheory_FockMonoForm_form_self
 -- name    : GlobalTheory.FockMonoForm.form_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:59:29.735191+00:00
 -- url     : https://prove2.me/theorems/7720ce3c-12ce-57ae-a1b5-0a94fac806b4

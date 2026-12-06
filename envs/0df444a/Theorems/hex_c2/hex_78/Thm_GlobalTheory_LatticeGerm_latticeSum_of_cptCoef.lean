@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_78.Thm_GlobalTheory_LatticeGerm_latticeSum_of_cptCoef
 -- name    : GlobalTheory.LatticeGerm.latticeSum_of_cptCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:58:24.062677+00:00
 -- url     : https://prove2.me/theorems/c278a0a1-612d-5b9d-9763-032cc77c43a7

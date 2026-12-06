@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3b.Thm_GlobalTheory_HWL_BanachEval_exists_eval
 -- name    : GlobalTheory.HWL.BanachEval.exists_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:22:43.133055+00:00
 -- url     : https://prove2.me/theorems/3c3bfd08-1967-5290-ab4a-5593e3a8dc09

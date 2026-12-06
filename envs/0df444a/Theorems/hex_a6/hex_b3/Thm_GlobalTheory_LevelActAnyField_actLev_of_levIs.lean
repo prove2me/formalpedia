@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b3.Thm_GlobalTheory_LevelActAnyField_actLev_of_levIs
 -- name    : GlobalTheory.LevelActAnyField.actLev_of_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:12:20.90066+00:00
 -- url     : https://prove2.me/theorems/a6b3fe92-6ad2-5faa-a2f4-b026757c7f25

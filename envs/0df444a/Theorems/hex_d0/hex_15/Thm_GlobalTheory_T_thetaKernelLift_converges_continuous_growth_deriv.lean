@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_15.Thm_GlobalTheory_T_thetaKernelLift_converges_continuous_growth_deriv
 -- name    : GlobalTheory.T.thetaKernelLift_converges_continuous_growth_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:54:25.906173+00:00
 -- url     : https://prove2.me/theorems/d01503a7-26ed-58b1-aa95-2ad95a08bc3f

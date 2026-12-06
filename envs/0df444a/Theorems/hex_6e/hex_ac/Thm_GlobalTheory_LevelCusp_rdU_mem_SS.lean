@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ac.Thm_GlobalTheory_LevelCusp_rdU_mem_SS
 -- name    : GlobalTheory.LevelCusp.rdU_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:19:03.371288+00:00
 -- url     : https://prove2.me/theorems/6eac6f14-8d27-5cb0-a75c-b5d1c98c0ab2

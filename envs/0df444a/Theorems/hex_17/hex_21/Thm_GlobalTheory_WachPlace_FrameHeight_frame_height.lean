@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_21.Thm_GlobalTheory_WachPlace_FrameHeight_frame_height
 -- name    : GlobalTheory.WachPlace.FrameHeight.frame_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:53:44.68757+00:00
 -- url     : https://prove2.me/theorems/17215c11-0851-5d10-97cc-d640e81ecd87

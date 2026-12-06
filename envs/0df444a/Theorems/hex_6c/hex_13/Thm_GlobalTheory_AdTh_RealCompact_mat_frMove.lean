@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_13.Thm_GlobalTheory_AdTh_RealCompact_mat_frMove
 -- name    : GlobalTheory.AdTh.RealCompact.mat_frMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:18.471997+00:00
 -- url     : https://prove2.me/theorems/6c13d68d-bdca-5975-af8f-6186f352066a

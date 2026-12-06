@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f5.Thm_SubquadCutReach_Faster_lemma_3_2
 -- name    : SubquadCutReach.Faster.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T16:57:32.887084+00:00
 -- url     : https://prove2.me/theorems/c8f5a708-bbba-46f4-9eac-b39cce8bd8d2

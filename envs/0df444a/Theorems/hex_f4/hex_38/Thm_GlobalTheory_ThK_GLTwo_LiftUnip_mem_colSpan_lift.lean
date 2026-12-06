@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_38.Thm_GlobalTheory_ThK_GLTwo_LiftUnip_mem_colSpan_lift
 -- name    : GlobalTheory.ThK.GLTwo.LiftUnip.mem_colSpan_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:34.790725+00:00
 -- url     : https://prove2.me/theorems/f438ac45-e2bf-53a1-9fd2-182b67c874d4

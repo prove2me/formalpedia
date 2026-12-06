@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_96.Thm_GlobalTheory_ArchUniq_Coord_mul_realAd_eq_zero
 -- name    : GlobalTheory.ArchUniq.Coord.mul_realAd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:17.290822+00:00
 -- url     : https://prove2.me/theorems/5096e699-da34-5cea-9a7f-fe9f2cb5de5d

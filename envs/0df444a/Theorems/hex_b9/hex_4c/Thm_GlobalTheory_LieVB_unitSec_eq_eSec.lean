@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4c.Thm_GlobalTheory_LieVB_unitSec_eq_eSec
 -- name    : GlobalTheory.LieVB.unitSec_eq_eSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:29.029042+00:00
 -- url     : https://prove2.me/theorems/b94c5487-a340-580f-9e03-dab1b4d63adf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c9.Thm_GlobalTheory_PlaceInt_FormSum_sum_hv_formal_kernel
 -- name    : GlobalTheory.PlaceInt.FormSum.sum_hv_formal_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:33:08.598477+00:00
 -- url     : https://prove2.me/theorems/3dc99b4f-e512-5b8c-8368-7cbcfbdad3b7

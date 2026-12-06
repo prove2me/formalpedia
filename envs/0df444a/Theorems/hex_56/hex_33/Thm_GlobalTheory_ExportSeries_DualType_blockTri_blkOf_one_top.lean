@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_33.Thm_GlobalTheory_ExportSeries_DualType_blockTri_blkOf_one_top
 -- name    : GlobalTheory.ExportSeries.DualType.blockTri_blkOf_one_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:26.903591+00:00
 -- url     : https://prove2.me/theorems/5633cd60-494c-5155-bd6d-1cd392203552

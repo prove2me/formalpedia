@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_61.Thm_GlobalTheory_ThetaConst_exists_isLevWith_cover
 -- name    : GlobalTheory.ThetaConst.exists_isLevWith_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:30.310605+00:00
 -- url     : https://prove2.me/theorems/9261e4ca-bc53-591e-ab16-916867184862

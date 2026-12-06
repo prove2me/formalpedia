@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_27.Thm_GlobalTheory_ThK_GLTwo_LiftUnip_perp_lift
 -- name    : GlobalTheory.ThK.GLTwo.LiftUnip.perp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:40.072371+00:00
 -- url     : https://prove2.me/theorems/b02708d4-b589-5852-9f51-c876b357db96

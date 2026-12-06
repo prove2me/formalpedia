@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_45.Thm_GlobalTheory_LvT_Built_TopEq_ker_xiOver
 -- name    : GlobalTheory.LvT.Built.TopEq.ker_xiOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:40:31.555916+00:00
 -- url     : https://prove2.me/theorems/074543b5-a009-5207-bd73-2959f22ca390

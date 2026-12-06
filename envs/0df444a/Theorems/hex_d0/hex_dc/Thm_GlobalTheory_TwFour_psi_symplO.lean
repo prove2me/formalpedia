@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_dc.Thm_GlobalTheory_TwFour_psi_symplO
 -- name    : GlobalTheory.TwFour.psi_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:40.512543+00:00
 -- url     : https://prove2.me/theorems/d0dc04ed-60cc-5ffb-aee5-1e1d83d46bab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_32.Thm_GlobalTheory_PowGerm_lemmaBT_of_hodgeTate_chart
 -- name    : GlobalTheory.PowGerm.lemmaBT_of_hodgeTate_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:51.749316+00:00
 -- url     : https://prove2.me/theorems/7f32eb5c-0432-528d-8bf2-c9b9d4b1aa81

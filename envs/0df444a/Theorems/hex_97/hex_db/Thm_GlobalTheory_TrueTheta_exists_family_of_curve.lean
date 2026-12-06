@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_db.Thm_GlobalTheory_TrueTheta_exists_family_of_curve
 -- name    : GlobalTheory.TrueTheta.exists_family_of_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:12:30.001932+00:00
 -- url     : https://prove2.me/theorems/97db5028-1648-5e47-a0bd-822f37612b1d

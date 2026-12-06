@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a8.Thm_GlobalTheory_CompanionTheory_DualQuot_exists_subquotient_dual_nu
 -- name    : GlobalTheory.CompanionTheory.DualQuot.exists_subquotient_dual_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:03:43.603623+00:00
 -- url     : https://prove2.me/theorems/1da85dc7-1cbf-5af2-b08e-00e2547d12d4

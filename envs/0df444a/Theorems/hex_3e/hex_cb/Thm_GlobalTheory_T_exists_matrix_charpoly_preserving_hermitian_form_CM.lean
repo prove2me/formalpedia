@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cb.Thm_GlobalTheory_T_exists_matrix_charpoly_preserving_hermitian_form_CM
 -- name    : GlobalTheory.T.exists_matrix_charpoly_preserving_hermitian_form_CM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:50.526275+00:00
 -- url     : https://prove2.me/theorems/3ecb3091-9e30-5a87-83e2-a6c1efc0a204

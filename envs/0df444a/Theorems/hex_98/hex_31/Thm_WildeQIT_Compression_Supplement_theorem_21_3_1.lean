@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_31.Thm_WildeQIT_Compression_Supplement_theorem_21_3_1
 -- name    : WildeQIT.Compression.Supplement.theorem_21_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T04:18:20.295853+00:00
 -- url     : https://prove2.me/theorems/9831800b-940e-5d34-a969-6c5654861602

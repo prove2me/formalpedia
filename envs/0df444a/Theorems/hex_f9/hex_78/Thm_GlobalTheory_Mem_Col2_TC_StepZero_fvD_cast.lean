@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_GlobalTheory_Mem_Col2_TC_StepZero_fvD_cast
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.fvD_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:54.892665+00:00
 -- url     : https://prove2.me/theorems/f97816b0-321f-54a9-bf67-ef9f2c435109

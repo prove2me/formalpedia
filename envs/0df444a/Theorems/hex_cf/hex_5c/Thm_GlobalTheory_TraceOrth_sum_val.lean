@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5c.Thm_GlobalTheory_TraceOrth_sum_val
 -- name    : GlobalTheory.TraceOrth.sum_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:02.327888+00:00
 -- url     : https://prove2.me/theorems/cf5c2eb2-b62c-52b4-a053-646f73a11478

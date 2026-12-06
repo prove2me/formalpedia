@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f7.Thm_GlobalTheory_KernelSum_sum_ker_eq_card_mul
 -- name    : GlobalTheory.KernelSum.sum_ker_eq_card_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:30.246642+00:00
 -- url     : https://prove2.me/theorems/f3f75844-7ef7-5368-839f-b64bdb3a8ef3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bc.Thm_GlobalTheory_ArchSch_OrthPlane_form_swap
 -- name    : GlobalTheory.ArchSch.OrthPlane.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:16.369598+00:00
 -- url     : https://prove2.me/theorems/e3bc8df8-ef86-5384-ad40-a21c60eb5194

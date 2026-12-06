@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f5.Thm_GlobalTheory_ThPShape_red_point
 -- name    : GlobalTheory.ThPShape.red_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:11:09.649529+00:00
 -- url     : https://prove2.me/theorems/f2f5851e-7d3f-5056-b33c-a3054364125e

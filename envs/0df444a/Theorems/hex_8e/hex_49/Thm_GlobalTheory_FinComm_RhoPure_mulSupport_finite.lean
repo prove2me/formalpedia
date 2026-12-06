@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_49.Thm_GlobalTheory_FinComm_RhoPure_mulSupport_finite
 -- name    : GlobalTheory.FinComm.RhoPure.mulSupport_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:26.354972+00:00
 -- url     : https://prove2.me/theorems/8e49f9a0-1b67-5ec5-be97-43f1c2746cba

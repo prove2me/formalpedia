@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_13.Thm_GroundTheory_Automorphic_GKTensor_GKLModule_nonempty_decomposition
 -- name    : GroundTheory.Automorphic.GKTensor.GKLModule.nonempty_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T08:00:42.303324+00:00
 -- url     : https://prove2.me/theorems/1f13a2f8-6138-5666-a8d8-3d721e90cd8c

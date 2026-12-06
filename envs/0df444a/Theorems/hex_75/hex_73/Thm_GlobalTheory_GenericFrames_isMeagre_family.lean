@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_73.Thm_GlobalTheory_GenericFrames_isMeagre_family
 -- name    : GlobalTheory.GenericFrames.isMeagre_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:15:38.799557+00:00
 -- url     : https://prove2.me/theorems/75733563-3bcf-5536-8cd2-1bfcbe858e38

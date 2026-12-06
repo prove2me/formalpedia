@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_eb.Thm_CompactRouting_Labeled_lemma_21
 -- name    : CompactRouting.Labeled.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:07:40.849592+00:00
 -- url     : https://prove2.me/theorems/65ebe6c2-c0ed-49c2-9767-5433360d7916

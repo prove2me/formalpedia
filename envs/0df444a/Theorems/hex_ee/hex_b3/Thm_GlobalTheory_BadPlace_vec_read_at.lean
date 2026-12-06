@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b3.Thm_GlobalTheory_BadPlace_vec_read_at
 -- name    : GlobalTheory.BadPlace.vec_read_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:15.221566+00:00
 -- url     : https://prove2.me/theorems/eeb32d35-cbd6-5fd3-8c05-c55bc2f14331

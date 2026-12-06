@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_03.Thm_GlobalTheory_symmetric_cocycle_is_coboundary_mod
 -- name    : GlobalTheory.symmetric_cocycle_is_coboundary_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:07.794768+00:00
 -- url     : https://prove2.me/theorems/0103f5a7-8197-560f-960b-b6876918f332

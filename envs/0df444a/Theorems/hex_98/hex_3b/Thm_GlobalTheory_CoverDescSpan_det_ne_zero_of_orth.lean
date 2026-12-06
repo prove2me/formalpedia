@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3b.Thm_GlobalTheory_CoverDescSpan_det_ne_zero_of_orth
 -- name    : GlobalTheory.CoverDescSpan.det_ne_zero_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:00.67869+00:00
 -- url     : https://prove2.me/theorems/983b8f79-88f3-57c6-b6eb-67f5e2a60602

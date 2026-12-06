@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fb.Thm_GlobalTheory_HeckeVacuum_exists_halfReps
 -- name    : GlobalTheory.HeckeVacuum.exists_halfReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:35.591214+00:00
 -- url     : https://prove2.me/theorems/19fb63d3-e347-523c-8e68-66a48e7c9d6d

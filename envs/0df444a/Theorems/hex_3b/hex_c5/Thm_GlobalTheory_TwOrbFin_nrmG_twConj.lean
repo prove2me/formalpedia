@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c5.Thm_GlobalTheory_TwOrbFin_nrmG_twConj
 -- name    : GlobalTheory.TwOrbFin.nrmG_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:11.391591+00:00
 -- url     : https://prove2.me/theorems/3bc50949-3e4d-57e9-82cf-52cb026587c6

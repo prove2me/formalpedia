@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a1.Thm_GlobalTheory_IoExtremal_om_pt
 -- name    : GlobalTheory.IoExtremal.om_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:11:57.70207+00:00
 -- url     : https://prove2.me/theorems/11a1f400-7410-57d0-85d7-3af89ae2b105

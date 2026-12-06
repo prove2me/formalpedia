@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fe.Thm_P2M_GroundTheory_Heights__Heights_Inter_BaseChange_of_remaining_e8290117f95b
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_BaseChange_of_remaining_e8290117f95b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:40:56.184332+00:00
 -- url     : https://prove2.me/theorems/05fec7fd-88ac-5c0d-88d6-80f99f1c54cf

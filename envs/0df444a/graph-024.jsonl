@@ -70864,9 +70864,9 @@
 {"parent": "MultStretchAPASP.Weighted.lemma_5_16", "child": "MultStretchAPASP_Weighted_Graph", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.lemma_5_16", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.lemma_5_16", "child": "MultStretchAPASP_Weighted_OmegaExp", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.lemma_5_4", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.lemma_5_4", "child": "MultStretchAPASP_Weighted_Graph", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.lemma_5_4", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
+{"parent": "MultStretchAPASP.Weighted.lemma_5_4", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.lemma_5_4", "child": "MultStretchAPASP_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.lemma_5_4", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["solution", "statement"]}
 {"parent": "MultStretchAPASP.Weighted.lemma_5_5", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.lemma_5_5", "child": "MultStretchAPASP_Weighted_Graph", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.lemma_5_5", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
@@ -70897,7 +70897,7 @@
 {"parent": "MultStretchAPASP.Weighted.observation_5_10", "child": "DynConnWC_Program", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_10", "child": "MinKCutII_Main_Runs", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_10", "child": "MultStretchAPASP_Weighted_OmegaExp", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_5_2", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_5_2", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["solution", "statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_9", "child": "DynConnWC_Program", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_9", "child": "MinKCutII_Main_Runs", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_9", "child": "MultStretchAPASP_Weighted_OmegaExp", "via": ["statement"]}

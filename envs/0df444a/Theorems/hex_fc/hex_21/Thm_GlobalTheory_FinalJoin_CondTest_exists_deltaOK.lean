@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_21.Thm_GlobalTheory_FinalJoin_CondTest_exists_deltaOK
 -- name    : GlobalTheory.FinalJoin.CondTest.exists_deltaOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:19:50.517692+00:00
 -- url     : https://prove2.me/theorems/fc21c950-deb7-582a-aaec-b894ee9c412c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_GlobalTheory_CompactFockAction_exp_twist_int
 -- name    : GlobalTheory.CompactFockAction.exp_twist_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:48:33.950258+00:00
 -- url     : https://prove2.me/theorems/4a6ba0d3-4743-514e-9c1d-da483a4391a4

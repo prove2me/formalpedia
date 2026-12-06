@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_70.Thm_GlobalTheory_RunJoin_exists_genOK
 -- name    : GlobalTheory.RunJoin.exists_genOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:09.10584+00:00
 -- url     : https://prove2.me/theorems/60706b6b-ab97-5c3c-bf3f-5bde246e5851

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_78.Thm_GlobalTheory_HeisDerivArch_actsD_heisLine_heisD
 -- name    : GlobalTheory.HeisDerivArch.actsD_heisLine_heisD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:40.975766+00:00
 -- url     : https://prove2.me/theorems/4a7863f8-0c62-5bae-a47b-c0d2b0e14b1f

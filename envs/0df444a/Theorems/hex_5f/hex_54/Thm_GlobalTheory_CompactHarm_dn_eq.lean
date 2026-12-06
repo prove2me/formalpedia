@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_54.Thm_GlobalTheory_CompactHarm_dn_eq
 -- name    : GlobalTheory.CompactHarm.dn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:01.73626+00:00
 -- url     : https://prove2.me/theorems/5f54615d-eda3-521c-89bf-67bfdd2013c1

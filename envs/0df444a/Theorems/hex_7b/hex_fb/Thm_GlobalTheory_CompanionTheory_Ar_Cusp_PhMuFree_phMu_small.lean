@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_PhMuFree_phMu_small
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.PhMuFree.phMu_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:57.301487+00:00
 -- url     : https://prove2.me/theorems/7bfbef00-85cd-5b46-8f96-d2e63e1d34fb

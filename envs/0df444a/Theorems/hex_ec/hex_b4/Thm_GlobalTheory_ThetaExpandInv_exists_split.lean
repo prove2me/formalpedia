@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b4.Thm_GlobalTheory_ThetaExpandInv_exists_split
 -- name    : GlobalTheory.ThetaExpandInv.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:04.137869+00:00
 -- url     : https://prove2.me/theorems/ecb47f1f-4fa7-58ca-be5f-5134387e4e5a

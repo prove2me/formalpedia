@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c9.Thm_GlobalTheory_ArchSch_symp_dual_iso
 -- name    : GlobalTheory.ArchSch.symp_dual_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:03.433687+00:00
 -- url     : https://prove2.me/theorems/bec950aa-d25d-5e58-867b-f16177aee25f

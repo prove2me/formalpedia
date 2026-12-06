@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_15.Thm_GlobalTheory_DefTransfer_LatMove_exists_move
 -- name    : GlobalTheory.DefTransfer.LatMove.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:37.925476+00:00
 -- url     : https://prove2.me/theorems/2b15b52d-bef2-5d0f-89da-3888a28327c8

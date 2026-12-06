@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4a.Thm_GlobalTheory_StdUnn_LeftInvSect_mat_one
 -- name    : GlobalTheory.StdUnn.LeftInvSect.mat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:46.304021+00:00
 -- url     : https://prove2.me/theorems/894a23f8-9bd8-5907-bf6d-16de541ee7e6

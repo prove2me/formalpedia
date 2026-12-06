@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_GlobalTheory_MixedLagrXPlain_piece_ii
 -- name    : GlobalTheory.MixedLagrXPlain.piece_ii
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:01.058206+00:00
 -- url     : https://prove2.me/theorems/de04cf88-0a2e-52fa-b04b-978b1f8407a9

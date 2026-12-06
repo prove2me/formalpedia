@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ca.Thm_GlobalTheory_ThetaExpandInv_incM_mul_transpose
 -- name    : GlobalTheory.ThetaExpandInv.incM_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:23.27541+00:00
 -- url     : https://prove2.me/theorems/dcca482f-86a2-5672-8b32-bfd2ce02c63a

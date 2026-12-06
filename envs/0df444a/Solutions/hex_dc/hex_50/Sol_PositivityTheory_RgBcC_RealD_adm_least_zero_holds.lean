@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PositivityTheory.RgBcC.RealD.adm_least_zero_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T05:38:01.54171+00:00
+-- url     : https://prove2.me/submissions/9e6f2ef1-5096-4e3f-877a-db7bce4f0891
+
+import Definitions.hex_ef.hex_9b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_DiracOfDiracZeroModule
+import Definitions.hex_43.hex_65.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiagonalMemUnitary
+import Definitions.hex_45.hex_40.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormSqLeDominantRearrangement
+import Definitions.hex_50.hex_24.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HighestTermLemmaReal
+import Definitions.hex_9a.hex_30.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_N2TopReal
+import Definitions.hex_c2.hex_95.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_DiracInequalityKTypes
+import Theorems.hex_82.hex_53.Thm_PositivityTheory_RgBcC_RealD_dirac_inequality_k_types
+import Theorems.hex_59.hex_c4.Thm_GlobalTheory_CompanionTheory_DiracKType0_dirac_inequality_k_types
+import Theorems.hex_a0.hex_fd.Thm_GlobalTheory_CompanionTheory_MultOne_WeightSumTopTypes_n2T
+import Theorems.hex_f1.hex_d4.Thm_GlobalTheory_CompanionTheory_SpinBound_lemmaHT
+import Theorems.hex_e5.hex_65.Thm_PositivityTheory_RgBcC_RealD_adm_least_zero_of_dirac
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC PositivityTheory.RgBcC.RealD
+namespace PositivityTheory.RgBcC.RealD
+theorem _root_.solution : AdmLeast0 :=
+  adm_least_zero_of_dirac GlobalTheory.CompanionTheory.MultOne.WeightSumTopTypes.n2T dirac_inequality_k_types GlobalTheory.CompanionTheory.SpinBound.lemmaHT
+end PositivityTheory.RgBcC.RealD

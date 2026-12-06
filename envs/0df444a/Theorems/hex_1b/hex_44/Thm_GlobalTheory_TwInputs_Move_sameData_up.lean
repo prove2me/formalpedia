@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_44.Thm_GlobalTheory_TwInputs_Move_sameData_up
 -- name    : GlobalTheory.TwInputs.Move.sameData_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:24.638591+00:00
 -- url     : https://prove2.me/theorems/1b44eb13-9eda-5904-9829-7c6a9c09983f

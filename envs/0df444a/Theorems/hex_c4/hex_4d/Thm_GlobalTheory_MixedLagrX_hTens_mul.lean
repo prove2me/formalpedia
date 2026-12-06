@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4d.Thm_GlobalTheory_MixedLagrX_hTens_mul
 -- name    : GlobalTheory.MixedLagrX.hTens_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:34.62493+00:00
 -- url     : https://prove2.me/theorems/c44d79d7-3852-58d7-9cb1-e6fdd111f1f9

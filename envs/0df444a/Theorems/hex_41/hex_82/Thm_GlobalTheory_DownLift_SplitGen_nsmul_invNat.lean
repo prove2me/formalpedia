@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_82.Thm_GlobalTheory_DownLift_SplitGen_nsmul_invNat
 -- name    : GlobalTheory.DownLift.SplitGen.nsmul_invNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:32.516946+00:00
 -- url     : https://prove2.me/theorems/41822b0a-59b4-5601-b40b-440be53ae5b5

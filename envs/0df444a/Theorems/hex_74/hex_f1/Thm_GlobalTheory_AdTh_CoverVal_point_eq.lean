@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f1.Thm_GlobalTheory_AdTh_CoverVal_point_eq
 -- name    : GlobalTheory.AdTh.CoverVal.point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:39:07.694287+00:00
 -- url     : https://prove2.me/theorems/74f122e4-aa34-557b-b128-4fc87cda0145

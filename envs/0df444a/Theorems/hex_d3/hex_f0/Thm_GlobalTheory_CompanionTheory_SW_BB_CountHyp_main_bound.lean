@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f0.Thm_GlobalTheory_CompanionTheory_SW_BB_CountHyp_main_bound
 -- name    : GlobalTheory.CompanionTheory.SW.BB.CountHyp.main_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T15:02:03.230537+00:00
 -- url     : https://prove2.me/theorems/d3f0b589-17b8-5cef-9ac0-a212b0f2ed74

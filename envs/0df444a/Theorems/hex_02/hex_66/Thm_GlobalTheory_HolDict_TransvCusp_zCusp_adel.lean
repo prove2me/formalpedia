@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_66.Thm_GlobalTheory_HolDict_TransvCusp_zCusp_adel
 -- name    : GlobalTheory.HolDict.TransvCusp.zCusp_adel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:10.659061+00:00
 -- url     : https://prove2.me/theorems/0266c946-23fc-5349-97ae-0552f81cb01e

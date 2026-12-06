@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_83.Thm_GlobalTheory_SchrPairing_coe_schrSch
 -- name    : GlobalTheory.SchrPairing.coe_schrSch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:42.166454+00:00
 -- url     : https://prove2.me/theorems/b1833273-af60-519d-9c15-b9bb622fa350

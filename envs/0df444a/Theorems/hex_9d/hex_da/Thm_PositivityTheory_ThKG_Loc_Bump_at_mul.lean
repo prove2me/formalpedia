@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_da.Thm_PositivityTheory_ThKG_Loc_Bump_at_mul
 -- name    : PositivityTheory.ThKG.Loc.Bump.at_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:34:39.14229+00:00
 -- url     : https://prove2.me/theorems/9ddaff35-7fa5-5288-a948-816a4d63cff3

@@ -55737,8 +55737,8 @@
 {"parent": "FSS23105365.word_sampling", "child": "FSS23105365_FiniteState", "via": ["solution", "statement"]}
 {"parent": "FSS23105365_DFARun", "child": "FSS23105365_FiniteState", "via": ["statement"]}
 {"parent": "FSS23105365_FiniteState", "child": "FSS23105365_Circuits", "via": ["statement"]}
-{"parent": "FTConnOracle.Main.claim_4_1", "child": "FTConnOracle_Main_Expander", "via": ["statement"]}
-{"parent": "FTConnOracle.Main.claim_4_1", "child": "FTConnOracle_Main_Oracle", "via": ["statement"]}
+{"parent": "FTConnOracle.Main.claim_4_1", "child": "FTConnOracle_Main_Expander", "via": ["solution", "statement"]}
+{"parent": "FTConnOracle.Main.claim_4_1", "child": "FTConnOracle_Main_Oracle", "via": ["solution", "statement"]}
 {"parent": "FTConnOracle.Main.claim_4_5", "child": "FTConnOracle_Main_Expander", "via": ["statement"]}
 {"parent": "FTConnOracle.Main.claim_4_5", "child": "FTConnOracle_Main_Mask", "via": ["statement"]}
 {"parent": "FTConnOracle.Main.claim_4_5", "child": "FTConnOracle_Main_Oracle", "via": ["statement"]}

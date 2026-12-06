@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e0.Thm_GlobalTheory_ThetaNeZero_exists_jet_ne_zero
 -- name    : GlobalTheory.ThetaNeZero.exists_jet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:39.345633+00:00
 -- url     : https://prove2.me/theorems/9ce06d8a-335b-5165-96cd-53f951fbd6b3

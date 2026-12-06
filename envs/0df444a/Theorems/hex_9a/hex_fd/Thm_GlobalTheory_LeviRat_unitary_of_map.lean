@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fd.Thm_GlobalTheory_LeviRat_unitary_of_map
 -- name    : GlobalTheory.LeviRat.unitary_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:31.84383+00:00
 -- url     : https://prove2.me/theorems/9afd8852-a0fb-50c7-9b9a-1dbc9eadb210

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_24.Thm_GroundTheory_Automorphic_CuspidalSpectrum_eq_integral_of_integrated_eq
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.eq_integral_of_integrated_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:15.45878+00:00
 -- url     : https://prove2.me/theorems/2524a335-f59e-5a94-9af6-99bf8ea7a69e

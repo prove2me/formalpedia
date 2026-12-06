@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_31.Thm_GlobalTheory_KerT_PStd_pTerm_std
 -- name    : GlobalTheory.KerT.PStd.pTerm_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:24:02.6636+00:00
 -- url     : https://prove2.me/theorems/9a315bbc-3e28-527f-8078-731a1f12aaeb

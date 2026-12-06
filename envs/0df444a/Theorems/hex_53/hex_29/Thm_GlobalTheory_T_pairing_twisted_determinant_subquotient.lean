@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_29.Thm_GlobalTheory_T_pairing_twisted_determinant_subquotient
 -- name    : GlobalTheory.T.pairing_twisted_determinant_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:47.3664+00:00
 -- url     : https://prove2.me/theorems/53293987-a09d-58ac-b2da-ba3767788a89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b8.Thm_UpperTheory_One_M_New_sphGood
 -- name    : UpperTheory.One.M.New.sphGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:02.386872+00:00
 -- url     : https://prove2.me/theorems/07b86ca9-8cf2-5449-b2e5-913235552a7b

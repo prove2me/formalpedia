@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_89.Thm_GlobalTheory_ClsVal_Reach_exists_lift_of_reached
 -- name    : GlobalTheory.ClsVal.Reach.exists_lift_of_reached
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:32:49.029741+00:00
 -- url     : https://prove2.me/theorems/768929e6-6bd8-58e0-80e5-c1115212ba13

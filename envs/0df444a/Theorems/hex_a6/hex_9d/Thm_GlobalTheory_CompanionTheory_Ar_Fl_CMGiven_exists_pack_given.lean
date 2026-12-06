@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_Fl_CMGiven_exists_pack_given
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.CMGiven.exists_pack_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:44:16.358954+00:00
 -- url     : https://prove2.me/theorems/a69df188-e1e4-5fc6-a2e2-14b6633afc03

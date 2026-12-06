@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_GlobalTheory_StdPar_PlaneStep_mem_colSpan_succ
 -- name    : GlobalTheory.StdPar.PlaneStep.mem_colSpan_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:19.658481+00:00
 -- url     : https://prove2.me/theorems/4f901a49-9b92-575e-8b2a-f7d2864b935c

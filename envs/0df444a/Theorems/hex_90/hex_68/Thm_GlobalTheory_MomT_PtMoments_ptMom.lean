@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_68.Thm_GlobalTheory_MomT_PtMoments_ptMom
 -- name    : GlobalTheory.MomT.PtMoments.ptMom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:26:24.725123+00:00
 -- url     : https://prove2.me/theorems/9068c0c7-f0d6-5eab-ad44-3d5ae9b73dc0

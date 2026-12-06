@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_94.Thm_GlobalTheory_TwInputs_Move_KsIso_bc_apply
 -- name    : GlobalTheory.TwInputs.Move.KsIso.bc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:18.061944+00:00
 -- url     : https://prove2.me/theorems/db9460ed-f6e7-5ae4-ba2e-a765cd82004f

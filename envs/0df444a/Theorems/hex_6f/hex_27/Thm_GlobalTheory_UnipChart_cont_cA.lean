@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_27.Thm_GlobalTheory_UnipChart_cont_cA
 -- name    : GlobalTheory.UnipChart.cont_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:13.107916+00:00
 -- url     : https://prove2.me/theorems/6f27734e-fd73-5626-b4e8-2e1bffa6a5f7

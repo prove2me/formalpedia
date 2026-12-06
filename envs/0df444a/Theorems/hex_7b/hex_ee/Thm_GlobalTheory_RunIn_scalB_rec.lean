@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ee.Thm_GlobalTheory_RunIn_scalB_rec
 -- name    : GlobalTheory.RunIn.scalB_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:13.97239+00:00
 -- url     : https://prove2.me/theorems/7bee2a32-3526-505d-9d7c-5eca18eebe06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b2.Thm_GlobalTheory_T_continuous_involutive_local_transpose_inverse
 -- name    : GlobalTheory.T.continuous_involutive_local_transpose_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:39.400272+00:00
 -- url     : https://prove2.me/theorems/1bb2f2cd-1f8e-5046-afb2-cab0f815d6dd

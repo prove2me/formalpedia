@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a3.Thm_GlobalTheory_ExportSeries_DualType_prod_allP
 -- name    : GlobalTheory.ExportSeries.DualType.prod_allP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:44.421338+00:00
 -- url     : https://prove2.me/theorems/58a3cd6e-fd29-573a-8bac-479940d805bd

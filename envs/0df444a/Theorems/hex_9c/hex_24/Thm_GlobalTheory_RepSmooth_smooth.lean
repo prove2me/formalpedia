@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_24.Thm_GlobalTheory_RepSmooth_smooth
 -- name    : GlobalTheory.RepSmooth.smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:05.504165+00:00
 -- url     : https://prove2.me/theorems/9c246eca-8029-5ea3-9ce9-354ac09b68bb

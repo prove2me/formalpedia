@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6c.Thm_MinCostArbPacking_Main_lemma_3_3
 -- name    : MinCostArbPacking.Main.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:42:27.894603+00:00
 -- url     : https://prove2.me/theorems/d96c89f9-1354-403d-8ff8-39a5ec193615

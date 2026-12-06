@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_af.Thm_GlobalTheory_WachRoots_frame_at_root
 -- name    : GlobalTheory.WachRoots.frame_at_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:50.560151+00:00
 -- url     : https://prove2.me/theorems/13af116f-9881-5943-87ec-ee030fe00630

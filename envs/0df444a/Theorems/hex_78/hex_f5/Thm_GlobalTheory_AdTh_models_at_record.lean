@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f5.Thm_GlobalTheory_AdTh_models_at_record
 -- name    : GlobalTheory.AdTh.models_at_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:04:37.226959+00:00
 -- url     : https://prove2.me/theorems/78f57590-4306-5628-9b6c-643873f85eb6

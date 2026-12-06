@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2c.Thm_Cmp6_cD_gal
 -- name    : Cmp6.cD_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:13:07.226555+00:00
 -- url     : https://prove2.me/theorems/4e2c6a60-66e7-5687-a9fc-10adaf9a74e5

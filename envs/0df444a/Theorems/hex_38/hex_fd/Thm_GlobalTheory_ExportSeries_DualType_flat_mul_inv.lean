@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fd.Thm_GlobalTheory_ExportSeries_DualType_flat_mul_inv
 -- name    : GlobalTheory.ExportSeries.DualType.flat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:54.881327+00:00
 -- url     : https://prove2.me/theorems/38fd5ffc-1fb1-5311-88d5-e4a97ebc765c

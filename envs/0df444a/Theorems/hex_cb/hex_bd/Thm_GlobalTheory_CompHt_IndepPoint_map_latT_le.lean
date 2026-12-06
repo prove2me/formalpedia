@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_bd.Thm_GlobalTheory_CompHt_IndepPoint_map_latT_le
 -- name    : GlobalTheory.CompHt.IndepPoint.map_latT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:00.419949+00:00
 -- url     : https://prove2.me/theorems/cbbd6579-7c1f-5a12-a98a-ac132c037c27

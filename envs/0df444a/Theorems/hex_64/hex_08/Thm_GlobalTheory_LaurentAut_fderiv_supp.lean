@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_08.Thm_GlobalTheory_LaurentAut_fderiv_supp
 -- name    : GlobalTheory.LaurentAut.fderiv_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:02.837063+00:00
 -- url     : https://prove2.me/theorems/64087b9c-d10d-5c42-9895-6c55c11c655a

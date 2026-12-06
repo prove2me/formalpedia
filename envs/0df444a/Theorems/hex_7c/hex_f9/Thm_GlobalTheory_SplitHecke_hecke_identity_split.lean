@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f9.Thm_GlobalTheory_SplitHecke_hecke_identity_split
 -- name    : GlobalTheory.SplitHecke.hecke_identity_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:05.182232+00:00
 -- url     : https://prove2.me/theorems/7cf95708-9813-5cb1-859f-feb8fd9ae5fd

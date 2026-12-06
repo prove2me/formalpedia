@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f3.Thm_GlobalTheory_Unfold_RowCls_nonGeneric_terms_same_coset_corank_one
 -- name    : GlobalTheory.Unfold.RowCls.nonGeneric_terms_same_coset_corank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:29.855861+00:00
 -- url     : https://prove2.me/theorems/d6f36677-f66b-5647-bbc6-d0bcf3d8f869

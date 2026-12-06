@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e8.Thm_GlobalTheory_AdelicCoord_coord
 -- name    : GlobalTheory.AdelicCoord.coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:51.772488+00:00
 -- url     : https://prove2.me/theorems/91e8a224-ebef-5118-92f3-734cc78014b7

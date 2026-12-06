@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_91.Thm_GlobalTheory_RaiseGen_fis_zero_left
 -- name    : GlobalTheory.RaiseGen.fis_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:21.545689+00:00
 -- url     : https://prove2.me/theorems/099115f2-3ed2-58b5-bfb5-972107a681d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_42.Thm_GlobalTheory_TypeSum_CoefRep_exists_rewrite
 -- name    : GlobalTheory.TypeSum.CoefRep.exists_rewrite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:48:30.055012+00:00
 -- url     : https://prove2.me/theorems/3c4243f9-ed4e-50db-804c-78a86918675c

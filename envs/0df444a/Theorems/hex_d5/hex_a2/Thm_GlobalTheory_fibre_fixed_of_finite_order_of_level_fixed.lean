@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a2.Thm_GlobalTheory_fibre_fixed_of_finite_order_of_level_fixed
 -- name    : GlobalTheory.fibre_fixed_of_finite_order_of_level_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:24.290424+00:00
 -- url     : https://prove2.me/theorems/d5a255ba-cc9e-5cc2-a76c-f89563ee06ec

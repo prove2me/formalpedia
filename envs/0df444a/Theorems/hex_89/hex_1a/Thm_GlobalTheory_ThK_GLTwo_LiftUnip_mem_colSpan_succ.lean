@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1a.Thm_GlobalTheory_ThK_GLTwo_LiftUnip_mem_colSpan_succ
 -- name    : GlobalTheory.ThK.GLTwo.LiftUnip.mem_colSpan_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:07.12472+00:00
 -- url     : https://prove2.me/theorems/891ab7f8-d935-583d-bdde-e1192e8bc53b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_27.Thm_PathCount2k_lemma_2_1
 -- name    : PathCount2k.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:44:09.977123+00:00
 -- url     : https://prove2.me/theorems/032793ef-d8b6-41cf-91fd-a402724df894

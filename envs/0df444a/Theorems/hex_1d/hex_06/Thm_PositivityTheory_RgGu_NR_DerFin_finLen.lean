@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_06.Thm_PositivityTheory_RgGu_NR_DerFin_finLen
 -- name    : PositivityTheory.RgGu.NR.DerFin.finLen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:05:00.62021+00:00
 -- url     : https://prove2.me/theorems/1d0614ba-1e6d-554d-886a-b047fb9b859c

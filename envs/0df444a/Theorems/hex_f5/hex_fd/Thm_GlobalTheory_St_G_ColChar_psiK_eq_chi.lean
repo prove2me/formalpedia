@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fd.Thm_GlobalTheory_St_G_ColChar_psiK_eq_chi
 -- name    : GlobalTheory.St.G.ColChar.psiK_eq_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:21.353936+00:00
 -- url     : https://prove2.me/theorems/f5fd1bbf-ae81-5762-85db-1a7322425c34

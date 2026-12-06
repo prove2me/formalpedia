@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_76.Thm_GlobalTheory_Hk3_locPair_act_vac_comb
 -- name    : GlobalTheory.Hk3.locPair_act_vac_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:51:43.132101+00:00
 -- url     : https://prove2.me/theorems/4576c59a-1ab7-5a5a-b056-4bfb727c8aca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_67.Thm_PositivityTheory_ThKCT_Ad_finite_projection_mixed_point
 -- name    : PositivityTheory.ThKCT.Ad.finite_projection_mixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:31.96874+00:00
 -- url     : https://prove2.me/theorems/3d6784ca-b954-561c-96e5-76b3664619ed

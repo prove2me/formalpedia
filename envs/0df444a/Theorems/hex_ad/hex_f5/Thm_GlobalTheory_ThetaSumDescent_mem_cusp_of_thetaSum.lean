@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f5.Thm_GlobalTheory_ThetaSumDescent_mem_cusp_of_thetaSum
 -- name    : GlobalTheory.ThetaSumDescent.mem_cusp_of_thetaSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:54:51.368561+00:00
 -- url     : https://prove2.me/theorems/adf58f63-d2bf-5ef6-a0ea-037bfadb4d3f

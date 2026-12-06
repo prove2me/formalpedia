@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7b.Thm_GlobalTheory_LeviFrame_levi_inv_alg
 -- name    : GlobalTheory.LeviFrame.levi_inv_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:56.909176+00:00
 -- url     : https://prove2.me/theorems/1a7baeae-5f61-5a61-b9bf-ab9bfae1e238

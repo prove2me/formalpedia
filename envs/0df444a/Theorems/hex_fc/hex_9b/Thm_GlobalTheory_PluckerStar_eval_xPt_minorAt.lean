@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9b.Thm_GlobalTheory_PluckerStar_eval_xPt_minorAt
 -- name    : GlobalTheory.PluckerStar.eval_xPt_minorAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:45.853241+00:00
 -- url     : https://prove2.me/theorems/fc9b2f2c-00ae-57d2-8ff6-8e370da0f3e8

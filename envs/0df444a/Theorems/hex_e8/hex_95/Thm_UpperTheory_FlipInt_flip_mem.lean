@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_95.Thm_UpperTheory_FlipInt_flip_mem
 -- name    : UpperTheory.FlipInt.flip_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:00.783508+00:00
 -- url     : https://prove2.me/theorems/e8958f13-d8ce-5728-bf18-9976c91f32cf

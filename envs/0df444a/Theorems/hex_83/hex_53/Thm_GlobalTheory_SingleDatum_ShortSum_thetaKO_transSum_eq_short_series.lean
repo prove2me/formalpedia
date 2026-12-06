@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_53.Thm_GlobalTheory_SingleDatum_ShortSum_thetaKO_transSum_eq_short_series
 -- name    : GlobalTheory.SingleDatum.ShortSum.thetaKO_transSum_eq_short_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:56:45.92525+00:00
 -- url     : https://prove2.me/theorems/8353c8d5-b902-51f7-bfbd-a26ea1b7406e

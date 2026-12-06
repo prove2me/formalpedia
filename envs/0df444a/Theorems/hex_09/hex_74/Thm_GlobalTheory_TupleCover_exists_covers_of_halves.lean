@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_74.Thm_GlobalTheory_TupleCover_exists_covers_of_halves
 -- name    : GlobalTheory.TupleCover.exists_covers_of_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:08.609484+00:00
 -- url     : https://prove2.me/theorems/0974b673-83e8-59fe-8a0a-8f2acb25434d

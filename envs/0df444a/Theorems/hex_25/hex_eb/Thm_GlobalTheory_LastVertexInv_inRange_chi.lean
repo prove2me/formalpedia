@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_GlobalTheory_LastVertexInv_inRange_chi
 -- name    : GlobalTheory.LastVertexInv.inRange_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:43.371151+00:00
 -- url     : https://prove2.me/theorems/25eb5bbb-27f5-5c52-a21a-36c8aa7f862c

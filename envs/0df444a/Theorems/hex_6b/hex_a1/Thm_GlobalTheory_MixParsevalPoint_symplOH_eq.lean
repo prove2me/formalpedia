@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a1.Thm_GlobalTheory_MixParsevalPoint_symplOH_eq
 -- name    : GlobalTheory.MixParsevalPoint.symplOH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:20.654503+00:00
 -- url     : https://prove2.me/theorems/6ba11103-b6a7-58ad-aa7d-4937c7d48287

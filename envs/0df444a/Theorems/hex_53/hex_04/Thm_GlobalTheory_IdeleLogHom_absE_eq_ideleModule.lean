@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_04.Thm_GlobalTheory_IdeleLogHom_absE_eq_ideleModule
 -- name    : GlobalTheory.IdeleLogHom.absE_eq_ideleModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:20.530469+00:00
 -- url     : https://prove2.me/theorems/5304051c-89bd-5d8e-a8af-813b4b462aee

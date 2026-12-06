@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d4.Thm_GlobalTheory_T_adelic_schwartz_function_factorizable_sum
 -- name    : GlobalTheory.T.adelic_schwartz_function_factorizable_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:00:03.895162+00:00
 -- url     : https://prove2.me/theorems/4bd43ed4-40d7-5550-9571-854b6fdb0455

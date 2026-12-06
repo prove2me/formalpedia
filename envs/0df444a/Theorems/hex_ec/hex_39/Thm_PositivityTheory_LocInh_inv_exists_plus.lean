@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_39.Thm_PositivityTheory_LocInh_inv_exists_plus
 -- name    : PositivityTheory.LocInh.inv_exists_plus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:03.257639+00:00
 -- url     : https://prove2.me/theorems/ec39e9cf-cd2f-5030-a334-6c2741aed775

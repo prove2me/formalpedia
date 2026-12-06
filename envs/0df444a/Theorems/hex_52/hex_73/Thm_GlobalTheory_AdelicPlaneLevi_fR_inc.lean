@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_GlobalTheory_AdelicPlaneLevi_fR_inc
 -- name    : GlobalTheory.AdelicPlaneLevi.fR_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:46:59.129192+00:00
 -- url     : https://prove2.me/theorems/5273e271-7be6-52c1-80d0-bb21c2c73d74

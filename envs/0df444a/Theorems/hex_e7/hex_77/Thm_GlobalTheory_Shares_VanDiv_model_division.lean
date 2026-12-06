@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_Shares_VanDiv_model_division
 -- name    : GlobalTheory.Shares.VanDiv.model_division
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:20.442647+00:00
 -- url     : https://prove2.me/theorems/e777b6d7-fdb4-5894-ba04-764b9045defa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bc.Thm_GlobalTheory_UnipMean_coord_surj
 -- name    : GlobalTheory.UnipMean.coord_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:25.301642+00:00
 -- url     : https://prove2.me/theorems/30bc5839-18fb-551c-bcaf-02e08ef51128

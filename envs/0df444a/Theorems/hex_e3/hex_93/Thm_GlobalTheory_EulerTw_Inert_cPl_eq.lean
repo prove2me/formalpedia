@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_93.Thm_GlobalTheory_EulerTw_Inert_cPl_eq
 -- name    : GlobalTheory.EulerTw.Inert.cPl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:08.186115+00:00
 -- url     : https://prove2.me/theorems/e393acd3-08de-558e-8d5b-d89861d7aa32

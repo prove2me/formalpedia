@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c7.Thm_GlobalTheory_ExtCore_exists_coreJ
 -- name    : GlobalTheory.ExtCore.exists_coreJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:48.904484+00:00
 -- url     : https://prove2.me/theorems/f3c79091-3b49-5d2c-8d4b-95eda5574604

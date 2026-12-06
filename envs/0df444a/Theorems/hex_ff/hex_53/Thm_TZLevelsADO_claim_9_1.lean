@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_53.Thm_TZLevelsADO_claim_9_1
 -- name    : TZLevelsADO.claim_9_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:50:09.137203+00:00
 -- url     : https://prove2.me/theorems/ff5368e6-26ca-446a-8aaa-baa44d8a14b3

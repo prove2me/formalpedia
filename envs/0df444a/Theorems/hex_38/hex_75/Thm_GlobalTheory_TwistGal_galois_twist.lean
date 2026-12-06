@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_75.Thm_GlobalTheory_TwistGal_galois_twist
 -- name    : GlobalTheory.TwistGal.galois_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:55.115583+00:00
 -- url     : https://prove2.me/theorems/3875de8f-3a55-5469-8318-efd9c887776f

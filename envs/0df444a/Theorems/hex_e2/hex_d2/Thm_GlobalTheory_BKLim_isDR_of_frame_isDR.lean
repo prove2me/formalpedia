@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d2.Thm_GlobalTheory_BKLim_isDR_of_frame_isDR
 -- name    : GlobalTheory.BKLim.isDR_of_frame_isDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:20:17.028097+00:00
 -- url     : https://prove2.me/theorems/e2d2fe4d-17c2-57ba-8cbf-5a930b8a38c6

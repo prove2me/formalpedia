@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d9.Thm_GlobalTheory_AdelicCoord_finPart_eq_zero_iff
 -- name    : GlobalTheory.AdelicCoord.finPart_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:06:11.128477+00:00
 -- url     : https://prove2.me/theorems/72d93fff-8b0b-5aec-b07b-a1010dd22379

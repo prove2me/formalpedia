@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_30.Thm_LowDiameterNashWilliams_Main_Supplement_observation_7_1
 -- name    : LowDiameterNashWilliams.Main.Supplement.observation_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T10:35:44.879907+00:00
 -- url     : https://prove2.me/theorems/0c30d0ae-85ad-4be1-970d-ab4f98a3c752

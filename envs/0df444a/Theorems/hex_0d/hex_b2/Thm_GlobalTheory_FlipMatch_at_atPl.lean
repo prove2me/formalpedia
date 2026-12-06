@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b2.Thm_GlobalTheory_FlipMatch_at_atPl
 -- name    : GlobalTheory.FlipMatch.at_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:46:21.445664+00:00
 -- url     : https://prove2.me/theorems/0db24f96-28d2-5d1f-98b0-f642e3e6c84f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_81.Thm_GlobalTheory_SeeConjGroup_redFn_mem_unipSym_of_cong
 -- name    : GlobalTheory.SeeConjGroup.redFn_mem_unipSym_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:42:06.453198+00:00
 -- url     : https://prove2.me/theorems/56818e2e-d3d0-59e2-b319-d92f42aa11cb

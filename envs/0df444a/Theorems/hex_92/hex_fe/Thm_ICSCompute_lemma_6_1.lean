@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fe.Thm_ICSCompute_lemma_6_1
 -- name    : ICSCompute.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:46:18.113198+00:00
 -- url     : https://prove2.me/theorems/92fe294a-667a-46a0-9a35-157358e0292d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_eb.Thm_GlobalTheory_FormTies_exists_rep_isLevAct
 -- name    : GlobalTheory.FormTies.exists_rep_isLevAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:00:15.154219+00:00
 -- url     : https://prove2.me/theorems/81ebf779-89d8-582b-bf48-ab06c6f453ec

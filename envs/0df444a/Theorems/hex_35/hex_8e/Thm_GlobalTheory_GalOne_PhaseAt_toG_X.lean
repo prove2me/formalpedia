@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8e.Thm_GlobalTheory_GalOne_PhaseAt_toG_X
 -- name    : GlobalTheory.GalOne.PhaseAt.toG_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:32.029487+00:00
 -- url     : https://prove2.me/theorems/358e99dd-5273-575d-9260-d38175bcce9a

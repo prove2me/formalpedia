@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7d.Thm_GlobalTheory_Mem_Th_multAt_zero
 -- name    : GlobalTheory.Mem.Th.multAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:30.395067+00:00
 -- url     : https://prove2.me/theorems/d47d0dde-0f7a-55ef-bb63-04e7789713c3

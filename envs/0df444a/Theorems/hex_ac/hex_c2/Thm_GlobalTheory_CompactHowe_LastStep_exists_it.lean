@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c2.Thm_GlobalTheory_CompactHowe_LastStep_exists_it
 -- name    : GlobalTheory.CompactHowe.LastStep.exists_it
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:56.509994+00:00
 -- url     : https://prove2.me/theorems/acc21117-d325-537b-bf2a-e0f2bbb4681a

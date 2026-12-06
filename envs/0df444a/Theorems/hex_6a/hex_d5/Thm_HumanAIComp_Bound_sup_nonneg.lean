@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d5.Thm_HumanAIComp_Bound_sup_nonneg
 -- name    : HumanAIComp.Bound.sup_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:29.910387+00:00
 -- url     : https://prove2.me/theorems/6ad5f357-46f5-4381-9028-750752710338

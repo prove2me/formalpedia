@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ec.Thm_GlobalTheory_CompanionTheory_InvStep_scale_cell
 -- name    : GlobalTheory.CompanionTheory.InvStep.scale_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:12:27.829673+00:00
 -- url     : https://prove2.me/theorems/d8ecdbc1-4048-5c57-a38a-988f1b165b84

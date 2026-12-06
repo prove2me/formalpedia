@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8f.Thm_GlobalTheory_GenusTranslate_exists_move_colLat
 -- name    : GlobalTheory.GenusTranslate.exists_move_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:22:16.382223+00:00
 -- url     : https://prove2.me/theorems/988f2f7e-fdb1-5262-84ce-f6e401bf6120

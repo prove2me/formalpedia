@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_89.Thm_GlobalTheory_TameValChar_main
 -- name    : GlobalTheory.TameValChar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:46:16.326301+00:00
 -- url     : https://prove2.me/theorems/8a890012-22ad-5453-8c8b-a117fe8e1dfa

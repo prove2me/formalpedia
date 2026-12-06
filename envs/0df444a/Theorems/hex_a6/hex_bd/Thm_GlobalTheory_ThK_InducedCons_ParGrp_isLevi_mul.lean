@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bd.Thm_GlobalTheory_ThK_InducedCons_ParGrp_isLevi_mul
 -- name    : GlobalTheory.ThK.InducedCons.ParGrp.isLevi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:24.749025+00:00
 -- url     : https://prove2.me/theorems/a6bde054-d254-5d02-8b18-a05c82f64acb

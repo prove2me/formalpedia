@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_96.Thm_GlobalTheory_CoefActIo_act_ioP
 -- name    : GlobalTheory.CoefActIo.act_ioP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:08:23.545007+00:00
 -- url     : https://prove2.me/theorems/45962354-84bb-5531-8327-13180800e271

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_29.Thm_P2M_GroundTheory_Heights__Heights_Inter_TheoremI_of_remaining_14b987e30d44
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_TheoremI_of_remaining_14b987e30d44
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:42:19.010351+00:00
 -- url     : https://prove2.me/theorems/da292d9e-4df4-5743-bd03-52ab73c66517

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_28.Thm_GlobalTheory_ThK_EvAt0_PlaneQ_trace_symp_neg_one
 -- name    : GlobalTheory.ThK.EvAt0.PlaneQ.trace_symp_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:07.507348+00:00
 -- url     : https://prove2.me/theorems/3c287ea2-6928-5d02-835b-40ea721ec178

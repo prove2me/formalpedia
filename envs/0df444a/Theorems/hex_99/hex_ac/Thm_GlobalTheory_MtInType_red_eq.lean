@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ac.Thm_GlobalTheory_MtInType_red_eq
 -- name    : GlobalTheory.MtInType.red_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:24.688236+00:00
 -- url     : https://prove2.me/theorems/99ac50d1-d28e-5e7b-bde4-752fa8cf7554

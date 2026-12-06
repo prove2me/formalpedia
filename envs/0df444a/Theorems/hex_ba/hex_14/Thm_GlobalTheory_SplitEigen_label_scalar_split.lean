@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_14.Thm_GlobalTheory_SplitEigen_label_scalar_split
 -- name    : GlobalTheory.SplitEigen.label_scalar_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:28.185879+00:00
 -- url     : https://prove2.me/theorems/ba144e45-b0ea-575a-a0d8-768d56c19516

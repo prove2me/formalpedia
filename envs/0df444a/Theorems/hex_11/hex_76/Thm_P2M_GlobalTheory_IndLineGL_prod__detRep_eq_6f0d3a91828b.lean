@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_76.Thm_P2M_GlobalTheory_IndLineGL_prod__detRep_eq_6f0d3a91828b
 -- name    : P2M_GlobalTheory_IndLineGL_prod__detRep_eq_6f0d3a91828b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:39.30488+00:00
 -- url     : https://prove2.me/theorems/11760301-15da-53e8-a2a4-991109d970c5

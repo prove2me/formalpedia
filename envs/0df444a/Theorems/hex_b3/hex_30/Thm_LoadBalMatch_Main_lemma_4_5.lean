@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_30.Thm_LoadBalMatch_Main_lemma_4_5
 -- name    : LoadBalMatch.Main.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:33:04.225403+00:00
 -- url     : https://prove2.me/theorems/b3308f70-2aac-47f6-b299-b8c4a01ae63c

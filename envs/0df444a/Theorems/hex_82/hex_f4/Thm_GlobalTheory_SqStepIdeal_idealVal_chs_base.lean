@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f4.Thm_GlobalTheory_SqStepIdeal_idealVal_chs_base
 -- name    : GlobalTheory.SqStepIdeal.idealVal_chs_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:19.670523+00:00
 -- url     : https://prove2.me/theorems/82f4c63c-40bd-5db0-9136-ac1dd53c423f

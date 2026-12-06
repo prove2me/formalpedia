@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3a.Thm_Formalism_L2_SG_Closed_CovolRef_outright
 -- name    : Formalism.L2.SG.Closed.CovolRef_outright
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:46:43.230107+00:00
 -- url     : https://prove2.me/theorems/763a5e69-2aa6-5b0d-a541-4aa434f6ffc1

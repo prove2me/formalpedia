@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_24.Thm_P2M_GroundTheory_Heights__Heights_Inter_DeLeSemiPos_of_remaining_47a5a5fdc453
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DeLeSemiPos_of_remaining_47a5a5fdc453
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:36:44.237146+00:00
 -- url     : https://prove2.me/theorems/9824b872-d2ba-53d0-9a9f-780dd5aeecc8

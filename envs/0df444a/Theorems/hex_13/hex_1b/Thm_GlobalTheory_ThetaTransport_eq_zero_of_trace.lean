@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1b.Thm_GlobalTheory_ThetaTransport_eq_zero_of_trace
 -- name    : GlobalTheory.ThetaTransport.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:58.890679+00:00
 -- url     : https://prove2.me/theorems/131b51e0-7b66-5984-8760-615383edd9b9

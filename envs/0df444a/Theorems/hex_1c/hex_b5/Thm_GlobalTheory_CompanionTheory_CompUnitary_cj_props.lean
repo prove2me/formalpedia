@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b5.Thm_GlobalTheory_CompanionTheory_CompUnitary_cj_props
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.cj_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:58.68045+00:00
 -- url     : https://prove2.me/theorems/1cb5d65b-7f6e-5067-ad68-3fbbcfd31e73

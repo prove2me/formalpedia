@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bc.Thm_GlobalTheory_BaseModelEx_exists_baseModel
 -- name    : GlobalTheory.BaseModelEx.exists_baseModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:03:04.801158+00:00
 -- url     : https://prove2.me/theorems/63bc3d7f-2211-58dc-8b2c-bdb0d81a7a15

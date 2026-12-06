@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7a.Thm_GlobalTheory_CompanionTheory_SegFine2_exists_sub
 -- name    : GlobalTheory.CompanionTheory.SegFine2.exists_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:20.534029+00:00
 -- url     : https://prove2.me/theorems/d27a4435-7658-5f9c-b885-3bc2d8129116

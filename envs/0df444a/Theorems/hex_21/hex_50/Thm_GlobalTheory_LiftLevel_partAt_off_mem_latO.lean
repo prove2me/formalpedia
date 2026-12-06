@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_50.Thm_GlobalTheory_LiftLevel_partAt_off_mem_latO
 -- name    : GlobalTheory.LiftLevel.partAt_off_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:54.162493+00:00
 -- url     : https://prove2.me/theorems/2150ad3c-4f92-5eb3-9154-71c0eecc61cc

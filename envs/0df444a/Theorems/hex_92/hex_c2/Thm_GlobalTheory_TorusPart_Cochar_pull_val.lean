@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c2.Thm_GlobalTheory_TorusPart_Cochar_pull_val
 -- name    : GlobalTheory.TorusPart.Cochar.pull_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:24.542249+00:00
 -- url     : https://prove2.me/theorems/92c296f9-5327-59f1-8e19-439d42d7d431

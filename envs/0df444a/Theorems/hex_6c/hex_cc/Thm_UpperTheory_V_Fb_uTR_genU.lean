@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cc.Thm_UpperTheory_V_Fb_uTR_genU
 -- name    : UpperTheory.V.Fb.uTR_genU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:33.167686+00:00
 -- url     : https://prove2.me/theorems/6ccc4130-294c-5641-981c-ea5862025d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_GlobalTheory_ArchimedeanUnitaryL2_integral_sq_eq
 -- name    : GlobalTheory.ArchimedeanUnitaryL2.integral_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:32.699154+00:00
 -- url     : https://prove2.me/theorems/13b35e06-37dc-5a66-a186-9eedf31fb98e

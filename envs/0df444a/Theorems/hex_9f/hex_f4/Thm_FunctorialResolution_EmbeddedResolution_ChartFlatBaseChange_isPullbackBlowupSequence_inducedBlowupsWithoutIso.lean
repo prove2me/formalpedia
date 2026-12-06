@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f4.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullbackBlowupSequence_inducedBlowupsWithoutIso
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isPullbackBlowupSequence_inducedBlowupsWithoutIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:53:44.04179+00:00
 -- url     : https://prove2.me/theorems/9ff47891-3094-5b47-aabe-b0917a1adf50

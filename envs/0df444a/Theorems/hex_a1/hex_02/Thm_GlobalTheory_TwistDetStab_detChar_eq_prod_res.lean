@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_02.Thm_GlobalTheory_TwistDetStab_detChar_eq_prod_res
 -- name    : GlobalTheory.TwistDetStab.detChar_eq_prod_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:17.157701+00:00
 -- url     : https://prove2.me/theorems/a102e28f-1d6c-523c-8903-eccc0f8e95d7

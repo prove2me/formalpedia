@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_57.Thm_GlobalTheory_BaseSen_sen_base
 -- name    : GlobalTheory.BaseSen.sen_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:19:41.927401+00:00
 -- url     : https://prove2.me/theorems/4c579883-984e-5688-99a4-b1a0c04c9c33

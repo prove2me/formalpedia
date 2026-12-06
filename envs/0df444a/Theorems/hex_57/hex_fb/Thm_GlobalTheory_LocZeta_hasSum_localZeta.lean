@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fb.Thm_GlobalTheory_LocZeta_hasSum_localZeta
 -- name    : GlobalTheory.LocZeta.hasSum_localZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:41.343065+00:00
 -- url     : https://prove2.me/theorems/57fb68ec-e678-5487-902a-c31cbe3a1781

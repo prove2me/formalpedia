@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_GlobalTheory_LocalPure_wAt_zero
 -- name    : GlobalTheory.LocalPure.wAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:21.210756+00:00
 -- url     : https://prove2.me/theorems/abc7542b-ce98-5921-9ea1-6c7a7a64250b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8f.Thm_GlobalTheory_LieVB_exists_isFrame_omega
 -- name    : GlobalTheory.LieVB.exists_isFrame_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:04.354628+00:00
 -- url     : https://prove2.me/theorems/538fb4c9-0f4f-5958-a56c-fc0f1d759019

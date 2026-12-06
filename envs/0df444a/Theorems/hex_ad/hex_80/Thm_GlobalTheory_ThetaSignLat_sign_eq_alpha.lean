@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_80.Thm_GlobalTheory_ThetaSignLat_sign_eq_alpha
 -- name    : GlobalTheory.ThetaSignLat.sign_eq_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:31.502336+00:00
 -- url     : https://prove2.me/theorems/ad808535-4553-59de-a463-ae8de5f4d00c

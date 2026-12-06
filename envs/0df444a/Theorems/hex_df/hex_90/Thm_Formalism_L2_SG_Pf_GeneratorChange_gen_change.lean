@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_90.Thm_Formalism_L2_SG_Pf_GeneratorChange_gen_change
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.gen_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:56.766625+00:00
 -- url     : https://prove2.me/theorems/df90e4f7-1eaf-5ef7-a3c9-c362c52e14f3

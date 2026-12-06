@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c6.Thm_GlobalTheory_torsion_points_galois_module
 -- name    : GlobalTheory.torsion_points_galois_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:20.907737+00:00
 -- url     : https://prove2.me/theorems/0cc65ee3-7676-5944-99fc-9471d16aefcd

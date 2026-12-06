@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c4.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmIExists_of_remaining_49a281c43a83
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmIExists_of_remaining_49a281c43a83
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:39:10.272947+00:00
 -- url     : https://prove2.me/theorems/cdc46b4d-5da3-58c8-88ec-f24bb4c9fdda

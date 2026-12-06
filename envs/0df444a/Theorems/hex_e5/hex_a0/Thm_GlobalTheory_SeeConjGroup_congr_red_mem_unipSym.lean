@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a0.Thm_GlobalTheory_SeeConjGroup_congr_red_mem_unipSym
 -- name    : GlobalTheory.SeeConjGroup.congr_red_mem_unipSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:05:10.685915+00:00
 -- url     : https://prove2.me/theorems/e5a02cea-0681-5f9b-b7d4-fa2687ebbe3b

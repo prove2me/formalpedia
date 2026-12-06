@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_85.Thm_GlobalTheory_ArchSch_lagL_at_add
 -- name    : GlobalTheory.ArchSch.lagL_at_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:18.278508+00:00
 -- url     : https://prove2.me/theorems/df85816f-09db-5ad8-b4eb-15ed853ddf35

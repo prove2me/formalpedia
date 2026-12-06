@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9d.Thm_GlobalTheory_RealFockAction_om_vac
 -- name    : GlobalTheory.RealFockAction.om_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:19:46.653236+00:00
 -- url     : https://prove2.me/theorems/019d71aa-19b9-5789-b9ea-12fe840cc7bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_01.Thm_PrecDTree_Main_claim_4_3
 -- name    : PrecDTree.Main.claim_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:50:34.489569+00:00
 -- url     : https://prove2.me/theorems/5b015fa2-5e0d-4491-92c7-11d00a822a9c

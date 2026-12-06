@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1d.Thm_FTConnOracle_Main_claim_4_1
 -- name    : FTConnOracle.Main.claim_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:33:03.02116+00:00
 -- url     : https://prove2.me/theorems/551dcace-2c3a-4b7f-ae92-dd654c6612bd

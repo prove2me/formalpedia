@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_88.Thm_GlobalTheory_WinLift_Top_window_lift
 -- name    : GlobalTheory.WinLift.Top.window_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:05.327347+00:00
 -- url     : https://prove2.me/theorems/2a889af3-26dc-532b-a7d9-f5b4ac2362bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_93.Thm_GlobalTheory_VacCoef_exists_place
 -- name    : GlobalTheory.VacCoef.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:24.906047+00:00
 -- url     : https://prove2.me/theorems/4e936a2d-abbf-5766-b376-e59f49473c18

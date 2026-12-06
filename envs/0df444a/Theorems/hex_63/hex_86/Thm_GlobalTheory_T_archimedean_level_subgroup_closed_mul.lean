@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_86.Thm_GlobalTheory_T_archimedean_level_subgroup_closed_mul
 -- name    : GlobalTheory.T.archimedean_level_subgroup_closed_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:25.673207+00:00
 -- url     : https://prove2.me/theorems/63866728-4690-5b41-aad7-40fddfdc5d71

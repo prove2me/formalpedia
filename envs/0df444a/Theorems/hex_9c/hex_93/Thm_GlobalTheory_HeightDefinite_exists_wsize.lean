@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_93.Thm_GlobalTheory_HeightDefinite_exists_wsize
 -- name    : GlobalTheory.HeightDefinite.exists_wsize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:46.383823+00:00
 -- url     : https://prove2.me/theorems/9c93f96c-cb51-5ba9-9801-ec660a06604a

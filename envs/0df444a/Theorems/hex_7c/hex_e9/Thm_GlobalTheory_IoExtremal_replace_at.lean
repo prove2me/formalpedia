@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e9.Thm_GlobalTheory_IoExtremal_replace_at
 -- name    : GlobalTheory.IoExtremal.replace_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:11:55.276917+00:00
 -- url     : https://prove2.me/theorems/7ce90fc5-0075-5afe-88c3-b9b2d6111a38

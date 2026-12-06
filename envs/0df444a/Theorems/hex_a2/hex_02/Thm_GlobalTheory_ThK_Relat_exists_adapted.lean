@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_02.Thm_GlobalTheory_ThK_Relat_exists_adapted
 -- name    : GlobalTheory.ThK.Relat.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:37.761402+00:00
 -- url     : https://prove2.me/theorems/a202c14d-2916-5a73-ba5c-d8dbd31b566b

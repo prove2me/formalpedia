@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_65.Thm_GlobalTheory_GenericFrames_isMeagre_chart
 -- name    : GlobalTheory.GenericFrames.isMeagre_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:03:43.493962+00:00
 -- url     : https://prove2.me/theorems/ed65e8e2-5673-591e-9dde-08cd6ff3b670

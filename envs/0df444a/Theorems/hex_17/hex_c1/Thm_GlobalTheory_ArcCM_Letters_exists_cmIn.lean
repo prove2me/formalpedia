@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c1.Thm_GlobalTheory_ArcCM_Letters_exists_cmIn
 -- name    : GlobalTheory.ArcCM.Letters.exists_cmIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:44:03.052299+00:00
 -- url     : https://prove2.me/theorems/17c1bd06-6723-5503-8088-f43054c85254

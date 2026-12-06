@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3e.Thm_CrystallineSemistableComparison_B_P_cp_red
 -- name    : CrystallineSemistableComparison.B.P.cp_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:49:22.694952+00:00
 -- url     : https://prove2.me/theorems/543e4923-53f5-57a0-849c-b3751d457234

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c9.Thm_P2M_GlobalTheory_CompanionTheory_InvStep_shell_measure__8f935986313c
 -- name    : P2M_GlobalTheory_CompanionTheory_InvStep_shell_measure__8f935986313c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:31:35.430979+00:00
 -- url     : https://prove2.me/theorems/0dc9b1e8-fc9e-5b40-8826-379f57426765

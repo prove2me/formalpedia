@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_47.Thm_GlobalTheory_SingleDatum_MovedLevel_moved_levPoint
 -- name    : GlobalTheory.SingleDatum.MovedLevel.moved_levPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:12.458313+00:00
 -- url     : https://prove2.me/theorems/75475518-d182-5644-afa4-c961d5489215

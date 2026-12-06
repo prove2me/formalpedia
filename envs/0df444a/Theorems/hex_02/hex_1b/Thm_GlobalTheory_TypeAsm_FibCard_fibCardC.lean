@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1b.Thm_GlobalTheory_TypeAsm_FibCard_fibCardC
 -- name    : GlobalTheory.TypeAsm.FibCard.fibCardC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:35.616759+00:00
 -- url     : https://prove2.me/theorems/021bdeb6-540b-5d93-83cb-a3c361e91dc6

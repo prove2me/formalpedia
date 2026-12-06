@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_78.Thm_GlobalTheory_MovedWeights_exists_poly_model
 -- name    : GlobalTheory.MovedWeights.exists_poly_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:12.921369+00:00
 -- url     : https://prove2.me/theorems/51783691-7564-509d-ba75-57ce1ffe3c7f

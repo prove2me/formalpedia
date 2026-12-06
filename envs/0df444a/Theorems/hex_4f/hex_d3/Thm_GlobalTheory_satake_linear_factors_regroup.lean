@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d3.Thm_GlobalTheory_satake_linear_factors_regroup
 -- name    : GlobalTheory.satake_linear_factors_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:38.068961+00:00
 -- url     : https://prove2.me/theorems/4fd3cc12-10bc-5998-a24a-6b0c65de127b

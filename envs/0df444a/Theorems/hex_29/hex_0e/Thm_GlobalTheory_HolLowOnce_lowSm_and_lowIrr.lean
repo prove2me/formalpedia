@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0e.Thm_GlobalTheory_HolLowOnce_lowSm_and_lowIrr
 -- name    : GlobalTheory.HolLowOnce.lowSm_and_lowIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:25.699107+00:00
 -- url     : https://prove2.me/theorems/290e5156-fde3-5bd8-a101-16759013590c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2b.Thm_GlobalTheory_Relabel_actCompat_of_match
 -- name    : GlobalTheory.Relabel.actCompat_of_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:44:42.683549+00:00
 -- url     : https://prove2.me/theorems/c42bc8f8-9702-575d-a0ec-215375ce7278

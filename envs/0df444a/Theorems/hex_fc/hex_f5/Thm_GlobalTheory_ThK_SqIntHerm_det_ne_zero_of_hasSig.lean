@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f5.Thm_GlobalTheory_ThK_SqIntHerm_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ThK.SqIntHerm.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:53.403228+00:00
 -- url     : https://prove2.me/theorems/fcf5321c-7825-5486-9b06-b6c8827c5d06

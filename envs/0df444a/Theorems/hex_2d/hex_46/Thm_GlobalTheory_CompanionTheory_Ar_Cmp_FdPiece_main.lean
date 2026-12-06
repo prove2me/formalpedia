@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_FdPiece_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:17:21.925109+00:00
 -- url     : https://prove2.me/theorems/2d46b391-53e9-5602-ab7e-e21e11bcf686

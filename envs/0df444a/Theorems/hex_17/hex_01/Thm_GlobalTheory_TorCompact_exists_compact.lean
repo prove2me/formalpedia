@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_01.Thm_GlobalTheory_TorCompact_exists_compact
 -- name    : GlobalTheory.TorCompact.exists_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:33.119896+00:00
 -- url     : https://prove2.me/theorems/170104f2-a17b-5013-a841-f43ec30b98b1

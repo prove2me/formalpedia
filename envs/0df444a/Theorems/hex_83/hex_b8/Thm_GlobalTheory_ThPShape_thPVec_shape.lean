@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b8.Thm_GlobalTheory_ThPShape_thPVec_shape
 -- name    : GlobalTheory.ThPShape.thPVec_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:55.211952+00:00
 -- url     : https://prove2.me/theorems/83b885fb-8138-51d8-94cc-84504f43c6b1

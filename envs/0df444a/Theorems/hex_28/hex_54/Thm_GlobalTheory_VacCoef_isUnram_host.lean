@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_54.Thm_GlobalTheory_VacCoef_isUnram_host
 -- name    : GlobalTheory.VacCoef.isUnram_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:52.004493+00:00
 -- url     : https://prove2.me/theorems/28544f18-2855-57fc-b8b9-93afd6bc1d39

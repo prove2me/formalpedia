@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6b.Thm_GlobalTheory_CompanionTheory_SW_MeanCount_mean_count_box
 -- name    : GlobalTheory.CompanionTheory.SW.MeanCount.mean_count_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T14:56:47.656637+00:00
 -- url     : https://prove2.me/theorems/976b0941-30ca-59e4-835c-57f6b508e203

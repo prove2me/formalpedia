@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_23.Thm_GlobalTheory_WrongSignPair_piInf_tmul
 -- name    : GlobalTheory.WrongSignPair.piInf_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:11.202765+00:00
 -- url     : https://prove2.me/theorems/db23a00c-c3b6-5cba-832a-309612fdeb80

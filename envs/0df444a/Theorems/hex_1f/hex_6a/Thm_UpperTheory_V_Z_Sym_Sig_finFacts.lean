@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6a.Thm_UpperTheory_V_Z_Sym_Sig_finFacts
 -- name    : UpperTheory.V.Z.Sym.Sig.finFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:31:22.063673+00:00
 -- url     : https://prove2.me/theorems/1f6a7c64-1413-5e17-ad28-f0c3e7cba67d

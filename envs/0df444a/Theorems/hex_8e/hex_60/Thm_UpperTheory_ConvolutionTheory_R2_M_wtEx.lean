@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_60.Thm_UpperTheory_ConvolutionTheory_R2_M_wtEx
 -- name    : UpperTheory.ConvolutionTheory.R2.M.wtEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:49.633653+00:00
 -- url     : https://prove2.me/theorems/8e6075b4-a404-52eb-b306-4b2b4414874d

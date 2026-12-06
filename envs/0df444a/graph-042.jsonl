@@ -20470,13 +20470,13 @@
 {"parent": "QThermalClassical.Supplement.theorem_5", "child": "QThermalClassical_Supplement_maxCoeff", "via": ["statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_5", "child": "QThermalClassical_Supplement_thermalExpect", "via": ["statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_5", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_10", "child": "QThermalClassical_IsHermitianMonomial", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_11", "child": "QThermalClassical_pinStep", "via": ["statement"]}
+{"parent": "QThermalClassical.lemma_10", "child": "QThermalClassical_IsHermitianMonomial", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_11", "child": "QThermalClassical_pinStep", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_HasStepExpect", "via": ["statement"]}
 {"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_ham", "via": ["statement"]}
 {"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_propagator", "via": ["statement"]}
 {"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_restrictTouching", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_13", "child": "QThermalClassical_pinStep", "via": ["statement"]}
+{"parent": "QThermalClassical.lemma_13", "child": "QThermalClassical_pinStep", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_Config", "via": ["statement"]}
 {"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_IsPauliProd", "via": ["statement"]}
 {"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_IsSeparable", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ea.Thm_GlobalTheory_AdelicLocalPoint_localComponents
 -- name    : GlobalTheory.AdelicLocalPoint.localComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:31:07.823085+00:00
 -- url     : https://prove2.me/theorems/2cea7e91-7390-5bd5-aae4-37b5278731f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a9.Thm_PositivityTheory_Member_ZakTransform_isCompact_intV
 -- name    : PositivityTheory.Member.ZakTransform.isCompact_intV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:32.529868+00:00
 -- url     : https://prove2.me/theorems/1da9d2ed-6351-5924-99d2-b2848b545c07

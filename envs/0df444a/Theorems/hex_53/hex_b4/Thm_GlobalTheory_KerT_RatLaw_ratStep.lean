@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b4.Thm_GlobalTheory_KerT_RatLaw_ratStep
 -- name    : GlobalTheory.KerT.RatLaw.ratStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:26.903693+00:00
 -- url     : https://prove2.me/theorems/53b42e4b-b57c-5935-857f-9bfd8e104a71

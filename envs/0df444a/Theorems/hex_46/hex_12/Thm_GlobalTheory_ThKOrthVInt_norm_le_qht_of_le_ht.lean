@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_12.Thm_GlobalTheory_ThKOrthVInt_norm_le_qht_of_le_ht
 -- name    : GlobalTheory.ThKOrthVInt.norm_le_qht_of_le_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:29.159361+00:00
 -- url     : https://prove2.me/theorems/46124e7a-a85d-5a1a-a02f-8f6e69d2bb97

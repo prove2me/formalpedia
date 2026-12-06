@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_13.Thm_PositivityTheory_ThKF0_Geo_incL_apply
 -- name    : PositivityTheory.ThKF0.Geo.incL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:02.164919+00:00
 -- url     : https://prove2.me/theorems/fa1344d2-0e67-5c64-aaec-f5f95419ea92

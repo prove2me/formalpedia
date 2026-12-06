@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d1.Thm_GlobalTheory_TopExt_top_abs
 -- name    : GlobalTheory.TopExt.top_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:44.591392+00:00
 -- url     : https://prove2.me/theorems/70d14fff-0d1f-55c5-8c6b-52da4c384a24

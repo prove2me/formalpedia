@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9c.Thm_GlobalTheory_TwOrbFin_sigG_iterate_self
 -- name    : GlobalTheory.TwOrbFin.sigG_iterate_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:41.458182+00:00
 -- url     : https://prove2.me/theorems/db9c5366-3585-5c1d-a3d6-98f64463d776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e2.Thm_GlobalTheory_Core_Rk_TopLift_valAt_level
 -- name    : GlobalTheory.Core.Rk.TopLift.valAt_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:26:10.65048+00:00
 -- url     : https://prove2.me/theorems/e8e26dfa-da3e-5586-be26-e98d528dba7b

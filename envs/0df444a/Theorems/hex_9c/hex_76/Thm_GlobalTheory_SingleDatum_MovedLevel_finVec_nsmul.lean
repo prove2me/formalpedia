@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_76.Thm_GlobalTheory_SingleDatum_MovedLevel_finVec_nsmul
 -- name    : GlobalTheory.SingleDatum.MovedLevel.finVec_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:51.841907+00:00
 -- url     : https://prove2.me/theorems/9c76742d-1f37-5c04-ae31-a1877db650aa

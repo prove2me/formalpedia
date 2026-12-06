@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a1.Thm_GlobalTheory_AutQuot_range_eq
 -- name    : GlobalTheory.AutQuot.range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:56:08.487589+00:00
 -- url     : https://prove2.me/theorems/92a1065c-f171-5cab-b95a-9eccd0a6fae6

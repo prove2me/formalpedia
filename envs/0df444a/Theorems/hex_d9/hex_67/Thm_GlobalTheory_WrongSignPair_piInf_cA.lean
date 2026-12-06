@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_67.Thm_GlobalTheory_WrongSignPair_piInf_cA
 -- name    : GlobalTheory.WrongSignPair.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:19.605513+00:00
 -- url     : https://prove2.me/theorems/d967dfed-af6c-5cf3-95b3-5b1f755664c3

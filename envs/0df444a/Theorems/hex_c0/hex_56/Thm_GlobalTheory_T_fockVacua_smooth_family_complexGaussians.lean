@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_56.Thm_GlobalTheory_T_fockVacua_smooth_family_complexGaussians
 -- name    : GlobalTheory.T.fockVacua_smooth_family_complexGaussians
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:47:26.338821+00:00
 -- url     : https://prove2.me/theorems/c0567f57-f900-526e-8449-44fc09ef1640

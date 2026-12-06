@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e0.Thm_GlobalTheory_LagIsotropic_symp_vecMulVec_x_eq_zero
 -- name    : GlobalTheory.LagIsotropic.symp_vecMulVec_x_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:18.52337+00:00
 -- url     : https://prove2.me/theorems/ade0245f-f69c-534b-acb4-c4576a6ec27f

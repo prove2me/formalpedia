@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_50.Thm_GlobalTheory_CuspidalOpAssembly_cuspidalOperators
 -- name    : GlobalTheory.CuspidalOpAssembly.cuspidalOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:17:06.2976+00:00
 -- url     : https://prove2.me/theorems/0250b729-b214-51ba-8ee9-8da32fc8ef36

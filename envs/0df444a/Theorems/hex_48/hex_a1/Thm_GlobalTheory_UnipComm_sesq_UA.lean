@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a1.Thm_GlobalTheory_UnipComm_sesq_UA
 -- name    : GlobalTheory.UnipComm.sesq_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:33.010691+00:00
 -- url     : https://prove2.me/theorems/48a1b41a-b9b4-563a-ab99-0b3c7e36f303

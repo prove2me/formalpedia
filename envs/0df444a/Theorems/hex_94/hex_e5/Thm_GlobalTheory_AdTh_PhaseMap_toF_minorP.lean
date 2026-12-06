@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e5.Thm_GlobalTheory_AdTh_PhaseMap_toF_minorP
 -- name    : GlobalTheory.AdTh.PhaseMap.toF_minorP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:23:14.875037+00:00
 -- url     : https://prove2.me/theorems/94e5cd69-fec0-5620-9ebb-16af23bbd67d

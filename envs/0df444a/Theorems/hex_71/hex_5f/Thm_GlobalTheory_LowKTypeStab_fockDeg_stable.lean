@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5f.Thm_GlobalTheory_LowKTypeStab_fockDeg_stable
 -- name    : GlobalTheory.LowKTypeStab.fockDeg_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:09.302518+00:00
 -- url     : https://prove2.me/theorems/715f84cd-e096-5b9d-b443-472621bf823c

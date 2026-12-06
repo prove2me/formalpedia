@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e6.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_exists_eigenvalueGLOne_eq_cuspidalLabel_gen
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.exists_eigenvalueGLOne_eq_cuspidalLabel_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:27.862919+00:00
 -- url     : https://prove2.me/theorems/f5e69e02-1cde-58c8-8ef8-e7310909104f

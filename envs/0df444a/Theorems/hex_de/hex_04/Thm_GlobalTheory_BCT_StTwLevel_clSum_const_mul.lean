@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_GlobalTheory_BCT_StTwLevel_clSum_const_mul
 -- name    : GlobalTheory.BCT.StTwLevel.clSum_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:17.888581+00:00
 -- url     : https://prove2.me/theorems/de04e55a-435f-5b15-ac10-fa86a69ce749

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c9.Thm_GlobalTheory_CoefLatIso_vmE_smul
 -- name    : GlobalTheory.CoefLatIso.vmE_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:30.776213+00:00
 -- url     : https://prove2.me/theorems/b9c95530-4a21-5ebe-b63a-e73f2f76caf5

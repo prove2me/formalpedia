@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ca.Thm_GlobalTheory_PeakWeight_peak_weight
 -- name    : GlobalTheory.PeakWeight.peak_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:55.902948+00:00
 -- url     : https://prove2.me/theorems/bfcaf326-30c0-58fd-b9dd-70037236e495

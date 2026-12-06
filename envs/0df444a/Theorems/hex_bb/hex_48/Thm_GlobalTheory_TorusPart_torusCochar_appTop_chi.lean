@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_48.Thm_GlobalTheory_TorusPart_torusCochar_appTop_chi
 -- name    : GlobalTheory.TorusPart.torusCochar_appTop_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:44.341375+00:00
 -- url     : https://prove2.me/theorems/bb4894d9-da1f-5e29-b395-115ad84efc1b

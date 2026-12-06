@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a5.Thm_GlobalTheory_LieVB_toOmega_apply
 -- name    : GlobalTheory.LieVB.toOmega_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:24.020175+00:00
 -- url     : https://prove2.me/theorems/88a579af-3892-5a49-a4c6-3f1f8ab6da1d

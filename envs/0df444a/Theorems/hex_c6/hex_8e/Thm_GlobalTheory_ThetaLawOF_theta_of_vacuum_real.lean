@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8e.Thm_GlobalTheory_ThetaLawOF_theta_of_vacuum_real
 -- name    : GlobalTheory.ThetaLawOF.theta_of_vacuum_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:49.935482+00:00
 -- url     : https://prove2.me/theorems/c68e8e25-d6ad-5ead-bb5f-0f37a1c4cffa

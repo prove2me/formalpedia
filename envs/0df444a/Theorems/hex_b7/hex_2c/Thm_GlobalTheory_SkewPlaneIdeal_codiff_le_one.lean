@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2c.Thm_GlobalTheory_SkewPlaneIdeal_codiff_le_one
 -- name    : GlobalTheory.SkewPlaneIdeal.codiff_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:04:36.570103+00:00
 -- url     : https://prove2.me/theorems/b72c289e-6ea7-5508-9914-d773bd766d77

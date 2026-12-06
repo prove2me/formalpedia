@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_98.Thm_GlobalTheory_T_shape_normalisedThetaCombinations_dualBases_at_d
 -- name    : GlobalTheory.T.shape_normalisedThetaCombinations_dualBases_at_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:11:32.023914+00:00
 -- url     : https://prove2.me/theorems/d5980dcd-c350-54df-9762-f15cbe743b91

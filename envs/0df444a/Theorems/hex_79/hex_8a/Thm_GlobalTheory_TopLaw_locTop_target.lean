@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8a.Thm_GlobalTheory_TopLaw_locTop_target
 -- name    : GlobalTheory.TopLaw.locTop_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:20:55.469828+00:00
 -- url     : https://prove2.me/theorems/798aaffa-690d-502d-9654-cfd91aee6430

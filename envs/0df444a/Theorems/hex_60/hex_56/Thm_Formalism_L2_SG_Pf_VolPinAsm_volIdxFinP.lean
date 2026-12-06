@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_56.Thm_Formalism_L2_SG_Pf_VolPinAsm_volIdxFinP
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.volIdxFinP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:17:26.943398+00:00
 -- url     : https://prove2.me/theorems/60564b14-6776-43f2-ab05-cdf0f7ff8551

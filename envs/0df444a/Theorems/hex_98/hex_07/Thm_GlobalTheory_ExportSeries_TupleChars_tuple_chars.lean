@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_07.Thm_GlobalTheory_ExportSeries_TupleChars_tuple_chars
 -- name    : GlobalTheory.ExportSeries.TupleChars.tuple_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:09.533916+00:00
 -- url     : https://prove2.me/theorems/980733ad-cf34-58bb-b66d-9d0e49953116

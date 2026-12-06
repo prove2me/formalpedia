@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2e.Thm_PositivityTheory_Rg_BcB_F_Inert_lem_b
 -- name    : PositivityTheory.Rg.BcB.F.Inert.lem_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:17.532311+00:00
 -- url     : https://prove2.me/theorems/992e4986-e312-5a20-babf-705929a1f123

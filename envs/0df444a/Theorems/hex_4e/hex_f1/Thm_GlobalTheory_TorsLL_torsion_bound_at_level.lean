@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f1.Thm_GlobalTheory_TorsLL_torsion_bound_at_level
 -- name    : GlobalTheory.TorsLL.torsion_bound_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:29.490535+00:00
 -- url     : https://prove2.me/theorems/4ef1813d-045f-515b-ba00-5cfb5868141f

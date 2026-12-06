@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_57.Thm_GlobalTheory_AmpNormal_one_side
 -- name    : GlobalTheory.AmpNormal.one_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:58:47.186363+00:00
 -- url     : https://prove2.me/theorems/695726c8-734b-577e-ba8e-ddb8442a85df

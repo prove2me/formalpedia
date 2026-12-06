@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_81.Thm_GlobalTheory_InertAll_inertAllO
 -- name    : GlobalTheory.InertAll.inertAllO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:00:35.430486+00:00
 -- url     : https://prove2.me/theorems/f88118a3-0ad8-5f76-899e-80f2f96e8fca

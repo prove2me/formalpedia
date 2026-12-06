@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bd.Thm_GlobalTheory_T_min_jumpSum_le_jumpSum_of_totally_ramified
 -- name    : GlobalTheory.T.min_jumpSum_le_jumpSum_of_totally_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:05.75438+00:00
 -- url     : https://prove2.me/theorems/5bbd8163-9507-5264-80c4-1e415aa64afa

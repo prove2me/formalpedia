@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ce.Thm_GlobalTheory_LastVertexInv_defPair_top
 -- name    : GlobalTheory.LastVertexInv.defPair_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:27.047494+00:00
 -- url     : https://prove2.me/theorems/68ce974e-4c4d-5fd8-ae08-60cd8ef3ac03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8f.Thm_GlobalTheory_SplitAtTrait_split_of_galois
 -- name    : GlobalTheory.SplitAtTrait.split_of_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:10.601469+00:00
 -- url     : https://prove2.me/theorems/6b8f0718-1666-5271-92ba-c0db434f62a7

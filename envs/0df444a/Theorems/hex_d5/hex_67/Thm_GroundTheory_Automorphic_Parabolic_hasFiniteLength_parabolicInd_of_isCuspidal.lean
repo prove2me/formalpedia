@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_67.Thm_GroundTheory_Automorphic_Parabolic_hasFiniteLength_parabolicInd_of_isCuspidal
 -- name    : GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isCuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:32:13.903298+00:00
 -- url     : https://prove2.me/theorems/d567a489-2140-4ecf-8261-fa7cefb0729e

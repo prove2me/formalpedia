@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_42.Thm_GlobalTheory_SquareAgree_HeisDeriv_thetaSum_smul
 -- name    : GlobalTheory.SquareAgree.HeisDeriv.thetaSum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:15.563821+00:00
 -- url     : https://prove2.me/theorems/4342585d-e548-5de7-ba09-88ec9bc2724b

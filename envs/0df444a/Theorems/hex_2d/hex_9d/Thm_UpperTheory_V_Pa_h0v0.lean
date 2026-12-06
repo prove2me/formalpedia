@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9d.Thm_UpperTheory_V_Pa_h0v0
 -- name    : UpperTheory.V.Pa.h0v0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:10.916648+00:00
 -- url     : https://prove2.me/theorems/2d9d7e69-2a69-5e2c-a029-71731d523d05

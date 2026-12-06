@@ -20498,28 +20498,28 @@
 {"parent": "CompactRouting.Labeled.claim_22_1", "child": "CompactRouting_Labeled_Quantile", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.claim_22_2", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.claim_22_2", "child": "CompactRouting_Labeled_Quantile", "via": ["solution", "statement"]}
-{"parent": "CompactRouting.Labeled.eq_1", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.eq_1", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.eq_2", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.eq_2", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.eq_1", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.eq_1", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.eq_2", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.eq_2", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_1", "child": "CompactRouting_Labeled_Clusters", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_1", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_10", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_10", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_21", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_21", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.lemma_21", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_21", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_22", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_22", "child": "CompactRouting_Labeled_Quantile", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_3", "child": "CompactRouting_Labeled_Clusters", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_3", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Clusters", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.lemma_3", "child": "CompactRouting_Labeled_Clusters", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_3", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Clusters", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_5", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_7", "child": "CompactRouting_Labeled_Tables", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
 {"parent": "CompactRouting.Labeled.lemma_8", "child": "CompactRouting_Labeled_Tables", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_LevelLP", "via": ["statement"]}
-{"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
+{"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_LevelLP", "via": ["solution", "statement"]}
+{"parent": "CompactRouting.Labeled.lemma_9", "child": "CompactRouting_Labeled_Scheme", "via": ["solution", "statement"]}
 {"parent": "CompactRouting.Labeled.theorem_1", "child": "CompactRouting_Labeled_Scheme", "via": ["statement"]}
 {"parent": "CompactRouting_Labeled_Clusters", "child": "TZLevelsADO_Hierarchy", "via": ["statement"]}
 {"parent": "CompactRouting_Labeled_LevelLP", "child": "CompactRouting_Labeled_Clusters", "via": ["statement"]}
@@ -35902,7 +35902,7 @@
 {"parent": "ContinualCounting.corollary_1_median_of_three", "child": "ContinualCounting_median3", "via": ["solution", "statement"]}
 {"parent": "ContinualCounting.eq_12_subtree_restriction", "child": "ContinualCounting_InTs", "via": ["statement"]}
 {"parent": "ContinualCounting.eq_13_weighted_sum_to_max", "child": "ContinualCounting_InTs", "via": ["statement"]}
-{"parent": "ContinualCounting.eq_20_signal_lower_bound", "child": "ContinualCounting_psi", "via": ["statement"]}
+{"parent": "ContinualCounting.eq_20_signal_lower_bound", "child": "ContinualCounting_psi", "via": ["solution", "statement"]}
 {"parent": "ContinualCounting.lemma_1_binary_estimation", "child": "ContinualCounting_IsApproxDP", "via": ["statement"]}
 {"parent": "ContinualCounting.lemma_2_oblivious_reduction", "child": "ContinualCounting_IsDP", "via": ["statement"]}
 {"parent": "ContinualCounting.lemma_2_oblivious_reduction", "child": "ContinualCounting_linfError", "via": ["statement"]}
@@ -35912,7 +35912,7 @@
 {"parent": "ContinualCounting.lemma_4_median_mechanism_private", "child": "ContinualCounting_medianMechanism", "via": ["statement"]}
 {"parent": "ContinualCounting.lemma_4_median_mechanism_private", "child": "ContinualCounting_oblivious", "via": ["statement"]}
 {"parent": "ContinualCounting.lemma_5_median_noise_bound", "child": "ContinualCounting_medianMechanism", "via": ["statement"]}
-{"parent": "ContinualCounting.lemma_6_psi_orthonormal", "child": "ContinualCounting_psi", "via": ["statement"]}
+{"parent": "ContinualCounting.lemma_6_psi_orthonormal", "child": "ContinualCounting_psi", "via": ["solution", "statement"]}
 {"parent": "ContinualCounting.oblivious_lower_bound", "child": "ContinualCounting_IsDP", "via": ["statement"]}
 {"parent": "ContinualCounting.oblivious_lower_bound", "child": "ContinualCounting_oblivious", "via": ["statement"]}
 {"parent": "ContinualCounting.sigma_attained", "child": "ContinualCounting_sigmaL", "via": ["statement"]}

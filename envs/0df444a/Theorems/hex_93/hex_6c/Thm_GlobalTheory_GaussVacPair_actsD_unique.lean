@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6c.Thm_GlobalTheory_GaussVacPair_actsD_unique
 -- name    : GlobalTheory.GaussVacPair.actsD_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:23:49.174005+00:00
 -- url     : https://prove2.me/theorems/936c14fd-c6b7-57ef-a754-d6121d1c8934

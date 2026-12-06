@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4c.Thm_GlobalTheory_Mem_Col2_IndEq_thInd_index
 -- name    : GlobalTheory.Mem.Col2.IndEq.thInd_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:02.815949+00:00
 -- url     : https://prove2.me/theorems/254c2b2e-8603-56fa-876e-7688644f9f42

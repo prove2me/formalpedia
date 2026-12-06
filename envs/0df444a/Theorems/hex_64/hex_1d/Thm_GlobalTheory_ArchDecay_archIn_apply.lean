@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1d.Thm_GlobalTheory_ArchDecay_archIn_apply
 -- name    : GlobalTheory.ArchDecay.archIn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:50:16.166424+00:00
 -- url     : https://prove2.me/theorems/641d1a9f-b6b8-5896-9f2b-41ff79ce11f8

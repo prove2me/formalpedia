@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_72.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Marking_local_marking
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Marking.local_marking
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:45:17.071756+00:00
 -- url     : https://prove2.me/theorems/6772d5fa-7527-596b-8ef1-60909d3a841d

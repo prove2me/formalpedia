@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4f.Thm_GlobalTheory_Dict_shortInCusp_cusp
 -- name    : GlobalTheory.Dict.shortInCusp_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:16:01.465193+00:00
 -- url     : https://prove2.me/theorems/a54f3e41-77f8-5660-bae2-3fdf5980890f

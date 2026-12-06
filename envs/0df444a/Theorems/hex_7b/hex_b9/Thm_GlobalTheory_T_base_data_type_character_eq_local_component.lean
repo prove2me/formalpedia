@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b9.Thm_GlobalTheory_T_base_data_type_character_eq_local_component
 -- name    : GlobalTheory.T.base_data_type_character_eq_local_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:56.132182+00:00
 -- url     : https://prove2.me/theorems/7bb9e66b-c9a9-555e-94cb-c0461ac981f8

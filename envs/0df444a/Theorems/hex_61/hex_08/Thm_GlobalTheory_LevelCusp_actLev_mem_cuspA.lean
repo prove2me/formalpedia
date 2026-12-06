@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_GlobalTheory_LevelCusp_actLev_mem_cuspA
 -- name    : GlobalTheory.LevelCusp.actLev_mem_cuspA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:22:39.159375+00:00
 -- url     : https://prove2.me/theorems/6108f86b-c1ab-5e1e-b9f1-5f4c28bc4501

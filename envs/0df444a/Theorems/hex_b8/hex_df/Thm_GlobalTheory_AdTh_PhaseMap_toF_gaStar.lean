@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_df.Thm_GlobalTheory_AdTh_PhaseMap_toF_gaStar
 -- name    : GlobalTheory.AdTh.PhaseMap.toF_gaStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:13.432015+00:00
 -- url     : https://prove2.me/theorems/b8dfbb2c-2159-563e-b6f1-2566953c83ff

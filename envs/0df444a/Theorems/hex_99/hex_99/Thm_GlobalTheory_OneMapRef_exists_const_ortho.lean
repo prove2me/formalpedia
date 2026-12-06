@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_99.Thm_GlobalTheory_OneMapRef_exists_const_ortho
 -- name    : GlobalTheory.OneMapRef.exists_const_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:55:23.222632+00:00
 -- url     : https://prove2.me/theorems/99995fd1-5e3c-5ee2-a093-53a5c26eb66d

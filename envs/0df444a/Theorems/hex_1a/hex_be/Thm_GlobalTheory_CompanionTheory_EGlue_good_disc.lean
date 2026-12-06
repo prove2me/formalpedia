@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_be.Thm_GlobalTheory_CompanionTheory_EGlue_good_disc
 -- name    : GlobalTheory.CompanionTheory.EGlue.good_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:49.987902+00:00
 -- url     : https://prove2.me/theorems/1abeca20-0d5c-5159-a688-1a8bf6b7526d

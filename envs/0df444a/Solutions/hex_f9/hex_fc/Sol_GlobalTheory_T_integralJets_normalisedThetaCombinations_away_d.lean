@@ -1,0 +1,79 @@
+-- Prove2me | solution 1 for GlobalTheory.T.integralJets_normalisedThetaCombinations_away_d
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-06T05:34:29.483315+00:00
+-- url     : https://prove2.me/submissions/61f11abd-1be4-46f7-82c5-acfbaaf55be3
+
+import Mathlib
+import Definitions.hex_7f.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntegralJetsNormalisedThetaCombinationsAwayD
+import Definitions.hex_1e.hex_5c.Def_Formalism_LocalToGlobal_KernelLattices_KerStd
+import Definitions.hex_3b.hex_91.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaZJetsThree
+import Definitions.hex_85.hex_cc.Def_Formalism_LocalToGlobal_InertKernelTheory_StatementIota
+import Definitions.hex_63.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntegralJetsNormalisedThetaCombinationsAwayDStatement
+import Theorems.hex_15.hex_fe.Thm_Formalism_L2_Ker_KS_exists_cmOK
+import Theorems.hex_8d.hex_2b.Thm_Formalism_L2_Th1_G_linSubHom_apply
+import Theorems.hex_dc.hex_37.Thm_GlobalTheory_FourthRootStd_hst
+import Theorems.hex_e0.hex_37.Thm_GlobalTheory_Proof_integralJets_normalisedThetaCombinations_away_d_atLin_X
+import Theorems.hex_73.hex_ec.Thm_GlobalTheory_Proof_integralJets_normalisedThetaCombinations_away_d_jets_comb
+import Theorems.hex_64.hex_33.Thm_GlobalTheory_Proof_integralJets_normalisedThetaCombinations_away_d_term_jets
+import Theorems.hex_db.hex_89.Thm_GlobalTheory_T_latticeJetsIntegral_iff_integralFrames
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+set_option maxHeartbeats 1000000
+
+section
+open NumberField Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Ker Formalism.L2.Col Classical
+open Formalism.L2.Th1.H (cmL CmOK matH IsIsom taylorMv)
+open Formalism.L2.Th1.GD (LocNorm InMul frameM thetaLin)
+open Formalism.L2.Th1.E (IntCurve curveL Unif)
+open Formalism.DworkPowerSeriesWeights (JetsIntegral)
+noncomputable section
+theorem GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.jetsAll : GlobalTheory.ThLoc.Inputs → ∀ (D : D7) (cc : Ideal (𝓞 D.host.K)) (δ : ℂ), TaylorLogMetric.IsCurveIdeal D cc → TaylorLogMetric.IsDiscriminantTwelfthRootOfIdealLattice D cc δ → ∀ (B : Base D cc δ) (χ : TaylorLogMetric.IdE D → ℂ), TaylorLogMetric.IsChi D χ → ∀ (X : Fields) (s : Seam D X), s.Ok → ∀ (N N' : ℕ) (L : Submodule (𝓞 D.host.E) (Fin N → D.host.E)) (L' : Submodule (𝓞 D.host.E) (Fin N' → D.host.E)), TaylorLogMetric.admitted D N N' L L' → ∀ (p : ℕ) [Fact p.Prime] (lm : TaylorLogMetric.Qbar →+* ℂ_[p]), p ≠ D.host.d → (p = 3 → D.host.d % 3 = 2) → ∀ F : MvPowerSeries (D.what₂.Tau × Fin N' × Fin N) ℂ_[p], TaylorLogMetric.IsComb D B.tor (B.eNat χ) lm L L' F → TaylorLogMetric.JetsInt D lm (TaylorLogMetric.YYl D L L') F := by
+  intro hIn D cc δ hcc hδ B χ hχ X s hs N N' L L' hA p _ lm hpd h3 F hF
+  obtain ⟨ι, hι⟩ := hIn.lamExt p lm
+  have hdp : D.host.d.Prime := D.host.hyp.2.1
+  have hd : 0 < D.host.d := hdp.pos
+  have hd8 : D.host.d % 8 = 7 := by
+    have := D.host.hyp.2.2.2.1
+    omega
+  obtain ⟨a₀, b₀, c₀, ha, lam, hlam, hcm, hL⟩ := KS.exists_cmOK D.host.d hd hd8 hdp B.L (GlobalTheory.FourthRootStd.hst B)
+  have hlat : (cmL a₀ b₀ D.host.d ha hd lam hlam).lattice.toAddSubgroup = TaylorLogMetric.lamOf D cc δ := by
+    rw [hL]
+    exact B.lat
+  obtain ⟨m, r, t, L₁, L₁', hr, ht, hL1, rfl⟩ := hF
+  refine (GlobalTheory.T.latticeJetsIntegral_iff_integralFrames D N N' p lm _ _).1.2 fun n y hy => ?_
+  have e : ∀ (c : D.what₂.Tau × Fin N' × Fin N → Fin n → ℂ_[p]) (G : Fin m → MvPowerSeries (D.what₂.Tau × Fin N' × Fin N) ℂ_[p]),
+      TaylorLogMetric.atLin c (fun j => MvPowerSeries.X j)
+        (∑ k, algebraMap ℂ_[p] (MvPowerSeries (D.what₂.Tau × Fin N' × Fin N) ℂ_[p]) (r k) * G k) =
+      ∑ k, MvPowerSeries.C (r k) * TaylorLogMetric.atLin c (fun j => MvPowerSeries.X j) (G k) := by
+    intro c G
+    rw [GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.atLin_X, ← Formalism.L2.Th1.G.linSubHom_apply, map_sum]
+    refine Finset.sum_congr rfl fun k _ => ?_
+    rw [map_mul, AlgHom.commutes, Formalism.L2.Th1.G.linSubHom_apply]
+    rfl
+  rw [e]
+  exact GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.jets_comb r _ hr fun k =>
+    GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.term_jets hIn hcc hδ B χ hχ s hs a₀ b₀ c₀ ha hd lam hlam hcm hlat (hL1 k).1 (hL1 k).2.1 (hL1 k).2.2 lm ι hι hpd h3
+      (t k) (ht k) y hy
+end
+end
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Ker Formalism.L2.Col Classical
+open Formalism.L2.Th1.H (cmL CmOK matH IsIsom taylorMv)
+open Formalism.L2.Th1.GD (LocNorm InMul frameM thetaLin)
+open Formalism.L2.Th1.E (IntCurve curveL Unif)
+open Formalism.DworkPowerSeriesWeights (JetsIntegral)
+set_option maxHeartbeats 1000000
+theorem solution : GlobalTheory.ThLoc.Inputs → ∀ (D : D7) (cc : Ideal (𝓞 D.host.K)) (δ : ℂ), TaylorLogMetric.IsCurveIdeal D cc → TaylorLogMetric.IsDiscriminantTwelfthRootOfIdealLattice D cc δ → ∀ (B : Base D cc δ) (χ : TaylorLogMetric.IdE D → ℂ), TaylorLogMetric.IsChi D χ → ∀ (X : Fields) (s : Seam D X), s.Ok → ∀ (N N' : ℕ) (L : Submodule (𝓞 D.host.E) (Fin N → D.host.E)) (L' : Submodule (𝓞 D.host.E) (Fin N' → D.host.E)), TaylorLogMetric.admitted D N N' L L' → ∀ (p : ℕ) [Fact p.Prime] (lm : TaylorLogMetric.Qbar →+* ℂ_[p]), p ≠ D.host.d → (p = 3 → D.host.d % 3 = 2) → ∀ F : MvPowerSeries (D.what₂.Tau × Fin N' × Fin N) ℂ_[p], TaylorLogMetric.IsComb D B.tor (B.eNat χ) lm L L' F → TaylorLogMetric.JetsInt D lm (TaylorLogMetric.YYl D L L') F := by
+  first | exact @GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.jetsAll | exact GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.jetsAll | (intros; apply GlobalTheory.Proof.integralJets_normalisedThetaCombinations_away_d.jetsAll <;> assumption)

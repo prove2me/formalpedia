@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_37.Thm_GlobalTheory_ArchFactorFin_psiLoc_nontrivial
 -- name    : GlobalTheory.ArchFactorFin.psiLoc_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:38.791374+00:00
 -- url     : https://prove2.me/theorems/2a375ff2-59d8-54bf-9cf7-fe1271f8eea1

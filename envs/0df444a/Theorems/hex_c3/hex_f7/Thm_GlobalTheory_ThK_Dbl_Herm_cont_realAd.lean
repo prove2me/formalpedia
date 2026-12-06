@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f7.Thm_GlobalTheory_ThK_Dbl_Herm_cont_realAd
 -- name    : GlobalTheory.ThK.Dbl.Herm.cont_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:24.35184+00:00
 -- url     : https://prove2.me/theorems/c3f71ce4-05db-5cd5-a400-23177dada250

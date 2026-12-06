@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_45.Thm_GlobalTheory_CompanionTheory_LevelU_exists_equiv
 -- name    : GlobalTheory.CompanionTheory.LevelU.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:06:24.055359+00:00
 -- url     : https://prove2.me/theorems/c2452245-c178-5263-9ace-6e72a0ae656b

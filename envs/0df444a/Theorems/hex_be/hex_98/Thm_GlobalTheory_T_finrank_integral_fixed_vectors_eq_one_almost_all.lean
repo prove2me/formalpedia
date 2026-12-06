@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_98.Thm_GlobalTheory_T_finrank_integral_fixed_vectors_eq_one_almost_all
 -- name    : GlobalTheory.T.finrank_integral_fixed_vectors_eq_one_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:46.286308+00:00
 -- url     : https://prove2.me/theorems/be98e5a4-a750-5848-ad47-3d3ba4dc04e2

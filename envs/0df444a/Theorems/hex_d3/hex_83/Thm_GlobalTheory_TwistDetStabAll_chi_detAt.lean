@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_83.Thm_GlobalTheory_TwistDetStabAll_chi_detAt
 -- name    : GlobalTheory.TwistDetStabAll.chi_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:35:52.034271+00:00
 -- url     : https://prove2.me/theorems/d38306c0-3bec-5444-90cb-6e3d9c4e2d9e

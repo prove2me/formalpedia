@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0e.Thm_GlobalTheory_OneMapRefCompare_one_map_typings_equiv
 -- name    : GlobalTheory.OneMapRefCompare.one_map_typings_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:23:44.737343+00:00
 -- url     : https://prove2.me/theorems/c40e1f31-353e-5c38-9b91-16cac91ef0b6

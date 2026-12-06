@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ec.Thm_GlobalTheory_SeriesCompare_recognition_iff
 -- name    : GlobalTheory.SeriesCompare.recognition_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:44.372244+00:00
 -- url     : https://prove2.me/theorems/26ec565e-302d-5eee-a7f2-5b62f97cfd84

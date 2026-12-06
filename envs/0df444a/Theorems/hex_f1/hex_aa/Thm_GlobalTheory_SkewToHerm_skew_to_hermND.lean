@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_aa.Thm_GlobalTheory_SkewToHerm_skew_to_hermND
 -- name    : GlobalTheory.SkewToHerm.skew_to_hermND
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:35.505699+00:00
 -- url     : https://prove2.me/theorems/f1aa7405-1efc-5342-8134-1bd4ac38d86b

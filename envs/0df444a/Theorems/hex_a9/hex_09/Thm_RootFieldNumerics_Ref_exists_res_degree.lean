@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_09.Thm_RootFieldNumerics_Ref_exists_res_degree
 -- name    : RootFieldNumerics.Ref.exists_res_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:28:58.257222+00:00
 -- url     : https://prove2.me/theorems/a90935e9-6616-5b4b-a469-4600b340188d

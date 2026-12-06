@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_27.Thm_GlobalTheory_ThetaLevel_finIdem_smul
 -- name    : GlobalTheory.ThetaLevel.finIdem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:56:35.091755+00:00
 -- url     : https://prove2.me/theorems/3527822e-94e1-5dcd-8af6-38c9c48555b0

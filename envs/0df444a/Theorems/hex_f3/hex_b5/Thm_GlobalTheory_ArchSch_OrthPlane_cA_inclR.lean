@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b5.Thm_GlobalTheory_ArchSch_OrthPlane_cA_inclR
 -- name    : GlobalTheory.ArchSch.OrthPlane.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:15.954747+00:00
 -- url     : https://prove2.me/theorems/f3b5d816-23c7-5773-91c7-91bad05acf19

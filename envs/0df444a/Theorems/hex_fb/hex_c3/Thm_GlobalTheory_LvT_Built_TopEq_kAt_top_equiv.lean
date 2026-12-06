@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c3.Thm_GlobalTheory_LvT_Built_TopEq_kAt_top_equiv
 -- name    : GlobalTheory.LvT.Built.TopEq.kAt_top_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:16.56688+00:00
 -- url     : https://prove2.me/theorems/fbc3f1cd-d0aa-58ed-8354-707ef2f11f68

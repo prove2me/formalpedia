@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f6.Thm_GlobalTheory_ArchPull_linM_one
 -- name    : GlobalTheory.ArchPull.linM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:14.386267+00:00
 -- url     : https://prove2.me/theorems/22f60de7-be89-51d0-9772-3f4dc77a6cb3

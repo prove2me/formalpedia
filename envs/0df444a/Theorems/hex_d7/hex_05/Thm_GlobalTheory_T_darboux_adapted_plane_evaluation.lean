@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_05.Thm_GlobalTheory_T_darboux_adapted_plane_evaluation
 -- name    : GlobalTheory.T.darboux_adapted_plane_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:41:36.848825+00:00
 -- url     : https://prove2.me/theorems/d705e9c5-a072-517b-b98c-ff7ea21e96c5

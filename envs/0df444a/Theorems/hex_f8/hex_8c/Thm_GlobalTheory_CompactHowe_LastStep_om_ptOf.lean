@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8c.Thm_GlobalTheory_CompactHowe_LastStep_om_ptOf
 -- name    : GlobalTheory.CompactHowe.LastStep.om_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:01:45.307332+00:00
 -- url     : https://prove2.me/theorems/f88c8bd4-332d-5a38-ad43-750e72318536

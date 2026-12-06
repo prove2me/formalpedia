@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9a.Thm_GlobalTheory_CharFourierInj_eq_zero
 -- name    : GlobalTheory.CharFourierInj.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:32.368649+00:00
 -- url     : https://prove2.me/theorems/6f9a91e1-fc35-5307-9973-98e2c6604f0c

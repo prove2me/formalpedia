@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0c.Thm_P2M_GroundTheory_Heights__Heights_Inter_PullbackDegreeCount_of_remaining_c77cd15dc455
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PullbackDegreeCount_of_remaining_c77cd15dc455
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:25.621913+00:00
 -- url     : https://prove2.me/theorems/1c0c3358-6e77-5497-b2dd-8fea66f62b8e

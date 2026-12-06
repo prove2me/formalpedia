@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9b.Thm_GlobalTheory_IsoMove_unip_mulVec_y
 -- name    : GlobalTheory.IsoMove.unip_mulVec_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:28:43.732566+00:00
 -- url     : https://prove2.me/theorems/f39b85d1-52fa-528b-8ad5-e595a14ddc1a

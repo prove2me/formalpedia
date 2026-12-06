@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6f.Thm_CompactRouting_Labeled_lemma_5
 -- name    : CompactRouting.Labeled.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:06:52.913686+00:00
 -- url     : https://prove2.me/theorems/726f2ef6-420c-4ac6-aefd-31ab8df61cec

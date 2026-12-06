@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_89.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithIntersectionSystem_of_remaining_26c3fd1d6183
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ArithIntersectionSystem_of_remaining_26c3fd1d6183
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:37:17.782193+00:00
 -- url     : https://prove2.me/theorems/4b897734-7a66-593d-ba0f-3188472e2efa

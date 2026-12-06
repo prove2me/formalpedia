@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ad.Thm_GlobalTheory_HeckeUnifApprox_exists_hchar
 -- name    : GlobalTheory.HeckeUnifApprox.exists_hchar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:47.991539+00:00
 -- url     : https://prove2.me/theorems/14ad15bf-7066-5d4d-965a-a61937bc6467

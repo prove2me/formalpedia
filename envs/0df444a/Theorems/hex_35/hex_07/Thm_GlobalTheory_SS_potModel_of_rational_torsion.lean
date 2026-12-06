@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_07.Thm_GlobalTheory_SS_potModel_of_rational_torsion
 -- name    : GlobalTheory.SS.potModel_of_rational_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:10.406786+00:00
 -- url     : https://prove2.me/theorems/35075dd0-5233-555b-833a-9dde31114201

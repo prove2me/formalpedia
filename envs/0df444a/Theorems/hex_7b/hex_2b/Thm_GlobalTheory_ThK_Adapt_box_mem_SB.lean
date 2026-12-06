@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2b.Thm_GlobalTheory_ThK_Adapt_box_mem_SB
 -- name    : GlobalTheory.ThK.Adapt.box_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:55:21.904803+00:00
 -- url     : https://prove2.me/theorems/7b2b0dc6-f21c-53ff-9d09-e2f5012c2720

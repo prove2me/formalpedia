@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d2.Thm_UpperTheory_V_Z_Sym_Sig_memJ
 -- name    : UpperTheory.V.Z.Sym.Sig.memJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:42:15.249602+00:00
 -- url     : https://prove2.me/theorems/29d21be9-df63-5dec-b708-12076db3e584

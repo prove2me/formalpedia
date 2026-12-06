@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d8.Thm_UpperTheory_V_Z_Sym_Sig_link
 -- name    : UpperTheory.V.Z.Sym.Sig.link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:02.082068+00:00
 -- url     : https://prove2.me/theorems/92d8e915-cb49-50b5-930b-a7bf2c5a6191

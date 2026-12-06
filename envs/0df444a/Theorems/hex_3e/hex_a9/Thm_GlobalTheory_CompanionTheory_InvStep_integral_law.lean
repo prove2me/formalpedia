@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a9.Thm_GlobalTheory_CompanionTheory_InvStep_integral_law
 -- name    : GlobalTheory.CompanionTheory.InvStep.integral_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:58.182989+00:00
 -- url     : https://prove2.me/theorems/3ea9c4a4-7676-532a-9fe0-dd4ed80f2449

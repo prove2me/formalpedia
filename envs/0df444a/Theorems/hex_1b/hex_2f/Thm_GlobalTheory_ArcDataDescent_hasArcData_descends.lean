@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2f.Thm_GlobalTheory_ArcDataDescent_hasArcData_descends
 -- name    : GlobalTheory.ArcDataDescent.hasArcData_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:20:53.744377+00:00
 -- url     : https://prove2.me/theorems/1b2f626d-9f2a-56f3-b6b3-ee9bcc946971

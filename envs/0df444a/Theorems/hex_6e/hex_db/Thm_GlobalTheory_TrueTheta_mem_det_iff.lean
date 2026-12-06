@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_db.Thm_GlobalTheory_TrueTheta_mem_det_iff
 -- name    : GlobalTheory.TrueTheta.mem_det_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:37.158884+00:00
 -- url     : https://prove2.me/theorems/6edb1bd3-ecf4-57fe-bc75-5abb44b9d85a

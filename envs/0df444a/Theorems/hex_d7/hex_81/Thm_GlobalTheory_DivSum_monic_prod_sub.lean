@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_81.Thm_GlobalTheory_DivSum_monic_prod_sub
 -- name    : GlobalTheory.DivSum.monic_prod_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:37.51805+00:00
 -- url     : https://prove2.me/theorems/d78168f4-5c54-5104-bfac-e7a92cbe7589

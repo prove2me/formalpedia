@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5e.Thm_GlobalTheory_T_move_down_level_functional_eq
 -- name    : GlobalTheory.T.move_down_level_functional_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:15.51248+00:00
 -- url     : https://prove2.me/theorems/f45ef697-91fe-4054-aefe-ad8a8db150c2

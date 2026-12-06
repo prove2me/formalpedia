@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d3.Thm_PositivityTheory_ThKF0_Geo_incM_gram
 -- name    : PositivityTheory.ThKF0.Geo.incM_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:36.988624+00:00
 -- url     : https://prove2.me/theorems/bdd374e9-b28b-5f88-9ae7-0bf574b1849e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1e.Thm_GlobalTheory_RepSmooth_eq_onePar
 -- name    : GlobalTheory.RepSmooth.eq_onePar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:33.143843+00:00
 -- url     : https://prove2.me/theorems/de1e346a-bf6a-5b9b-a590-06c0d8b4887f

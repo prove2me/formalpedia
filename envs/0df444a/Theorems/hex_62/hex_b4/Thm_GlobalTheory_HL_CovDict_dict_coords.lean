@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b4.Thm_GlobalTheory_HL_CovDict_dict_coords
 -- name    : GlobalTheory.HL.CovDict.dict_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:58:59.051864+00:00
 -- url     : https://prove2.me/theorems/62b4f65c-2ac6-5a48-af68-29f4b0decb62

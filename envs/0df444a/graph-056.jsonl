@@ -21795,10 +21795,10 @@
 {"parent": "ProbabilityTheory.maximal_ineq_finset", "child": "BrownianMotion_StochasticIntegral_Cadlag_F002", "via": ["solution", "statement"]}
 {"parent": "ProbabilityTheory.maximal_ineq_finset", "child": "BrownianMotion_StochasticIntegral_Cadlag_F000_BM8fd8dc52", "via": ["solution", "statement"]}
 {"parent": "ProbabilityTheory.maximal_ineq_finset", "child": "BrownianMotion_StochasticIntegral_Cadlag_F001_BM8fd8dc52", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthLeviJacquet", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthCuspidal", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd_of_isIrreducible", "child": "GroundTheory_AutomorphicForms_FiniteLengthSeries", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.AuxBlock8.Pf.sum_box_product_eq_mean", "child": "Formalism_SharpRestriction_GrowthBounds_LogarithmicSums_Conclusion1OfGainBoundAll", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.AuxBlock8.Pf.sum_box_product_eq_mean", "child": "Formalism_SharpRestriction_GrowthBounds_LogarithmicSums_SlopeEstimateOfLemmaBSlopeLine", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowPrimesConductor", "child": "Formalism_SharpRestriction_InertJacobiLevels_AsmIface", "via": ["statement"]}
@@ -93205,18 +93205,18 @@
 {"parent": "GlobalTheory.CompanionTheory.RswCellInv.invM", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousSmulQuot", "via": ["solution", "statement"]}
 {"parent": "image_mul_ofReal_sphere", "child": "RequestProject_MainMiddle", "via": ["solution", "statement"]}
 {"parent": "image_mul_ofReal_sphere", "child": "RequestProject_MainBase", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_CuspFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_PointwiseKernelBound", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OneTypeArith", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CountHypPAtAddQAt", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NearTermsModeratePointsOneTypeBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TruncatedLeastLatticeSizeRightTranslateLowerBoun", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_SameKindIsometric", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_ConvolutionSmoothL2", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SizeIntegralsAndCardCompositions", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LintegralLeSumTypes", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ModerateLogFactorAbsorbed", "via": ["statement"]}
-{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_NearNonzeroTerms", "via": ["statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_CuspFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_PointwiseKernelBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OneTypeArith", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CountHypPAtAddQAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NearTermsModeratePointsOneTypeBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TruncatedLeastLatticeSizeRightTranslateLowerBoun", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_SameKindIsometric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_ConvolutionSmoothL2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SizeIntegralsAndCardCompositions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LintegralLeSumTypes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ModerateLogFactorAbsorbed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearMod.nearModerate", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_NearNonzeroTerms", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.SphereDegreeSetup.degreeTopCat_id", "child": "NRR_OddSphereDegree_UnconditionalDegree", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.SphereDegreeSetup.degreeTopCat_id", "child": "NRR_OddSphereDegree_ModTwoDegreeComparison", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.SphereDegreeSetup.degreeTopCat_id", "child": "NRR_OddSphereDegree_SphereTopHomologyReduction", "via": ["solution", "statement"]}
@@ -99855,16 +99855,16 @@
 {"parent": "GlobalTheory.EisM.rowZ_add_smul", "child": "CompanionTheory_EightfoldTheory_VariationTheory_AutomorphicForms_Newform", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Ent.BidetPairing.eval_idFrame_rowAct", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_EvalIdFrameRowAct", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Ent.BidetPairing.eval_idFrame_rowAct", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_WeylComplementInDetCoeffSpan", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsPureVectorsPeriodsSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CountablePointsOfOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbelianSchemeGerms", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_ExistsIsThetaDegOfIsLocalModel", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_AbelianSchemeSurjectiveOfOntoComplexPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_LinCombTrivG", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCmPeriodLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_ConstPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCountable", "via": ["statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsPureVectorsPeriodsSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CountablePointsOfOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbelianSchemeGerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_ExistsIsThetaDegOfIsLocalModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_AbelianSchemeSurjectiveOfOntoComplexPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_LinCombTrivG", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCmPeriodLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_ConstPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PointAlg.exists_numberField_point_of_cmLat", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCountable", "via": ["solution", "statement"]}
 {"parent": "CompositionAlgebra.mem_double_of_mem", "child": "CompositionAlgebras_Composition_Hurwitz", "via": ["solution", "statement"]}
 {"parent": "CompositionAlgebra.mem_double_of_mem", "child": "CompositionAlgebras_Composition_Doubling", "via": ["solution", "statement"]}
 {"parent": "Domain.Recursive.bExistsFn_eq_one_iff", "child": "Scott1980_Neighborhood_Recursive", "via": ["solution", "statement"]}

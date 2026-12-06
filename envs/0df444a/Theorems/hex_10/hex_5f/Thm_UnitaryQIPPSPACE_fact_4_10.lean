@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5f.Thm_UnitaryQIPPSPACE_fact_4_10
 -- name    : UnitaryQIPPSPACE.fact_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:30:57.64671+00:00
 -- url     : https://prove2.me/theorems/105f4c65-a07d-45af-9ce4-054ea8c00443

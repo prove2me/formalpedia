@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_23.Thm_PositivityTheory_Rg_BcB_CG_InfiniteConvergence_natDegree_defect_le
 -- name    : PositivityTheory.Rg.BcB.CG.InfiniteConvergence.natDegree_defect_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:26.261183+00:00
 -- url     : https://prove2.me/theorems/b423d5ca-2834-5cc4-8adc-e460a6c5adaf

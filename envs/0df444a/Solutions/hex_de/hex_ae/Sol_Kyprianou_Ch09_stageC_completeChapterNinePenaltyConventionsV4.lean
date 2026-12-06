@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch09.stageC_completeChapterNinePenaltyConventionsV4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-05T21:24:38.348382+00:00
 -- url     : https://prove2.me/submissions/9a86abe1-7543-44a2-ac2c-af0c1f05dba4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1f.hex_bf.Def_Kyprianou_Ch09_GameRegimesExplicitTerminal

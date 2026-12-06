@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_03.Thm_GlobalTheory_ThetaTraceBC_isThetaTrace_iff_pull
 -- name    : GlobalTheory.ThetaTraceBC.isThetaTrace_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:04.801419+00:00
 -- url     : https://prove2.me/theorems/e903205c-6e4f-58d1-9b33-69ff6ea4faaa

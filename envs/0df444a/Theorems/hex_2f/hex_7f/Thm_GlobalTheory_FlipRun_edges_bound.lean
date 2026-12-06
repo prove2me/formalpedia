@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7f.Thm_GlobalTheory_FlipRun_edges_bound
 -- name    : GlobalTheory.FlipRun.edges_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:59:53.134487+00:00
 -- url     : https://prove2.me/theorems/2f7fe2a2-0733-5645-912a-092477fc9aca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e7.Thm_GlobalTheory_ArchSch_lagL_at_zero
 -- name    : GlobalTheory.ArchSch.lagL_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:41.990104+00:00
 -- url     : https://prove2.me/theorems/d9e79825-b781-5381-843b-b7f2f30542a5

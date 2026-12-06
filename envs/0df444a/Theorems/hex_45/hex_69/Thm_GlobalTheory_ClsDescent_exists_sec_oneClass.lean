@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_69.Thm_GlobalTheory_ClsDescent_exists_sec_oneClass
 -- name    : GlobalTheory.ClsDescent.exists_sec_oneClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:32:40.200286+00:00
 -- url     : https://prove2.me/theorems/4569bdc5-12df-53e0-84d2-108541c5358d

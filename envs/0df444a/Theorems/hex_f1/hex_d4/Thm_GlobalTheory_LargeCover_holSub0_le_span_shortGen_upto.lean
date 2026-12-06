@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d4.Thm_GlobalTheory_LargeCover_holSub0_le_span_shortGen_upto
 -- name    : GlobalTheory.LargeCover.holSub0_le_span_shortGen_upto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:42:37.777789+00:00
 -- url     : https://prove2.me/theorems/f1d4b351-c105-52ca-a4a1-7e42b1cf803f

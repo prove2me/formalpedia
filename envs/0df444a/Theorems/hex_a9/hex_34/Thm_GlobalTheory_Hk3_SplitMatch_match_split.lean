@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_34.Thm_GlobalTheory_Hk3_SplitMatch_match_split
 -- name    : GlobalTheory.Hk3.SplitMatch.match_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:30.72299+00:00
 -- url     : https://prove2.me/theorems/a93411fe-33c8-5f9c-b33b-3c1ec79d674e

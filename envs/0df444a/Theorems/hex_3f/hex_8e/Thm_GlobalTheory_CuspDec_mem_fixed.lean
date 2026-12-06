@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8e.Thm_GlobalTheory_CuspDec_mem_fixed
 -- name    : GlobalTheory.CuspDec.mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:29.439798+00:00
 -- url     : https://prove2.me/theorems/3f8ec4ec-05af-57d1-85f0-46c6d994628f

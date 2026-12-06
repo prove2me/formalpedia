@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3c.Thm_P2M_GlobalTheory_CompanionTheory_InvStep_conjScale__598e13fe9025
 -- name    : P2M_GlobalTheory_CompanionTheory_InvStep_conjScale__598e13fe9025
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:13.810586+00:00
 -- url     : https://prove2.me/theorems/633c31d0-caa6-5cb7-8820-40b735c743d8

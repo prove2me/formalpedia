@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_db.Thm_GlobalTheory_ArchLine_archAct_one
 -- name    : GlobalTheory.ArchLine.archAct_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:09.948633+00:00
 -- url     : https://prove2.me/theorems/d4dbc997-73b9-5e1c-80f4-81305a209b23

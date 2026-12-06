@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_54.Thm_GlobalTheory_ThetaTransport_term_transl
 -- name    : GlobalTheory.ThetaTransport.term_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:46:22.793505+00:00
 -- url     : https://prove2.me/theorems/b75441b9-4b51-5e60-97ca-919c7a5df6c5

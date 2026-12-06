@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GlobalTheory_LaurentAut_IsWt_der
 -- name    : GlobalTheory.LaurentAut.IsWt.der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:17.135736+00:00
 -- url     : https://prove2.me/theorems/ab8e5770-1453-5f74-8fe1-e57ca322c9bc

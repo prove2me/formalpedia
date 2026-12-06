@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2a.Thm_GlobalTheory_StdCover_exists_value
 -- name    : GlobalTheory.StdCover.exists_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:49.255353+00:00
 -- url     : https://prove2.me/theorems/d32af41b-2468-5d41-b530-490e8d27cf57

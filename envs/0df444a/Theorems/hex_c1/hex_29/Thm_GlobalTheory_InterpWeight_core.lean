@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_29.Thm_GlobalTheory_InterpWeight_core
 -- name    : GlobalTheory.InterpWeight.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:10:38.058621+00:00
 -- url     : https://prove2.me/theorems/c129095b-79ed-5b1e-a766-52c3e9a195ea

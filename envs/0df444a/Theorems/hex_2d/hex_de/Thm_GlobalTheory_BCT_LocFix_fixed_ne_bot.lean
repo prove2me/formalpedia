@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_de.Thm_GlobalTheory_BCT_LocFix_fixed_ne_bot
 -- name    : GlobalTheory.BCT.LocFix.fixed_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:21:05.60412+00:00
 -- url     : https://prove2.me/theorems/2dde5cb9-af52-5582-b7fa-3089fc447eac

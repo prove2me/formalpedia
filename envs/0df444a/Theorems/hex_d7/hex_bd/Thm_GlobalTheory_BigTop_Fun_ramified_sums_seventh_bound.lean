@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bd.Thm_GlobalTheory_BigTop_Fun_ramified_sums_seventh_bound
 -- name    : GlobalTheory.BigTop.Fun.ramified_sums_seventh_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:25.428393+00:00
 -- url     : https://prove2.me/theorems/d7bd296e-2ac3-5b42-86ac-03967844e582

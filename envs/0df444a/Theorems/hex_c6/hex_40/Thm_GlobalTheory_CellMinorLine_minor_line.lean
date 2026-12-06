@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_40.Thm_GlobalTheory_CellMinorLine_minor_line
 -- name    : GlobalTheory.CellMinorLine.minor_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:47:13.459009+00:00
 -- url     : https://prove2.me/theorems/c64072da-d108-5d68-ac8c-983384d5be23

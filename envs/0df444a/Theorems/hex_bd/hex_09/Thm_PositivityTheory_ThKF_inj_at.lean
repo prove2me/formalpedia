@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_09.Thm_PositivityTheory_ThKF_inj_at
 -- name    : PositivityTheory.ThKF.inj_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:15.18301+00:00
 -- url     : https://prove2.me/theorems/bd0904ac-6a3e-552f-adfc-15f2200eecdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_64.Thm_GlobalTheory_PtTie_harmonicValue_translate
 -- name    : GlobalTheory.PtTie.harmonicValue_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:20:32.898156+00:00
 -- url     : https://prove2.me/theorems/b66430fb-362c-5110-8668-d80f5cbd16bd

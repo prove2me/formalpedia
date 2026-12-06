@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_59.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_good_of_unit
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.good_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:26:53.921489+00:00
 -- url     : https://prove2.me/theorems/0b599ed7-9bd0-542f-9b4a-acc2a69525de

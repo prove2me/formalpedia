@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_39.Thm_GlobalTheory_AdTh_prod_gen_eq_const_mul_thA
 -- name    : GlobalTheory.AdTh.prod_gen_eq_const_mul_thA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:44:58.387011+00:00
 -- url     : https://prove2.me/theorems/1a39ab6a-1697-559e-a12f-99a6d7071a48

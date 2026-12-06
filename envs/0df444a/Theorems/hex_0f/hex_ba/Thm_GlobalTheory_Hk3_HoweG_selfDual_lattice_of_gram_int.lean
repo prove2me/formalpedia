@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ba.Thm_GlobalTheory_Hk3_HoweG_selfDual_lattice_of_gram_int
 -- name    : GlobalTheory.Hk3.HoweG.selfDual_lattice_of_gram_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:31:07.061699+00:00
 -- url     : https://prove2.me/theorems/0fba757e-6ae8-5e41-8ea8-e66b9e983b14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_71.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_ansq_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.ansq_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:40.902655+00:00
 -- url     : https://prove2.me/theorems/ac71d263-a186-568c-8fe6-db701e95c07e

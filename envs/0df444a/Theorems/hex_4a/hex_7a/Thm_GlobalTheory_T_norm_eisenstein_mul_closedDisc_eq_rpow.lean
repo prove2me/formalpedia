@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7a.Thm_GlobalTheory_T_norm_eisenstein_mul_closedDisc_eq_rpow
 -- name    : GlobalTheory.T.norm_eisenstein_mul_closedDisc_eq_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:12.823885+00:00
 -- url     : https://prove2.me/theorems/4a7a71a5-5161-52a4-b025-2e6e105f6203

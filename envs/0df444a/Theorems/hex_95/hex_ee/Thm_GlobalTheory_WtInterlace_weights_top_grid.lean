@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ee.Thm_GlobalTheory_WtInterlace_weights_top_grid
 -- name    : GlobalTheory.WtInterlace.weights_top_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:19:51.359732+00:00
 -- url     : https://prove2.me/theorems/95ee4e65-69d8-5623-9eae-99ad8eff461d

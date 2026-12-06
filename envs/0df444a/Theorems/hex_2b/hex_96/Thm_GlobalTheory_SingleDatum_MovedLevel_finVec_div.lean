@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_96.Thm_GlobalTheory_SingleDatum_MovedLevel_finVec_div
 -- name    : GlobalTheory.SingleDatum.MovedLevel.finVec_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:16.193468+00:00
 -- url     : https://prove2.me/theorems/2b969975-d726-5c98-8cf3-6c44ad199141

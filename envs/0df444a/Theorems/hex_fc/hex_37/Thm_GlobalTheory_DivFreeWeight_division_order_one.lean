@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_37.Thm_GlobalTheory_DivFreeWeight_division_order_one
 -- name    : GlobalTheory.DivFreeWeight.division_order_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:50:51.390808+00:00
 -- url     : https://prove2.me/theorems/fc3704a0-7d7f-517f-936a-c44600faee03

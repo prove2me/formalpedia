@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a2.Thm_GlobalTheory_BSP_Res_sol_mem_range
 -- name    : GlobalTheory.BSP.Res.sol_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:10.716099+00:00
 -- url     : https://prove2.me/theorems/9da27ae0-6be9-564c-81aa-056e1745d195

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c5.Thm_GlobalTheory_SkewPlaneIdeal_skewPlaneIdeal_ne_zero_and_count_eq_zero
 -- name    : GlobalTheory.SkewPlaneIdeal.skewPlaneIdeal_ne_zero_and_count_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:51.64027+00:00
 -- url     : https://prove2.me/theorems/5fc577a0-3503-5a4f-ac80-4fbbc33a87d3

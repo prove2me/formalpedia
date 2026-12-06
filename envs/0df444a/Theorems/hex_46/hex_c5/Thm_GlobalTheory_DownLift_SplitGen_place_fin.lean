@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c5.Thm_GlobalTheory_DownLift_SplitGen_place_fin
 -- name    : GlobalTheory.DownLift.SplitGen.place_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:47.818392+00:00
 -- url     : https://prove2.me/theorems/46c5c63f-ec23-501b-abd7-68e75170f221

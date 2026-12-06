@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7b.Thm_GlobalTheory_T_kStab_iff_isKStableOn_finite_vectors
 -- name    : GlobalTheory.T.kStab_iff_isKStableOn_finite_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:10:28.178982+00:00
 -- url     : https://prove2.me/theorems/a07b5b5e-d82e-5298-8029-f569424a41e3

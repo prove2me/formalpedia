@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5c.Thm_GlobalTheory_T_exists_unitary_heckeCharacter_phase_type_cm
 -- name    : GlobalTheory.T.exists_unitary_heckeCharacter_phase_type_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:15:17.072198+00:00
 -- url     : https://prove2.me/theorems/245c5c6b-5631-5104-ba92-7e9fd1c37945

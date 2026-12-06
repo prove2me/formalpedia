@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_58.Thm_ICSCompute_theorem_6_1_basis
 -- name    : ICSCompute.theorem_6_1_basis
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:48:22.05835+00:00
 -- url     : https://prove2.me/theorems/ee585146-2ad1-43e0-a1ee-8ead6dc05c84

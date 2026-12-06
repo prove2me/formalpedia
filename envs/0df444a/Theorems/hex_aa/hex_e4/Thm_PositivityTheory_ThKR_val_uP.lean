@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e4.Thm_PositivityTheory_ThKR_val_uP
 -- name    : PositivityTheory.ThKR.val_uP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:13.099911+00:00
 -- url     : https://prove2.me/theorems/aae4a694-9d84-5c83-b2da-f34f3a4ddc1a

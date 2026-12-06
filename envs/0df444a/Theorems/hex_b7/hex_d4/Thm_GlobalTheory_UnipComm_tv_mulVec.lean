@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d4.Thm_GlobalTheory_UnipComm_tv_mulVec
 -- name    : GlobalTheory.UnipComm.tv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:02.516937+00:00
 -- url     : https://prove2.me/theorems/b7d42ce7-f67d-5d87-a2c1-227d415ab0cc

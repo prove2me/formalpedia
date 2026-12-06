@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_91.Thm_Formalism_FourierDecayAlt_P_PBL_topLocB
 -- name    : Formalism.FourierDecayAlt.P.PBL.topLocB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:19:51.408844+00:00
 -- url     : https://prove2.me/theorems/6d912b99-815d-515a-bc7c-7e9e2eb396e0

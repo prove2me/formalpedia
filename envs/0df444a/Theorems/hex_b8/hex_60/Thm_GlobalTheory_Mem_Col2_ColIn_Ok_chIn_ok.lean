@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_60.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_chIn_ok
 -- name    : GlobalTheory.Mem.Col2.ColIn.Ok.chIn_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:59:29.717493+00:00
 -- url     : https://prove2.me/theorems/b860da00-f30d-5e10-94c0-04087667e1a3

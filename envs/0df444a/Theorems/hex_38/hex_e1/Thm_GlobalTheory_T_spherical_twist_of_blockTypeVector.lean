@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e1.Thm_GlobalTheory_T_spherical_twist_of_blockTypeVector
 -- name    : GlobalTheory.T.spherical_twist_of_blockTypeVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:09.014856+00:00
 -- url     : https://prove2.me/theorems/38e1fd04-d178-5d3c-8ee4-5c478d3a2322

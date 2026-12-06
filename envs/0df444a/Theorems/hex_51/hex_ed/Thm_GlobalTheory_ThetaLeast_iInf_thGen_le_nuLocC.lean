@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ed.Thm_GlobalTheory_ThetaLeast_iInf_thGen_le_nuLocC
 -- name    : GlobalTheory.ThetaLeast.iInf_thGen_le_nuLocC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:50.463928+00:00
 -- url     : https://prove2.me/theorems/51ed5b16-2b55-55e3-bbdb-a219705307ea

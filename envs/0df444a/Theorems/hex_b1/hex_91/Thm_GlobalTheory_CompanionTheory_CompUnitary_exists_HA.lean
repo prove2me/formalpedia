@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_91.Thm_GlobalTheory_CompanionTheory_CompUnitary_exists_HA
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.exists_HA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:24.609532+00:00
 -- url     : https://prove2.me/theorems/b19182ae-2fda-5ac6-b63b-8ce42a229e7f

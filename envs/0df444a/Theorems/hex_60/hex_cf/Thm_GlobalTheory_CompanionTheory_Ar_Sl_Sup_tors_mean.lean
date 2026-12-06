@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Sup_tors_mean
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Sup.tors_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:51:00.785465+00:00
 -- url     : https://prove2.me/theorems/60cf5a37-d38f-5201-83b1-986e63705cd7

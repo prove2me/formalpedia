@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e9.Thm_GlobalTheory_BlockSum_vecComp_mulVec
 -- name    : GlobalTheory.BlockSum.vecComp_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:47.853563+00:00
 -- url     : https://prove2.me/theorems/00e9a2ec-5646-5165-a996-5be1df4a7c42

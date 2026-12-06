@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1d.Thm_GlobalTheory_QDom_exists_fundamentalDomain_ratStab
 -- name    : GlobalTheory.QDom.exists_fundamentalDomain_ratStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:25.783324+00:00
 -- url     : https://prove2.me/theorems/1e1d606d-1f18-5004-8177-bac8597a6a1b

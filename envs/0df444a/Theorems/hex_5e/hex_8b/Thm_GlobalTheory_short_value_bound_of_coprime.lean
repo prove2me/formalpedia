@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8b.Thm_GlobalTheory_short_value_bound_of_coprime
 -- name    : GlobalTheory.short_value_bound_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:59.726478+00:00
 -- url     : https://prove2.me/theorems/5e8b9d8d-14b3-53dd-8027-0f8dc4438406

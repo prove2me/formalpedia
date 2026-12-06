@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_66.Thm_GlobalTheory_ArcDetect_card_cm
 -- name    : GlobalTheory.ArcDetect.card_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:25.888324+00:00
 -- url     : https://prove2.me/theorems/9a668d96-45f1-5407-8698-15747a695927

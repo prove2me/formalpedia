@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1e.Thm_GlobalTheory_UnitaryBound_unitary_bound
 -- name    : GlobalTheory.UnitaryBound.unitary_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:48.806942+00:00
 -- url     : https://prove2.me/theorems/a21ed668-433a-516e-8a67-1a975f6e4115

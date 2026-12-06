@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fe.Thm_GlobalTheory_LieVB_dualApp_tangent_dUnit
 -- name    : GlobalTheory.LieVB.dualApp_tangent_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:17.683565+00:00
 -- url     : https://prove2.me/theorems/a6fea6e8-955b-5494-9dab-7a212c1246d1

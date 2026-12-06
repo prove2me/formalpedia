@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_57.Thm_GlobalTheory_ClsVal_exists_cusp_isThClsD_unique
 -- name    : GlobalTheory.ClsVal.exists_cusp_isThClsD_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:14:45.920658+00:00
 -- url     : https://prove2.me/theorems/5b577585-3735-55c8-819b-6144a0e56c2d

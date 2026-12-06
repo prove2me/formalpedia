@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_63.Thm_GlobalTheory_ThK_Dbl_unfoldC
 -- name    : GlobalTheory.ThK.Dbl.unfoldC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:15.054851+00:00
 -- url     : https://prove2.me/theorems/64631407-d961-510d-8eca-a194fd1b4b18

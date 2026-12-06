@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d0.Thm_GlobalTheory_PluckerStar_eval_xPt_prodMinors
 -- name    : GlobalTheory.PluckerStar.eval_xPt_prodMinors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:22.042787+00:00
 -- url     : https://prove2.me/theorems/50d0109f-b570-5582-bc27-b40b13c459aa

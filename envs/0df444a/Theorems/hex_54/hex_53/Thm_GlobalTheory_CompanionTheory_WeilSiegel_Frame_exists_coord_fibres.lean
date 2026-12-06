@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_53.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Frame_exists_coord_fibres
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Frame.exists_coord_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:34.437696+00:00
 -- url     : https://prove2.me/theorems/5453b1ed-9369-57f1-9a93-4752048f9e17

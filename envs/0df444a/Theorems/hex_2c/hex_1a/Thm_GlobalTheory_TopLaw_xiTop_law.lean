@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1a.Thm_GlobalTheory_TopLaw_xiTop_law
 -- name    : GlobalTheory.TopLaw.xiTop_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:21:49.18849+00:00
 -- url     : https://prove2.me/theorems/2c1aa685-a676-5c68-b63e-35d184034716

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5c.Thm_Formalism_L2_Col_Mu0H_mu_eq
 -- name    : Formalism.L2.Col.Mu0H_mu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:57:55.161904+00:00
 -- url     : https://prove2.me/theorems/e25c85ca-588e-5a2a-a2a5-6857003fbe1a

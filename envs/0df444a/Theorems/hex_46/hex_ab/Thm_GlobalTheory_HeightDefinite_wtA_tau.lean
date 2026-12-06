@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ab.Thm_GlobalTheory_HeightDefinite_wtA_tau
 -- name    : GlobalTheory.HeightDefinite.wtA_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:47.647187+00:00
 -- url     : https://prove2.me/theorems/46ab11a7-cea8-5eec-86cb-d70490e49dc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_36.Thm_Formalism_L2_FormalSeriesBounds_rank_maximal_self_core
 -- name    : Formalism.L2.FormalSeriesBounds.rank_maximal_self_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:12:37.450462+00:00
 -- url     : https://prove2.me/theorems/8936022b-bb8c-5b6e-8a51-8717f20b5fc4

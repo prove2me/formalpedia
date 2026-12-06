@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c3.Thm_MITMSynthesis_sortC_spec
 -- name    : MITMSynthesis.sortC_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:09:06.033351+00:00
 -- url     : https://prove2.me/theorems/7bc38b63-f4a3-4db1-8136-a0441a1c3ae4

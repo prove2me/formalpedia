@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_13.Thm_GlobalTheory_MovedWeights_isBotFam_relabel
 -- name    : GlobalTheory.MovedWeights.isBotFam_relabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:36.832708+00:00
 -- url     : https://prove2.me/theorems/7e1357c2-2fb7-51f7-b120-dd69cb034ef9

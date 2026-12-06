@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8d.Thm_GlobalTheory_RealLift_CharTrace_deriv_char
 -- name    : GlobalTheory.RealLift.CharTrace.deriv_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:08:52.383215+00:00
 -- url     : https://prove2.me/theorems/e48da319-df19-50b8-9afb-5e15d053e8ae

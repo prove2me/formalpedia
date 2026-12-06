@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_34.Thm_GlobalTheory_RefPins_exists_pins_ref
 -- name    : GlobalTheory.RefPins.exists_pins_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:36.249497+00:00
 -- url     : https://prove2.me/theorems/f93443f9-fccf-54f2-969a-db706c7fe66e

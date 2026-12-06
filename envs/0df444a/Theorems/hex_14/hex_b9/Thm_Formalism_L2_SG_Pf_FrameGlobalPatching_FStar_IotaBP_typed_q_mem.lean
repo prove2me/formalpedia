@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b9.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_IotaBP_typed_q_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.IotaBP.typed_q_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:26.086005+00:00
 -- url     : https://prove2.me/theorems/14b9d74f-5b69-5627-b6b9-2d71564b139a

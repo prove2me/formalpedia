@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ed.Thm_GlobalTheory_Mem_Col2_TC_ok_chains
 -- name    : GlobalTheory.Mem.Col2.TC.ok_chains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:55:32.401648+00:00
 -- url     : https://prove2.me/theorems/3dedd273-5678-541d-819a-8b5597da6224

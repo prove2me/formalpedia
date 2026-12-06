@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5f.Thm_GlobalTheory_JointHarm_mulSingle_mem_KC
 -- name    : GlobalTheory.JointHarm.mulSingle_mem_KC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:15.628413+00:00
 -- url     : https://prove2.me/theorems/355fd9b1-4013-58c8-8394-f7d4534a260f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f0.Thm_GlobalTheory_UAut_ConstAut_leftInv_foldr
 -- name    : GlobalTheory.UAut.ConstAut.leftInv_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:03.353312+00:00
 -- url     : https://prove2.me/theorems/26f09927-2e6b-5c0f-9a55-371ebca757fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_04.Thm_DynSort_eq_1
 -- name    : DynSort.eq_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:33:51.661653+00:00
 -- url     : https://prove2.me/theorems/ba04ab2d-8479-4e8c-9a19-5065f69d20ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ef.Thm_GlobalTheory_ExportSeries_DualType_omegaG_levT_zero
 -- name    : GlobalTheory.ExportSeries.DualType.omegaG_levT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:46.012494+00:00
 -- url     : https://prove2.me/theorems/41efd1a0-61e9-5045-9408-89f67a20ffd4

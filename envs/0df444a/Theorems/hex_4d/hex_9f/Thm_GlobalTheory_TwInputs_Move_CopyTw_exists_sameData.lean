@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9f.Thm_GlobalTheory_TwInputs_Move_CopyTw_exists_sameData
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.exists_sameData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:37.853399+00:00
 -- url     : https://prove2.me/theorems/4d9fdf77-e107-5fd6-8c9a-810a78a9dc6e

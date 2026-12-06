@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bd.Thm_GlobalTheory_UnipLevi_commutator_levi
 -- name    : GlobalTheory.UnipLevi.commutator_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:06:38.026488+00:00
 -- url     : https://prove2.me/theorems/f4bde9fe-34ce-5ed1-aa62-05e32a8175c6

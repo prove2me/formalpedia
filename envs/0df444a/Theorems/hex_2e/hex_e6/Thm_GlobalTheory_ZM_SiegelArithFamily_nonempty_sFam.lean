@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e6.Thm_GlobalTheory_ZM_SiegelArithFamily_nonempty_sFam
 -- name    : GlobalTheory.ZM.SiegelArithFamily.nonempty_sFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:29:02.641458+00:00
 -- url     : https://prove2.me/theorems/2ee669d9-8b50-59dc-825d-f045a5fd74c0

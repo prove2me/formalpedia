@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_87.Thm_GlobalTheory_UU_Principal_kTriv_alg
 -- name    : GlobalTheory.UU.Principal.kTriv_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:50:59.873104+00:00
 -- url     : https://prove2.me/theorems/c887ff78-11b5-5e0a-bb76-d578dbbccf9d

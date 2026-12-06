@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_41.Thm_GlobalTheory_CompactFockAction_exp_int
 -- name    : GlobalTheory.CompactFockAction.exp_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:59.246949+00:00
 -- url     : https://prove2.me/theorems/a1411121-140f-5267-a6c3-24bb2094c4a7

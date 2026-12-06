@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d0.Thm_GlobalTheory_DoublingEvLaw_sliceR
 -- name    : GlobalTheory.DoublingEvLaw.sliceR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:43:48.148589+00:00
 -- url     : https://prove2.me/theorems/f1d09bec-6c5c-55d7-8e7b-4fb2ec9105c7

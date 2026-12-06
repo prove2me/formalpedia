@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e1.Thm_GlobalTheory_NatFamily_family
 -- name    : GlobalTheory.NatFamily.family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:20:17.977513+00:00
 -- url     : https://prove2.me/theorems/68e13588-67a6-588f-8358-954c07c3f702

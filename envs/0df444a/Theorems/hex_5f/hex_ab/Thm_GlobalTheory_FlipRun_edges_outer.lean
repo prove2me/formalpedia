@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ab.Thm_GlobalTheory_FlipRun_edges_outer
 -- name    : GlobalTheory.FlipRun.edges_outer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:05.933579+00:00
 -- url     : https://prove2.me/theorems/5fab2136-3f98-5269-b4a5-b5d6239133cc

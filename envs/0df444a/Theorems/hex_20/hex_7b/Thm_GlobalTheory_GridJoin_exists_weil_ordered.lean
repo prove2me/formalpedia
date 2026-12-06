@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7b.Thm_GlobalTheory_GridJoin_exists_weil_ordered
 -- name    : GlobalTheory.GridJoin.exists_weil_ordered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:07.465779+00:00
 -- url     : https://prove2.me/theorems/207bc7ab-f6c5-5722-a2c6-a157018b1133

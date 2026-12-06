@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_81.Thm_GlobalTheory_ShellU_shell_measure
 -- name    : GlobalTheory.ShellU.shell_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:40.154621+00:00
 -- url     : https://prove2.me/theorems/e28134cb-8e62-5596-a0c5-24cb05bd1446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3a.Thm_GlobalTheory_UnipComm_det_ne_of_skew
 -- name    : GlobalTheory.UnipComm.det_ne_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:26.546047+00:00
 -- url     : https://prove2.me/theorems/333ae65a-884a-59d1-bcde-786731073b13

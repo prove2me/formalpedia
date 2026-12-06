@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_99.Thm_GlobalTheory_BSP_LSq_cInt_self
 -- name    : GlobalTheory.BSP.LSq.cInt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:00.090792+00:00
 -- url     : https://prove2.me/theorems/dc99ea8a-78cf-5daa-9464-d0a49f21ced2

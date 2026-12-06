@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_aa.Thm_GlobalTheory_AdTh_ShortSeriesCore_thetaKO_eq_short_series_core
 -- name    : GlobalTheory.AdTh.ShortSeriesCore.thetaKO_eq_short_series_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:57:14.706316+00:00
 -- url     : https://prove2.me/theorems/05aa4ec7-a9b6-58a5-8a18-6a5b429641e7

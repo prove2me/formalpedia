@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fc.Thm_GlobalTheory_SUHaarOver_exists_haar_lying_over
 -- name    : GlobalTheory.SUHaarOver.exists_haar_lying_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T13:23:52.369285+00:00
 -- url     : https://prove2.me/theorems/acfcb4b4-d531-50ef-9825-212527a89be6

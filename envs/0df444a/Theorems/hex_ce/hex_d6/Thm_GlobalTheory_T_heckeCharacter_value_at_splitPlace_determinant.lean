@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d6.Thm_GlobalTheory_T_heckeCharacter_value_at_splitPlace_determinant
 -- name    : GlobalTheory.T.heckeCharacter_value_at_splitPlace_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:23:51.271855+00:00
 -- url     : https://prove2.me/theorems/ced6d430-d44d-5b91-9afe-5bee24ec6f06

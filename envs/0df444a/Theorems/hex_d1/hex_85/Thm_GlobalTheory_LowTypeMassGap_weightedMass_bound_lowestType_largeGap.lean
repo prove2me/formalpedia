@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_85.Thm_GlobalTheory_LowTypeMassGap_weightedMass_bound_lowestType_largeGap
 -- name    : GlobalTheory.LowTypeMassGap.weightedMass_bound_lowestType_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:09.837493+00:00
 -- url     : https://prove2.me/theorems/d185240f-6600-5753-9995-39b91a035826

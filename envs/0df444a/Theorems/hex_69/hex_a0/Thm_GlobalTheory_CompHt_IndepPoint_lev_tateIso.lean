@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a0.Thm_GlobalTheory_CompHt_IndepPoint_lev_tateIso
 -- name    : GlobalTheory.CompHt.IndepPoint.lev_tateIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:41.785513+00:00
 -- url     : https://prove2.me/theorems/69a095e7-33c0-5cb9-aeff-b6fbbb9a4b52

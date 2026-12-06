@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e6.Thm_GlobalTheory_ChF_exists_htd_chars
 -- name    : GlobalTheory.ChF.exists_htd_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:17:28.856571+00:00
 -- url     : https://prove2.me/theorems/79e6f37c-a5f3-56c7-84a5-255e5080f142

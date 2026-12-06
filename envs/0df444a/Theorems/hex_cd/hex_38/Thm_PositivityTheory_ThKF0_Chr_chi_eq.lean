@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_38.Thm_PositivityTheory_ThKF0_Chr_chi_eq
 -- name    : PositivityTheory.ThKF0.Chr.chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:12.565841+00:00
 -- url     : https://prove2.me/theorems/cd38c60c-acd4-5c0a-88e9-9ed341e1ab24

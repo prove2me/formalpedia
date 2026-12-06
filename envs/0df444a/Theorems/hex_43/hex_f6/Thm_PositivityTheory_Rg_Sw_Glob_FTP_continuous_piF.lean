@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f6.Thm_PositivityTheory_Rg_Sw_Glob_FTP_continuous_piF
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.continuous_piF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:37.150336+00:00
 -- url     : https://prove2.me/theorems/43f6a2ae-b0f7-55ad-94c6-a93938f063c3

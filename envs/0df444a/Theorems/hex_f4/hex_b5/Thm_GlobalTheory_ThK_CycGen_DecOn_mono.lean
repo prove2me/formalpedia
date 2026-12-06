@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b5.Thm_GlobalTheory_ThK_CycGen_DecOn_mono
 -- name    : GlobalTheory.ThK.CycGen.DecOn.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:36.385317+00:00
 -- url     : https://prove2.me/theorems/f4b54132-3c28-5dfb-962b-e144e84db335

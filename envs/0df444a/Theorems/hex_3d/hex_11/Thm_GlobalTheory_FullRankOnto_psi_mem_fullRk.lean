@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_11.Thm_GlobalTheory_FullRankOnto_psi_mem_fullRk
 -- name    : GlobalTheory.FullRankOnto.psi_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:17:28.577554+00:00
 -- url     : https://prove2.me/theorems/3d119cab-a80b-5bd5-948e-45b903c9e4b3

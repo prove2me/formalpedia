@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_95.Thm_GlobalTheory_BCT_StTwLevel_twOrb_const_mul
 -- name    : GlobalTheory.BCT.StTwLevel.twOrb_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:59:01.696474+00:00
 -- url     : https://prove2.me/theorems/7795d467-7b62-575b-aa19-093e7563ba62

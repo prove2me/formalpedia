@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_71.Thm_GlobalTheory_T_typePrime_fixedThetaVector_schrodinger_indicator
 -- name    : GlobalTheory.T.typePrime_fixedThetaVector_schrodinger_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:43.256746+00:00
 -- url     : https://prove2.me/theorems/4971ed66-88f5-55af-9640-dd9e47106c51

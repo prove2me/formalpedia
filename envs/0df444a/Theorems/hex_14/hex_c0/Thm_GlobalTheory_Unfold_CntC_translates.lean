@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c0.Thm_GlobalTheory_Unfold_CntC_translates
 -- name    : GlobalTheory.Unfold.CntC.translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:29.660796+00:00
 -- url     : https://prove2.me/theorems/14c049ee-8f4b-525d-b030-32fb72036839

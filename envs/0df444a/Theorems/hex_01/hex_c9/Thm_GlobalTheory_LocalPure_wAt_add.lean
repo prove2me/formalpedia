@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c9.Thm_GlobalTheory_LocalPure_wAt_add
 -- name    : GlobalTheory.LocalPure.wAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:46.366978+00:00
 -- url     : https://prove2.me/theorems/01c9956f-7119-5c7d-aa96-fd2c8642e9de

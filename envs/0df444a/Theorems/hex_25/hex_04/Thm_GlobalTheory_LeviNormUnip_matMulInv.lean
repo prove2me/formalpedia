@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_04.Thm_GlobalTheory_LeviNormUnip_matMulInv
 -- name    : GlobalTheory.LeviNormUnip.matMulInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:37.731466+00:00
 -- url     : https://prove2.me/theorems/250416e6-fe1e-5746-9198-c68b5927f9d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c3.Thm_GlobalTheory_ThK_Dbl_Euler_exists_cpt
 -- name    : GlobalTheory.ThK.Dbl.Euler.exists_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:23.748597+00:00
 -- url     : https://prove2.me/theorems/17c3813f-b648-5d6d-81d6-592ed3561f4b

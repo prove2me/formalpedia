@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9e.Thm_GlobalTheory_OneCover_exists_covers_rep
 -- name    : GlobalTheory.OneCover.exists_covers_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:54.001806+00:00
 -- url     : https://prove2.me/theorems/c39e8b46-9a56-529a-aa0e-bf2aa13a1a1a

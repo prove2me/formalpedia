@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9e.Thm_GlobalTheory_GaugeEx_exists_isGauge
 -- name    : GlobalTheory.GaugeEx.exists_isGauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:55:44.08368+00:00
 -- url     : https://prove2.me/theorems/0c9e5f1b-a639-58b3-ac98-c1c6405d1a24

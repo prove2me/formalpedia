@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2b.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Cell_measurable_cvec
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Cell.measurable_cvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:26.277067+00:00
 -- url     : https://prove2.me/theorems/a22bfbd8-75fe-567f-898e-5eca4c473f2a

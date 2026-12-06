@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fe.Thm_GlobalTheory_TrEll_realTorus_norm_cxRoots
 -- name    : GlobalTheory.TrEll.realTorus_norm_cxRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:44.992274+00:00
 -- url     : https://prove2.me/theorems/19fe9d92-3568-5741-9a0a-dc9f24374cf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a1.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_integral_depth_cell
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.integral_depth_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:47.591057+00:00
 -- url     : https://prove2.me/theorems/95a11310-5d7b-52ee-ac11-72aa1010fa25

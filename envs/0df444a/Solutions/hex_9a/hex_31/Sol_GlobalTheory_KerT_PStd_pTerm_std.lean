@@ -1,0 +1,182 @@
+-- Prove2me | solution 1 for GlobalTheory.KerT.PStd.pTerm_std
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-06T05:44:39.407288+00:00
+-- url     : https://prove2.me/submissions/4775fedb-97ed-4eaa-a7fd-2c9d1f23bf89
+
+import Mathlib
+import Definitions.hex_3b.hex_53.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_BelowFiniteNonempty
+import Definitions.hex_0e.hex_6f.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_WeylDualWeylLatticesAgreeOfLowestAlcove
+import Definitions.hex_d1.hex_da.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SubstitutionAdjoint
+import Definitions.hex_fb.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LocPDelAtrEqLocPNabAtr
+import Definitions.hex_7d.hex_89.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsMulOfApprox
+import Definitions.hex_61.hex_19.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_CharacterValueAtT
+import Definitions.hex_5f.hex_47.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsUnitaryCarries
+import Definitions.hex_54.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ValuationLeOneOfMemZmu
+import Definitions.hex_f5.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SubHalfRankInt
+import Definitions.hex_77.hex_78.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PlaceOverPInducedByAlgebraicPadicEmbedding
+import Definitions.hex_28.hex_ac.Def_Formalism_LocalToGlobal_Columns_BtExistsSmulLeOfFg
+import Definitions.hex_71.hex_23.Def_Formalism_LocalToGlobal_Columns_AtTLemmas
+import Definitions.hex_b1.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsMulEqOfUnif
+import Theorems.hex_6a.hex_26.Thm_Formalism_L2_Col_Deco_Ok_L_lattice
+import Theorems.hex_bb.hex_80.Thm_Formalism_L2_Col_Deco_Ok_Lsh_lattice
+import Theorems.hex_87.hex_c2.Thm_Formalism_L2_Col_Deco_Ok_locP_Lsh
+import Theorems.hex_a5.hex_d1.Thm_Formalism_L2_Col_Deco_Ok_mem_locP_L
+import Theorems.hex_15.hex_4c.Thm_Formalism_L2_Col_Fields_Ok_f_pos
+import Theorems.hex_f8.hex_d5.Thm_Formalism_L2_Col_T_mem
+import Theorems.hex_99.hex_8d.Thm_Formalism_L2_Col_T_unif
+import Theorems.hex_d2.hex_9c.Thm_Formalism_L2_Col_mem_pullW
+import Theorems.hex_17.hex_b9.Thm_Formalism_L2_Col_seenC_iff
+import Theorems.hex_30.hex_3b.Thm_Formalism_L2_Col_sepElt_of_ok
+import Theorems.hex_b5.hex_b0.Thm_Formalism_L2_DIV_delLeNab
+import Theorems.hex_11.hex_ff.Thm_Formalism_L2_DIV_tauLatLattice
+import Theorems.hex_cb.hex_69.Thm_GlobalTheory_CharVal_charValAtT
+import Theorems.hex_f0.hex_a1.Thm_GlobalTheory_ColPeriod_cAof_pos
+import Theorems.hex_cf.hex_5b.Thm_GlobalTheory_ColPeriod_cBof_pos
+import Theorems.hex_4a.hex_e7.Thm_GlobalTheory_ColPeriod_chainWeights
+import Theorems.hex_27.hex_10.Thm_GlobalTheory_ColPeriod_kerOf_thDistC
+import Theorems.hex_62.hex_dd.Thm_GlobalTheory_ColPeriod_smul_mem_localizationAt_of_le
+import Theorems.hex_e2.hex_69.Thm_GlobalTheory_DatumJets_Place_exists_embedding
+import Theorems.hex_5d.hex_8d.Thm_GlobalTheory_JetPoint_closureIntegral
+import Theorems.hex_3e.hex_b6.Thm_GlobalTheory_JetPoint_detShift_eq
+import Theorems.hex_8f.hex_04.Thm_GlobalTheory_KerT_PStd_admissible_of_integral_conj_le
+import Theorems.hex_b9.hex_80.Thm_GlobalTheory_KerT_PStd_exists_basis_ker
+import Theorems.hex_65.hex_d0.Thm_GlobalTheory_KerT_PStd_inClosure_of
+import Theorems.hex_e5.hex_9d.Thm_GlobalTheory_KerT_PStd_isBasisAt_one
+import Theorems.hex_e0.hex_59.Thm_GlobalTheory_KerT_PStd_isBasisAt_tauLat
+import Theorems.hex_06.hex_8b.Thm_GlobalTheory_KerT_PStd_norm_le_one_iff
+import Theorems.hex_27.hex_1c.Thm_GlobalTheory_KerT_PStd_stdOver_of_stdAtT
+import Theorems.hex_38.hex_22.Thm_GlobalTheory_KerT_PStd_unramOver_of_mem
+import Theorems.hex_c9.hex_f2.Thm_GlobalTheory_KerT_PStd_val_le_one_iff
+import Theorems.hex_0f.hex_97.Thm_GlobalTheory_KerT_localization_delAtr_eq_localization_nabAtr
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+section
+open NumberField IsDedekindDomain Module
+noncomputable section
+namespace Formalism.L2.Col
+open Formalism.HermitianLatticesTheory
+section Lemmas
+variable {E : Type} [Field E] [NumberField E] [StarRing E] {n : ℕ}
+  {ST SG : Finset (HeightOneSpectrum (𝓞 E))}
+end Lemmas
+end Formalism.L2.Col
+end
+end
+section
+open NumberField IsDedekindDomain Module
+noncomputable section
+namespace Formalism.L2.Col
+open Formalism.HermitianLatticesTheory
+section Lemmas
+variable {E : Type} [Field E] [NumberField E] [StarRing E] {n : ℕ}
+  {ST SG : Finset (HeightOneSpectrum (𝓞 E))}
+end Lemmas
+end Formalism.L2.Col
+end
+end
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.MainNotions Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Ker GlobalTheory.KerT
+open scoped Matrix
+noncomputable section
+open GlobalTheory GlobalTheory.KerT GlobalTheory.KerT.PStd
+open GlobalTheory.IndefiniteRowSideFullHecke.SubstitutionAdjoint (WtCompat InDeg HAt LatWithBasis admitted InClosure extLat ptTable detFac)
+open GlobalTheory.IndefiniteRowSideFullHecke.JetSumTable (InIntClosure Induces adj suppP StdAtT)
+open GlobalTheory.IndefiniteRowSideFullHecke.CharacterValuation (UnramOver StdOver)
+theorem solution : GlobalTheory.IndefiniteRowSideFullHecke.JetSumTable.JetMoments → GlobalTheory.Published.InducedSimpleLowestAlcove → ∀ (Z : Dat) (H : D7) (s : Seam H Z.X) (cc : Ideal (𝓞 H.host.K)) (δ : ℂ) (B : Base H cc δ) (χ : TaylorLogMetric.IdE H → ℂ) (cD : H.what₂.Tau → ℂ) (sel : HeightOneSpectrum (𝓞 Z.X.F) → HeightOneSpectrum (𝓞 Z.X.E)) (S : Set ℕ) (mu : Tup Z.X.F Z.X.E Z.X.K S) (cst : LocCst Z.X (rowSG Z.Pr sel mu)) (u : Z.Pr.Word) (i : ℕ), i < Z.R.m → Hyp Z s cc δ χ cD sel S mu cst u → JetsAll Z.W sel mu cst (ambOf s B χ cD) u i (i + 1) → AlcoveAt Z.W u (i + 1) → ∀ w : HeightOneSpectrum (𝓞 Z.X.K), seenC Z.Pr u w → ∀ {SG SG' : Finset (HeightOneSpectrum (𝓞 Z.X.E))} (d : DecoSet Z.X.E (Z.R.N i) (Z.Pr.vT u) SG) (fr : Frs Z.X.E (Z.R.N i) (rowSG Z.Pr sel mu)) (d' : DecoSet Z.X.E (Z.R.N (i + 1)) (Z.Pr.vT u) SG') (fr' : Frs Z.X.E (Z.R.N (i + 1)) (rowSG Z.Pr sel mu)) (Ξ₀ : HomE Z.X.E (Z.R.N i) (Z.R.N (i + 1)) → Z.X.K), StdOnly u i (i + 1) d d' → Framed d.1.N fr → Framed d'.1.N fr' → InBoxOfRowSelection sel mu cst u d.1.N d'.1.N Ξ₀ → (∀ x, w.valuation Z.X.K (Ξ₀ x) ≤ 1) → ∀ y ∈ valAt w (Z.W.lamTrue u i) d.1.Lsh, ((Z.Pr.T u : Z.X.K) ^ (((Z.X.f * Z.R.N i : ℕ) : ℤ) - ∑ τ, (Z.W.lamTrue u (i + 1) τ).detShift)) • term Z.W Z.Ch sel mu cst (ambOf s B χ cD) u i (i + 1) d fr d' fr' Ξ₀ y ∈ valAt w (Z.W.lamTrue u (i + 1)) d'.1.L := by
+  intro hJ hKnown Z H s cc δ B χ cD sel S mu cst u i hi hyp hjets halc w hw SG SG' d fr d' fr' Ξ₀ hstd hfr hfr' hbox hint y hy
+  classical
+  have hZ := hyp.ok
+  have hPr := hZ.primes
+  have hTp := hPr.T_prime u
+  haveI : Fact (Z.Pr.T u).Prime := ⟨hTp⟩
+  obtain ⟨τ₀⟩ : Nonempty Z.X.Tau := Fintype.card_pos_iff.1 hZ.fields.f_pos
+  have hP : ∀ τ, pullW τ w ∈ Z.Pr.vT u := (seenC_iff hPr u w).1 hw
+  have hTw : ((Z.Pr.T u : ℕ) : 𝓞 Z.X.K) ∈ w.asIdeal := by
+    have h1 := (mem_pullW τ₀ w _).1 (T_mem hPr u ⟨_, hP τ₀⟩)
+    rwa [map_natCast] at h1
+  have hT0 : (Z.Pr.T u : Z.X.K) ≠ 0 := Nat.cast_ne_zero.2 hTp.ne_zero
+  obtain ⟨ι, hι⟩ := GlobalTheory.DatumJets.Place.exists_embedding (p := Z.Pr.T u) w hTw
+  have hind : Induces ι w := fun y => by rw [hι]; rfl
+  have hσ := norm_le_one_iff ι w hind
+  have hTS : Z.Pr.T u ∈ S := hyp.host (Or.inr ⟨u, rfl⟩)
+  have hgS : ∀ k, Z.Pr.g k ∈ S := fun k => hyp.host (Or.inl (by fin_cases k <;> simp))
+  have hsd : IsSdLat d.1.N := ⟨d.2.lat, d.2.uni⟩
+  have hsd' : IsSdLat d'.1.N := ⟨d'.2.lat, d'.2.uni⟩
+
+  obtain ⟨m0, eta, htied, hmu⟩ := hyp.tied
+  have hscal := ((((GlobalTheory.CharVal.charValAtT Z H s χ u hZ hyp.ana.1 hyp.ana.2.1 hyp.ana.2.2.2.2.1 hyp.chiK).2.2 m0 eta htied sel
+    hyp.isSel S mu (unramOver_of_mem mu hTp hTS) (fun k => unramOver_of_mem mu (hPr.g_prime k) (hgS k)) cst hmu ⟨i, hi⟩).1
+    w hTw).1).2 _ _ d.1.N fr d'.1.N fr' hsd hsd' (stdOver_of_stdAtT hPr u d hstd.1) (stdOver_of_stdAtT hPr u d' hstd.2) hfr hfr'
+
+  have hcopT : Nat.Coprime (Ideal.absNorm cc) (Z.Pr.T u) := by
+    have h1 := hyp.cop _ (Finset.mem_union_left _ (hP τ₀))
+    rwa [hPr.vT_norm u _ (hP τ₀)] at h1
+  obtain ⟨un, hun, hmom⟩ := hJ Z hZ H s cc δ B χ cD hyp.ana u hcopT w ι hind
+  have hclo := (hmom sel S mu cst hyp.isSel hyp.host (fun P hP => hyp.cop P (Finset.mem_union_right _ hP)) i _ hi rfl SG SG' d d'
+    hstd.1 hstd.2 Ξ₀ (fun x _ => ⟨hint x, hbox.2 x⟩)).2 hw
+
+  obtain ⟨s₀, s', hwt, -⟩ := GlobalTheory.ColPeriod.chainWeights Z.X Z.Pr Z.R Z.W u i hi
+  have hloc : ∀ τ, localization₂ (pullW τ w).asIdeal d.1.Lsh = d.1.at (pullW τ w) := fun τ =>
+    d.2.locP_Lsh (sepElt_of_ok hPr u) ⟨_, hP τ⟩
+  have hM : LatWithBasis w (fun τ => tauLat Z.X.emb τ d.1.Lsh) 1 := fun τ =>
+    ⟨(tauLatLattice _ _ _ _ Z.X.emb τ _ d.2.Lsh_lattice).fg, by
+      have h1 := isBasisAt_tauLat Z.X.emb w τ (pullW τ w) (fun _ h => h) (isBasisAt_one ((hloc τ).trans (hstd.1 ⟨_, hP τ⟩)))
+      rwa [map_one] at h1⟩
+  choose BE hBE hBE' using fun τ => exists_basis_ker d'.2 ⟨_, hP τ⟩ (hstd.2 ⟨_, hP τ⟩) (T_unif hZ.fields hPr u ⟨_, hP τ⟩).1
+    (T_unif hZ.fields hPr u ⟨_, hP τ⟩).2
+  have hMW : LatWithBasis w (fun τ => tauLat Z.X.emb τ d'.1.L) fun τ => Matrix.GeneralLinearGroup.map (Z.X.emb τ) (BE τ) := fun τ =>
+    ⟨(tauLatLattice _ _ _ _ Z.X.emb τ _ d'.2.L_lattice).fg, isBasisAt_tauLat Z.X.emb w τ (pullW τ w) (fun _ h => h) (hBE' τ)⟩
+  have hfac : detFac s₀ s' (1 : Z.X.Tau → GL (Fin (Z.R.N i)) Z.X.K)
+      (fun τ => Matrix.GeneralLinearGroup.map (Z.X.emb τ) (BE τ)) =
+      (Z.Pr.T u : Z.X.K) ^ ∑ τ, (Z.W.lamTrue u (i + 1) τ).detShift := by
+    have h1 : ∀ τ, ((Matrix.GeneralLinearGroup.map (Z.X.emb τ) (BE τ)).val).det = Z.Pr.T u := fun τ => by
+      have h2 := congrArg (Z.X.emb τ) (hBE τ)
+      rw [RingHom.map_det, map_natCast, map_natCast] at h2
+      exact h2
+    simp only [detFac, h1, Pi.one_apply, Units.val_one, Matrix.det_one, one_zpow, one_mul, GlobalTheory.JetPoint.detShift_eq hwt]
+    induction (Finset.univ : Finset Z.X.Tau) using Finset.induction_on with
+    | empty => simp
+    | insert τ t h ih => rw [Finset.prod_insert h, Finset.sum_insert h, zpow_add₀ hT0, ih]
+  have hin := inClosure_of ι (Z.W.lamTrue u i) s' (fun τ => tauLat Z.X.emb τ d.1.Lsh) (fun τ => tauLat Z.X.emb τ d'.1.L)
+    ((Z.Pr.T u : Z.X.K) ^ (Z.X.f * Z.R.N i))⁻¹
+    (GlobalTheory.IndefiniteRowSideFullHecke.JetSumTable.jetSum (ambOf s B χ cD) (Sall sel mu u) (cAof sel mu cst) (cBof sel mu cst u) d.1.N d'.1.N
+      fun x => phiT Z.X.K d.1 d'.1 x * Ξ₀ x)
+    (Ms := GlobalTheory.IndefiniteRowSideFullHecke.JetSumTable.RatIdx (ambOf s B χ cD) (Sall sel mu u) (cAof sel mu cst) (cBof sel mu cst u) d.1.N d'.1.N
+      fun x => phiT Z.X.K d.1 d'.1 x * Ξ₀ x) (Sup := suppP d.1 d'.1)
+    (fun x τ => Matrix.of fun α β => un τ * ι (Z.X.emb τ (LinearMap.toMatrix' (adj x) α β)))
+    (fun m hm x hx _ => hjets _ _ hsd hsd' x hx m fun τ => by
+      refine (hm τ).trans (Finset.sum_congr rfl fun a _ => ?_)
+      rw [hwt.2.2 τ]
+      ring)
+    (fun x hx τ => admissible_of_integral_conj_le Z.X.emb _ ι w hσ τ (pullW τ w) (fun _ h => h) _ (fun y hy => by
+      have h1 := (d'.2.mem_locP_L ⟨_, hP τ⟩ y).1 (Formalism.L2.Col.le_locP _ _ hy)
+      rw [LinearMap.toMatrix'_mulVec, hloc]
+      exact hx ⟨_, hP τ⟩ y h1.1 h1.2) _ ((val_le_one_iff _).2 (hun τ).le))
+    (by
+      rw [map_inv₀, map_pow, map_natCast]
+      exact hclo)
+  have hy' : y ∈ HAt w (Z.W.lamTrue u i) fun τ => tauLat Z.X.emb τ d.1.Lsh := by
+    obtain ⟨t, ht, hty⟩ := hy
+    exact ⟨t, ht, delLeNab _ _ _ _ _ hty⟩
+  obtain ⟨G, hG, hG'⟩ := GlobalTheory.JetPoint.closureIntegral Z.X.K w _ _ _ ι hσ _ _ _ _ _ _ s₀ s' _ hwt _ _ _ _ hM hMW _ _ hin y hy'
+  rw [term, ker, stepT, GlobalTheory.ColPeriod.kerOf_thDistC _ _ _ (GlobalTheory.ColPeriod.cAof_pos sel mu cst)
+    (GlobalTheory.ColPeriod.cBof_pos sel mu cst hPr u) _ _ _ _ _ _ d.2.lat d'.2.lat, LinearMap.smul_apply, smul_comm, hG', hfac, smul_smul (_ ^ _),
+    zpow_sub₀ hT0, zpow_natCast]
+  refine GlobalTheory.ColPeriod.smul_mem_localizationAt_of_le w _ (le_of_eq hscal) ?_
+  rw [div_mul_eq_mul_div, mul_inv_cancel_left₀ (pow_ne_zero _ hT0), div_self (zpow_ne_zero _ hT0), one_smul]
+  rw [GlobalTheory.KerT.localization_delAtr_eq_localization_nabAtr hKnown Z.X _ (Z.Pr.T u) _ hTp halc w hTw _ d'.2.L_lattice]
+  exact hG

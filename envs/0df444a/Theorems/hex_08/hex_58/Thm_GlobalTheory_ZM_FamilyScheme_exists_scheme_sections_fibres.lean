@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_58.Thm_GlobalTheory_ZM_FamilyScheme_exists_scheme_sections_fibres
 -- name    : GlobalTheory.ZM.FamilyScheme.exists_scheme_sections_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:37:09.838288+00:00
 -- url     : https://prove2.me/theorems/0858aeb6-95d2-5c96-aa88-cb23388114b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a4.Thm_GlobalTheory_Ex_ThetaDescent_exists_full
 -- name    : GlobalTheory.Ex.ThetaDescent.exists_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:59:58.209926+00:00
 -- url     : https://prove2.me/theorems/4ca4a540-e42d-5ae7-9cc3-e03cfd889f83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9e.Thm_GlobalTheory_TorsionAnyChar_existsTransl_any
 -- name    : GlobalTheory.TorsionAnyChar.existsTransl_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:47.322578+00:00
 -- url     : https://prove2.me/theorems/4e9e0aab-83e1-5ff4-9f4c-2b772829b6fb

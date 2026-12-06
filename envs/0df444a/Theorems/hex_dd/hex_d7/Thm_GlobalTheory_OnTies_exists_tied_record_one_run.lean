@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d7.Thm_GlobalTheory_OnTies_exists_tied_record_one_run
 -- name    : GlobalTheory.OnTies.exists_tied_record_one_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:19:23.041492+00:00
 -- url     : https://prove2.me/theorems/ddd74e0e-0c9b-516f-802e-2db6075782f2

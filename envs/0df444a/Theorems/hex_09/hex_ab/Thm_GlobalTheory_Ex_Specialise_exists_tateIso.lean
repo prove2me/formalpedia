@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ab.Thm_GlobalTheory_Ex_Specialise_exists_tateIso
 -- name    : GlobalTheory.Ex.Specialise.exists_tateIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:30:43.614976+00:00
 -- url     : https://prove2.me/theorems/09ab4007-f688-5be8-8006-02d596491216

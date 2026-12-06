@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_82.Thm_GlobalTheory_MomT_type_p
 -- name    : GlobalTheory.MomT.type_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:31:02.819951+00:00
 -- url     : https://prove2.me/theorems/2f82d158-89cb-508d-ad61-70c2e7c25691

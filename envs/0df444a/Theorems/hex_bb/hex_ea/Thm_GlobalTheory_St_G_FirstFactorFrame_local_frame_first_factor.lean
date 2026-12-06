@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ea.Thm_GlobalTheory_St_G_FirstFactorFrame_local_frame_first_factor
 -- name    : GlobalTheory.St.G.FirstFactorFrame.local_frame_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:06.699246+00:00
 -- url     : https://prove2.me/theorems/bbeaf356-0768-580d-bd46-725d8aae83c9

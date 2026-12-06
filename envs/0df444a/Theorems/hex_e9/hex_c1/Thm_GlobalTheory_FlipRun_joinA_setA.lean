@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c1.Thm_GlobalTheory_FlipRun_joinA_setA
 -- name    : GlobalTheory.FlipRun.joinA_setA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:44.479029+00:00
 -- url     : https://prove2.me/theorems/e9c1d468-4f9e-59a4-855f-3a4d682f1322

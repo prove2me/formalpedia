@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e1.Thm_GlobalTheory_ColNorms_LastDatum_smallDatum_xiCpl2
 -- name    : GlobalTheory.ColNorms.LastDatum.smallDatum_xiCpl2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:28:23.415486+00:00
 -- url     : https://prove2.me/theorems/5ae13136-e612-50aa-8382-50739ba4b483

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a2.Thm_GlobalTheory_SBRestrProd_exists_sum_coset
 -- name    : GlobalTheory.SBRestrProd.exists_sum_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:51:28.659618+00:00
 -- url     : https://prove2.me/theorems/75a28fbc-5651-5469-aa5c-9af538a1b15d

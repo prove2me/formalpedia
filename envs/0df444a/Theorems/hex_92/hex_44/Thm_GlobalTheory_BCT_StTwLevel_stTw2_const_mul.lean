@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_44.Thm_GlobalTheory_BCT_StTwLevel_stTw2_const_mul
 -- name    : GlobalTheory.BCT.StTwLevel.stTw2_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:59:25.954387+00:00
 -- url     : https://prove2.me/theorems/92440142-f796-584f-9342-04dd0cd808f0

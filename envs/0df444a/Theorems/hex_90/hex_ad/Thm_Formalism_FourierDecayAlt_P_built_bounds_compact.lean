@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ad.Thm_Formalism_FourierDecayAlt_P_built_bounds_compact
 -- name    : Formalism.FourierDecayAlt.P.built_bounds_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:45:59.958782+00:00
 -- url     : https://prove2.me/theorems/90add83a-3bf0-5264-b55a-152d35417573

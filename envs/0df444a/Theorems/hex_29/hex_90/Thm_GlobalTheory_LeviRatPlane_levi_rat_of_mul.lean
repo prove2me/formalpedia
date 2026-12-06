@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_90.Thm_GlobalTheory_LeviRatPlane_levi_rat_of_mul
 -- name    : GlobalTheory.LeviRatPlane.levi_rat_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:02.524584+00:00
 -- url     : https://prove2.me/theorems/2990da7f-d07a-5d80-b683-f3534ad309c4

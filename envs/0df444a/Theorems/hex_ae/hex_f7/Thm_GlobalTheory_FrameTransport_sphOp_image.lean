@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f7.Thm_GlobalTheory_FrameTransport_sphOp_image
 -- name    : GlobalTheory.FrameTransport.sphOp_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:11:43.25934+00:00
 -- url     : https://prove2.me/theorems/aef75fc5-196b-5d78-939a-d71f8160b2a5

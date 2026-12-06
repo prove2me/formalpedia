@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a6.Thm_GlobalTheory_ThetaTransport_transl_quot
 -- name    : GlobalTheory.ThetaTransport.transl_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:03.004921+00:00
 -- url     : https://prove2.me/theorems/23a66f1c-90d8-58f0-9fe4-6a50ec63725e

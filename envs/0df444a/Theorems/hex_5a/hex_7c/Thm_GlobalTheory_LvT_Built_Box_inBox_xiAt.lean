@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7c.Thm_GlobalTheory_LvT_Built_Box_inBox_xiAt
 -- name    : GlobalTheory.LvT.Built.Box.inBox_xiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:36.183489+00:00
 -- url     : https://prove2.me/theorems/5a7c2b96-ea48-56a3-a183-2b1e66ee041a

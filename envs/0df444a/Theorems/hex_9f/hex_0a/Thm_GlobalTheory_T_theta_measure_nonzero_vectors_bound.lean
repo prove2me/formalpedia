@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0a.Thm_GlobalTheory_T_theta_measure_nonzero_vectors_bound
 -- name    : GlobalTheory.T.theta_measure_nonzero_vectors_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T15:00:42.727267+00:00
 -- url     : https://prove2.me/theorems/9f0a3b55-b7b7-5c2f-b36f-7a6a69453061

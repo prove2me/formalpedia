@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e5.Thm_GlobalTheory_T_reduction_adjointFrame_conj_half_two_parts
 -- name    : GlobalTheory.T.reduction_adjointFrame_conj_half_two_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:27:03.410683+00:00
 -- url     : https://prove2.me/theorems/15e58ed8-d05d-59bd-8a8f-9f03e5feaa8a

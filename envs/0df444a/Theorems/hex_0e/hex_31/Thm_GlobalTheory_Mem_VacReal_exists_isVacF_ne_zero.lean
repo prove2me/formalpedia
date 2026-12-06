@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_31.Thm_GlobalTheory_Mem_VacReal_exists_isVacF_ne_zero
 -- name    : GlobalTheory.Mem.VacReal.exists_isVacF_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:49:25.185588+00:00
 -- url     : https://prove2.me/theorems/0e31f1b1-ed16-56e3-9a4a-df541a350a81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_07.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_measure_shellU
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.measure_shellU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:44.089306+00:00
 -- url     : https://prove2.me/theorems/e30775a8-6657-54e0-b3a4-a699b3276cd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e6.Thm_PositivityTheory_ThKOwn_KPol_iot_neg
 -- name    : PositivityTheory.ThKOwn.KPol.iot_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:10.721155+00:00
 -- url     : https://prove2.me/theorems/45e60eb0-12d7-5a18-87ef-87293e2f23ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0f.Thm_GlobalTheory_BCT_OrbLev_twOrb_eq_sum_smallerLevel
 -- name    : GlobalTheory.BCT.OrbLev.twOrb_eq_sum_smallerLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:37.580391+00:00
 -- url     : https://prove2.me/theorems/bf0f131c-dccc-54d2-aeb0-c235b1d2b2fd

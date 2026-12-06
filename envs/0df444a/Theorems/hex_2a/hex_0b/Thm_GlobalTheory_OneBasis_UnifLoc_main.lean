@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_GlobalTheory_OneBasis_UnifLoc_main
 -- name    : GlobalTheory.OneBasis.UnifLoc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:14:07.105769+00:00
 -- url     : https://prove2.me/theorems/2a0babc8-d614-52f6-9bcf-46d936125d18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2f.Thm_GlobalTheory_NL_CokerKill_X_pow_kills_coker
 -- name    : GlobalTheory.NL.CokerKill.X_pow_kills_coker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:25:59.425045+00:00
 -- url     : https://prove2.me/theorems/6e2f1230-cd36-5bbc-bb46-0247270c75af

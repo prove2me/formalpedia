@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1b.Thm_GlobalTheory_StabLineLevi_incM_transpose
 -- name    : GlobalTheory.StabLineLevi.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:28.89438+00:00
 -- url     : https://prove2.me/theorems/631b0c5f-7df8-5f84-9d10-8891305046de

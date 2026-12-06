@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8f.Thm_GlobalTheory_HeckeUnifApprox_eq_one_of_unif_cofinite
 -- name    : GlobalTheory.HeckeUnifApprox.eq_one_of_unif_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:21:39.988748+00:00
 -- url     : https://prove2.me/theorems/bd8f0456-058f-5d75-83db-1d60d344fb6b

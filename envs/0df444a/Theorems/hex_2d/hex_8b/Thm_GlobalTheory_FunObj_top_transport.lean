@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8b.Thm_GlobalTheory_FunObj_top_transport
 -- name    : GlobalTheory.FunObj.top_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:21.690496+00:00
 -- url     : https://prove2.me/theorems/2d8bd2d5-60f2-5b63-927a-1aa2fe74d273

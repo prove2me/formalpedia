@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a2.Thm_GlobalTheory_T_cuspidal_cell_multiplicity_of_colouring
 -- name    : GlobalTheory.T.cuspidal_cell_multiplicity_of_colouring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:37.055538+00:00
 -- url     : https://prove2.me/theorems/1fa205c7-12e1-5aca-9589-852bd2621ed4

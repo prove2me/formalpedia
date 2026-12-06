@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c7.Thm_GlobalTheory_EigenGerm_eigen_at_field_points
 -- name    : GlobalTheory.EigenGerm.eigen_at_field_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:39:52.564092+00:00
 -- url     : https://prove2.me/theorems/52c74527-7c40-5fa0-aa7d-05598c5b23e9

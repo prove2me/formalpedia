@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_36.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalProduct_of_remaining_7a7571f383cb
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityLocalProduct_of_remaining_7a7571f383cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:42:54.017156+00:00
 -- url     : https://prove2.me/theorems/1b36eb9d-da70-5076-b511-de6e828fa425

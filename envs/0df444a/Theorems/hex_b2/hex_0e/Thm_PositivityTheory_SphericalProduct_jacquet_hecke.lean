@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0e.Thm_PositivityTheory_SphericalProduct_jacquet_hecke
 -- name    : PositivityTheory.SphericalProduct.jacquet_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:07.601486+00:00
 -- url     : https://prove2.me/theorems/b20e5e69-d2cb-50a3-8b45-1a1b7fa49bad

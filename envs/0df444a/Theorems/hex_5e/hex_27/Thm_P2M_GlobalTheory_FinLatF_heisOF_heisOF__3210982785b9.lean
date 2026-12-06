@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_27.Thm_P2M_GlobalTheory_FinLatF_heisOF_heisOF__3210982785b9
 -- name    : P2M_GlobalTheory_FinLatF_heisOF_heisOF__3210982785b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:31.86739+00:00
 -- url     : https://prove2.me/theorems/5e27649b-cc39-585f-a89b-129e203b8937

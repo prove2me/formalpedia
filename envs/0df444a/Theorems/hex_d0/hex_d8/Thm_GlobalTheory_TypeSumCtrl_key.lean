@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d8.Thm_GlobalTheory_TypeSumCtrl_key
 -- name    : GlobalTheory.TypeSumCtrl.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:55:36.515643+00:00
 -- url     : https://prove2.me/theorems/d0d8cbd3-7cb1-5f33-b90c-69849bfa7258

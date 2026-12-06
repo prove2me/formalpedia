@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ff.Thm_P2M_PositivityTheory_ThKOwn_KPol_dot_zero__d499ef30f3ea
 -- name    : P2M_PositivityTheory_ThKOwn_KPol_dot_zero__d499ef30f3ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:13.098163+00:00
 -- url     : https://prove2.me/theorems/f9ffa44d-3f9f-5a26-8157-584836f9ceab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_01.Thm_GlobalTheory_HL_LocCong_loc_cong
 -- name    : GlobalTheory.HL.LocCong.loc_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:23:24.622565+00:00
 -- url     : https://prove2.me/theorems/5b016607-ef9e-5dc2-a865-41e31190e7e1

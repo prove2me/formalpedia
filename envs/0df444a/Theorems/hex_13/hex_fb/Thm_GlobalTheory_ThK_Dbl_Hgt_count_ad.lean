@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fb.Thm_GlobalTheory_ThK_Dbl_Hgt_count_ad
 -- name    : GlobalTheory.ThK.Dbl.Hgt.count_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:43.537926+00:00
 -- url     : https://prove2.me/theorems/13fb69c0-1801-50ed-8076-2cb09862a278

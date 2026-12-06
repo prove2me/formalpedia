@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__nefRR_aabb762ce40b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__nefRR_aabb762ce40b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:41.798109+00:00
 -- url     : https://prove2.me/theorems/ad8ca1f3-a5ab-5809-862d-6089ddc7c3f2

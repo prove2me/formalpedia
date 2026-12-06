@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8a.Thm_GlobalTheory_MixedLagrXW_sAA
 -- name    : GlobalTheory.MixedLagrXW.sAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:03:29.841932+00:00
 -- url     : https://prove2.me/theorems/be8aec8a-2999-5b1f-b137-fcd9fbee39cf

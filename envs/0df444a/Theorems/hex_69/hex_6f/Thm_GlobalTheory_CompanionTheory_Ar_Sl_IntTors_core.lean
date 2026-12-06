@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6f.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_core
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:03.357483+00:00
 -- url     : https://prove2.me/theorems/696f9a21-842c-5cf6-b5ad-a9c07e1eb2c0

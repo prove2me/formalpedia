@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b8.Thm_GlobalTheory_HolLowOnce_eq_zero_of_orth
 -- name    : GlobalTheory.HolLowOnce.eq_zero_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:44.365053+00:00
 -- url     : https://prove2.me/theorems/bfb829f0-02d9-5906-9353-6d1baac80bd7

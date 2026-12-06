@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b1.Thm_GlobalTheory_SobClass_evI_archInc
 -- name    : GlobalTheory.SobClass.evI_archInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:39.859022+00:00
 -- url     : https://prove2.me/theorems/45b1227a-999a-533a-a0e7-306bf96376fe

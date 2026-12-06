@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7c.Thm_GlobalTheory_T_wachIntegralComplex_cocycle_class_finite
 -- name    : GlobalTheory.T.wachIntegralComplex_cocycle_class_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:53:08.291608+00:00
 -- url     : https://prove2.me/theorems/177c117c-efa6-53d0-bf75-b0b411111e9e

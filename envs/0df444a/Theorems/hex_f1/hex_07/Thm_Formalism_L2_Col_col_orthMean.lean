@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_07.Thm_Formalism_L2_Col_col_orthMean
 -- name    : Formalism.L2.Col.col_orthMean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:16:15.765354+00:00
 -- url     : https://prove2.me/theorems/f10729e3-8926-5f2c-a82c-80553e9fc476

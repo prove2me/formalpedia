@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_GlobalTheory_CoverSec_frOver_unique
 -- name    : GlobalTheory.CoverSec.frOver_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:38.594007+00:00
 -- url     : https://prove2.me/theorems/be7690f2-aa73-552f-ad81-624043298112

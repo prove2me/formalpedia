@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f7.Thm_GlobalTheory_BlockSph_sph_of_isBlockVec
 -- name    : GlobalTheory.BlockSph.sph_of_isBlockVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:16.164333+00:00
 -- url     : https://prove2.me/theorems/70f78b11-e231-5e6f-a627-954faabe77de

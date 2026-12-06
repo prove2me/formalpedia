@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_af.Thm_GlobalTheory_BCT_TrKer_splitFin_mul_fin
 -- name    : GlobalTheory.BCT.TrKer.splitFin_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:43.255969+00:00
 -- url     : https://prove2.me/theorems/3baf476a-9ee8-58ab-a5ef-af10d794c335

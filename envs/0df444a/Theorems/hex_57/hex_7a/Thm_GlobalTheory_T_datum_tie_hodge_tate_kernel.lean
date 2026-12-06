@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7a.Thm_GlobalTheory_T_datum_tie_hodge_tate_kernel
 -- name    : GlobalTheory.T.datum_tie_hodge_tate_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:31.536078+00:00
 -- url     : https://prove2.me/theorems/577ae12c-a670-5471-b102-0c008b8f99e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e4.Thm_GlobalTheory_TwoPlanes_frame_mulVec
 -- name    : GlobalTheory.TwoPlanes.frame_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:39.8317+00:00
 -- url     : https://prove2.me/theorems/dfe4bd28-82d1-52c2-afa8-82e618acae8b

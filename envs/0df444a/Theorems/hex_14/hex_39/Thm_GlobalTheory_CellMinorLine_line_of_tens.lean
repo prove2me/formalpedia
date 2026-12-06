@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_39.Thm_GlobalTheory_CellMinorLine_line_of_tens
 -- name    : GlobalTheory.CellMinorLine.line_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:48:00.269161+00:00
 -- url     : https://prove2.me/theorems/1439a1c6-02af-5118-a4de-eacea9885e4e

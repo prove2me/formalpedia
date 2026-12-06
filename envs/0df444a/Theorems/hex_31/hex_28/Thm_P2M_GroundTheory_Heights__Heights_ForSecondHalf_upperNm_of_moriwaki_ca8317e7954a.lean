@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_28.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_upperNm_of_moriwaki_ca8317e7954a
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_upperNm_of_moriwaki_ca8317e7954a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:33:57.775006+00:00
 -- url     : https://prove2.me/theorems/31282a40-0f29-5d71-a5f8-649f76d2d63b

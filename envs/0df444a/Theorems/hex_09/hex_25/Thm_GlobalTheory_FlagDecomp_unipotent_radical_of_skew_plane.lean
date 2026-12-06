@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_25.Thm_GlobalTheory_FlagDecomp_unipotent_radical_of_skew_plane
 -- name    : GlobalTheory.FlagDecomp.unipotent_radical_of_skew_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:41.455663+00:00
 -- url     : https://prove2.me/theorems/0925f5c1-390c-54a6-b5fa-23918b4f31fd

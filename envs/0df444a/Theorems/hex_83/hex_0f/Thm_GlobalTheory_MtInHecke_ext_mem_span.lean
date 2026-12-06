@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0f.Thm_GlobalTheory_MtInHecke_ext_mem_span
 -- name    : GlobalTheory.MtInHecke.ext_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:52.348655+00:00
 -- url     : https://prove2.me/theorems/830f903e-162b-59de-814b-c380153a579a

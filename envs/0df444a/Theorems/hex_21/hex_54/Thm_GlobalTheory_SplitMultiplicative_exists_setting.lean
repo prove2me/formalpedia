@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_54.Thm_GlobalTheory_SplitMultiplicative_exists_setting
 -- name    : GlobalTheory.SplitMultiplicative.exists_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:17.836694+00:00
 -- url     : https://prove2.me/theorems/21545a74-38e5-5e4b-ba63-d5792118a203

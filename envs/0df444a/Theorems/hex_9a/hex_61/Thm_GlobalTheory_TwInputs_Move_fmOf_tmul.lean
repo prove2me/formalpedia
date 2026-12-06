@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_61.Thm_GlobalTheory_TwInputs_Move_fmOf_tmul
 -- name    : GlobalTheory.TwInputs.Move.fmOf_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:07.684758+00:00
 -- url     : https://prove2.me/theorems/9a61986b-2d54-5957-8d64-7681b19f3a62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_35.Thm_GlobalTheory_CompanionTheory_RmHol_eventually_line_unit
 -- name    : GlobalTheory.CompanionTheory.RmHol.eventually_line_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:24.976095+00:00
 -- url     : https://prove2.me/theorems/6335540f-4a0b-5b7a-9b2b-c1844d4c5362

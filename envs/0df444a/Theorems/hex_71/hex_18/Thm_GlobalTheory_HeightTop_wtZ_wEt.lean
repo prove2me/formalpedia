@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_18.Thm_GlobalTheory_HeightTop_wtZ_wEt
 -- name    : GlobalTheory.HeightTop.wtZ_wEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:57.38597+00:00
 -- url     : https://prove2.me/theorems/7118df8d-b026-5f5b-a437-3475c656e02b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bc.Thm_GlobalTheory_RowLevelSplit_levS_of_kOne_conj
 -- name    : GlobalTheory.RowLevelSplit.levS_of_kOne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:04:46.851429+00:00
 -- url     : https://prove2.me/theorems/c3bc0840-93d9-586d-be95-a71178ad84ee

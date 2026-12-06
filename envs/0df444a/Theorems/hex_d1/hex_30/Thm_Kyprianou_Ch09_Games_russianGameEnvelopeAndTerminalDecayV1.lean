@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_30.Thm_Kyprianou_Ch09_Games_russianGameEnvelopeAndTerminalDecayV1
 -- name    : Kyprianou.Ch09.Games.russianGameEnvelopeAndTerminalDecayV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:19:19.446889+00:00
 -- url     : https://prove2.me/theorems/d13056c3-d613-595f-98ec-509781de6a82

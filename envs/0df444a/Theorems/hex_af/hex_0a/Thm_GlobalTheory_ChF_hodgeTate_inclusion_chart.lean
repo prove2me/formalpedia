@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0a.Thm_GlobalTheory_ChF_hodgeTate_inclusion_chart
 -- name    : GlobalTheory.ChF.hodgeTate_inclusion_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:51:33.9987+00:00
 -- url     : https://prove2.me/theorems/af0a3a73-f236-5e9d-80e6-1769c002aeea

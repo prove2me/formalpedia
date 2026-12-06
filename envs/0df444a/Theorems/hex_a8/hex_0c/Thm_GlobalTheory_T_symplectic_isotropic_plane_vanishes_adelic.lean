@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0c.Thm_GlobalTheory_T_symplectic_isotropic_plane_vanishes_adelic
 -- name    : GlobalTheory.T.symplectic_isotropic_plane_vanishes_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:09:37.933653+00:00
 -- url     : https://prove2.me/theorems/a80c012c-1a6d-5faf-be6b-5813268dcbe0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d5.Thm_GlobalTheory_UU_theta_support_eq_univ
 -- name    : GlobalTheory.UU.theta_support_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:19.239653+00:00
 -- url     : https://prove2.me/theorems/a8d5d063-d98b-586e-aa4a-7ee3f194929a

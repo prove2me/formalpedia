@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_55.Thm_GlobalTheory_LoopVol_actSgn_mul_self
 -- name    : GlobalTheory.LoopVol.actSgn_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:00.61104+00:00
 -- url     : https://prove2.me/theorems/7555158e-7314-5ce1-9fa5-820afb0389e5

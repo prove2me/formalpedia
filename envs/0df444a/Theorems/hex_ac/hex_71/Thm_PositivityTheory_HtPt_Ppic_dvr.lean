@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_71.Thm_PositivityTheory_HtPt_Ppic_dvr
 -- name    : PositivityTheory.HtPt.Ppic.dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:15:14.441596+00:00
 -- url     : https://prove2.me/theorems/ac71ba0a-0cdc-53b5-80af-632aa4737f28

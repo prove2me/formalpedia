@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_24.Thm_GlobalTheory_CompanionTheory_RmHol_holRm
 -- name    : GlobalTheory.CompanionTheory.RmHol.holRm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:36.875866+00:00
 -- url     : https://prove2.me/theorems/fd2416a6-2bd6-57e4-8571-d0797d665aa7

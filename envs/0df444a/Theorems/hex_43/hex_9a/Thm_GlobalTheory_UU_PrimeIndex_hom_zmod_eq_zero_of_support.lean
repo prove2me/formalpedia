@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9a.Thm_GlobalTheory_UU_PrimeIndex_hom_zmod_eq_zero_of_support
 -- name    : GlobalTheory.UU.PrimeIndex.hom_zmod_eq_zero_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:50:23.439747+00:00
 -- url     : https://prove2.me/theorems/439a8ced-d7ca-5288-9993-fe81046c7f56

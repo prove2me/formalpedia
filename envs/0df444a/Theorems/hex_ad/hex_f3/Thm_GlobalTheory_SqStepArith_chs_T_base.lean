@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f3.Thm_GlobalTheory_SqStepArith_chs_T_base
 -- name    : GlobalTheory.SqStepArith.chs_T_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:40.083644+00:00
 -- url     : https://prove2.me/theorems/adf30850-ab22-5c45-8719-1ddb75645784

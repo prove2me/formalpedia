@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2d.Thm_GlobalTheory_HeckeFrameShift_shift_core
 -- name    : GlobalTheory.HeckeFrameShift.shift_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:23.429312+00:00
 -- url     : https://prove2.me/theorems/c32dcead-aa9b-59fa-930c-ad215e16e16d

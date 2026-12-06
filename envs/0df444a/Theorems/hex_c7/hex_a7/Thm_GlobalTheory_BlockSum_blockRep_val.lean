@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a7.Thm_GlobalTheory_BlockSum_blockRep_val
 -- name    : GlobalTheory.BlockSum.blockRep_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:56.573882+00:00
 -- url     : https://prove2.me/theorems/c7a71d73-db87-5da1-8898-da483cf57225

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_74.Thm_GlobalTheory_ArcCM_CxFibre_exists_arcIn_fibre
 -- name    : GlobalTheory.ArcCM.CxFibre.exists_arcIn_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:35:31.596225+00:00
 -- url     : https://prove2.me/theorems/c47462a9-9be7-577a-a97f-9defcd11f9bb

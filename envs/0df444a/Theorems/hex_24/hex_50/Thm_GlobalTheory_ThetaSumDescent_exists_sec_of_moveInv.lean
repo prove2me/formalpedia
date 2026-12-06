@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_50.Thm_GlobalTheory_ThetaSumDescent_exists_sec_of_moveInv
 -- name    : GlobalTheory.ThetaSumDescent.exists_sec_of_moveInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:37:26.303485+00:00
 -- url     : https://prove2.me/theorems/24505f6f-414a-53eb-b024-ab0d62917a49

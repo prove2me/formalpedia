@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3d.Thm_GlobalTheory_BigTop_Fun_lamOf_ok
 -- name    : GlobalTheory.BigTop.Fun.lamOf_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:02:05.441701+00:00
 -- url     : https://prove2.me/theorems/313d0b7e-a9de-5ab6-bcc5-bd57844aaf19

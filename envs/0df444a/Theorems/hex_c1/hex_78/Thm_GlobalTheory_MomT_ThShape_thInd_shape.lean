@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_78.Thm_GlobalTheory_MomT_ThShape_thInd_shape
 -- name    : GlobalTheory.MomT.ThShape.thInd_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:46.409007+00:00
 -- url     : https://prove2.me/theorems/c17824ec-5aa0-5ef0-9613-07e7b7433d04

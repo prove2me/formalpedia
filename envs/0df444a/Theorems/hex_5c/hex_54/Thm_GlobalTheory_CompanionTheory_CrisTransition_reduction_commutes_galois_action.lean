@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_54.Thm_GlobalTheory_CompanionTheory_CrisTransition_reduction_commutes_galois_action
 -- name    : GlobalTheory.CompanionTheory.CrisTransition.reduction_commutes_galois_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:15:34.556477+00:00
 -- url     : https://prove2.me/theorems/5c542e07-f760-575e-8ea8-db56ecc7dd01

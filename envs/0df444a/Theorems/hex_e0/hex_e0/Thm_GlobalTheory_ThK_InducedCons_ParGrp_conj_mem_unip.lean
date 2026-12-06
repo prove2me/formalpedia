@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e0.Thm_GlobalTheory_ThK_InducedCons_ParGrp_conj_mem_unip
 -- name    : GlobalTheory.ThK.InducedCons.ParGrp.conj_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:28.153153+00:00
 -- url     : https://prove2.me/theorems/e0e06a24-f19b-5eca-8742-7ee0e6464947

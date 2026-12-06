@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f2.Thm_GlobalTheory_LamT_exists_cmPt_good_of_cmObj
 -- name    : GlobalTheory.LamT.exists_cmPt_good_of_cmObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:47.340279+00:00
 -- url     : https://prove2.me/theorems/22f21745-950f-5e49-9ada-20b5ba08b3e1

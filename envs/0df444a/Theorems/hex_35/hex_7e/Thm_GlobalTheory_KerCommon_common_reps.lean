@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7e.Thm_GlobalTheory_KerCommon_common_reps
 -- name    : GlobalTheory.KerCommon.common_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:57.319825+00:00
 -- url     : https://prove2.me/theorems/357e6cad-757b-575a-af78-7cc6ed4a4e6e

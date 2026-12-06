@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c8.Thm_MultStretchAPASP_Weighted_lemma_5_4
 -- name    : MultStretchAPASP.Weighted.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:10:46.283712+00:00
 -- url     : https://prove2.me/theorems/c0c83146-ada1-4bdc-bd70-1d640e884185

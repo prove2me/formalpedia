@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d3.Thm_GlobalTheory_CompactHarm_dd_X_mul
 -- name    : GlobalTheory.CompactHarm.dd_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:49.743789+00:00
 -- url     : https://prove2.me/theorems/ebd321ae-46b5-511a-a0da-2cbe5fe51b77

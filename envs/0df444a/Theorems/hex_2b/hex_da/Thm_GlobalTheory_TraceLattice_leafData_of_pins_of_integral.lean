@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_da.Thm_GlobalTheory_TraceLattice_leafData_of_pins_of_integral
 -- name    : GlobalTheory.TraceLattice.leafData_of_pins_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:46:51.32236+00:00
 -- url     : https://prove2.me/theorems/2bdac40e-0a07-57e4-bcb7-94157a030240

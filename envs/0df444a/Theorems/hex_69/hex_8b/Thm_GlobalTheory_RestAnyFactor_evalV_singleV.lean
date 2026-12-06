@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8b.Thm_GlobalTheory_RestAnyFactor_evalV_singleV
 -- name    : GlobalTheory.RestAnyFactor.evalV_singleV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:07:02.603932+00:00
 -- url     : https://prove2.me/theorems/698b0d6c-5ed4-56f7-ba90-b30775998227

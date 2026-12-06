@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_46.Thm_GlobalTheory_BCT_DimFac_cInf_inl
 -- name    : GlobalTheory.BCT.DimFac.cInf_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:10.181565+00:00
 -- url     : https://prove2.me/theorems/ef46f371-3bca-5a6c-80cd-0f7d034252d6

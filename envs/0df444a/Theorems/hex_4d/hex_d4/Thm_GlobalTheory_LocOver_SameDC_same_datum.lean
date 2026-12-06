@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d4.Thm_GlobalTheory_LocOver_SameDC_same_datum
 -- name    : GlobalTheory.LocOver.SameDC.same_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:57.862883+00:00
 -- url     : https://prove2.me/theorems/4dd4b961-4bf3-5016-8f58-5e2154556c69

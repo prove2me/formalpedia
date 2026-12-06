@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_38.Thm_GlobalTheory_Hk3_GramSep_gram_class_family
 -- name    : GlobalTheory.Hk3.GramSep.gram_class_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:54.893022+00:00
 -- url     : https://prove2.me/theorems/7a38cc36-afca-5012-90d9-e462b71507d4

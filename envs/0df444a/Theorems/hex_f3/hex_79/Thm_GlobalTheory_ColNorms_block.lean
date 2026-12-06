@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_79.Thm_GlobalTheory_ColNorms_block
 -- name    : GlobalTheory.ColNorms.block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:48:40.264439+00:00
 -- url     : https://prove2.me/theorems/f379f049-0505-5045-8e6c-8b25bd04d06f

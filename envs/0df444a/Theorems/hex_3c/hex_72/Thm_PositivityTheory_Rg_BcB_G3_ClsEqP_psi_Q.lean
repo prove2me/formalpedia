@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_72.Thm_PositivityTheory_Rg_BcB_G3_ClsEqP_psi_Q
 -- name    : PositivityTheory.Rg.BcB.G3.ClsEqP.psi_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:57:06.864724+00:00
 -- url     : https://prove2.me/theorems/3c7261f4-bf9c-5dd7-903d-dc4a258f6e6b

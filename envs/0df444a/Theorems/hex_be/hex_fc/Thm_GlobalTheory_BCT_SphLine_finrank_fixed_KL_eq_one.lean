@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_fc.Thm_GlobalTheory_BCT_SphLine_finrank_fixed_KL_eq_one
 -- name    : GlobalTheory.BCT.SphLine.finrank_fixed_KL_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:25.638071+00:00
 -- url     : https://prove2.me/theorems/befc93f4-4a81-5402-9227-5f98c68533bb

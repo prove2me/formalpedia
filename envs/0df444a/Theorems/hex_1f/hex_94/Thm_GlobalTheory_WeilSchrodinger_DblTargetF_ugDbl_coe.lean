@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_94.Thm_GlobalTheory_WeilSchrodinger_DblTargetF_ugDbl_coe
 -- name    : GlobalTheory.WeilSchrodinger.DblTargetF.ugDbl_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:36.397599+00:00
 -- url     : https://prove2.me/theorems/1f942f79-d033-56d6-af6e-090f8dbb01da

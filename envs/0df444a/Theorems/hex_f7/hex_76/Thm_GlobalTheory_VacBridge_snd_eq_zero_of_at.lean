@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_76.Thm_GlobalTheory_VacBridge_snd_eq_zero_of_at
 -- name    : GlobalTheory.VacBridge.snd_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:40.994176+00:00
 -- url     : https://prove2.me/theorems/f776405a-7e74-5229-be97-2efa88297dfb

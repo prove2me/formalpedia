@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4a.Thm_Kyprianou_Ch09_McKean_sourceActualInfimumMoment
 -- name    : Kyprianou.Ch09.McKean.sourceActualInfimumMoment
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-06T04:24:53.450164+00:00
 -- url     : https://prove2.me/theorems/2c4a3f6f-58a3-5ac4-b0ab-8e554898e24b

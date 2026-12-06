@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c8.Thm_GlobalTheory_LevProd_prX_le_KO_of_prCat
 -- name    : GlobalTheory.LevProd.prX_le_KO_of_prCat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:21:42.22652+00:00
 -- url     : https://prove2.me/theorems/07c8e199-f301-51b5-9851-f9483c76d6e0

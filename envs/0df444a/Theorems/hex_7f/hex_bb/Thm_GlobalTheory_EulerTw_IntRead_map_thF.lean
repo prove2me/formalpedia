@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bb.Thm_GlobalTheory_EulerTw_IntRead_map_thF
 -- name    : GlobalTheory.EulerTw.IntRead.map_thF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:41:57.929488+00:00
 -- url     : https://prove2.me/theorems/7fbb1ba4-232b-56ab-9329-6fed44e8382d

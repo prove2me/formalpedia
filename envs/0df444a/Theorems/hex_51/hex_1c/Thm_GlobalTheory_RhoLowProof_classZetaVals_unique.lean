@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1c.Thm_GlobalTheory_RhoLowProof_classZetaVals_unique
 -- name    : GlobalTheory.RhoLowProof.classZetaVals_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:45.872572+00:00
 -- url     : https://prove2.me/theorems/511c8541-26b6-5a2d-829c-6afed3c6636d

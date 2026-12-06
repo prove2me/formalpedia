@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_df.Thm_GlobalTheory_Hk3_IntWittBase_witt_mod_base
 -- name    : GlobalTheory.Hk3.IntWittBase.witt_mod_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:24:14.593693+00:00
 -- url     : https://prove2.me/theorems/78df2559-35ce-5795-a676-f1d2c809a345

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4c.Thm_GlobalTheory_TrEllMeas_exists_isCentProd_torus
 -- name    : GlobalTheory.TrEllMeas.exists_isCentProd_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:18.44994+00:00
 -- url     : https://prove2.me/theorems/204cab9d-e18b-5284-8bee-da87194bea7a

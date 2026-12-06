@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_root_model_on_cover
 -- name    : GlobalTheory.CompanionTheory.Ar.root_model_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:49.398481+00:00
 -- url     : https://prove2.me/theorems/b32ef157-bac4-5f7c-add9-6c5587eebd9a

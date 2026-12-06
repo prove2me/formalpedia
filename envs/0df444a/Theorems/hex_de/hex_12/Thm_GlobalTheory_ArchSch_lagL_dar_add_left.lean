@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_12.Thm_GlobalTheory_ArchSch_lagL_dar_add_left
 -- name    : GlobalTheory.ArchSch.lagL_dar_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:49.534632+00:00
 -- url     : https://prove2.me/theorems/de1264d9-84c0-59e8-a70f-31a2fa973beb

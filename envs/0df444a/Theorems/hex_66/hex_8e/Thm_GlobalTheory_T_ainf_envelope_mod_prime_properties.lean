@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8e.Thm_GlobalTheory_T_ainf_envelope_mod_prime_properties
 -- name    : GlobalTheory.T.ainf_envelope_mod_prime_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:13:41.639016+00:00
 -- url     : https://prove2.me/theorems/668e8abb-4eaa-5700-8d86-8221e8cb155b

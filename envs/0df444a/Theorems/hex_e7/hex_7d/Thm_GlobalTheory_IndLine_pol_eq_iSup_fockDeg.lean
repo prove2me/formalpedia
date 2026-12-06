@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7d.Thm_GlobalTheory_IndLine_pol_eq_iSup_fockDeg
 -- name    : GlobalTheory.IndLine.pol_eq_iSup_fockDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:30.157029+00:00
 -- url     : https://prove2.me/theorems/e77db80d-f612-5b19-9f99-a9ba3399458b

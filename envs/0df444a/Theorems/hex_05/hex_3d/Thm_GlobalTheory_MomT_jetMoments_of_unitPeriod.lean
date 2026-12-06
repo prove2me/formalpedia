@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3d.Thm_GlobalTheory_MomT_jetMoments_of_unitPeriod
 -- name    : GlobalTheory.MomT.jetMoments_of_unitPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:12.193553+00:00
 -- url     : https://prove2.me/theorems/053db780-cfb5-5104-87cb-e6ab27662ac8

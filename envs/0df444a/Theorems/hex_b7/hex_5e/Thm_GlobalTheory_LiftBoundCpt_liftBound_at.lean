@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5e.Thm_GlobalTheory_LiftBoundCpt_liftBound_at
 -- name    : GlobalTheory.LiftBoundCpt.liftBound_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:39:11.718282+00:00
 -- url     : https://prove2.me/theorems/b75e8d6f-424d-5340-b603-71b1a4da2406

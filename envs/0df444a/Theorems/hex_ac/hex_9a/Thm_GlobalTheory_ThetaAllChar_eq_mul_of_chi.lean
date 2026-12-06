@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9a.Thm_GlobalTheory_ThetaAllChar_eq_mul_of_chi
 -- name    : GlobalTheory.ThetaAllChar.eq_mul_of_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:33:32.648231+00:00
 -- url     : https://prove2.me/theorems/ac9a679f-3822-55ee-9b52-310dcd2d4da9

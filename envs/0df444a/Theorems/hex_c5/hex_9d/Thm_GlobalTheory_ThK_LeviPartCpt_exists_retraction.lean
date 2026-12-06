@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9d.Thm_GlobalTheory_ThK_LeviPartCpt_exists_retraction
 -- name    : GlobalTheory.ThK.LeviPartCpt.exists_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:02.467141+00:00
 -- url     : https://prove2.me/theorems/c59d0d9e-3d6c-5ead-9e29-e3320f73ca8c

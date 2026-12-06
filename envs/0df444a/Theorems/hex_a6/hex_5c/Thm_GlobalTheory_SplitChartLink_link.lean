@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5c.Thm_GlobalTheory_SplitChartLink_link
 -- name    : GlobalTheory.SplitChartLink.link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:24.696924+00:00
 -- url     : https://prove2.me/theorems/a65c98bb-3b5e-59c6-a405-febf09207f5e

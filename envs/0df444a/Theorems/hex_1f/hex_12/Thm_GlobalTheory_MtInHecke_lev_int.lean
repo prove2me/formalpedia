@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_12.Thm_GlobalTheory_MtInHecke_lev_int
 -- name    : GlobalTheory.MtInHecke.lev_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:47.252789+00:00
 -- url     : https://prove2.me/theorems/1f12066f-2365-5e6a-8e9d-952b12b2e7c4

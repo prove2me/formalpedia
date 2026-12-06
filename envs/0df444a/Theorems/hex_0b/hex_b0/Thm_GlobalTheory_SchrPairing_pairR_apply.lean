@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b0.Thm_GlobalTheory_SchrPairing_pairR_apply
 -- name    : GlobalTheory.SchrPairing.pairR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:42.757121+00:00
 -- url     : https://prove2.me/theorems/0bb050c6-e41e-5302-9691-4c480e03cdaf

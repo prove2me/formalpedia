@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0f.Thm_GlobalTheory_TraceIntStd_trace_int_of_isStd
 -- name    : GlobalTheory.TraceIntStd.trace_int_of_isStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:36.684129+00:00
 -- url     : https://prove2.me/theorems/c30f9956-73b8-5a6b-b701-77b4d4b211ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f1.Thm_PositivityTheory_LocInh_bcris_hom_ext
 -- name    : PositivityTheory.LocInh.bcris_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:57:10.790544+00:00
 -- url     : https://prove2.me/theorems/b3f1672e-87fa-5a64-8cb0-f6cf69c582d3

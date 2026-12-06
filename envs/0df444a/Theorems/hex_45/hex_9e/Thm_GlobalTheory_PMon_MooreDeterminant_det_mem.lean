@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9e.Thm_GlobalTheory_PMon_MooreDeterminant_det_mem
 -- name    : GlobalTheory.PMon.MooreDeterminant.det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:22.764337+00:00
 -- url     : https://prove2.me/theorems/459e6b0d-1361-59dc-af7d-803e210e90c7

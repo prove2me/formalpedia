@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2f.Thm_GlobalTheory_DiagLagrMove_gram_frame
 -- name    : GlobalTheory.DiagLagrMove.gram_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:00:19.165449+00:00
 -- url     : https://prove2.me/theorems/262fbd58-c00e-5dac-9151-0e5bdf4d5546

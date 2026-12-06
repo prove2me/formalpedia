@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4a.Thm_GlobalTheory_FlipRun_sliceB_setA
 -- name    : GlobalTheory.FlipRun.sliceB_setA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:42.563616+00:00
 -- url     : https://prove2.me/theorems/464a10b7-d685-5d01-8deb-7c578c266645

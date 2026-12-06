@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e1.Thm_GlobalTheory_TwistedZeta_local_zeta_twisted
 -- name    : GlobalTheory.TwistedZeta.local_zeta_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:16.38622+00:00
 -- url     : https://prove2.me/theorems/c8e18cc8-691a-50a5-a274-cf7c7a07bf65

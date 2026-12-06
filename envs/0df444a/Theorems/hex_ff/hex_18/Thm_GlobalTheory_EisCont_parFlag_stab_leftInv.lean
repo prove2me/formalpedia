@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_18.Thm_GlobalTheory_EisCont_parFlag_stab_leftInv
 -- name    : GlobalTheory.EisCont.parFlag_stab_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:04.814864+00:00
 -- url     : https://prove2.me/theorems/ff183a73-7448-517b-b5ca-c47fe8fd22c0

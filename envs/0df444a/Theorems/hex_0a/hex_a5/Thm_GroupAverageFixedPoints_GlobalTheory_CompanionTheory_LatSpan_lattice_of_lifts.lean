@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a5.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_lattice_of_lifts
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.lattice_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:02.675741+00:00
 -- url     : https://prove2.me/theorems/0aa5f93e-3c63-554f-b933-3c53917e1a89

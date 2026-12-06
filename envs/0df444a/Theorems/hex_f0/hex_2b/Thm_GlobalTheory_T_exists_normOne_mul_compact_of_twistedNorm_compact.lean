@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2b.Thm_GlobalTheory_T_exists_normOne_mul_compact_of_twistedNorm_compact
 -- name    : GlobalTheory.T.exists_normOne_mul_compact_of_twistedNorm_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:56.234357+00:00
 -- url     : https://prove2.me/theorems/f02b8bfa-9599-54a5-a27a-f8680381d2d7

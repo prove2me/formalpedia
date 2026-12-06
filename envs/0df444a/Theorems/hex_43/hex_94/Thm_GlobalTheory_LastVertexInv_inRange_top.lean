@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_94.Thm_GlobalTheory_LastVertexInv_inRange_top
 -- name    : GlobalTheory.LastVertexInv.inRange_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:30.438746+00:00
 -- url     : https://prove2.me/theorems/4394a088-23ba-5ddd-8988-e19d42cb31fc

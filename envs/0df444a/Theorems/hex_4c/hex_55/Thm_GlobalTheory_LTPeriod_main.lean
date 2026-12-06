@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_55.Thm_GlobalTheory_LTPeriod_main
 -- name    : GlobalTheory.LTPeriod.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:32:44.532854+00:00
 -- url     : https://prove2.me/theorems/4c55f499-e73f-565b-b37d-c4f0226255ba

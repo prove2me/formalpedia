@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_02.Thm_GlobalTheory_MovedWeights_mulSingle_relabel
 -- name    : GlobalTheory.MovedWeights.mulSingle_relabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:22.928167+00:00
 -- url     : https://prove2.me/theorems/f402a549-bbfe-536f-a56e-232f8c55ef25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_de.Thm_GlobalTheory_CompactHarm_up_eq
 -- name    : GlobalTheory.CompactHarm.up_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:37.508777+00:00
 -- url     : https://prove2.me/theorems/60de586c-d679-59fe-98c7-c0710ae01a76

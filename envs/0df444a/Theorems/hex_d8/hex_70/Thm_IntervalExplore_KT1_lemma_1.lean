@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_70.Thm_IntervalExplore_KT1_lemma_1
 -- name    : IntervalExplore.KT1.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:11:57.877437+00:00
 -- url     : https://prove2.me/theorems/d8701991-c912-4015-a3ab-3a2fe995ae2a

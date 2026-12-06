@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f5.Thm_GlobalTheory_KFourier_kernel_near_one
 -- name    : GlobalTheory.KFourier.kernel_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:46:59.317928+00:00
 -- url     : https://prove2.me/theorems/52f56ece-67c6-5e37-8e14-4a639ef8c8d8

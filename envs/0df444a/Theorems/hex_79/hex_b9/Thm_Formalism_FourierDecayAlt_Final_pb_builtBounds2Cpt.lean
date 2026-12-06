@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b9.Thm_Formalism_FourierDecayAlt_Final_pb_builtBounds2Cpt
 -- name    : Formalism.FourierDecayAlt.Final.pb_builtBounds2Cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:13:09.558378+00:00
 -- url     : https://prove2.me/theorems/79b90a79-6361-5042-b0aa-5eebc77a85e1

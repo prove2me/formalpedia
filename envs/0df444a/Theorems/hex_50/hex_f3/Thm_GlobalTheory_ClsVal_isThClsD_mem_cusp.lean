@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f3.Thm_GlobalTheory_ClsVal_isThClsD_mem_cusp
 -- name    : GlobalTheory.ClsVal.isThClsD_mem_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:44:17.243365+00:00
 -- url     : https://prove2.me/theorems/50f388c3-4c55-5532-b642-2562bbcc5e52

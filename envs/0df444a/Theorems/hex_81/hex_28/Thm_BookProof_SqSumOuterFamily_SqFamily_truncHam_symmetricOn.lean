@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_28.Thm_BookProof_SqSumOuterFamily_SqFamily_truncHam_symmetricOn
 -- name    : BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:09:38.621185+00:00
 -- url     : https://prove2.me/theorems/8128983c-a864-4e6e-a3b0-a518f046dd43

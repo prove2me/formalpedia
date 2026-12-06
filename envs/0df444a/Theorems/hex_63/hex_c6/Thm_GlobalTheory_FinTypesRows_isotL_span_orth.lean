@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_GlobalTheory_FinTypesRows_isotL_span_orth
 -- name    : GlobalTheory.FinTypesRows.isotL_span_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:06:20.981489+00:00
 -- url     : https://prove2.me/theorems/63c670b5-8214-5b6f-bae1-06a83391d924

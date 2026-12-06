@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_GlobalTheory_NL_WCont_over_letters
 -- name    : GlobalTheory.NL.WCont.over_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:45.097866+00:00
 -- url     : https://prove2.me/theorems/d21bc296-a275-54f5-b2c3-fba8f13b9d81

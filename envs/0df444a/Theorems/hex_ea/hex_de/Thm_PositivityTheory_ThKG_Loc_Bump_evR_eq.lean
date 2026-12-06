@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_de.Thm_PositivityTheory_ThKG_Loc_Bump_evR_eq
 -- name    : PositivityTheory.ThKG.Loc.Bump.evR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:48.347764+00:00
 -- url     : https://prove2.me/theorems/eade3b8d-f189-5438-8afc-3e9dd00497e3

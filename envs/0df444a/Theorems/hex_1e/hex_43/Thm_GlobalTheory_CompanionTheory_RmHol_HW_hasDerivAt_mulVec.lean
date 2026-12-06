@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_43.Thm_GlobalTheory_CompanionTheory_RmHol_HW_hasDerivAt_mulVec
 -- name    : GlobalTheory.CompanionTheory.RmHol.HW.hasDerivAt_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:41.488924+00:00
 -- url     : https://prove2.me/theorems/1e435253-59b8-5c05-949c-b2433da5ff4c

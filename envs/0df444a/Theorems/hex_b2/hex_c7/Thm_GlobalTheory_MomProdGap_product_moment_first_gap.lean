@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c7.Thm_GlobalTheory_MomProdGap_product_moment_first_gap
 -- name    : GlobalTheory.MomProdGap.product_moment_first_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:39:46.066485+00:00
 -- url     : https://prove2.me/theorems/b2c78d42-6a4e-55a5-a1be-19266fd31fb2

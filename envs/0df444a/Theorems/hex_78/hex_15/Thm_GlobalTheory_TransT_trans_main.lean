@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_15.Thm_GlobalTheory_TransT_trans_main
 -- name    : GlobalTheory.TransT.trans_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:30.046606+00:00
 -- url     : https://prove2.me/theorems/78155687-b89a-508b-b011-8f94963834e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_90.Thm_GlobalTheory_PerpInst_exists_isPerpInst
 -- name    : GlobalTheory.PerpInst.exists_isPerpInst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:30.232578+00:00
 -- url     : https://prove2.me/theorems/0f90cc2f-6a43-5370-9921-e4a6e70a01a0

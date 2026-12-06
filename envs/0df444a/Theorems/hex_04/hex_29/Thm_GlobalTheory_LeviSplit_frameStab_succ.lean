@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_29.Thm_GlobalTheory_LeviSplit_frameStab_succ
 -- name    : GlobalTheory.LeviSplit.frameStab_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:06.898285+00:00
 -- url     : https://prove2.me/theorems/0429b824-721c-5019-a486-21ff6ae5d4cd

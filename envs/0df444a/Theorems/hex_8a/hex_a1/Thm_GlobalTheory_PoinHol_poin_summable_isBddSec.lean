@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a1.Thm_GlobalTheory_PoinHol_poin_summable_isBddSec
 -- name    : GlobalTheory.PoinHol.poin_summable_isBddSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:10:54.260153+00:00
 -- url     : https://prove2.me/theorems/8aa11dc4-e794-5361-b24c-cda295c83a08

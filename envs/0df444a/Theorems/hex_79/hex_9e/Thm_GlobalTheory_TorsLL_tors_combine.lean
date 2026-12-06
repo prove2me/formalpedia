@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9e.Thm_GlobalTheory_TorsLL_tors_combine
 -- name    : GlobalTheory.TorsLL.tors_combine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:57.632152+00:00
 -- url     : https://prove2.me/theorems/799ed985-e35f-5a1e-ad34-ee17c4f855cf

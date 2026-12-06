@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_56.Thm_GlobalTheory_rowLevelMatchAt_of_conjLevel
 -- name    : GlobalTheory.rowLevelMatchAt_of_conjLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:17.200396+00:00
 -- url     : https://prove2.me/theorems/e856271b-18a2-5ccd-898b-29bb4c35f64c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6d.Thm_GlobalTheory_SplitAtTrait_splitOver_of_hasArcData
 -- name    : GlobalTheory.SplitAtTrait.splitOver_of_hasArcData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:15:24.94654+00:00
 -- url     : https://prove2.me/theorems/ca6d8eef-dedc-57f6-b15f-5e872d2f1ff1

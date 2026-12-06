@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_46.Thm_P2M_GlobalTheory_CompanionTheory_WordProd_wd_prod__of_interleave_fin_a0843dc1e67b
 -- name    : P2M_GlobalTheory_CompanionTheory_WordProd_wd_prod__of_interleave_fin_a0843dc1e67b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:18:04.761228+00:00
 -- url     : https://prove2.me/theorems/43469b07-84fb-5eab-b831-11616075ed07

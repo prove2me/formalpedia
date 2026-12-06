@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_10.Thm_GlobalTheory_AlgWtF_DDHwT_hw_eigvec_transport
 -- name    : GlobalTheory.AlgWtF.DDHwT.hw_eigvec_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:21:24.444827+00:00
 -- url     : https://prove2.me/theorems/10105e3c-7df7-5f5a-9623-aa3d72837ca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9f.Thm_PositivityTheory_ThKF_A_at_infE
 -- name    : PositivityTheory.ThKF.A.at_infE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:58.092093+00:00
 -- url     : https://prove2.me/theorems/939f4395-9efd-5c87-a6e2-af763c3cb7c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2d.Thm_UpperTheory_V_Pa_Lev_UIw1_eq
 -- name    : UpperTheory.V.Pa.Lev.UIw1_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:53.373713+00:00
 -- url     : https://prove2.me/theorems/852d792f-8035-56d1-a60b-cb36a22581de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_03.Thm_GlobalTheory_IntCuspLat_exists_lowerBound
 -- name    : GlobalTheory.IntCuspLat.exists_lowerBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:49:28.669392+00:00
 -- url     : https://prove2.me/theorems/a20375da-1375-5cde-8180-c5c572d55e49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c5.Thm_GlobalTheory_CompanionTheory_SW_Step_blockOne_step
 -- name    : GlobalTheory.CompanionTheory.SW.Step.blockOne_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T06:50:00.311698+00:00
 -- url     : https://prove2.me/theorems/85c58fd3-741e-5d79-9641-b28bf9d2292b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_90.Thm_GlobalTheory_SeriesCompare_inducedBy_of_onQ
 -- name    : GlobalTheory.SeriesCompare.inducedBy_of_onQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:44.29541+00:00
 -- url     : https://prove2.me/theorems/c590d7bb-752d-58f3-8d92-ea31d473a30e

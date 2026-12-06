@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_92.Thm_GlobalTheory_T_zg_formula_alt
 -- name    : GlobalTheory.T.zg_formula_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:38:00.282011+00:00
 -- url     : https://prove2.me/theorems/8e928b6e-f7c3-5cec-b7c3-2298661d0eab

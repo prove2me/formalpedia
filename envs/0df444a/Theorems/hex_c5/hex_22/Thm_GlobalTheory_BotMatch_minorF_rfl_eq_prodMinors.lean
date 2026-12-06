@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_22.Thm_GlobalTheory_BotMatch_minorF_rfl_eq_prodMinors
 -- name    : GlobalTheory.BotMatch.minorF_rfl_eq_prodMinors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:26.369737+00:00
 -- url     : https://prove2.me/theorems/c522b258-e2a2-579d-b7b6-d464f150b806

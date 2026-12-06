@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5e.Thm_GlobalTheory_TopSteps_admissibleUntwistedCharUnramified_of_residueRealisation
 -- name    : GlobalTheory.TopSteps.admissibleUntwistedCharUnramified_of_residueRealisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:29.806419+00:00
 -- url     : https://prove2.me/theorems/945ebbf7-163d-5b93-8b41-75411a0d13d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4b.Thm_GlobalTheory_AdTh_SplitClass_reads_om_split
 -- name    : GlobalTheory.AdTh.SplitClass.reads_om_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:58:36.967009+00:00
 -- url     : https://prove2.me/theorems/244bd602-eb10-5b4e-9371-19c0582d6ee9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f5.Thm_GlobalTheory_ClassPet_petForm_rt
 -- name    : GlobalTheory.ClassPet.petForm_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:00.652591+00:00
 -- url     : https://prove2.me/theorems/68f5567c-2eca-5b21-9fa7-9623afbd1953

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8d.Thm_GlobalTheory_Shares_VanDiv_vanishing_division
 -- name    : GlobalTheory.Shares.VanDiv.vanishing_division
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:07.5272+00:00
 -- url     : https://prove2.me/theorems/eb8dc64a-d2a5-5c05-8e41-5fa1ac7f8ba1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_43.Thm_GlobalTheory_MixedLagrXW_sBA
 -- name    : GlobalTheory.MixedLagrXW.sBA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:03:56.263939+00:00
 -- url     : https://prove2.me/theorems/fa430194-66f8-541d-83ce-8e762eb00185

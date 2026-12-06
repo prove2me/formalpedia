@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c6.Thm_GlobalTheory_St_G_LvlZero_level_conj_frame
 -- name    : GlobalTheory.St.G.LvlZero.level_conj_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:04.748278+00:00
 -- url     : https://prove2.me/theorems/5ec6ca76-1d10-56ef-a31d-8ec3149369d7

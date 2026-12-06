@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f3.Thm_P2M_GroundTheory_Heights__Heights_Inter_Swap_of_remaining_3c6ee8fab40b
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Swap_of_remaining_3c6ee8fab40b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:37:12.155234+00:00
 -- url     : https://prove2.me/theorems/9af30f74-c83f-5844-9d16-334befa3e98b

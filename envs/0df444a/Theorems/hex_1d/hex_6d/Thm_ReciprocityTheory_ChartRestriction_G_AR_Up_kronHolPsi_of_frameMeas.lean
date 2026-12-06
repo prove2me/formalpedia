@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6d.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_kronHolPsi_of_frameMeas
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.kronHolPsi_of_frameMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:04.795406+00:00
 -- url     : https://prove2.me/theorems/1d6da450-90cd-53a4-b1f3-47752e67070b

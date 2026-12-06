@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ec.Thm_UpperTheory_integral_mem_addSubgroup_of_ramified_twisted_invariant
 -- name    : UpperTheory.integral_mem_addSubgroup_of_ramified_twisted_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:46.949068+00:00
 -- url     : https://prove2.me/theorems/f4ece484-d73c-57b2-9790-8facf3897211

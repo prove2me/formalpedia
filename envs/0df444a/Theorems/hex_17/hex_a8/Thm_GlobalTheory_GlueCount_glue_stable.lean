@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a8.Thm_GlobalTheory_GlueCount_glue_stable
 -- name    : GlobalTheory.GlueCount.glue_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:03.49454+00:00
 -- url     : https://prove2.me/theorems/17a8f7bc-2076-591e-8e6f-dd21d65736d5

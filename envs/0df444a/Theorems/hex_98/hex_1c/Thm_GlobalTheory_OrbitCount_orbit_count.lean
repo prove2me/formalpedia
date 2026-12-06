@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_GlobalTheory_OrbitCount_orbit_count
 -- name    : GlobalTheory.OrbitCount.orbit_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:37.175578+00:00
 -- url     : https://prove2.me/theorems/981c3f7a-27d4-561a-ba50-508a7b12a6e1

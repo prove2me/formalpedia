@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_05.Thm_GlobalTheory_InvLenMomentGap_inv_len_moment_gap
 -- name    : GlobalTheory.InvLenMomentGap.inv_len_moment_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:58:08.74199+00:00
 -- url     : https://prove2.me/theorems/cb058a04-730d-56b5-8d14-46141cd3a3a6

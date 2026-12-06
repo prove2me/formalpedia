@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f8.Thm_GlobalTheory_TwInputs_Move_tensMap_tmul
 -- name    : GlobalTheory.TwInputs.Move.tensMap_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:27.315143+00:00
 -- url     : https://prove2.me/theorems/f8f8351d-c69b-5df0-8b33-6467d99a1777

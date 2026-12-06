@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_37.Thm_Formalism_L2_SG_Pf_VolPinAsm_volume_generic_odd_of_rep
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.volume_generic_odd_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:04:40.850733+00:00
 -- url     : https://prove2.me/theorems/8c373dea-d30b-5133-a175-96ee159859c8

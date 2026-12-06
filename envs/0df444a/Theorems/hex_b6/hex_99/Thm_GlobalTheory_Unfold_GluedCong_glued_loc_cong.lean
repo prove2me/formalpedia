@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_99.Thm_GlobalTheory_Unfold_GluedCong_glued_loc_cong
 -- name    : GlobalTheory.Unfold.GluedCong.glued_loc_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:13.922904+00:00
 -- url     : https://prove2.me/theorems/b6998993-933d-580e-b9d5-d21daa5d4577

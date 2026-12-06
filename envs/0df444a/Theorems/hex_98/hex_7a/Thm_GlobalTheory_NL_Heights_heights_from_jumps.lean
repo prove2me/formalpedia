@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7a.Thm_GlobalTheory_NL_Heights_heights_from_jumps
 -- name    : GlobalTheory.NL.Heights.heights_from_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:18:21.512794+00:00
 -- url     : https://prove2.me/theorems/987a028b-f4bc-58e4-a01c-8aedea505665

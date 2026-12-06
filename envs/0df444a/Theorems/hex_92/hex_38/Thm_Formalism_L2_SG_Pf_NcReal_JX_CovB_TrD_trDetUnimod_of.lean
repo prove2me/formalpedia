@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_38.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_trDetUnimod_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.trDetUnimod_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:33.867416+00:00
 -- url     : https://prove2.me/theorems/923832de-33f7-5326-ad52-b3f18a68c9da

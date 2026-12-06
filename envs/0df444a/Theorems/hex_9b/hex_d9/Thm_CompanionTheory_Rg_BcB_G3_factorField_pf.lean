@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d9.Thm_CompanionTheory_Rg_BcB_G3_factorField_pf
 -- name    : CompanionTheory.Rg.BcB.G3.factorField_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:06:27.280487+00:00
 -- url     : https://prove2.me/theorems/9bd98c01-d950-5493-ad01-136ca7c764b0

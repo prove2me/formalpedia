@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fd.Thm_GlobalTheory_TorsionAnyChar_phiMul_any
 -- name    : GlobalTheory.TorsionAnyChar.phiMul_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:47.871865+00:00
 -- url     : https://prove2.me/theorems/07fd2235-dbca-564b-87bb-a7f310ddca5e

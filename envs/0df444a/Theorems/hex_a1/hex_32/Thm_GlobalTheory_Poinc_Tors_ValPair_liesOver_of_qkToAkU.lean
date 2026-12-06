@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_32.Thm_GlobalTheory_Poinc_Tors_ValPair_liesOver_of_qkToAkU
 -- name    : GlobalTheory.Poinc.Tors.ValPair.liesOver_of_qkToAkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:34.681011+00:00
 -- url     : https://prove2.me/theorems/a132933c-3a60-5dfe-be63-8686498b7279

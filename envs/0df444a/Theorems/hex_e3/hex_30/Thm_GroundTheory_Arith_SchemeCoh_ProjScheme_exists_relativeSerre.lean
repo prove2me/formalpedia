@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_30.Thm_GroundTheory_Arith_SchemeCoh_ProjScheme_exists_relativeSerre
 -- name    : GroundTheory.Arith.SchemeCoh.ProjScheme.exists_relativeSerre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:20:21.581006+00:00
 -- url     : https://prove2.me/theorems/e330ca7b-4c9b-5240-95ac-949ab8ff1d70

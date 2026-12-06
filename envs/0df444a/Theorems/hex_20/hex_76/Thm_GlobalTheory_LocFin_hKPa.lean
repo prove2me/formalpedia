@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_76.Thm_GlobalTheory_LocFin_hKPa
 -- name    : GlobalTheory.LocFin.hKPa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:58.46587+00:00
 -- url     : https://prove2.me/theorems/207652b2-168c-5f99-b795-f538a7602d2f

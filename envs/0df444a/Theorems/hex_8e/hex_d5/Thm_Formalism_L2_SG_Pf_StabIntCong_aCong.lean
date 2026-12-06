@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d5.Thm_Formalism_L2_SG_Pf_StabIntCong_aCong
 -- name    : Formalism.L2.SG.Pf.StabIntCong.aCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:38:09.965333+00:00
 -- url     : https://prove2.me/theorems/8ed5c504-6f05-515c-83ea-fe66aecd7217

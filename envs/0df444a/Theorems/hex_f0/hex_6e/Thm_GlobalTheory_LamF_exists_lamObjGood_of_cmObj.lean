@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6e.Thm_GlobalTheory_LamF_exists_lamObjGood_of_cmObj
 -- name    : GlobalTheory.LamF.exists_lamObjGood_of_cmObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:58.618239+00:00
 -- url     : https://prove2.me/theorems/f06e5fce-bbbb-54ee-a85d-6f613f2ffd45

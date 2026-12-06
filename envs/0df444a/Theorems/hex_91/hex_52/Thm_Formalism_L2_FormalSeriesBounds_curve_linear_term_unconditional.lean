@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_52.Thm_Formalism_L2_FormalSeriesBounds_curve_linear_term_unconditional
 -- name    : Formalism.L2.FormalSeriesBounds.curve_linear_term_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:30:28.514413+00:00
 -- url     : https://prove2.me/theorems/915220ea-f4a5-5d2c-b96e-3d9928744b87

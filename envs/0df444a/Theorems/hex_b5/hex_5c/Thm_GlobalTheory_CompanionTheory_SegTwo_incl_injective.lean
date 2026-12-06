@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5c.Thm_GlobalTheory_CompanionTheory_SegTwo_incl_injective
 -- name    : GlobalTheory.CompanionTheory.SegTwo.incl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:37.602576+00:00
 -- url     : https://prove2.me/theorems/b55ccafc-ef32-5e48-bd6f-85de6c7a5ae2

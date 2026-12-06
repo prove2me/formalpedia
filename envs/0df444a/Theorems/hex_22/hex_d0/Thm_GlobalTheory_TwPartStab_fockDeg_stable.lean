@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d0.Thm_GlobalTheory_TwPartStab_fockDeg_stable
 -- name    : GlobalTheory.TwPartStab.fockDeg_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:21:53.767718+00:00
 -- url     : https://prove2.me/theorems/22d03150-d57a-569a-a26b-8b1df4aa5d7b

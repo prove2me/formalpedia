@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d1.Thm_GlobalTheory_CoefLatIso_mem_span_vmE_iff
 -- name    : GlobalTheory.CoefLatIso.mem_span_vmE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:20.62448+00:00
 -- url     : https://prove2.me/theorems/b0d101bc-ea53-56c4-887b-0afcf88d306d

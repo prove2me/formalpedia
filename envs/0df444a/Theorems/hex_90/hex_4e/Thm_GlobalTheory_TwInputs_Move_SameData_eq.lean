@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4e.Thm_GlobalTheory_TwInputs_Move_SameData_eq
 -- name    : GlobalTheory.TwInputs.Move.SameData.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:49.346143+00:00
 -- url     : https://prove2.me/theorems/904e7c58-054f-514c-9815-2e435633a107

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8f.Thm_GlobalTheory_LevelPrimePoint_least_value_le
 -- name    : GlobalTheory.LevelPrimePoint.least_value_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:00:09.578601+00:00
 -- url     : https://prove2.me/theorems/028fce3f-b162-53cd-a40e-c30095c35cb5

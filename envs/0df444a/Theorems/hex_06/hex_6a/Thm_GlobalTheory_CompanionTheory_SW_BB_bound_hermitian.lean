@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6a.Thm_GlobalTheory_CompanionTheory_SW_BB_bound_hermitian
 -- name    : GlobalTheory.CompanionTheory.SW.BB.bound_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T15:06:27.193692+00:00
 -- url     : https://prove2.me/theorems/066a4e2e-3996-5d73-8d1b-f07444cbae51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_66.Thm_GlobalTheory_ThetaMove_core
 -- name    : GlobalTheory.ThetaMove.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:32.800581+00:00
 -- url     : https://prove2.me/theorems/18669917-be6a-56e5-bda3-01c36cc0e8c0

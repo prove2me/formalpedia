@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_79.Thm_GlobalTheory_LeviNormUnip_matInvMul
 -- name    : GlobalTheory.LeviNormUnip.matInvMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:27.9032+00:00
 -- url     : https://prove2.me/theorems/b079a213-0e21-56d1-909c-8381a4e0e855

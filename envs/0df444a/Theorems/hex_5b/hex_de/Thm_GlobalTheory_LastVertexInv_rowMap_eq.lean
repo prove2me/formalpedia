@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_de.Thm_GlobalTheory_LastVertexInv_rowMap_eq
 -- name    : GlobalTheory.LastVertexInv.rowMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:47.172669+00:00
 -- url     : https://prove2.me/theorems/5bdef143-5011-59ef-93e1-f9c7e7a77463

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_52.Thm_GlobalTheory_VacCoef_laminert
 -- name    : GlobalTheory.VacCoef.laminert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:00.374292+00:00
 -- url     : https://prove2.me/theorems/1b5201d9-7a3b-5e63-8425-c892038fc29d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a4.Thm_UpperTheory_One_M_Old_sphMk
 -- name    : UpperTheory.One.M.Old.sphMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:02.877083+00:00
 -- url     : https://prove2.me/theorems/05a46027-3051-56f1-91ea-5795f004b3c4

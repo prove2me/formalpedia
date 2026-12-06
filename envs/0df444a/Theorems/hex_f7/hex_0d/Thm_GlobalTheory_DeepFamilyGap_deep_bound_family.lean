@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0d.Thm_GlobalTheory_DeepFamilyGap_deep_bound_family
 -- name    : GlobalTheory.DeepFamilyGap.deep_bound_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:36.743229+00:00
 -- url     : https://prove2.me/theorems/f70d7a58-2846-5514-9109-f42e7611dd9f

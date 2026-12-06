@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e8.Thm_GlobalTheory_ThetaSumDescent_exists_cusp_thetaSum
 -- name    : GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:12:19.104053+00:00
 -- url     : https://prove2.me/theorems/e5e8753d-6024-554f-94d7-f453e33c3a3f

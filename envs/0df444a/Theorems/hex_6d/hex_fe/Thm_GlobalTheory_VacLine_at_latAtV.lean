@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fe.Thm_GlobalTheory_VacLine_at_latAtV
 -- name    : GlobalTheory.VacLine.at_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:38.003307+00:00
 -- url     : https://prove2.me/theorems/6dfef711-05ab-5bc3-91cc-af50d4d52edd

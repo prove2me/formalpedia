@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9a.Thm_GlobalTheory_NetOrders_net_eq
 -- name    : GlobalTheory.NetOrders.net_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:14:20.639068+00:00
 -- url     : https://prove2.me/theorems/6f9a3430-0dde-5488-a3b2-b735303ec98b

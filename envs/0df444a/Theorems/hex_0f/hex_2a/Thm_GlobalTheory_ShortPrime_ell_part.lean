@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2a.Thm_GlobalTheory_ShortPrime_ell_part
 -- name    : GlobalTheory.ShortPrime.ell_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:22.968095+00:00
 -- url     : https://prove2.me/theorems/0f2a9eff-f318-5bc0-9cbf-3ed2545f1b8f

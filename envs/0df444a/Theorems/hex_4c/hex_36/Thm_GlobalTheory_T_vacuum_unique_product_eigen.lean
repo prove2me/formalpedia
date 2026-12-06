@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_36.Thm_GlobalTheory_T_vacuum_unique_product_eigen
 -- name    : GlobalTheory.T.vacuum_unique_product_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:31.675553+00:00
 -- url     : https://prove2.me/theorems/4c36800c-2e3d-5b89-a49f-1ffaf2fa577b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_54.Thm_GlobalTheory_CompanionTheory_EGlue_disc_stable
 -- name    : GlobalTheory.CompanionTheory.EGlue.disc_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:25.310501+00:00
 -- url     : https://prove2.me/theorems/6a5426d0-1b83-5165-98c5-e9b597a302bf

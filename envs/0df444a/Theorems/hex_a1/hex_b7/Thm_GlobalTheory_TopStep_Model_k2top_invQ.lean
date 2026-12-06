@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b7.Thm_GlobalTheory_TopStep_Model_k2top_invQ
 -- name    : GlobalTheory.TopStep.Model.k2top_invQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:20:21.110424+00:00
 -- url     : https://prove2.me/theorems/a1b75933-dbee-5f3c-8a5e-84df5c17397e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_09.Thm_GlobalTheory_OEStable_gal
 -- name    : GlobalTheory.OEStable.gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:42:54.097906+00:00
 -- url     : https://prove2.me/theorems/13094cd3-912e-5a3b-8578-442ee58de813

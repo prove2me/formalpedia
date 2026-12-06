@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a5.Thm_GlobalTheory_ArcWitness_exists_arcWit
 -- name    : GlobalTheory.ArcWitness.exists_arcWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:49.366266+00:00
 -- url     : https://prove2.me/theorems/d3a5cb4f-c221-520b-8ca6-7bac53a7629d

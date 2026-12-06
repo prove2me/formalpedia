@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0e.Thm_P2M_Formalism_L2_Col_propZ_col__493b762e9d72
 -- name    : P2M_Formalism_L2_Col_propZ_col__493b762e9d72
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:16:32.405626+00:00
 -- url     : https://prove2.me/theorems/bb0e1200-f795-5224-8d14-373412098236

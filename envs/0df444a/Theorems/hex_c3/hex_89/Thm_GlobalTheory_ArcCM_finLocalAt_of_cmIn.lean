@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_89.Thm_GlobalTheory_ArcCM_finLocalAt_of_cmIn
 -- name    : GlobalTheory.ArcCM.finLocalAt_of_cmIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:59.033468+00:00
 -- url     : https://prove2.me/theorems/c3893cd0-1cc6-5d3c-8ed5-db7da1fcee56

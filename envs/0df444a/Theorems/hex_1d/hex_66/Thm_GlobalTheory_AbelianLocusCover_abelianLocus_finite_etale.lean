@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_66.Thm_GlobalTheory_AbelianLocusCover_abelianLocus_finite_etale
 -- name    : GlobalTheory.AbelianLocusCover.abelianLocus_finite_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:10:23.334058+00:00
 -- url     : https://prove2.me/theorems/1d661143-457d-5ca2-b2c6-1a96e811349a

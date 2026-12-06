@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a4.Thm_GlobalTheory_ThK_Dbl_Dense_good_std
 -- name    : GlobalTheory.ThK.Dbl.Dense.good_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:15.829515+00:00
 -- url     : https://prove2.me/theorems/7ba40749-b589-5f24-8c0c-a7f0b0d48dcd

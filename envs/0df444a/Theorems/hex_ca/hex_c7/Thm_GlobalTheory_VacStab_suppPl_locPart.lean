@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c7.Thm_GlobalTheory_VacStab_suppPl_locPart
 -- name    : GlobalTheory.VacStab.suppPl_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:50.893488+00:00
 -- url     : https://prove2.me/theorems/cac7fda2-35a2-5bdd-9d91-a65194eb29c3

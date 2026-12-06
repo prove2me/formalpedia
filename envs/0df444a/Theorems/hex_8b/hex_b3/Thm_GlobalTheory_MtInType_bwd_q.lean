@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b3.Thm_GlobalTheory_MtInType_bwd_q
 -- name    : GlobalTheory.MtInType.bwd_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:38.731517+00:00
 -- url     : https://prove2.me/theorems/8bb3bac5-5c6d-5070-8569-49a347862dc8

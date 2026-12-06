@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_1b.Thm_GlobalTheory_ThK_Dbl_ct_zero
 -- name    : GlobalTheory.ThK.Dbl.ct_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:37.006396+00:00
 -- url     : https://prove2.me/theorems/e31ba95d-6af1-5974-9627-eaeac3657b35

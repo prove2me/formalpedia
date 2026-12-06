@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1b.Thm_UnitaryQIPPSPACE_lemma_4_12
 -- name    : UnitaryQIPPSPACE.lemma_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:31:35.504197+00:00
 -- url     : https://prove2.me/theorems/6f1babfd-9c42-4915-af43-a90075e32642

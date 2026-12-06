@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_64.Thm_GlobalTheory_VacCoef_lamsplit
 -- name    : GlobalTheory.VacCoef.lamsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:57.227346+00:00
 -- url     : https://prove2.me/theorems/bb648bc8-263d-598d-9951-b9528ead3c61

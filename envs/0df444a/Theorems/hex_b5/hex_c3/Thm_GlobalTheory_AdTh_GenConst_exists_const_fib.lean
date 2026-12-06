@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c3.Thm_GlobalTheory_AdTh_GenConst_exists_const_fib
 -- name    : GlobalTheory.AdTh.GenConst.exists_const_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:42.797984+00:00
 -- url     : https://prove2.me/theorems/b5c3ccd2-d33a-5a45-9de7-998b856cbfcc

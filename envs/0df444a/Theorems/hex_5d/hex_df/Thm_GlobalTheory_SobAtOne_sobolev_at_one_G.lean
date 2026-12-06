@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_df.Thm_GlobalTheory_SobAtOne_sobolev_at_one_G
 -- name    : GlobalTheory.SobAtOne.sobolev_at_one_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:23.662075+00:00
 -- url     : https://prove2.me/theorems/5ddfca42-1c96-530e-9632-426c2061311f

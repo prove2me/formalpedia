@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_36.Thm_UpperTheory_FlipInt_phiA_mem
 -- name    : UpperTheory.FlipInt.phiA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:40.403803+00:00
 -- url     : https://prove2.me/theorems/f036f114-b6ea-5f0b-ae73-831f7edfa3f6

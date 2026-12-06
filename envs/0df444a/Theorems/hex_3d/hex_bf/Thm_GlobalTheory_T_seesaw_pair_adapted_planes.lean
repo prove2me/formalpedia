@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bf.Thm_GlobalTheory_T_seesaw_pair_adapted_planes
 -- name    : GlobalTheory.T.seesaw_pair_adapted_planes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:46.148376+00:00
 -- url     : https://prove2.me/theorems/3dbf30c2-fd4b-5b12-8d60-18d52df196d3

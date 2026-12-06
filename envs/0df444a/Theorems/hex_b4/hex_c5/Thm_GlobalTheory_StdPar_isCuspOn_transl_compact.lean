@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c5.Thm_GlobalTheory_StdPar_isCuspOn_transl_compact
 -- name    : GlobalTheory.StdPar.isCuspOn_transl_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:10.730098+00:00
 -- url     : https://prove2.me/theorems/b4c55c66-3e5b-5bbb-950c-6642ee4cdc49

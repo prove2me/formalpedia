@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9d.Thm_GlobalTheory_VacCoef_isSelfDualC_frameLat
 -- name    : GlobalTheory.VacCoef.isSelfDualC_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:18.632792+00:00
 -- url     : https://prove2.me/theorems/559d19af-4d93-5662-be55-441de026c576

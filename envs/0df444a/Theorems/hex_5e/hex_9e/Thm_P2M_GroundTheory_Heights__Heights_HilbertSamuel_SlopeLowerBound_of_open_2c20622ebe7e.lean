@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9e.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SlopeLowerBound_of_open_2c20622ebe7e
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SlopeLowerBound_of_open_2c20622ebe7e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:10.198457+00:00
 -- url     : https://prove2.me/theorems/5e9e6c87-5042-5018-a51d-73bc00714858

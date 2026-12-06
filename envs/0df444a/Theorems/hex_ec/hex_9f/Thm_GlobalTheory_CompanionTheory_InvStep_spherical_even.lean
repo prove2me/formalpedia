@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9f.Thm_GlobalTheory_CompanionTheory_InvStep_spherical_even
 -- name    : GlobalTheory.CompanionTheory.InvStep.spherical_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:00:00.1527+00:00
 -- url     : https://prove2.me/theorems/ec9f42fa-0753-5c0f-b309-3b2e0e4106ec

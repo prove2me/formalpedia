@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6b.Thm_GlobalTheory_ThK_PlaneEv_exists_plane_pair
 -- name    : GlobalTheory.ThK.PlaneEv.exists_plane_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:30:21.243144+00:00
 -- url     : https://prove2.me/theorems/256b8753-309e-5fd9-b8bd-23d42927e61d

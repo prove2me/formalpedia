@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fb.Thm_GlobalTheory_CompanionTheory_LocAssembly_psi_inclBase
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.psi_inclBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:24:27.723394+00:00
 -- url     : https://prove2.me/theorems/7cfb0d4e-7f1e-58cb-96a1-625204d0d04d

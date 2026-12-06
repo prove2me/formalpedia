@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_GroundTheory_Arith_SchemeCoh_RelSerre_exists_vanishing_finite
 -- name    : GroundTheory.Arith.SchemeCoh.RelSerre.exists_vanishing_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:53:32.224865+00:00
 -- url     : https://prove2.me/theorems/078e9d97-cb3c-5238-8423-307bdb2f0a5b

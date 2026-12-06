@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_dc.Thm_GlobalTheory_RealLineInf_realLine_mem_infPts
 -- name    : GlobalTheory.RealLineInf.realLine_mem_infPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:19.670349+00:00
 -- url     : https://prove2.me/theorems/c5dccbf7-1a5b-5905-b8be-164931161779

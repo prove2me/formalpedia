@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_45.Thm_GlobalTheory_BlockSum_mem_DdR_iff
 -- name    : GlobalTheory.BlockSum.mem_DdR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:50.464938+00:00
 -- url     : https://prove2.me/theorems/7e450097-f7f5-593e-98a6-94c6bb5363ce

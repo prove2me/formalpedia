@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_PowGerm_pointStatements_on_copies
 -- name    : GlobalTheory.PowGerm.pointStatements_on_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:30.874906+00:00
 -- url     : https://prove2.me/theorems/f6119240-af03-5f4a-8776-ea5ae2182cde

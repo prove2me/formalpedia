@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_GlobalTheory_FlipRun_add_update_two
 -- name    : GlobalTheory.FlipRun.add_update_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:44.223065+00:00
 -- url     : https://prove2.me/theorems/898905a0-fe88-52d5-8019-cff559d581fe

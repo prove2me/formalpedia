@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2c.Thm_GlobalTheory_ThK_Adapt_exists_isVac
 -- name    : GlobalTheory.ThK.Adapt.exists_isVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:16.174993+00:00
 -- url     : https://prove2.me/theorems/6f2c297e-6f39-5eaa-b00e-9402d5ccd9fd

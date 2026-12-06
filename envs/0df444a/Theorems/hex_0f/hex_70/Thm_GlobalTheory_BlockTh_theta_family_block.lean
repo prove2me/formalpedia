@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_GlobalTheory_BlockTh_theta_family_block
 -- name    : GlobalTheory.BlockTh.theta_family_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:13.38886+00:00
 -- url     : https://prove2.me/theorems/0f7023ed-7b34-581f-82d7-7b4c37e8b857

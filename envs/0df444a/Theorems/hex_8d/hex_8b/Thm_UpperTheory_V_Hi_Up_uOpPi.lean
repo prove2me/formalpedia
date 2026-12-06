@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8b.Thm_UpperTheory_V_Hi_Up_uOpPi
 -- name    : UpperTheory.V.Hi.Up.uOpPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:08.16155+00:00
 -- url     : https://prove2.me/theorems/8d8b0764-17df-575a-ac18-3f309d3ddc8b

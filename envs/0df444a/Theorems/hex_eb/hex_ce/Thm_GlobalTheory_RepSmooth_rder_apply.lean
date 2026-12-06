@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ce.Thm_GlobalTheory_RepSmooth_rder_apply
 -- name    : GlobalTheory.RepSmooth.rder_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:03.209749+00:00
 -- url     : https://prove2.me/theorems/ebce1896-2d49-5e7c-a45a-f1fb8c279247

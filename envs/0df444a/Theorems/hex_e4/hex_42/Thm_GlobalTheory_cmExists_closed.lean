@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_42.Thm_GlobalTheory_cmExists_closed
 -- name    : GlobalTheory.cmExists_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:59:57.686429+00:00
 -- url     : https://prove2.me/theorems/e442ee84-ec30-5ccf-a1f0-3859f3cf2850

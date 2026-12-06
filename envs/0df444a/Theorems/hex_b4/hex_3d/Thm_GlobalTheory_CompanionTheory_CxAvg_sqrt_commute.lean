@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_3d.Thm_GlobalTheory_CompanionTheory_CxAvg_sqrt_commute
 -- name    : GlobalTheory.CompanionTheory.CxAvg.sqrt_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:05:05.902469+00:00
 -- url     : https://prove2.me/theorems/b43db8ab-f26e-5f7e-9947-14acf4a61b75

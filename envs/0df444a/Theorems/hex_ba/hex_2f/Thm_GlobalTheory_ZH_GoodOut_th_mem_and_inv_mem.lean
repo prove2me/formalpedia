@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2f.Thm_GlobalTheory_ZH_GoodOut_th_mem_and_inv_mem
 -- name    : GlobalTheory.ZH.GoodOut.th_mem_and_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:03.005664+00:00
 -- url     : https://prove2.me/theorems/ba2f245d-2434-532d-8d2a-c09191fedf1f

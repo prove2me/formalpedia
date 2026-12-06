@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b7.Thm_GlobalTheory_BCT_LocVal_main
 -- name    : GlobalTheory.BCT.LocVal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:50.965415+00:00
 -- url     : https://prove2.me/theorems/9fb7d480-eb2f-5b0b-b250-7edd587be365

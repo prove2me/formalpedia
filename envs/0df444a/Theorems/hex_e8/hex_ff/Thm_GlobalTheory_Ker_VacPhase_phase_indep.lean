@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ff.Thm_GlobalTheory_Ker_VacPhase_phase_indep
 -- name    : GlobalTheory.Ker.VacPhase.phase_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:20.20275+00:00
 -- url     : https://prove2.me/theorems/e8ffef38-07d8-5873-be47-0ff03c7e3127

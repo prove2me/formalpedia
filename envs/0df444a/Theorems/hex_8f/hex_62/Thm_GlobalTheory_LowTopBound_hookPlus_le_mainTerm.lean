@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_62.Thm_GlobalTheory_LowTopBound_hookPlus_le_mainTerm
 -- name    : GlobalTheory.LowTopBound.hookPlus_le_mainTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:12.539093+00:00
 -- url     : https://prove2.me/theorems/8f628fc7-af3c-515f-9ded-ebfdf3f88a9e

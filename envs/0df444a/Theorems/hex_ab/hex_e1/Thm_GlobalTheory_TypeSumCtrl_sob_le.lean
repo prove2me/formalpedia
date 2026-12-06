@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e1.Thm_GlobalTheory_TypeSumCtrl_sob_le
 -- name    : GlobalTheory.TypeSumCtrl.sob_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:54.681765+00:00
 -- url     : https://prove2.me/theorems/abe118c5-df0b-51dd-868d-1b6c77e00bd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_56.Thm_GlobalTheory_MtInType_red_J
 -- name    : GlobalTheory.MtInType.red_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:54.501587+00:00
 -- url     : https://prove2.me/theorems/7556661c-674d-575f-970a-146a269ed2c9

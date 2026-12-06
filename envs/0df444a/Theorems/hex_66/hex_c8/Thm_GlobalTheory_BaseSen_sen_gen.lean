@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c8.Thm_GlobalTheory_BaseSen_sen_gen
 -- name    : GlobalTheory.BaseSen.sen_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:13:46.253209+00:00
 -- url     : https://prove2.me/theorems/66c885f1-8a0b-56ff-b998-1cdb1a7ba61e

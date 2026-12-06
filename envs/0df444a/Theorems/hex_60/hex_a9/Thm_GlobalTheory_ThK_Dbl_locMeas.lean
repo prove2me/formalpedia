@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a9.Thm_GlobalTheory_ThK_Dbl_locMeas
 -- name    : GlobalTheory.ThK.Dbl.locMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:07.80515+00:00
 -- url     : https://prove2.me/theorems/60a9156b-a3b2-5449-b1b5-5d25bc13f423

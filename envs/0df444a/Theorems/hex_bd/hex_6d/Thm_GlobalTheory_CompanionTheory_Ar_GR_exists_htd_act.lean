@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6d.Thm_GlobalTheory_CompanionTheory_Ar_GR_exists_htd_act
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.exists_htd_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:20:27.587741+00:00
 -- url     : https://prove2.me/theorems/bd6d2a2e-235a-5834-a575-4f2422bd7d9d

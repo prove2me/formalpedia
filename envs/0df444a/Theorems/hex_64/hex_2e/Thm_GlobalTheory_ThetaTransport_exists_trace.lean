@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2e.Thm_GlobalTheory_ThetaTransport_exists_trace
 -- name    : GlobalTheory.ThetaTransport.exists_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:03.191067+00:00
 -- url     : https://prove2.me/theorems/642e72ec-db1b-52a3-8ed7-bb31b0acd04e

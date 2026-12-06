@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_91.Thm_GlobalTheory_SenOperator_senOp_of_lines
 -- name    : GlobalTheory.SenOperator.senOp_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:51:29.620618+00:00
 -- url     : https://prove2.me/theorems/06912ea5-2590-5298-8b08-f40aff02e05f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_20.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_paramChar_leviProj
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.paramChar_leviProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:57.470407+00:00
 -- url     : https://prove2.me/theorems/eb205f49-0426-51d2-b327-cac71332ada3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5c.Thm_GlobalTheory_CentralShift_blockRestriction_of_scalar_eq_scalar
 -- name    : GlobalTheory.CentralShift.blockRestriction_of_scalar_eq_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:04.754141+00:00
 -- url     : https://prove2.me/theorems/2c5cfd8f-742d-5c5e-9f50-353ac230600f

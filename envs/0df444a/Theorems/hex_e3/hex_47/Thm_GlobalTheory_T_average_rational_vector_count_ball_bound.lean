@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_GlobalTheory_T_average_rational_vector_count_ball_bound
 -- name    : GlobalTheory.T.average_rational_vector_count_ball_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T15:02:57.563421+00:00
 -- url     : https://prove2.me/theorems/e347a8a6-83d4-546d-9f3d-4ff36d84e090

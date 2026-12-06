@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_68.Thm_GlobalTheory_ShortMove_actLev_short
 -- name    : GlobalTheory.ShortMove.actLev_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:04:04.747677+00:00
 -- url     : https://prove2.me/theorems/5d68a48e-ddd6-57c4-848b-5aa232036cb8

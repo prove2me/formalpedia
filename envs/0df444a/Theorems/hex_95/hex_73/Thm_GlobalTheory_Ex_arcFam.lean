@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_73.Thm_GlobalTheory_Ex_arcFam
 -- name    : GlobalTheory.Ex.arcFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:14:37.093325+00:00
 -- url     : https://prove2.me/theorems/957319cb-aaac-574b-9401-5a3ec7746d54

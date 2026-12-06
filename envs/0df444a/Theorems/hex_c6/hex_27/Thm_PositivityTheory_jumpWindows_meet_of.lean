@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_27.Thm_PositivityTheory_jumpWindows_meet_of
 -- name    : PositivityTheory.jumpWindows.meet_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:49.615105+00:00
 -- url     : https://prove2.me/theorems/c627a1d3-0989-56c9-a5a5-533f5839ed0f

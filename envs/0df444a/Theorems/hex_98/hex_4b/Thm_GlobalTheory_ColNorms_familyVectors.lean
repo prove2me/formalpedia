@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4b.Thm_GlobalTheory_ColNorms_familyVectors
 -- name    : GlobalTheory.ColNorms.familyVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:43:43.456915+00:00
 -- url     : https://prove2.me/theorems/984bfe5d-4755-596d-a665-d63829b53c29

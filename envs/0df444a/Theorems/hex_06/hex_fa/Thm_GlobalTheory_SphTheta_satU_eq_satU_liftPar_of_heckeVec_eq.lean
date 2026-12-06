@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fa.Thm_GlobalTheory_SphTheta_satU_eq_satU_liftPar_of_heckeVec_eq
 -- name    : GlobalTheory.SphTheta.satU_eq_satU_liftPar_of_heckeVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:04:08.679644+00:00
 -- url     : https://prove2.me/theorems/06fa367b-ec38-57f0-8d69-4a58a074053d

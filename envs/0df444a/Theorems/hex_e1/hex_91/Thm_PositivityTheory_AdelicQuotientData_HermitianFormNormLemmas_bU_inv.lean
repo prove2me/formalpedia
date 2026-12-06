@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_91.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_bU_inv
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.bU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:11.340305+00:00
 -- url     : https://prove2.me/theorems/e191eb9e-bb99-5b0a-be92-31a3cd8ae59b

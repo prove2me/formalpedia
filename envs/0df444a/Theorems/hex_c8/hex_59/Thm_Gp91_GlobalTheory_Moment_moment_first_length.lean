@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_59.Thm_Gp91_GlobalTheory_Moment_moment_first_length
 -- name    : Gp91.GlobalTheory.Moment.moment_first_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:05:41.514513+00:00
 -- url     : https://prove2.me/theorems/c859f52e-9e9e-5cb6-9928-20ade6237c74

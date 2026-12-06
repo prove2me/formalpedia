@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_03.Thm_GlobalTheory_SectionUnif_exists_unif_of_ne_zero
 -- name    : GlobalTheory.SectionUnif.exists_unif_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:22:34.234654+00:00
 -- url     : https://prove2.me/theorems/1a034e39-b5e1-5642-9964-df23dab364f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2d.Thm_GlobalTheory_Vert_Model_GenIso_vCls_div
 -- name    : GlobalTheory.Vert.Model.GenIso.vCls_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:39.764467+00:00
 -- url     : https://prove2.me/theorems/722d4356-3e14-586f-b0da-7fed594c0c12

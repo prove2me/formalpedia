@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_27.Thm_GlobalTheory_Mem_Col2_TypeLev_main_base
 -- name    : GlobalTheory.Mem.Col2.TypeLev.main_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:13.678996+00:00
 -- url     : https://prove2.me/theorems/4827a07c-67dd-5d14-a069-08d0eeaf4e46

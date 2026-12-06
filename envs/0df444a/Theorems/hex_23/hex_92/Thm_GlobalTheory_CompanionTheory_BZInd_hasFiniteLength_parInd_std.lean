@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_92.Thm_GlobalTheory_CompanionTheory_BZInd_hasFiniteLength_parInd_std
 -- name    : GlobalTheory.CompanionTheory.BZInd.hasFiniteLength_parInd_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:17:59.583711+00:00
 -- url     : https://prove2.me/theorems/239295a6-3660-5265-9232-ce16f0c96018

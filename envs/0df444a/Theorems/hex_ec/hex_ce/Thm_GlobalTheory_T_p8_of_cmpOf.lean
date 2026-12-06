@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ce.Thm_GlobalTheory_T_p8_of_cmpOf
 -- name    : GlobalTheory.T.p8_of_cmpOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:14:33.260894+00:00
 -- url     : https://prove2.me/theorems/eccec42d-4cb3-548b-aae9-34d58f713023

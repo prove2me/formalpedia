@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4e.Thm_GlobalTheory_ExportSeries_DualType_dualTypePlaces_isSplitNonconjugate_of_admissible
 -- name    : GlobalTheory.ExportSeries.DualType.dualTypePlaces_isSplitNonconjugate_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:36.269647+00:00
 -- url     : https://prove2.me/theorems/1e4e7e04-f104-54e9-bafe-d178d984e9e2

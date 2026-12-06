@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_77.Thm_GlobalTheory_SplitCorr_sqrt_ne
 -- name    : GlobalTheory.SplitCorr.sqrt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:30.574545+00:00
 -- url     : https://prove2.me/theorems/a777a43e-db42-5444-b817-dcae1dda1728

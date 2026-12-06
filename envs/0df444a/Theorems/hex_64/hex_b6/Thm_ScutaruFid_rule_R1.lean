@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b6.Thm_ScutaruFid_rule_R1
 -- name    : ScutaruFid.rule_R1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:56:57.770524+00:00
 -- url     : https://prove2.me/theorems/64b64b7d-af9a-4537-918d-45701ef7ffb3

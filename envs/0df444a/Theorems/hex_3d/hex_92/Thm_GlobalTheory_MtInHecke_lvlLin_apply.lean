@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_92.Thm_GlobalTheory_MtInHecke_lvlLin_apply
 -- name    : GlobalTheory.MtInHecke.lvlLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:28.764202+00:00
 -- url     : https://prove2.me/theorems/3d926f94-971e-5ac3-9e3d-6bb2c6908497

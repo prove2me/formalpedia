@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b8.Thm_GlobalTheory_ArchFinSplit_exists_cm_adele_split
 -- name    : GlobalTheory.ArchFinSplit.exists_cm_adele_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:53:32.769509+00:00
 -- url     : https://prove2.me/theorems/b2b8c22c-6d3b-5b47-b63f-d2e6801db180

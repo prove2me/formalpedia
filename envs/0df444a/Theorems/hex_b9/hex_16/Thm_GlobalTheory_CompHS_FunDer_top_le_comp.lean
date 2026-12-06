@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_16.Thm_GlobalTheory_CompHS_FunDer_top_le_comp
 -- name    : GlobalTheory.CompHS.FunDer.top_le_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:14.410172+00:00
 -- url     : https://prove2.me/theorems/b9163926-e1b2-5f25-b09a-0808ec96e01b

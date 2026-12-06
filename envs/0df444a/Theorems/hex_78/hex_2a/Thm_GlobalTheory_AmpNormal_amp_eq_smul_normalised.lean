@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_AmpNormal_amp_eq_smul_normalised
 -- name    : GlobalTheory.AmpNormal.amp_eq_smul_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:59:04.995663+00:00
 -- url     : https://prove2.me/theorems/782a200b-6300-532f-82db-6db65790754f

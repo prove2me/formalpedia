@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjLineRankTwo_of_remaining_e8f8235e35d5
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjLineRankTwo_of_remaining_e8f8235e35d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:48.5121+00:00
 -- url     : https://prove2.me/theorems/31e8872b-c068-5a56-9481-71421b3ee8a5

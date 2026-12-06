@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5c.Thm_GlobalTheory_Member_TameDivOrd_tame_fixed_dvd_ord
 -- name    : GlobalTheory.Member.TameDivOrd.tame_fixed_dvd_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:29.706235+00:00
 -- url     : https://prove2.me/theorems/9a5c6a12-f657-55c3-aba8-6578a3479b94

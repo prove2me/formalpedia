@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a8.Thm_GlobalTheory_BlockSum_tensComp_map
 -- name    : GlobalTheory.BlockSum.tensComp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:32.751242+00:00
 -- url     : https://prove2.me/theorems/81a81433-162d-52e5-810f-29f91975dfae

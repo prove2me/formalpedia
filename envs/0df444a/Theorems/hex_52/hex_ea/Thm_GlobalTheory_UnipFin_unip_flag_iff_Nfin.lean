@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ea.Thm_GlobalTheory_UnipFin_unip_flag_iff_Nfin
 -- name    : GlobalTheory.UnipFin.unip_flag_iff_Nfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:47.880155+00:00
 -- url     : https://prove2.me/theorems/52eacbe9-7c0e-52ea-8698-9b882db6c61f

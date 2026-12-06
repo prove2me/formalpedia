@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_83.Thm_GlobalTheory_EigenGerm_eigen_germ
 -- name    : GlobalTheory.EigenGerm.eigen_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:42:53.340777+00:00
 -- url     : https://prove2.me/theorems/6983248c-d7f9-5f5e-a822-8770194d7d68

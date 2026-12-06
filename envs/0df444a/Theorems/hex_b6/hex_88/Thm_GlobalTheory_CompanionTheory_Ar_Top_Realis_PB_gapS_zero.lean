@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_88.Thm_GlobalTheory_CompanionTheory_Ar_Top_Realis_PB_gapS_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.Realis_PB_gapS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:22.480845+00:00
 -- url     : https://prove2.me/theorems/b688ebc1-8da8-5236-ab7e-d73d1a91967a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8b.Thm_GlobalTheory_ThetaTraceBC_isThetaTrace_baseChange_iff
 -- name    : GlobalTheory.ThetaTraceBC.isThetaTrace_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:08.682366+00:00
 -- url     : https://prove2.me/theorems/988b9dbd-6346-5c47-997b-bdb00c3fc14d

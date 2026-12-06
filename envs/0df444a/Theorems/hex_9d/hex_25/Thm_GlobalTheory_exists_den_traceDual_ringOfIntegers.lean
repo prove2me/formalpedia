@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_25.Thm_GlobalTheory_exists_den_traceDual_ringOfIntegers
 -- name    : GlobalTheory.exists_den_traceDual_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:52.943771+00:00
 -- url     : https://prove2.me/theorems/9d25406d-fb9e-5ef8-a0d8-8dc3f35ab73b

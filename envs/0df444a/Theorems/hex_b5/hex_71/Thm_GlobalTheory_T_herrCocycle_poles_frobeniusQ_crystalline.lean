@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_71.Thm_GlobalTheory_T_herrCocycle_poles_frobeniusQ_crystalline
 -- name    : GlobalTheory.T.herrCocycle_poles_frobeniusQ_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:44:11.558507+00:00
 -- url     : https://prove2.me/theorems/b5715487-6eb6-5cde-b9b3-343d114cf634

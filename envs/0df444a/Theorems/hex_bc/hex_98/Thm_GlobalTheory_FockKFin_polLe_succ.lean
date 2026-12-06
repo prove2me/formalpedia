@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_98.Thm_GlobalTheory_FockKFin_polLe_succ
 -- name    : GlobalTheory.FockKFin.polLe_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:54.565765+00:00
 -- url     : https://prove2.me/theorems/bc98c7f2-eb5f-54bb-9cff-a94122dde723

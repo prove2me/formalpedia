@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a4.Thm_GlobalTheory_T_idele_character_trivial_on_congruence
 -- name    : GlobalTheory.T.idele_character_trivial_on_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:28.200782+00:00
 -- url     : https://prove2.me/theorems/6da49537-8af8-5a26-8461-8b9d47d8d901

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d3.Thm_GlobalTheory_VacRead_conj_mul_cE_absNorm
 -- name    : GlobalTheory.VacRead.conj_mul_cE_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:39.803184+00:00
 -- url     : https://prove2.me/theorems/90d387a2-7524-5540-9c1c-4361a13cd2e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_38.Thm_GlobalTheory_MiTop_CenIsom_exists_rtr_dia
 -- name    : GlobalTheory.MiTop.CenIsom.exists_rtr_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:52.056465+00:00
 -- url     : https://prove2.me/theorems/3738d281-2f82-5bc6-92b6-b307835f4a5b

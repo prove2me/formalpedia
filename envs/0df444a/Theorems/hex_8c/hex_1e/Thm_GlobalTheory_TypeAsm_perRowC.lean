@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1e.Thm_GlobalTheory_TypeAsm_perRowC
 -- name    : GlobalTheory.TypeAsm.perRowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:56.037663+00:00
 -- url     : https://prove2.me/theorems/8c1eb1a6-269f-5b45-9850-8331196ea04d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3f.Thm_GlobalTheory_BCT_StTwLevel_lev_level
 -- name    : GlobalTheory.BCT.StTwLevel.lev_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:58:51.209363+00:00
 -- url     : https://prove2.me/theorems/8b3f581d-2474-5f26-802d-553f8c3b9389

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e7.Thm_GlobalTheory_SplitLatMatch_half
 -- name    : GlobalTheory.SplitLatMatch.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:58.618596+00:00
 -- url     : https://prove2.me/theorems/a5e7a7e5-88ec-5503-a61b-ed64681e2c23

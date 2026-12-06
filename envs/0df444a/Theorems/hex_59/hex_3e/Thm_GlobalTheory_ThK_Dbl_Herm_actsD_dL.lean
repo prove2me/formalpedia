@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_GlobalTheory_ThK_Dbl_Herm_actsD_dL
 -- name    : GlobalTheory.ThK.Dbl.Herm.actsD_dL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:20.610759+00:00
 -- url     : https://prove2.me/theorems/593e7f8d-844d-555e-9a11-ef5d7a6d73f9

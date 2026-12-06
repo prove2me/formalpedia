@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a7.Thm_GlobalTheory_UU_AmpleZero_relAmple_zero
 -- name    : GlobalTheory.UU.AmpleZero.relAmple_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:26.964334+00:00
 -- url     : https://prove2.me/theorems/6ea7cd5a-c024-5797-9391-71001f5e935c

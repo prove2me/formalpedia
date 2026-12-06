@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ba.Thm_GlobalTheory_OneMapRef_VacUnit_vac_eq_unit_mul
 -- name    : GlobalTheory.OneMapRef.VacUnit.vac_eq_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:50.398479+00:00
 -- url     : https://prove2.me/theorems/09ba66c8-ba34-53a8-b91f-bb00d0ad85ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b9.Thm_GlobalTheory_CompanionTheory_GunrInert_norm_eq_one_of_inv
 -- name    : GlobalTheory.CompanionTheory.GunrInert.norm_eq_one_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:09.588006+00:00
 -- url     : https://prove2.me/theorems/02b9154d-06e1-5e69-9898-8f88d3a862b8

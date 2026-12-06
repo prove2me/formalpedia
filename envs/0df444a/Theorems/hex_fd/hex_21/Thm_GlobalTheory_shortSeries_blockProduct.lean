@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_21.Thm_GlobalTheory_shortSeries_blockProduct
 -- name    : GlobalTheory.shortSeries_blockProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:23.994547+00:00
 -- url     : https://prove2.me/theorems/fd21ceb9-5851-5f46-add2-03a06dd3ea68

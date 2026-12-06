@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3a.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_nefRR_succ_407f70ca2a02
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_nefRR_succ_407f70ca2a02
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:06:47.177439+00:00
 -- url     : https://prove2.me/theorems/863a24d7-4da6-5f59-99e4-96d9f42b5414

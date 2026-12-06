@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4a.Thm_GlobalTheory_ZH_PowSec_exists_sections
 -- name    : GlobalTheory.ZH.PowSec.exists_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:37:58.489931+00:00
 -- url     : https://prove2.me/theorems/d74ad6f5-d2c6-544f-8bd3-481c5b9d7cad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9a.Thm_GlobalTheory_VacCoef_detval
 -- name    : GlobalTheory.VacCoef.detval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:49.685259+00:00
 -- url     : https://prove2.me/theorems/b99a27b8-531e-5694-92d4-bd194694b716

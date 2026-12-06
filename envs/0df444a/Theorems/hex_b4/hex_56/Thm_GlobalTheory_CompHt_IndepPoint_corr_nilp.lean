@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_56.Thm_GlobalTheory_CompHt_IndepPoint_corr_nilp
 -- name    : GlobalTheory.CompHt.IndepPoint.corr_nilp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:38.093379+00:00
 -- url     : https://prove2.me/theorems/b456fd3e-05a5-51ce-92d5-032a840633ed

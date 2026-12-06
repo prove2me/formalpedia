@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_GlobalTheory_Core_Rk_TopLift_form_locally
 -- name    : GlobalTheory.Core.Rk.TopLift.form_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:24:40.097864+00:00
 -- url     : https://prove2.me/theorems/95194b6a-585c-51b7-9096-ea8591b2266a

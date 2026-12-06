@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d1.Thm_GlobalTheory_ArchFactorFin_rank_SB_le
 -- name    : GlobalTheory.ArchFactorFin.rank_SB_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:09.90346+00:00
 -- url     : https://prove2.me/theorems/a1d13563-586b-553d-a945-fcda48d14c48

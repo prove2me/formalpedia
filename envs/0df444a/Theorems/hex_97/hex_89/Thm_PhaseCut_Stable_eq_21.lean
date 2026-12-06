@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_89.Thm_PhaseCut_Stable_eq_21
 -- name    : PhaseCut.Stable.eq_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:39:26.352875+00:00
 -- url     : https://prove2.me/theorems/97895e9c-9b2c-4863-9ee4-87da742aa0db

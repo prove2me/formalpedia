@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_36.Thm_GlobalTheory_MtRead_Red_proj_tmul_one
 -- name    : GlobalTheory.MtRead.Red.proj_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:05.628554+00:00
 -- url     : https://prove2.me/theorems/e23679f3-73b1-5a60-a7b0-6f689a27add2

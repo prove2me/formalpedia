@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_74.Thm_GlobalTheory_GaussFockJ_at_realAd_mul
 -- name    : GlobalTheory.GaussFockJ.at_realAd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:43.072913+00:00
 -- url     : https://prove2.me/theorems/9074b657-5d6f-52f8-beef-b25ccb2c83d6

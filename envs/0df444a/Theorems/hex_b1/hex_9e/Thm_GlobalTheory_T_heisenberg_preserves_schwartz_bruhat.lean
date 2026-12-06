@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9e.Thm_GlobalTheory_T_heisenberg_preserves_schwartz_bruhat
 -- name    : GlobalTheory.T.heisenberg_preserves_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:55.028307+00:00
 -- url     : https://prove2.me/theorems/b19eee76-b32c-5c9c-86e1-ff490f6f00cb

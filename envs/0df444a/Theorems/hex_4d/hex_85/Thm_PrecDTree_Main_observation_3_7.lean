@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_85.Thm_PrecDTree_Main_observation_3_7
 -- name    : PrecDTree.Main.observation_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:52:50.380581+00:00
 -- url     : https://prove2.me/theorems/4d85692c-130e-4390-9529-22451d3ec2e3

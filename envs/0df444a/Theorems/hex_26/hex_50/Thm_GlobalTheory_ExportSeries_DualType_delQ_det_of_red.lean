@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_50.Thm_GlobalTheory_ExportSeries_DualType_delQ_det_of_red
 -- name    : GlobalTheory.ExportSeries.DualType.delQ_det_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:57.391974+00:00
 -- url     : https://prove2.me/theorems/2650292a-3efd-5439-abf8-9153197aa196

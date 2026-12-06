@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1a.Thm_GlobalTheory_StdUnn_Model_weyl_unip_cube
 -- name    : GlobalTheory.StdUnn.Model.weyl_unip_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:15.421479+00:00
 -- url     : https://prove2.me/theorems/6f1a615a-0778-54fc-9cbf-39484b4df280

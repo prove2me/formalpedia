@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f4.Thm_GlobalTheory_SymBridge_PhiAgreeProof_phiAgree
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.phiAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:02.704943+00:00
 -- url     : https://prove2.me/theorems/11f499b1-fb58-5b03-8bbc-970e00b5d079

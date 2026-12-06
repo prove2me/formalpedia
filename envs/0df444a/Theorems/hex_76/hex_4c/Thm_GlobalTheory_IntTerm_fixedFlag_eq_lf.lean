@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4c.Thm_GlobalTheory_IntTerm_fixedFlag_eq_lf
 -- name    : GlobalTheory.IntTerm.fixedFlag_eq_lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:35.475742+00:00
 -- url     : https://prove2.me/theorems/764cb812-6417-54db-a303-71367435b572

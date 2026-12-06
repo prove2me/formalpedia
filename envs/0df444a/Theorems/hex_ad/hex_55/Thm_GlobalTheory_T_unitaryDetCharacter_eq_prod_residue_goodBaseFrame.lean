@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_55.Thm_GlobalTheory_T_unitaryDetCharacter_eq_prod_residue_goodBaseFrame
 -- name    : GlobalTheory.T.unitaryDetCharacter_eq_prod_residue_goodBaseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:21.615953+00:00
 -- url     : https://prove2.me/theorems/ad558cb7-3de6-50c8-b17a-0e561ea9d181

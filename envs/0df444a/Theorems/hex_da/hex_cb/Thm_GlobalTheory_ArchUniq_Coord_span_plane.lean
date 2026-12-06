@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cb.Thm_GlobalTheory_ArchUniq_Coord_span_plane
 -- name    : GlobalTheory.ArchUniq.Coord.span_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:18.407505+00:00
 -- url     : https://prove2.me/theorems/dacb9b2f-4c7a-53b8-80a2-8243be4a63b0

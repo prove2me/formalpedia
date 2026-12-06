@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_bf.Thm_GlobalTheory_LengthTie_exists_comp_maps
 -- name    : GlobalTheory.LengthTie.exists_comp_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:33.950465+00:00
 -- url     : https://prove2.me/theorems/55bf315f-6ce8-5518-8efc-5ef98376b2a0

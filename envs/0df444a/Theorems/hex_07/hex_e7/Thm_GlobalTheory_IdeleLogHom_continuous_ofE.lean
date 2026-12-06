@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e7.Thm_GlobalTheory_IdeleLogHom_continuous_ofE
 -- name    : GlobalTheory.IdeleLogHom.continuous_ofE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:32.975215+00:00
 -- url     : https://prove2.me/theorems/07e77ab7-d75d-5d09-b368-e721d430b84b

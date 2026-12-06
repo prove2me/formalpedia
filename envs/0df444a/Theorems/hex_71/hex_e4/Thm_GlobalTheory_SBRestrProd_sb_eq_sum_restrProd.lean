@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e4.Thm_GlobalTheory_SBRestrProd_sb_eq_sum_restrProd
 -- name    : GlobalTheory.SBRestrProd.sb_eq_sum_restrProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:49:12.410057+00:00
 -- url     : https://prove2.me/theorems/71e4a9e2-0ba3-51e9-b911-247d09630464

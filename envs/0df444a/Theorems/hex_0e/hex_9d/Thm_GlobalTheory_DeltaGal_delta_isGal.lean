@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9d.Thm_GlobalTheory_DeltaGal_delta_isGal
 -- name    : GlobalTheory.DeltaGal.delta_isGal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:47:50.466524+00:00
 -- url     : https://prove2.me/theorems/0e9d37c9-c80d-5926-bdf3-b506ae138eac

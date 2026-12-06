@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Deg_integral_congA
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Deg.integral_congA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:24:36.401491+00:00
 -- url     : https://prove2.me/theorems/1d1f14ac-8cd1-5d99-9ada-146378dbf22c

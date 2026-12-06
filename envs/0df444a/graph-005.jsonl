@@ -72878,10 +72878,10 @@
 {"parent": "DetComplexityPowerSum_Quadratic_AmendedProxySystem", "child": "DetComplexityPowerSum_Quadratic_ProxySystem", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "child": "DetComplexityPowerSum_Quadratic_PolarSlice", "via": ["statement"]}
 {"parent": "DetComplexityPowerSum_Quadratic_ProxySystem", "child": "DetComplexityPowerSum_Quadratic_KernelNormalizers", "via": ["statement"]}
-{"parent": "DetConnSketch.Main.claim_2_2", "child": "DetConnSketch_Main_Protocol", "via": ["statement"]}
-{"parent": "DetConnSketch.Main.claim_2_2", "child": "DetConnSketch_Main_UniversalGraph", "via": ["statement"]}
-{"parent": "DetConnSketch.Main.claim_2_5", "child": "DetConnSketch_Main_ApexGraph", "via": ["statement"]}
-{"parent": "DetConnSketch.Main.claim_2_5", "child": "DetConnSketch_Main_Protocol", "via": ["statement"]}
+{"parent": "DetConnSketch.Main.claim_2_2", "child": "DetConnSketch_Main_Protocol", "via": ["solution", "statement"]}
+{"parent": "DetConnSketch.Main.claim_2_2", "child": "DetConnSketch_Main_UniversalGraph", "via": ["solution", "statement"]}
+{"parent": "DetConnSketch.Main.claim_2_5", "child": "DetConnSketch_Main_ApexGraph", "via": ["solution", "statement"]}
+{"parent": "DetConnSketch.Main.claim_2_5", "child": "DetConnSketch_Main_Protocol", "via": ["solution", "statement"]}
 {"parent": "DetConnSketch.Main.claim_4_7", "child": "DetConnSketch_Main_SketchMatrices", "via": ["statement"]}
 {"parent": "DetConnSketch.Main.claim_4_8", "child": "DetConnSketch_Main_SketchMatrices", "via": ["statement"]}
 {"parent": "DetConnSketch.Main.eq_8", "child": "DetConnSketch_Main_CharFun", "via": ["statement"]}
@@ -72893,8 +72893,8 @@
 {"parent": "DetConnSketch.Main.lemma_4_2", "child": "DetConnSketch_Main_SketchMatrices", "via": ["statement"]}
 {"parent": "DetConnSketch.Main.lemma_4_3", "child": "DetConnSketch_Main_CutSize", "via": ["statement"]}
 {"parent": "DetConnSketch.Main.lemma_4_4", "child": "DetConnSketch_Main_SketchMatrices", "via": ["statement"]}
-{"parent": "DetConnSketch.Main.lemma_8_3", "child": "DetConnSketch_Main_TwoLift", "via": ["statement"]}
-{"parent": "DetConnSketch.Main.lemma_8_3", "child": "DetConnSketch_Main_UniversalGraph", "via": ["statement"]}
+{"parent": "DetConnSketch.Main.lemma_8_3", "child": "DetConnSketch_Main_TwoLift", "via": ["solution", "statement"]}
+{"parent": "DetConnSketch.Main.lemma_8_3", "child": "DetConnSketch_Main_UniversalGraph", "via": ["solution", "statement"]}
 {"parent": "DetConnSketch.Main.theorem_1_1", "child": "DetConnSketch_Main_Protocol", "via": ["statement"]}
 {"parent": "DetConnSketch.Main.theorem_4_1", "child": "DetConnSketch_Main_Protocol", "via": ["statement"]}
 {"parent": "DetConnSketch.Main.theorem_8_1", "child": "DetConnSketch_Main_UniversalGraph", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_38.Thm_GlobalTheory_T_ray_class_group_finite_representatives
 -- name    : GlobalTheory.T.ray_class_group_finite_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:03.608718+00:00
 -- url     : https://prove2.me/theorems/6f383eb5-49b6-5cc3-8b76-dfe49c0a8c10

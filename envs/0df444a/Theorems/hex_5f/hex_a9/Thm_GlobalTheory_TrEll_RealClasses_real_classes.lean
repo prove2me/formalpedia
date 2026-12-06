@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a9.Thm_GlobalTheory_TrEll_RealClasses_real_classes
 -- name    : GlobalTheory.TrEll.RealClasses.real_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:31.624776+00:00
 -- url     : https://prove2.me/theorems/5fa919d3-62b9-55c5-bf70-c5a43037d263

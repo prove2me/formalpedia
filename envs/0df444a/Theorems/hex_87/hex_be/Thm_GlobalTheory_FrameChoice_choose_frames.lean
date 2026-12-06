@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_be.Thm_GlobalTheory_FrameChoice_choose_frames
 -- name    : GlobalTheory.FrameChoice.choose_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:47:38.167519+00:00
 -- url     : https://prove2.me/theorems/87befa1c-d76d-51ac-95f5-5c7b7d5678d6

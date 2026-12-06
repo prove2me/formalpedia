@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a9.Thm_GlobalTheory_MtInType_extension_conj_character_eq
 -- name    : GlobalTheory.MtInType.extension_conj_character_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:03.922591+00:00
 -- url     : https://prove2.me/theorems/e2a9d2cf-81ab-51c6-a720-9ab81d75d0cc

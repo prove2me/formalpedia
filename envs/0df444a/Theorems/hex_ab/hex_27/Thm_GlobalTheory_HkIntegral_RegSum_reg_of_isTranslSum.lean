@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_27.Thm_GlobalTheory_HkIntegral_RegSum_reg_of_isTranslSum
 -- name    : GlobalTheory.HkIntegral.RegSum.reg_of_isTranslSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:38:18.799482+00:00
 -- url     : https://prove2.me/theorems/ab2736eb-b225-5baa-975e-9275a64a75fb

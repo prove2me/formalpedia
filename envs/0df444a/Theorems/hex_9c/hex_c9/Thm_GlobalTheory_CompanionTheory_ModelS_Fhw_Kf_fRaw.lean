@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c9.Thm_GlobalTheory_CompanionTheory_ModelS_Fhw_Kf_fRaw
 -- name    : GlobalTheory.CompanionTheory.ModelS.Fhw.Kf_fRaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:38.859598+00:00
 -- url     : https://prove2.me/theorems/9cc95200-b8eb-5ac7-b8a2-1dbb4ae0756d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d6.Thm_GlobalTheory_LogResBound_finCmp
 -- name    : GlobalTheory.LogResBound.finCmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:24.419622+00:00
 -- url     : https://prove2.me/theorems/8fd6ae09-4dbb-5c23-85da-6abea6564bce

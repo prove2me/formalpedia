@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_62.Thm_GlobalTheory_T_latticeSum_of_compactCoefficient_positivity
 -- name    : GlobalTheory.T.latticeSum_of_compactCoefficient_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:19:05.790478+00:00
 -- url     : https://prove2.me/theorems/fd62d9a1-15bc-59d2-bf41-82bb1d2278d4

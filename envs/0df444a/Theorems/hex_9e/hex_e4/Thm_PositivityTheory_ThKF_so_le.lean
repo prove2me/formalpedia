@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e4.Thm_PositivityTheory_ThKF_so_le
 -- name    : PositivityTheory.ThKF.so_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:21.430832+00:00
 -- url     : https://prove2.me/theorems/9ee427c7-1894-561c-b674-65715a9e3ffe

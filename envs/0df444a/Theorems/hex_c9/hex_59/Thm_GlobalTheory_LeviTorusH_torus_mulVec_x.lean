@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_59.Thm_GlobalTheory_LeviTorusH_torus_mulVec_x
 -- name    : GlobalTheory.LeviTorusH.torus_mulVec_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:43:56.347215+00:00
 -- url     : https://prove2.me/theorems/c95919ed-ecb7-58d5-a854-1be5de506265

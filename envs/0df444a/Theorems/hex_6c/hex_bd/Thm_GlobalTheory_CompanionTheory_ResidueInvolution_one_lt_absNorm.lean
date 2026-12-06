@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bd.Thm_GlobalTheory_CompanionTheory_ResidueInvolution_one_lt_absNorm
 -- name    : GlobalTheory.CompanionTheory.ResidueInvolution.one_lt_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:48.276484+00:00
 -- url     : https://prove2.me/theorems/6cbd4554-137c-5dd8-8bd9-0668a989e08f

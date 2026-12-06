@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f6.Thm_GlobalTheory_Hk3_SplitChain_exists_transfer
 -- name    : GlobalTheory.Hk3.SplitChain.exists_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:25:39.626884+00:00
 -- url     : https://prove2.me/theorems/a5f6ece5-8bcc-5aa6-ab45-b69d0bbc047f

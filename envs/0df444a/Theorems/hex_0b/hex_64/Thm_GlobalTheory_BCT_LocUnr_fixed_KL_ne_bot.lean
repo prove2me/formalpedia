@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_64.Thm_GlobalTheory_BCT_LocUnr_fixed_KL_ne_bot
 -- name    : GlobalTheory.BCT.LocUnr.fixed_KL_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:18:14.826009+00:00
 -- url     : https://prove2.me/theorems/0b645c93-ffb9-5f39-8733-4869ad4cdc0c

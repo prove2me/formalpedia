@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_84.Thm_GlobalTheory_StdUnn_Model_exists_unip
 -- name    : GlobalTheory.StdUnn.Model.exists_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:18.433287+00:00
 -- url     : https://prove2.me/theorems/0d844a17-462c-5afc-9b97-3a3c59ac88ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f7.Thm_GlobalTheory_Dict_rdU_short_eq_thP
 -- name    : GlobalTheory.Dict.rdU_short_eq_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:02.826366+00:00
 -- url     : https://prove2.me/theorems/7cf7101e-d6b7-5402-b6ad-e48a8ab970fa

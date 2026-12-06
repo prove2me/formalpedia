@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e0.Thm_GlobalTheory_BigTop_Fun_RamSum_sum_log_absNorm_le
 -- name    : GlobalTheory.BigTop.Fun.RamSum.sum_log_absNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:47.966354+00:00
 -- url     : https://prove2.me/theorems/afe08636-8b75-54ec-b6f2-3b6272313e31

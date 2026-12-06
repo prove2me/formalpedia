@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c9.Thm_GlobalTheory_AutQuot_autQuot
 -- name    : GlobalTheory.AutQuot.autQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:56:13.063098+00:00
 -- url     : https://prove2.me/theorems/60c9ae52-e56e-51fc-b3b9-42b182ed294f

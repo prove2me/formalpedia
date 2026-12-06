@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a0.Thm_GlobalTheory_LvT_Built_TopEq_kerOf_xiTop
 -- name    : GlobalTheory.LvT.Built.TopEq.kerOf_xiTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:40:42.349165+00:00
 -- url     : https://prove2.me/theorems/61a0ebd7-26ca-5d01-b665-d4bb8e2af1a7

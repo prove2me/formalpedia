@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_70.Thm_GlobalTheory_T_inducedFunction_k_highest_weight
 -- name    : GlobalTheory.T.inducedFunction_k_highest_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:45.241632+00:00
 -- url     : https://prove2.me/theorems/7c708156-0dfc-521e-b466-62f4bc75662c

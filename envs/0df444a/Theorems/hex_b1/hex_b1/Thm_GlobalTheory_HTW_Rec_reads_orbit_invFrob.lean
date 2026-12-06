@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b1.Thm_GlobalTheory_HTW_Rec_reads_orbit_invFrob
 -- name    : GlobalTheory.HTW.Rec.reads_orbit_invFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:51.498504+00:00
 -- url     : https://prove2.me/theorems/b1b1af6c-c3ed-5a69-93de-5030b2bfca51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3f.Thm_GlobalTheory_ArchMatCoords_existsUnique_at_map_piInf
 -- name    : GlobalTheory.ArchMatCoords.existsUnique_at_map_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:34.566011+00:00
 -- url     : https://prove2.me/theorems/d43f9bc5-82bf-5ac4-8500-7b15eb628e43

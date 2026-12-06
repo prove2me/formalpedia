@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e7.Thm_GlobalTheory_IdemModTwo_exists_split_idempotents
 -- name    : GlobalTheory.IdemModTwo.exists_split_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:07:09.867067+00:00
 -- url     : https://prove2.me/theorems/6ae75c3d-dc0f-5042-bae6-5c67d5fca812

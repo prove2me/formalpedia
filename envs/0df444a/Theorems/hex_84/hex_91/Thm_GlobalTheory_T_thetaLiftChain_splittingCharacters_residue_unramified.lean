@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_91.Thm_GlobalTheory_T_thetaLiftChain_splittingCharacters_residue_unramified
 -- name    : GlobalTheory.T.thetaLiftChain_splittingCharacters_residue_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:09.95949+00:00
 -- url     : https://prove2.me/theorems/8491ed88-7bd1-5c96-82ec-4cd9879ec010

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b9.Thm_GlobalTheory_T_ray_class_partial_zeta_integrality
 -- name    : GlobalTheory.T.ray_class_partial_zeta_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:49.746851+00:00
 -- url     : https://prove2.me/theorems/a6b9e1d5-fcd5-5e20-aad3-f73eef9be574

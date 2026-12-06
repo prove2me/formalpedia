@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f9.Thm_GlobalTheory_Up_OrbitInterpolation_exists_approx
 -- name    : GlobalTheory.Up.OrbitInterpolation.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:11:00.075939+00:00
 -- url     : https://prove2.me/theorems/5df97e87-3ce7-5e64-ad1f-e8c717759961

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a5.Thm_P2M_PositivityTheory_LocInh_tie___2a8a171c8d81
 -- name    : P2M_PositivityTheory_LocInh_tie___2a8a171c8d81
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:16.348846+00:00
 -- url     : https://prove2.me/theorems/d6a5708e-25cc-57f0-89af-09f0d3a44f9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_43.Thm_GlobalTheory_FreeWeightInFF_inFF_order_one
 -- name    : GlobalTheory.FreeWeightInFF.inFF_order_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:54:23.762334+00:00
 -- url     : https://prove2.me/theorems/0043afd4-a410-58a3-843a-cd3772627db1

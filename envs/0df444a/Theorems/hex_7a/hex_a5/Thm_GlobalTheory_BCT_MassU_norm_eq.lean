@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a5.Thm_GlobalTheory_BCT_MassU_norm_eq
 -- name    : GlobalTheory.BCT.MassU.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:10.213835+00:00
 -- url     : https://prove2.me/theorems/7aa5af10-04ee-527e-a8c4-b86f51e931c4

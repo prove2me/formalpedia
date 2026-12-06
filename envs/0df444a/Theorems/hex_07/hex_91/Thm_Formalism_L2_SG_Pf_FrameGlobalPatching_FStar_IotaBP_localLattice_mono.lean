@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_91.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_IotaBP_localLattice_mono
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.IotaBP.localLattice_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:53.309254+00:00
 -- url     : https://prove2.me/theorems/079137d9-2b47-5144-aa3c-33bf4159cc5c

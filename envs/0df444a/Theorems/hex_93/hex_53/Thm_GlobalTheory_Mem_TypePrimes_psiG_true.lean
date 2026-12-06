@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_53.Thm_GlobalTheory_Mem_TypePrimes_psiG_true
 -- name    : GlobalTheory.Mem.TypePrimes.psiG_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:06:27.282658+00:00
 -- url     : https://prove2.me/theorems/9353bc6e-5dcb-5582-84e4-9f5f70fb7f39

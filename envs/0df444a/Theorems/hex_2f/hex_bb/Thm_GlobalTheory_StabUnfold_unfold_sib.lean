@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bb.Thm_GlobalTheory_StabUnfold_unfold_sib
 -- name    : GlobalTheory.StabUnfold.unfold_sib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:37.206709+00:00
 -- url     : https://prove2.me/theorems/2fbb9565-f91b-5bb9-a6be-6155f9033455

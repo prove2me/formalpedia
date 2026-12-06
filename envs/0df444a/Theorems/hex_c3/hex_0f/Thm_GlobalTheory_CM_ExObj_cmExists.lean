@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0f.Thm_GlobalTheory_CM_ExObj_cmExists
 -- name    : GlobalTheory.CM.ExObj.cmExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:47:16.49318+00:00
 -- url     : https://prove2.me/theorems/c30fa4da-6e61-54f4-a74c-875f90f52222

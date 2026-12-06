@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6b.Thm_GlobalTheory_MtInHecke_tN_val
 -- name    : GlobalTheory.MtInHecke.tN_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:27.014029+00:00
 -- url     : https://prove2.me/theorems/fa6bc42d-adfd-535c-a033-a9ee54c0070b

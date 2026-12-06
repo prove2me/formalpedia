@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b0.Thm_GlobalTheory_TupleCover_exists_covers_of_char
 -- name    : GlobalTheory.TupleCover.exists_covers_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:23.516653+00:00
 -- url     : https://prove2.me/theorems/3fb07e6c-a4af-55e1-a53f-ef8c8cbf8efa

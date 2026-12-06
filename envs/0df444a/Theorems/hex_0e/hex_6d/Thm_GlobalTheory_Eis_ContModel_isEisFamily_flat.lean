@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6d.Thm_GlobalTheory_Eis_ContModel_isEisFamily_flat
 -- name    : GlobalTheory.Eis.ContModel.isEisFamily_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:37.590979+00:00
 -- url     : https://prove2.me/theorems/0e6dfd08-3bb6-5e63-a6c2-5e8c2a7a13ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_57.Thm_GlobalTheory_ArcQ_FrAgree_isArcFr_move
 -- name    : GlobalTheory.ArcQ.FrAgree.isArcFr_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:53:45.752479+00:00
 -- url     : https://prove2.me/theorems/4f578b61-e7fc-5bab-9343-326ed88265db

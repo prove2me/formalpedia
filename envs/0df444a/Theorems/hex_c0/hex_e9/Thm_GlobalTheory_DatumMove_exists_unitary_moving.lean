@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e9.Thm_GlobalTheory_DatumMove_exists_unitary_moving
 -- name    : GlobalTheory.DatumMove.exists_unitary_moving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:31:51.295037+00:00
 -- url     : https://prove2.me/theorems/c0e9f194-6fe4-5eab-b2fb-7bef5cb9797d

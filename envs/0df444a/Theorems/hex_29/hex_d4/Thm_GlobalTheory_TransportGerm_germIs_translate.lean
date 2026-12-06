@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d4.Thm_GlobalTheory_TransportGerm_germIs_translate
 -- name    : GlobalTheory.TransportGerm.germIs_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:14.599072+00:00
 -- url     : https://prove2.me/theorems/29d453c4-eab4-5d07-a2fa-60b487b897bd

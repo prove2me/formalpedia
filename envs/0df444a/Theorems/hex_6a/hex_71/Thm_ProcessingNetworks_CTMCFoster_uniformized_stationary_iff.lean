@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_71.Thm_ProcessingNetworks_CTMCFoster_uniformized_stationary_iff
 -- name    : ProcessingNetworks.CTMCFoster.uniformized_stationary_iff
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T13:27:52.993282+00:00
 -- url     : https://prove2.me/theorems/6a719a92-9638-4a12-ad48-e9ccacea407b

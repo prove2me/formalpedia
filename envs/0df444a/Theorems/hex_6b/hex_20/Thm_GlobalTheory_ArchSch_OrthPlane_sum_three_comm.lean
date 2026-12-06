@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_20.Thm_GlobalTheory_ArchSch_OrthPlane_sum_three_comm
 -- name    : GlobalTheory.ArchSch.OrthPlane.sum_three_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:46.513458+00:00
 -- url     : https://prove2.me/theorems/6b208113-c838-5c0c-b447-392e549e278b

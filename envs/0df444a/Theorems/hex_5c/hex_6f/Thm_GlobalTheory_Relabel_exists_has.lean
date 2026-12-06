@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6f.Thm_GlobalTheory_Relabel_exists_has
 -- name    : GlobalTheory.Relabel.exists_has
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:46:58.86771+00:00
 -- url     : https://prove2.me/theorems/5c6f3b18-8631-5f32-ac69-09f4babb36be

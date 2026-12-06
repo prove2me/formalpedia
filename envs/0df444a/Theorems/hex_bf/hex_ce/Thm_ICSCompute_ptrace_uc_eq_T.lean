@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_ICSCompute_ptrace_uc_eq_T
 -- name    : ICSCompute.ptrace_uc_eq_T
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:48:09.811399+00:00
 -- url     : https://prove2.me/theorems/bfce1965-4ec1-4bc7-b526-0b531e5c6337

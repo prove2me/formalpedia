@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f0.Thm_GlobalTheory_ThetaSupport_exists_eigen
 -- name    : GlobalTheory.ThetaSupport.exists_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:12.539384+00:00
 -- url     : https://prove2.me/theorems/daf024e9-f56b-50aa-8da8-0f185a5f3d92

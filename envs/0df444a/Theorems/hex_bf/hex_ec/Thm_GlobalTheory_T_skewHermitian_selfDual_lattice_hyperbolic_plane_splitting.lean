@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ec.Thm_GlobalTheory_T_skewHermitian_selfDual_lattice_hyperbolic_plane_splitting
 -- name    : GlobalTheory.T.skewHermitian_selfDual_lattice_hyperbolic_plane_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:31.601843+00:00
 -- url     : https://prove2.me/theorems/bfec20e7-a6c3-54a3-8976-d1237c0e4e04

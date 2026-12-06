@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9a.Thm_GlobalTheory_T_maximal_compact_parabolic_unipotent_eq
 -- name    : GlobalTheory.T.maximal_compact_parabolic_unipotent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:56.86931+00:00
 -- url     : https://prove2.me/theorems/739aac7d-55ef-5def-a3d5-72ba854dd81f

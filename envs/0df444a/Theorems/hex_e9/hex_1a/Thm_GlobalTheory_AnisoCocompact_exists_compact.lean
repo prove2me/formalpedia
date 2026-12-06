@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1a.Thm_GlobalTheory_AnisoCocompact_exists_compact
 -- name    : GlobalTheory.AnisoCocompact.exists_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:35:33.608712+00:00
 -- url     : https://prove2.me/theorems/e91a4bab-811f-52eb-b90b-db36721edfa3

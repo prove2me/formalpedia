@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2a.Thm_MultStretchAPASP_Weighted_observation_5_2
 -- name    : MultStretchAPASP.Weighted.observation_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T07:09:27.404058+00:00
 -- url     : https://prove2.me/theorems/b42ac84b-67d1-4b96-83e8-1e259229496c

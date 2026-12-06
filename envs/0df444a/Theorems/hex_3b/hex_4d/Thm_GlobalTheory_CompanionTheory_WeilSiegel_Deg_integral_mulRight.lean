@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_4d.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Deg_integral_mulRight
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Deg.integral_mulRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:25:22.397874+00:00
 -- url     : https://prove2.me/theorems/3b4dcc99-bb69-5cc3-a23e-c278f79e4622

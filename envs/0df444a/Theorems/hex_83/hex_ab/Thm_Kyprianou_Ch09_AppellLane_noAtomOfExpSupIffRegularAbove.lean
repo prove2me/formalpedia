@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ab.Thm_Kyprianou_Ch09_AppellLane_noAtomOfExpSupIffRegularAbove
 -- name    : Kyprianou.Ch09.AppellLane.noAtomOfExpSupIffRegularAbove
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:18:56.866059+00:00
 -- url     : https://prove2.me/theorems/83abee29-e592-5b86-b8c8-e76360a2c09d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_86.Thm_GlobalTheory_TwOrbFin_finite_of_bnd
 -- name    : GlobalTheory.TwOrbFin.finite_of_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:07.18411+00:00
 -- url     : https://prove2.me/theorems/f886aebf-cb9a-57d1-bea7-24fa5ca790c0

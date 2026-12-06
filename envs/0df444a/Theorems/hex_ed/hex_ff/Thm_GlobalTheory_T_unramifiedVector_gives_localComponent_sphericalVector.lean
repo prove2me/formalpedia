@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ff.Thm_GlobalTheory_T_unramifiedVector_gives_localComponent_sphericalVector
 -- name    : GlobalTheory.T.unramifiedVector_gives_localComponent_sphericalVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:11.948485+00:00
 -- url     : https://prove2.me/theorems/edff178c-c718-5300-bf4f-1c27d720d290

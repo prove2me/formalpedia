@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ff.Thm_GlobalTheory_OneMapRef_SplitProj_zak_om_split
 -- name    : GlobalTheory.OneMapRef.SplitProj.zak_om_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:46.377242+00:00
 -- url     : https://prove2.me/theorems/e9ffadb1-7f75-5808-be3d-3dc280d64e77

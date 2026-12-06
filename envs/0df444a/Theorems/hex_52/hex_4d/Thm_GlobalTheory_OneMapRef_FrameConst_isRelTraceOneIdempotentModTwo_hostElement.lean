@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4d.Thm_GlobalTheory_OneMapRef_FrameConst_isRelTraceOneIdempotentModTwo_hostElement
 -- name    : GlobalTheory.OneMapRef.FrameConst.isRelTraceOneIdempotentModTwo_hostElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:45.402482+00:00
 -- url     : https://prove2.me/theorems/524ddb08-2d80-5616-8240-e1a2ea9f3fcd

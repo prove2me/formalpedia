@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ef.Thm_GlobalTheory_Mem_Col2_IndEq_thIndEq_of_vacEq
 -- name    : GlobalTheory.Mem.Col2.IndEq.thIndEq_of_vacEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:33:51.588153+00:00
 -- url     : https://prove2.me/theorems/5eef6d6c-2aed-5816-be05-ec4bbcd9f1ae

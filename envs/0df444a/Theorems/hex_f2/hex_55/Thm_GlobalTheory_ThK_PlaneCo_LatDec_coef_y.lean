@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_55.Thm_GlobalTheory_ThK_PlaneCo_LatDec_coef_y
 -- name    : GlobalTheory.ThK.PlaneCo.LatDec.coef_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:29.975496+00:00
 -- url     : https://prove2.me/theorems/f2550376-df75-509c-bd04-7f102e31bd0f

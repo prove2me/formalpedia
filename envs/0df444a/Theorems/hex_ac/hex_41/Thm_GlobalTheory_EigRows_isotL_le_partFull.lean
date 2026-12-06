@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_41.Thm_GlobalTheory_EigRows_isotL_le_partFull
 -- name    : GlobalTheory.EigRows.isotL_le_partFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:21:49.229035+00:00
 -- url     : https://prove2.me/theorems/ac410d47-385c-5fcf-b56d-75c484ce83c4

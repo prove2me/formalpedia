@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_52.Thm_GlobalTheory_HalfPowField_apow_half_mem_of_sqrt
 -- name    : GlobalTheory.HalfPowField.apow_half_mem_of_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:08.469923+00:00
 -- url     : https://prove2.me/theorems/e852cfdf-54cb-57e8-a6ed-030ca74e73b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_52.Thm_GlobalTheory_AmpNorm_lintegral_hsNormSq_amp
 -- name    : GlobalTheory.AmpNorm.lintegral_hsNormSq_amp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:49:17.639517+00:00
 -- url     : https://prove2.me/theorems/da522d8c-91a2-5987-840d-c85b551b9a13

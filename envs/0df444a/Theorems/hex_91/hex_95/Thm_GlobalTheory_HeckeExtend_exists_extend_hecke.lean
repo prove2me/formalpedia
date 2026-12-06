@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_95.Thm_GlobalTheory_HeckeExtend_exists_extend_hecke
 -- name    : GlobalTheory.HeckeExtend.exists_extend_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:11.220187+00:00
 -- url     : https://prove2.me/theorems/9195c070-9738-520c-956a-d1cb1303a5e5

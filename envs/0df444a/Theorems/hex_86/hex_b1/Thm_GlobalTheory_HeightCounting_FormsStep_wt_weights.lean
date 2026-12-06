@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b1.Thm_GlobalTheory_HeightCounting_FormsStep_wt_weights
 -- name    : GlobalTheory.HeightCounting.FormsStep.wt_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:48.016626+00:00
 -- url     : https://prove2.me/theorems/86b17c5e-6e77-5c6f-830e-67c2d5758d8e

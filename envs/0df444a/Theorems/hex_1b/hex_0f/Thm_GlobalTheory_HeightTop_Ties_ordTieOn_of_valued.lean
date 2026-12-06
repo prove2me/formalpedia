@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0f.Thm_GlobalTheory_HeightTop_Ties_ordTieOn_of_valued
 -- name    : GlobalTheory.HeightTop.Ties.ordTieOn_of_valued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:06.833532+00:00
 -- url     : https://prove2.me/theorems/1b0fe825-e69a-552e-b350-7f2f4346f86b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cd.Thm_GlobalTheory_PluckerStar_exists_eval_bottomMinors_ne_zero
 -- name    : GlobalTheory.PluckerStar.exists_eval_bottomMinors_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:21.30168+00:00
 -- url     : https://prove2.me/theorems/f9cd6d70-d23b-5f5b-81fe-1d12e5497096

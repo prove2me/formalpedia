@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2c.Thm_GlobalTheory_InterpWeight_interp_weight
 -- name    : GlobalTheory.InterpWeight.interp_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:10:21.304574+00:00
 -- url     : https://prove2.me/theorems/122caa8b-006b-535a-b5b4-d3762432e49f

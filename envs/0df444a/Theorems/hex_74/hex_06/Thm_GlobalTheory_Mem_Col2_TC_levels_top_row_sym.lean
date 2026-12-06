@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_06.Thm_GlobalTheory_Mem_Col2_TC_levels_top_row_sym
 -- name    : GlobalTheory.Mem.Col2.TC.levels_top_row_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:16.972199+00:00
 -- url     : https://prove2.me/theorems/74068b26-7797-5445-8982-22b27d2f38b2

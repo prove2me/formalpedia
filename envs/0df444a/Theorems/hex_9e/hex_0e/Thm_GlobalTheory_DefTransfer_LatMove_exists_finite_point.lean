@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0e.Thm_GlobalTheory_DefTransfer_LatMove_exists_finite_point
 -- name    : GlobalTheory.DefTransfer.LatMove.exists_finite_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:38:00.153973+00:00
 -- url     : https://prove2.me/theorems/9e0e13ea-02bf-5a9d-ab55-dda8e9bca109

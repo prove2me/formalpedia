@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_db.Thm_GlobalTheory_ChartStab_chart_stab
 -- name    : GlobalTheory.ChartStab.chart_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:51:30.480551+00:00
 -- url     : https://prove2.me/theorems/dadb5e97-5121-5cfb-a2f0-63d82d21f70d

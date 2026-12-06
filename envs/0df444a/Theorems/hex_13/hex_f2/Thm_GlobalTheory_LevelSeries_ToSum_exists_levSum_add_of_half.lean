@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f2.Thm_GlobalTheory_LevelSeries_ToSum_exists_levSum_add_of_half
 -- name    : GlobalTheory.LevelSeries.ToSum.exists_levSum_add_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:07.555528+00:00
 -- url     : https://prove2.me/theorems/13f2313b-c5de-50dc-b80c-b82cce217ff7

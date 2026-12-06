@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.Pb.k_iso_pf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T06:26:31.084276+00:00
+-- url     : https://prove2.me/submissions/bbbfb6d7-34f6-42fb-9ea9-549f4d45c16c
+
+import Mathlib
+import Definitions.hex_44.hex_6a.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_GlobSerreStH
+import Definitions.hex_fc.hex_2e.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_gr_aff
+import Definitions.hex_27.hex_cf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HodgeFiltrationViaTruncationStatement
+import Definitions.hex_7b.hex_57.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_KIsoPf
+import Theorems.hex_2a.hex_f6.Thm_CrystallineSemistableComparison_Pb_globSerreSt_h
+import Theorems.hex_a5.hex_a7.Thm_CrystallineSemistableComparison_Pb_globVanSt_h
+import Theorems.hex_e5.hex_6b.Thm_CrystallineSemistableComparison_Pb_gr_aff_pf
+import Theorems.hex_3a.hex_80.Thm_CrystallineSemistableComparison_Pb_locGr_h
+import Theorems.hex_ed.hex_a9.Thm_CrystallineSemistableComparison_Pb_locVan_h
+import Theorems.hex_37.hex_2d.Thm_CrystallineSemistableComparison_Pb_polyTf_h
+import Theorems.hex_1a.hex_f0.Thm_GlobalTheory_CompanionTheory_GrForm_gr_aff
+import Theorems.hex_8d.hex_d4.Thm_GlobalTheory_T_hodge_filtration_via_truncation
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct GlobalTheory.LogCris DividedPowers
+open CrystallineSemistableComparison CrystallineSemistableComparison.Pb
+namespace CrystallineSemistableComparison.Pb
+theorem _root_.solution : KH.KIso :=
+  GlobalTheory.T.hodge_filtration_via_truncation locGr_h locVan_h polyTf_h globSerreSt_h globVanSt_h gr_aff_pf
+end CrystallineSemistableComparison.Pb

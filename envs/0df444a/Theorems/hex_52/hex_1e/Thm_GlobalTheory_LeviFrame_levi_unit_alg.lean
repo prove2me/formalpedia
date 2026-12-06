@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1e.Thm_GlobalTheory_LeviFrame_levi_unit_alg
 -- name    : GlobalTheory.LeviFrame.levi_unit_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:03.728243+00:00
 -- url     : https://prove2.me/theorems/521ec83a-639d-5d89-bf4c-c08f498f745f

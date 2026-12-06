@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_df.Thm_GlobalTheory_siegClause_of_famCore
 -- name    : GlobalTheory.siegClause_of_famCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:38.972535+00:00
 -- url     : https://prove2.me/theorems/91df3636-aa44-55b8-a6e8-715b05043d0c

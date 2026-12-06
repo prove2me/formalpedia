@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4d.Thm_GlobalTheory_ArcSeries_exists_series
 -- name    : GlobalTheory.ArcSeries.exists_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:25:22.564718+00:00
 -- url     : https://prove2.me/theorems/f94d61c1-8294-52ec-a52d-b548f4d5a2c8

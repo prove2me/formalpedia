@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_90.Thm_GlobalTheory_CompanionTheory_Conc_ubnd_ctn_step
 -- name    : GlobalTheory.CompanionTheory.Conc.ubnd_ctn_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:52:46.658122+00:00
 -- url     : https://prove2.me/theorems/e6900c14-1637-5cb4-899f-72f66b957c2d

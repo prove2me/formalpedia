@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_88.Thm_GlobalTheory_DownLift_SplitGen_cA_invNat
 -- name    : GlobalTheory.DownLift.SplitGen.cA_invNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:33.706274+00:00
 -- url     : https://prove2.me/theorems/d788c8e4-6023-51e8-9c9d-0b4a6884829d

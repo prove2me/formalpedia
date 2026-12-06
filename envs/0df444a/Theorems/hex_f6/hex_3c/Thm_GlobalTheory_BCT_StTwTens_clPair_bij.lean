@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3c.Thm_GlobalTheory_BCT_StTwTens_clPair_bij
 -- name    : GlobalTheory.BCT.StTwTens.clPair_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:21:44.641955+00:00
 -- url     : https://prove2.me/theorems/f63cf457-28f8-5598-9237-64ef640ed076

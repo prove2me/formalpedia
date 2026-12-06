@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_39.Thm_PositivityTheory_Rg_Rs_SliceClasses_constant_term_zero_eq
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.constant_term_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:11:33.858514+00:00
 -- url     : https://prove2.me/theorems/80395df1-5ee2-57b5-b7a8-075bb6e59799

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_71.Thm_GlobalTheory_Dict_thInCusp_cusp
 -- name    : GlobalTheory.Dict.thInCusp_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:42.357057+00:00
 -- url     : https://prove2.me/theorems/2e718c6e-7245-5f94-bb86-af533be54927

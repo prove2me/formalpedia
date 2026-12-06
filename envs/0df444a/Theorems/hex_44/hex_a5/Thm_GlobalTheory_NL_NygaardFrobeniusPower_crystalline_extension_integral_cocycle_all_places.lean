@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a5.Thm_GlobalTheory_NL_NygaardFrobeniusPower_crystalline_extension_integral_cocycle_all_places
 -- name    : GlobalTheory.NL.NygaardFrobeniusPower.crystalline_extension_integral_cocycle_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:01:13.949483+00:00
 -- url     : https://prove2.me/theorems/44a54c34-747c-587c-bd3a-db37497060f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ac.Thm_GlobalTheory_ClsDescent_value_descends
 -- name    : GlobalTheory.ClsDescent.value_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:24:34.786042+00:00
 -- url     : https://prove2.me/theorems/94ace418-b4b7-5e69-9e6a-cd087b968342

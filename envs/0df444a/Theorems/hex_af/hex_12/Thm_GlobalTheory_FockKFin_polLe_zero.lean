@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_12.Thm_GlobalTheory_FockKFin_polLe_zero
 -- name    : GlobalTheory.FockKFin.polLe_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:53.099842+00:00
 -- url     : https://prove2.me/theorems/af1212f1-599a-54d9-9819-f5d6f84a5f51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_30.Thm_PositivityTheory_HtPt_Famproj_family_proj
 -- name    : PositivityTheory.HtPt.Famproj.family_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:52:44.484048+00:00
 -- url     : https://prove2.me/theorems/2d3016f6-2d4c-5b1c-bf6c-09a321492ec0

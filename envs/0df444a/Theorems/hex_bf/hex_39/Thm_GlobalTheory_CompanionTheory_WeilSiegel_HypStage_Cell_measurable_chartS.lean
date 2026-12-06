@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_39.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Cell_measurable_chartS
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Cell.measurable_chartS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:05.079832+00:00
 -- url     : https://prove2.me/theorems/bf395d30-ef3a-5150-b431-59f88fae91b0

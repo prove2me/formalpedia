@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_61.Thm_GlobalTheory_T_kappaConstant_mul_of_coprime_ellipticPolynomials
 -- name    : GlobalTheory.T.kappaConstant_mul_of_coprime_ellipticPolynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:57:45.022091+00:00
 -- url     : https://prove2.me/theorems/6c6160b8-0e44-50c0-ae2a-7686391dca6f

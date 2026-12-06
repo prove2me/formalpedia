@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f3.Thm_GlobalTheory_ClsVal_rdU_eq_const_mul_clsSum
 -- name    : GlobalTheory.ClsVal.rdU_eq_const_mul_clsSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:33:20.174755+00:00
 -- url     : https://prove2.me/theorems/02f3591d-e3af-5b48-a8e3-241bfd3a35d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_57.Thm_GlobalTheory_JointDict_term_lt
 -- name    : GlobalTheory.JointDict.term_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:06:50.227273+00:00
 -- url     : https://prove2.me/theorems/4457e4e2-8729-5e7e-a0f8-98cdb0d41fd5

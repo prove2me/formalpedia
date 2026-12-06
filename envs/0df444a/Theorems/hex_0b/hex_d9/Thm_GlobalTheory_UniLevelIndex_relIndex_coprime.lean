@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d9.Thm_GlobalTheory_UniLevelIndex_relIndex_coprime
 -- name    : GlobalTheory.UniLevelIndex.relIndex_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:14.405207+00:00
 -- url     : https://prove2.me/theorems/0bd9c9bf-6888-5744-9cc9-ad750fdee856

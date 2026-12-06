@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4e.Thm_GlobalTheory_DownLift_SplitGen_sympl_invNat
 -- name    : GlobalTheory.DownLift.SplitGen.sympl_invNat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:11.604865+00:00
 -- url     : https://prove2.me/theorems/4a4ecc96-a3b1-52f6-9042-31e3d556a247

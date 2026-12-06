@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_60.Thm_GlobalTheory_ChainOnto_omegaG_levelP_move
 -- name    : GlobalTheory.ChainOnto.omegaG_levelP_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:35.965603+00:00
 -- url     : https://prove2.me/theorems/af608159-e903-5648-9b50-2bd29e35d8b0

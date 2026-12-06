@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5d.Thm_GlobalTheory_PeakWeight_levi_lower
 -- name    : GlobalTheory.PeakWeight.levi_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:36.136761+00:00
 -- url     : https://prove2.me/theorems/1f5dbc27-0d7b-5854-96bc-90a8ce13c44b

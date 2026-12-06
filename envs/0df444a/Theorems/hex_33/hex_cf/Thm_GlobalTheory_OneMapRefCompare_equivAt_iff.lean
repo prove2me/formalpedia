@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cf.Thm_GlobalTheory_OneMapRefCompare_equivAt_iff
 -- name    : GlobalTheory.OneMapRefCompare.equivAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:47.136486+00:00
 -- url     : https://prove2.me/theorems/33cf1026-86d8-552a-8574-d1af330ae89b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_99.Thm_GlobalTheory_ExportSeries_TupleChars_resAt_of_unramEverywhere
 -- name    : GlobalTheory.ExportSeries.TupleChars.resAt_of_unramEverywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:10.997739+00:00
 -- url     : https://prove2.me/theorems/bc99be3f-5591-5427-8603-c93d734c8388

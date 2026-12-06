@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_33.Thm_GlobalTheory_FlagBase_OneClass_bound
 -- name    : GlobalTheory.FlagBase.OneClass.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:26.263633+00:00
 -- url     : https://prove2.me/theorems/59333204-148c-58ac-9bb9-7ee0ea49cd58

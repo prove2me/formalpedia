@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9e.Thm_CompanionTheory_Rg_BcB_G3_FactorFieldP_finrank_KL
 -- name    : CompanionTheory.Rg.BcB.G3.FactorFieldP.finrank_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:17:32.281792+00:00
 -- url     : https://prove2.me/theorems/1b9e3b9e-cb9f-5a2c-b3c6-ba06ba4e3ad2

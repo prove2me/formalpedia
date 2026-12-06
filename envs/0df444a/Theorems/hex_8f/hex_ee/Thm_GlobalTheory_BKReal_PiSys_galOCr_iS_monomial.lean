@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ee.Thm_GlobalTheory_BKReal_PiSys_galOCr_iS_monomial
 -- name    : GlobalTheory.BKReal.PiSys.galOCr_iS_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:26:51.835481+00:00
 -- url     : https://prove2.me/theorems/8feee3a9-25c0-501c-b5bd-cb8caa385d56

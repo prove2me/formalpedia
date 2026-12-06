@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_34.Thm_GlobalTheory_SchurQuot_minorF_eq_prodMinors
 -- name    : GlobalTheory.SchurQuot.minorF_eq_prodMinors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:53.201576+00:00
 -- url     : https://prove2.me/theorems/41341db5-f8d0-5d8a-b223-59b8bc906654

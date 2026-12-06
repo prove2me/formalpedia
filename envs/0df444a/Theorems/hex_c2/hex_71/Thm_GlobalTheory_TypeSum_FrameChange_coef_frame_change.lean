@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_71.Thm_GlobalTheory_TypeSum_FrameChange_coef_frame_change
 -- name    : GlobalTheory.TypeSum.FrameChange.coef_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:01.482727+00:00
 -- url     : https://prove2.me/theorems/c271ff3a-131c-5925-9432-d5f5d0cb450f

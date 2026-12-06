@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_91.Thm_GlobalTheory_InertUnitOrb_exists_unitLat_eq
 -- name    : GlobalTheory.InertUnitOrb.exists_unitLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:25.009834+00:00
 -- url     : https://prove2.me/theorems/6791f2e3-5b57-5a43-a71f-cad22fdc8ff9

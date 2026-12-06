@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fb.Thm_GlobalTheory_SphLineComm_Bound_single_unitAt_smul_mem
 -- name    : GlobalTheory.SphLineComm.Bound.single_unitAt_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:21:16.44233+00:00
 -- url     : https://prove2.me/theorems/57fbf4db-fa5a-5dab-a0c4-e7ab43a99835

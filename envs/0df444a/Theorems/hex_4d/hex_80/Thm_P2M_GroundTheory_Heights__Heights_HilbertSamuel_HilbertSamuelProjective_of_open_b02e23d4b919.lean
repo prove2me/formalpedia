@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_80.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_HilbertSamuelProjective_of_open_b02e23d4b919
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_HilbertSamuelProjective_of_open_b02e23d4b919
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:59:24.295439+00:00
 -- url     : https://prove2.me/theorems/4d80482a-dbe0-5f7c-a02f-253367efb389

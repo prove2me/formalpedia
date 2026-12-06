@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a8.Thm_GlobalTheory_TypeAsm_prodC_holds
 -- name    : GlobalTheory.TypeAsm.prodC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:43.130913+00:00
 -- url     : https://prove2.me/theorems/a9a8d370-e99e-546d-8616-bc75700bab9d

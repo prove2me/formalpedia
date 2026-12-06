@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a6.Thm_GlobalTheory_FlipRun_isNatDatum_small
 -- name    : GlobalTheory.FlipRun.isNatDatum_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:35:28.668822+00:00
 -- url     : https://prove2.me/theorems/a9a6b26a-caea-52e3-8ca7-a8bc1afa6618

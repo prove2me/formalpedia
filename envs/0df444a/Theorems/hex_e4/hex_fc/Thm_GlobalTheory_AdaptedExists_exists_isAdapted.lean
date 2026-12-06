@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fc.Thm_GlobalTheory_AdaptedExists_exists_isAdapted
 -- name    : GlobalTheory.AdaptedExists.exists_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:01:51.412007+00:00
 -- url     : https://prove2.me/theorems/e4fc59dd-2dd0-5ab6-92d8-adb705544804

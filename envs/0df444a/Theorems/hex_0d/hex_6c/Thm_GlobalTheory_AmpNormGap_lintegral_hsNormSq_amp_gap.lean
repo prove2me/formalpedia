@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6c.Thm_GlobalTheory_AmpNormGap_lintegral_hsNormSq_amp_gap
 -- name    : GlobalTheory.AmpNormGap.lintegral_hsNormSq_amp_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:53:11.398322+00:00
 -- url     : https://prove2.me/theorems/0d6c68ea-a54f-5b15-8039-7fbb3a6b6055

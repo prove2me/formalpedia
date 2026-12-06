@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_64.hex_f8.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_aux_statement_11
+-- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.aux_statement_11
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T05:28:14.662766+00:00
+-- url     : https://prove2.me/theorems/64f81b53-c8d5-51be-8a01-ef11bffe14a0
+-- title:
+--   Pi: aux statement 11
+-- statement:
+--   The Pi construction uses the aux statement 11 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/AutomorphicRepresentations/Bridge.lean#L23-L30
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/AutomorphicRepresentations/Bridge.lean#L23-L30
+
+import Definitions.hex_66.hex_c9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_ThetaFixedGlobalOfTraceInputs
+import Definitions.hex_9d.hex_64.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_InfCharConjEmbeddingNegOfInvariantPairingStatement
+import Definitions.hex_c9.hex_98.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GlobalTraceComparison_AutomorphicRepresentations_Bridge
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField GlobalTheory.CuspRep GlobalTheory.UnitaryBC PositivityTheory.Rg.BcB.Desc
+open UpperTheory UpperTheory.V UpperTheory.V.Z UpperTheory.V.Z.Tf UpperTheory.V.Z.Tf.GlobalTraceComparison UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi
+
+theorem UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.aux_statement_11 (hG : ThetaFixedGlobalCharacter) (hθ : ThetaFixOf) : ThetaFixedGlobalWeights := by sorry

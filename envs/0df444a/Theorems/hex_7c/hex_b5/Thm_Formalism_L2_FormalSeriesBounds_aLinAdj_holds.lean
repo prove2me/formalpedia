@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b5.Thm_Formalism_L2_FormalSeriesBounds_aLinAdj_holds
 -- name    : Formalism.L2.FormalSeriesBounds.aLinAdj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:30:40.307795+00:00
 -- url     : https://prove2.me/theorems/7cb5499d-6cc1-5e73-b742-1734e7c7bbd2

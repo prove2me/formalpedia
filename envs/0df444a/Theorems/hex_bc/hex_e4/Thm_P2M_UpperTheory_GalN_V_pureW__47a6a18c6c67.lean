@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e4.Thm_P2M_UpperTheory_GalN_V_pureW__47a6a18c6c67
 -- name    : P2M_UpperTheory_GalN_V_pureW__47a6a18c6c67
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:16.245507+00:00
 -- url     : https://prove2.me/theorems/bce4ae33-f491-5b26-a15c-ec34b3ecb0fc

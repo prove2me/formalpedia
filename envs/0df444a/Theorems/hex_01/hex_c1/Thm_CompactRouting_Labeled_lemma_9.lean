@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c1.Thm_CompactRouting_Labeled_lemma_9
 -- name    : CompactRouting.Labeled.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:07:43.218547+00:00
 -- url     : https://prove2.me/theorems/01c1218e-0fdb-4f37-895e-f43bf8164950

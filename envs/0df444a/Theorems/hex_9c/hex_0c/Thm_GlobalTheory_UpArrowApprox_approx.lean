@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0c.Thm_GlobalTheory_UpArrowApprox_approx
 -- name    : GlobalTheory.UpArrowApprox.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:05:51.165336+00:00
 -- url     : https://prove2.me/theorems/9c0cab3b-6908-59cd-8819-4f0f1a550203

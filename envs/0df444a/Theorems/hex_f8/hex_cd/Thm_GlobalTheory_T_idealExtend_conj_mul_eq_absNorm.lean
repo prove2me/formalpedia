@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cd.Thm_GlobalTheory_T_idealExtend_conj_mul_eq_absNorm
 -- name    : GlobalTheory.T.idealExtend_conj_mul_eq_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:01.391078+00:00
 -- url     : https://prove2.me/theorems/f8cdd0ac-a2e5-57f5-a96e-07f9c2628d7d

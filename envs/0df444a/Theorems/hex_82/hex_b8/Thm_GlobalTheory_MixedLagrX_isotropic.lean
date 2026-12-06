@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b8.Thm_GlobalTheory_MixedLagrX_isotropic
 -- name    : GlobalTheory.MixedLagrX.isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:29.522433+00:00
 -- url     : https://prove2.me/theorems/82b8d94b-c8bf-5a4e-82da-779680c93d8f

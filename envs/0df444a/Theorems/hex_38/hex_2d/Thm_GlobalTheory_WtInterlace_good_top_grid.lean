@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2d.Thm_GlobalTheory_WtInterlace_good_top_grid
 -- name    : GlobalTheory.WtInterlace.good_top_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:56:10.381586+00:00
 -- url     : https://prove2.me/theorems/382d61e0-a205-5ed4-bb78-b67c0dee56f3

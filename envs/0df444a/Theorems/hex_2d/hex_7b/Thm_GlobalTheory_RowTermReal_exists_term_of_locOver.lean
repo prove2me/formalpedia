@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7b.Thm_GlobalTheory_RowTermReal_exists_term_of_locOver
 -- name    : GlobalTheory.RowTermReal.exists_term_of_locOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:56:33.494549+00:00
 -- url     : https://prove2.me/theorems/2d7b036e-ec52-565d-825b-1e875c544597

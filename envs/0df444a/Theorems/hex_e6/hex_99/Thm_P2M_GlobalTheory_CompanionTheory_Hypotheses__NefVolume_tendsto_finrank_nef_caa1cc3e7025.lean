@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_99.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_finrank_nef_caa1cc3e7025
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_finrank_nef_caa1cc3e7025
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:52:48.010333+00:00
 -- url     : https://prove2.me/theorems/e69983b5-e9bc-529a-86b3-2ab11b7cae52

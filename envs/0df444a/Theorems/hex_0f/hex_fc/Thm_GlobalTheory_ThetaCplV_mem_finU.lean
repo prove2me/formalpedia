@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fc.Thm_GlobalTheory_ThetaCplV_mem_finU
 -- name    : GlobalTheory.ThetaCplV.mem_finU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:05.484241+00:00
 -- url     : https://prove2.me/theorems/0ffc7ae1-5d1b-5b89-98bc-504717a5c117

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3f.Thm_GlobalTheory_RayInFrac_isUnramifiedAt_of_unramIn
 -- name    : GlobalTheory.RayInFrac.isUnramifiedAt_of_unramIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:42.434847+00:00
 -- url     : https://prove2.me/theorems/553f1119-efd5-5448-88a8-0a39029a9d6c

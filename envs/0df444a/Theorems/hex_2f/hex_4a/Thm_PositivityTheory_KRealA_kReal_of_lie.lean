@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4a.Thm_PositivityTheory_KRealA_kReal_of_lie
 -- name    : PositivityTheory.KRealA.kReal_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:37:22.696246+00:00
 -- url     : https://prove2.me/theorems/2f4a1859-0d4f-57e5-985a-0b82e6f15532

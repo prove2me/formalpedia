@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a9.Thm_GlobalTheory_DownLift_SplitGen_kill_locSpan
 -- name    : GlobalTheory.DownLift.SplitGen.kill_locSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:08.931766+00:00
 -- url     : https://prove2.me/theorems/83a903ea-5b32-56cc-9ceb-f428e262b02e

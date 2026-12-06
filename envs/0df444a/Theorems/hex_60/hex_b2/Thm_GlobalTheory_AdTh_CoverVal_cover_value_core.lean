@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b2.Thm_GlobalTheory_AdTh_CoverVal_cover_value_core
 -- name    : GlobalTheory.AdTh.CoverVal.cover_value_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:02:21.929868+00:00
 -- url     : https://prove2.me/theorems/60b24451-5f69-5daa-b37f-e8b650505d93

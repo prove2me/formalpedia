@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_22.Thm_GlobalTheory_TwistLocal_weighted_orbital_vanish
 -- name    : GlobalTheory.TwistLocal.weighted_orbital_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:28.071362+00:00
 -- url     : https://prove2.me/theorems/ce22084e-da5f-5e16-ae43-e5a96fd39012

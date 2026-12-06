@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_83.Thm_GlobalTheory_T_split_place_eigenvalue_is_sqrt_norm
 -- name    : GlobalTheory.T.split_place_eigenvalue_is_sqrt_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:26.571485+00:00
 -- url     : https://prove2.me/theorems/9383b903-5a1b-5bc1-9865-c091e73ee929

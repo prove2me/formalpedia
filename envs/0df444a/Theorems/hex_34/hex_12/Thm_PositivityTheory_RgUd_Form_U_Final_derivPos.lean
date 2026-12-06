@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_12.Thm_PositivityTheory_RgUd_Form_U_Final_derivPos
 -- name    : PositivityTheory.RgUd.Form.U.Final.derivPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:10:06.658374+00:00
 -- url     : https://prove2.me/theorems/3412eebe-240e-5df5-a34d-4986e5ce9e37

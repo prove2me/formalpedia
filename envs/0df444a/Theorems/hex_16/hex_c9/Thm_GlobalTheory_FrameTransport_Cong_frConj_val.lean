@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c9.Thm_GlobalTheory_FrameTransport_Cong_frConj_val
 -- name    : GlobalTheory.FrameTransport.Cong.frConj_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:03:37.855663+00:00
 -- url     : https://prove2.me/theorems/16c95a62-e505-5202-9116-889c6629931e

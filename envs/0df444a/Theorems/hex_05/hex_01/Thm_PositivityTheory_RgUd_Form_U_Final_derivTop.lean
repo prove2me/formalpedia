@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_01.Thm_PositivityTheory_RgUd_Form_U_Final_derivTop
 -- name    : PositivityTheory.RgUd.Form.U.Final.derivTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:08:47.6211+00:00
 -- url     : https://prove2.me/theorems/0501bbec-959c-5868-821e-3526c13987bb

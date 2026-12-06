@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f4.Thm_GlobalTheory_StdUnn_Gen_mem_of_upper
 -- name    : GlobalTheory.StdUnn.Gen.mem_of_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:38:53.071317+00:00
 -- url     : https://prove2.me/theorems/b4f4751e-18fb-5f5d-b738-06ed3559c547

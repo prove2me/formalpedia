@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c9.Thm_GlobalTheory_PlaneCompl_complement_skew
 -- name    : GlobalTheory.PlaneCompl.complement_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:14.305012+00:00
 -- url     : https://prove2.me/theorems/e4c99340-cfde-5f4d-9985-a0d7dfc578fb

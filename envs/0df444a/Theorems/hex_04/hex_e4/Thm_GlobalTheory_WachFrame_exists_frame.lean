@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e4.Thm_GlobalTheory_WachFrame_exists_frame
 -- name    : GlobalTheory.WachFrame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:44:52.277642+00:00
 -- url     : https://prove2.me/theorems/04e41975-81be-53f3-be00-b860f662c2dd

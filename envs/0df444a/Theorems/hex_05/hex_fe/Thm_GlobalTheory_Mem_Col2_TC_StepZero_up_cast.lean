@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fe.Thm_GlobalTheory_Mem_Col2_TC_StepZero_up_cast
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.up_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:39.563792+00:00
 -- url     : https://prove2.me/theorems/05fe0931-6bb1-5c96-9236-481203e0910d

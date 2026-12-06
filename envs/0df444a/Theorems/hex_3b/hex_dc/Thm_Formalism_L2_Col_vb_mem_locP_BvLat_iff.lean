@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dc.Thm_Formalism_L2_Col_vb_mem_locP_BvLat_iff
 -- name    : Formalism.L2.Col.vb_mem_locP_BvLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:14:47.446588+00:00
 -- url     : https://prove2.me/theorems/3bdc323a-0d01-5ecc-8114-4e46ec981eff

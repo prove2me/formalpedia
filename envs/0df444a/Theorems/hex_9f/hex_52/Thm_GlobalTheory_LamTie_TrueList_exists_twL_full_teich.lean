@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_52.Thm_GlobalTheory_LamTie_TrueList_exists_twL_full_teich
 -- name    : GlobalTheory.LamTie.TrueList.exists_twL_full_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:37.767206+00:00
 -- url     : https://prove2.me/theorems/9f528150-9eb5-5afb-bc76-b78bbfe10ee6

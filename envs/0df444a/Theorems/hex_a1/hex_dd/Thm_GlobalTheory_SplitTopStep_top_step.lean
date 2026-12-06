@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dd.Thm_GlobalTheory_SplitTopStep_top_step
 -- name    : GlobalTheory.SplitTopStep.top_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:56.342684+00:00
 -- url     : https://prove2.me/theorems/a1dd6de4-72e7-5a5b-8142-c6b663988244

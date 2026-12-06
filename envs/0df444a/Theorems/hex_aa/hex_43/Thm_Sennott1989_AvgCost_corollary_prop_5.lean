@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_43.Thm_Sennott1989_AvgCost_corollary_prop_5
 -- name    : Sennott1989.AvgCost.corollary_prop_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:42:47.909317+00:00
 -- url     : https://prove2.me/theorems/aa43067b-202e-4280-977e-12752be78107

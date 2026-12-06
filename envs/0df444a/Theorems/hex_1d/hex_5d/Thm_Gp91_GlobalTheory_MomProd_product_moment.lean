@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5d.Thm_Gp91_GlobalTheory_MomProd_product_moment
 -- name    : Gp91.GlobalTheory.MomProd.product_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:39:37.991772+00:00
 -- url     : https://prove2.me/theorems/1d5d5ecd-c38a-53c1-9187-8ef212905fef

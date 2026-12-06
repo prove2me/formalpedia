@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1d.Thm_GlobalTheory_PlaneLeviAt_at_blkT
 -- name    : GlobalTheory.PlaneLeviAt.at_blkT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:03.083172+00:00
 -- url     : https://prove2.me/theorems/d51d6a84-6835-5ef2-8c24-e6464d78a610

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_24.Thm_GlobalTheory_LamT_meanLogSup_lowerBound
 -- name    : GlobalTheory.LamT.meanLogSup_lowerBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:20:54.20384+00:00
 -- url     : https://prove2.me/theorems/1c2435de-f487-5149-bd0b-54c5825ec20a

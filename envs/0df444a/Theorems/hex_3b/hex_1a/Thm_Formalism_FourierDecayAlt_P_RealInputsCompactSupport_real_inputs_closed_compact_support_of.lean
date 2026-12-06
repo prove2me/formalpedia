@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1a.Thm_Formalism_FourierDecayAlt_P_RealInputsCompactSupport_real_inputs_closed_compact_support_of
 -- name    : Formalism.FourierDecayAlt.P.RealInputsCompactSupport.real_inputs_closed_compact_support_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:00:19.203043+00:00
 -- url     : https://prove2.me/theorems/3b1a110b-7fef-5521-9126-5622dd4c6af6

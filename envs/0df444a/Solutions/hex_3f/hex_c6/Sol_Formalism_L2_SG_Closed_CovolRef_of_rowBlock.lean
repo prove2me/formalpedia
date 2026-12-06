@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Closed.CovolRef_of_rowBlock
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-06T07:07:48.621807+00:00
+-- url     : https://prove2.me/submissions/05cf0b4c-3e27-4d25-bbb1-f27448baad97
+
+import Definitions.hex_d8.hex_54.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_RealBracketHolds
+import Definitions.hex_ab.hex_3a.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcRealXCR
+import Definitions.hex_54.hex_9e.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CoordCovolOf
+import Definitions.hex_5f.hex_48.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcRealXKL
+import Definitions.hex_e5.hex_97.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NofibOf
+import Definitions.hex_33.hex_8c.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_ReImESymmAdd
+import Definitions.hex_b7.hex_2d.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_RefNBoxOf
+import Definitions.hex_27.hex_13.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_PjFrameRow
+import Definitions.hex_90.hex_47.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NOfibFibC
+import Definitions.hex_4e.hex_47.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CovolBRc
+import Definitions.hex_1e.hex_df.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_RealBracketOfRowBlock
+import Theorems.hex_29.hex_b6.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_blockCovol_of
+import Theorems.hex_19.hex_1e.Thm_Formalism_L2_SG_Pf_NcReal_JX_FR_frameRow_holds
+import Theorems.hex_36.hex_07.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_nofib_holds
+import Theorems.hex_fb.hex_fa.Thm_Formalism_L2_SG_Pf_NcReal_JX_coordCovol_of
+import Theorems.hex_b5.hex_62.Thm_Formalism_L2_SG_Pf_NcReal_JX_covolRef_of_steps
+import Theorems.hex_9a.hex_a1.Thm_Formalism_L2_SG_Pf_NcReal_JX_kapLaw_holds
+import Theorems.hex_e7.hex_2f.Thm_Formalism_L2_SG_Pf_NcReal_JX_refNBox_of
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Closed
+open Formalism.L2.SG.Pf.NcReal.JX
+theorem solution (hRB : CovB.RowBlockCovol) : CovolRef := by
+  exact covolRef_of_steps (coordCovol_of kapLaw_holds NOf.nofib_holds (CovB.blockCovol_of hRB))
+    (refNBox_of Formalism.L2.SG.Pf.NcReal.JX.FR.frameRow_holds)

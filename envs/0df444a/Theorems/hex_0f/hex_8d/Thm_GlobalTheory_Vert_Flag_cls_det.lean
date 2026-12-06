@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8d.Thm_GlobalTheory_Vert_Flag_cls_det
 -- name    : GlobalTheory.Vert.Flag.cls_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:21.040072+00:00
 -- url     : https://prove2.me/theorems/0f8d63bd-70bb-5a00-9060-e17544afb06f

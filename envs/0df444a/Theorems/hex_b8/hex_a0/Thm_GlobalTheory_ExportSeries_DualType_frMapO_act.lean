@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a0.Thm_GlobalTheory_ExportSeries_DualType_frMapO_act
 -- name    : GlobalTheory.ExportSeries.DualType.frMapO_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:34.754485+00:00
 -- url     : https://prove2.me/theorems/b8a01d2d-33c3-54c8-8246-adf64990091c

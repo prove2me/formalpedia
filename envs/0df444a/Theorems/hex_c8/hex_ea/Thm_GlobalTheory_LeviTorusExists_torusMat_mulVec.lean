@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ea.Thm_GlobalTheory_LeviTorusExists_torusMat_mulVec
 -- name    : GlobalTheory.LeviTorusExists.torusMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:42:02.468481+00:00
 -- url     : https://prove2.me/theorems/c8ea22a9-90b0-5d0a-a7a2-ac98f1f1ba89

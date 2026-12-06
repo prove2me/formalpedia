@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_GlobalTheory_exists_scalar_readings_on_net
 -- name    : GlobalTheory.exists_scalar_readings_on_net
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:15.601265+00:00
 -- url     : https://prove2.me/theorems/59a5cadc-2a4e-54fb-8cc3-62f95fa9b988

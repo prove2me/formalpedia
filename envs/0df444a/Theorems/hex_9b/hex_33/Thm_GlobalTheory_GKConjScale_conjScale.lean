@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_33.Thm_GlobalTheory_GKConjScale_conjScale
 -- name    : GlobalTheory.GKConjScale.conjScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:06.193298+00:00
 -- url     : https://prove2.me/theorems/9b330992-050b-519e-93e6-6e0db7351faf

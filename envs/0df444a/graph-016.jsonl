@@ -1103,11 +1103,11 @@
 {"parent": "GlobalTheory.frame_baseChange_eigen_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.frame_extend_near_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonvanishingSectionQuotientLimit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.frame_extend_near_fibre", "child": "GlobalTheory.frame_term_continuousAt", "via": ["solution"]}
-{"parent": "GlobalTheory.frame_measure_local", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralImageLeConst", "via": ["statement"]}
-{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["statement"]}
-{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["statement"]}
-{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.frame_measure_local", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralImageLeConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.frame_measure_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.frame_term_continuousAt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonvanishingSectionQuotientLimit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.framedPoint_baseChange_laws", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FramedPointBaseChangeLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.framedPoint_baseChange_laws", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThGerm", "via": ["solution", "statement"]}
@@ -38577,8 +38577,8 @@
 {"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.exists_equiv_outerTensor_gkl", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_KProjApplyEqSelfIff", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.exists_equiv_outerTensor_gkl", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_TwoFactorUnique", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.exists_equiv_outerTensor_gkl", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_Window", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.nonempty_decomposition", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_GKMain", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.nonempty_decomposition", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_GKTensor", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.nonempty_decomposition", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_GKMain", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.GKTensor.GKLModule.nonempty_decomposition", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_GKTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GKTensor.fixedEnd_apply_of_mem", "child": "GroundTheory.Automorphic.fixedProj_apply_of_mem", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.GKTensor.fixedEnd_apply_of_mem", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_CoeToRepresentationApply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GKTensor.fixedEnd_apply_of_mem", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_GKTensor", "via": ["solution", "statement"]}

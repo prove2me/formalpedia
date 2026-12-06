@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ee.Thm_GlobalTheory_ArcQ_isArcFr_of_agree
 -- name    : GlobalTheory.ArcQ.isArcFr_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:56:06.412013+00:00
 -- url     : https://prove2.me/theorems/d6ee7a34-8ce3-5ff2-a7bb-53e8dd1364e5

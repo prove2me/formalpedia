@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_40.Thm_GlobalTheory_Ex_Specialise_exists_specialisation
 -- name    : GlobalTheory.Ex.Specialise.exists_specialisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:30:35.070975+00:00
 -- url     : https://prove2.me/theorems/91401783-aeb3-5fa9-9a21-87dac13476a8

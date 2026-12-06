@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9a.Thm_GlobalTheory_CompanionTheory_Ar_ProvParts_hs_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.ProvParts.hs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:41:42.346606+00:00
 -- url     : https://prove2.me/theorems/539a7717-1408-5fa2-b343-13d84cbc2ba8

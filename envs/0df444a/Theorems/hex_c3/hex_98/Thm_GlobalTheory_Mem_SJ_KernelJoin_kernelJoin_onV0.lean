@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_98.Thm_GlobalTheory_Mem_SJ_KernelJoin_kernelJoin_onV0
 -- name    : GlobalTheory.Mem.SJ.KernelJoin.kernelJoin_onV0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:18:00.047992+00:00
 -- url     : https://prove2.me/theorems/c3988a2b-6a12-5098-8d5e-a672f647f89a

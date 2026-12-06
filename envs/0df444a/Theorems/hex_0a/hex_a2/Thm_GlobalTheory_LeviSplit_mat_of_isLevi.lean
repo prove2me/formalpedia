@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a2.Thm_GlobalTheory_LeviSplit_mat_of_isLevi
 -- name    : GlobalTheory.LeviSplit.mat_of_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:44.382967+00:00
 -- url     : https://prove2.me/theorems/0aa28465-45cd-5710-ba1d-d6280dfd7bea

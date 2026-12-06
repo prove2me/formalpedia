@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6f.Thm_GlobalTheory_TopXiInv_xiTop_invariant
 -- name    : GlobalTheory.TopXiInv.xiTop_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:55:33.840271+00:00
 -- url     : https://prove2.me/theorems/f06ff4cd-75fb-5f01-bd12-bb9eb132515d

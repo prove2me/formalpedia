@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e3.Thm_GlobalTheory_ThK_Dbl_Euler_isCompact_int
 -- name    : GlobalTheory.ThK.Dbl.Euler.isCompact_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:03.546883+00:00
 -- url     : https://prove2.me/theorems/33e30967-9e9b-5a04-b697-aa1a9680544a

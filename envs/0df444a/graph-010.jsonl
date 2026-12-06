@@ -82607,8 +82607,8 @@
 {"parent": "FoundationsRL.DECLower.klDiv_histLaw_le", "child": "FoundationsRL_DECLower_histLaw", "via": ["statement"]}
 {"parent": "FoundationsRL.DECLower.kl_chain_rule_eq_of_standardBorel", "child": "FoundationsRL_DECLower_condKLSum", "via": ["statement"]}
 {"parent": "FoundationsRL.DECLower.kl_chain_rule_eq_of_standardBorel", "child": "FoundationsRL_DECLower_seqLaw", "via": ["statement"]}
-{"parent": "FoundationsRL.DECLower.kl_chain_rule_le", "child": "FoundationsRL_DECLower_condKLSum", "via": ["statement"]}
-{"parent": "FoundationsRL.DECLower.kl_chain_rule_le", "child": "FoundationsRL_DECLower_seqLaw", "via": ["statement"]}
+{"parent": "FoundationsRL.DECLower.kl_chain_rule_le", "child": "FoundationsRL_DECLower_condKLSum", "via": ["solution", "statement"]}
+{"parent": "FoundationsRL.DECLower.kl_chain_rule_le", "child": "FoundationsRL_DECLower_seqLaw", "via": ["solution", "statement"]}
 {"parent": "FoundationsRL.DECLower.sq_tvDist_le_hellingerSq_le_klDiv", "child": "FoundationsRL_DECLower_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "FoundationsRL.DECLower.sq_tvDist_le_hellingerSq_le_klDiv", "child": "FoundationsRL_DECLower_tvDist", "via": ["solution", "statement"]}
 {"parent": "FoundationsRL.DECLower.tvDist_avgActionDist_le_tvDist_histLaw", "child": "FoundationsRL_DECLower_avgActionDist", "via": ["solution", "statement"]}

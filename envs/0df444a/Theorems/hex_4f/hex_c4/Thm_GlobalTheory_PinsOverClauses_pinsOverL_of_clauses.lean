@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c4.Thm_GlobalTheory_PinsOverClauses_pinsOverL_of_clauses
 -- name    : GlobalTheory.PinsOverClauses.pinsOverL_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:46.207087+00:00
 -- url     : https://prove2.me/theorems/4fc47919-f8bd-50ef-9729-e6a4fa65a6a1

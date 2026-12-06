@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_2c.Thm_PositivityTheory_ThKF_schur_match
 -- name    : PositivityTheory.ThKF.schur_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:50:16.541311+00:00
 -- url     : https://prove2.me/theorems/f22c6320-7013-5a4e-8dc5-566585598d61

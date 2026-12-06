@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_52.Thm_GlobalTheory_LeviSplit_rat_of_isLevi
 -- name    : GlobalTheory.LeviSplit.rat_of_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:01.203523+00:00
 -- url     : https://prove2.me/theorems/d952838d-e4d3-5517-b867-87edf0e6fd6f

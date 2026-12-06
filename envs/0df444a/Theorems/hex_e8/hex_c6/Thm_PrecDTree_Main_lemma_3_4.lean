@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c6.Thm_PrecDTree_Main_lemma_3_4
 -- name    : PrecDTree.Main.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:52:41.842129+00:00
 -- url     : https://prove2.me/theorems/e8c62e89-f212-45c2-9768-84d822db51a0

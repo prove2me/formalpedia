@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1f.Thm_GlobalTheory_ZetaSumU_hasSum_zetaSum_inert
 -- name    : GlobalTheory.ZetaSumU.hasSum_zetaSum_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:42.373023+00:00
 -- url     : https://prove2.me/theorems/871f1fe9-dcf1-5de8-8121-230dc459c710

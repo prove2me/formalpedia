@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a8.Thm_UpperTheory_GalS_fullLabS_of_fullLabS_trivial
 -- name    : UpperTheory.GalS.fullLabS_of_fullLabS_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:13.945482+00:00
 -- url     : https://prove2.me/theorems/79a8f3b0-1123-5cad-b607-95cfaf3f958f

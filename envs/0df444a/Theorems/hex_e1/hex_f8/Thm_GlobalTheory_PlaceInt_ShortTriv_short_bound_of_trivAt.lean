@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f8.Thm_GlobalTheory_PlaceInt_ShortTriv_short_bound_of_trivAt
 -- name    : GlobalTheory.PlaceInt.ShortTriv.short_bound_of_trivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:44.636919+00:00
 -- url     : https://prove2.me/theorems/e1f880a1-3f00-508a-8938-4a4a9d21a672

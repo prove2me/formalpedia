@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f8.Thm_P2M_GlobalTheory_DimFull_liftsW__adbc47573609
 -- name    : P2M_GlobalTheory_DimFull_liftsW__adbc47573609
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:13.878451+00:00
 -- url     : https://prove2.me/theorems/baf829d4-a883-56ad-8a7e-4ce444a18e3e

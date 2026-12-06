@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_99.Thm_GlobalTheory_UnipHaar_RadMem_form_eq_dot
 -- name    : GlobalTheory.UnipHaar.RadMem.form_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:16.270984+00:00
 -- url     : https://prove2.me/theorems/9899bcdb-d349-5ca1-ba94-c7be4e0aa11f

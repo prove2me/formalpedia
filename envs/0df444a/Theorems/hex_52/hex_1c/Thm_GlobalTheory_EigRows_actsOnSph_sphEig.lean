@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1c.Thm_GlobalTheory_EigRows_actsOnSph_sphEig
 -- name    : GlobalTheory.EigRows.actsOnSph_sphEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:23:38.876389+00:00
 -- url     : https://prove2.me/theorems/521ccd8c-975c-5558-a91a-da79dc4361a3

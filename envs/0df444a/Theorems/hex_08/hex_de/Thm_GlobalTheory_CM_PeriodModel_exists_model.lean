@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_de.Thm_GlobalTheory_CM_PeriodModel_exists_model
 -- name    : GlobalTheory.CM.PeriodModel.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:23:54.819664+00:00
 -- url     : https://prove2.me/theorems/08de45e4-a058-5b0a-a76b-59ab4eac81e0

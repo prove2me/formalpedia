@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4d.Thm_GlobalTheory_PoincareClosed_unfold_poincare_onto
 -- name    : GlobalTheory.PoincareClosed.unfold_poincare_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:04.251962+00:00
 -- url     : https://prove2.me/theorems/3a4de323-7077-5a08-b020-787527e902b0

@@ -45190,14 +45190,14 @@
 {"parent": "TimeSpaceMA.lemma_3_17", "child": "TimeSpaceMA_honestTable", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_3_2", "child": "TimeSpaceMA_lambdaForm", "via": ["solution", "statement"]}
 {"parent": "TimeSpaceMA.lemma_3_20", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
-{"parent": "TimeSpaceMA.lemma_3_3", "child": "TimeSpaceMA_lambdaForm", "via": ["statement"]}
+{"parent": "TimeSpaceMA.lemma_3_3", "child": "TimeSpaceMA_lambdaForm", "via": ["solution", "statement"]}
 {"parent": "TimeSpaceMA.lemma_3_8", "child": "TimeSpaceMA_chunkConstraint", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_A_3", "child": "TimeSpaceMA_EncodesFamily", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_A_3", "child": "TimeSpaceMA_RAM", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_A_3", "child": "TimeSpaceMA_polylogBound", "via": ["statement"]}
 {"parent": "TimeSpaceMA.lemma_A_5", "child": "TimeSpaceMA_RAM", "via": ["statement"]}
 {"parent": "TimeSpaceMA.message_entry_count", "child": "TimeSpaceMA_keyPairCount", "via": ["statement"]}
-{"parent": "TimeSpaceMA.parameter_bounds", "child": "TimeSpaceMA_timeSpaceE", "via": ["statement"]}
+{"parent": "TimeSpaceMA.parameter_bounds", "child": "TimeSpaceMA_timeSpaceE", "via": ["solution", "statement"]}
 {"parent": "TimeSpaceMA.polylogConstantLossExtractor", "child": "Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_BitString", "via": ["solution"]}
 {"parent": "TimeSpaceMA.polylogConstantLossExtractor", "child": "Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_Nat_BinaryDiv", "via": ["solution"]}
 {"parent": "TimeSpaceMA.polylogConstantLossExtractor", "child": "TimeSpaceMA.RRV.nearFullStrongExtractor", "via": ["solution"]}

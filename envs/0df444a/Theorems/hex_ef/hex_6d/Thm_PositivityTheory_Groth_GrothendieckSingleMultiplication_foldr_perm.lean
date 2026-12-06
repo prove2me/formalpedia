@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6d.Thm_PositivityTheory_Groth_GrothendieckSingleMultiplication_foldr_perm
 -- name    : PositivityTheory.Groth.GrothendieckSingleMultiplication.foldr_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:56.590426+00:00
 -- url     : https://prove2.me/theorems/ef6d4a3f-a57c-50ff-bce5-5fe64c892793

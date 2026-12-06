@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_20.Thm_GlobalTheory_OneOrder_translate_eq_box
 -- name    : GlobalTheory.OneOrder.translate_eq_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:34.648372+00:00
 -- url     : https://prove2.me/theorems/3c202548-16f2-5532-8c13-921aa2c83211

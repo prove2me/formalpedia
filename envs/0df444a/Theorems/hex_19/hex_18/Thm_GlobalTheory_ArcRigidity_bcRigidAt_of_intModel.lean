@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_18.Thm_GlobalTheory_ArcRigidity_bcRigidAt_of_intModel
 -- name    : GlobalTheory.ArcRigidity.bcRigidAt_of_intModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:01:12.518849+00:00
 -- url     : https://prove2.me/theorems/1918292c-eb8e-55c1-867d-efd24cd689ef

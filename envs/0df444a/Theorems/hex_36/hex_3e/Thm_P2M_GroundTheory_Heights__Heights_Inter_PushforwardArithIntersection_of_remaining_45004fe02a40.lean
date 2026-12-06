@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_Inter_PushforwardArithIntersection_of_remaining_45004fe02a40
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PushforwardArithIntersection_of_remaining_45004fe02a40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:23.140015+00:00
 -- url     : https://prove2.me/theorems/363e7ed4-abf2-50e4-8d0a-db76d5af96df

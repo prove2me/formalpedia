@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_83.Thm_GlobalTheory_HeightTop_meanK_le_const
 -- name    : GlobalTheory.HeightTop.meanK_le_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:00.196038+00:00
 -- url     : https://prove2.me/theorems/8d839821-2d50-5fde-aad8-5451e44f8b3c

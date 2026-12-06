@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8e.Thm_GlobalTheory_EisCont_leftInv_leftGrp_of_indLaw
 -- name    : GlobalTheory.EisCont.leftInv_leftGrp_of_indLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:37.378586+00:00
 -- url     : https://prove2.me/theorems/dd8eaf28-4f48-50a4-90c6-4b5d923f4bdd

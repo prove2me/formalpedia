@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_79.Thm_GlobalTheory_ThetaDenom_fin_step
 -- name    : GlobalTheory.ThetaDenom.fin_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:49.143623+00:00
 -- url     : https://prove2.me/theorems/be79a3ee-6ea0-5271-9835-e99db71aca4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fb.Thm_GlobalTheory_TopSteps_ChiOne_eq_hom_of_res
 -- name    : GlobalTheory.TopSteps.ChiOne.eq_hom_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:09.236576+00:00
 -- url     : https://prove2.me/theorems/72fb0442-3218-5a1e-8d6c-4e4177274608

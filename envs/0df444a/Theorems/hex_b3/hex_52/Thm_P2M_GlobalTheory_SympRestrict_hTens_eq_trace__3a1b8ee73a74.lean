@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_52.Thm_P2M_GlobalTheory_SympRestrict_hTens_eq_trace__3a1b8ee73a74
 -- name    : P2M_GlobalTheory_SympRestrict_hTens_eq_trace__3a1b8ee73a74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:16.687313+00:00
 -- url     : https://prove2.me/theorems/b352a2ef-b2dc-5dab-bfb1-f934c5b91f00

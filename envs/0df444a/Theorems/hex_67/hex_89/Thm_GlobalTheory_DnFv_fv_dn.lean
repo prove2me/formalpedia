@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_89.Thm_GlobalTheory_DnFv_fv_dn
 -- name    : GlobalTheory.DnFv.fv_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:29.869744+00:00
 -- url     : https://prove2.me/theorems/67899dcc-03f2-5501-ae13-cf0c06e89764

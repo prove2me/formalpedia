@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_coord_step
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.IW.coord_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:04:10.667207+00:00
 -- url     : https://prove2.me/theorems/c72e4e56-3c27-512f-9b8e-ac9d84d969e1

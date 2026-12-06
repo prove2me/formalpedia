@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_GlobalTheory_FlipRun_pathArgs_of_notMem
 -- name    : GlobalTheory.FlipRun.pathArgs_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:50:12.118776+00:00
 -- url     : https://prove2.me/theorems/e8f7b5c0-af18-53ae-a22e-34644d32fc03

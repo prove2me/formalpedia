@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7c.Thm_GlobalTheory_ExportSeries_DualType_finE_one
 -- name    : GlobalTheory.ExportSeries.DualType.finE_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:22.345515+00:00
 -- url     : https://prove2.me/theorems/587c4067-b080-5b92-a6d4-196f7668ef41

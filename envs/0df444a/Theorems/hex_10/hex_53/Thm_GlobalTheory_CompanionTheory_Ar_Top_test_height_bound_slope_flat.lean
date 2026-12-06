@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Top_test_height_bound_slope_flat
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.test_height_bound_slope_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:10:14.4168+00:00
 -- url     : https://prove2.me/theorems/1053304c-51cf-5b6a-938d-d88270c57e3f

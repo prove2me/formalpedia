@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f5.Thm_GlobalTheory_HeisDerivCM_symplOHF_fin_real
 -- name    : GlobalTheory.HeisDerivCM.symplOHF_fin_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:51:08.308666+00:00
 -- url     : https://prove2.me/theorems/f4f59430-d6ec-52da-ba5c-9f2435bd4a15

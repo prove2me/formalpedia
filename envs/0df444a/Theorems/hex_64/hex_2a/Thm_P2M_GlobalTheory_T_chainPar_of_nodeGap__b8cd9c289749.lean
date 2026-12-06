@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2a.Thm_P2M_GlobalTheory_T_chainPar_of_nodeGap__b8cd9c289749
 -- name    : P2M_GlobalTheory_T_chainPar_of_nodeGap__b8cd9c289749
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:06:38.345478+00:00
 -- url     : https://prove2.me/theorems/642aa5e1-e161-57be-84c9-492b96e88bf8

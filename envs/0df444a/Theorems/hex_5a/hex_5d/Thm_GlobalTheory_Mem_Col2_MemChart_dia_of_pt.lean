@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5d.Thm_GlobalTheory_Mem_Col2_MemChart_dia_of_pt
 -- name    : GlobalTheory.Mem.Col2.MemChart.dia_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:56:03.15657+00:00
 -- url     : https://prove2.me/theorems/5a5d6957-906f-5c52-beef-4d223716a1da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bb.Thm_P2M_GlobalTheory_CentreCusp_exists_approx__147fd11e42a6
 -- name    : P2M_GlobalTheory_CentreCusp_exists_approx__147fd11e42a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:54.515647+00:00
 -- url     : https://prove2.me/theorems/76bb3b88-27e0-5ff7-9c05-6703dfe37122

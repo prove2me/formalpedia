@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_54.Thm_PositivityTheory_AdelicQuotientData_CosetIntegralMeasure_lint_nuG
 -- name    : PositivityTheory.AdelicQuotientData.CosetIntegralMeasure.lint_nuG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:06.904594+00:00
 -- url     : https://prove2.me/theorems/8e546cf6-0381-55c5-b7fc-b65d33ac5b77

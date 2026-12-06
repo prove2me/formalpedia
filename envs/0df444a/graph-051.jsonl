@@ -4915,8 +4915,8 @@
 {"parent": "UnitaryQIPPSPACE.corollary_4_8", "child": "UnitaryQIPPSPACE_conjBy", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.corollary_4_8", "child": "UnitaryQIPPSPACE_diamondDist", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.corollary_4_8", "child": "UnitaryQIPPSPACE_unitaryPSPACEd", "via": ["statement"]}
-{"parent": "UnitaryQIPPSPACE.fact_4_10", "child": "UnitaryQIPPSPACE_boolPhaseGate", "via": ["statement"]}
-{"parent": "UnitaryQIPPSPACE.fact_4_10", "child": "UnitaryQIPPSPACE_embed1", "via": ["statement"]}
+{"parent": "UnitaryQIPPSPACE.fact_4_10", "child": "UnitaryQIPPSPACE_boolPhaseGate", "via": ["solution", "statement"]}
+{"parent": "UnitaryQIPPSPACE.fact_4_10", "child": "UnitaryQIPPSPACE_embed1", "via": ["solution", "statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_3_2", "child": "DimFreeShadow_traceDistance", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_3_2", "child": "ObliviousRSP_pureState", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_3_2", "child": "SYKEdge_MatrixNorms", "via": ["statement"]}
@@ -4932,8 +4932,8 @@
 {"parent": "UnitaryQIPPSPACE.lemma_4_1", "child": "UnitaryQIPPSPACE_IsCP", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_4_1", "child": "UnitaryQIPPSPACE_conjBy", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_4_1", "child": "UnitaryQIPPSPACE_roundB", "via": ["statement"]}
-{"parent": "UnitaryQIPPSPACE.lemma_4_11", "child": "UnitaryQIPPSPACE_boolPhaseGate", "via": ["statement"]}
-{"parent": "UnitaryQIPPSPACE.lemma_4_12", "child": "UnitaryQIPPSPACE_injKraus", "via": ["statement"]}
+{"parent": "UnitaryQIPPSPACE.lemma_4_11", "child": "UnitaryQIPPSPACE_boolPhaseGate", "via": ["solution", "statement"]}
+{"parent": "UnitaryQIPPSPACE.lemma_4_12", "child": "UnitaryQIPPSPACE_injKraus", "via": ["solution", "statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_4_13", "child": "QAdvFew_PoQOracle_PSPACE", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_4_13", "child": "QAlgorithms_Defs_Complexity", "via": ["statement"]}
 {"parent": "UnitaryQIPPSPACE.lemma_4_13", "child": "UnitaryQIPPSPACE_GammaLang", "via": ["statement"]}

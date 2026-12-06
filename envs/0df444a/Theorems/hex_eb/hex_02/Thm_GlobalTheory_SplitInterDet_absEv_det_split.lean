@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_02.Thm_GlobalTheory_SplitInterDet_absEv_det_split
 -- name    : GlobalTheory.SplitInterDet.absEv_det_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:57.253639+00:00
 -- url     : https://prove2.me/theorems/eb02a0de-02cb-5431-9a14-14eff7194e02

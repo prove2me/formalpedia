@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d6.Thm_GlobalTheory_ThetaFacW_exists_max_not_mem
 -- name    : GlobalTheory.ThetaFacW.exists_max_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:27.375047+00:00
 -- url     : https://prove2.me/theorems/d9d6e914-5150-53c5-baf7-0c7bc7991b82

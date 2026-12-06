@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bd.Thm_Gp91_GlobalTheory_BesselPairing_pairing
 -- name    : Gp91.GlobalTheory.BesselPairing.pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:12.954277+00:00
 -- url     : https://prove2.me/theorems/1ebde5ca-6884-5dd7-83ea-2775abbedf0b

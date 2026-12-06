@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_11.Thm_GlobalTheory_UnipCocptForm_cocompact_of_mem
 -- name    : GlobalTheory.UnipCocptForm.cocompact_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:29.235588+00:00
 -- url     : https://prove2.me/theorems/eb116dfe-a1c2-5e8b-b883-49e3163c2bc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_07.Thm_GlobalTheory_RapidInteg_integrableOn_norm_mul_qht_pow
 -- name    : GlobalTheory.RapidInteg.integrableOn_norm_mul_qht_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:09.107586+00:00
 -- url     : https://prove2.me/theorems/670780f9-a98c-5574-9041-d722244680a7

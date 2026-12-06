@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3c.Thm_GlobalTheory_FinLatF_mem_latF
 -- name    : GlobalTheory.FinLatF.mem_latF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:17.122805+00:00
 -- url     : https://prove2.me/theorems/313c1e8d-f046-5a7d-94be-efabc6863704

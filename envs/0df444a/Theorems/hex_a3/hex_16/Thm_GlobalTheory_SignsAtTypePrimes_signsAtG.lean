@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_16.Thm_GlobalTheory_SignsAtTypePrimes_signsAtG
 -- name    : GlobalTheory.SignsAtTypePrimes.signsAtG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:35:47.342015+00:00
 -- url     : https://prove2.me/theorems/a316c647-7a6f-5239-bd62-7d43c3c6d7ec

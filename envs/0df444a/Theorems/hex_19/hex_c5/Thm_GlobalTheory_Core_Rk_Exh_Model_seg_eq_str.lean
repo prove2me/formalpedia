@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c5.Thm_GlobalTheory_Core_Rk_Exh_Model_seg_eq_str
 -- name    : GlobalTheory.Core.Rk.Exh.Model.seg_eq_str
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:03.4638+00:00
 -- url     : https://prove2.me/theorems/19c5ccf1-0ec7-5e95-8926-75e86d05c1f0

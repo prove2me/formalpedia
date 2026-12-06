@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ea.Thm_QThermalClassical_lemma_13
 -- name    : QThermalClassical.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:16:20.902294+00:00
 -- url     : https://prove2.me/theorems/72ea3f82-0aa2-4704-8904-5d6adb8204b2

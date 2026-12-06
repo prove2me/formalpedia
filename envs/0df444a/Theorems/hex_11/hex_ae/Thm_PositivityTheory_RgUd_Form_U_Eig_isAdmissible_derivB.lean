@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ae.Thm_PositivityTheory_RgUd_Form_U_Eig_isAdmissible_derivB
 -- name    : PositivityTheory.RgUd.Form.U.Eig.isAdmissible_derivB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:07.972999+00:00
 -- url     : https://prove2.me/theorems/11ae2700-88ee-5655-bbc9-118024cc7b24

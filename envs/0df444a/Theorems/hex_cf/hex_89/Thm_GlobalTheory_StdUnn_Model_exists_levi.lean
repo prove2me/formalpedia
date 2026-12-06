@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_89.Thm_GlobalTheory_StdUnn_Model_exists_levi
 -- name    : GlobalTheory.StdUnn.Model.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:35.509846+00:00
 -- url     : https://prove2.me/theorems/cf89db3b-599a-5900-8922-122ab8b1e7b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_PlaneProj_incV_dot
 -- name    : GlobalTheory.PlaneProj.incV_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:38.545789+00:00
 -- url     : https://prove2.me/theorems/459375a9-aefc-565c-a10a-5d68f5be2699

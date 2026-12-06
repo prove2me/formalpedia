@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_piK_epsK
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.piK_epsK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:22.068559+00:00
 -- url     : https://prove2.me/theorems/9db92424-eb74-55ef-8792-f496e81c87ae

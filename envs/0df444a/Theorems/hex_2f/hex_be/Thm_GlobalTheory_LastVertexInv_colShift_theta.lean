@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_be.Thm_GlobalTheory_LastVertexInv_colShift_theta
 -- name    : GlobalTheory.LastVertexInv.colShift_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:06.624484+00:00
 -- url     : https://prove2.me/theorems/2fbecac5-a131-5f88-9c9e-67092c3ed91a

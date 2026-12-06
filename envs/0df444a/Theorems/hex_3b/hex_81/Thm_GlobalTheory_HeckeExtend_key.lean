@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_81.Thm_GlobalTheory_HeckeExtend_key
 -- name    : GlobalTheory.HeckeExtend.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:18:28.32906+00:00
 -- url     : https://prove2.me/theorems/3b816756-8b51-52bb-a79d-cd965ae234d0

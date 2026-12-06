@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_28.Thm_GlobalTheory_ArchDeriv_adeleOfMixedSpaceComponent_finsetSum
 -- name    : GlobalTheory.ArchDeriv.adeleOfMixedSpaceComponent_finsetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:00:02.122221+00:00
 -- url     : https://prove2.me/theorems/ce283aba-899d-57a7-9fa6-c9837a1dae19

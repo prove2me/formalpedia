@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_39.Thm_PositivityTheory_ThKCT_Ad_qI_pt
 -- name    : PositivityTheory.ThKCT.Ad.qI_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:29.513228+00:00
 -- url     : https://prove2.me/theorems/d3399f4f-0191-50da-a391-7c3babb7333b

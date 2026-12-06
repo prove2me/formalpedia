@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_66.Thm_GlobalTheory_TwistDetStab_prod_val
 -- name    : GlobalTheory.TwistDetStab.prod_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:37.221485+00:00
 -- url     : https://prove2.me/theorems/49662149-15dd-5273-bebf-343f9d8967c6

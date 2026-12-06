@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4f.Thm_GlobalTheory_CompanionTheory_Ar_Top_AnSys_degPoly_gapS_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.AnSys_degPoly_gapS_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:23.967271+00:00
 -- url     : https://prove2.me/theorems/cf4ff2da-230f-52d6-bb65-7cf33ef2a6bf

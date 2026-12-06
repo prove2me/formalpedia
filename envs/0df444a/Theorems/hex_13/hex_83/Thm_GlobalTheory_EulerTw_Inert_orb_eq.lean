@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_83.Thm_GlobalTheory_EulerTw_Inert_orb_eq
 -- name    : GlobalTheory.EulerTw.Inert.orb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:38.096477+00:00
 -- url     : https://prove2.me/theorems/13830de3-4cb8-51e5-921a-e2bae86906a3

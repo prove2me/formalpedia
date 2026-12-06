@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_77.Thm_GlobalTheory_AutQuot_lift_fix
 -- name    : GlobalTheory.AutQuot.lift_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:56:03.977099+00:00
 -- url     : https://prove2.me/theorems/8277d149-7861-5b64-9c73-2297bb79ad52

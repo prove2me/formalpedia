@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_da.Thm_GlobalTheory_LogDR_logWedge_basis
 -- name    : GlobalTheory.LogDR.logWedge_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:57:42.418498+00:00
 -- url     : https://prove2.me/theorems/e4da5bd3-645d-52f0-8b2a-16982907bde1

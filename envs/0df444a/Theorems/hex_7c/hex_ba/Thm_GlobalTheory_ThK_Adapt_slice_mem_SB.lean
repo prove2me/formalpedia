@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ba.Thm_GlobalTheory_ThK_Adapt_slice_mem_SB
 -- name    : GlobalTheory.ThK.Adapt.slice_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:41:47.184067+00:00
 -- url     : https://prove2.me/theorems/7cbab9eb-0d98-5b28-aad7-32ddfb56c5a0

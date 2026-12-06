@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cf.Thm_GlobalTheory_NormExact_delta_ne_zero
 -- name    : GlobalTheory.NormExact.delta_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:54.50149+00:00
 -- url     : https://prove2.me/theorems/c8cf655c-c9e6-5242-bcbd-1450e11944d2

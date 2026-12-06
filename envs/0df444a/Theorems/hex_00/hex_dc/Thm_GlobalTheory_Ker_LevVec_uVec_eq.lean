@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_dc.Thm_GlobalTheory_Ker_LevVec_uVec_eq
 -- name    : GlobalTheory.Ker.LevVec.uVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T12:27:22.611936+00:00
 -- url     : https://prove2.me/theorems/00dcedf2-08c8-512d-b5e5-3524a8f8c568

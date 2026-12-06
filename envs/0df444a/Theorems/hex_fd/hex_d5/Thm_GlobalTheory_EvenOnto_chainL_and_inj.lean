@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d5.Thm_GlobalTheory_EvenOnto_chainL_and_inj
 -- name    : GlobalTheory.EvenOnto.chainL_and_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:16:26.390782+00:00
 -- url     : https://prove2.me/theorems/fdd5ae5b-144f-5738-948b-0e3f64f3283b

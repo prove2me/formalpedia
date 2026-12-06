@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8f.Thm_GlobalTheory_VacBridge_jm_mul_self
 -- name    : GlobalTheory.VacBridge.jm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:24.578273+00:00
 -- url     : https://prove2.me/theorems/fd8fb974-0a71-5eb8-89da-8730b87ccf74

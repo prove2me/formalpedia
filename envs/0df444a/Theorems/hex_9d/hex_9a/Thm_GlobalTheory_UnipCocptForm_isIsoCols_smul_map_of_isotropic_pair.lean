@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9a.Thm_GlobalTheory_UnipCocptForm_isIsoCols_smul_map_of_isotropic_pair
 -- name    : GlobalTheory.UnipCocptForm.isIsoCols_smul_map_of_isotropic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:10.398481+00:00
 -- url     : https://prove2.me/theorems/9d9a2db8-ed88-56b3-ae9a-7a1d3b7929a9

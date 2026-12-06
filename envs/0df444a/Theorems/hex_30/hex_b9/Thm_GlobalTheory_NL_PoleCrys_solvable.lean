@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b9.Thm_GlobalTheory_NL_PoleCrys_solvable
 -- name    : GlobalTheory.NL.PoleCrys.solvable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:37:26.751564+00:00
 -- url     : https://prove2.me/theorems/30b929b2-9155-5736-ad3a-0c882bedf2bb

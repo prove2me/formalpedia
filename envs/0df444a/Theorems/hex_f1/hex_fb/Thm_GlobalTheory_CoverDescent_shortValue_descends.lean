@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fb.Thm_GlobalTheory_CoverDescent_shortValue_descends
 -- name    : GlobalTheory.CoverDescent.shortValue_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:12.629791+00:00
 -- url     : https://prove2.me/theorems/f1fbf622-6dca-5f3d-bf36-c117e26dbc15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4b.Thm_GlobalTheory_TestFibre_exists_norm_FF_eq
 -- name    : GlobalTheory.TestFibre.exists_norm_FF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:45.351189+00:00
 -- url     : https://prove2.me/theorems/e64b5f57-8f3b-515f-b88d-3e8bc40fd26b

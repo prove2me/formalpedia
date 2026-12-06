@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8f.Thm_GlobalTheory_UnipMass_StdMat_incM_mulVec_incV_eq
 -- name    : GlobalTheory.UnipMass.StdMat.incM_mulVec_incV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:40.652021+00:00
 -- url     : https://prove2.me/theorems/8f8fc41b-5678-5886-a323-07fcbb958300

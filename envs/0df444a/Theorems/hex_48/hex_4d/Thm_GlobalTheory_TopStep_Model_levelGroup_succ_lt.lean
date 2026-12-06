@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4d.Thm_GlobalTheory_TopStep_Model_levelGroup_succ_lt
 -- name    : GlobalTheory.TopStep.Model.levelGroup_succ_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:08.10448+00:00
 -- url     : https://prove2.me/theorems/484da0d7-8aa2-51cd-a759-bf8bede967dd

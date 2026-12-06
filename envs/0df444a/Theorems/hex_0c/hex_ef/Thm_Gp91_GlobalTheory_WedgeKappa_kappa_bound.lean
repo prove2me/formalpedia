@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ef.Thm_Gp91_GlobalTheory_WedgeKappa_kappa_bound
 -- name    : Gp91.GlobalTheory.WedgeKappa.kappa_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:24:33.720273+00:00
 -- url     : https://prove2.me/theorems/0cef7bba-8dac-5dc9-ae37-e02c6370e38a

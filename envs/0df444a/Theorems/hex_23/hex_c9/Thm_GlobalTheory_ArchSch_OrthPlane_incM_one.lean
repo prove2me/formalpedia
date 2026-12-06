@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GlobalTheory_ArchSch_OrthPlane_incM_one
 -- name    : GlobalTheory.ArchSch.OrthPlane.incM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:29.878305+00:00
 -- url     : https://prove2.me/theorems/23c96a92-96de-58f9-b608-6595a06a2257

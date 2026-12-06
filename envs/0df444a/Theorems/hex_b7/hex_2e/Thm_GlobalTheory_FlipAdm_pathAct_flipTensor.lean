@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2e.Thm_GlobalTheory_FlipAdm_pathAct_flipTensor
 -- name    : GlobalTheory.FlipAdm.pathAct_flipTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:49:39.252638+00:00
 -- url     : https://prove2.me/theorems/b72e3dda-60d3-51e0-8c8d-784bd5cf47a6

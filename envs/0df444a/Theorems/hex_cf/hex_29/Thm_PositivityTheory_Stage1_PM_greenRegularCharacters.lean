@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_29.Thm_PositivityTheory_Stage1_PM_greenRegularCharacters
 -- name    : PositivityTheory.Stage1.PM.greenRegularCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:41.290725+00:00
 -- url     : https://prove2.me/theorems/cf29a91c-f02f-529b-9167-3a09f304cbb2

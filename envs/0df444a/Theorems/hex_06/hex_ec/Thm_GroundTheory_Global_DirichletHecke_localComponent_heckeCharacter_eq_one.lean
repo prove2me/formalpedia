@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ec.Thm_GroundTheory_Global_DirichletHecke_localComponent_heckeCharacter_eq_one
 -- name    : GroundTheory.Global.DirichletHecke.localComponent_heckeCharacter_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:33.491933+00:00
 -- url     : https://prove2.me/theorems/06ec7c79-010b-5100-820e-e98e868aa915

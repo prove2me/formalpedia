@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1b.Thm_PositivityTheory_ThKOwn_KPol_dop_subsingleton
 -- name    : PositivityTheory.ThKOwn.KPol.dop_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:33.607574+00:00
 -- url     : https://prove2.me/theorems/b31b9086-4696-5c59-b8a5-6f675c7864d5

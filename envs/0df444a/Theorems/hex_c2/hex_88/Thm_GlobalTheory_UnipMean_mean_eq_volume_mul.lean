@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_88.Thm_GlobalTheory_UnipMean_mean_eq_volume_mul
 -- name    : GlobalTheory.UnipMean.mean_eq_volume_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:25.996931+00:00
 -- url     : https://prove2.me/theorems/c288b593-5480-586e-b8ac-e1503cb129b7

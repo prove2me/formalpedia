@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cf.Thm_GlobalTheory_T_exists_const_mul_reading_of_moved_section_at_frame
 -- name    : GlobalTheory.T.exists_const_mul_reading_of_moved_section_at_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:59:03.024861+00:00
 -- url     : https://prove2.me/theorems/59cf561e-f8c4-51df-9534-ff2e081f4162

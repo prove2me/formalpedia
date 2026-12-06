@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_93.Thm_GlobalTheory_T_breuilKisinPreframe_bounded_poles
 -- name    : GlobalTheory.T.breuilKisinPreframe_bounded_poles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:50.097531+00:00
 -- url     : https://prove2.me/theorems/b493a3a1-23d2-5f1f-90f3-9c1008282754

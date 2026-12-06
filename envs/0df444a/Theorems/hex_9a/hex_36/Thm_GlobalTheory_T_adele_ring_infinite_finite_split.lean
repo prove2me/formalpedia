@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_36.Thm_GlobalTheory_T_adele_ring_infinite_finite_split
 -- name    : GlobalTheory.T.adele_ring_infinite_finite_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:01:42.261646+00:00
 -- url     : https://prove2.me/theorems/9a36ac3a-3b3d-5cd5-a402-bfc3ffb7e5a2

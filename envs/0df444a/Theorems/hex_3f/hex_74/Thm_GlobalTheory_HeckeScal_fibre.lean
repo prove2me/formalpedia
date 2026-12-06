@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_74.Thm_GlobalTheory_HeckeScal_fibre
 -- name    : GlobalTheory.HeckeScal.fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:53.246585+00:00
 -- url     : https://prove2.me/theorems/3f748d11-6281-5ec8-bcc3-f569c458fd26

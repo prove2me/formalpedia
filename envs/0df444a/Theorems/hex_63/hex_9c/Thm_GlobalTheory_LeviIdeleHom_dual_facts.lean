@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9c.Thm_GlobalTheory_LeviIdeleHom_dual_facts
 -- name    : GlobalTheory.LeviIdeleHom.dual_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:17.628536+00:00
 -- url     : https://prove2.me/theorems/639c9189-b39a-5175-af86-054693876ec1

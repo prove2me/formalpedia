@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c9.Thm_P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84
 -- name    : P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:21:09.41696+00:00
 -- url     : https://prove2.me/theorems/dac91c77-0da5-5bc7-898c-1a1347379039

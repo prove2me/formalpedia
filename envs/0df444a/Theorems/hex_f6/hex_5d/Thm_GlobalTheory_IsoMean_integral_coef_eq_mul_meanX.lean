@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5d.Thm_GlobalTheory_IsoMean_integral_coef_eq_mul_meanX
 -- name    : GlobalTheory.IsoMean.integral_coef_eq_mul_meanX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:12.333221+00:00
 -- url     : https://prove2.me/theorems/f65d8f9d-d844-5a73-a50d-7a1a11fca1f2

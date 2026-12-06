@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_73.Thm_GlobalTheory_RepSmooth_foldr_rder
 -- name    : GlobalTheory.RepSmooth.foldr_rder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:38.254654+00:00
 -- url     : https://prove2.me/theorems/ec73924f-2c6e-51b9-b603-6719dd3ec80e

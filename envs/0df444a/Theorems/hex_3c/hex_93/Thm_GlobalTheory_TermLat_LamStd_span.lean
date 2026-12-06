@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_93.Thm_GlobalTheory_TermLat_LamStd_span
 -- name    : GlobalTheory.TermLat.LamStd_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:07.160824+00:00
 -- url     : https://prove2.me/theorems/3c9372db-418f-5356-9b51-5998ee681366

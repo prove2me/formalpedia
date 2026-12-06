@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9e.Thm_GlobalTheory_MovedWeights_isIoW_of_fact
 -- name    : GlobalTheory.MovedWeights.isIoW_of_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:08.192586+00:00
 -- url     : https://prove2.me/theorems/a39e1989-3a08-5770-a2e9-17b0dd81da7e

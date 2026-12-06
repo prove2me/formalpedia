@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_87.Thm_GlobalTheory_MixedLagrX_symp_mixed
 -- name    : GlobalTheory.MixedLagrX.symp_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:55.787718+00:00
 -- url     : https://prove2.me/theorems/eb87eeb8-3068-5a27-956a-dcd5dd929fe8

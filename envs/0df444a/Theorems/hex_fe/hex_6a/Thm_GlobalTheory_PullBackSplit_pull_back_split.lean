@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6a.Thm_GlobalTheory_PullBackSplit_pull_back_split
 -- name    : GlobalTheory.PullBackSplit.pull_back_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:32:41.973222+00:00
 -- url     : https://prove2.me/theorems/fe6a3351-57ae-5912-b79a-5c4a4640a96b

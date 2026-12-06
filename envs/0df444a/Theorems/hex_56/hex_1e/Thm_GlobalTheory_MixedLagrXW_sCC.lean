@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1e.Thm_GlobalTheory_MixedLagrXW_sCC
 -- name    : GlobalTheory.MixedLagrXW.sCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:04:10.713412+00:00
 -- url     : https://prove2.me/theorems/561e280f-754c-5bb0-b1f8-3f8c84463f62

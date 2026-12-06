@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_51.Thm_GlobalTheory_T_isometryFixingSpan_preserves_gluedLattices
 -- name    : GlobalTheory.T.isometryFixingSpan_preserves_gluedLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:25.653589+00:00
 -- url     : https://prove2.me/theorems/2b5169cc-5d06-5a95-bd3b-70682b4340e1

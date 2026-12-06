@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2c.Thm_GlobalTheory_HLatStd_mem_set_iff
 -- name    : GlobalTheory.HLatStd.mem_set_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:58:42.581487+00:00
 -- url     : https://prove2.me/theorems/e62ca0e9-234b-576a-bec8-37ac546de4c4

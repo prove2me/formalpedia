@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_77.Thm_GlobalTheory_TwoSidedMomentsGap_two_sided_moments_gap
 -- name    : GlobalTheory.TwoSidedMomentsGap.two_sided_moments_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:18:56.164017+00:00
 -- url     : https://prove2.me/theorems/a977fc44-54b2-54e4-9624-d41dfeec4adc

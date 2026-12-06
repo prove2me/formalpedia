@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b1.Thm_PositivityTheory_jumpWindows_hecke_operator_of_automorphic
 -- name    : PositivityTheory.jumpWindows.hecke_operator_of_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:43.071789+00:00
 -- url     : https://prove2.me/theorems/e8b17345-3426-516f-bddd-59677e8fc236

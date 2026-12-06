@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9e.Thm_GlobalTheory_T_norm_eq_of_actG0_intertwining_isometric_embedding
 -- name    : GlobalTheory.T.norm_eq_of_actG0_intertwining_isometric_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:08:28.189583+00:00
 -- url     : https://prove2.me/theorems/309ed77a-116c-508f-8741-0873cce17e13

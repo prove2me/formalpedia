@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_17.Thm_GlobalTheory_BSP_LevelBasis_exists_approx
 -- name    : GlobalTheory.BSP.LevelBasis.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:17.405128+00:00
 -- url     : https://prove2.me/theorems/c817d984-f72d-5fbe-902e-beddeffdfa7d

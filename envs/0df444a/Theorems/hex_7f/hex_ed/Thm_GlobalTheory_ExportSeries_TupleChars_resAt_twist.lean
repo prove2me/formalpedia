@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ed.Thm_GlobalTheory_ExportSeries_TupleChars_resAt_twist
 -- name    : GlobalTheory.ExportSeries.TupleChars.resAt_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:48.201488+00:00
 -- url     : https://prove2.me/theorems/7fed1c19-f2cd-5148-a159-2bb7da661536

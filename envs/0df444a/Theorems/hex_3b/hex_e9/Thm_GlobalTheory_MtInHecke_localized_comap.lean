@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e9.Thm_GlobalTheory_MtInHecke_localized_comap
 -- name    : GlobalTheory.MtInHecke.localized_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:40.485097+00:00
 -- url     : https://prove2.me/theorems/3be902a1-5590-5780-aa85-19de260e6fd6

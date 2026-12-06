@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_GlobalTheory_UnfoldSumBd_sumAgreeBd
 -- name    : GlobalTheory.UnfoldSumBd.sumAgreeBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:12.419063+00:00
 -- url     : https://prove2.me/theorems/2c4022cb-980b-56c4-8e01-6f7cd3b81474

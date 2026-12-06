@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0f.Thm_GlobalTheory_AlphaPair_nonDeg_of_polAt
 -- name    : GlobalTheory.AlphaPair.nonDeg_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:08.527584+00:00
 -- url     : https://prove2.me/theorems/a90f5091-182e-5c98-82a4-20f7ca3c18b4

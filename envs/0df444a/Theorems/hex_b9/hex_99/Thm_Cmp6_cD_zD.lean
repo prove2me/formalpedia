@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_99.Thm_Cmp6_cD_zD
 -- name    : Cmp6.cD_zD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:30.130709+00:00
 -- url     : https://prove2.me/theorems/b999d2e7-7606-54ca-a4da-662778697918

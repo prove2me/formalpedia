@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6c.Thm_GlobalTheory_SymBridge_TopAgree_core
 -- name    : GlobalTheory.SymBridge.TopAgree.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:22.818747+00:00
 -- url     : https://prove2.me/theorems/e36c16c6-c90c-5115-92fa-823bf10738dd

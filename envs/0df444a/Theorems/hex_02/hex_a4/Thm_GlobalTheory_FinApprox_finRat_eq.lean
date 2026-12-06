@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a4.Thm_GlobalTheory_FinApprox_finRat_eq
 -- name    : GlobalTheory.FinApprox.finRat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:45.320846+00:00
 -- url     : https://prove2.me/theorems/02a4149e-7cbd-50c5-9b7f-3f5f3f87b7c0

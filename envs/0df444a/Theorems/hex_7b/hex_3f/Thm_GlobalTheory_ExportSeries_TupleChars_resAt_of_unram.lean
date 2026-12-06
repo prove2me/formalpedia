@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3f.Thm_GlobalTheory_ExportSeries_TupleChars_resAt_of_unram
 -- name    : GlobalTheory.ExportSeries.TupleChars.resAt_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:45.668076+00:00
 -- url     : https://prove2.me/theorems/7b3f8419-6c3e-53a4-9676-9fd41a7a708a

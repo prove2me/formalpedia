@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_23.Thm_GroundTheory_ProfCoh_brauerInvZ_eq_inv_top
 -- name    : GroundTheory.ProfCoh.brauerInvZ_eq_inv_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:32:45.829488+00:00
 -- url     : https://prove2.me/theorems/7623dd7a-4628-574d-9448-55d0612b277f

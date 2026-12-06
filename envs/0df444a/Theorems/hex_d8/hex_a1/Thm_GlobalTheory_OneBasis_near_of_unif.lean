@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a1.Thm_GlobalTheory_OneBasis_near_of_unif
 -- name    : GlobalTheory.OneBasis.near_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:18.11508+00:00
 -- url     : https://prove2.me/theorems/d8a117ee-5757-5ef6-b7fb-ef81efeb920e

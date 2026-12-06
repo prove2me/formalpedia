@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1a.Thm_GlobalTheory_SiegelClassify_exists_classifying_finite_unramified
 -- name    : GlobalTheory.SiegelClassify.exists_classifying_finite_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:24.713608+00:00
 -- url     : https://prove2.me/theorems/151ad5b1-535b-58e3-badf-4bf5d665a691

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ae.Thm_GlobalTheory_Dict_exists_components_tied
 -- name    : GlobalTheory.Dict.exists_components_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:43.154049+00:00
 -- url     : https://prove2.me/theorems/97ae9ee4-9cf7-5537-bef1-613ea25d2120

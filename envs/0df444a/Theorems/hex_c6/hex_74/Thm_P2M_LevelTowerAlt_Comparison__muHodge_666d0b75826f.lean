@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_74.Thm_P2M_LevelTowerAlt_Comparison__muHodge_666d0b75826f
 -- name    : P2M_LevelTowerAlt_Comparison__muHodge_666d0b75826f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:27.762959+00:00
 -- url     : https://prove2.me/theorems/c6741d4f-af8d-5a6b-9082-890a5a15a1d2

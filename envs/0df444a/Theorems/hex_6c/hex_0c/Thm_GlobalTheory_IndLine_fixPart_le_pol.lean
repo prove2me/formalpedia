@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0c.Thm_GlobalTheory_IndLine_fixPart_le_pol
 -- name    : GlobalTheory.IndLine.fixPart_le_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:55.433549+00:00
 -- url     : https://prove2.me/theorems/6c0ccac2-94a3-5641-bd30-5c3353e8961a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f4.Thm_GlobalTheory_T_test_height_bound
 -- name    : GlobalTheory.T.test_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:17:31.087165+00:00
 -- url     : https://prove2.me/theorems/1cf4b093-38d6-5a20-8e13-72e5c7724267

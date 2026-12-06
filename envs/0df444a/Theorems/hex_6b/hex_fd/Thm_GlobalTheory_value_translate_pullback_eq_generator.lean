@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fd.Thm_GlobalTheory_value_translate_pullback_eq_generator
 -- name    : GlobalTheory.value_translate_pullback_eq_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:00:53.232084+00:00
 -- url     : https://prove2.me/theorems/6bfd5d58-fb0f-5ced-be6c-e1511d83ca11

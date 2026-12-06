@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ce.Thm_GlobalTheory_CompanionTheory_Ar_PB_AnSq_sum_polar_gH_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.AnSq.sum_polar_gH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:37:25.494064+00:00
 -- url     : https://prove2.me/theorems/44ce7d82-aed7-5fa8-b238-4b723a0478f4

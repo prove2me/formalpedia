@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bf.Thm_GlobalTheory_LieVB_epsIso_d
 -- name    : GlobalTheory.LieVB.epsIso_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:05.131017+00:00
 -- url     : https://prove2.me/theorems/a3bfdeeb-65f6-5c3c-bb59-637bdb8f96b6

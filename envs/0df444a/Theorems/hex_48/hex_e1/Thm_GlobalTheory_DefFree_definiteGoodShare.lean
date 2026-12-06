@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e1.Thm_GlobalTheory_DefFree_definiteGoodShare
 -- name    : GlobalTheory.DefFree.definiteGoodShare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:52:51.609003+00:00
 -- url     : https://prove2.me/theorems/48e132a1-b6e7-59ee-aff0-89190ea4fcde

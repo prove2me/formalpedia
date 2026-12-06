@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_60.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_core
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:14:01.04268+00:00
 -- url     : https://prove2.me/theorems/8b605d02-8055-5714-82ea-dd50feb88fbd

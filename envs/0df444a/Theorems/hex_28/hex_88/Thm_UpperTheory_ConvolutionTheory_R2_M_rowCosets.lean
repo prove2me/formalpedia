@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_88.Thm_UpperTheory_ConvolutionTheory_R2_M_rowCosets
 -- name    : UpperTheory.ConvolutionTheory.R2.M.rowCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:47:30.723006+00:00
 -- url     : https://prove2.me/theorems/28881d92-0c6a-5e32-9dc2-e41e8dc63ac6

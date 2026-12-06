@@ -17676,8 +17676,8 @@
 {"parent": "LoPopescuCC_Dilution_singletPow", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "LoPopescuCC_Dilution_tensorPowCut", "child": "WildeQIT_EntManip_tensorPowVec", "via": ["statement"]}
 {"parent": "LoPopescuCC_Dilution_typeClassCard", "child": "LoPopescuCC_Dilution_typeCount", "via": ["statement"]}
-{"parent": "LoadBalMatch.Main.lemma_4_5", "child": "LoadBalMatch_Main_Matching", "via": ["statement"]}
-{"parent": "LoadBalMatch.Main.lemma_4_5", "child": "LoadBalMatch_Main_Stable", "via": ["statement"]}
+{"parent": "LoadBalMatch.Main.lemma_4_5", "child": "LoadBalMatch_Main_Matching", "via": ["solution", "statement"]}
+{"parent": "LoadBalMatch.Main.lemma_4_5", "child": "LoadBalMatch_Main_Stable", "via": ["solution", "statement"]}
 {"parent": "LoadBalMatch.Main.lemma_6_3", "child": "LoadBalMatch_Main_FracMatching", "via": ["statement"]}
 {"parent": "LoadBalMatch.Main.lemma_6_3", "child": "LoadBalMatch_Main_Matching", "via": ["statement"]}
 {"parent": "LoadBalMatch.Main.lemma_6_5", "child": "LoadBalMatch_Main_FracMatching", "via": ["statement"]}
@@ -24804,11 +24804,11 @@
 {"parent": "LocalSweepFT.claim_4_33", "child": "LocalSweepFT_liftOn", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_33", "child": "LocalSweepFT_sweepCycleKraus", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_33", "child": "LocalSweepFT_xLog", "via": ["statement"]}
-{"parent": "LocalSweepFT.claim_4_4", "child": "LocalSweepFT_Chain", "via": ["statement"]}
+{"parent": "LocalSweepFT.claim_4_4", "child": "LocalSweepFT_Chain", "via": ["solution", "statement"]}
 {"parent": "LocalSweepFT.claim_4_7", "child": "LocalSweepFT_Chain", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_7", "child": "LocalSweepFT_IsSweepRule", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_10", "child": "LocalSweepFT_BarrierProp", "via": ["statement"]}
-{"parent": "LocalSweepFT.claim_5_22", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["statement"]}
+{"parent": "LocalSweepFT.claim_5_22", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["solution", "statement"]}
 {"parent": "LocalSweepFT.claim_5_24", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_26", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_5", "child": "LocalSweepFT_Chain", "via": ["statement"]}
@@ -27468,8 +27468,8 @@
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_7_2", "child": "LowDiameterNashWilliams_Main_Supplement_CoverGraph", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_7_3", "child": "LowDiameterNashWilliams_Main_Supplement_CoverGraph", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.lemma_7_3", "child": "LowDiameterNashWilliams_Main_Supplement_Promises", "via": ["statement"]}
-{"parent": "LowDiameterNashWilliams.Main.Supplement.observation_7_1", "child": "LowDiameterNashWilliams_Main_Supplement_GraphEncoding", "via": ["statement"]}
-{"parent": "LowDiameterNashWilliams.Main.Supplement.observation_7_2", "child": "LowDiameterNashWilliams_Main_Supplement_GraphEncoding", "via": ["statement"]}
+{"parent": "LowDiameterNashWilliams.Main.Supplement.observation_7_1", "child": "LowDiameterNashWilliams_Main_Supplement_GraphEncoding", "via": ["solution", "statement"]}
+{"parent": "LowDiameterNashWilliams.Main.Supplement.observation_7_2", "child": "LowDiameterNashWilliams_Main_Supplement_GraphEncoding", "via": ["solution", "statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.theorem_5", "child": "LowDiameterNashWilliams_Main_Supplement_Promises", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.theorem_6", "child": "LowDiameterNashWilliams_Main_Supplement_Promises", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.theorem_7", "child": "LowDiameterNashWilliams_Main_Supplement_Promises", "via": ["statement"]}

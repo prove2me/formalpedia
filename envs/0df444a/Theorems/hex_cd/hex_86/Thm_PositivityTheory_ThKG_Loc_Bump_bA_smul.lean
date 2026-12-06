@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_86.Thm_PositivityTheory_ThKG_Loc_Bump_bA_smul
 -- name    : PositivityTheory.ThKG.Loc.Bump.bA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:49:27.327001+00:00
 -- url     : https://prove2.me/theorems/cd86b2d9-3f61-5f00-ba84-64f04279918a

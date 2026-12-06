@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_12.Thm_GlobalTheory_Core_Ht2_LastDatumS_smallDatum_xiCpl2_sharp
 -- name    : GlobalTheory.Core.Ht2.LastDatumS.smallDatum_xiCpl2_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:41:29.997853+00:00
 -- url     : https://prove2.me/theorems/db1297dd-90de-54d3-bea0-608e6ad43f64

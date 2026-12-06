@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bf.Thm_GlobalTheory_MovedKappaEx_mem_splitOff_of_suppSplit
 -- name    : GlobalTheory.MovedKappaEx.mem_splitOff_of_suppSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:57:45.77778+00:00
 -- url     : https://prove2.me/theorems/b7bf3c0c-2db0-5e6b-a5bd-c95bd262d6ad

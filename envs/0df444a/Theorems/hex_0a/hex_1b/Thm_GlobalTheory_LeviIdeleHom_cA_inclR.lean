@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_1b.Thm_GlobalTheory_LeviIdeleHom_cA_inclR
 -- name    : GlobalTheory.LeviIdeleHom.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:51.271069+00:00
 -- url     : https://prove2.me/theorems/0a1b44b5-ab8d-57a1-b30d-4ddaef01e190

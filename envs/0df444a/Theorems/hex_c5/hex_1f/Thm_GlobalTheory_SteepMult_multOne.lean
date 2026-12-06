@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1f.Thm_GlobalTheory_SteepMult_multOne
 -- name    : GlobalTheory.SteepMult.multOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:49:13.544401+00:00
 -- url     : https://prove2.me/theorems/c51ffcb9-8f7b-525f-92a1-1c57476a9013

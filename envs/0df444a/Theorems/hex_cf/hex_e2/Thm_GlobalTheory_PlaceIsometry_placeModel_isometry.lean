@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e2.Thm_GlobalTheory_PlaceIsometry_placeModel_isometry
 -- name    : GlobalTheory.PlaceIsometry.placeModel_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:50:53.000713+00:00
 -- url     : https://prove2.me/theorems/cfe26cb2-918b-5976-ab1c-8c1414209608

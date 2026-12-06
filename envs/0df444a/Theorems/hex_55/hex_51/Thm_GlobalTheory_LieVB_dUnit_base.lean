@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_51.Thm_GlobalTheory_LieVB_dUnit_base
 -- name    : GlobalTheory.LieVB.dUnit_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:00.561622+00:00
 -- url     : https://prove2.me/theorems/555106bb-94d6-5446-963e-23604a67582f

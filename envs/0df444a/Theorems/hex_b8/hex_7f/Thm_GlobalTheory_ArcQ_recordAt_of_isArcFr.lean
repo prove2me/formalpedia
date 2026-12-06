@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7f.Thm_GlobalTheory_ArcQ_recordAt_of_isArcFr
 -- name    : GlobalTheory.ArcQ.recordAt_of_isArcFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:56:31.528944+00:00
 -- url     : https://prove2.me/theorems/b87f1aea-36d0-5015-a928-2de0747a9498

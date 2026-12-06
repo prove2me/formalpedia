@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c5.Thm_PositivityTheory_LocInh_bcris_surj
 -- name    : PositivityTheory.LocInh.bcris_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:51.061372+00:00
 -- url     : https://prove2.me/theorems/28c50654-0831-5989-b000-789250411cc0

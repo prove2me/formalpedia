@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9d.Thm_GlobalTheory_ColPeriod_stdMove
 -- name    : GlobalTheory.ColPeriod.stdMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:18:54.436841+00:00
 -- url     : https://prove2.me/theorems/559d7bf5-0da2-5c48-9096-ce3140a0b219

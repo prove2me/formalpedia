@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6b.Thm_GlobalTheory_LastVertexInv_defPair_chi
 -- name    : GlobalTheory.LastVertexInv.defPair_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:37.364878+00:00
 -- url     : https://prove2.me/theorems/f56b744f-77db-5cb4-abc3-15298d1f3489

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a1.Thm_GlobalTheory_RefPins_exists_omPins
 -- name    : GlobalTheory.RefPins.exists_omPins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:40.024176+00:00
 -- url     : https://prove2.me/theorems/c2a10d67-5057-58bd-ad9f-c7aaeaa8c403

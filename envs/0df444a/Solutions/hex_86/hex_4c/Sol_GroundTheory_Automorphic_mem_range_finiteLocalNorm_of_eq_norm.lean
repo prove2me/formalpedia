@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for GroundTheory.Automorphic.mem_range_finiteLocalNorm_of_eq_norm
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T07:20:59.771696+00:00
+-- url     : https://prove2.me/submissions/a7a4bfb3-ec1b-4fc5-88cf-1b5bca65f9fc
+
+import Mathlib
+import Definitions.hex_5d.hex_76.Def_GroundTheory_AutomorphicForms_HermitianExistence
+import Definitions.hex_5d.hex_d6.Def_GroundTheory_GlobalFields_GlobalReciprocity_General
+import Definitions.hex_7a.hex_0d.Def_GroundTheory_GlobalFields_IdeleGroups_LocalConditionIndex
+import Definitions.hex_df.hex_e4.Def_GroundTheory_GlobalFields_IdeleGroups_LocalNormGroups
+import Definitions.hex_1d.hex_d4.Def_GroundTheory_GlobalFields_SemilocalAlgebras_Finite
+import Definitions.hex_0f.hex_09.Def_GroundTheory_GlobalFields_SemilocalAlgebras_NormTrace
+import Definitions.hex_dd.hex_9e.Def_GroundTheory_GlobalFields_SemilocalAlgebras_Infinite
+import Definitions.hex_d4.hex_f6.Def_GroundTheory_AutomorphicForms_HermitianExistenceSymbol
+import Theorems.hex_5e.hex_54.Thm_GroundTheory_Global_Algebra_norm_pi
+import Theorems.hex_0a.hex_5e.Thm_GroundTheory_Global_IdeleNorm_coe_finiteLocalNorm
+import Theorems.hex_06.hex_ad.Thm_GroundTheory_Global_SemiLocal_norm_pi
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GroundTheory GroundTheory.Automorphic
+open Module Matrix TensorProduct NumberField IsDedekindDomain GroundTheory.Global GroundTheory.Global.IdeleGroup
+open GroundTheory.Global.SemiLocal
+open scoped NumberField.LiesOver
+variable {K : Type*} [Field K] [NumberField K] (L : Type*) [Field L] [NumberField L] [Algebra K L]
+namespace GroundTheory.Automorphic
+theorem _root_.solution (v : HeightOneSpectrum (𝓞 K))
+    (x : (v.adicCompletion K)ˣ) (z : v.adicCompletion K ⊗[K] L)
+    (hz : (x : v.adicCompletion K) = Algebra.norm (v.adicCompletion K) z) :
+    x ∈ (IdeleNorm.finiteLocalNorm L v).range := by
+  set p := tensorEquiv L v z
+  have hp : (x : v.adicCompletion K) = ∏ w, Algebra.norm (v.adicCompletion K) (p w) := by
+    rw [hz, ← GroundTheory.Global.SemiLocal.norm_pi, Algebra.norm_eq_of_algEquiv]
+  have hp0 : ∀ w, p w ≠ 0 := by
+    intro w h0
+    apply x.ne_zero
+    rw [hp]
+    exact Finset.prod_eq_zero (Finset.mem_univ w) (by rw [h0, Algebra.norm_zero])
+  refine ⟨fun w ↦ Units.mk0 (p w) (hp0 w), Units.ext ?_⟩
+  rw [IdeleNorm.coe_finiteLocalNorm, hp]
+  rfl
+end GroundTheory.Automorphic

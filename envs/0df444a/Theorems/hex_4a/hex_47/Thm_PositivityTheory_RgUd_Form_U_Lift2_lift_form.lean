@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_47.Thm_PositivityTheory_RgUd_Form_U_Lift2_lift_form
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.lift_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:26.137865+00:00
 -- url     : https://prove2.me/theorems/4a475020-6926-5262-98b9-3051d27512b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3d.Thm_GlobalTheory_HermTransversal_cA_algebraMap
 -- name    : GlobalTheory.HermTransversal.cA_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:03.204133+00:00
 -- url     : https://prove2.me/theorems/683d5d81-a5f3-500a-b2be-8f77655bd864

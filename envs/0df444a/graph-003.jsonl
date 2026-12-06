@@ -21480,12 +21480,12 @@
 {"parent": "CSOffTheGrid.invertibility_whp", "child": "CSOffTheGrid_Basic", "via": ["statement"]}
 {"parent": "CSOffTheGrid.system_matrix_bounds", "child": "CSOffTheGrid_Basic", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.claim_4_2", "child": "CSPIdealMem_RowsAP", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_2_1", "child": "CSPIdealMem_GenIdeal", "via": ["statement"]}
+{"parent": "CSPIdealMem.lemma_2_1", "child": "CSPIdealMem_GenIdeal", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_1", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_2", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_3_3", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_3_4", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_4_1", "child": "CSPIdealMem_RowsAP", "via": ["statement"]}
+{"parent": "CSPIdealMem.lemma_4_1", "child": "CSPIdealMem_RowsAP", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_5_1", "child": "CSPIdealMem_EvalSpace", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_5_3", "child": "CSPIdealMem_Polymorphism", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_5_5", "child": "CSPIdealMem_Polymorphism", "via": ["solution", "statement"]}

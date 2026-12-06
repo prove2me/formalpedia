@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_52.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatSectionConstValuationEigenLatticeAtPrime
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatSectionConstValuationEigenLatticeAtPrime
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T06:08:53.816621+00:00
+-- url     : https://prove2.me/theorems/52d9e161-416b-5eaf-9845-fe9ccef05317
+-- title:
+--   Flat Section Const Valuation Eigen Lattice At Prime
+-- statement:
+--   Definitions and structural lemmas for Flat Section Const Valuation Eigen Lattice At Prime, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlatSectionConstValuationEigenLatticeAtPrime.lean
+
+import Mathlib
+import Definitions.hex_48.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameCoord
+import Definitions.hex_a9.hex_30.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt
+import Definitions.hex_6f.hex_59.Def_Development_AbelianVarietyTheory_Definitions_CMLattices_IntegralOf
+import Definitions.hex_d6.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsCompleteDVRCompletionIntegralIffStatement
+import Definitions.hex_19.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LowerTriIsUnitDet
+import Definitions.hex_9c.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsAlgebraicOfNormConst
+import Definitions.hex_6c.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HostIntegerCharacterCompConjEqConjEmbedding
+import Definitions.hex_23.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRamificationCompleteDVRValuationEqMulStatement
+import Definitions.hex_cc.hex_93.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetValuationsSumZeroSameLocalLatticeStatement
+import Definitions.hex_c5.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatLineWeightCharacterTriangularFrameChangeStatement
+import Definitions.hex_79.hex_94.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TriangularFrameChangeBasechangeIntegralAtCompletStatement
+import Definitions.hex_a0.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFrameSpanCompletedEigenLatticeStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory ReciprocityTheory.ChartRestriction.G.Semi NumberField IsDedekindDomain Module Formalism.BasicNotions Formalism.L2.Pj ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.FlatLine GlobalTheory.CompHt GlobalTheory.FlatCore
+namespace GlobalTheory.PtDeg
+end GlobalTheory.PtDeg
+
+

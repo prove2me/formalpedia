@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_24.Thm_GlobalTheory_Mem_Col2_TC_StepZero_teD_cast
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.teD_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:41.443488+00:00
 -- url     : https://prove2.me/theorems/30241f7f-ef9e-5274-8f61-37dd8e1e5014

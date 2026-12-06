@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_58.Thm_GlobalTheory_T_exists_invariant_basis_deRham_breuilKisin
 -- name    : GlobalTheory.T.exists_invariant_basis_deRham_breuilKisin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:15:24.402432+00:00
 -- url     : https://prove2.me/theorems/fe5870c4-273d-5ed4-a674-25277b73a687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8e.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_contRep_of_zkFinite
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_contRep_of_zkFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:14:57.637587+00:00
 -- url     : https://prove2.me/theorems/c48edb2b-cb75-5afa-ac89-1ada89acd752

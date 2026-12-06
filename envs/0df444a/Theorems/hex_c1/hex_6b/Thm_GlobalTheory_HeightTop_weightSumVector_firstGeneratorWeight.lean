@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6b.Thm_GlobalTheory_HeightTop_weightSumVector_firstGeneratorWeight
 -- name    : GlobalTheory.HeightTop.weightSumVector_firstGeneratorWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:58.44367+00:00
 -- url     : https://prove2.me/theorems/c16b65c2-9c34-53fb-9fc0-62f9042288a1

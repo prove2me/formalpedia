@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_86.Thm_GlobalTheory_WachPlace_exists_positions
 -- name    : GlobalTheory.WachPlace.exists_positions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:43.575319+00:00
 -- url     : https://prove2.me/theorems/7d869664-4f91-5547-96b4-d4253e77c46f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_79.Thm_GlobalTheory_FlipAdm_isAdmissible_flip
 -- name    : GlobalTheory.FlipAdm.isAdmissible_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:49:43.456732+00:00
 -- url     : https://prove2.me/theorems/2e792c18-5d0f-5bc8-82c7-8becca78c438

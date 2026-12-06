@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_36.Thm_GlobalTheory_ThK_Dbl_eisContinues_of
 -- name    : GlobalTheory.ThK.Dbl.eisContinues_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:44:04.799655+00:00
 -- url     : https://prove2.me/theorems/4b369229-1370-5816-82f4-d88beaeeffd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_15.Thm_GlobalTheory_RatMoveIop_push_La
 -- name    : GlobalTheory.RatMoveIop.push_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:57:11.652423+00:00
 -- url     : https://prove2.me/theorems/6c151798-e67b-5385-806e-aaa37e5fb6b8

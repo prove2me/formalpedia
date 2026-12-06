@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5c.Thm_GlobalTheory_l2_extension_of_etale_coordinates
 -- name    : GlobalTheory.l2_extension_of_etale_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:33:41.763695+00:00
 -- url     : https://prove2.me/theorems/425c6a1f-95e4-53bf-be52-e452c55d3e50

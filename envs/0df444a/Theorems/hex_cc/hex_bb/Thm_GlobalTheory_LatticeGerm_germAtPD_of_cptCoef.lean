@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bb.Thm_GlobalTheory_LatticeGerm_germAtPD_of_cptCoef
 -- name    : GlobalTheory.LatticeGerm.germAtPD_of_cptCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:58:56.919137+00:00
 -- url     : https://prove2.me/theorems/ccbb75dd-ea49-5fd2-b6a2-717f1250beee

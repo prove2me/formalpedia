@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c6.Thm_GlobalTheory_RowsOrb_rowsOrbC
 -- name    : GlobalTheory.RowsOrb.rowsOrbC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:41.758395+00:00
 -- url     : https://prove2.me/theorems/56c6b322-c760-5adb-9930-55ae968b3b8c

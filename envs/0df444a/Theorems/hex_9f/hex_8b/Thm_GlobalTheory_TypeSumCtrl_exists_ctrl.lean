@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8b.Thm_GlobalTheory_TypeSumCtrl_exists_ctrl
 -- name    : GlobalTheory.TypeSumCtrl.exists_ctrl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:41.254208+00:00
 -- url     : https://prove2.me/theorems/9f8b8742-fef0-5cb8-9862-2ca8377b276b

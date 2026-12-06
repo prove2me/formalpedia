@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_59.Thm_GlobalTheory_DownLift_ConjHalfGen_mem_span_translT
 -- name    : GlobalTheory.DownLift.ConjHalfGen.mem_span_translT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:51:26.131161+00:00
 -- url     : https://prove2.me/theorems/36595d10-1058-5889-af4f-de5cdb06a52f

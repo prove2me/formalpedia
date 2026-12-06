@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bc.Thm_PositivityTheory_ThKF_A_phL_eq
 -- name    : PositivityTheory.ThKF.A.phL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:08.315252+00:00
 -- url     : https://prove2.me/theorems/d1bc42bc-6419-5d5c-b480-efe02da2624a

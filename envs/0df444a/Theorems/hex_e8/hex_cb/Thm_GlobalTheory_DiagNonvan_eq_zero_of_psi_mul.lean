@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cb.Thm_GlobalTheory_DiagNonvan_eq_zero_of_psi_mul
 -- name    : GlobalTheory.DiagNonvan.eq_zero_of_psi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:26.789156+00:00
 -- url     : https://prove2.me/theorems/e8cbed5b-2514-5374-bb18-f9491fab158a

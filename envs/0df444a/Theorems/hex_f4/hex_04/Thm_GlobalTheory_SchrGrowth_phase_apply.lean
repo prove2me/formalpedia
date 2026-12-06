@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_04.Thm_GlobalTheory_SchrGrowth_phase_apply
 -- name    : GlobalTheory.SchrGrowth.phase_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:51.554947+00:00
 -- url     : https://prove2.me/theorems/f404bda4-cf72-5554-bbfe-f311b3eb94ea

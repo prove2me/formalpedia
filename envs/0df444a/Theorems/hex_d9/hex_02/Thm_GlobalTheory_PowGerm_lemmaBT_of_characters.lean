@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_02.Thm_GlobalTheory_PowGerm_lemmaBT_of_characters
 -- name    : GlobalTheory.PowGerm.lemmaBT_of_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:36.293856+00:00
 -- url     : https://prove2.me/theorems/d90206ba-b68f-5de1-b26d-d252026a929f

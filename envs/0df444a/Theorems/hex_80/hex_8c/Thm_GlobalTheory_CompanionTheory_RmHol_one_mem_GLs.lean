@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8c.Thm_GlobalTheory_CompanionTheory_RmHol_one_mem_GLs
 -- name    : GlobalTheory.CompanionTheory.RmHol.one_mem_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:50:56.592585+00:00
 -- url     : https://prove2.me/theorems/808c2632-a544-5d04-8f02-e84ccab094ba

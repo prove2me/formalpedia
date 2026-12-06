@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bb.Thm_Formalism_L2_FormalSeriesBounds_ZeroAxisEmbedding_curve_coefficient_linear_term
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroAxisEmbedding.curve_coefficient_linear_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:14:49.763753+00:00
 -- url     : https://prove2.me/theorems/8ebbf375-4135-5b56-a7cb-b95075e03684

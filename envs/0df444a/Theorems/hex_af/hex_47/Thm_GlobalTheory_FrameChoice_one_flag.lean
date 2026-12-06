@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_47.Thm_GlobalTheory_FrameChoice_one_flag
 -- name    : GlobalTheory.FrameChoice.one_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:47:45.337874+00:00
 -- url     : https://prove2.me/theorems/af47d4bb-0888-5645-a31f-959c544b287c

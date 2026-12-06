@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_65.Thm_GlobalTheory_TangentIndep_tangent_coords_nonunit
 -- name    : GlobalTheory.TangentIndep.tangent_coords_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:39.474947+00:00
 -- url     : https://prove2.me/theorems/8165d124-cf6a-5374-89eb-93d6b58e83ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_GlobalTheory_DivPtFourier_mk_rep
 -- name    : GlobalTheory.DivPtFourier.mk_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:42.523788+00:00
 -- url     : https://prove2.me/theorems/b018cb48-9d5f-523a-8401-e957cbf8e10b

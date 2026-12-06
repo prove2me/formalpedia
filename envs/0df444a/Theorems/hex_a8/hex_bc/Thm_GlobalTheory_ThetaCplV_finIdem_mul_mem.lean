@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bc.Thm_GlobalTheory_ThetaCplV_finIdem_mul_mem
 -- name    : GlobalTheory.ThetaCplV.finIdem_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:40.695138+00:00
 -- url     : https://prove2.me/theorems/a8bc96ba-b45f-5bd6-b722-acf3c245074b

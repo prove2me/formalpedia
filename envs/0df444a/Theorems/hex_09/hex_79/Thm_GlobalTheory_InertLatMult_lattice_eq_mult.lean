@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_79.Thm_GlobalTheory_InertLatMult_lattice_eq_mult
 -- name    : GlobalTheory.InertLatMult.lattice_eq_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:17.465852+00:00
 -- url     : https://prove2.me/theorems/09794f50-aaec-55d9-80b9-63c1c460ab6f

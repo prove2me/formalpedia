@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e4.Thm_GlobalTheory_OrbQuotProd_oo_quot
 -- name    : GlobalTheory.OrbQuotProd.oo_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:02.812844+00:00
 -- url     : https://prove2.me/theorems/fae4e8c9-ee18-5ad2-9258-7f84c6fa4afa

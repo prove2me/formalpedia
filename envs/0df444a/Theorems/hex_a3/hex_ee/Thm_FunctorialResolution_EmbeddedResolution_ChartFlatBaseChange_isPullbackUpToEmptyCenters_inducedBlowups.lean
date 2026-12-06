@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ee.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullbackUpToEmptyCenters_inducedBlowups
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isPullbackUpToEmptyCenters_inducedBlowups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:25.530658+00:00
 -- url     : https://prove2.me/theorems/a3eed4f4-ae64-5dff-a49d-c0c2a3f9c81c

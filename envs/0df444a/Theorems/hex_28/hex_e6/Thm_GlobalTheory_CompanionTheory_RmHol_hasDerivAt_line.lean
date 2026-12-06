@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e6.Thm_GlobalTheory_CompanionTheory_RmHol_hasDerivAt_line
 -- name    : GlobalTheory.CompanionTheory.RmHol.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:36.735754+00:00
 -- url     : https://prove2.me/theorems/28e6424c-8afb-5e9e-bfd8-a58979616951

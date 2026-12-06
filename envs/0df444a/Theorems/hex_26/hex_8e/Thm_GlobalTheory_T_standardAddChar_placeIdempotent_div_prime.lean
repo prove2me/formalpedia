@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8e.Thm_GlobalTheory_T_standardAddChar_placeIdempotent_div_prime
 -- name    : GlobalTheory.T.standardAddChar_placeIdempotent_div_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:58.30852+00:00
 -- url     : https://prove2.me/theorems/268e32d8-2176-5c50-a412-91c8654b90c3

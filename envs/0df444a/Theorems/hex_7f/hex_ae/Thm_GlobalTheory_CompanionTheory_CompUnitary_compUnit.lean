@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ae.Thm_GlobalTheory_CompanionTheory_CompUnitary_compUnit
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.compUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:35.636482+00:00
 -- url     : https://prove2.me/theorems/7fae1dbf-a612-5b74-801f-0982d00e6f1e

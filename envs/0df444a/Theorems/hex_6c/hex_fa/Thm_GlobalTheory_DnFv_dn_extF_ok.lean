@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fa.Thm_GlobalTheory_DnFv_dn_extF_ok
 -- name    : GlobalTheory.DnFv.dn_extF_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:24.776823+00:00
 -- url     : https://prove2.me/theorems/6cfa8124-6700-594b-842f-e916f8ed4af6

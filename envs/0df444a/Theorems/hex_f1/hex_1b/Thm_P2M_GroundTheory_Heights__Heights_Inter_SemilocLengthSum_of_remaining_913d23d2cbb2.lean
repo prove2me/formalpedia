@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1b.Thm_P2M_GroundTheory_Heights__Heights_Inter_SemilocLengthSum_of_remaining_913d23d2cbb2
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SemilocLengthSum_of_remaining_913d23d2cbb2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:13.445155+00:00
 -- url     : https://prove2.me/theorems/f11b5309-a9bc-5879-b080-be5ee6778d76

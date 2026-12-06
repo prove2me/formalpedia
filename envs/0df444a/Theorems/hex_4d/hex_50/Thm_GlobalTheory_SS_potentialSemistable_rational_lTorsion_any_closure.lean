@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_50.Thm_GlobalTheory_SS_potentialSemistable_rational_lTorsion_any_closure
 -- name    : GlobalTheory.SS.potentialSemistable_rational_lTorsion_any_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:49.409382+00:00
 -- url     : https://prove2.me/theorems/4d502039-e869-5030-9b43-5efe66cad031

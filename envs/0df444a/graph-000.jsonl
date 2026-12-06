@@ -19074,7 +19074,7 @@
 {"parent": "AdaOGD.individual_convexity", "child": "AdaOGD_ContinuousGame", "via": ["solution", "statement"]}
 {"parent": "AdaOGD.lemma_3_10", "child": "AdaOGD_IsMAAdaOGDRun", "via": ["statement"]}
 {"parent": "AdaOGD.nash_exists_unique", "child": "AdaOGD_ContinuousGame", "via": ["statement"]}
-{"parent": "AdaOGD.proposition_3_4", "child": "AdaOGD_ContinuousGame", "via": ["statement"]}
+{"parent": "AdaOGD.proposition_3_4", "child": "AdaOGD_ContinuousGame", "via": ["solution", "statement"]}
 {"parent": "AdaOGD.proposition_A_1_eq_A_1", "child": "AdaOGD_eta", "via": ["statement"]}
 {"parent": "AdaOGD.proposition_A_1_eq_A_2", "child": "AdaOGD_eta", "via": ["statement"]}
 {"parent": "AdaOGD.theorem_3_7", "child": "AdaOGD_IsMAAdaOGDRun", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_66.Thm_GlobalTheory_Mem_Col2_TC_exists_level_projections
 -- name    : GlobalTheory.Mem.Col2.TC.exists_level_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:27:04.309483+00:00
 -- url     : https://prove2.me/theorems/4c6649b7-d3eb-5f92-9608-2d0de64eb2c4

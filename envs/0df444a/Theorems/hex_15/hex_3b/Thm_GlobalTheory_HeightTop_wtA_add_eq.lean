@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3b.Thm_GlobalTheory_HeightTop_wtA_add_eq
 -- name    : GlobalTheory.HeightTop.wtA_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:02.713984+00:00
 -- url     : https://prove2.me/theorems/153b5642-cb19-5b52-a373-627706712704

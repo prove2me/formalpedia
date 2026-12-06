@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d1.Thm_GlobalTheory_HeightDefinite_eq_of_wtZ_eq
 -- name    : GlobalTheory.HeightDefinite.eq_of_wtZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:32.13434+00:00
 -- url     : https://prove2.me/theorems/25d1f5b5-fd90-521f-880a-3204acbaeb57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f7.Thm_GlobalTheory_Core_Rk_Exh_Model_bcParam_rho
 -- name    : GlobalTheory.Core.Rk.Exh.Model.bcParam_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:09.899437+00:00
 -- url     : https://prove2.me/theorems/ecf740b4-bbec-5017-ba17-f1511914681d

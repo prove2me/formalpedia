@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_62.Thm_GlobalTheory_MomT_CosetSum_moments_coset_sum
 -- name    : GlobalTheory.MomT.CosetSum.moments_coset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:28.245839+00:00
 -- url     : https://prove2.me/theorems/a762f887-d800-5af2-bf2e-baa3da10d6d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f3.Thm_GlobalTheory_UnitRootCong_exists_adele_unit_congr_one
 -- name    : GlobalTheory.UnitRootCong.exists_adele_unit_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:43.652282+00:00
 -- url     : https://prove2.me/theorems/76f35b43-eac0-5365-9beb-420e48dfa9c3

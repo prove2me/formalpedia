@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1f.Thm_GlobalTheory_CompHt_pointOver_iso
 -- name    : GlobalTheory.CompHt.pointOver_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:47.885841+00:00
 -- url     : https://prove2.me/theorems/261f5201-58ea-5524-939c-4b68f3f6601e

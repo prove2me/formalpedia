@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9f.Thm_GlobalTheory_UnramGen_exists_gen_degree
 -- name    : GlobalTheory.UnramGen.exists_gen_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:41.250642+00:00
 -- url     : https://prove2.me/theorems/3e9f935d-ee9b-5d20-bca4-ec9759c389ba

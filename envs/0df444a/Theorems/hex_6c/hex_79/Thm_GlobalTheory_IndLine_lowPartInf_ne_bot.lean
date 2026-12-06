@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_79.Thm_GlobalTheory_IndLine_lowPartInf_ne_bot
 -- name    : GlobalTheory.IndLine.lowPartInf_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:15.766145+00:00
 -- url     : https://prove2.me/theorems/6c794128-b915-521d-894b-0967604a69e5

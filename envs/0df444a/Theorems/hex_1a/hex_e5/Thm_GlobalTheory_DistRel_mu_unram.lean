@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e5.Thm_GlobalTheory_DistRel_mu_unram
 -- name    : GlobalTheory.DistRel.mu_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:45.295486+00:00
 -- url     : https://prove2.me/theorems/1ae59ff1-2238-57a5-a368-293c549b99aa

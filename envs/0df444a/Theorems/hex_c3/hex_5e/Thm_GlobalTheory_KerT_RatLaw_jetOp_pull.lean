@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5e.Thm_GlobalTheory_KerT_RatLaw_jetOp_pull
 -- name    : GlobalTheory.KerT.RatLaw.jetOp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:33.193595+00:00
 -- url     : https://prove2.me/theorems/c35e9884-386b-5650-bfeb-1487d60ee242

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_70.Thm_P2M_GlobalTheory_PlaneProj_incM_mulVec__6a178b721bb1
 -- name    : P2M_GlobalTheory_PlaneProj_incM_mulVec__6a178b721bb1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:37.679896+00:00
 -- url     : https://prove2.me/theorems/b8709a97-6631-5408-8452-a9b5a0271026

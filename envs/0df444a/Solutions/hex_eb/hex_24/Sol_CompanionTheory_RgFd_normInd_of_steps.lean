@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for CompanionTheory.RgFd.normInd_of_steps
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T05:40:56.237695+00:00
+-- url     : https://prove2.me/submissions/683367d9-9696-4067-bb6a-2ebbf3db1a2f
+
+import Definitions.hex_4e.hex_38.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_MomentRecursion_MomStep
+import Definitions.hex_52.hex_ed.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_PositiveConjugation_PhiMul
+import Definitions.hex_8c.hex_b3.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_PositiveConjugation_DzSubMuNextNonneg
+import Definitions.hex_e8.hex_fb.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_PositiveConjugation_PhiCont
+import Definitions.hex_ce.hex_5c.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_PositiveConjugation_HsOpOpMul
+import Definitions.hex_4c.hex_49.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_SignDefiniteness_NormDef
+import Definitions.hex_f8.hex_22.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_SignDefiniteness_ExplicitFunctionSquareIntegrable
+import Definitions.hex_12.hex_fe.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_DegreeNormalization_DegPsi
+import Definitions.hex_b9.hex_14.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_DegreeNormalization_GapNorm
+import Definitions.hex_3c.hex_6b.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_FormalDegreeFormula_CKContinuous
+import Definitions.hex_48.hex_da.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_CoverExistsOf
+import Definitions.hex_02.hex_09.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_HcFormalDegreeOfDiscreteSeriesFormalDegree
+import Definitions.hex_51.hex_0c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HsOpIntegralRankOne
+import Mathlib
+import Definitions.hex_ac.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CKContinuous
+import Definitions.hex_87.hex_6c.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_PsiFor
+import Definitions.hex_ed.hex_72.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8
+import Definitions.hex_4b.hex_96.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_HarishChandraFormalDegreeCompactDualLargeGaps
+import Definitions.hex_76.hex_d4.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_NormIndOfSteps
+import Theorems.hex_1c.hex_6a.Thm_CompanionTheory_RgFd_hsInt
+import Theorems.hex_79.hex_1b.Thm_CompanionTheory_RgFd_degPsi
+import Theorems.hex_38.hex_2a.Thm_CompanionTheory_RgFd_gapNorm_of
+import Theorems.hex_84.hex_2d.Thm_CompanionTheory_RgFd_hsPol
+import Theorems.hex_72.hex_0f.Thm_CompanionTheory_RgFd_kNull_of
+import Theorems.hex_59.hex_57.Thm_CompanionTheory_RgFd_momW
+import Theorems.hex_b6.hex_be.Thm_CompanionTheory_RgFd_phiCont
+import Theorems.hex_b8.hex_c2.Thm_CompanionTheory_RgFd_phiLe
+import Theorems.hex_1a.hex_13.Thm_CompanionTheory_RgFd_phiMul
+import Theorems.hex_79.hex_76.Thm_GlobalTheory_CompanionTheory_RgFd_hsInt
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CompanionTheory CompanionTheory.RgFd
+open ReciprocityTheory.ChartRestriction.DS CompanionTheory.RgDs
+namespace CompanionTheory.RgFd
+theorem _root_.solution (hP : CoefPow)
+    (h : MomW → CoefPow → KNull → HsPol → PhiMul → PhiLe → PhiCont → HsInt → GapNorm → NormInd) : NormInd :=
+  h momW hP (kNull_of momW hP) hsPol phiMul phiLe phiCont hsInt (gapNorm_of degPsi)
+end CompanionTheory.RgFd

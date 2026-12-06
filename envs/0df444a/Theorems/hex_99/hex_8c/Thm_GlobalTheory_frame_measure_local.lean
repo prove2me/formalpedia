@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8c.Thm_GlobalTheory_frame_measure_local
 -- name    : GlobalTheory.frame_measure_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:47:59.5758+00:00
 -- url     : https://prove2.me/theorems/998cb4d3-afd0-5531-a0f6-0e754c2a95a3

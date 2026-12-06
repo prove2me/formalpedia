@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_89.Thm_TZLevelsADO_lemma_2
 -- name    : TZLevelsADO.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:50:38.852324+00:00
 -- url     : https://prove2.me/theorems/9489aeb9-db17-47e9-b0c3-5b4e40c82ec2

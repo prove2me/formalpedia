@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e4.Thm_GlobalTheory_TwInputs_Move_ratDatBC_eG
 -- name    : GlobalTheory.TwInputs.Move.ratDatBC_eG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:33.925487+00:00
 -- url     : https://prove2.me/theorems/bae4833b-fe33-59d1-b3fd-367cdcf8a1f0

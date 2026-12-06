@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_18.Thm_GlobalTheory_MtInType_mem_stdJ_iff
 -- name    : GlobalTheory.MtInType.mem_stdJ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:22.05549+00:00
 -- url     : https://prove2.me/theorems/98189a15-19e2-5055-969e-30da63469322

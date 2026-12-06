@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_77.Thm_GlobalTheory_ArchTrace_trace_pseudoCoeff_arch
 -- name    : GlobalTheory.ArchTrace.trace_pseudoCoeff_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:20:56.078154+00:00
 -- url     : https://prove2.me/theorems/5077f908-fcc2-58c1-a924-f1cc36467091

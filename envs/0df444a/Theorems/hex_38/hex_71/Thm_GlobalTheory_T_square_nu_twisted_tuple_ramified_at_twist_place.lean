@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_71.Thm_GlobalTheory_T_square_nu_twisted_tuple_ramified_at_twist_place
 -- name    : GlobalTheory.T.square_nu_twisted_tuple_ramified_at_twist_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:02.356322+00:00
 -- url     : https://prove2.me/theorems/3871851e-b400-5ee9-a72e-941d491758da

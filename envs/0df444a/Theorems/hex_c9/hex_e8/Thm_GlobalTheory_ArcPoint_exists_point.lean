@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e8.Thm_GlobalTheory_ArcPoint_exists_point
 -- name    : GlobalTheory.ArcPoint.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:14:05.261831+00:00
 -- url     : https://prove2.me/theorems/c9e89d39-177c-59e3-972a-5a2ce72024f0

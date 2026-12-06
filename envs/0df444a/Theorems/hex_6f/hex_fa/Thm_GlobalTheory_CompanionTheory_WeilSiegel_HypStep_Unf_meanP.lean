@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_meanP
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.meanP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:10:29.976556+00:00
 -- url     : https://prove2.me/theorems/6ffa0906-7f47-5563-8029-3ccfafac0d1f

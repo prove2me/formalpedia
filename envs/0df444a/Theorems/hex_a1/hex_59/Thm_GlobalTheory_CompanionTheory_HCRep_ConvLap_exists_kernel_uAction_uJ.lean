@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_59.Thm_GlobalTheory_CompanionTheory_HCRep_ConvLap_exists_kernel_uAction_uJ
 -- name    : GlobalTheory.CompanionTheory.HCRep.ConvLap.exists_kernel_uAction_uJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:17.473357+00:00
 -- url     : https://prove2.me/theorems/a1590b6e-31af-5a3a-8c37-7ba06fb408cb

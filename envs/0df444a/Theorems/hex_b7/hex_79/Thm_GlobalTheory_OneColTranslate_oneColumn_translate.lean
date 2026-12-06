@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_79.Thm_GlobalTheory_OneColTranslate_oneColumn_translate
 -- name    : GlobalTheory.OneColTranslate.oneColumn_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:10:52.513851+00:00
 -- url     : https://prove2.me/theorems/b779bcfc-e8e7-5c34-8c0c-f835efdc3697

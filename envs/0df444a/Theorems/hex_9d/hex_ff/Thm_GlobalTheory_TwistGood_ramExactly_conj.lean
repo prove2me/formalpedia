@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ff.Thm_GlobalTheory_TwistGood_ramExactly_conj
 -- name    : GlobalTheory.TwistGood.ramExactly_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:31.094235+00:00
 -- url     : https://prove2.me/theorems/9dff0231-2a0c-569b-a614-0b2def428a74

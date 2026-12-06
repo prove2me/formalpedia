@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_95.Thm_GlobalTheory_transfer_columns
 -- name    : GlobalTheory.transfer_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:00.77502+00:00
 -- url     : https://prove2.me/theorems/6b955653-bd84-5925-9fea-4244aa451a60

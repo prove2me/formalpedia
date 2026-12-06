@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e0.Thm_GlobalTheory_TrEll_eventually_unitLoc_orbCls
 -- name    : GlobalTheory.TrEll.eventually_unitLoc_orbCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:10.667725+00:00
 -- url     : https://prove2.me/theorems/8de0492e-0ee4-5b94-a815-be949938bc1b

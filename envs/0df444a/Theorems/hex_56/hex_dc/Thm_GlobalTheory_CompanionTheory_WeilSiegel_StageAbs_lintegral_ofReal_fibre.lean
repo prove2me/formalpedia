@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_dc.Thm_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_lintegral_ofReal_fibre
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.StageAbs.lintegral_ofReal_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:39.265497+00:00
 -- url     : https://prove2.me/theorems/56dced7a-d381-5467-81d7-0274a0e5ed7e

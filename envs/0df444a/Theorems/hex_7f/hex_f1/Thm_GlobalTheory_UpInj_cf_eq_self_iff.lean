@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f1.Thm_GlobalTheory_UpInj_cf_eq_self_iff
 -- name    : GlobalTheory.UpInj.cf_eq_self_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:17:58.363113+00:00
 -- url     : https://prove2.me/theorems/7ff1c64a-8734-5ea7-808d-2cb4329deebf

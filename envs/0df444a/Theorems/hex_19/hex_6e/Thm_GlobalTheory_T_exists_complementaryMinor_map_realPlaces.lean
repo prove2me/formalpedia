@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6e.Thm_GlobalTheory_T_exists_complementaryMinor_map_realPlaces
 -- name    : GlobalTheory.T.exists_complementaryMinor_map_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:26.130025+00:00
 -- url     : https://prove2.me/theorems/196e77fd-1bbc-58fc-b018-aacf50c30377

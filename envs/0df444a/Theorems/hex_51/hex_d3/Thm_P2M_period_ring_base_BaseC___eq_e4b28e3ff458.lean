@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d3.Thm_P2M_period_ring_base_BaseC___eq_e4b28e3ff458
 -- name    : P2M_period_ring_base_BaseC___eq_e4b28e3ff458
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:06:59.873043+00:00
 -- url     : https://prove2.me/theorems/51d3d33b-cd1d-503c-893a-d5f6f4dc37f7

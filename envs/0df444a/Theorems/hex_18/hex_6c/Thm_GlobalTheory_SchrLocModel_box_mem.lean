@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6c.Thm_GlobalTheory_SchrLocModel_box_mem
 -- name    : GlobalTheory.SchrLocModel.box_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:01.011003+00:00
 -- url     : https://prove2.me/theorems/186c56bc-ada1-56f8-b283-0f45b35b22fb

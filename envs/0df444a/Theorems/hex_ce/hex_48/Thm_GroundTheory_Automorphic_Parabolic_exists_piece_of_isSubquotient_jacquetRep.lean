@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_48.Thm_GroundTheory_Automorphic_Parabolic_exists_piece_of_isSubquotient_jacquetRep
 -- name    : GroundTheory.Automorphic.Parabolic.exists_piece_of_isSubquotient_jacquetRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:47:56.442647+00:00
 -- url     : https://prove2.me/theorems/ce48112e-e934-5d58-9b18-3143fb25332c

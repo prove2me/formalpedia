@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_62.Thm_GlobalTheory_InertUnitOrb_relIndex_transport
 -- name    : GlobalTheory.InertUnitOrb.relIndex_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:31.247862+00:00
 -- url     : https://prove2.me/theorems/ad628f5d-43cf-536b-92f6-28b7995b0233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cc.Thm_UpperTheory_V_Z_Kato_Sym_secEx
 -- name    : UpperTheory.V.Z.Kato.Sym.secEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:13:39.534518+00:00
 -- url     : https://prove2.me/theorems/a7cc1f01-9e62-5d74-975c-df1e0e204280

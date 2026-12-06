@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_16.Thm_GlobalTheory_ArchCM_norm_cfOf_le
 -- name    : GlobalTheory.ArchCM.norm_cfOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:09:17.81855+00:00
 -- url     : https://prove2.me/theorems/e616963c-e359-5e28-ad55-f8381e93eeeb

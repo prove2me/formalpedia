@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_72.Thm_GlobalTheory_SuppDen_norm_mul_le_one_of_dvd
 -- name    : GlobalTheory.SuppDen.norm_mul_le_one_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:46.128219+00:00
 -- url     : https://prove2.me/theorems/dd72b4b0-dc22-51ba-a502-885eb6cdc6d1

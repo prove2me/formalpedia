@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e1.Thm_GlobalTheory_ThKOrthVInt_measure_fundDom_lt_top_smul
 -- name    : GlobalTheory.ThKOrthVInt.measure_fundDom_lt_top_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:05.09494+00:00
 -- url     : https://prove2.me/theorems/47e126c3-3912-5a70-aaee-5813aa5f9d1c

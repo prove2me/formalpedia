@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bd.Thm_UpperTheory_V_Pa_rho1
 -- name    : UpperTheory.V.Pa.rho1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:36.483693+00:00
 -- url     : https://prove2.me/theorems/e0bd29e3-4520-527a-ba66-8517bae03ca0

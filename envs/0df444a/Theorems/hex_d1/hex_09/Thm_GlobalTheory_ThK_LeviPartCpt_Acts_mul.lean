@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_09.Thm_GlobalTheory_ThK_LeviPartCpt_Acts_mul
 -- name    : GlobalTheory.ThK.LeviPartCpt.Acts.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:55.617106+00:00
 -- url     : https://prove2.me/theorems/d109e44e-8dcd-5ed3-be3a-019f9694e87b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3e.Thm_GlobalTheory_ThK_Relat_exists_isometry
 -- name    : GlobalTheory.ThK.Relat.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:24:30.040014+00:00
 -- url     : https://prove2.me/theorems/293e4e6b-d3b2-5cc9-84ff-88cd1fc24a00

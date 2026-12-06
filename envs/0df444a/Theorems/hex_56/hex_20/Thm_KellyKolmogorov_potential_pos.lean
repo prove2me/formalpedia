@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_KellyKolmogorov_potential_pos
 -- name    : KellyKolmogorov.potential_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:43:41.236558+00:00
 -- url     : https://prove2.me/theorems/5620c46f-d2d1-425e-90a6-096f18dafa6e

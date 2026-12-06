@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d3.Thm_GlobalTheory_LocalPure_symplO_wAt
 -- name    : GlobalTheory.LocalPure.symplO_wAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:58.847895+00:00
 -- url     : https://prove2.me/theorems/0bd37762-0dac-5959-b4c5-9d1d2634695f

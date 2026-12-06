@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_61.Thm_GlobalTheory_RaiseGen_fis_sum_right
 -- name    : GlobalTheory.RaiseGen.fis_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:55.374597+00:00
 -- url     : https://prove2.me/theorems/f0611169-0fb2-5770-b1c6-1b72b0219bf6

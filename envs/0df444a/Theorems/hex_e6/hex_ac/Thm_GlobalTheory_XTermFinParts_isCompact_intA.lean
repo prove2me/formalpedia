@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ac.Thm_GlobalTheory_XTermFinParts_isCompact_intA
 -- name    : GlobalTheory.XTermFinParts.isCompact_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:47.46546+00:00
 -- url     : https://prove2.me/theorems/e6aca8db-12b9-5be3-a2f1-b236cf5095be

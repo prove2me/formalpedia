@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b6.Thm_GlobalTheory_FlipRun_isNatDatum_two
 -- name    : GlobalTheory.FlipRun.isNatDatum_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:43.31534+00:00
 -- url     : https://prove2.me/theorems/81b631ff-e87f-5f17-a48b-c58fa24b7376

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8b.Thm_GlobalTheory_TraceLattice_leafData_of_onTie_of_leafSpan
 -- name    : GlobalTheory.TraceLattice.leafData_of_onTie_of_leafSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:22:17.040077+00:00
 -- url     : https://prove2.me/theorems/958b7ab1-660e-56cb-9cbe-8e6406dd7011

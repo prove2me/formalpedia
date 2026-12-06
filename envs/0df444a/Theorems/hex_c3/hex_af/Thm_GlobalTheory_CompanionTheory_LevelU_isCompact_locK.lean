@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_af.Thm_GlobalTheory_CompanionTheory_LevelU_isCompact_locK
 -- name    : GlobalTheory.CompanionTheory.LevelU.isCompact_locK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:17:49.556956+00:00
 -- url     : https://prove2.me/theorems/c3af64ff-9167-5f44-9742-4a862e6fb173

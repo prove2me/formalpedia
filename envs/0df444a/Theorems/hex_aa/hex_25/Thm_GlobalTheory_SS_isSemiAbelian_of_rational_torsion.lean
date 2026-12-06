@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_25.Thm_GlobalTheory_SS_isSemiAbelian_of_rational_torsion
 -- name    : GlobalTheory.SS.isSemiAbelian_of_rational_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:49.738726+00:00
 -- url     : https://prove2.me/theorems/aa25e81e-94a2-57cc-82bb-0b9dcd27e0fd

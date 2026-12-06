@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9b.Thm_GlobalTheory_T_hermitianStepLevel_of_chartFormsLevel
 -- name    : GlobalTheory.T.hermitianStepLevel_of_chartFormsLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:47:40.277425+00:00
 -- url     : https://prove2.me/theorems/2b9b0cbb-feba-5b14-b6cc-58884a87fbaf

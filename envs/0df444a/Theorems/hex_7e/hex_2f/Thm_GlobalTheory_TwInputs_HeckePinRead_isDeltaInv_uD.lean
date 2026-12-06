@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2f.Thm_GlobalTheory_TwInputs_HeckePinRead_isDeltaInv_uD
 -- name    : GlobalTheory.TwInputs.HeckePinRead.isDeltaInv_uD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:26:46.845902+00:00
 -- url     : https://prove2.me/theorems/7e2f6b50-ce70-5f3f-b571-26d26431bfe6

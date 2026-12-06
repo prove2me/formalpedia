@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_GlobalTheory_PointAlg_exists_numberField_point_of_cmLat
 -- name    : GlobalTheory.PointAlg.exists_numberField_point_of_cmLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:29:02.477223+00:00
 -- url     : https://prove2.me/theorems/2af528c7-ef66-417e-8fbe-c89b5ff4d87a

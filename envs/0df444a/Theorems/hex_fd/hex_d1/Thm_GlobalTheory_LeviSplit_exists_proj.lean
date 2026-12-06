@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d1.Thm_GlobalTheory_LeviSplit_exists_proj
 -- name    : GlobalTheory.LeviSplit.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:00.673071+00:00
 -- url     : https://prove2.me/theorems/fdd1bd8c-3b5b-59f4-b8a0-66fc163f15af

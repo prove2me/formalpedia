@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_dd.Thm_GlobalTheory_gfPow_smul_comp_polyOp_eigenSum
 -- name    : GlobalTheory.gfPow_smul_comp_polyOp_eigenSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:45:28.901704+00:00
 -- url     : https://prove2.me/theorems/b5dd9ee0-4e97-5389-a50e-9fd1d0bfd676

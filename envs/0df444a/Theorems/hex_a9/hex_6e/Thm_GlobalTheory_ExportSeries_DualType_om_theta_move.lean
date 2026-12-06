@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6e.Thm_GlobalTheory_ExportSeries_DualType_om_theta_move
 -- name    : GlobalTheory.ExportSeries.DualType.om_theta_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:29.073299+00:00
 -- url     : https://prove2.me/theorems/a96ed3d1-7608-5901-802e-3e22c848c0ef

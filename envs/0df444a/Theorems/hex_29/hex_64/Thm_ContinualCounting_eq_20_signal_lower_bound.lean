@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_64.Thm_ContinualCounting_eq_20_signal_lower_bound
 -- name    : ContinualCounting.eq_20_signal_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:46:30.281203+00:00
 -- url     : https://prove2.me/theorems/296433f6-2ca9-4059-9951-0c9e4efaff78

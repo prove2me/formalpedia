@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3a.Thm_PositivityTheory_ThKG_Loc_levi_inv
 -- name    : PositivityTheory.ThKG.Loc.levi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:28.13026+00:00
 -- url     : https://prove2.me/theorems/663a970f-2c87-52d4-a522-8144b8892ccd

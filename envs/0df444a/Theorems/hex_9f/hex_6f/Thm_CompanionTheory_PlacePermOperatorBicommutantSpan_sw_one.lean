@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6f.Thm_CompanionTheory_PlacePermOperatorBicommutantSpan_sw_one
 -- name    : CompanionTheory.PlacePermOperatorBicommutantSpan.sw_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T15:09:08.300196+00:00
 -- url     : https://prove2.me/theorems/9f6fb86c-832e-527a-ab30-8eaa5afcb50b

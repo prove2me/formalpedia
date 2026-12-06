@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d5.Thm_GlobalTheory_LieVB_toOmega_smul
 -- name    : GlobalTheory.LieVB.toOmega_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:55.428932+00:00
 -- url     : https://prove2.me/theorems/3ad594e9-1db6-5fa2-a274-03db710a3f6b

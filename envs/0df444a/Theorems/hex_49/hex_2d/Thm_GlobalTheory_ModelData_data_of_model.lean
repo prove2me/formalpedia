@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2d.Thm_GlobalTheory_ModelData_data_of_model
 -- name    : GlobalTheory.ModelData.data_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:09:01.533227+00:00
 -- url     : https://prove2.me/theorems/492d55da-2ff3-50fd-b383-dc9dce4c073f

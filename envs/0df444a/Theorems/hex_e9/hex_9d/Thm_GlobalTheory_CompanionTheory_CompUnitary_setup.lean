@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_GlobalTheory_CompanionTheory_CompUnitary_setup
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:08.467377+00:00
 -- url     : https://prove2.me/theorems/e99def89-4174-5b64-b0e2-d6b2c8ad0358

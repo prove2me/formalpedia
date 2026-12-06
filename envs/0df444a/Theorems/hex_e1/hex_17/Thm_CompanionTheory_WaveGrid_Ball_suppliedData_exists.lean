@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_17.Thm_CompanionTheory_WaveGrid_Ball_suppliedData_exists
 -- name    : CompanionTheory.WaveGrid.Ball.suppliedData_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:13.861613+00:00
 -- url     : https://prove2.me/theorems/e117072b-e3dd-511f-9eab-76d097903cb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_dc.Thm_GlobalTheory_CompanionTheory_ProdLen_prodFinLen
 -- name    : GlobalTheory.CompanionTheory.ProdLen.prodFinLen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:04:04.662552+00:00
 -- url     : https://prove2.me/theorems/6cdc4b6a-ee01-5723-9aca-9a1d7a2c44bf

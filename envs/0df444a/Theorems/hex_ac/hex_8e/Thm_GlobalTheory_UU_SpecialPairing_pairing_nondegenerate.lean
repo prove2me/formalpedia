@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8e.Thm_GlobalTheory_UU_SpecialPairing_pairing_nondegenerate
 -- name    : GlobalTheory.UU.SpecialPairing.pairing_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:46:58.611262+00:00
 -- url     : https://prove2.me/theorems/ac8e68cf-d256-5f83-afc0-50853f787062

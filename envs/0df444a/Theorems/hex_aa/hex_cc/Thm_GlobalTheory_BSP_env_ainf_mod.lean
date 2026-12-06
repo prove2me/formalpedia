@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cc.Thm_GlobalTheory_BSP_env_ainf_mod
 -- name    : GlobalTheory.BSP.env_ainf_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:13:49.185296+00:00
 -- url     : https://prove2.me/theorems/aaccf0cb-9e42-5848-b83a-a0a304c8c99a

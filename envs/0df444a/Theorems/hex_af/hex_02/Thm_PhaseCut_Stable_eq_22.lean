@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_02.Thm_PhaseCut_Stable_eq_22
 -- name    : PhaseCut.Stable.eq_22
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:40:32.089833+00:00
 -- url     : https://prove2.me/theorems/af02af3f-9fab-4dbd-a895-b150054b5cde

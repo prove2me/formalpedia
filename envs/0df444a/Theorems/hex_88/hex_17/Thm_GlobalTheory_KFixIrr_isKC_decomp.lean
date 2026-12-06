@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_17.Thm_GlobalTheory_KFixIrr_isKC_decomp
 -- name    : GlobalTheory.KFixIrr.isKC_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:14:36.074482+00:00
 -- url     : https://prove2.me/theorems/881770b3-ee5c-5813-8337-f1d89374d27e

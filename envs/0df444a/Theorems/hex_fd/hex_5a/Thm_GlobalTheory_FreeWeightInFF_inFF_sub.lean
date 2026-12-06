@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5a.Thm_GlobalTheory_FreeWeightInFF_inFF_sub
 -- name    : GlobalTheory.FreeWeightInFF.inFF_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:54:43.185565+00:00
 -- url     : https://prove2.me/theorems/fd5a45c2-3422-5893-9345-75afe38ef7ab

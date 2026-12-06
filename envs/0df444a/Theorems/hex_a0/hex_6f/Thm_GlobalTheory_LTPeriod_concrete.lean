@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6f.Thm_GlobalTheory_LTPeriod_concrete
 -- name    : GlobalTheory.LTPeriod.concrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:40:27.241481+00:00
 -- url     : https://prove2.me/theorems/a06f7db9-b7f1-5d37-8c6d-6b8ea424572b

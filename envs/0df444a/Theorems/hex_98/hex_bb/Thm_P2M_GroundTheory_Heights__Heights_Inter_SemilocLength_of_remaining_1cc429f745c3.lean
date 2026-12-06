@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_Inter_SemilocLength_of_remaining_1cc429f745c3
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SemilocLength_of_remaining_1cc429f745c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:36.467995+00:00
 -- url     : https://prove2.me/theorems/98bb37ad-7562-5f26-9fe8-567aa22919f0

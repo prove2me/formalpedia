@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_df.Thm_GlobalTheory_MomOneGap_oneLength_moment_lowestType_largeGap
 -- name    : GlobalTheory.MomOneGap.oneLength_moment_lowestType_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:19:04.787827+00:00
 -- url     : https://prove2.me/theorems/90df05c5-c40c-5c1f-8d7f-f4a7d0e6be94

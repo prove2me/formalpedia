@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b6.Thm_GlobalTheory_ExportSeries_DualType_dualTypeVacuumScalar_div_levelScalar
 -- name    : GlobalTheory.ExportSeries.DualType.dualTypeVacuumScalar_div_levelScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:46.771854+00:00
 -- url     : https://prove2.me/theorems/b2b6781e-c397-5989-9ce8-7fed898c5bb3

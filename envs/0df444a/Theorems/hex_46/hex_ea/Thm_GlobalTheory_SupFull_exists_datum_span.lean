@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ea.Thm_GlobalTheory_SupFull_exists_datum_span
 -- name    : GlobalTheory.SupFull.exists_datum_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:22:33.151263+00:00
 -- url     : https://prove2.me/theorems/46ea55da-95c3-5e2e-b889-dd341755a459

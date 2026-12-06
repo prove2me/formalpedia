@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6c.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_nb_neg_mul
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.nb_neg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:55:48.78022+00:00
 -- url     : https://prove2.me/theorems/e26c62e0-f8c4-50cd-8b08-71e9c127a0c9

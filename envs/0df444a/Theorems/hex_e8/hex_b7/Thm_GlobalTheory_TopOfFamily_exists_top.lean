@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b7.Thm_GlobalTheory_TopOfFamily_exists_top
 -- name    : GlobalTheory.TopOfFamily.exists_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:17:59.982149+00:00
 -- url     : https://prove2.me/theorems/e8b7689e-820c-5b5c-8d97-fc058a43c698

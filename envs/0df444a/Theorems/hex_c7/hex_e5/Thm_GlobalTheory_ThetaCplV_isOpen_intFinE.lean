@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e5.Thm_GlobalTheory_ThetaCplV_isOpen_intFinE
 -- name    : GlobalTheory.ThetaCplV.isOpen_intFinE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:50.632884+00:00
 -- url     : https://prove2.me/theorems/c7e59ace-f29f-5f85-9c81-def35270bc01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5f.Thm_GlobalTheory_UAut_ConstAut_realLine_zero
 -- name    : GlobalTheory.UAut.ConstAut.realLine_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:14.503803+00:00
 -- url     : https://prove2.me/theorems/975f6ec6-6675-55e3-aff5-5b557529b18f

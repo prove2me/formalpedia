@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9c.Thm_GroundTheory_Arith_SchemeCoh_finiteH_of_supportedIn
 -- name    : GroundTheory.Arith.SchemeCoh.finiteH_of_supportedIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:14:30.813954+00:00
 -- url     : https://prove2.me/theorems/c49c7439-0294-5c80-9ea7-457c7eb13e81

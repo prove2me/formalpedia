@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b5.Thm_GlobalTheory_T_weil_deligne_above
 -- name    : GlobalTheory.T.weil_deligne_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:35.29296+00:00
 -- url     : https://prove2.me/theorems/c8b52816-8ff4-5b0b-9219-88987a99a3b2

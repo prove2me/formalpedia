@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e4.Thm_GlobalTheory_Mem_IsotPart_exists_isEigOf_of_vec
 -- name    : GlobalTheory.Mem.IsotPart.exists_isEigOf_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:23:08.418105+00:00
 -- url     : https://prove2.me/theorems/ebe49408-eab2-5670-9718-d59d5cc7579d

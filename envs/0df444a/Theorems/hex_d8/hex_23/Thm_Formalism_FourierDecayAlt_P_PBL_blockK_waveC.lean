@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_23.Thm_Formalism_FourierDecayAlt_P_PBL_blockK_waveC
 -- name    : Formalism.FourierDecayAlt.P.PBL.blockK_waveC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:07:32.089081+00:00
 -- url     : https://prove2.me/theorems/d823bff4-a3b8-5cac-89c9-cea19bb191dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_43.Thm_GlobalTheory_MixedLagrX_exists_ratLagr
 -- name    : GlobalTheory.MixedLagrX.exists_ratLagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:35.167622+00:00
 -- url     : https://prove2.me/theorems/1a43a0bb-b7be-54e7-94d8-b42968dc253f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_58.Thm_GlobalTheory_HoweD_deriv_charD
 -- name    : GlobalTheory.HoweD.deriv_charD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:42:45.718483+00:00
 -- url     : https://prove2.me/theorems/c05870b9-1515-58e5-8a43-25eef7888655

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3b.Thm_GlobalTheory_UAut_ConstAut_hasDerivAt_foldr
 -- name    : GlobalTheory.UAut.ConstAut.hasDerivAt_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:31.757172+00:00
 -- url     : https://prove2.me/theorems/143bbed4-6f9e-5a8f-ae34-b73a7cb15cba

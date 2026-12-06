@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f2.Thm_GlobalTheory_BCT_UnitStable_exists_cyclic
 -- name    : GlobalTheory.BCT.UnitStable.exists_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:44.119899+00:00
 -- url     : https://prove2.me/theorems/40f2930c-30f5-5c0e-9ef5-cbbc5baa3d41

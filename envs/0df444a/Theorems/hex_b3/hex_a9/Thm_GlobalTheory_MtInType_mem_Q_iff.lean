@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a9.Thm_GlobalTheory_MtInType_mem_Q_iff
 -- name    : GlobalTheory.MtInType.mem_Q_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:59.166971+00:00
 -- url     : https://prove2.me/theorems/b3a9940f-6dfe-58eb-8eaa-251ec96d7d5e

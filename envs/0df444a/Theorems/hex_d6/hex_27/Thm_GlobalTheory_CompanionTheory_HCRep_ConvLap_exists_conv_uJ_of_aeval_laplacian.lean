@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_27.Thm_GlobalTheory_CompanionTheory_HCRep_ConvLap_exists_conv_uJ_of_aeval_laplacian
 -- name    : GlobalTheory.CompanionTheory.HCRep.ConvLap.exists_conv_uJ_of_aeval_laplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:32.427246+00:00
 -- url     : https://prove2.me/theorems/d6278290-7832-552e-aa0b-48860226d955

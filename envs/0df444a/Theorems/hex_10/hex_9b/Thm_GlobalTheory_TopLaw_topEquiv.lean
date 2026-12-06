@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9b.Thm_GlobalTheory_TopLaw_topEquiv
 -- name    : GlobalTheory.TopLaw.topEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:21:04.502558+00:00
 -- url     : https://prove2.me/theorems/109bf5a8-ea97-545c-b4c5-8cc60ec9d46c

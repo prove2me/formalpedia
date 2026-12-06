@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ab.Thm_GlobalTheory_SuppDen_norm_le_one_iff_mem
 -- name    : GlobalTheory.SuppDen.norm_le_one_iff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:33.084578+00:00
 -- url     : https://prove2.me/theorems/3dab4d4b-81ef-542e-9b5f-4a7c57e97a29

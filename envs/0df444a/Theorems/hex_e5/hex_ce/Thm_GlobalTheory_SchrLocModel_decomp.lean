@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ce.Thm_GlobalTheory_SchrLocModel_decomp
 -- name    : GlobalTheory.SchrLocModel.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:27.528102+00:00
 -- url     : https://prove2.me/theorems/e5cea9cb-292d-56ca-ae7d-f616b467e06f

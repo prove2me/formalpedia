@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ae.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_PhMuFree_phMu_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.PhMuFree.phMu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:41.82675+00:00
 -- url     : https://prove2.me/theorems/40aec3b5-baf2-57f0-a3e4-ccbc3c40b012

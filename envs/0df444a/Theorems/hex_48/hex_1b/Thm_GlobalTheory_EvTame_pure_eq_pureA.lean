@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1b.Thm_GlobalTheory_EvTame_pure_eq_pureA
 -- name    : GlobalTheory.EvTame.pure_eq_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:02.949621+00:00
 -- url     : https://prove2.me/theorems/481b75f7-15a9-5108-8d19-a12ae9dd2917

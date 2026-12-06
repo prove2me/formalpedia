@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6c.Thm_GlobalTheory_TrUnitLat_eventually_mem_intLoc_iff_coordEquiv_mem_all
 -- name    : GlobalTheory.TrUnitLat.eventually_mem_intLoc_iff_coordEquiv_mem_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:01.049091+00:00
 -- url     : https://prove2.me/theorems/086cd33b-2ece-5cda-aba4-e2692cdc11af

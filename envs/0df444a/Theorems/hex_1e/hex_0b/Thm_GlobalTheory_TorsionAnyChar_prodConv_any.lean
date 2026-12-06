@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0b.Thm_GlobalTheory_TorsionAnyChar_prodConv_any
 -- name    : GlobalTheory.TorsionAnyChar.prodConv_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:17.852213+00:00
 -- url     : https://prove2.me/theorems/1e0bb854-98b1-52a0-8815-949ceb76dba1

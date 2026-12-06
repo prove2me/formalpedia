@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_91.Thm_GlobalTheory_Core_Rk_TopLift_valAt_atTau
 -- name    : GlobalTheory.Core.Rk.TopLift.valAt_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:25.267826+00:00
 -- url     : https://prove2.me/theorems/1591f721-12fa-56b0-96c3-f183dd0435bb

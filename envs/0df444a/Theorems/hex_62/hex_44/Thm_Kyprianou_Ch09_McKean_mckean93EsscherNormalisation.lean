@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_44.Thm_Kyprianou_Ch09_McKean_mckean93EsscherNormalisation
 -- name    : Kyprianou.Ch09.McKean.mckean93EsscherNormalisation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-06T04:24:50.998491+00:00
 -- url     : https://prove2.me/theorems/62440d90-25e0-52f0-9995-aa28271fca08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_SabModel_exists_sab_model
 -- name    : GlobalTheory.CompanionTheory.Ar.SabModel.exists_sab_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:07:32.830481+00:00
 -- url     : https://prove2.me/theorems/3f733316-89a9-567b-9f1c-55bfbae00db8

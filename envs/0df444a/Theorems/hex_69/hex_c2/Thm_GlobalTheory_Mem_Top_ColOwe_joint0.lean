@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c2.Thm_GlobalTheory_Mem_Top_ColOwe_joint0
 -- name    : GlobalTheory.Mem.Top.ColOwe.joint0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:15.958772+00:00
 -- url     : https://prove2.me/theorems/69c268df-9d7d-5e08-98b2-c89828c6f0cc

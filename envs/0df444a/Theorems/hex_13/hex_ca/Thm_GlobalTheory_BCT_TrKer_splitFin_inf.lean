@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ca.Thm_GlobalTheory_BCT_TrKer_splitFin_inf
 -- name    : GlobalTheory.BCT.TrKer.splitFin_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:43.021212+00:00
 -- url     : https://prove2.me/theorems/13cad623-4c86-57d7-b753-88760984914e

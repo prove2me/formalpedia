@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_79.Thm_GlobalTheory_CompanionTheory_CompUnitary_isUnitarisable_of_embedding
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.isUnitarisable_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:55.044638+00:00
 -- url     : https://prove2.me/theorems/d6793354-dd38-5c94-94d7-da21f416983c

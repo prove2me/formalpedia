@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_97.Thm_UpperTheory_siegelLevi_block_aeval_stable
 -- name    : UpperTheory.siegelLevi_block_aeval_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:13:02.638774+00:00
 -- url     : https://prove2.me/theorems/c4975515-6dc3-5bab-b160-ffdef8482ea7

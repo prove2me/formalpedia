@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_73.Thm_GlobalTheory_MixedLagr_rat_first_zero_dim
 -- name    : GlobalTheory.MixedLagr.rat_first_zero_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:56.725683+00:00
 -- url     : https://prove2.me/theorems/76734adb-17f5-5720-9f7b-5e5ebd66a397

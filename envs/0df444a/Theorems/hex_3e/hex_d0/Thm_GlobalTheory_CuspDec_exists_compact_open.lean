@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d0.Thm_GlobalTheory_CuspDec_exists_compact_open
 -- name    : GlobalTheory.CuspDec.exists_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:21.383417+00:00
 -- url     : https://prove2.me/theorems/3ed08d93-6909-58ed-802a-c41de6d9e8c6

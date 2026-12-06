@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_77.Thm_GlobalTheory_BCT_GlobLev_eventually_locU_mem
 -- name    : GlobalTheory.BCT.GlobLev.eventually_locU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:50.238146+00:00
 -- url     : https://prove2.me/theorems/f17738f4-4cc3-5111-a45c-f2e41443e5cd

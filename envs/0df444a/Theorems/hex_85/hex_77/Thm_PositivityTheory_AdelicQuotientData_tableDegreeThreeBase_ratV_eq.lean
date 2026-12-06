@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_77.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_ratV_eq
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.ratV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:24.181781+00:00
 -- url     : https://prove2.me/theorems/85773697-fd43-5ac2-b5b3-0dca9c7fda57

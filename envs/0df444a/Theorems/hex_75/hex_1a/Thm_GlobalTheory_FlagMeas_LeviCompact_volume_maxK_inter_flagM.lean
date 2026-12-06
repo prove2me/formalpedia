@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1a.Thm_GlobalTheory_FlagMeas_LeviCompact_volume_maxK_inter_flagM
 -- name    : GlobalTheory.FlagMeas.LeviCompact.volume_maxK_inter_flagM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:48:06.06475+00:00
 -- url     : https://prove2.me/theorems/751ab6b6-a390-51d5-9e31-f0093d3e0371

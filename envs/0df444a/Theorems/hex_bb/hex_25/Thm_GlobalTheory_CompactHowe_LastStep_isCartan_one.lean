@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_25.Thm_GlobalTheory_CompactHowe_LastStep_isCartan_one
 -- name    : GlobalTheory.CompactHowe.LastStep.isCartan_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:00:49.586781+00:00
 -- url     : https://prove2.me/theorems/bb256281-3ebb-5b51-8aa7-efecad49aa65

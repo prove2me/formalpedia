@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Reg_section_dvd_of_torsVal
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Reg.section_dvd_of_torsVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:57:06.117792+00:00
 -- url     : https://prove2.me/theorems/4c606450-735a-5b8f-9796-9c50c1fa5068

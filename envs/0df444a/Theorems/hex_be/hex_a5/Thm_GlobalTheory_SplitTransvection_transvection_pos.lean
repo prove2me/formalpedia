@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a5.Thm_GlobalTheory_SplitTransvection_transvection_pos
 -- name    : GlobalTheory.SplitTransvection.transvection_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:55:19.300412+00:00
 -- url     : https://prove2.me/theorems/bea5d072-f803-5dd5-aacf-8368bcebe3ee

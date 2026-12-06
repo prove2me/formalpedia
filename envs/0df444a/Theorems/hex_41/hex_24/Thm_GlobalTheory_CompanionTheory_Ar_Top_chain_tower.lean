@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_24.Thm_GlobalTheory_CompanionTheory_Ar_Top_chain_tower
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.chain_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:51:34.098252+00:00
 -- url     : https://prove2.me/theorems/4124a354-2057-5937-b0b6-b111078221c4

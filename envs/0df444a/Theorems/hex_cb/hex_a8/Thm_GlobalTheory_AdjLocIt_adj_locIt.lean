@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_GlobalTheory_AdjLocIt_adj_locIt
 -- name    : GlobalTheory.AdjLocIt.adj_locIt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:47:11.029561+00:00
 -- url     : https://prove2.me/theorems/cba8a510-6d84-5522-aaff-e037fd71f3cf

@@ -16928,11 +16928,11 @@
 {"parent": "FuchsThesis.Fidelity.eq_3_67", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Fidelity.eq_3_67", "child": "WildeQIT_traceDist", "via": ["solution"]}
 {"parent": "FuchsThesis.Fidelity.eq_3_67", "child": "WildeQIT_traceNorm", "via": ["solution"]}
-{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_bhattacharyya", "via": ["statement"]}
-{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_outcomeDist", "via": ["statement"]}
-{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_qBhattacharyya", "via": ["statement"]}
-{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_bhattacharyya", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_outcomeDist", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "FuchsVdGraaf_qBhattacharyya", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Fidelity.eq_3_82", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Fidelity.polar_attainer", "child": "QAlgorithms_Papers_Independent_Information100_P50", "via": ["solution"]}
 {"parent": "FuchsThesis.Fidelity.polar_attainer", "child": "WildeQIT.Purification.exists_unitary_eq_mul_of_mul_conjTranspose_eq", "via": ["solution"]}
 {"parent": "FuchsThesis.Fidelity.polar_attainer", "child": "WildeQIT_IsDensityOperator", "via": ["solution"]}

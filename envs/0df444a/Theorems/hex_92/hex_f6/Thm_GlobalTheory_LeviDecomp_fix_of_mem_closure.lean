@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f6.Thm_GlobalTheory_LeviDecomp_fix_of_mem_closure
 -- name    : GlobalTheory.LeviDecomp.fix_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:43.628439+00:00
 -- url     : https://prove2.me/theorems/92f60f11-bce9-5cf1-9cd8-ca0088d3036b

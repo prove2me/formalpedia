@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6a.Thm_GlobalTheory_NL_WCont_letterwise
 -- name    : GlobalTheory.NL.WCont.letterwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:26.754484+00:00
 -- url     : https://prove2.me/theorems/456aa8ef-18dc-590a-91d0-39114eb7e61c

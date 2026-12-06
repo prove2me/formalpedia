@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5e.Thm_GlobalTheory_DownLift_SplitGen_isHalf_place_right
 -- name    : GlobalTheory.DownLift.SplitGen.isHalf_place_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:33.723996+00:00
 -- url     : https://prove2.me/theorems/d65e6346-3096-57b3-8d42-97b1dcf6f944

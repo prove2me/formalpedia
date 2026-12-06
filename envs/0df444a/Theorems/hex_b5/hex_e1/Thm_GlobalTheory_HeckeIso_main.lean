@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e1.Thm_GlobalTheory_HeckeIso_main
 -- name    : GlobalTheory.HeckeIso.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:41:40.670034+00:00
 -- url     : https://prove2.me/theorems/b5e106c3-14c6-59f7-830b-7dff9c423052

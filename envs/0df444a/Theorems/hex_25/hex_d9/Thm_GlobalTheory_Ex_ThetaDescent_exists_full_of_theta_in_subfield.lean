@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d9.Thm_GlobalTheory_Ex_ThetaDescent_exists_full_of_theta_in_subfield
 -- name    : GlobalTheory.Ex.ThetaDescent.exists_full_of_theta_in_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:44:56.003351+00:00
 -- url     : https://prove2.me/theorems/25d9e58a-a23e-5846-bd36-193aa4f750fa

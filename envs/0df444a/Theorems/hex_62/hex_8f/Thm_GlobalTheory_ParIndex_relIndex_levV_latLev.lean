@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8f.Thm_GlobalTheory_ParIndex_relIndex_levV_latLev
 -- name    : GlobalTheory.ParIndex.relIndex_levV_latLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:30:42.799549+00:00
 -- url     : https://prove2.me/theorems/628f873d-5d9a-5f6e-82f4-312767a7362b

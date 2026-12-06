@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_98.Thm_GlobalTheory_PlaneProj_incM_transpose
 -- name    : GlobalTheory.PlaneProj.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:34.818321+00:00
 -- url     : https://prove2.me/theorems/6f98ae98-98c3-54a4-b6da-25a2b9b4c987

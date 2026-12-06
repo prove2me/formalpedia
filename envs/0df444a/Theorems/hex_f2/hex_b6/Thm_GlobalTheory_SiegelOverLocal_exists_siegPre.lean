@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b6.Thm_GlobalTheory_SiegelOverLocal_exists_siegPre
 -- name    : GlobalTheory.SiegelOverLocal.exists_siegPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:29:35.997694+00:00
 -- url     : https://prove2.me/theorems/f2b6374f-5969-5b37-a633-ca2c46bfadab

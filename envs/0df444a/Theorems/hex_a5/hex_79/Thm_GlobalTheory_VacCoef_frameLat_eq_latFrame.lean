@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_79.Thm_GlobalTheory_VacCoef_frameLat_eq_latFrame
 -- name    : GlobalTheory.VacCoef.frameLat_eq_latFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:42.540477+00:00
 -- url     : https://prove2.me/theorems/a579947f-afb5-52d0-bfbc-d5aec45dde20

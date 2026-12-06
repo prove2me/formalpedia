@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d9.Thm_GlobalTheory_SympGen_main
 -- name    : GlobalTheory.SympGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:11:33.7212+00:00
 -- url     : https://prove2.me/theorems/e8d959cf-244e-5ada-be34-7bfc6fafaaa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1c.Thm_PositivityTheory_ThKOwn_KPol_hasDerivAt_hl
 -- name    : PositivityTheory.ThKOwn.KPol.hasDerivAt_hl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:59.202731+00:00
 -- url     : https://prove2.me/theorems/791c5cc0-9a52-543e-b997-48645ba93ed0

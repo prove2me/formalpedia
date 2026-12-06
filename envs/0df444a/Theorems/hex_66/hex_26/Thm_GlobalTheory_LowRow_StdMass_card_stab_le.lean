@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_26.Thm_GlobalTheory_LowRow_StdMass_card_stab_le
 -- name    : GlobalTheory.LowRow.StdMass.card_stab_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:45.652899+00:00
 -- url     : https://prove2.me/theorems/662670d6-4997-5c64-b60a-e2343bb7246a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3d.Thm_GlobalTheory_UnramifiedClosure_closure_baseChange
 -- name    : GlobalTheory.UnramifiedClosure.closure_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:57.414864+00:00
 -- url     : https://prove2.me/theorems/4b3da041-f3e0-5307-a288-40d4b8dd22eb

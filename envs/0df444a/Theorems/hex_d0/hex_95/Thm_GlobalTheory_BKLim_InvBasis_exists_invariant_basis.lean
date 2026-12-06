@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_95.Thm_GlobalTheory_BKLim_InvBasis_exists_invariant_basis
 -- name    : GlobalTheory.BKLim.InvBasis.exists_invariant_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:10:45.033962+00:00
 -- url     : https://prove2.me/theorems/d095288c-5cb2-5cec-abc2-41f2050d68fb

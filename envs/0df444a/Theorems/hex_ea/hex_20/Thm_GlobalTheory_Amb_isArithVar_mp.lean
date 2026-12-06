@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_20.Thm_GlobalTheory_Amb_isArithVar_mp
 -- name    : GlobalTheory.Amb.isArithVar_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:55:56.047215+00:00
 -- url     : https://prove2.me/theorems/ea20611c-5e31-5797-a751-024cc143da4e

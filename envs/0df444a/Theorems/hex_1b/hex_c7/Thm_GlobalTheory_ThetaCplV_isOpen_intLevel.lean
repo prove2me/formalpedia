@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c7.Thm_GlobalTheory_ThetaCplV_isOpen_intLevel
 -- name    : GlobalTheory.ThetaCplV.isOpen_intLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:07.853773+00:00
 -- url     : https://prove2.me/theorems/1bc7ef44-03d9-54cc-84c8-1aab56456020

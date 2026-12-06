@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b2.Thm_GlobalTheory_TwistThetaMean_mean_continuous_periodic
 -- name    : GlobalTheory.TwistThetaMean.mean_continuous_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:45.448909+00:00
 -- url     : https://prove2.me/theorems/b1b20324-8800-528e-8134-2c3e0a5b3206

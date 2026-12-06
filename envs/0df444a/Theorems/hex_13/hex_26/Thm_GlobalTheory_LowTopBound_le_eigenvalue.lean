@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_26.Thm_GlobalTheory_LowTopBound_le_eigenvalue
 -- name    : GlobalTheory.LowTopBound.le_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:56.239133+00:00
 -- url     : https://prove2.me/theorems/1326576b-a974-5bc2-b2ef-beaa7c3cfdbb

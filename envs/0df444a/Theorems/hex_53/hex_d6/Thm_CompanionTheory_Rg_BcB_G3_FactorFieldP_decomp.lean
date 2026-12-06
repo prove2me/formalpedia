@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d6.Thm_CompanionTheory_Rg_BcB_G3_FactorFieldP_decomp
 -- name    : CompanionTheory.Rg.BcB.G3.FactorFieldP.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:06:09.511539+00:00
 -- url     : https://prove2.me/theorems/53d62088-4e3e-5712-b422-e2e280bc3d57

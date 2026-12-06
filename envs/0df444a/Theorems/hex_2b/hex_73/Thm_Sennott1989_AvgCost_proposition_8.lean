@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_73.Thm_Sennott1989_AvgCost_proposition_8
 -- name    : Sennott1989.AvgCost.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:43:07.349837+00:00
 -- url     : https://prove2.me/theorems/2b73ce57-d138-43fc-bdf0-99415f7e2c18

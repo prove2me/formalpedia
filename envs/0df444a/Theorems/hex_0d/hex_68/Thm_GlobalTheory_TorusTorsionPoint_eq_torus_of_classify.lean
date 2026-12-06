@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_68.Thm_GlobalTheory_TorusTorsionPoint_eq_torus_of_classify
 -- name    : GlobalTheory.TorusTorsionPoint.eq_torus_of_classify
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:59.904236+00:00
 -- url     : https://prove2.me/theorems/0d68f8dd-bd73-5714-8bdb-97c65adc36cf

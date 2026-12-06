@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_30.Thm_GlobalTheory_NL_LatLevel_lattice_at_level
 -- name    : GlobalTheory.NL.LatLevel.lattice_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:42:53.087031+00:00
 -- url     : https://prove2.me/theorems/3630ae8a-32e9-562d-8a02-912e2795c437

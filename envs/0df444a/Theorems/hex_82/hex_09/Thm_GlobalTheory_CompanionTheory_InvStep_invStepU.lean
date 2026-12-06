@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_09.Thm_GlobalTheory_CompanionTheory_InvStep_invStepU
 -- name    : GlobalTheory.CompanionTheory.InvStep.invStepU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:12:07.147095+00:00
 -- url     : https://prove2.me/theorems/8209e833-78e7-5635-b164-68af4fc6ab4e

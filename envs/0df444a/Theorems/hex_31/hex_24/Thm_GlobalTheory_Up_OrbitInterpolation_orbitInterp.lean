@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_24.Thm_GlobalTheory_Up_OrbitInterpolation_orbitInterp
 -- name    : GlobalTheory.Up.OrbitInterpolation.orbitInterp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:11:15.65541+00:00
 -- url     : https://prove2.me/theorems/3124df84-ba5d-54b6-9494-505986930b1f

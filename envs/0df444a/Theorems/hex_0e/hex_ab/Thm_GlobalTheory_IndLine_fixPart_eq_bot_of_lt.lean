@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ab.Thm_GlobalTheory_IndLine_fixPart_eq_bot_of_lt
 -- name    : GlobalTheory.IndLine.fixPart_eq_bot_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:37.258967+00:00
 -- url     : https://prove2.me/theorems/0eabb3e4-73ed-59a7-b774-2f9d61e48bea

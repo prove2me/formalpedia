@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ec.Thm_GlobalTheory_CompanionTheory_Ar_Top_eval_formPoly_none_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.eval_formPoly_none_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:48.042055+00:00
 -- url     : https://prove2.me/theorems/64ec455c-1cdd-501f-9173-e3bcceee9601

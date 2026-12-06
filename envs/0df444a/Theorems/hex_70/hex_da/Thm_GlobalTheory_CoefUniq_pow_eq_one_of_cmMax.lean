@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_da.Thm_GlobalTheory_CoefUniq_pow_eq_one_of_cmMax
 -- name    : GlobalTheory.CoefUniq.pow_eq_one_of_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:59.420904+00:00
 -- url     : https://prove2.me/theorems/70daa719-8237-584f-a0c2-4ffb67f19458

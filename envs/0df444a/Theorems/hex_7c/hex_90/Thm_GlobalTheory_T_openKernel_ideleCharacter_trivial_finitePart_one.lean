@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_90.Thm_GlobalTheory_T_openKernel_ideleCharacter_trivial_finitePart_one
 -- name    : GlobalTheory.T.openKernel_ideleCharacter_trivial_finitePart_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:14.325115+00:00
 -- url     : https://prove2.me/theorems/7c903b0b-6078-50f9-a58f-34b9fd964fd8

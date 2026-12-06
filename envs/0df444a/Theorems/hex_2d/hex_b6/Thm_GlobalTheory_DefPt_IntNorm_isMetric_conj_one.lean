@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b6.Thm_GlobalTheory_DefPt_IntNorm_isMetric_conj_one
 -- name    : GlobalTheory.DefPt.IntNorm.isMetric_conj_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:40.41837+00:00
 -- url     : https://prove2.me/theorems/2db6444a-ea31-582c-a658-a0b5d1891759

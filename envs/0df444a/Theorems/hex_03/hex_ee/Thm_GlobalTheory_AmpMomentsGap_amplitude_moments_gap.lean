@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ee.Thm_GlobalTheory_AmpMomentsGap_amplitude_moments_gap
 -- name    : GlobalTheory.AmpMomentsGap.amplitude_moments_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:12:53.525185+00:00
 -- url     : https://prove2.me/theorems/03ee1126-5632-5bb3-9f7c-536724057565

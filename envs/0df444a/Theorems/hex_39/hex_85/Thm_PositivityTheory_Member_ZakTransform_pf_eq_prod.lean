@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_85.Thm_PositivityTheory_Member_ZakTransform_pf_eq_prod
 -- name    : PositivityTheory.Member.ZakTransform.pf_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:13.287074+00:00
 -- url     : https://prove2.me/theorems/39856284-3c47-5e00-b348-55df8c134c93

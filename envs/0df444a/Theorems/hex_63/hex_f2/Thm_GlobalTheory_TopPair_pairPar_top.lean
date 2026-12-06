@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f2.Thm_GlobalTheory_TopPair_pairPar_top
 -- name    : GlobalTheory.TopPair.pairPar_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:32.926764+00:00
 -- url     : https://prove2.me/theorems/63f2d83a-6787-5def-af2f-648ed1c6f2e4

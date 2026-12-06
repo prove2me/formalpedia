@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f3.Thm_GlobalTheory_WachQN_qN_of_admitted
 -- name    : GlobalTheory.WachQN.qN_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:25:54.486749+00:00
 -- url     : https://prove2.me/theorems/0ef39fb1-456b-55fd-beba-20cee525343d

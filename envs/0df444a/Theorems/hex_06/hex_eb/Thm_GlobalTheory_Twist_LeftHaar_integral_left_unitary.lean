@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_eb.Thm_GlobalTheory_Twist_LeftHaar_integral_left_unitary
 -- name    : GlobalTheory.Twist.LeftHaar.integral_left_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:24.848229+00:00
 -- url     : https://prove2.me/theorems/06ebcb38-9754-562a-9659-599dfcf37853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_07.Thm_GlobalTheory_AmpNormalGap_amp_eq_smul_normalised_gap
 -- name    : GlobalTheory.AmpNormalGap.amp_eq_smul_normalised_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:12:00.300308+00:00
 -- url     : https://prove2.me/theorems/180756de-bc56-5856-8db2-e194a9798bab

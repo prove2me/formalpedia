@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_55.Thm_GlobalTheory_ThKLineCusp_incM_col_mulVec
 -- name    : GlobalTheory.ThKLineCusp.incM_col_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:04.116953+00:00
 -- url     : https://prove2.me/theorems/9b553a24-8b82-569d-8f41-855663e748f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d1.Thm_P2M_GlobalTheory_NL_PoleCrys_exists_disc__cabf46d3508a
 -- name    : P2M_GlobalTheory_NL_PoleCrys_exists_disc__cabf46d3508a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:37:39.980163+00:00
 -- url     : https://prove2.me/theorems/64d1accf-7054-5494-9dba-f0b06fc9188c

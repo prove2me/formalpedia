@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_89.Thm_GlobalTheory_LowTopBound_scalar_of_ne_bot
 -- name    : GlobalTheory.LowTopBound.scalar_of_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:44.652596+00:00
 -- url     : https://prove2.me/theorems/828903b3-0198-56b5-bd6e-8b93ab7c9ae7

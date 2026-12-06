@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f4.Thm_GlobalTheory_TwistTie_value_ratio
 -- name    : GlobalTheory.TwistTie.value_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:16.616791+00:00
 -- url     : https://prove2.me/theorems/20f4d530-9cab-5823-b75a-0efc9746c25a

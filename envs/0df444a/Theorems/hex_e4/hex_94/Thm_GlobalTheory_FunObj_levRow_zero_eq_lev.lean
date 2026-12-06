@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_94.Thm_GlobalTheory_FunObj_levRow_zero_eq_lev
 -- name    : GlobalTheory.FunObj.levRow_zero_eq_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:03:30.774203+00:00
 -- url     : https://prove2.me/theorems/e4943f86-8b49-5e34-8a56-0b79e9370cfe

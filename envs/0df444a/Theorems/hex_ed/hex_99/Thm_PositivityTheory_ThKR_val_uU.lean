@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_99.Thm_PositivityTheory_ThKR_val_uU
 -- name    : PositivityTheory.ThKR.val_uU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:16.349053+00:00
 -- url     : https://prove2.me/theorems/ed99d705-6b64-5330-b939-6c15e135b015

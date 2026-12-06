@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_81.Thm_GlobalTheory_SingleDatum_MovedLevel_inv_smul_nsmul
 -- name    : GlobalTheory.SingleDatum.MovedLevel.inv_smul_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:04.048636+00:00
 -- url     : https://prove2.me/theorems/06817056-9f6d-553a-b144-ef2534187c1d

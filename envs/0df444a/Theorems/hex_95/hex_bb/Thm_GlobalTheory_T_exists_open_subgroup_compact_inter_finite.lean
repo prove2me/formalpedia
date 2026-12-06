@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bb.Thm_GlobalTheory_T_exists_open_subgroup_compact_inter_finite
 -- name    : GlobalTheory.T.exists_open_subgroup_compact_inter_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:27.590676+00:00
 -- url     : https://prove2.me/theorems/95bb6d72-0081-59c2-856d-754fac3db82d

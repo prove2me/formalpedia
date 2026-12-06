@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8f.Thm_PositivityTheory_Rg_BcB_N3_PseStage_stageLift
 -- name    : PositivityTheory.Rg.BcB.N3.PseStage.stageLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:50.091563+00:00
 -- url     : https://prove2.me/theorems/c78fc889-e4d1-5607-906c-2fe597681461

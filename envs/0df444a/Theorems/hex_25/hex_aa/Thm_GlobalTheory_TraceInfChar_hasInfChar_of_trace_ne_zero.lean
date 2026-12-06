@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_aa.Thm_GlobalTheory_TraceInfChar_hasInfChar_of_trace_ne_zero
 -- name    : GlobalTheory.TraceInfChar.hasInfChar_of_trace_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:13.73282+00:00
 -- url     : https://prove2.me/theorems/25aa0cb2-d491-512d-a111-cb2699d19fc1

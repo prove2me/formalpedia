@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fd.Thm_GlobalTheory_CompanionTheory_LkSegSocle_dec_injective
 -- name    : GlobalTheory.CompanionTheory.LkSegSocle.dec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:30.569497+00:00
 -- url     : https://prove2.me/theorems/5afd28b5-96c5-5128-acd0-6ba786281ea3

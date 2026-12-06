@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_38.Thm_GlobalTheory_CM_cmExists_holds
 -- name    : GlobalTheory.CM.cmExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:14:30.122834+00:00
 -- url     : https://prove2.me/theorems/4d384697-00e9-556e-97cd-acf4134bc0ae

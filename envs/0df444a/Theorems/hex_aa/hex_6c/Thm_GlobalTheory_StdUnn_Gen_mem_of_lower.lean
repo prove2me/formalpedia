@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6c.Thm_GlobalTheory_StdUnn_Gen_mem_of_lower
 -- name    : GlobalTheory.StdUnn.Gen.mem_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:38:41.886568+00:00
 -- url     : https://prove2.me/theorems/aa6c5fe9-1667-5eb2-b3c6-602b1ce3d409

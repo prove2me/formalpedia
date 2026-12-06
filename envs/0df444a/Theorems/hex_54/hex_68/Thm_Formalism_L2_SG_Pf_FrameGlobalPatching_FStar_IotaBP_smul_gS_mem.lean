@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_68.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_IotaBP_smul_gS_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.IotaBP.smul_gS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:05.256177+00:00
 -- url     : https://prove2.me/theorems/54681d52-ea60-53dc-a54f-165b753c65a0

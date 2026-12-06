@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9a.Thm_GlobalTheory_PrincCong_cj_mem_Ov
 -- name    : GlobalTheory.PrincCong.cj_mem_Ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:47:12.530775+00:00
 -- url     : https://prove2.me/theorems/f59a7ed6-827f-59de-8e24-0535decdb516

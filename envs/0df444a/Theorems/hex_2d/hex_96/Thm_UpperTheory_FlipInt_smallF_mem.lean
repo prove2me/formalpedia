@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_96.Thm_UpperTheory_FlipInt_smallF_mem
 -- name    : UpperTheory.FlipInt.smallF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:39.040094+00:00
 -- url     : https://prove2.me/theorems/2d966c6c-2d2c-5ecd-bd67-e3ba6cc24a28

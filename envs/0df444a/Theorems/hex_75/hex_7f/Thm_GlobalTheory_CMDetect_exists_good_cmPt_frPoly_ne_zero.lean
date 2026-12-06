@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7f.Thm_GlobalTheory_CMDetect_exists_good_cmPt_frPoly_ne_zero
 -- name    : GlobalTheory.CMDetect.exists_good_cmPt_frPoly_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:41:16.144493+00:00
 -- url     : https://prove2.me/theorems/757f93d2-57ce-5da4-94a8-756ca1e12e39

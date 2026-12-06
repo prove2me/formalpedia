@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e4.Thm_GlobalTheory_BoxSpan_boxSpan_ker
 -- name    : GlobalTheory.BoxSpan.boxSpan_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:20:17.536131+00:00
 -- url     : https://prove2.me/theorems/b3e49fee-46fa-5e5f-b6a7-fb93adf1aff0

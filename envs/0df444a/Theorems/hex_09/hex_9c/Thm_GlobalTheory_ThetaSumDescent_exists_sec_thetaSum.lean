@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9c.Thm_GlobalTheory_ThetaSumDescent_exists_sec_thetaSum
 -- name    : GlobalTheory.ThetaSumDescent.exists_sec_thetaSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:09.745481+00:00
 -- url     : https://prove2.me/theorems/099c3919-8f8e-5a09-951c-f6e7d6456fd4

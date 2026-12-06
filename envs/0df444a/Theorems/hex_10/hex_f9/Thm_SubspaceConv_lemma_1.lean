@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f9.Thm_SubspaceConv_lemma_1
 -- name    : SubspaceConv.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:16:16.649064+00:00
 -- url     : https://prove2.me/theorems/10f9ac8b-0e08-4c55-bb7a-4e431f282199

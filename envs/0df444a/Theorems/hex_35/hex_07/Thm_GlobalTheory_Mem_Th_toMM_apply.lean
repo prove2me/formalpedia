@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_07.Thm_GlobalTheory_Mem_Th_toMM_apply
 -- name    : GlobalTheory.Mem.Th.toMM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:11.917402+00:00
 -- url     : https://prove2.me/theorems/3507a8ae-6cc0-59b1-b6eb-156255e250a6

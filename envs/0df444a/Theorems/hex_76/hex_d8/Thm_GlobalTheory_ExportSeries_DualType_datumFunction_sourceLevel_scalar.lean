@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_GlobalTheory_ExportSeries_DualType_datumFunction_sourceLevel_scalar
 -- name    : GlobalTheory.ExportSeries.DualType.datumFunction_sourceLevel_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:50.293119+00:00
 -- url     : https://prove2.me/theorems/76d8dfc2-6335-5d9b-8238-79e111c08471

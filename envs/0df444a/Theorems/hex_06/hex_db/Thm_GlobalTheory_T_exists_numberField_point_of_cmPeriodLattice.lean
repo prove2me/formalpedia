@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_db.Thm_GlobalTheory_T_exists_numberField_point_of_cmPeriodLattice
 -- name    : GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:31:02.823443+00:00
 -- url     : https://prove2.me/theorems/06dbdddd-0710-59c8-bd07-7b3b539e00fd

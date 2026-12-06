@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_43.Thm_GlobalTheory_Mem_R3_MjModel_embedding_one_apply_div_three
 -- name    : GlobalTheory.Mem.R3.MjModel.embedding_one_apply_div_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:04.450464+00:00
 -- url     : https://prove2.me/theorems/aa438b32-b21b-5cbc-bc0f-116f8aa5cf4f

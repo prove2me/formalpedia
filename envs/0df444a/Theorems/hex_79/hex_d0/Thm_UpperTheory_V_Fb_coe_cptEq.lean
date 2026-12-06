@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d0.Thm_UpperTheory_V_Fb_coe_cptEq
 -- name    : UpperTheory.V.Fb.coe_cptEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:32.3872+00:00
 -- url     : https://prove2.me/theorems/79d0d8d5-b942-5340-88e0-3c4495a53729

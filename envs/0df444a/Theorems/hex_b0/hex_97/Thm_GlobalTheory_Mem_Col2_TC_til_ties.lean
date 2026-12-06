@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_97.Thm_GlobalTheory_Mem_Col2_TC_til_ties
 -- name    : GlobalTheory.Mem.Col2.TC.til_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:05:00.31532+00:00
 -- url     : https://prove2.me/theorems/b097f473-c6f5-572c-ba03-14cd20009a49

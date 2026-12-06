@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0b.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_exists_skewUnit
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.exists_skewUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:24:26.288906+00:00
 -- url     : https://prove2.me/theorems/800b0c6b-120e-5d1b-a524-973777bda3ac

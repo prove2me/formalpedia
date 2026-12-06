@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a3.Thm_GlobalTheory_PinsNormal_exists_pins_normal
 -- name    : GlobalTheory.PinsNormal.exists_pins_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:22:10.663875+00:00
 -- url     : https://prove2.me/theorems/00a35d45-7d40-5983-b56f-c9ab93ae10f4

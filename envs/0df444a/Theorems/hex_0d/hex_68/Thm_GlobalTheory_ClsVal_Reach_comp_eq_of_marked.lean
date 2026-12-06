@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_68.Thm_GlobalTheory_ClsVal_Reach_comp_eq_of_marked
 -- name    : GlobalTheory.ClsVal.Reach.comp_eq_of_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:33:31.895601+00:00
 -- url     : https://prove2.me/theorems/0d68a690-5a4b-5028-99ae-f4ddbb5b3b37

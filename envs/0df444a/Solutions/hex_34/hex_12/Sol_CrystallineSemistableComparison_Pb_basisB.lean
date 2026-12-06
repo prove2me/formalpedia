@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.Pb.basisB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T06:38:24.956482+00:00
+-- url     : https://prove2.me/submissions/0d0baed1-c52d-431f-ad23-ddd92a7f075e
+
+import Mathlib
+import Definitions.hex_8c.hex_a9.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_Kh3
+import Definitions.hex_d3.hex_ef.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_SplitField
+import Definitions.hex_54.hex_44.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GrCechFin
+import Definitions.hex_df.hex_6c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_Transport
+import Definitions.hex_df.hex_ca.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_BcOnFalse
+import Theorems.hex_ee.hex_48.Thm_CrystallineSemistableComparison_Pb_bcOn_false
+import Theorems.hex_b3.hex_8f.Thm_CrystallineSemistableComparison_Pb_basis_b
+import Theorems.hex_87.hex_a2.Thm_CrystallineSemistableComparison_Pb_k_iso
+import Theorems.hex_b2.hex_7f.Thm_GlobalTheory_CompanionTheory_KIso_k_iso
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct GlobalTheory.LogCris DividedPowers
+open CrystallineSemistableComparison CrystallineSemistableComparison.Pb
+namespace CrystallineSemistableComparison.Pb
+theorem _root_.solution : BasisB := basis_b bcOn_false @k_iso
+end CrystallineSemistableComparison.Pb

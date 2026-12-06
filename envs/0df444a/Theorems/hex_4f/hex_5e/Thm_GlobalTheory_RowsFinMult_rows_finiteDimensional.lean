@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5e.Thm_GlobalTheory_RowsFinMult_rows_finiteDimensional
 -- name    : GlobalTheory.RowsFinMult.rows_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:20.562233+00:00
 -- url     : https://prove2.me/theorems/4f5e4d63-195b-5a22-86a7-9c6ebf6dbdd5

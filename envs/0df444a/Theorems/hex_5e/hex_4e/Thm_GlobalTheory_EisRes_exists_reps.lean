@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4e.Thm_GlobalTheory_EisRes_exists_reps
 -- name    : GlobalTheory.EisRes.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:38.715046+00:00
 -- url     : https://prove2.me/theorems/5e4e5120-6b60-546a-9dba-e768b9d47da3

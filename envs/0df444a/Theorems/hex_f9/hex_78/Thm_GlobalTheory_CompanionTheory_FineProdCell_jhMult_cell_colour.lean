@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_GlobalTheory_CompanionTheory_FineProdCell_jhMult_cell_colour
 -- name    : GlobalTheory.CompanionTheory.FineProdCell.jhMult_cell_colour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:07.915599+00:00
 -- url     : https://prove2.me/theorems/f97831c4-f0c1-5613-8941-719b4c53eaa7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d8.Thm_GlobalTheory_LieVB_isVB_Lie
 -- name    : GlobalTheory.LieVB.isVB_Lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:58.93972+00:00
 -- url     : https://prove2.me/theorems/f9d8e911-0e64-5368-980a-b4786984eae0

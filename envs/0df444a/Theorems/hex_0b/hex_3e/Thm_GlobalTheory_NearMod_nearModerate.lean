@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3e.Thm_GlobalTheory_NearMod_nearModerate
 -- name    : GlobalTheory.NearMod.nearModerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:53:16.672603+00:00
 -- url     : https://prove2.me/theorems/0b3e8a45-6f72-5ec3-839b-0d818537c359

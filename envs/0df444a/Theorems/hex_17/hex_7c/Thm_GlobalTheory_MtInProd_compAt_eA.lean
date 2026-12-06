@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7c.Thm_GlobalTheory_MtInProd_compAt_eA
 -- name    : GlobalTheory.MtInProd.compAt_eA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:56:04.164763+00:00
 -- url     : https://prove2.me/theorems/177c324a-0ab8-5275-ada9-79a6af0867da

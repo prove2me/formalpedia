@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_46.Thm_GlobalTheory_AbelianLocusMap_exists_finite_map
 -- name    : GlobalTheory.AbelianLocusMap.exists_finite_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:10:41.503274+00:00
 -- url     : https://prove2.me/theorems/5b46e50e-c892-5005-8cb1-3689a9fc7db5

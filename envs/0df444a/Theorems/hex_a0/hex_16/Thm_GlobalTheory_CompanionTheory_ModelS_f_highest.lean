@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_16.Thm_GlobalTheory_CompanionTheory_ModelS_f_highest
 -- name    : GlobalTheory.CompanionTheory.ModelS.f_highest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:00:32.177041+00:00
 -- url     : https://prove2.me/theorems/a016ef6a-e3ed-5dfc-9c41-3275aa47f812

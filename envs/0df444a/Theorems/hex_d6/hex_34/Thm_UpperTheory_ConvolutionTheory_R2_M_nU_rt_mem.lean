@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_34.Thm_UpperTheory_ConvolutionTheory_R2_M_nU_rt_mem
 -- name    : UpperTheory.ConvolutionTheory.R2.M.nU_rt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:54:49.199073+00:00
 -- url     : https://prove2.me/theorems/d6341dfe-54e8-5e5c-98f3-4abad58876d7

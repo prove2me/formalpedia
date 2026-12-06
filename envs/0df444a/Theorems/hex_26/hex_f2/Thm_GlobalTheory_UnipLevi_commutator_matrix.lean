@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f2.Thm_GlobalTheory_UnipLevi_commutator_matrix
 -- name    : GlobalTheory.UnipLevi.commutator_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:06:33.21002+00:00
 -- url     : https://prove2.me/theorems/26f2654e-1b70-55a1-9296-82e7156fc094

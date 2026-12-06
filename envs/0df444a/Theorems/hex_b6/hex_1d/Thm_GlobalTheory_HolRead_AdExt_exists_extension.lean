@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1d.Thm_GlobalTheory_HolRead_AdExt_exists_extension
 -- name    : GlobalTheory.HolRead.AdExt.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:02.102599+00:00
 -- url     : https://prove2.me/theorems/b61d051a-4935-5e52-b498-9e6b1c00a1e8

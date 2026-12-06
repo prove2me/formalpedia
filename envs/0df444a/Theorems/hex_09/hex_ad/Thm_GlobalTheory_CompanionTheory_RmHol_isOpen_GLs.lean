@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ad.Thm_GlobalTheory_CompanionTheory_RmHol_isOpen_GLs
 -- name    : GlobalTheory.CompanionTheory.RmHol.isOpen_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:41.188107+00:00
 -- url     : https://prove2.me/theorems/09ad71fb-6bbe-5dba-a204-69869be652e7

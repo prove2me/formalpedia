@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_42.Thm_GlobalTheory_LatHatClosed_isCompact_integralFinite
 -- name    : GlobalTheory.LatHatClosed.isCompact_integralFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:31.90714+00:00
 -- url     : https://prove2.me/theorems/b54200f3-a056-5e74-a090-a632d99fe355

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e0.Thm_GlobalTheory_Ker_AutRead_read_off_automorphic
 -- name    : GlobalTheory.Ker.AutRead.read_off_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:59.895511+00:00
 -- url     : https://prove2.me/theorems/57e09ee8-811e-5c27-a687-b84c2485296d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_53.Thm_GlobalTheory_KFourier_norm_sub_expK_sq_le
 -- name    : GlobalTheory.KFourier.norm_sub_expK_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:59:43.40242+00:00
 -- url     : https://prove2.me/theorems/75539180-61f2-5d04-82aa-563272acc5ec

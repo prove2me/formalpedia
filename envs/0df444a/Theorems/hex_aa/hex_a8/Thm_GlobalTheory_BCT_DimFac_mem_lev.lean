@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a8.Thm_GlobalTheory_BCT_DimFac_mem_lev
 -- name    : GlobalTheory.BCT.DimFac.mem_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:27.02601+00:00
 -- url     : https://prove2.me/theorems/aaa8f08a-209a-51a0-9b3f-d26ed914b899

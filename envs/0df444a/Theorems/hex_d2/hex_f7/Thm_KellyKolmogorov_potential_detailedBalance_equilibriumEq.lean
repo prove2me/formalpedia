@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f7.Thm_KellyKolmogorov_potential_detailedBalance_equilibriumEq
 -- name    : KellyKolmogorov.potential_detailedBalance_equilibriumEq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:44:08.37412+00:00
 -- url     : https://prove2.me/theorems/d2f75a44-e1e8-4a97-8d34-7efd6db21d36

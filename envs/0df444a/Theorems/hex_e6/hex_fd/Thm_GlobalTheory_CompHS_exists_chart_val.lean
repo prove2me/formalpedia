@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fd.Thm_GlobalTheory_CompHS_exists_chart_val
 -- name    : GlobalTheory.CompHS.exists_chart_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:48:13.034428+00:00
 -- url     : https://prove2.me/theorems/e6fde7cb-89ab-5b21-8a43-ace92d890726

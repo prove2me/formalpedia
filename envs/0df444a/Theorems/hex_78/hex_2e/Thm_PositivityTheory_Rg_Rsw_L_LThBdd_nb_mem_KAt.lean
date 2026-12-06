@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2e.Thm_PositivityTheory_Rg_Rsw_L_LThBdd_nb_mem_KAt
 -- name    : PositivityTheory.Rg.Rsw.L.LThBdd.nb_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:55:34.983501+00:00
 -- url     : https://prove2.me/theorems/782e07e5-a4eb-5bc4-8e57-ce9607b581dd

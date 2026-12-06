@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3e.Thm_GlobalTheory_ColPeriod_vAdd_mul_of_ne
 -- name    : GlobalTheory.ColPeriod.vAdd_mul_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:29.440839+00:00
 -- url     : https://prove2.me/theorems/ab3eeb40-461d-5f13-9dc6-291f420ad3df

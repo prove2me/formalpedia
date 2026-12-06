@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8c.Thm_GlobalTheory_LevelGroup_Twist_eq_id_of_fixed
 -- name    : GlobalTheory.LevelGroup.Twist.eq_id_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:29:34.262161+00:00
 -- url     : https://prove2.me/theorems/7c8c9679-0be9-51ba-ad48-c83cb7a30612

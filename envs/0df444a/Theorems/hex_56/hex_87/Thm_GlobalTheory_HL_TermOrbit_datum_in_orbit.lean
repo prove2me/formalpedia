@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_87.Thm_GlobalTheory_HL_TermOrbit_datum_in_orbit
 -- name    : GlobalTheory.HL.TermOrbit.datum_in_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:11:31.844483+00:00
 -- url     : https://prove2.me/theorems/5687181b-8725-5d24-ae48-6f70ccf7133b

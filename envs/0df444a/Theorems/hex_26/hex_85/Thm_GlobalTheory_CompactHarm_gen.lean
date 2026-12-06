@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_85.Thm_GlobalTheory_CompactHarm_gen
 -- name    : GlobalTheory.CompactHarm.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:39:25.805376+00:00
 -- url     : https://prove2.me/theorems/26851f8a-eeac-5871-9f6c-19464c6f4a11

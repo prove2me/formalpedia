@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_67.Thm_GlobalTheory_DiagNonvan_glue_add
 -- name    : GlobalTheory.DiagNonvan.glue_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:57:35.298957+00:00
 -- url     : https://prove2.me/theorems/f3679e77-bbb9-56c8-9d7e-a286560d0a87

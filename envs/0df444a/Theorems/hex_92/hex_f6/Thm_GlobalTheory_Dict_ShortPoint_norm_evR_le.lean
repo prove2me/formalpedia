@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f6.Thm_GlobalTheory_Dict_ShortPoint_norm_evR_le
 -- name    : GlobalTheory.Dict.ShortPoint.norm_evR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:12:35.351403+00:00
 -- url     : https://prove2.me/theorems/92f6b99d-e2c0-5252-b884-b02c2b712f8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f4.Thm_GlobalTheory_TraceLattice_leafData_of_pins_of_leafSpan
 -- name    : GlobalTheory.TraceLattice.leafData_of_pins_of_leafSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:46:48.256711+00:00
 -- url     : https://prove2.me/theorems/99f4fe95-9c6d-57da-afda-b62cd842d042

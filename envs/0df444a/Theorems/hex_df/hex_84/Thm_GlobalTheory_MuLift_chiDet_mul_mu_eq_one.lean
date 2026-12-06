@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_84.Thm_GlobalTheory_MuLift_chiDet_mul_mu_eq_one
 -- name    : GlobalTheory.MuLift.chiDet_mul_mu_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:35.017488+00:00
 -- url     : https://prove2.me/theorems/df841c08-82c1-5468-82d9-cf15312a8ba0

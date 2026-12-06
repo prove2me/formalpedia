@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f4.Thm_GlobalTheory_ArchUniq_Coord_vecMulVec_eq_mul
 -- name    : GlobalTheory.ArchUniq.Coord.vecMulVec_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:19.578367+00:00
 -- url     : https://prove2.me/theorems/29f45331-b3d4-5fc1-bffc-b89b0d5ad795

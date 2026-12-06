@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_52.Thm_GlobalTheory_kronSolve
 -- name    : GlobalTheory.kronSolve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:10:09.928628+00:00
 -- url     : https://prove2.me/theorems/875255ce-6b20-5253-abc7-e9d0af53fa9e

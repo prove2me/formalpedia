@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_58.Thm_GlobalTheory_UnipHaar_RadMem_form_swap
 -- name    : GlobalTheory.UnipHaar.RadMem.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:21.873201+00:00
 -- url     : https://prove2.me/theorems/f858cc51-c6b7-52a8-a3dc-44422fd0377c

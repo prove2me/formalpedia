@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b8.Thm_GlobalTheory_SenOperator_senOp_of_record
 -- name    : GlobalTheory.SenOperator.senOp_of_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:51:30.315675+00:00
 -- url     : https://prove2.me/theorems/78b8888d-a6d3-56cd-8c50-6f67b7c37d95

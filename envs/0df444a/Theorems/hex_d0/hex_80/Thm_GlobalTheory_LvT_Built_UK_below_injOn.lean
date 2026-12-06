@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_80.Thm_GlobalTheory_LvT_Built_UK_below_injOn
 -- name    : GlobalTheory.LvT.Built.UK.below_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:52.709918+00:00
 -- url     : https://prove2.me/theorems/d0800c6e-0a99-5004-af00-138279beaaa8

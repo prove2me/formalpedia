@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9d.Thm_GlobalTheory_CompanionTheory_SatAe_exists_scalar
 -- name    : GlobalTheory.CompanionTheory.SatAe.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:56:39.073536+00:00
 -- url     : https://prove2.me/theorems/7f9d55ee-635d-5a9b-869d-09c5bfeba2ab

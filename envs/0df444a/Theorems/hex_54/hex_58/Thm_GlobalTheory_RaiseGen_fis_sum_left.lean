@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_58.Thm_GlobalTheory_RaiseGen_fis_sum_left
 -- name    : GlobalTheory.RaiseGen.fis_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:59.188585+00:00
 -- url     : https://prove2.me/theorems/54585a11-2f43-547d-991b-437e36db1018

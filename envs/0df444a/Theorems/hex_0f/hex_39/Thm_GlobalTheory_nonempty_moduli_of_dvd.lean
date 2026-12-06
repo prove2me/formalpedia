@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_39.Thm_GlobalTheory_nonempty_moduli_of_dvd
 -- name    : GlobalTheory.nonempty_moduli_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:45.903869+00:00
 -- url     : https://prove2.me/theorems/0f397f1c-73b7-5d75-8cb8-b8ec5829247b

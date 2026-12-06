@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7f.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_integral_conj_diag_cellU_last
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.integral_conj_diag_cellU_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:42.47191+00:00
 -- url     : https://prove2.me/theorems/4a7f04e2-43d2-5cb9-8ad5-f3bc788b1bb8

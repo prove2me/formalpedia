@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e0.Thm_GlobalTheory_T_exists_galois_rep_base_change
 -- name    : GlobalTheory.T.exists_galois_rep_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:09:14.854295+00:00
 -- url     : https://prove2.me/theorems/b7e0e848-8f6c-5d64-9706-7725e530db4c

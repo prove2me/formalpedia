@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c2.Thm_StrictCQ_CAKKT_KC_self_zero_eq_polar_linCone
 -- name    : StrictCQ.CAKKT.KC_self_zero_eq_polar_linCone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:33:09.783099+00:00
 -- url     : https://prove2.me/theorems/00c296b4-88f7-4eda-92ac-5b6ddc412931

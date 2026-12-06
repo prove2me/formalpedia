@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b2.Thm_GlobalTheory_MtInProd_cutGA_mem_Umax
 -- name    : GlobalTheory.MtInProd.cutGA_mem_Umax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:34.641604+00:00
 -- url     : https://prove2.me/theorems/02b2219a-53eb-5e3a-8ccb-f6f18b7e1db4

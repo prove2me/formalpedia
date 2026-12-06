@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ea.Thm_IntervalExplore_KT1_remark_1
 -- name    : IntervalExplore.KT1.remark_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:10:42.614964+00:00
 -- url     : https://prove2.me/theorems/fcea0be7-e87a-4454-813c-7b4f1ca42f01

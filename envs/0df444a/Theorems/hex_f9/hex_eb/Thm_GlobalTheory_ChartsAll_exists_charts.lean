@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_eb.Thm_GlobalTheory_ChartsAll_exists_charts
 -- name    : GlobalTheory.ChartsAll.exists_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:59.246373+00:00
 -- url     : https://prove2.me/theorems/f9eb6ae0-0a5e-546d-89c3-0872140f03a6

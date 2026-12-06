@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_14.Thm_GlobalTheory_TorusPart_CocharOf_sp_apply
 -- name    : GlobalTheory.TorusPart.CocharOf.sp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:50.652104+00:00
 -- url     : https://prove2.me/theorems/6f143e3e-defd-555b-83d7-3e4fabeaed5c

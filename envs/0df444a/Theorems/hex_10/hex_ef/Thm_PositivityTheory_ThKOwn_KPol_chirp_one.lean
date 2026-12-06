@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ef.Thm_PositivityTheory_ThKOwn_KPol_chirp_one
 -- name    : PositivityTheory.ThKOwn.KPol.chirp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:16.190088+00:00
 -- url     : https://prove2.me/theorems/10ef8ca9-2829-50d1-b9b9-d71daad1d611

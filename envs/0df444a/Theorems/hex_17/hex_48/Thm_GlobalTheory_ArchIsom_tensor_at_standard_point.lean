@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_48.Thm_GlobalTheory_ArchIsom_tensor_at_standard_point
 -- name    : GlobalTheory.ArchIsom.tensor_at_standard_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:01.563503+00:00
 -- url     : https://prove2.me/theorems/17483e00-0b10-5586-ae53-3ee16d22f3a6

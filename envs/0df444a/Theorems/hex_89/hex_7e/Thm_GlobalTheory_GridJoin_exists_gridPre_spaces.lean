@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7e.Thm_GlobalTheory_GridJoin_exists_gridPre_spaces
 -- name    : GlobalTheory.GridJoin.exists_gridPre_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:26:04.071386+00:00
 -- url     : https://prove2.me/theorems/897e126f-c367-5676-a3f9-3d109c90f9f4

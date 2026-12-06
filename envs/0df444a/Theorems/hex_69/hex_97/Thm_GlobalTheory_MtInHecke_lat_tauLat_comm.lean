@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_97.Thm_GlobalTheory_MtInHecke_lat_tauLat_comm
 -- name    : GlobalTheory.MtInHecke.lat_tauLat_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:48.370477+00:00
 -- url     : https://prove2.me/theorems/69971620-56f8-592e-9d1e-aff1d3d3e1bf

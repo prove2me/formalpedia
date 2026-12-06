@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_04.Thm_GlobalTheory_TwOrbFin_main
 -- name    : GlobalTheory.TwOrbFin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:24.735036+00:00
 -- url     : https://prove2.me/theorems/5f048719-39fa-57d9-b35c-91e006c6f40c

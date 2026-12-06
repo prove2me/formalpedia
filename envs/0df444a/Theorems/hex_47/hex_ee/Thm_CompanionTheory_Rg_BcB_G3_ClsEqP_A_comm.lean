@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ee.Thm_CompanionTheory_Rg_BcB_G3_ClsEqP_A_comm
 -- name    : CompanionTheory.Rg.BcB.G3.ClsEqP.A_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:13:22.089627+00:00
 -- url     : https://prove2.me/theorems/47ee1fe8-5213-5eef-839e-1cc9187aa9ae

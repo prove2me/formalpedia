@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9f.Thm_GlobalTheory_FamilyModel_nonempty_zOn_of_components
 -- name    : GlobalTheory.FamilyModel.nonempty_zOn_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:53:25.255389+00:00
 -- url     : https://prove2.me/theorems/9e9f7700-5681-5a01-ba2e-f029016f8791

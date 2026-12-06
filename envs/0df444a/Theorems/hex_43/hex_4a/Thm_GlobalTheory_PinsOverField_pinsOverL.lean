@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4a.Thm_GlobalTheory_PinsOverField_pinsOverL
 -- name    : GlobalTheory.PinsOverField.pinsOverL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:59.676306+00:00
 -- url     : https://prove2.me/theorems/434add80-5940-5e1e-85a2-a8f888f5bd69

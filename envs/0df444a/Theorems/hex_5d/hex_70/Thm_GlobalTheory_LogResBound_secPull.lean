@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_70.Thm_GlobalTheory_LogResBound_secPull
 -- name    : GlobalTheory.LogResBound.secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:55.70074+00:00
 -- url     : https://prove2.me/theorems/5d70f81c-55c7-5300-915c-546a81832f0f

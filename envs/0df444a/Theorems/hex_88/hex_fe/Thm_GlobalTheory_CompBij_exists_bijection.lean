@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fe.Thm_GlobalTheory_CompBij_exists_bijection
 -- name    : GlobalTheory.CompBij.exists_bijection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:14:51.01765+00:00
 -- url     : https://prove2.me/theorems/88fe40f0-6f0c-541e-878c-6ebbc37fc533

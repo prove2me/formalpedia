@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_aa.Thm_GlobalTheory_T_skew_plane_gram_of_complement
 -- name    : GlobalTheory.T.skew_plane_gram_of_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:54.02434+00:00
 -- url     : https://prove2.me/theorems/2daa16cd-896c-5bc8-bd68-096ea33f7168

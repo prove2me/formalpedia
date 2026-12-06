@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_81.Thm_GlobalTheory_TwOrbFin_bnd_singleton
 -- name    : GlobalTheory.TwOrbFin.bnd_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:59.980934+00:00
 -- url     : https://prove2.me/theorems/8d819b47-155b-579e-9a8e-762478b149fa

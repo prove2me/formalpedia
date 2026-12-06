@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_67.Thm_GlobalTheory_UT_ThetaAverage_main
 -- name    : GlobalTheory.UT.ThetaAverage.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:08:31.055579+00:00
 -- url     : https://prove2.me/theorems/b56740a5-9827-54a7-8f8e-cc9d80f68ff0

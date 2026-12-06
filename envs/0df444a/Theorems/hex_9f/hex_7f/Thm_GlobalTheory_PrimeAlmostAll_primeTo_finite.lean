@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7f.Thm_GlobalTheory_PrimeAlmostAll_primeTo_finite
 -- name    : GlobalTheory.PrimeAlmostAll.primeTo_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:58.170479+00:00
 -- url     : https://prove2.me/theorems/9f7f8921-59c5-5a40-aa85-c2f39162fb45

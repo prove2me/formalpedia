@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3c.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_isClosed_unipU
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.isClosed_unipU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:42:07.56352+00:00
 -- url     : https://prove2.me/theorems/4f3c9555-54e6-57fe-8764-684f9b0833d5

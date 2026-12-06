@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9e.Thm_GlobalTheory_LocLanglands_FieldCompat_fieldCompatible
 -- name    : GlobalTheory.LocLanglands.FieldCompat.fieldCompatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:51:54.118592+00:00
 -- url     : https://prove2.me/theorems/809ea538-1460-50eb-98a8-43184aeb388b

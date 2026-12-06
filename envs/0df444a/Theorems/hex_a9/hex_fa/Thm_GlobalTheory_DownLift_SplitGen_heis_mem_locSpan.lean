@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fa.Thm_GlobalTheory_DownLift_SplitGen_heis_mem_locSpan
 -- name    : GlobalTheory.DownLift.SplitGen.heis_mem_locSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:49.720992+00:00
 -- url     : https://prove2.me/theorems/a9fa3452-c852-54b9-81ae-b445e20ae0f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_32.Thm_ContinualCounting_lemma_6_psi_orthonormal
 -- name    : ContinualCounting.lemma_6_psi_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:46:38.599274+00:00
 -- url     : https://prove2.me/theorems/763236b8-2f60-4906-8cc8-a24693c607b5

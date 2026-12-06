@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1b.Thm_GlobalTheory_TwU_LawAll_kapLawLt_frecG
 -- name    : GlobalTheory.TwU.LawAll.kapLawLt_frecG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:07.174526+00:00
 -- url     : https://prove2.me/theorems/f11b3600-b134-5887-ac35-32dea24a3371

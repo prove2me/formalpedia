@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8f.Thm_GlobalTheory_FamSiegel_core
 -- name    : GlobalTheory.FamSiegel.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:05:10.024627+00:00
 -- url     : https://prove2.me/theorems/128fafa0-b447-562f-a8a1-f290654be4e9

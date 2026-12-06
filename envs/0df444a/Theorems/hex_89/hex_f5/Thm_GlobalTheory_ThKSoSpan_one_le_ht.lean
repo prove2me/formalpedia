@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f5.Thm_GlobalTheory_ThKSoSpan_one_le_ht
 -- name    : GlobalTheory.ThKSoSpan.one_le_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:45.409314+00:00
 -- url     : https://prove2.me/theorems/89f5dab7-d60f-5f5b-9c39-48567e443ab9

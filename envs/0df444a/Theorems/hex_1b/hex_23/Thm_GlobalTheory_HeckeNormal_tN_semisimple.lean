@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_23.Thm_GlobalTheory_HeckeNormal_tN_semisimple
 -- name    : GlobalTheory.HeckeNormal.tN_semisimple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:18.332817+00:00
 -- url     : https://prove2.me/theorems/1b23fb8e-b341-54c5-b684-39e74bda9ee9

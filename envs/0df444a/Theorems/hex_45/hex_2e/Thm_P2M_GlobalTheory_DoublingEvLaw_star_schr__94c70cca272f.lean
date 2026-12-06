@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2e.Thm_P2M_GlobalTheory_DoublingEvLaw_star_schr__94c70cca272f
 -- name    : P2M_GlobalTheory_DoublingEvLaw_star_schr__94c70cca272f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:39.241976+00:00
 -- url     : https://prove2.me/theorems/452eec82-721a-5fa3-9d27-74995a1c6033

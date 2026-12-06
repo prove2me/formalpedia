@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_65.Thm_Gp91_GlobalTheory_MomLem8_moment_lemma_pieri
 -- name    : Gp91.GlobalTheory.MomLem8.moment_lemma_pieri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:34.787985+00:00
 -- url     : https://prove2.me/theorems/3865a4c8-587b-5d11-b2eb-50b9a7483d26

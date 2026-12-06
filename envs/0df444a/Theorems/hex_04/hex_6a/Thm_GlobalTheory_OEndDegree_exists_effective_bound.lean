@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6a.Thm_GlobalTheory_OEndDegree_exists_effective_bound
 -- name    : GlobalTheory.OEndDegree.exists_effective_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:00.055842+00:00
 -- url     : https://prove2.me/theorems/046a8040-21bf-56f9-99d7-6cb635ce3be5

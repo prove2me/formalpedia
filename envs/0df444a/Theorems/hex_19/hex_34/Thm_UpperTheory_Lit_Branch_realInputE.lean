@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_34.Thm_UpperTheory_Lit_Branch_realInputE
 -- name    : UpperTheory.Lit.Branch.realInputE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:49:50.654419+00:00
 -- url     : https://prove2.me/theorems/19349b71-7e93-5714-9a70-658e29656765

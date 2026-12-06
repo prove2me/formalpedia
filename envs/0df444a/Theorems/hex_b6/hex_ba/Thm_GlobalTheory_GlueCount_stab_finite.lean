@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ba.Thm_GlobalTheory_GlueCount_stab_finite
 -- name    : GlobalTheory.GlueCount.stab_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:56.468518+00:00
 -- url     : https://prove2.me/theorems/b6ba787c-a814-5e11-8438-e7ffb76bb818

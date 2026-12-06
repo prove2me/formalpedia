@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e1.Thm_GlobalTheory_StdPar_PlaneStep_unip_of_plane
 -- name    : GlobalTheory.StdPar.PlaneStep.unip_of_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:34:27.188497+00:00
 -- url     : https://prove2.me/theorems/27e12ad2-9697-5d7e-91e9-c42c140cb52d

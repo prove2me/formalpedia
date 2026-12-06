@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_integral_torsVal
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.integral_torsVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:09:16.975604+00:00
 -- url     : https://prove2.me/theorems/c7c93dd8-a3c8-53d8-8b38-c2c43752a540

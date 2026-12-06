@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_PositivityTheory_RgGu_NR_derFin_of
 -- name    : PositivityTheory.RgGu.NR.derFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:53:24.478128+00:00
 -- url     : https://prove2.me/theorems/318aa650-7681-56c0-8701-3557526ebc72

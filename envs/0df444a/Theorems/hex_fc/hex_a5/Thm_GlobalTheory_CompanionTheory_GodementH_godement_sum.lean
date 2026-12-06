@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a5.Thm_GlobalTheory_CompanionTheory_GodementH_godement_sum
 -- name    : GlobalTheory.CompanionTheory.GodementH.godement_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:40.810216+00:00
 -- url     : https://prove2.me/theorems/fca572a0-5d65-5e79-a206-fbacbb11e702

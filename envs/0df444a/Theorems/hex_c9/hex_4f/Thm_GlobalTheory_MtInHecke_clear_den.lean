@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4f.Thm_GlobalTheory_MtInHecke_clear_den
 -- name    : GlobalTheory.MtInHecke.clear_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:51.907055+00:00
 -- url     : https://prove2.me/theorems/c94f8073-4957-556e-950a-262afeb8639b

@@ -99216,10 +99216,10 @@
 {"parent": "GlobalTheory.FinProjComplete.isAdicComplete_of_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CobOneEqZeroOfConnecting", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinProjComplete.isAdicComplete_of_finite_projective", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinProjComplete.isAdicComplete_of_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAdicCompleteOfFiniteProjectiveAlgebra", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConvUAbsU", "via": ["statement"]}
-{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarMeasureWeylCellOddUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemShellUIffDepth", "via": ["statement"]}
-{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarMeasureWeylCellOddUnitaryStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConvUAbsU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarMeasureWeylCellOddUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemShellUIffDepth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.haar_measure_weyl_cell_odd_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarMeasureWeylCellOddUnitaryStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.LT.agreement_on_domain_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_cut_JA_LocLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.LT.agreement_on_domain_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJALocToolsAgree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TiedMu.zeta_pow", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}

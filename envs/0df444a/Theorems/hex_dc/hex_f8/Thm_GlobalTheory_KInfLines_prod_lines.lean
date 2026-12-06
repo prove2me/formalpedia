@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f8.Thm_GlobalTheory_KInfLines_prod_lines
 -- name    : GlobalTheory.KInfLines.prod_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:33:28.07843+00:00
 -- url     : https://prove2.me/theorems/dcf8fe6b-5cae-5096-a2a2-6abb5516f1a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_37.Thm_GlobalTheory_LowRow_StdMass_massLower_of_stdV
 -- name    : GlobalTheory.LowRow.StdMass.massLower_of_stdV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:23.506471+00:00
 -- url     : https://prove2.me/theorems/3f37d6fe-30d5-50af-95cc-a039d5b903b9

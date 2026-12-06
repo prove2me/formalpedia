@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_GlobalTheory_VolBridge_vol_agree
 -- name    : GlobalTheory.VolBridge.vol_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:27.005487+00:00
 -- url     : https://prove2.me/theorems/205d3c90-f580-5f1f-8525-4842b562349d

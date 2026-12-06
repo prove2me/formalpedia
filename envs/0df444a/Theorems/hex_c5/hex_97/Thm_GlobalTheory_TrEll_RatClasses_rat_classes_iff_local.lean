@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_97.Thm_GlobalTheory_TrEll_RatClasses_rat_classes_iff_local
 -- name    : GlobalTheory.TrEll.RatClasses.rat_classes_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:43.628786+00:00
 -- url     : https://prove2.me/theorems/c5974ce7-41ea-5c27-89c3-af1e28794ce8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fc.Thm_CompanionTheory_ThKR_val_uU
 -- name    : CompanionTheory.ThKR.val_uU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:10.885847+00:00
 -- url     : https://prove2.me/theorems/7ffcc2ac-4d53-544f-b90c-fbb015780528

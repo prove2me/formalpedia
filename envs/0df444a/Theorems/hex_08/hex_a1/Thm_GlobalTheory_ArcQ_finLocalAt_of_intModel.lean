@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a1.Thm_GlobalTheory_ArcQ_finLocalAt_of_intModel
 -- name    : GlobalTheory.ArcQ.finLocalAt_of_intModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:21.191439+00:00
 -- url     : https://prove2.me/theorems/08a18769-91e7-543d-beb2-a577e81debd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ef.Thm_GlobalTheory_HeightTop_log_iSup_le
 -- name    : GlobalTheory.HeightTop.log_iSup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:26.84069+00:00
 -- url     : https://prove2.me/theorems/11ef7ad0-3ebb-5cc4-a5d1-2554b556e3e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_45.Thm_GlobalTheory_TorCompact_torus_compact_finiteVol
 -- name    : GlobalTheory.TorCompact.torus_compact_finiteVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:29.652601+00:00
 -- url     : https://prove2.me/theorems/5e450153-7847-5bd8-ae3f-d0bc6ceef72c

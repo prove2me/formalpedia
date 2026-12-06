@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5a.Thm_GlobalTheory_HeckeScal_exists_scal_of_family
 -- name    : GlobalTheory.HeckeScal.exists_scal_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:35.886789+00:00
 -- url     : https://prove2.me/theorems/f35a9a05-2bd7-5f4c-aeec-ce4fcfe250dc

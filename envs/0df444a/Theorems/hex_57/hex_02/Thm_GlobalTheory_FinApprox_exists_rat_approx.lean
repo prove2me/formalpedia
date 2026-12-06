@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_02.Thm_GlobalTheory_FinApprox_exists_rat_approx
 -- name    : GlobalTheory.FinApprox.exists_rat_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:26:15.498581+00:00
 -- url     : https://prove2.me/theorems/57027980-1adc-54b6-b26c-58a0ecb9dfe3

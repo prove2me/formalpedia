@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_87.Thm_GlobalTheory_BCT_StTwLevel_avg_const_mul
 -- name    : GlobalTheory.BCT.StTwLevel.avg_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:46:06.847134+00:00
 -- url     : https://prove2.me/theorems/ed871756-cd9c-531d-b552-fde98afa1c0d

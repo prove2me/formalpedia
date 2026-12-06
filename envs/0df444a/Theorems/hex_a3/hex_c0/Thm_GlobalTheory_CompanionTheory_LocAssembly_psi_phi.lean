@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c0.Thm_GlobalTheory_CompanionTheory_LocAssembly_psi_phi
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.psi_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:48.724729+00:00
 -- url     : https://prove2.me/theorems/a3c01434-29a2-57e2-90d0-9d9940617f99

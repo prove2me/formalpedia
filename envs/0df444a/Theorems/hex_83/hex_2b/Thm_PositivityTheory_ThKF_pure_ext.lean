@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2b.Thm_PositivityTheory_ThKF_pure_ext
 -- name    : PositivityTheory.ThKF.pure_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:13:12.807486+00:00
 -- url     : https://prove2.me/theorems/832b2894-a250-5650-a028-19998ba8aa18

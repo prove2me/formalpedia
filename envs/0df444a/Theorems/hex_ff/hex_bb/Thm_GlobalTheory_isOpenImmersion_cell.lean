@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bb.Thm_GlobalTheory_isOpenImmersion_cell
 -- name    : GlobalTheory.isOpenImmersion_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:10.661534+00:00
 -- url     : https://prove2.me/theorems/ffbbbca6-7eb1-58b3-a36e-45ae7bd7d3ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ce.Thm_GlobalTheory_PoleDbar_poleSolve
 -- name    : GlobalTheory.PoleDbar.poleSolve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:11:42.186264+00:00
 -- url     : https://prove2.me/theorems/f6ceac4d-8ea6-573b-99d6-4e4b23de2318

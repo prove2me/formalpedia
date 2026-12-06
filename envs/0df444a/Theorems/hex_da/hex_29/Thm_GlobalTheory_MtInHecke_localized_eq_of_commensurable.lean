@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_29.Thm_GlobalTheory_MtInHecke_localized_eq_of_commensurable
 -- name    : GlobalTheory.MtInHecke.localized_eq_of_commensurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:43.637407+00:00
 -- url     : https://prove2.me/theorems/da294b23-0199-5688-b70b-b607a49ea726

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1c.Thm_Formalism_L2_SG_Closed_CovolRef_holds
 -- name    : Formalism.L2.SG.Closed.CovolRef_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:47:59.735111+00:00
 -- url     : https://prove2.me/theorems/ba1cb1b9-ddd4-5474-b2f5-74814e5b8ec2

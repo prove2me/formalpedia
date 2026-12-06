@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0c.Thm_PositivityTheory_Member_ZakTransform_lift_one
 -- name    : PositivityTheory.Member.ZakTransform.lift_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:29.773077+00:00
 -- url     : https://prove2.me/theorems/400c2496-bfb8-5892-a36b-dfecd626a818

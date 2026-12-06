@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ed.Thm_ICSCompute_tv_unitary
 -- name    : ICSCompute.tv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:48:14.6302+00:00
 -- url     : https://prove2.me/theorems/47ed36a7-fd7c-45b3-a8c8-2b503976c23b

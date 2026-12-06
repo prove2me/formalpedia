@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_89.Thm_GlobalTheory_SplitDict_exists_split_dictionary
 -- name    : GlobalTheory.SplitDict.exists_split_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:53.616637+00:00
 -- url     : https://prove2.me/theorems/fa8973c8-a882-5651-88c1-b44eac97567b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5e.Thm_GlobalTheory_HolLowOnce_extLine_of_holShape
 -- name    : GlobalTheory.HolLowOnce.extLine_of_holShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:47:31.992754+00:00
 -- url     : https://prove2.me/theorems/635eddb9-d2c0-5333-92f9-0d572e579df9

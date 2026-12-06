@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ab.Thm_GlobalTheory_GaussCancel_equal_gauss_cancel
 -- name    : GlobalTheory.GaussCancel.equal_gauss_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:05:55.813576+00:00
 -- url     : https://prove2.me/theorems/a1ab1b09-af04-5117-a27c-d8b41cc86cbb

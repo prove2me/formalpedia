@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c0.Thm_GlobalTheory_ThetaCplV_isOpen_intFinPart
 -- name    : GlobalTheory.ThetaCplV.isOpen_intFinPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:33.698242+00:00
 -- url     : https://prove2.me/theorems/22c03b6e-2cb8-538a-90f3-a179efeb0242

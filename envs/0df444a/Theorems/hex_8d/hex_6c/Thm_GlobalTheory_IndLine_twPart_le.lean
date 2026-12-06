@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6c.Thm_GlobalTheory_IndLine_twPart_le
 -- name    : GlobalTheory.IndLine.twPart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:23.70778+00:00
 -- url     : https://prove2.me/theorems/8d6cd3b0-683c-5742-a28c-dd97e71e40c5

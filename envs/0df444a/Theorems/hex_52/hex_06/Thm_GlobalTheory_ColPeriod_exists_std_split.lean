@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_06.Thm_GlobalTheory_ColPeriod_exists_std_split
 -- name    : GlobalTheory.ColPeriod.exists_std_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:20:15.889376+00:00
 -- url     : https://prove2.me/theorems/5206f7a3-e165-54a9-9fbf-c5e6f722052a

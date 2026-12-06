@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_61.Thm_GlobalTheory_OrdLoc_SmoothPushforward_push_cont
 -- name    : GlobalTheory.OrdLoc.SmoothPushforward.push_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:02.247898+00:00
 -- url     : https://prove2.me/theorems/3f611fa1-7d1a-59e2-ba5f-5f46dd336610

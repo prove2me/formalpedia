@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e8.Thm_GlobalTheory_PartDims_dimParts_level
 -- name    : GlobalTheory.PartDims.dimParts_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:33:05.12008+00:00
 -- url     : https://prove2.me/theorems/b4e83c33-cf88-5115-8f41-4d2fb035c84b

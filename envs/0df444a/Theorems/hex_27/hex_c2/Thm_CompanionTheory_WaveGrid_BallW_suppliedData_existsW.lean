@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c2.Thm_CompanionTheory_WaveGrid_BallW_suppliedData_existsW
 -- name    : CompanionTheory.WaveGrid.BallW.suppliedData_existsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:45.491147+00:00
 -- url     : https://prove2.me/theorems/27c26907-ce50-550d-a2da-aaac71308a0b

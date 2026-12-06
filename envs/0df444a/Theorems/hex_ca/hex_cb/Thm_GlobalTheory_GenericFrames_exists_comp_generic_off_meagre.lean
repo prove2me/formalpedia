@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cb.Thm_GlobalTheory_GenericFrames_exists_comp_generic_off_meagre
 -- name    : GlobalTheory.GenericFrames.exists_comp_generic_off_meagre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:53:35.599736+00:00
 -- url     : https://prove2.me/theorems/cacbfff7-3d12-5e8f-8494-480b77156455

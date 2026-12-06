@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_74.Thm_GlobalTheory_ThetaNormTwist_normSq_thetaLocalDatum_at_twistPlace_alt
 -- name    : GlobalTheory.ThetaNormTwist.normSq_thetaLocalDatum_at_twistPlace_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:33.547022+00:00
 -- url     : https://prove2.me/theorems/7474a265-9cf2-5679-90dd-b34622442780

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4b.Thm_GlobalTheory_DatumMove_exists_unitary_of_mod
 -- name    : GlobalTheory.DatumMove.exists_unitary_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:32:10.259089+00:00
 -- url     : https://prove2.me/theorems/b64bdd32-a530-53d3-a814-34ab3250d05d

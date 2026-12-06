@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3c.Thm_GlobalTheory_ValUnit_unitOff_val
 -- name    : GlobalTheory.ValUnit.unitOff_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:41.471477+00:00
 -- url     : https://prove2.me/theorems/5c3ca027-a607-5371-bb9b-ac22b5b1cf2a

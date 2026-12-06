@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2d.Thm_GlobalTheory_EigRows_partR_le_partFull
 -- name    : GlobalTheory.EigRows.partR_le_partFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:52.265486+00:00
 -- url     : https://prove2.me/theorems/4a2d2c20-341a-5e43-b43c-4ac26a325e0f

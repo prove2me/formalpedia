@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_81.Thm_GlobalTheory_T_exists_common_scale_lattice_pairs_split_prime
 -- name    : GlobalTheory.T.exists_common_scale_lattice_pairs_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:11.922436+00:00
 -- url     : https://prove2.me/theorems/67817e1f-50bb-5218-a430-ea37b43f4dfc

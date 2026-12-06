@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_06.Thm_GlobalTheory_TopDict_topCore_of_typings
 -- name    : GlobalTheory.TopDict.topCore_of_typings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:18.417182+00:00
 -- url     : https://prove2.me/theorems/d106634f-371c-5f3e-b466-9c71f129e94a

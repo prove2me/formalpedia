@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_69.Thm_GlobalTheory_ArchRec_PairOfTens_ctr_ne_zero
 -- name    : GlobalTheory.ArchRec.PairOfTens.ctr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:27:40.84426+00:00
 -- url     : https://prove2.me/theorems/1b69c286-bb7f-5b0a-ac23-1c95fa4b6e5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b6.Thm_GlobalTheory_LevelHecke_PairToLevel_main
 -- name    : GlobalTheory.LevelHecke.PairToLevel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:26:49.702019+00:00
 -- url     : https://prove2.me/theorems/86b6b83c-78ee-5d01-9922-93f3320a6e23

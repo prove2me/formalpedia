@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_GlobalTheory_HL_GoodFrames_main
 -- name    : GlobalTheory.HL.GoodFrames.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:01:32.971488+00:00
 -- url     : https://prove2.me/theorems/065a8d02-16e5-518b-a115-3be93ffbd1a8

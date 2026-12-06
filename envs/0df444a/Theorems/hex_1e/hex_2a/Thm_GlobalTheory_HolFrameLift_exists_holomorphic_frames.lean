@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2a.Thm_GlobalTheory_HolFrameLift_exists_holomorphic_frames
 -- name    : GlobalTheory.HolFrameLift.exists_holomorphic_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:44.277105+00:00
 -- url     : https://prove2.me/theorems/1e2a8132-e491-5804-a298-fbf4625742fe

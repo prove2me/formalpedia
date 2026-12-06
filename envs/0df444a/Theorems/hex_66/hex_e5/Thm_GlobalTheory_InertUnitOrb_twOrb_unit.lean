@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e5.Thm_GlobalTheory_InertUnitOrb_twOrb_unit
 -- name    : GlobalTheory.InertUnitOrb.twOrb_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:43.383809+00:00
 -- url     : https://prove2.me/theorems/66e54cf2-d067-56e8-93a4-5408a0741b6d

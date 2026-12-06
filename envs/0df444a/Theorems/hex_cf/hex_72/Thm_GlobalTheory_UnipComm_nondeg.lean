@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_72.Thm_GlobalTheory_UnipComm_nondeg
 -- name    : GlobalTheory.UnipComm.nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:36.166476+00:00
 -- url     : https://prove2.me/theorems/cf72afbd-6b54-58c4-a6ff-84e6694c33b1

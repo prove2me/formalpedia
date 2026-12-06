@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2b.Thm_GlobalTheory_basis_lift
 -- name    : GlobalTheory.basis_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:43:05.827479+00:00
 -- url     : https://prove2.me/theorems/b52bac58-b0d9-58c7-81e8-33f8de9769d4

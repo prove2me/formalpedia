@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a6.Thm_GlobalTheory_T_primitiveRows_map_bijective_columnLevel
 -- name    : GlobalTheory.T.primitiveRows_map_bijective_columnLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:26.171488+00:00
 -- url     : https://prove2.me/theorems/15a6aeae-d888-5365-81a5-a2be46633f83

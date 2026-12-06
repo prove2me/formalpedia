@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_BigTop_Fun_RamSum_ramifiedPlaces_sum_log_absNorm_le
 -- name    : GlobalTheory.BigTop.Fun.RamSum.ramifiedPlaces_sum_log_absNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:04:19.854689+00:00
 -- url     : https://prove2.me/theorems/bbe20c1f-d451-520a-95a7-008e9de9de04

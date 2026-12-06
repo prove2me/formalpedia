@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_46.Thm_PositivityTheory_PfEss_H13_square_integrable_of_segment_twist
 -- name    : PositivityTheory.PfEss.H13.square_integrable_of_segment_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:41.06413+00:00
 -- url     : https://prove2.me/theorems/77468b18-9f26-58e8-85c5-1b45130a5457

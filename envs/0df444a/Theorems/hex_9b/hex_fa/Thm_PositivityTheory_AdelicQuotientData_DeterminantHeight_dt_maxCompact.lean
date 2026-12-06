@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fa.Thm_PositivityTheory_AdelicQuotientData_DeterminantHeight_dt_maxCompact
 -- name    : PositivityTheory.AdelicQuotientData.DeterminantHeight.dt_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:38.814192+00:00
 -- url     : https://prove2.me/theorems/9bfa0573-7874-53eb-9022-30cd0e46b613

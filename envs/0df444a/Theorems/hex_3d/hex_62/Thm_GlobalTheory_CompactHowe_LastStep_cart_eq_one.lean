@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_62.Thm_GlobalTheory_CompactHowe_LastStep_cart_eq_one
 -- name    : GlobalTheory.CompactHowe.LastStep.cart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:02:24.748249+00:00
 -- url     : https://prove2.me/theorems/3d624092-dada-525a-8a2b-b65773410970

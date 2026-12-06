@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c5.Thm_GlobalTheory_VacRead_mem_lsB
 -- name    : GlobalTheory.VacRead.mem_lsB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:50:12.988484+00:00
 -- url     : https://prove2.me/theorems/5dc54270-3734-5529-82f5-106e3f3df916

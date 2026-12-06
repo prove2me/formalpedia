@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f6.Thm_MaskedLinx_lemma_2_3_diagonal_monotone_concave
 -- name    : MaskedLinx.lemma_2_3_diagonal_monotone_concave
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:41:05.355987+00:00
 -- url     : https://prove2.me/theorems/f7f6f346-dd22-44db-8179-fc56297dc651

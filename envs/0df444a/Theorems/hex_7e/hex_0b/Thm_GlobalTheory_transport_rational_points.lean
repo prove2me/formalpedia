@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0b.Thm_GlobalTheory_transport_rational_points
 -- name    : GlobalTheory.transport_rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:34.342099+00:00
 -- url     : https://prove2.me/theorems/7e0bfe15-c2fa-5086-a37c-9124c47e36fb

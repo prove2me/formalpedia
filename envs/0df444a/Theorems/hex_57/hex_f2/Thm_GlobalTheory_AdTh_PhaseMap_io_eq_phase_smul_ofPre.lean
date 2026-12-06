@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f2.Thm_GlobalTheory_AdTh_PhaseMap_io_eq_phase_smul_ofPre
 -- name    : GlobalTheory.AdTh.PhaseMap.io_eq_phase_smul_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:31:49.877481+00:00
 -- url     : https://prove2.me/theorems/57f2f57e-babc-5202-8cba-d78caae6d78e

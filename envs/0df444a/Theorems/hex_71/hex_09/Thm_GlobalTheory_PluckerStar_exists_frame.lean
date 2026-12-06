@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_09.Thm_GlobalTheory_PluckerStar_exists_frame
 -- name    : GlobalTheory.PluckerStar.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:28:58.142079+00:00
 -- url     : https://prove2.me/theorems/7109667b-96d2-58ee-b684-e5cd61b09c9b

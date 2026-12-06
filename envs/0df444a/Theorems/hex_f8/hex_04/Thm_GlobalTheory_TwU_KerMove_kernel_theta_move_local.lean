@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_04.Thm_GlobalTheory_TwU_KerMove_kernel_theta_move_local
 -- name    : GlobalTheory.TwU.KerMove.kernel_theta_move_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:16.110481+00:00
 -- url     : https://prove2.me/theorems/f8046ddf-075b-5fc9-991a-3e71ed96f1d1

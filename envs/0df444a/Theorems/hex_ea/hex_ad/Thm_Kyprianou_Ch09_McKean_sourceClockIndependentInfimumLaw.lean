@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ad.Thm_Kyprianou_Ch09_McKean_sourceClockIndependentInfimumLaw
 -- name    : Kyprianou.Ch09.McKean.sourceClockIndependentInfimumLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-06T04:25:07.726015+00:00
 -- url     : https://prove2.me/theorems/eaadd2dd-f6fa-5781-96a7-8151ae55f136

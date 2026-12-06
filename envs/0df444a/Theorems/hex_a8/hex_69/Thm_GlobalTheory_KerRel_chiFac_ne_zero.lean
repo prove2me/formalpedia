@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_69.Thm_GlobalTheory_KerRel_chiFac_ne_zero
 -- name    : GlobalTheory.KerRel.chiFac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:54.425457+00:00
 -- url     : https://prove2.me/theorems/a869f773-6998-5469-8baf-26997bd2e5c9

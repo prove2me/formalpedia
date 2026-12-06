@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_83.Thm_GlobalTheory_Dict_ShortRead_rdU_eq_thP
 -- name    : GlobalTheory.Dict.ShortRead.rdU_eq_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:35:12.00775+00:00
 -- url     : https://prove2.me/theorems/0a83bb89-435e-570e-b53a-0dd263d3c873

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2d.Thm_GlobalTheory_TopSteps_ChiOne_cls_eq_homModInertia
 -- name    : GlobalTheory.TopSteps.ChiOne.cls_eq_homModInertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:06.946574+00:00
 -- url     : https://prove2.me/theorems/892d26c6-7330-53fa-8e45-618a49184812

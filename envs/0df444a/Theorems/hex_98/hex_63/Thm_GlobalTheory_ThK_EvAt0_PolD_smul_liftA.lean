@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_63.Thm_GlobalTheory_ThK_EvAt0_PolD_smul_liftA
 -- name    : GlobalTheory.ThK.EvAt0.PolD.smul_liftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:47.788531+00:00
 -- url     : https://prove2.me/theorems/9863bbb2-3762-5aba-8411-45e8702b50de

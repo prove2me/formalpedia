@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b5.Thm_GlobalTheory_T_skew_plane_unipotent_integral
 -- name    : GlobalTheory.T.skew_plane_unipotent_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:52.691815+00:00
 -- url     : https://prove2.me/theorems/49b52060-2755-5328-9c03-1bec42fb4bac

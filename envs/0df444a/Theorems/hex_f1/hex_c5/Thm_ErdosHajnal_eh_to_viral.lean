@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c5.Thm_ErdosHajnal_eh_to_viral
 -- name    : ErdosHajnal.eh_to_viral
--- status  : Open
+-- status  : Disproved
 -- author  : @nirsi_math
 -- created : 2026-12-05T00:58:35.721911+00:00
 -- url     : https://prove2.me/theorems/f1c51101-8aef-5193-ae67-6d45fef29bb6

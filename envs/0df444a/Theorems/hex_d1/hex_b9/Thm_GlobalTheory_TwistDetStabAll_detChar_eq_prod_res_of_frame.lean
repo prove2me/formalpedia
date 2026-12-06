@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b9.Thm_GlobalTheory_TwistDetStabAll_detChar_eq_prod_res_of_frame
 -- name    : GlobalTheory.TwistDetStabAll.detChar_eq_prod_res_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:55.597188+00:00
 -- url     : https://prove2.me/theorems/d1b9c29c-a432-5f5d-8af2-72287deafbd9

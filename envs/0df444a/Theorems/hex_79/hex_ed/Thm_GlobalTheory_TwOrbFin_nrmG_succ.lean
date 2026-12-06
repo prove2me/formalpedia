@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ed.Thm_GlobalTheory_TwOrbFin_nrmG_succ
 -- name    : GlobalTheory.TwOrbFin.nrmG_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:39.429487+00:00
 -- url     : https://prove2.me/theorems/79ed3896-5c9e-5ad9-8442-6b5aa9cfa7a5

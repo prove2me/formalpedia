@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1c.Thm_GlobalTheory_ThK_Dbl_hgtInt_of
 -- name    : GlobalTheory.ThK.Dbl.hgtInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:45.333254+00:00
 -- url     : https://prove2.me/theorems/d81c7ed7-24ce-5707-8da0-e0cf8d1eaccc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_10.Thm_PositivityTheory_Xgp_c_sqsys_mapsTo_twoFlagFramesOrthogonal_of_isometry
 -- name    : PositivityTheory.Xgp.c_sqsys.mapsTo_twoFlagFramesOrthogonal_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:18:05.59173+00:00
 -- url     : https://prove2.me/theorems/bc108269-c69f-519a-bcba-3ccd44284b69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_73.Thm_GlobalTheory_T_finiteOrderAutomorphism_fixing_level_trivial_on_fixedFibre
 -- name    : GlobalTheory.T.finiteOrderAutomorphism_fixing_level_trivial_on_fixedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:05.265147+00:00
 -- url     : https://prove2.me/theorems/9c735091-6a62-526a-8cd4-9c3eb3cb1f0d

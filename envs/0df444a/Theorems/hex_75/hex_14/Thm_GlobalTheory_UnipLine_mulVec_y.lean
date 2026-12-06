@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_14.Thm_GlobalTheory_UnipLine_mulVec_y
 -- name    : GlobalTheory.UnipLine.mulVec_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:29.808518+00:00
 -- url     : https://prove2.me/theorems/7514bc59-341f-51b0-b3e7-f6604abdd5ef

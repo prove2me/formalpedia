@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7d.Thm_GlobalTheory_PartTypeW_part_in_eigenpart
 -- name    : GlobalTheory.PartTypeW.part_in_eigenpart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:39:09.296037+00:00
 -- url     : https://prove2.me/theorems/1e7d9b67-69f9-5124-90c1-daafff34f26d

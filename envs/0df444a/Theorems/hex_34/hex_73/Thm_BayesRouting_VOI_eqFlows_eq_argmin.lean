@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_73.Thm_BayesRouting_VOI_eqFlows_eq_argmin
 -- name    : BayesRouting.VOI.eqFlows_eq_argmin
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-29T15:03:17.17242+00:00
 -- url     : https://prove2.me/theorems/3473ef8a-a61b-467a-9c36-5063572f4542

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ad.Thm_GlobalTheory_Unfold_RowCls_clsRow_ngSet
 -- name    : GlobalTheory.Unfold.RowCls.clsRow_ngSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:19.871839+00:00
 -- url     : https://prove2.me/theorems/d8ad88f8-59a3-581b-8f2c-2515cdb246c5

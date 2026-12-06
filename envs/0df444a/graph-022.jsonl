@@ -99814,8 +99814,8 @@
 {"parent": "MITMSynthesis.mitm_factor_main", "child": "MITMSynthesis_sortC", "via": ["solution"]}
 {"parent": "MITMSynthesis.searchAllC_spec", "child": "MITMSynthesis_Timed", "via": ["statement"]}
 {"parent": "MITMSynthesis.searchAllC_spec", "child": "MITMSynthesis_searchC", "via": ["statement"]}
-{"parent": "MITMSynthesis.sortC_spec", "child": "MITMSynthesis_Timed", "via": ["statement"]}
-{"parent": "MITMSynthesis.sortC_spec", "child": "MITMSynthesis_sortC", "via": ["statement"]}
+{"parent": "MITMSynthesis.sortC_spec", "child": "MITMSynthesis_Timed", "via": ["solution", "statement"]}
+{"parent": "MITMSynthesis.sortC_spec", "child": "MITMSynthesis_sortC", "via": ["solution", "statement"]}
 {"parent": "MITMSynthesis.star_mem_S_iff", "child": "MITMSynthesis.star_mem_depthOneSet", "via": ["solution"]}
 {"parent": "MITMSynthesis.star_mem_S_iff", "child": "MITMSynthesis_Gate", "via": ["solution", "statement"]}
 {"parent": "MITMSynthesis.star_mem_S_iff", "child": "MITMSynthesis_S", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_36.Thm_PositivityTheory_HtPt_Cocp_cocycle_p
 -- name    : PositivityTheory.HtPt.Cocp.cocycle_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:57:40.60675+00:00
 -- url     : https://prove2.me/theorems/403691be-becb-57a5-9dde-e6e7d5be5980

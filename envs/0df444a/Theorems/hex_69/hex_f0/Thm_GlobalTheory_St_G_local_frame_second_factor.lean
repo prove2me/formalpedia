@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f0.Thm_GlobalTheory_St_G_local_frame_second_factor
 -- name    : GlobalTheory.St.G.local_frame_second_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:58.044828+00:00
 -- url     : https://prove2.me/theorems/69f08a97-00f0-5893-b5d2-51ae56d6a792

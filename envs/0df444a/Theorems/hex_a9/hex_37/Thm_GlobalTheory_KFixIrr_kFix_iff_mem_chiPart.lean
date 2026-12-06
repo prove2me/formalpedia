@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_GlobalTheory_KFixIrr_kFix_iff_mem_chiPart
 -- name    : GlobalTheory.KFixIrr.kFix_iff_mem_chiPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:42.485515+00:00
 -- url     : https://prove2.me/theorems/a9377825-9416-5abb-8408-418bdfe24f0a

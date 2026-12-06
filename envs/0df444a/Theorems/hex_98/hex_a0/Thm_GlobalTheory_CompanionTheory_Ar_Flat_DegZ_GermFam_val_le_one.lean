@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_val_le_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:05.094642+00:00
 -- url     : https://prove2.me/theorems/98a011f8-ea81-500c-918a-31bee92f2cc4

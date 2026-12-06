@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_af.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_Cell_measurable_tHalf
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.Cell.measurable_tHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:31:12.400453+00:00
 -- url     : https://prove2.me/theorems/97af204e-ed7c-5337-a02d-8cd4edb41c04

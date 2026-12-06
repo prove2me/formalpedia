@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e6.Thm_GlobalTheory_MovedTwist_UnitIn_inv
 -- name    : GlobalTheory.MovedTwist.UnitIn.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:00.453222+00:00
 -- url     : https://prove2.me/theorems/08e63b28-be94-57bd-8e3e-820d096e18ba

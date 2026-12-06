@@ -57482,8 +57482,8 @@
 {"parent": "Formalism.L2.Herm.HermTied.cls_nonempty", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Herm.HermTied.cls_nonempty", "child": "Formalism_LocalToGlobal_HermitianColumns_ClsNonempty", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Herm.HermTied.cls_nonempty", "child": "Formalism_LocalToGlobal_HermitianColumns_CocycleZeroMemInvariants", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.IndAr.entry_cg", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTAvg", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.IndAr.entry_cg", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePIndAr", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.IndAr.entry_cg", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTAvg", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.IndAr.entry_cg", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePIndAr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeGal.exists_abHom_of_ringEquiv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsContinuousBijectiveAbelianizationOfAlgEqui", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeGal.exists_abHom_of_ringEquiv", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeGal.exists_abHom_of_ringEquiv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsAbelianizedGaloisHomOfClosureIso", "via": ["solution", "statement"]}
@@ -73457,21 +73457,21 @@
 {"parent": "Nikodym.Scaffold.trace_prefixSum_eq_of_color_eq", "child": "Nikodym_Construction_Digits", "via": ["solution", "statement"]}
 {"parent": "Nikodym.Scaffold.trace_prefixSum_eq_of_color_eq", "child": "Nikodym_Construction_Fibers", "via": ["solution", "statement"]}
 {"parent": "Nikodym.Scaffold.trace_prefixSum_eq_of_color_eq", "child": "Nikodym_Construction_Parameters", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsSizeEqLeast", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_CuspFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CanonicalFlagExistsUniqueSemistable", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_PointwiseKernelBound", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LayerProdCountMulDensityLeTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsRadicalSpanPrimeOfNcardPrimesOverEqFinrank", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CountHypPAtAddQAt", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NearTermsModeratePointsOneTypeBound", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_SameKindIsometric", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_ConvolutionSmoothL2", "via": ["statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsSizeEqLeast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_CuspFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CanonicalFlagExistsUniqueSemistable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_PointwiseKernelBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LayerProdCountMulDensityLeTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsRadicalSpanPrimeOfNcardPrimesOverEqFinrank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CountHypPAtAddQAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NearTermsModeratePointsOneTypeBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_SameKindIsometric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_ConvolutionSmoothL2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Formalism.FrobeniusOrbits.SplitK.fund", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LintegralTypeLe", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_PowLePowRatio", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SizeIntegralsAndCardCompositions", "via": ["statement"]}
-{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_NearNonzeroTerms", "via": ["statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LintegralTypeLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_PowLePowRatio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SizeIntegralsAndCardCompositions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NearType.near_terms_one_type", "child": "Development_AbelianVarietyTheory_BlockTheory_SiegelWeilLocal_NearNonzeroTerms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceBridge.denseRange_embedding", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GoodChi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceBridge.denseRange_embedding", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteDimensionalAdjoinRange", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CoverFourierCoeffEqFiniteFourierSum", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["statement"]}
@@ -77609,9 +77609,9 @@
 {"parent": "GlobalTheory.DupNorm.i_neg", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DuplicationFormulaMaxNormEqCpUnitDiscriminant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DupNorm.i_neg", "child": "Formalism_PairingDivisors_StatementH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DupNorm.i_neg", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCmPeriodLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_ExistsIsThetaDegOfIsLocalModel", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCmPeriodLatticeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCmPeriodLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_ExistsIsThetaDegOfIsLocalModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_numberField_point_of_cmPeriodLattice", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsNumberFieldPointOfCmPeriodLatticeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GrForm.lft_mul_sub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SheafFiltrationProperty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GrForm.lft_mul_sub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GradedFormAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GrForm.lft_mul_sub", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_GlobSerreSt", "via": ["solution", "statement"]}

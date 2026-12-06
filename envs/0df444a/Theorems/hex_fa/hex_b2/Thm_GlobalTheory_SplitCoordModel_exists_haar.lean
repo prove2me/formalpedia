@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b2.Thm_GlobalTheory_SplitCoordModel_exists_haar
 -- name    : GlobalTheory.SplitCoordModel.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:09.014237+00:00
 -- url     : https://prove2.me/theorems/fab25c2a-d69d-57cb-8204-31ca7011ab9b

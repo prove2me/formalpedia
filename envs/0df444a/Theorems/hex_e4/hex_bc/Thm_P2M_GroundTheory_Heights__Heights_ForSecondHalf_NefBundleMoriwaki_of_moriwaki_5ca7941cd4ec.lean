@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bc.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_NefBundleMoriwaki_of_moriwaki_5ca7941cd4ec
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_NefBundleMoriwaki_of_moriwaki_5ca7941cd4ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:33:55.075506+00:00
 -- url     : https://prove2.me/theorems/e4bcc5f6-20f6-5d2f-9b98-c64f259b0199

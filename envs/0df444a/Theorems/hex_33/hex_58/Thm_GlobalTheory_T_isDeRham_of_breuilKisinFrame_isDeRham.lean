@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_58.Thm_GlobalTheory_T_isDeRham_of_breuilKisinFrame_isDeRham
 -- name    : GlobalTheory.T.isDeRham_of_breuilKisinFrame_isDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:24:20.225179+00:00
 -- url     : https://prove2.me/theorems/33588a42-d8d6-5163-aa34-b618cf00eb16

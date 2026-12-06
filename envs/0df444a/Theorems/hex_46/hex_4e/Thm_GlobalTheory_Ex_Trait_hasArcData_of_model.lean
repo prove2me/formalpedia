@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4e.Thm_GlobalTheory_Ex_Trait_hasArcData_of_model
 -- name    : GlobalTheory.Ex.Trait.hasArcData_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:07:16.905452+00:00
 -- url     : https://prove2.me/theorems/464e0435-74a6-5ce3-836e-20a2ea6237e1

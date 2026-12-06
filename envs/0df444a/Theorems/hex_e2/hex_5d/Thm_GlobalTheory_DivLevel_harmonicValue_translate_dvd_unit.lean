@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5d.Thm_GlobalTheory_DivLevel_harmonicValue_translate_dvd_unit
 -- name    : GlobalTheory.DivLevel.harmonicValue_translate_dvd_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:52:00.493349+00:00
 -- url     : https://prove2.me/theorems/e25d59f4-4d0d-56f9-91af-9f4d15e51fd9

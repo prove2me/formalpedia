@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f0.Thm_GlobalTheory_ArchRec_PairOfTens_exists_tintw
 -- name    : GlobalTheory.ArchRec.PairOfTens.exists_tintw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:22.347172+00:00
 -- url     : https://prove2.me/theorems/34f0287b-a886-5f63-b4b2-c6700c2470a2

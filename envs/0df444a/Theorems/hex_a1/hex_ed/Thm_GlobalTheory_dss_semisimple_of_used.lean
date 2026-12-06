@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ed.Thm_GlobalTheory_dss_semisimple_of_used
 -- name    : GlobalTheory.dss_semisimple_of_used
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.467486+00:00
 -- url     : https://prove2.me/theorems/a1ed9d79-f36f-59b9-af9c-3545140e04ea

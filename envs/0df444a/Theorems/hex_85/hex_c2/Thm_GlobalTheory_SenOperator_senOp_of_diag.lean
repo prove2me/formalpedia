@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c2.Thm_GlobalTheory_SenOperator_senOp_of_diag
 -- name    : GlobalTheory.SenOperator.senOp_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:52:01.853237+00:00
 -- url     : https://prove2.me/theorems/85c29c64-4c26-58b2-9315-51fa82ac8f45

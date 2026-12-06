@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7f.Thm_DiscreteGroups_sglob_DzType_lFE
 -- name    : DiscreteGroups.sglob.DzType.lFE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:48.50857+00:00
 -- url     : https://prove2.me/theorems/ce7f8396-8a68-55ba-b41b-b989c3e9f514

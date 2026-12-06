@@ -19852,8 +19852,8 @@
 {"parent": "HumanAIComp.Bound.retained_coupling", "child": "MongeKantorovichYao_Defs", "via": ["statement"]}
 {"parent": "HumanAIComp.Bound.retained_split", "child": "HumanAIComp_Bound_MakarovBound", "via": ["solution", "statement"]}
 {"parent": "HumanAIComp.Bound.retained_split", "child": "MongeKantorovichYao_Defs", "via": ["statement"]}
-{"parent": "HumanAIComp.Bound.sup_nonneg", "child": "HumanAIComp_Bound_MakarovBound", "via": ["statement"]}
-{"parent": "HumanAIComp.Bound.sup_nonneg", "child": "MongeKantorovichYao_Defs", "via": ["statement"]}
+{"parent": "HumanAIComp.Bound.sup_nonneg", "child": "HumanAIComp_Bound_MakarovBound", "via": ["solution", "statement"]}
+{"parent": "HumanAIComp.Bound.sup_nonneg", "child": "MongeKantorovichYao_Defs", "via": ["solution", "statement"]}
 {"parent": "HumanAIComp.Bound.theorem_1", "child": "HumanAIComp_Bound_MakarovBound", "via": ["solution", "statement"]}
 {"parent": "HumanAIComp.Bound.theorem_1", "child": "MongeKantorovichYao_Defs", "via": ["solution", "statement"]}
 {"parent": "HumanMachine.Accuracy.astar_convex", "child": "HumanMachine_Accuracy_DecisionModel", "via": ["solution", "statement"]}
@@ -21744,18 +21744,18 @@
 {"parent": "ICOTheory_Signaling_SignalingAdvantage", "child": "ICOTheory_Signaling_alphaStar", "via": ["statement"]}
 {"parent": "ICSCompute.def_4_8_iff", "child": "ICSCompute_IsPurePMG", "via": ["statement"]}
 {"parent": "ICSCompute.def_4_8_iff", "child": "ICSCompute_connectU", "via": ["statement"]}
-{"parent": "ICSCompute.eq_6_6", "child": "ICSCompute_Tmat", "via": ["statement"]}
-{"parent": "ICSCompute.eq_6_7", "child": "ICSCompute_Tmat", "via": ["statement"]}
+{"parent": "ICSCompute.eq_6_6", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
+{"parent": "ICSCompute.eq_6_7", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
 {"parent": "ICSCompute.eq_6_8", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
 {"parent": "ICSCompute.lemma_4_1", "child": "ICSCompute_IsPurePMG", "via": ["statement"]}
 {"parent": "ICSCompute.lemma_4_1", "child": "ICSCompute_IsQuantumChannel", "via": ["statement"]}
 {"parent": "ICSCompute.lemma_4_1", "child": "ICSCompute_ancChannel", "via": ["statement"]}
-{"parent": "ICSCompute.lemma_6_1", "child": "ICSCompute_IsUSOOutmap", "via": ["statement"]}
-{"parent": "ICSCompute.ptrace_uc_eq_T", "child": "ICSCompute_Tmat", "via": ["statement"]}
-{"parent": "ICSCompute.theorem_6_1_basis", "child": "ICSCompute_IsUSOOutmap", "via": ["statement"]}
-{"parent": "ICSCompute.theorem_6_1_basis", "child": "ICSCompute_Tmat", "via": ["statement"]}
-{"parent": "ICSCompute.tv_unitary", "child": "ICSCompute_IsUSOOutmap", "via": ["statement"]}
-{"parent": "ICSCompute.tv_unitary", "child": "ICSCompute_Tmat", "via": ["statement"]}
+{"parent": "ICSCompute.lemma_6_1", "child": "ICSCompute_IsUSOOutmap", "via": ["solution", "statement"]}
+{"parent": "ICSCompute.ptrace_uc_eq_T", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
+{"parent": "ICSCompute.theorem_6_1_basis", "child": "ICSCompute_IsUSOOutmap", "via": ["solution", "statement"]}
+{"parent": "ICSCompute.theorem_6_1_basis", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
+{"parent": "ICSCompute.tv_unitary", "child": "ICSCompute_IsUSOOutmap", "via": ["solution", "statement"]}
+{"parent": "ICSCompute.tv_unitary", "child": "ICSCompute_Tmat", "via": ["solution", "statement"]}
 {"parent": "ICSCompute_BoolCircuit", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "ICSCompute_IsProcessMatrix", "child": "ICSCompute_IsQuantumChannel", "via": ["statement"]}
 {"parent": "ICSCompute_IsProcessMatrix", "child": "ICSCompute_pmo", "via": ["statement"]}
@@ -39494,15 +39494,15 @@
 {"parent": "IntervalExplore.KT1.Supplement.theorem_4", "child": "IntervalExplore_KT1_Supplement_Model", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.Supplement.theorem_5", "child": "IntervalExplore_KT1_Supplement_Model", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.corollary_3", "child": "IntervalExplore_KT1_Charges", "via": ["statement"]}
-{"parent": "IntervalExplore.KT1.lemma_1", "child": "IntervalExplore_KT1_GreedyMap", "via": ["statement"]}
+{"parent": "IntervalExplore.KT1.lemma_1", "child": "IntervalExplore_KT1_GreedyMap", "via": ["solution", "statement"]}
 {"parent": "IntervalExplore.KT1.lemma_10", "child": "IntervalExplore_KT1_Rates", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.lemma_2", "child": "IntervalExplore_KT1_Charges", "via": ["statement"]}
-{"parent": "IntervalExplore.KT1.lemma_3", "child": "IntervalExplore_KT1_Rates", "via": ["statement"]}
+{"parent": "IntervalExplore.KT1.lemma_3", "child": "IntervalExplore_KT1_Rates", "via": ["solution", "statement"]}
 {"parent": "IntervalExplore.KT1.lemma_4", "child": "IntervalExplore_KT1_Charges", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.lemma_5", "child": "IntervalExplore_KT1_Charges", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.lemma_6", "child": "IntervalExplore_KT1_Charges", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.lemma_6", "child": "IntervalExplore_KT1_Rates", "via": ["statement"]}
-{"parent": "IntervalExplore.KT1.remark_1", "child": "IntervalExplore_KT1_Execution", "via": ["statement"]}
+{"parent": "IntervalExplore.KT1.remark_1", "child": "IntervalExplore_KT1_Execution", "via": ["solution", "statement"]}
 {"parent": "IntervalExplore.KT1.theorem_2", "child": "IntervalExplore_KT1_Execution", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.theorem_2", "child": "IntervalExplore_KT1_Rates", "via": ["statement"]}
 {"parent": "IntervalExplore.KT1.theorem_6", "child": "IntervalExplore_KT1_Rates", "via": ["statement"]}
@@ -55588,20 +55588,20 @@
 {"parent": "KellyKolmogorov.exists_positive_rate_path", "child": "KellyKolmogorov_IsTransitionRate", "via": ["statement"]}
 {"parent": "KellyKolmogorov.exists_positive_rate_path", "child": "KellyKolmogorov_StandingAssumptions", "via": ["statement"]}
 {"parent": "KellyKolmogorov.exists_positive_rate_path", "child": "KellyKolmogorov_fwdProd", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_DetailedBalance", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_EquilibriumEq", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_IsPathFromTo", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_fwdProd", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_revProd", "via": ["statement"]}
+{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_DetailedBalance", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_EquilibriumEq", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_IsPathFromTo", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_fwdProd", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_revProd", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_IsPathFromTo", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_fwdProd", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_revProd", "via": ["solution", "statement"]}
-{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_IsPathFromTo", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_fwdProd", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_revProd", "via": ["statement"]}
+{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_IsPathFromTo", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_fwdProd", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_revProd", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.theorem_1_3_detailed_balance", "child": "KellyKolmogorov_DetailedBalance", "via": ["statement"]}
 {"parent": "KellyKolmogorov.theorem_1_3_detailed_balance", "child": "KellyKolmogorov_IsReversible", "via": ["statement"]}
 {"parent": "KellyKolmogorov.theorem_1_3_detailed_balance", "child": "KellyKolmogorov_IsStationary", "via": ["statement"]}
@@ -78652,7 +78652,7 @@
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_1_iii", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_i", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_ii", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_iii", "child": "Kyprianou_Ch09_SourceReflected", "via": ["statement"]}
+{"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_iii", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_1", "child": "Kyprianou_Ch09_SourceVerification", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_10", "child": "Kyprianou_Ch09_SourceAppell", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_11", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
@@ -78664,7 +78664,7 @@
 {"parent": "Kyprianou.Ch09.stageC_result_9_3", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_4", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_6", "child": "Kyprianou_Ch09_SourceAppell", "via": ["statement"]}
-{"parent": "Kyprianou.Ch09.stageC_result_9_7", "child": "Kyprianou_Ch09_SourceAppell", "via": ["statement"]}
+{"parent": "Kyprianou.Ch09.stageC_result_9_7", "child": "Kyprianou_Ch09_SourceAppell", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_8", "child": "Kyprianou_Ch09_AppellSource", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_9", "child": "Kyprianou_Ch09_SourceAppell", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_1", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}

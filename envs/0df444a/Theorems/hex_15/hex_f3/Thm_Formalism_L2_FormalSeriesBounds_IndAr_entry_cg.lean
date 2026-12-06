@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f3.Thm_Formalism_L2_FormalSeriesBounds_IndAr_entry_cg
 -- name    : Formalism.L2.FormalSeriesBounds.IndAr.entry_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:49:36.016212+00:00
 -- url     : https://prove2.me/theorems/15f39929-68d1-53dc-a9da-d61204f303f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_67.Thm_GlobalTheory_Models_topAmpExists
 -- name    : GlobalTheory.Models.topAmpExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:48.143312+00:00
 -- url     : https://prove2.me/theorems/ba6774dd-e5cd-5fe4-b136-8d11e2cd3b76

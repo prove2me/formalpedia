@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b9.Thm_GlobalTheory_IwConst_iwasawa_constant
 -- name    : GlobalTheory.IwConst.iwasawa_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:55:55.071266+00:00
 -- url     : https://prove2.me/theorems/a6b9cdd4-3d10-5145-956a-94660522b15f

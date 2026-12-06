@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a5.Thm_GlobalTheory_BCT_DimFac_ua_ext
 -- name    : GlobalTheory.BCT.DimFac.ua_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:27.870207+00:00
 -- url     : https://prove2.me/theorems/6fa596c2-34b5-5da8-b0dc-847978c8d46a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_19.Thm_GlobalTheory_ShortBlock_shortValAt_mul
 -- name    : GlobalTheory.ShortBlock.shortValAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:55:41.310757+00:00
 -- url     : https://prove2.me/theorems/87195f92-d310-5321-9716-1d92a0904304

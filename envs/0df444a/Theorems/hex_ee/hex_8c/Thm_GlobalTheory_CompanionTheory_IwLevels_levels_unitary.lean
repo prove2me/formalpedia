@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8c.Thm_GlobalTheory_CompanionTheory_IwLevels_levels_unitary
 -- name    : GlobalTheory.CompanionTheory.IwLevels.levels_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:24:38.239601+00:00
 -- url     : https://prove2.me/theorems/ee8c53d9-ece1-5056-a103-8dcd70ca1a10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_85.Thm_GlobalTheory_ThetaNeZero_thNe0_of_lawsM
 -- name    : GlobalTheory.ThetaNeZero.thNe0_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:31.973335+00:00
 -- url     : https://prove2.me/theorems/4d853026-a7c4-5b51-9dcd-d9e1cb6d0b28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_Formalism_FourierDecayAlt_P_wave_local_positive_compact_support
 -- name    : Formalism.FourierDecayAlt.P.wave_local_positive_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:23:49.964593+00:00
 -- url     : https://prove2.me/theorems/2c2da7ae-760e-5717-bebb-3452aaee444f

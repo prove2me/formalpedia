@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d3.Thm_GlobalTheory_ConjHalfOnto_conj_half_onto
 -- name    : GlobalTheory.ConjHalfOnto.conj_half_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:14:24.727775+00:00
 -- url     : https://prove2.me/theorems/a3d37840-1e32-5ecd-bd58-72d329565ef1

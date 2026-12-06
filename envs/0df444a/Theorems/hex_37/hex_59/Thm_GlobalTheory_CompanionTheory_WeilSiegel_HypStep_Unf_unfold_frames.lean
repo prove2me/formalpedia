@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_59.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_unfold_frames
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.unfold_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:10:41.636681+00:00
 -- url     : https://prove2.me/theorems/3759fdb5-0b1b-59dc-9397-9afebf6c9a37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_07.Thm_GlobalTheory_DownLift_GenFinite_cleanSpan
 -- name    : GlobalTheory.DownLift.GenFinite.cleanSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:39:38.225508+00:00
 -- url     : https://prove2.me/theorems/0007e8f1-0c42-5753-a7b2-1af9dbde6c47

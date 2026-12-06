@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_28.Thm_GlobalTheory_CompanionTheory_Ar_PB_first_half_at_scale
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.first_half_at_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:16.19654+00:00
 -- url     : https://prove2.me/theorems/3f28b3d5-1f9b-571e-b405-119765601867

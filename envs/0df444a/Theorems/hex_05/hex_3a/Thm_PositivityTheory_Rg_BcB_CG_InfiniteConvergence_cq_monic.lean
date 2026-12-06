@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3a.Thm_PositivityTheory_Rg_BcB_CG_InfiniteConvergence_cq_monic
 -- name    : PositivityTheory.Rg.BcB.CG.InfiniteConvergence.cq_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:51:23.970102+00:00
 -- url     : https://prove2.me/theorems/053ad6fc-8195-57e5-b321-aa8b47df0df8

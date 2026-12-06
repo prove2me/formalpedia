@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_cb.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_classTwist_value_int_9b828bc5b3c4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_classTwist_value_int_9b828bc5b3c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:51:04.649055+00:00
 -- url     : https://prove2.me/theorems/58cb20d8-e478-588f-a3c6-b382bd0e1815

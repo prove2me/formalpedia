@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_85.Thm_GlobalTheory_ThK_PlaneEv_ei_ne_zero
 -- name    : GlobalTheory.ThK.PlaneEv.ei_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:16.344433+00:00
 -- url     : https://prove2.me/theorems/3f859cbd-3515-5940-a37b-183af2cf51ec

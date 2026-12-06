@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2c.Thm_GlobalTheory_ThetaExtend_exists_frame_up
 -- name    : GlobalTheory.ThetaExtend.exists_frame_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:08.234744+00:00
 -- url     : https://prove2.me/theorems/872cc274-d64a-5810-b8ac-6fbbfc7df697

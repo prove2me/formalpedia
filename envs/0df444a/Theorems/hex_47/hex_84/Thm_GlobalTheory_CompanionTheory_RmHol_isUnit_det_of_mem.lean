@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_84.Thm_GlobalTheory_CompanionTheory_RmHol_isUnit_det_of_mem
 -- name    : GlobalTheory.CompanionTheory.RmHol.isUnit_det_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:46.472601+00:00
 -- url     : https://prove2.me/theorems/47840462-d901-5ef8-b29d-cfb9971bd4f3

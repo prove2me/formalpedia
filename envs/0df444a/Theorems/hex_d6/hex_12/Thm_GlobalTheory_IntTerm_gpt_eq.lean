@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_12.Thm_GlobalTheory_IntTerm_gpt_eq
 -- name    : GlobalTheory.IntTerm.gpt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:47.349242+00:00
 -- url     : https://prove2.me/theorems/d612ad0f-8bd4-5305-b5d0-02f0e1fd6f60

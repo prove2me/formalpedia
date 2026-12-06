@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ee.Thm_GlobalTheory_MomT_jetMoments_of
 -- name    : GlobalTheory.MomT.jetMoments_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:16.231841+00:00
 -- url     : https://prove2.me/theorems/f8ee7f63-ebb9-528a-afca-61056c00e93f

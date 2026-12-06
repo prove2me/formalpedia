@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_aa.Thm_PositivityTheory_ThKG_Loc_Bump_IsLift_ch
 -- name    : PositivityTheory.ThKG.Loc.Bump.IsLift.ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:51.057788+00:00
 -- url     : https://prove2.me/theorems/31aaa1c8-ade9-57d5-878c-0cae6b0681f2

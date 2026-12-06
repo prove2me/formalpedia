@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_15.Thm_GlobalTheory_SkewToHerm_exists_hermND
 -- name    : GlobalTheory.SkewToHerm.exists_hermND
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:06:55.715871+00:00
 -- url     : https://prove2.me/theorems/451500c9-3725-5cd5-b144-9dcf16642e9e

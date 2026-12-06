@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_54.Thm_PositivityTheory_Groth_GrothendieckSingleMultiplication_jhMult_le_one_of_equiv
 -- name    : PositivityTheory.Groth.GrothendieckSingleMultiplication.jhMult_le_one_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:21.818977+00:00
 -- url     : https://prove2.me/theorems/6b544b4a-69fc-5d7b-9b50-e53b12ac2999

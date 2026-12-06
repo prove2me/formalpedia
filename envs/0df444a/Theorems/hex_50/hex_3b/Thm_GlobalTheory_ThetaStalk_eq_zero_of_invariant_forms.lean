@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3b.Thm_GlobalTheory_ThetaStalk_eq_zero_of_invariant_forms
 -- name    : GlobalTheory.ThetaStalk.eq_zero_of_invariant_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:43.351476+00:00
 -- url     : https://prove2.me/theorems/503b0ce6-bd9c-58df-a54f-04c60a1243bc

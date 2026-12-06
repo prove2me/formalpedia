@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_TorusUnif_stratum_good
 -- name    : GlobalTheory.CompanionTheory.Ar.TorusUnif.stratum_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:08:13.722649+00:00
 -- url     : https://prove2.me/theorems/ff143e43-8de2-5c1c-bae0-badf4daa59dc

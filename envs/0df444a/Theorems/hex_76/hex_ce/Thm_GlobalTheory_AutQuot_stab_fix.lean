@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ce.Thm_GlobalTheory_AutQuot_stab_fix
 -- name    : GlobalTheory.AutQuot.stab_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:56:24.083877+00:00
 -- url     : https://prove2.me/theorems/76ce7392-745d-5b49-8a63-10c768c34887

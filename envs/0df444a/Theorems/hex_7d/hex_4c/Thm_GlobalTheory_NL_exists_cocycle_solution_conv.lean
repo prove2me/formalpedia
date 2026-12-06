@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4c.Thm_GlobalTheory_NL_exists_cocycle_solution_conv
 -- name    : GlobalTheory.NL.exists_cocycle_solution_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:20.839482+00:00
 -- url     : https://prove2.me/theorems/7d4cd690-a5ce-5be5-b794-58f2156f5638

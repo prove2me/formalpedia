@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_04.Thm_GlobalTheory_ParHeckeTransfer_transfer
 -- name    : GlobalTheory.ParHeckeTransfer.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:32.309324+00:00
 -- url     : https://prove2.me/theorems/5004b101-f18c-54b1-81e6-ea2a2b696616

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_46.Thm_GlobalTheory_CompanionTheory_VBGlue_finite_H_cx
 -- name    : GlobalTheory.CompanionTheory.VBGlue.finite_H_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:43:32.810697+00:00
 -- url     : https://prove2.me/theorems/f1463309-ca2b-5e90-8165-ddee24a2e90b

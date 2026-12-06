@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f2.Thm_GlobalTheory_LastVertexInv_colMap_eq
 -- name    : GlobalTheory.LastVertexInv.colMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:24.519491+00:00
 -- url     : https://prove2.me/theorems/e5f2fa73-fa89-5b6d-a9bc-d09f0b73758e

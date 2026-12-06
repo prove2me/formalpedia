@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f1.Thm_GlobalTheory_StdUnn_Gen_mem_of_isUnit
 -- name    : GlobalTheory.StdUnn.Gen.mem_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:41.663675+00:00
 -- url     : https://prove2.me/theorems/49f1ab0d-74e0-5ec9-8c5f-b39982ddc055

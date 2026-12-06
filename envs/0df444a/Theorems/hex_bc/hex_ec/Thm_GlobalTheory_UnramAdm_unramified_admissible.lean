@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ec.Thm_GlobalTheory_UnramAdm_unramified_admissible
 -- name    : GlobalTheory.UnramAdm.unramified_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:08.350519+00:00
 -- url     : https://prove2.me/theorems/bceca76e-cca1-5718-9b28-06076bc4616e

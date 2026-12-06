@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c5.Thm_GlobalTheory_UnipMass_StdMat_hA_mat_eq
 -- name    : GlobalTheory.UnipMass.StdMat.hA_mat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:07.71966+00:00
 -- url     : https://prove2.me/theorems/e9c5a356-6d80-5250-9fa7-4bc392ffd3ea

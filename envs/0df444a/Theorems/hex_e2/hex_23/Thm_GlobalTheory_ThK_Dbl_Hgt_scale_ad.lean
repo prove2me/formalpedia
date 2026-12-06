@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_23.Thm_GlobalTheory_ThK_Dbl_Hgt_scale_ad
 -- name    : GlobalTheory.ThK.Dbl.Hgt.scale_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:27.624998+00:00
 -- url     : https://prove2.me/theorems/e2234c2a-acfe-53d0-bd12-36d5ca9d4c1b

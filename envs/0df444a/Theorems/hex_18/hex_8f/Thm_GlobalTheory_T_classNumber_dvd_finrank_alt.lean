@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_GlobalTheory_T_classNumber_dvd_finrank_alt
 -- name    : GlobalTheory.T.classNumber_dvd_finrank_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:20.728323+00:00
 -- url     : https://prove2.me/theorems/188f46b7-5ef7-5927-a1f8-a06a914774b1

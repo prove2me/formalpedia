@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ReductionToProjective_of_open_62fa0496bce8
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ReductionToProjective_of_open_62fa0496bce8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:47.959368+00:00
 -- url     : https://prove2.me/theorems/980d51a6-9f4c-5ec1-9895-419e13ce707b

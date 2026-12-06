@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f5.Thm_GlobalTheory_KeyRel_same_key_lrel
 -- name    : GlobalTheory.KeyRel.same_key_lrel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:43:40.747869+00:00
 -- url     : https://prove2.me/theorems/def505e4-2b87-5600-ab91-ac25fe339418

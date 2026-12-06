@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_74.Thm_GlobalTheory_SobClass_archInc_add
 -- name    : GlobalTheory.SobClass.archInc_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:55.667466+00:00
 -- url     : https://prove2.me/theorems/69740b2d-f961-5087-9950-230576327661

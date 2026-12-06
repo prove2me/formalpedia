@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2f.Thm_GlobalTheory_DownLift_SplitGen_cA_place
 -- name    : GlobalTheory.DownLift.SplitGen.cA_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:43.807668+00:00
 -- url     : https://prove2.me/theorems/482fcd68-a1f9-5d08-b355-39e3dfd122ba

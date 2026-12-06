@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d8.Thm_CompanionTheory_ThKR_inv_rIdU
 -- name    : CompanionTheory.ThKR.inv_rIdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:16.711902+00:00
 -- url     : https://prove2.me/theorems/4dd8b772-563b-58f1-8b8c-312882c9aa0f

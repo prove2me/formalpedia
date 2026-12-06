@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_36.Thm_GlobalTheory_T_eigen_intertwiner_composition
 -- name    : GlobalTheory.T.eigen_intertwiner_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:30.636508+00:00
 -- url     : https://prove2.me/theorems/6436dc1f-2b16-5914-a1b7-b0fee470c266

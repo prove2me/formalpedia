@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bf.Thm_GlobalTheory_TraceOrth_thetaTrace_orthogonality
 -- name    : GlobalTheory.TraceOrth.thetaTrace_orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:19.31323+00:00
 -- url     : https://prove2.me/theorems/7bbfb1e7-bedb-5d79-9dfb-b0fa37dfcbc1

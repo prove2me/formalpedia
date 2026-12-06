@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6c.Thm_GlobalTheory_BCT_StTwLevel_thL_KGL
 -- name    : GlobalTheory.BCT.StTwLevel.thL_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:46:11.583199+00:00
 -- url     : https://prove2.me/theorems/456c0bcd-a351-5cfe-aac1-7f27e618abb9

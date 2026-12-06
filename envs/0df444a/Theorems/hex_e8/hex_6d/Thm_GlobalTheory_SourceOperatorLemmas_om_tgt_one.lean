@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_GlobalTheory_SourceOperatorLemmas_om_tgt_one
 -- name    : GlobalTheory.SourceOperatorLemmas.om_tgt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:37.631895+00:00
 -- url     : https://prove2.me/theorems/e86d6ecc-b572-53e1-8085-fa14e12079c9

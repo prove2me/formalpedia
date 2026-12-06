@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6a.Thm_GlobalTheory_DivSum_monic_of_mem_normalizedFactors
 -- name    : GlobalTheory.DivSum.monic_of_mem_normalizedFactors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:50.048177+00:00
 -- url     : https://prove2.me/theorems/fd6a1b24-5671-5467-b328-c3c99cff38b3

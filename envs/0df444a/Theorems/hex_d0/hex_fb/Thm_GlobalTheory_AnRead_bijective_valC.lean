@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fb.Thm_GlobalTheory_AnRead_bijective_valC
 -- name    : GlobalTheory.AnRead.bijective_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:56:47.513775+00:00
 -- url     : https://prove2.me/theorems/d0fb0485-406e-5dff-a406-2566d82a1209

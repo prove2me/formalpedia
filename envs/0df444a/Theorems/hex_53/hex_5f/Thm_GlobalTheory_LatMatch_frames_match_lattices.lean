@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5f.Thm_GlobalTheory_LatMatch_frames_match_lattices
 -- name    : GlobalTheory.LatMatch.frames_match_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:25.307527+00:00
 -- url     : https://prove2.me/theorems/535fe41e-602d-51a3-a235-ad8e484478a8

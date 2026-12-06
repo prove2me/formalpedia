@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_SabModel_exists_obj_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.SabModel.exists_obj_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:25.004511+00:00
 -- url     : https://prove2.me/theorems/4a9d5800-6b8d-5c64-b208-3cf6248025a4

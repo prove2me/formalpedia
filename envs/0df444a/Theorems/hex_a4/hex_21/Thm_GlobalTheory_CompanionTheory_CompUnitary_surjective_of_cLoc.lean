@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_21.Thm_GlobalTheory_CompanionTheory_CompUnitary_surjective_of_cLoc
 -- name    : GlobalTheory.CompanionTheory.CompUnitary.surjective_of_cLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:19.648011+00:00
 -- url     : https://prove2.me/theorems/a421369a-1952-5d4a-be0f-c8a4414415e2

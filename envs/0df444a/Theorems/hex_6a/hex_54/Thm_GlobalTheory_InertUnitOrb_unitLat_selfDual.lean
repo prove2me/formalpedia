@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_54.Thm_GlobalTheory_InertUnitOrb_unitLat_selfDual
 -- name    : GlobalTheory.InertUnitOrb.unitLat_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:01.942703+00:00
 -- url     : https://prove2.me/theorems/6a54fdc0-ac98-58e4-bd46-5b706adfca17

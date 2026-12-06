@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_PositivityTheory_SphericalProduct_dom_u
 -- name    : PositivityTheory.SphericalProduct.dom_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:45.251961+00:00
 -- url     : https://prove2.me/theorems/c542ca1a-2543-5a14-93ac-591e2f301d4c

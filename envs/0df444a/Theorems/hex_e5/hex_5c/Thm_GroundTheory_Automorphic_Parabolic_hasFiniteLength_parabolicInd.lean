@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5c.Thm_GroundTheory_Automorphic_Parabolic_hasFiniteLength_parabolicInd
 -- name    : GroundTheory.Automorphic.Parabolic.hasFiniteLength_parabolicInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:48:18.048134+00:00
 -- url     : https://prove2.me/theorems/e55c2816-f551-51bc-bf8b-5894bce5cd36

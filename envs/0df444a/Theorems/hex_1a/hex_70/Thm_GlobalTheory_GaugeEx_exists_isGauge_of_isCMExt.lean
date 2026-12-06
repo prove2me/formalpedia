@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_70.Thm_GlobalTheory_GaugeEx_exists_isGauge_of_isCMExt
 -- name    : GlobalTheory.GaugeEx.exists_isGauge_of_isCMExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:55:25.213312+00:00
 -- url     : https://prove2.me/theorems/1a7024a5-e3b5-59df-85f5-e037841c3a02

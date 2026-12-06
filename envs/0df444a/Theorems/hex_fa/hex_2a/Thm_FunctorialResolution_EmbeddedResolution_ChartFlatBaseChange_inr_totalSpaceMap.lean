@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2a.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_inr_totalSpaceMap
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.inr_totalSpaceMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:02.407384+00:00
 -- url     : https://prove2.me/theorems/fa2a96a3-2036-56bb-9b4e-f8974dd6055c

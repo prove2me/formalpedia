@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_29.Thm_GlobalTheory_CompanionTheory_SegSocle_dec_injective
 -- name    : GlobalTheory.CompanionTheory.SegSocle.dec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:57.619484+00:00
 -- url     : https://prove2.me/theorems/84294897-b491-585a-ba71-a830a7d721de

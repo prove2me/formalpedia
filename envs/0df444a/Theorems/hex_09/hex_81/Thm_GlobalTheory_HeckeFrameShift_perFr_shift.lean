@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_81.Thm_GlobalTheory_HeckeFrameShift_perFr_shift
 -- name    : GlobalTheory.HeckeFrameShift.perFr_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:21.95487+00:00
 -- url     : https://prove2.me/theorems/09814f4c-fef3-529e-aa3c-25475155f910

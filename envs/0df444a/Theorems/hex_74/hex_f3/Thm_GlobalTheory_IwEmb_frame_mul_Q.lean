@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f3.Thm_GlobalTheory_IwEmb_frame_mul_Q
 -- name    : GlobalTheory.IwEmb.frame_mul_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:42.644491+00:00
 -- url     : https://prove2.me/theorems/74f3b707-c1c2-50dc-a6ac-38fad3ae48ec

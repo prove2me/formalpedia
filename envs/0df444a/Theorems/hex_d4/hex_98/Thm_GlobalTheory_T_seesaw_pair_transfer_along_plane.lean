@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_98.Thm_GlobalTheory_T_seesaw_pair_transfer_along_plane
 -- name    : GlobalTheory.T.seesaw_pair_transfer_along_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:16:50.782551+00:00
 -- url     : https://prove2.me/theorems/d49880f0-ab84-5af7-8b18-a5ef2f396454

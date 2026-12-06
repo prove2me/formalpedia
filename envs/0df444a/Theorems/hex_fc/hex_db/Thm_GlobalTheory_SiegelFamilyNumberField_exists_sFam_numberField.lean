@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_db.Thm_GlobalTheory_SiegelFamilyNumberField_exists_sFam_numberField
 -- name    : GlobalTheory.SiegelFamilyNumberField.exists_sFam_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:10.719166+00:00
 -- url     : https://prove2.me/theorems/fcdb9c9c-ebfd-54a8-b133-e52b9b231ea4

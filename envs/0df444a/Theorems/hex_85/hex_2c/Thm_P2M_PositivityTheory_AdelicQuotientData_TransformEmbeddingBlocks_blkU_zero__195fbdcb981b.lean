@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2c.Thm_P2M_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_blkU_zero__195fbdcb981b
 -- name    : P2M_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_blkU_zero__195fbdcb981b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:33.90093+00:00
 -- url     : https://prove2.me/theorems/852c73b3-4f75-57d0-a262-765c16b9befe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ae.Thm_Kyprianou_Ch09_stageC_completeChapterNinePenaltyConventionsV4
 -- name    : Kyprianou.Ch09.stageC_completeChapterNinePenaltyConventionsV4
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T21:23:38.847069+00:00
 -- url     : https://prove2.me/theorems/deae91f0-4a02-53d1-a2a5-4b3fae773aaf

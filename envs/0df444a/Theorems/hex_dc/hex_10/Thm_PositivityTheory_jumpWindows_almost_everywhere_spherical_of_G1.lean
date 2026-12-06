@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_10.Thm_PositivityTheory_jumpWindows_almost_everywhere_spherical_of_G1
 -- name    : PositivityTheory.jumpWindows.almost_everywhere_spherical_of_G1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:56.287477+00:00
 -- url     : https://prove2.me/theorems/dc1067c6-f7b5-52d5-ae20-14eeec0f2302

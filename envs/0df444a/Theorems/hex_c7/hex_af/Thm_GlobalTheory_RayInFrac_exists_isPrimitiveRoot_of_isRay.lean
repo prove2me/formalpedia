@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_af.Thm_GlobalTheory_RayInFrac_exists_isPrimitiveRoot_of_isRay
 -- name    : GlobalTheory.RayInFrac.exists_isPrimitiveRoot_of_isRay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:35.15019+00:00
 -- url     : https://prove2.me/theorems/c7af6351-53c3-514a-8002-7fe652ae09bd

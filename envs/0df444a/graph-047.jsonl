@@ -54790,10 +54790,10 @@
 {"parent": "StreamTesting_Bipartiteness_Tester", "child": "StreamTesting_Bipartiteness_Acceptance", "via": ["statement"]}
 {"parent": "StreamTesting_Bipartiteness_Tester", "child": "StreamTesting_Bipartiteness_Farness", "via": ["statement"]}
 {"parent": "StreamTesting_Bipartiteness_Tester", "child": "StreamTesting_Bipartiteness_QueryCap", "via": ["statement"]}
-{"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_2_1", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
+{"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_2_1", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["solution", "statement"]}
 {"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_2_2", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
 {"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_2_3", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
-{"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_3_1", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
+{"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_3_1", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["solution", "statement"]}
 {"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_3_2", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
 {"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_3_3", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
 {"parent": "StreamingWeightedSetCover1523.LowerBound.lemma_3_4", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
@@ -54851,8 +54851,8 @@
 {"parent": "StrictCQ.AGP.projection_nonexpansive", "child": "StrictCQ_AGP_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.AGP.proposition_3_1", "child": "StrictCQ_AGP_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.AGP.theorem_4_2", "child": "StrictCQ_AGP_Conditions", "via": ["solution", "statement"]}
-{"parent": "StrictCQ.CAKKT.KC_self_zero_eq_polar_linCone", "child": "StrictCQ_CAKKT_Conditions", "via": ["statement"]}
-{"parent": "StrictCQ.CAKKT.KC_self_zero_eq_polar_linCone", "child": "StrictCQ_CAKKT_Setting", "via": ["statement"]}
+{"parent": "StrictCQ.CAKKT.KC_self_zero_eq_polar_linCone", "child": "StrictCQ_CAKKT_Conditions", "via": ["solution", "statement"]}
+{"parent": "StrictCQ.CAKKT.KC_self_zero_eq_polar_linCone", "child": "StrictCQ_CAKKT_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.CAKKT.isCAKKT_iff_isCAKKTAt", "child": "StrictCQ_CAKKT_Conditions", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.CAKKT.isCAKKT_iff_isCAKKTAt", "child": "StrictCQ_CAKKT_Setting", "via": ["solution", "statement"]}
 {"parent": "StrictCQ.CAKKT.lemma_6_1", "child": "StrictCQ.CAKKT.regNormal_eq_polar_tangentCone", "via": ["solution"]}
@@ -65902,7 +65902,7 @@
 {"parent": "SubquadCutReach.Faster.claim_B_4", "child": "SubquadCutReach_Faster_Reserve", "via": ["statement"]}
 {"parent": "SubquadCutReach.Faster.lemma_2_4", "child": "SubquadCutReach_Faster_Tasks", "via": ["statement"]}
 {"parent": "SubquadCutReach.Faster.lemma_3_11", "child": "SubquadCutReach_Faster_Tasks", "via": ["statement"]}
-{"parent": "SubquadCutReach.Faster.lemma_3_2", "child": "SubquadCutReach_Faster_Graphs", "via": ["statement"]}
+{"parent": "SubquadCutReach.Faster.lemma_3_2", "child": "SubquadCutReach_Faster_Graphs", "via": ["solution", "statement"]}
 {"parent": "SubquadCutReach.Faster.lemma_3_4", "child": "SubquadCutReach_Faster_Tasks", "via": ["statement"]}
 {"parent": "SubquadCutReach.Faster.lemma_3_5", "child": "SubquadCutReach_Faster_Tasks", "via": ["statement"]}
 {"parent": "SubquadCutReach.Faster.lemma_A_1", "child": "SubquadCutReach_Faster_Tasks", "via": ["statement"]}
@@ -66218,17 +66218,17 @@
 {"parent": "SubspaceConv.Supplement.theorem_7", "child": "SubspaceConv_Supplement_Gr", "via": ["statement"]}
 {"parent": "SubspaceConv.Supplement.theorem_7", "child": "SubspaceConv_Supplement_incidence", "via": ["statement"]}
 {"parent": "SubspaceConv.budget_induction", "child": "SubspaceConv_Mq", "via": ["statement"]}
-{"parent": "SubspaceConv.coefficient_ring", "child": "SubspaceConv_ExtRing", "via": ["statement"]}
-{"parent": "SubspaceConv.coefficient_ring", "child": "SubspaceConv_psiTr", "via": ["statement"]}
+{"parent": "SubspaceConv.coefficient_ring", "child": "SubspaceConv_ExtRing", "via": ["solution", "statement"]}
+{"parent": "SubspaceConv.coefficient_ring", "child": "SubspaceConv_psiTr", "via": ["solution", "statement"]}
 {"parent": "SubspaceConv.eq_11", "child": "MinrankTW_gaussCount", "via": ["statement"]}
 {"parent": "SubspaceConv.eq_11", "child": "SubspaceConv_Mq", "via": ["statement"]}
 {"parent": "SubspaceConv.eq_24_25", "child": "MinrankTW_gaussCount", "via": ["statement"]}
-{"parent": "SubspaceConv.eq_6_7", "child": "SubspaceConv_annih", "via": ["statement"]}
-{"parent": "SubspaceConv.eq_6_7", "child": "SubspaceConv_fourier", "via": ["statement"]}
-{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_SubLE", "via": ["statement"]}
-{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_cosetSum", "via": ["statement"]}
-{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_crossSub", "via": ["statement"]}
-{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_zeta", "via": ["statement"]}
+{"parent": "SubspaceConv.eq_6_7", "child": "SubspaceConv_annih", "via": ["solution", "statement"]}
+{"parent": "SubspaceConv.eq_6_7", "child": "SubspaceConv_fourier", "via": ["solution", "statement"]}
+{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_SubLE", "via": ["solution", "statement"]}
+{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_cosetSum", "via": ["solution", "statement"]}
+{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_crossSub", "via": ["solution", "statement"]}
+{"parent": "SubspaceConv.eq_8", "child": "SubspaceConv_zeta", "via": ["solution", "statement"]}
 {"parent": "SubspaceConv.fourier_cost", "child": "SubspaceConv_ExtRing", "via": ["statement"]}
 {"parent": "SubspaceConv.fourier_cost", "child": "SubspaceConv_LinSLP", "via": ["statement"]}
 {"parent": "SubspaceConv.fourier_cost", "child": "SubspaceConv_annih", "via": ["statement"]}
@@ -66236,7 +66236,7 @@
 {"parent": "SubspaceConv.fourier_cost", "child": "SubspaceConv_psiTr", "via": ["statement"]}
 {"parent": "SubspaceConv.half_entries", "child": "MinrankTW_gaussCount", "via": ["statement"]}
 {"parent": "SubspaceConv.half_entries", "child": "SubspaceConv_Mq", "via": ["statement"]}
-{"parent": "SubspaceConv.lemma_1", "child": "SubspaceConv_crossSub", "via": ["statement"]}
+{"parent": "SubspaceConv.lemma_1", "child": "SubspaceConv_crossSub", "via": ["solution", "statement"]}
 {"parent": "SubspaceConv.lemma_2", "child": "SubspaceConv_SubLE", "via": ["solution", "statement"]}
 {"parent": "SubspaceConv.lemma_2", "child": "SubspaceConv_annih", "via": ["solution", "statement"]}
 {"parent": "SubspaceConv.lemma_2", "child": "SubspaceConv_cosetSum", "via": ["solution", "statement"]}
@@ -73901,16 +73901,16 @@
 {"parent": "TZLevelsADO.Supplement.theorem_4", "child": "TZLevelsADO_Supplement_RunsPSP", "via": ["statement"]}
 {"parent": "TZLevelsADO.Supplement.theorem_6", "child": "TZLevelsADO_Supplement_RunsPSP", "via": ["statement"]}
 {"parent": "TZLevelsADO.Supplement.theorem_7", "child": "TZLevelsADO_Supplement_RunsPSP", "via": ["statement"]}
-{"parent": "TZLevelsADO.claim_10_1", "child": "TZLevelsADO_Hierarchy", "via": ["statement"]}
+{"parent": "TZLevelsADO.claim_10_1", "child": "TZLevelsADO_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "TZLevelsADO.claim_10_2", "child": "TZLevelsADO_estimate", "via": ["statement"]}
-{"parent": "TZLevelsADO.claim_9_1", "child": "TZLevelsADO_Hierarchy", "via": ["statement"]}
+{"parent": "TZLevelsADO.claim_9_1", "child": "TZLevelsADO_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "TZLevelsADO.lemma_10", "child": "TZLevelsADO_estimate", "via": ["statement"]}
-{"parent": "TZLevelsADO.lemma_2", "child": "TZLevelsADO_Hierarchy", "via": ["statement"]}
-{"parent": "TZLevelsADO.lemma_3", "child": "TZLevelsADO_Hierarchy", "via": ["statement"]}
+{"parent": "TZLevelsADO.lemma_2", "child": "TZLevelsADO_Hierarchy", "via": ["solution", "statement"]}
+{"parent": "TZLevelsADO.lemma_3", "child": "TZLevelsADO_Hierarchy", "via": ["solution", "statement"]}
 {"parent": "TZLevelsADO.lemma_4", "child": "TZLevelsADO_sampledA", "via": ["statement"]}
 {"parent": "TZLevelsADO.lemma_9", "child": "TZLevelsADO_estimate", "via": ["statement"]}
-{"parent": "TZLevelsADO.sec_5_2_estimate_ge_dist", "child": "TZLevelsADO_estimate", "via": ["statement"]}
-{"parent": "TZLevelsADO.sec_5_5_last_level_bound", "child": "TZLevelsADO_estimate", "via": ["statement"]}
+{"parent": "TZLevelsADO.sec_5_2_estimate_ge_dist", "child": "TZLevelsADO_estimate", "via": ["solution", "statement"]}
+{"parent": "TZLevelsADO.sec_5_5_last_level_bound", "child": "TZLevelsADO_estimate", "via": ["solution", "statement"]}
 {"parent": "TZLevelsADO.sec_5_5_stretch", "child": "TZLevelsADO_estimate", "via": ["statement"]}
 {"parent": "TZLevelsADO.theorem_1", "child": "TZLevelsADO_IsADO", "via": ["statement"]}
 {"parent": "TZLevelsADO_Hierarchy", "child": "TZLevelsADO_Graph", "via": ["statement"]}

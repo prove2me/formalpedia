@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_89.Thm_GlobalTheory_BarStd_barStd
 -- name    : GlobalTheory.BarStd.barStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:57:17.320751+00:00
 -- url     : https://prove2.me/theorems/ee897cc8-e367-5640-99bc-2fdb899aaa7b

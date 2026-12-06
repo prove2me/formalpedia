@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f7.Thm_GlobalTheory_TateConv_bound
 -- name    : GlobalTheory.TateConv.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:21:41.604345+00:00
 -- url     : https://prove2.me/theorems/4ff72a56-5325-5d9b-9019-8127c3c580c9

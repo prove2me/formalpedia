@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d3.Thm_GlobalTheory_ThetaAllChar_thetaUnique
 -- name    : GlobalTheory.ThetaAllChar.thetaUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:12.177207+00:00
 -- url     : https://prove2.me/theorems/d6d30cde-1cd6-53ca-9158-bfab0facafc9

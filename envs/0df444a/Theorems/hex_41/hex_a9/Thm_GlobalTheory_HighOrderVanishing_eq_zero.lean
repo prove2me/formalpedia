@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a9.Thm_GlobalTheory_HighOrderVanishing_eq_zero
 -- name    : GlobalTheory.HighOrderVanishing.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:29:52.491427+00:00
 -- url     : https://prove2.me/theorems/41a94862-c6a2-5f3a-8622-e332a78c1983

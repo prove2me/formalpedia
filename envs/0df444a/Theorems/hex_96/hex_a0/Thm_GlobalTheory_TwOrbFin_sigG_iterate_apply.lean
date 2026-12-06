@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a0.Thm_GlobalTheory_TwOrbFin_sigG_iterate_apply
 -- name    : GlobalTheory.TwOrbFin.sigG_iterate_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:14.095328+00:00
 -- url     : https://prove2.me/theorems/96a02f06-cec4-5f1b-bca3-4652e18cea0d
