@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_GlobalTheory_TypesFactor_typesFactor_vanish
 -- name    : GlobalTheory.TypesFactor.typesFactor_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:36:46.387344+00:00
 -- url     : https://prove2.me/theorems/fc97959f-8bcb-5b51-84d2-336082468ff6

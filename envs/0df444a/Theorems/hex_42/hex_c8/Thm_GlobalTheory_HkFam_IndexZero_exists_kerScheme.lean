@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c8.Thm_GlobalTheory_HkFam_IndexZero_exists_kerScheme
 -- name    : GlobalTheory.HkFam.IndexZero.exists_kerScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:50.10861+00:00
 -- url     : https://prove2.me/theorems/42c861a5-e0be-536a-a243-58ef5fe7b000

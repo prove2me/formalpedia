@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_32.Thm_GlobalTheory_T_normalisedFamily_satisfies_equivarianceLaws
 -- name    : GlobalTheory.T.normalisedFamily_satisfies_equivarianceLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:46:28.715974+00:00
 -- url     : https://prove2.me/theorems/91329dd2-b87c-509b-9f00-661c6a8635d4

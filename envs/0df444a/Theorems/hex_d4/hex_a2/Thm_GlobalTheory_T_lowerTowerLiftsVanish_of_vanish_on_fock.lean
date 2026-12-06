@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a2.Thm_GlobalTheory_T_lowerTowerLiftsVanish_of_vanish_on_fock
 -- name    : GlobalTheory.T.lowerTowerLiftsVanish_of_vanish_on_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:28:43.903406+00:00
 -- url     : https://prove2.me/theorems/d4a2a519-1c97-5f69-8f16-a42a5e498a67

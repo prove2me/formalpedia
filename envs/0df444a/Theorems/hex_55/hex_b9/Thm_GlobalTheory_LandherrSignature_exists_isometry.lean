@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b9.Thm_GlobalTheory_LandherrSignature_exists_isometry
 -- name    : GlobalTheory.LandherrSignature.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:26.392684+00:00
 -- url     : https://prove2.me/theorems/55b901a9-ed71-5cb6-b541-8b5a98423ee3

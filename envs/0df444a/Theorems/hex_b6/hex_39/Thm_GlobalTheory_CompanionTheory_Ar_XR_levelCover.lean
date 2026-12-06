@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_XR_levelCover
 -- name    : GlobalTheory.CompanionTheory.Ar.XR.levelCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:13.604016+00:00
 -- url     : https://prove2.me/theorems/b639e2a6-e914-56ab-a1e3-ec18a7bb7a05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_53.Thm_GlobalTheory_ColPeriod_scalarUnit_of
 -- name    : GlobalTheory.ColPeriod.scalarUnit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:19:58.363309+00:00
 -- url     : https://prove2.me/theorems/d5533beb-be01-5170-bddd-b74729fffe14

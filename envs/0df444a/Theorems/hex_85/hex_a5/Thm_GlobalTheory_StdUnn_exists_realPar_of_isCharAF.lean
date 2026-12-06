@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a5.Thm_GlobalTheory_StdUnn_exists_realPar_of_isCharAF
 -- name    : GlobalTheory.StdUnn.exists_realPar_of_isCharAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:09:51.439854+00:00
 -- url     : https://prove2.me/theorems/85a51729-4db5-585f-b641-0342ff18ebef

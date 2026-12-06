@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_de.Thm_GlobalTheory_LevelProduct_cmp_mem_of_mem
 -- name    : GlobalTheory.LevelProduct.cmp_mem_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:06:44.840438+00:00
 -- url     : https://prove2.me/theorems/b8de14f3-5f3b-59b9-8718-51a1db56ddca

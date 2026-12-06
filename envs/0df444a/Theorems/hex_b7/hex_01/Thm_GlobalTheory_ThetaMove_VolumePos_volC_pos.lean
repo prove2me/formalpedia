@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_01.Thm_GlobalTheory_ThetaMove_VolumePos_volC_pos
 -- name    : GlobalTheory.ThetaMove.VolumePos.volC_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:34:11.405182+00:00
 -- url     : https://prove2.me/theorems/b7013846-9dc0-518d-8888-20b284d613c2

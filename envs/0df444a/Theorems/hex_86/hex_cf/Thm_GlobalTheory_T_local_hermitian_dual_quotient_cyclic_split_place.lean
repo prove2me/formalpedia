@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cf.Thm_GlobalTheory_T_local_hermitian_dual_quotient_cyclic_split_place
 -- name    : GlobalTheory.T.local_hermitian_dual_quotient_cyclic_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:53.477861+00:00
 -- url     : https://prove2.me/theorems/86cf0697-b494-53a5-8dc2-02e62e1480db

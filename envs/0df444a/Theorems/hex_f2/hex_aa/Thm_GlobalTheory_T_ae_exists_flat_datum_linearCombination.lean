@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_aa.Thm_GlobalTheory_T_ae_exists_flat_datum_linearCombination
 -- name    : GlobalTheory.T.ae_exists_flat_datum_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:23:48.086053+00:00
 -- url     : https://prove2.me/theorems/f2aa4b2c-3ad7-57ac-ae1a-b427258b9204

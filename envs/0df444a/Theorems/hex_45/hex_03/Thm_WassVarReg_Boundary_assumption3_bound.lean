@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_03.Thm_WassVarReg_Boundary_assumption3_bound
 -- name    : WassVarReg.Boundary.assumption3_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:04:30.729794+00:00
 -- url     : https://prove2.me/theorems/4503ede6-a1c0-4b3f-9a7a-5af6114a8486

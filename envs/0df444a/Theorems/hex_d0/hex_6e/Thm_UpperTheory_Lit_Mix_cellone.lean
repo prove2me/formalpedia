@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6e.Thm_UpperTheory_Lit_Mix_cellone
 -- name    : UpperTheory.Lit.Mix.cellone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:38.291789+00:00
 -- url     : https://prove2.me/theorems/d06edbaf-6dfb-5afd-bd32-be31c78c37b7

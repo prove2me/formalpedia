@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_83.Thm_GlobalTheory_T_subst_groupLaw_eq_mul_of_dualTateCharacter
 -- name    : GlobalTheory.T.subst_groupLaw_eq_mul_of_dualTateCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:34.482333+00:00
 -- url     : https://prove2.me/theorems/0883589a-5ec9-512c-b2e5-6b7062135c10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_17.Thm_GlobalTheory_T_normalisedDegree_cmEigenLine_eq
 -- name    : GlobalTheory.T.normalisedDegree_cmEigenLine_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:45.57019+00:00
 -- url     : https://prove2.me/theorems/e717c970-5174-5349-aa1a-72d1bb659ea5

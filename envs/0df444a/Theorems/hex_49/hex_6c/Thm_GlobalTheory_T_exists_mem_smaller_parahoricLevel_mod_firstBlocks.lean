@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6c.Thm_GlobalTheory_T_exists_mem_smaller_parahoricLevel_mod_firstBlocks
 -- name    : GlobalTheory.T.exists_mem_smaller_parahoricLevel_mod_firstBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:02.744189+00:00
 -- url     : https://prove2.me/theorems/496c57f3-3bc2-5d21-9774-bb0cc2500439

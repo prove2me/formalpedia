@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b5.Thm_GlobalTheory_TraceIncl_thF_eq_clSum
 -- name    : GlobalTheory.TraceIncl.thF_eq_clSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:38.012839+00:00
 -- url     : https://prove2.me/theorems/20b5443c-5b53-5f5e-9beb-7b96c0140edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6c.Thm_GlobalTheory_PowDescent_descentIdF_of_laws
 -- name    : GlobalTheory.PowDescent.descentIdF_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:54.733821+00:00
 -- url     : https://prove2.me/theorems/226c93ae-3ba1-5d59-b22d-7899e29a100d

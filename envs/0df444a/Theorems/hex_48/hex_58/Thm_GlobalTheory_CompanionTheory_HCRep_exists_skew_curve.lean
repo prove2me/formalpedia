@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_58.Thm_GlobalTheory_CompanionTheory_HCRep_exists_skew_curve
 -- name    : GlobalTheory.CompanionTheory.HCRep.exists_skew_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:14.136096+00:00
 -- url     : https://prove2.me/theorems/485864be-1742-580e-a17f-78cbd92c6aac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7c.Thm_GlobalTheory_TrEll_GamAlg_eq_mulMat
 -- name    : GlobalTheory.TrEll.GamAlg.eq_mulMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:38.538582+00:00
 -- url     : https://prove2.me/theorems/177c47eb-6b56-59b1-9dfc-7dc9c1038b01

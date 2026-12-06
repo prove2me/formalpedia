@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_80.Thm_GlobalTheory_T_siegel_square_root_weil_pairing_standard
 -- name    : GlobalTheory.T.siegel_square_root_weil_pairing_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:03.934608+00:00
 -- url     : https://prove2.me/theorems/b280b359-1739-5594-a64b-381da4d4fc3e

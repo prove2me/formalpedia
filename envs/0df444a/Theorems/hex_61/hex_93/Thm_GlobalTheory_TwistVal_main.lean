@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_93.Thm_GlobalTheory_TwistVal_main
 -- name    : GlobalTheory.TwistVal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:15:26.155398+00:00
 -- url     : https://prove2.me/theorems/6193444d-9d51-5573-bd25-6317df1e610e

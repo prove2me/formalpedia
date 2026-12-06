@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3c.Thm_PositivityTheory_Mix_unitary_fixing_isotropic_complement
 -- name    : PositivityTheory.Mix.unitary_fixing_isotropic_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:01:09.414485+00:00
 -- url     : https://prove2.me/theorems/0f3ca439-03de-56f4-83bd-b143640346b3

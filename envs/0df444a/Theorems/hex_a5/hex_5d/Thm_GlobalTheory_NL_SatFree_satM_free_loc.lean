@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5d.Thm_GlobalTheory_NL_SatFree_satM_free_loc
 -- name    : GlobalTheory.NL.SatFree.satM_free_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:16.383604+00:00
 -- url     : https://prove2.me/theorems/a55d01b1-7b94-571e-8981-1633df769a34

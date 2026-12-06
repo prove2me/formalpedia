@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_04.Thm_GlobalTheory_RegSch_StdPos_exists_frame_std
 -- name    : GlobalTheory.RegSch.StdPos.exists_frame_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:01.959683+00:00
 -- url     : https://prove2.me/theorems/cb04778f-b04e-58f1-8aaf-c7a478fcadb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_82.Thm_GlobalTheory_T_levelModuleForm_eq_integral_of_compactCoeff
 -- name    : GlobalTheory.T.levelModuleForm_eq_integral_of_compactCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:16:15.710205+00:00
 -- url     : https://prove2.me/theorems/3f82afc1-e911-5dac-b353-7c10d54578a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d6.Thm_GroundTheory_Automorphic_GJStandardL_continuous_globalMatrixCoeff
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_globalMatrixCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:45:56.425892+00:00
 -- url     : https://prove2.me/theorems/e3d68c10-38da-5b4d-8bbd-982109a10272

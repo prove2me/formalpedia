@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1f.Thm_GlobalTheory_Mem_Col2_JetFin_finAlg_jetSet
 -- name    : GlobalTheory.Mem.Col2.JetFin.finAlg_jetSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:36.649631+00:00
 -- url     : https://prove2.me/theorems/111fe0d5-d781-593c-8e8c-e19ec2e1a7fd

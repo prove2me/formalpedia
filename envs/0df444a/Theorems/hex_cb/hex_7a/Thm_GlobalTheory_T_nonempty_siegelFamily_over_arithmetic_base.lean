@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7a.Thm_GlobalTheory_T_nonempty_siegelFamily_over_arithmetic_base
 -- name    : GlobalTheory.T.nonempty_siegelFamily_over_arithmetic_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:56:00.324029+00:00
 -- url     : https://prove2.me/theorems/cb7af3e1-7996-5193-8051-08b212aea060

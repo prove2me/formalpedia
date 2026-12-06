@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_77.Thm_GlobalTheory_T_orbitCount_rows_doubleCosets_innerDatum_class
 -- name    : GlobalTheory.T.orbitCount_rows_doubleCosets_innerDatum_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:04.037507+00:00
 -- url     : https://prove2.me/theorems/b577642a-eb4a-564e-8bdd-59765b23b10a

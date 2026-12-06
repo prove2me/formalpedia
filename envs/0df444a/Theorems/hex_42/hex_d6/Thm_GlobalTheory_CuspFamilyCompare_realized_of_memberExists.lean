@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d6.Thm_GlobalTheory_CuspFamilyCompare_realized_of_memberExists
 -- name    : GlobalTheory.CuspFamilyCompare.realized_of_memberExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:30:39.411154+00:00
 -- url     : https://prove2.me/theorems/42d64466-0253-569d-a209-62904b4c6016

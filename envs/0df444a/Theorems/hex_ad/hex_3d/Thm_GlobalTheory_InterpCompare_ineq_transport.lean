@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3d.Thm_GlobalTheory_InterpCompare_ineq_transport
 -- name    : GlobalTheory.InterpCompare.ineq_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:19.217257+00:00
 -- url     : https://prove2.me/theorems/ad3db318-00c3-5022-8880-7b6e0d179663

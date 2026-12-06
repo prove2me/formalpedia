@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7b.Thm_GlobalTheory_SympChangeGen_mem_closure_gens
 -- name    : GlobalTheory.SympChangeGen.mem_closure_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:43:34.228493+00:00
 -- url     : https://prove2.me/theorems/b87b2cfd-8b61-59fa-aca2-ec5dbb69eaa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_01.Thm_GlobalTheory_TraceOrth_IsHomT_mem_ker
 -- name    : GlobalTheory.TraceOrth.IsHomT.mem_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:38.331186+00:00
 -- url     : https://prove2.me/theorems/c7010411-2c60-50d8-bf2e-facfe61d16ae

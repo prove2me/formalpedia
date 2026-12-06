@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ef.Thm_GlobalTheory_NL_JumpsFinite_jumps_finite
 -- name    : GlobalTheory.NL.JumpsFinite.jumps_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:31:09.500481+00:00
 -- url     : https://prove2.me/theorems/dbef2d35-f287-5efe-a891-03378cc84fe6

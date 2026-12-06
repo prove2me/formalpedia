@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0a.Thm_GlobalTheory_CompanionTheory_Ar_Top_RootNum_arith_degrees
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.RootNum.arith_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:30:38.006934+00:00
 -- url     : https://prove2.me/theorems/bc0acfc6-9383-52d1-90a2-5d633602e885

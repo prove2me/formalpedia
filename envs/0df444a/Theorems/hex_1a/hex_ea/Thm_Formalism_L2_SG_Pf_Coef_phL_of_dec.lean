@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ea.Thm_Formalism_L2_SG_Pf_Coef_phL_of_dec
 -- name    : Formalism.L2.SG.Pf.Coef.phL_of_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:17.287162+00:00
 -- url     : https://prove2.me/theorems/1aea01a1-1e0a-553b-bd7b-0c545951306a

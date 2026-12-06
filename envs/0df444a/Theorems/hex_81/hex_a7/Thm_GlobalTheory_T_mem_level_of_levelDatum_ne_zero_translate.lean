@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a7.Thm_GlobalTheory_T_mem_level_of_levelDatum_ne_zero_translate
 -- name    : GlobalTheory.T.mem_level_of_levelDatum_ne_zero_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:09.062603+00:00
 -- url     : https://prove2.me/theorems/81a7a724-41c6-58d6-be29-28edfa346404

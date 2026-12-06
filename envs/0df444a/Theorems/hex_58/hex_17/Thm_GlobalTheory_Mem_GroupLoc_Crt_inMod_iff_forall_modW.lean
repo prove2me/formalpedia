@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_17.Thm_GlobalTheory_Mem_GroupLoc_Crt_inMod_iff_forall_modW
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.inMod_iff_forall_modW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:48.345392+00:00
 -- url     : https://prove2.me/theorems/58170c25-c128-52f7-839f-005b34e5e1f8

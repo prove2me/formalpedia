@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6e.Thm_GlobalTheory_GaugeTransport_exists_fin_equiv
 -- name    : GlobalTheory.GaugeTransport.exists_fin_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:38.552946+00:00
 -- url     : https://prove2.me/theorems/fc6e1c69-dac3-5e3f-8fd8-4b0cf37d2a33

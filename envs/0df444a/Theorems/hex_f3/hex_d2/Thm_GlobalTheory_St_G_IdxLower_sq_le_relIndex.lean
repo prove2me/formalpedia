@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d2.Thm_GlobalTheory_St_G_IdxLower_sq_le_relIndex
 -- name    : GlobalTheory.St.G.IdxLower.sq_le_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:15.507884+00:00
 -- url     : https://prove2.me/theorems/f3d20bdc-d736-5816-8555-0f6f55ad512e

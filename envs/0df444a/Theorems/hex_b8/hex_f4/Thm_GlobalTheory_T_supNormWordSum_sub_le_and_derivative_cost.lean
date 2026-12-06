@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f4.Thm_GlobalTheory_T_supNormWordSum_sub_le_and_derivative_cost
 -- name    : GlobalTheory.T.supNormWordSum_sub_le_and_derivative_cost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:48:07.613212+00:00
 -- url     : https://prove2.me/theorems/b8f4cc30-80f3-5db7-bfbb-74cd3c15c322

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2c.Thm_GlobalTheory_ZM_tmap_of_hasTh_complex
 -- name    : GlobalTheory.ZM.tmap_of_hasTh_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:39.346204+00:00
 -- url     : https://prove2.me/theorems/ab2c9bb3-8b2a-526d-a972-d043cfb945a3

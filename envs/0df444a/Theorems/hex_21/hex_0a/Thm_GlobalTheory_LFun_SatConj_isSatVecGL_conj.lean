@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0a.Thm_GlobalTheory_LFun_SatConj_isSatVecGL_conj
 -- name    : GlobalTheory.LFun.SatConj.isSatVecGL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:07.285006+00:00
 -- url     : https://prove2.me/theorems/210a5ea2-e1d1-565a-aafc-432be4d2b17b

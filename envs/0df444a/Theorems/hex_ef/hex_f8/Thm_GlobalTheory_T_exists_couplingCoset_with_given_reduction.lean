@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f8.Thm_GlobalTheory_T_exists_couplingCoset_with_given_reduction
 -- name    : GlobalTheory.T.exists_couplingCoset_with_given_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:37.148999+00:00
 -- url     : https://prove2.me/theorems/eff89f74-47bd-5388-a363-0abb1ebc7f8e

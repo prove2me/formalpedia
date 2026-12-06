@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cd.Thm_GlobalTheory_SmoothAverage_SmoothFamily_hasDerivAt
 -- name    : GlobalTheory.SmoothAverage.SmoothFamily.hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:46.577281+00:00
 -- url     : https://prove2.me/theorems/28cd894d-f135-5d34-8881-3e728a03514e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_18.Thm_GlobalTheory_T_square_system_polar_vanishing
 -- name    : GlobalTheory.T.square_system_polar_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:47.746515+00:00
 -- url     : https://prove2.me/theorems/8518327f-0327-5c16-9c8e-66eea8d8583f

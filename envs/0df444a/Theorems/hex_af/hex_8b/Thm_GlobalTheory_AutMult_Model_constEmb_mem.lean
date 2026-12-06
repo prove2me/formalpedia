@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8b.Thm_GlobalTheory_AutMult_Model_constEmb_mem
 -- name    : GlobalTheory.AutMult.Model.constEmb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:31.003977+00:00
 -- url     : https://prove2.me/theorems/af8b892c-b457-5a63-8816-00d3fc422a83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_73.Thm_GlobalTheory_ResLoc_resAt_of_chrEq
 -- name    : GlobalTheory.ResLoc.resAt_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:36.15515+00:00
 -- url     : https://prove2.me/theorems/df7386a1-adfd-581a-bc4f-6cdca0472134

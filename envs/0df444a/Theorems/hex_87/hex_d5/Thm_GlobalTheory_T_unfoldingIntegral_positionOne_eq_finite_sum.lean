@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d5.Thm_GlobalTheory_T_unfoldingIntegral_positionOne_eq_finite_sum
 -- name    : GlobalTheory.T.unfoldingIntegral_positionOne_eq_finite_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:37.064836+00:00
 -- url     : https://prove2.me/theorems/87d531e2-efc6-52ff-bb0d-1c04ae0ec72d

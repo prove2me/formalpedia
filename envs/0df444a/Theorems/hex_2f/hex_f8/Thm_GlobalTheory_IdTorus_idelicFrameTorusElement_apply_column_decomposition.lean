@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f8.Thm_GlobalTheory_IdTorus_idelicFrameTorusElement_apply_column_decomposition
 -- name    : GlobalTheory.IdTorus.idelicFrameTorusElement_apply_column_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:10.415688+00:00
 -- url     : https://prove2.me/theorems/2ff84a38-baa7-5e60-bacf-3e12247e5a94

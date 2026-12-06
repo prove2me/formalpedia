@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_23.Thm_GlobalTheory_PtEx_exists_point
 -- name    : GlobalTheory.PtEx.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:34.919723+00:00
 -- url     : https://prove2.me/theorems/8623d76b-c01c-547e-ae86-2161d4609c81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_16.Thm_GlobalTheory_SrcDoubleCoset_intAt_chArg_G
 -- name    : GlobalTheory.SrcDoubleCoset.intAt_chArg_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:50.364107+00:00
 -- url     : https://prove2.me/theorems/4616609e-7bf4-50f7-a091-ff6b8a2f6753

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0e.Thm_GlobalTheory_IwRed_twOrb_sub
 -- name    : GlobalTheory.IwRed.twOrb_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:09.94034+00:00
 -- url     : https://prove2.me/theorems/5e0e388b-8744-57de-9071-f43889e4aeb2

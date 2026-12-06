@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_03.Thm_UpperTheory_Lit_Bur_mem_besselUnipotentRadical_of_mem_coordGroup
 -- name    : UpperTheory.Lit.Bur.mem_besselUnipotentRadical_of_mem_coordGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:45.854409+00:00
 -- url     : https://prove2.me/theorems/2f031e2e-5eba-5e4e-b450-81b23f68f87d

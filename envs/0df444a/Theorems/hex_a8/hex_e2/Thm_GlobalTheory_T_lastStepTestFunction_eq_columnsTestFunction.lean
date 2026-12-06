@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e2.Thm_GlobalTheory_T_lastStepTestFunction_eq_columnsTestFunction
 -- name    : GlobalTheory.T.lastStepTestFunction_eq_columnsTestFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:29.352838+00:00
 -- url     : https://prove2.me/theorems/a8e2cfdc-54fc-55b6-8fda-39d0536c84c5

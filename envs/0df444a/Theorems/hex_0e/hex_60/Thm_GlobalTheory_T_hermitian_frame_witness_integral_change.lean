@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_60.Thm_GlobalTheory_T_hermitian_frame_witness_integral_change
 -- name    : GlobalTheory.T.hermitian_frame_witness_integral_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:13:40.914602+00:00
 -- url     : https://prove2.me/theorems/0e6006a2-bef7-592b-acbc-c9535af9770f

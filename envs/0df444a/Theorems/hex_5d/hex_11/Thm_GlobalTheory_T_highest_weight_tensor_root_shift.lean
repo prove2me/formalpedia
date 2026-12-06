@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_11.Thm_GlobalTheory_T_highest_weight_tensor_root_shift
 -- name    : GlobalTheory.T.highest_weight_tensor_root_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:59.425436+00:00
 -- url     : https://prove2.me/theorems/5d110d81-4ea1-5b32-81aa-53bdea8f78b7

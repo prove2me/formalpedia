@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2e.Thm_GlobalTheory_Size_sobO_dRho_le
 -- name    : GlobalTheory.Size.sobO_dRho_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:12.876138+00:00
 -- url     : https://prove2.me/theorems/b82eada4-5f4d-5b58-975a-22212427cd42

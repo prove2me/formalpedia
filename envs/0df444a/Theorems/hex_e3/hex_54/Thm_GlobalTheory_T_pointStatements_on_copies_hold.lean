@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_54.Thm_GlobalTheory_T_pointStatements_on_copies_hold
 -- name    : GlobalTheory.T.pointStatements_on_copies_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:27.724483+00:00
 -- url     : https://prove2.me/theorems/e35402d5-2981-561a-8b27-0ca05c247aad

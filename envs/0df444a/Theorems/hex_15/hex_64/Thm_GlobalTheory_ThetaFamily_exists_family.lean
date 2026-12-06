@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_64.Thm_GlobalTheory_ThetaFamily_exists_family
 -- name    : GlobalTheory.ThetaFamily.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:30.184169+00:00
 -- url     : https://prove2.me/theorems/15643e80-0a1d-5ab8-8686-337b2e97375c

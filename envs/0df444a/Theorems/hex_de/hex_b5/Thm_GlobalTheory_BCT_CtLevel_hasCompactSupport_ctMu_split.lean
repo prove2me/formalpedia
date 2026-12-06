@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b5.Thm_GlobalTheory_BCT_CtLevel_hasCompactSupport_ctMu_split
 -- name    : GlobalTheory.BCT.CtLevel.hasCompactSupport_ctMu_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:34:50.795479+00:00
 -- url     : https://prove2.me/theorems/deb5383a-8f32-5b24-90e3-239520f77003

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e3.Thm_GlobalTheory_T_classSum_principalLevel_eq_card_mul_classSum
 -- name    : GlobalTheory.T.classSum_principalLevel_eq_card_mul_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:54:02.916489+00:00
 -- url     : https://prove2.me/theorems/2ae391ea-cc02-5afc-88e0-da40d3ab619b

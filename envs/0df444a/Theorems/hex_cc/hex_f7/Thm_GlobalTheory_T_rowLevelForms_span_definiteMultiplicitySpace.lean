@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f7.Thm_GlobalTheory_T_rowLevelForms_span_definiteMultiplicitySpace
 -- name    : GlobalTheory.T.rowLevelForms_span_definiteMultiplicitySpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:49:40.165008+00:00
 -- url     : https://prove2.me/theorems/ccf7e369-7c2e-56fa-923d-c59fc98e1270

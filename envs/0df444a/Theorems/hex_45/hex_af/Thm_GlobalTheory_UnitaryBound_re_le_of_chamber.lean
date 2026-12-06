@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_af.Thm_GlobalTheory_UnitaryBound_re_le_of_chamber
 -- name    : GlobalTheory.UnitaryBound.re_le_of_chamber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:49.597663+00:00
 -- url     : https://prove2.me/theorems/45af94b2-fa73-54be-908b-13c63e122617

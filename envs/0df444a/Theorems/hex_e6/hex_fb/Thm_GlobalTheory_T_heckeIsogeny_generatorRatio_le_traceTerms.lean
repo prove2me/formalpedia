@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_GlobalTheory_T_heckeIsogeny_generatorRatio_le_traceTerms
 -- name    : GlobalTheory.T.heckeIsogeny_generatorRatio_le_traceTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:23.898054+00:00
 -- url     : https://prove2.me/theorems/e6fba8ef-411d-5bd3-b3ef-88ecc2bcf0b0

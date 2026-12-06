@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_11.Thm_P2M_GlobalTheory_TorCompact_star__star__463a1f1cebfa
 -- name    : P2M_GlobalTheory_TorCompact_star__star__463a1f1cebfa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:39.69989+00:00
 -- url     : https://prove2.me/theorems/2a115b6c-a38e-5c9c-aad7-f83c05f62971

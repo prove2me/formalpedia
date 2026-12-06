@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ab.Thm_GlobalTheory_Mem_R3_chr0_mem_Ks
 -- name    : GlobalTheory.Mem.R3.chr0_mem_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:42.267817+00:00
 -- url     : https://prove2.me/theorems/a5ab5052-197a-512f-901b-711d5f8040d9

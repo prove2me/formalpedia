@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a7.Thm_GlobalTheory_BranchFormula_brOne_eq_transpose
 -- name    : GlobalTheory.BranchFormula.brOne_eq_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:48.454064+00:00
 -- url     : https://prove2.me/theorems/2ba7af72-bba3-55fa-a809-aecfb8655303

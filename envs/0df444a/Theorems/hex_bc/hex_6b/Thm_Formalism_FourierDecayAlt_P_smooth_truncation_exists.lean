@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6b.Thm_Formalism_FourierDecayAlt_P_smooth_truncation_exists
 -- name    : Formalism.FourierDecayAlt.P.smooth_truncation_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:40:17.720039+00:00
 -- url     : https://prove2.me/theorems/bc6b1f1c-e3ec-5f56-a0a0-649783e4edb4

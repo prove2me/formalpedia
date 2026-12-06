@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f4.Thm_GlobalTheory_PartialFourierSum_summable_partial_fourier
 -- name    : GlobalTheory.PartialFourierSum.summable_partial_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:46.376485+00:00
 -- url     : https://prove2.me/theorems/abf4e5da-71aa-517b-9f0d-fb5e4e1253e8

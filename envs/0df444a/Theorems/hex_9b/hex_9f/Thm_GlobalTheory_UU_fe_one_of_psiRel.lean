@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9f.Thm_GlobalTheory_UU_fe_one_of_psiRel
 -- name    : GlobalTheory.UU.fe_one_of_psiRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:37.507802+00:00
 -- url     : https://prove2.me/theorems/9b9ffecb-1e98-5e98-97ef-3c85369dcb9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_aa.Thm_GlobalTheory_T_exists_integral_gram_of_phase_conditions
 -- name    : GlobalTheory.T.exists_integral_gram_of_phase_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:52.934484+00:00
 -- url     : https://prove2.me/theorems/97aa943d-b237-5053-9942-f3f42c9ededd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_72.Thm_GlobalTheory_T_eventually_not_mem_chartBall_saturation
 -- name    : GlobalTheory.T.eventually_not_mem_chartBall_saturation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:26.097294+00:00
 -- url     : https://prove2.me/theorems/8e72b1f3-4bcc-59d2-aa65-9dd1a0e93043

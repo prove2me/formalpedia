@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_dd.Thm_GlobalTheory_HkFam_IndexZero_kerZero_carries
 -- name    : GlobalTheory.HkFam.IndexZero.kerZero_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:28.468013+00:00
 -- url     : https://prove2.me/theorems/7eddc167-03f5-5883-a367-a65e5409ba79

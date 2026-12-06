@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fa.Thm_GlobalTheory_T_tangentVector_quasiLogarithm_of_congruent_combination
 -- name    : GlobalTheory.T.tangentVector_quasiLogarithm_of_congruent_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:06.860492+00:00
 -- url     : https://prove2.me/theorems/c6faaa54-8a72-53d0-bf2a-81f43488da7c

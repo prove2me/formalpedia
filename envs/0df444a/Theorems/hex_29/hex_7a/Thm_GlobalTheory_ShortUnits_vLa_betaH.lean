@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7a.Thm_GlobalTheory_ShortUnits_vLa_betaH
 -- name    : GlobalTheory.ShortUnits.vLa_betaH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:55:12.982906+00:00
 -- url     : https://prove2.me/theorems/297ab83f-ac69-5bab-9c68-d7348d35c6d5

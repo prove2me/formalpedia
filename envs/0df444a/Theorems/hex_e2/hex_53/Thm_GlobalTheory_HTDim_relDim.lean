@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_53.Thm_GlobalTheory_HTDim_relDim
 -- name    : GlobalTheory.HTDim.relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:24:18.874671+00:00
 -- url     : https://prove2.me/theorems/e253bc80-1eae-5384-9e65-8cf01e3645ab

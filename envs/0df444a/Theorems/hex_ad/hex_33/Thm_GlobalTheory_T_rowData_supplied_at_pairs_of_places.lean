@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_33.Thm_GlobalTheory_T_rowData_supplied_at_pairs_of_places
 -- name    : GlobalTheory.T.rowData_supplied_at_pairs_of_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:59:13.786966+00:00
 -- url     : https://prove2.me/theorems/ad331cbe-f45b-52a6-a844-54112fb110ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_GlobalTheory_T_exists_integralHyperplaneForm_of_localCoords_integral
 -- name    : GlobalTheory.T.exists_integralHyperplaneForm_of_localCoords_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:25:12.752364+00:00
 -- url     : https://prove2.me/theorems/3d93ec20-defd-5006-9b56-3be6b76b560f

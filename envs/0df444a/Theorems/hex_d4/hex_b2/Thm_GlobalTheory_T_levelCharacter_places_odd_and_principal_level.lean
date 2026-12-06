@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b2.Thm_GlobalTheory_T_levelCharacter_places_odd_and_principal_level
 -- name    : GlobalTheory.T.levelCharacter_places_odd_and_principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:05.756397+00:00
 -- url     : https://prove2.me/theorems/d4b2ff49-0c8f-5e28-bc48-9e84ccafb306

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8e.Thm_GlobalTheory_FieldPair_RingEquivTransport_effAt_iff
 -- name    : GlobalTheory.FieldPair.RingEquivTransport.effAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:39.384439+00:00
 -- url     : https://prove2.me/theorems/2a8ee800-a3c2-5d27-887f-d02da29ce5d0

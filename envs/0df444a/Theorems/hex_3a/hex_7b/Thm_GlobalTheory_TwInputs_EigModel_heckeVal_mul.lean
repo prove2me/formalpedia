@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7b.Thm_GlobalTheory_TwInputs_EigModel_heckeVal_mul
 -- name    : GlobalTheory.TwInputs.EigModel.heckeVal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:10.840136+00:00
 -- url     : https://prove2.me/theorems/3a7b9884-e344-5aa5-8f6c-7685f48bdb0b

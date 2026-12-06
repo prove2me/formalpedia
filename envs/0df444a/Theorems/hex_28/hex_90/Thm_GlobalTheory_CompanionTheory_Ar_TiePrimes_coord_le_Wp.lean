@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_coord_le_Wp
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.coord_le_Wp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T10:15:19.690973+00:00
 -- url     : https://prove2.me/theorems/2890c209-e3fe-4f1c-bcaa-18978a9db926

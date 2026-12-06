@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_20.Thm_GlobalTheory_ThK_Dbl_Off_frame
 -- name    : GlobalTheory.ThK.Dbl.Off.frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:56.31681+00:00
 -- url     : https://prove2.me/theorems/f7207c95-d228-53df-80de-ddb08f19c920

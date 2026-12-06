@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_65.Thm_GlobalTheory_BCT_OrbLev_finsum_sigma_of_finite
 -- name    : GlobalTheory.BCT.OrbLev.finsum_sigma_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:04:58.002724+00:00
 -- url     : https://prove2.me/theorems/94657ab2-ca7b-5e7e-8f95-26098f3e41c7

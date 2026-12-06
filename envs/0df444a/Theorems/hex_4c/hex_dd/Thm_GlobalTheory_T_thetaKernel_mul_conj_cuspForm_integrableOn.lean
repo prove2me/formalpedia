@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dd.Thm_GlobalTheory_T_thetaKernel_mul_conj_cuspForm_integrableOn
 -- name    : GlobalTheory.T.thetaKernel_mul_conj_cuspForm_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:44:22.106101+00:00
 -- url     : https://prove2.me/theorems/4cdd5165-7066-5c3c-808a-2af876a7c174

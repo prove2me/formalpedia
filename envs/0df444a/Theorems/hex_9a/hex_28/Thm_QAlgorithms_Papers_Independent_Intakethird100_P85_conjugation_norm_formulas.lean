@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_28.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_conjugation_norm_formulas
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.conjugation_norm_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:18:47.8225+00:00
 -- url     : https://prove2.me/theorems/9a2873bb-e97f-4000-8e00-ed332d70a623

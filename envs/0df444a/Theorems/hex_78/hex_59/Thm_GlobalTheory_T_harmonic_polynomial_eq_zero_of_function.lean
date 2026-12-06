@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_59.Thm_GlobalTheory_T_harmonic_polynomial_eq_zero_of_function
 -- name    : GlobalTheory.T.harmonic_polynomial_eq_zero_of_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:27.002484+00:00
 -- url     : https://prove2.me/theorems/78594a84-4e20-54de-a5bb-3deea6d1edf8

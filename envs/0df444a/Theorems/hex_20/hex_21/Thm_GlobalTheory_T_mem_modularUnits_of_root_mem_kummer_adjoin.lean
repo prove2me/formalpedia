@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_21.Thm_GlobalTheory_T_mem_modularUnits_of_root_mem_kummer_adjoin
 -- name    : GlobalTheory.T.mem_modularUnits_of_root_mem_kummer_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:43:10.225727+00:00
 -- url     : https://prove2.me/theorems/202166cc-676e-5f5f-9f54-15b344f804af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_88.Thm_GlobalTheory_CompanionTheory_GE_pullback_map_smulHom_appTop
 -- name    : GlobalTheory.CompanionTheory.GE.pullback_map_smulHom_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:49:57.290488+00:00
 -- url     : https://prove2.me/theorems/8d8822a2-6c6d-52df-8f15-aea89df244f5

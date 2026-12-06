@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_00.Thm_GlobalTheory_HeckeRational_hecke_opMat_mem_cmMax
 -- name    : GlobalTheory.HeckeRational.hecke_opMat_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:21.817227+00:00
 -- url     : https://prove2.me/theorems/eb00bed1-6630-599b-9465-bba8d675680d

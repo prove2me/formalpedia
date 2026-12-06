@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_23.Thm_GlobalTheory_LvT_StartTie_ForgetsFrames_up
 -- name    : GlobalTheory.LvT.StartTie.ForgetsFrames.up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:34:46.383796+00:00
 -- url     : https://prove2.me/theorems/d12356cc-dcf5-5013-83b8-9040fc0c12fd

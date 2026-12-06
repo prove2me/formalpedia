@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4b.Thm_GlobalTheory_CompanionTheory_GE_TwGen_le_of_epi_sectionsHom
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.le_of_epi_sectionsHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:09.75767+00:00
 -- url     : https://prove2.me/theorems/d04bf764-3a74-52a4-9a4a-b01b2e055c03

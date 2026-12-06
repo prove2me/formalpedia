@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_14.Thm_GlobalTheory_Mem_LevResXi_xiR_eq_map_resChar
 -- name    : GlobalTheory.Mem.LevResXi.xiR_eq_map_resChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:33:19.615424+00:00
 -- url     : https://prove2.me/theorems/b4142b18-f9cf-5429-be9c-70874568e498

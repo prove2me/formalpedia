@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_24.Thm_GlobalTheory_T_transported_type_vectors_dual_mod_level
 -- name    : GlobalTheory.T.transported_type_vectors_dual_mod_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:54.725465+00:00
 -- url     : https://prove2.me/theorems/13245b1e-2f88-58bb-b358-61fdc5d3e56e

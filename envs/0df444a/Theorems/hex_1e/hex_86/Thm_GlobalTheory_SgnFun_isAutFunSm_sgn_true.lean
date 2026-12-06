@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_86.Thm_GlobalTheory_SgnFun_isAutFunSm_sgn_true
 -- name    : GlobalTheory.SgnFun.isAutFunSm_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:32:34.226114+00:00
 -- url     : https://prove2.me/theorems/1e860936-21bb-5916-bdc9-4a5a089f09cd

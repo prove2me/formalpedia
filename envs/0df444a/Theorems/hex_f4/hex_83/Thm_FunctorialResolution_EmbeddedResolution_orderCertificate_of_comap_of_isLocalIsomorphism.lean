@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_83.Thm_FunctorialResolution_EmbeddedResolution_orderCertificate_of_comap_of_isLocalIsomorphism
 -- name    : FunctorialResolution.EmbeddedResolution.orderCertificate_of_comap_of_isLocalIsomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:08:20.555503+00:00
 -- url     : https://prove2.me/theorems/f4831153-5a72-59a4-a2f4-fcc4310dd9c6

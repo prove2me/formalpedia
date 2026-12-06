@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fe.Thm_GlobalTheory_Ex_ClosurePoint_exists_full_of_closure_of_cosets
 -- name    : GlobalTheory.Ex.ClosurePoint.exists_full_of_closure_of_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:59.436285+00:00
 -- url     : https://prove2.me/theorems/51feb40e-9242-5d59-9679-a724cd0c3d05

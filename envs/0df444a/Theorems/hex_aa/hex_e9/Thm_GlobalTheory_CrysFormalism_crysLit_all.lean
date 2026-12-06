@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e9.Thm_GlobalTheory_CrysFormalism_crysLit_all
 -- name    : GlobalTheory.CrysFormalism.crysLit_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:20:19.928451+00:00
 -- url     : https://prove2.me/theorems/aae9229f-bfa3-5210-a3a8-06b27e5a6beb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e0.Thm_GlobalTheory_SgInf_BesselExt_ae_ltrans
 -- name    : GlobalTheory.SgInf.BesselExt.ae_ltrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:53:14.030574+00:00
 -- url     : https://prove2.me/theorems/8ae01019-2d99-5a3e-be46-ac76a22523e6

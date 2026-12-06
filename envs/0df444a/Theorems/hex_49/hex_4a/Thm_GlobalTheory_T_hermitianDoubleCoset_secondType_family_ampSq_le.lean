@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4a.Thm_GlobalTheory_T_hermitianDoubleCoset_secondType_family_ampSq_le
 -- name    : GlobalTheory.T.hermitianDoubleCoset_secondType_family_ampSq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:53.356396+00:00
 -- url     : https://prove2.me/theorems/494a0518-89aa-523b-81e4-bf1aecc28cd3

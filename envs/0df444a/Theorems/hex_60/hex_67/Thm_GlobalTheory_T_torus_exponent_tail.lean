@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_67.Thm_GlobalTheory_T_torus_exponent_tail
 -- name    : GlobalTheory.T.torus_exponent_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:49:38.69324+00:00
 -- url     : https://prove2.me/theorems/606746db-7315-5f90-87b2-40babd2d42d7

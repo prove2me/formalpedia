@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_35.Thm_GlobalTheory_PrimIn_TiesA_of_dat
 -- name    : GlobalTheory.PrimIn.TiesA.of_dat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:21:11.608844+00:00
 -- url     : https://prove2.me/theorems/403515f6-11cc-5baa-90d6-8926098553a0

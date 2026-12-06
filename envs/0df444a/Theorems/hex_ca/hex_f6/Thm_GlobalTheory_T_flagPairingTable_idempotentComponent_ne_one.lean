@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f6.Thm_GlobalTheory_T_flagPairingTable_idempotentComponent_ne_one
 -- name    : GlobalTheory.T.flagPairingTable_idempotentComponent_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:48:52.147488+00:00
 -- url     : https://prove2.me/theorems/caf6f2f9-4747-52c1-bfc0-ee0c7d7fd6c5

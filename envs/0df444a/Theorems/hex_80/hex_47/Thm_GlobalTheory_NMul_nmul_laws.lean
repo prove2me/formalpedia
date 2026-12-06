@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_47.Thm_GlobalTheory_NMul_nmul_laws
 -- name    : GlobalTheory.NMul.nmul_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:33:27.33451+00:00
 -- url     : https://prove2.me/theorems/80478ce6-9dfe-5130-af5d-274c785ce8bb

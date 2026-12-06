@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_02.Thm_UpperTheory_Ru_crystallineComparison_absCl
 -- name    : UpperTheory.Ru.crystallineComparison.absCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:20.062484+00:00
 -- url     : https://prove2.me/theorems/3c02afe8-ca91-54ed-bbee-39d1c954a63a

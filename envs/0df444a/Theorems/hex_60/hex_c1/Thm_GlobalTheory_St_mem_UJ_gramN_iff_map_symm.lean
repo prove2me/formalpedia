@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c1.Thm_GlobalTheory_St_mem_UJ_gramN_iff_map_symm
 -- name    : GlobalTheory.St.mem_UJ_gramN_iff_map_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:00.485935+00:00
 -- url     : https://prove2.me/theorems/60c1ffae-e7fe-51f7-a3b3-62bd20cc2428

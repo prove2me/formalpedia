@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_02.Thm_GlobalTheory_Sloc_OneDim_lineMap_injective
 -- name    : GlobalTheory.Sloc.OneDim.lineMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:25.152843+00:00
 -- url     : https://prove2.me/theorems/05024431-ca4c-5981-b04c-1f63a1971773

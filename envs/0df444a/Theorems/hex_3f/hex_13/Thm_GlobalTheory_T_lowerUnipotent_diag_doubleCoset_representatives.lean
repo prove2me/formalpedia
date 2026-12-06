@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_13.Thm_GlobalTheory_T_lowerUnipotent_diag_doubleCoset_representatives
 -- name    : GlobalTheory.T.lowerUnipotent_diag_doubleCoset_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:27.612911+00:00
 -- url     : https://prove2.me/theorems/3f13a5b4-ed51-51a1-8738-97c0ed859669

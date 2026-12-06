@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_69.Thm_GlobalTheory_T_anisotropicFrameVector_primitive_in_innerLattice
 -- name    : GlobalTheory.T.anisotropicFrameVector_primitive_in_innerLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:34.318794+00:00
 -- url     : https://prove2.me/theorems/2869a8cf-5b98-56c4-816c-4fedce99ac70

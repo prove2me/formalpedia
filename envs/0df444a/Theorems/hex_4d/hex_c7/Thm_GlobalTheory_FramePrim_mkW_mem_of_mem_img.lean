@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c7.Thm_GlobalTheory_FramePrim_mkW_mem_of_mem_img
 -- name    : GlobalTheory.FramePrim.mkW_mem_of_mem_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:34.551692+00:00
 -- url     : https://prove2.me/theorems/4dc76084-c048-5d8f-8c02-ab76e51890cb

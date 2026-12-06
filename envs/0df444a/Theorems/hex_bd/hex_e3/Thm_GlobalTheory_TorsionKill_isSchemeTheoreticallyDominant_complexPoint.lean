@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e3.Thm_GlobalTheory_TorsionKill_isSchemeTheoreticallyDominant_complexPoint
 -- name    : GlobalTheory.TorsionKill.isSchemeTheoreticallyDominant_complexPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:49.533211+00:00
 -- url     : https://prove2.me/theorems/bde3a263-27cd-5383-ac15-527e5414f41f

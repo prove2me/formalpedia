@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dd.Thm_GlobalTheory_AutReps_mtReal_decomp
 -- name    : GlobalTheory.AutReps.mtReal_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:53.01305+00:00
 -- url     : https://prove2.me/theorems/31dd0ca4-0bc1-552c-a769-6abba377fae2

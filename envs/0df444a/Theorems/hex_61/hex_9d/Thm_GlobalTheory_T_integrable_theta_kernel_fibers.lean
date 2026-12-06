@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9d.Thm_GlobalTheory_T_integrable_theta_kernel_fibers
 -- name    : GlobalTheory.T.integrable_theta_kernel_fibers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:48.318232+00:00
 -- url     : https://prove2.me/theorems/619d6e0b-0cd2-5681-ad23-faba5a10cec4

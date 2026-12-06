@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7d.Thm_GlobalTheory_KerWt_atPos_mul
 -- name    : GlobalTheory.KerWt.atPos_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:28.345642+00:00
 -- url     : https://prove2.me/theorems/c37d498b-e207-515b-9244-4f98d2cd7b0b

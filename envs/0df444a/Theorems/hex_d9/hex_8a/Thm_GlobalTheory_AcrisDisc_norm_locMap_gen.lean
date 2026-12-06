@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8a.Thm_GlobalTheory_AcrisDisc_norm_locMap_gen
 -- name    : GlobalTheory.AcrisDisc.norm_locMap_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:55.22848+00:00
 -- url     : https://prove2.me/theorems/d98adab3-60c7-59a1-bec2-5c9f6779e673

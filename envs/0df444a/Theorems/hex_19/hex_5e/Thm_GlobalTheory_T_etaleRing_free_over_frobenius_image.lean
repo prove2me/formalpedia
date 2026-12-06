@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5e.Thm_GlobalTheory_T_etaleRing_free_over_frobenius_image
 -- name    : GlobalTheory.T.etaleRing_free_over_frobenius_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:49.047001+00:00
 -- url     : https://prove2.me/theorems/195e1974-ec6b-509c-aacd-81ed449245c9

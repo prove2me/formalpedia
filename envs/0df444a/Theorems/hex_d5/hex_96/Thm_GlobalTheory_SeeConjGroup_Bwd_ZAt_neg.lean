@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_96.Thm_GlobalTheory_SeeConjGroup_Bwd_ZAt_neg
 -- name    : GlobalTheory.SeeConjGroup.Bwd.ZAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:02.211222+00:00
 -- url     : https://prove2.me/theorems/d5961861-a29d-57f6-8a0a-af418d00df89

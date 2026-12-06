@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_62.Thm_GlobalTheory_ZeroPassage_zero_not_passage
 -- name    : GlobalTheory.ZeroPassage.zero_not_passage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:53.078048+00:00
 -- url     : https://prove2.me/theorems/4662133b-6875-5d21-a836-861000e65ff9

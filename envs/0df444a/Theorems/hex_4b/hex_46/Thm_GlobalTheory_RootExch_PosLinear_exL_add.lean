@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_46.Thm_GlobalTheory_RootExch_PosLinear_exL_add
 -- name    : GlobalTheory.RootExch.PosLinear.exL_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:20:49.434313+00:00
 -- url     : https://prove2.me/theorems/4b4641c1-17dd-5449-a1d0-7f8a499db4ff

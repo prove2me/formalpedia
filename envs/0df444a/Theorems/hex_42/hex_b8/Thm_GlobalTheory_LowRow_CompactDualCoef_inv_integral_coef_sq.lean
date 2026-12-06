@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b8.Thm_GlobalTheory_LowRow_CompactDualCoef_inv_integral_coef_sq
 -- name    : GlobalTheory.LowRow.CompactDualCoef.inv_integral_coef_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:53.886709+00:00
 -- url     : https://prove2.me/theorems/42b8c3c8-dab7-5367-953d-03f0359f0f91

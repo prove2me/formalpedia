@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d8.Thm_GlobalTheory_T_pairKernelLaw_of_finiteDatumLaw
 -- name    : GlobalTheory.T.pairKernelLaw_of_finiteDatumLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:03.745863+00:00
 -- url     : https://prove2.me/theorems/91d835e3-139d-52bc-81b2-eb1d3807cda9

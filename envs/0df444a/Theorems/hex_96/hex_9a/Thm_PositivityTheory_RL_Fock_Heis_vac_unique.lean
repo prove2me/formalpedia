@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9a.Thm_PositivityTheory_RL_Fock_Heis_vac_unique
 -- name    : PositivityTheory.RL.Fock.Heis.vac_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:05:51.335453+00:00
 -- url     : https://prove2.me/theorems/969acd2a-b572-57b7-a18b-64eb22f2f408

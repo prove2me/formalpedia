@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_95.Thm_GlobalTheory_PairLift_LowAllPf_liftInt_zero_of_approx
 -- name    : GlobalTheory.PairLift.LowAllPf.liftInt_zero_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:06.372633+00:00
 -- url     : https://prove2.me/theorems/839538d0-675a-55b3-bae9-66d031dde676

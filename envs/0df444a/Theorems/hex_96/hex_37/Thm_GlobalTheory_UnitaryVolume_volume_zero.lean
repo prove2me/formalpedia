@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_37.Thm_GlobalTheory_UnitaryVolume_volume_zero
 -- name    : GlobalTheory.UnitaryVolume.volume_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:57.107185+00:00
 -- url     : https://prove2.me/theorems/96378775-bebf-5821-983c-f999da6dda9f

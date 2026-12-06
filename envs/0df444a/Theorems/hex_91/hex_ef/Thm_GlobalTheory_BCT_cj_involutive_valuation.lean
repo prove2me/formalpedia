@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ef.Thm_GlobalTheory_BCT_cj_involutive_valuation
 -- name    : GlobalTheory.BCT.cj_involutive_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:07.4922+00:00
 -- url     : https://prove2.me/theorems/91ef9420-03dd-5fb8-bffc-dc568845239d

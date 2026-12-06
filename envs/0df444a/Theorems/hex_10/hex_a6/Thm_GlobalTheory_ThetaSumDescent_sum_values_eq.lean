@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a6.Thm_GlobalTheory_ThetaSumDescent_sum_values_eq
 -- name    : GlobalTheory.ThetaSumDescent.sum_values_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:37:42.639998+00:00
 -- url     : https://prove2.me/theorems/10a605cb-30ec-556a-bac9-131dba4a3852

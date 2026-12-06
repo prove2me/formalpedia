@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_66.Thm_GlobalTheory_SnFamGen_genFam
 -- name    : GlobalTheory.SnFamGen.genFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:46.41169+00:00
 -- url     : https://prove2.me/theorems/686662f9-0a55-5473-b4fd-fad863ace116

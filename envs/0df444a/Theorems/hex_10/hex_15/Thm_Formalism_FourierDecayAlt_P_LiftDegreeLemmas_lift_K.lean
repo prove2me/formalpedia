@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_15.Thm_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_lift_K
 -- name    : Formalism.FourierDecayAlt.P.LiftDegreeLemmas.lift_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:33.823009+00:00
 -- url     : https://prove2.me/theorems/101532b3-824f-5c1b-9955-2152971581a3

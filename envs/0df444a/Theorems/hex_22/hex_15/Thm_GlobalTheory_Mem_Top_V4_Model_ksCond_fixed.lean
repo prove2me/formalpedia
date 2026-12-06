@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_15.Thm_GlobalTheory_Mem_Top_V4_Model_ksCond_fixed
 -- name    : GlobalTheory.Mem.Top.V4.Model.ksCond_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:26.128666+00:00
 -- url     : https://prove2.me/theorems/2215363d-8d4d-58cc-bc6b-3306ae9c5303

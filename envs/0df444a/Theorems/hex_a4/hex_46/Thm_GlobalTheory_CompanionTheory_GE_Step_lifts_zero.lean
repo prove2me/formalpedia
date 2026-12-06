@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_46.Thm_GlobalTheory_CompanionTheory_GE_Step_lifts_zero
 -- name    : GlobalTheory.CompanionTheory.GE.Step.lifts_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:59:09.126963+00:00
 -- url     : https://prove2.me/theorems/a446ff3b-9cf3-54ff-9453-73cccad8d74f

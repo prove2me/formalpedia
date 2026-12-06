@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_1e.Thm_GlobalTheory_T_hermitianLattice_level_local_dual_quotient_length_one
 -- name    : GlobalTheory.T.hermitianLattice_level_local_dual_quotient_length_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:50:56.099113+00:00
 -- url     : https://prove2.me/theorems/611e0440-c4c9-5ab3-8c3a-01dcbd46cd17

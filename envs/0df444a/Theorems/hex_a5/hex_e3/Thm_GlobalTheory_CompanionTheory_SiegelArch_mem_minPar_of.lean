@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e3.Thm_GlobalTheory_CompanionTheory_SiegelArch_mem_minPar_of
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.mem_minPar_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:39.327032+00:00
 -- url     : https://prove2.me/theorems/a5e32c4f-5598-541f-bcf9-95763217bf80

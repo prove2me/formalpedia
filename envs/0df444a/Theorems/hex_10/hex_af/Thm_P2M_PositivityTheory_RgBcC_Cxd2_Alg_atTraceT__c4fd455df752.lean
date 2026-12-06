@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_af.Thm_P2M_PositivityTheory_RgBcC_Cxd2_Alg_atTraceT__c4fd455df752
 -- name    : P2M_PositivityTheory_RgBcC_Cxd2_Alg_atTraceT__c4fd455df752
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:17:14.311749+00:00
 -- url     : https://prove2.me/theorems/10afc3e2-b1dc-507d-9e55-95182db6ec9c

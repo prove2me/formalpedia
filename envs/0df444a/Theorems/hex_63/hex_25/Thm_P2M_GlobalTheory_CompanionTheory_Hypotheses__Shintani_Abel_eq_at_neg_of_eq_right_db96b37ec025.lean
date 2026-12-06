@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_25.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_eq_at_neg_of_eq_right_db96b37ec025
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_eq_at_neg_of_eq_right_db96b37ec025
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:17.309478+00:00
 -- url     : https://prove2.me/theorems/6325cee8-e04d-554e-bba8-edcbd2bdfb3f

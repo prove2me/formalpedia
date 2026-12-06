@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_07.Thm_GlobalTheory_PlaceTop_thInt_of_oriented
 -- name    : GlobalTheory.PlaceTop.thInt_of_oriented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:54.497784+00:00
 -- url     : https://prove2.me/theorems/9b075da4-2163-50c3-bb3c-80cb48b8c51a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a7.Thm_GlobalTheory_T_exists_generic_object_minimalPrime_moduli_chart
 -- name    : GlobalTheory.T.exists_generic_object_minimalPrime_moduli_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:44:25.440067+00:00
 -- url     : https://prove2.me/theorems/80a7050a-7783-505e-970b-3d2130f8becc

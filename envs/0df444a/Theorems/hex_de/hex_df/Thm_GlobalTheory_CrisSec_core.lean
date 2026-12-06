@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_df.Thm_GlobalTheory_CrisSec_core
 -- name    : GlobalTheory.CrisSec.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:07.821929+00:00
 -- url     : https://prove2.me/theorems/dedf5551-b789-5b61-aad7-71c197a29640

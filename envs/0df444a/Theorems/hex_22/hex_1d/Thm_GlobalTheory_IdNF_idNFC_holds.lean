@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1d.Thm_GlobalTheory_IdNF_idNFC_holds
 -- name    : GlobalTheory.IdNF.idNFC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:13.401266+00:00
 -- url     : https://prove2.me/theorems/221d7c46-68ce-5311-9bea-2b59e70e1e6b

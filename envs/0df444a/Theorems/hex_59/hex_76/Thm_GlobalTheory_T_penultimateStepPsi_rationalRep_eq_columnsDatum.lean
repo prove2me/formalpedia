@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_76.Thm_GlobalTheory_T_penultimateStepPsi_rationalRep_eq_columnsDatum
 -- name    : GlobalTheory.T.penultimateStepPsi_rationalRep_eq_columnsDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:39.39664+00:00
 -- url     : https://prove2.me/theorems/5976b080-7bf4-5a87-8875-b8301fd53a88

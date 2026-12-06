@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_90.Thm_GlobalTheory_SplitUniq_eq_of_le_one_iff
 -- name    : GlobalTheory.SplitUniq.eq_of_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:21.187612+00:00
 -- url     : https://prove2.me/theorems/2d906aee-da37-56fd-a96e-c8723762f1f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_88.Thm_GlobalTheory_T_pulledLocalGraphs_eq_iff_identificationsCompatible
 -- name    : GlobalTheory.T.pulledLocalGraphs_eq_iff_identificationsCompatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:48.421721+00:00
 -- url     : https://prove2.me/theorems/10882500-d126-5c43-bc25-ef676e62b4af

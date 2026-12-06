@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_GlobalTheory_SphereMeanFrame_blockSphereMean_eq_of_frameNorm_eq
 -- name    : GlobalTheory.SphereMeanFrame.blockSphereMean_eq_of_frameNorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:21.380381+00:00
 -- url     : https://prove2.me/theorems/944d4b88-a1c7-5341-9e54-976d3b4f0537

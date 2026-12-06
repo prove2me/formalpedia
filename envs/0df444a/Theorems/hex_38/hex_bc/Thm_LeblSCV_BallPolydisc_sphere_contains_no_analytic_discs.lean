@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_bc.Thm_LeblSCV_BallPolydisc_sphere_contains_no_analytic_discs
 -- name    : LeblSCV.BallPolydisc.sphere_contains_no_analytic_discs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:19:46.152912+00:00
 -- url     : https://prove2.me/theorems/38bc4a2a-1032-4599-85f5-3205228c31eb

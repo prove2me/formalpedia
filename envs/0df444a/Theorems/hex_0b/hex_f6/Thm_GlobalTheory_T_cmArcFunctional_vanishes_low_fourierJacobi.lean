@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f6.Thm_GlobalTheory_T_cmArcFunctional_vanishes_low_fourierJacobi
 -- name    : GlobalTheory.T.cmArcFunctional_vanishes_low_fourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:28:43.374988+00:00
 -- url     : https://prove2.me/theorems/0bf6c2c6-ce86-5364-b58a-241fdf936d08

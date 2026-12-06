@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d8.Thm_GlobalTheory_ConjVacua_isVacAt_ptAt
 -- name    : GlobalTheory.ConjVacua.isVacAt_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:14:24.431954+00:00
 -- url     : https://prove2.me/theorems/c2d84f34-280a-5008-9cf2-38ca23842dea

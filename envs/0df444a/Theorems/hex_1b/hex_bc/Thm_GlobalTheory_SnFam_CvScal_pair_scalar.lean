@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_bc.Thm_GlobalTheory_SnFam_CvScal_pair_scalar
 -- name    : GlobalTheory.SnFam.CvScal.pair_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:22.237212+00:00
 -- url     : https://prove2.me/theorems/1bbc98ab-65d1-5757-b10e-853d2e2f13e7

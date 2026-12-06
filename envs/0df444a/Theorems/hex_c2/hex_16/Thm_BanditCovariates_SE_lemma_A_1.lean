@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_16.Thm_BanditCovariates_SE_lemma_A_1
 -- name    : BanditCovariates.SE.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T15:09:32.14314+00:00
 -- url     : https://prove2.me/theorems/c2162898-b6ab-4491-816b-c0a55c818bea

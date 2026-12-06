@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3d.Thm_Formalism_L2_KerInert_beta_property_of_weight
 -- name    : Formalism.L2.KerInert.beta_property_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:28:29.68067+00:00
 -- url     : https://prove2.me/theorems/2c3df1da-0894-5a91-87c5-71c84efc7c07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e2.Thm_GlobalTheory_T_exists_connected_etale_splitting_pDivGroup
 -- name    : GlobalTheory.T.exists_connected_etale_splitting_pDivGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:38:28.323064+00:00
 -- url     : https://prove2.me/theorems/06e27cdd-4689-5bb7-8326-8ba58ada2238

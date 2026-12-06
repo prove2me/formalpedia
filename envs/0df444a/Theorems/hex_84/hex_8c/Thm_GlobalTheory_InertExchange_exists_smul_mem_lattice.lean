@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8c.Thm_GlobalTheory_InertExchange_exists_smul_mem_lattice
 -- name    : GlobalTheory.InertExchange.exists_smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:08.170775+00:00
 -- url     : https://prove2.me/theorems/848c3db0-a65d-54ed-b662-d0b46789701d

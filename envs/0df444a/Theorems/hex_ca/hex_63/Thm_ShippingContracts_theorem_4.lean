@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_63.Thm_ShippingContracts_theorem_4
 -- name    : ShippingContracts.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:24.362778+00:00
 -- url     : https://prove2.me/theorems/ca63537a-fd05-421d-b305-8ed7f53ead9f

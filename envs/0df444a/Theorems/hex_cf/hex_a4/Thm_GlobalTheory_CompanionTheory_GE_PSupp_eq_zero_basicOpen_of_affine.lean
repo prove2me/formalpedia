@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a4.Thm_GlobalTheory_CompanionTheory_GE_PSupp_eq_zero_basicOpen_of_affine
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.eq_zero_basicOpen_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:22.59837+00:00
 -- url     : https://prove2.me/theorems/cfa45aa9-b09a-51b9-8b6d-5e9e0d534a91

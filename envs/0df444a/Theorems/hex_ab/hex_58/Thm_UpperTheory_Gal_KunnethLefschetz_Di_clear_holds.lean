@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_58.Thm_UpperTheory_Gal_KunnethLefschetz_Di_clear_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.clear_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:47.781776+00:00
 -- url     : https://prove2.me/theorems/ab5801d1-e9bc-5e2d-b58e-2a54d5bf17db

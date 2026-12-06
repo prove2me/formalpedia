@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ac.Thm_GlobalTheory_ArchRec_HighTie_highestUnit_iff
 -- name    : GlobalTheory.ArchRec.HighTie.highestUnit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:14.931572+00:00
 -- url     : https://prove2.me/theorems/a3ac7e5e-0143-5448-9ba9-93b2854fab54

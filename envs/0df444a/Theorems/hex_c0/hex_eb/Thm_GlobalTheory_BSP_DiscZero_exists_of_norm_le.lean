@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_eb.Thm_GlobalTheory_BSP_DiscZero_exists_of_norm_le
 -- name    : GlobalTheory.BSP.DiscZero.exists_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:20:55.176593+00:00
 -- url     : https://prove2.me/theorems/c0eb4e59-f2ec-5a9c-be4e-482348b0e006

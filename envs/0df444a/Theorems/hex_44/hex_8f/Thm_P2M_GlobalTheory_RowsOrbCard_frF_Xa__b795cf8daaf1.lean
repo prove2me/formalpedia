@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8f.Thm_P2M_GlobalTheory_RowsOrbCard_frF_Xa__b795cf8daaf1
 -- name    : P2M_GlobalTheory_RowsOrbCard_frF_Xa__b795cf8daaf1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:32.098505+00:00
 -- url     : https://prove2.me/theorems/448f2301-78c1-564a-a107-6fb5cb6839d9

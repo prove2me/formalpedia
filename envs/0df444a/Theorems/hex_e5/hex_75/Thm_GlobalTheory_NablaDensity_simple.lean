@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_75.Thm_GlobalTheory_NablaDensity_simple
 -- name    : GlobalTheory.NablaDensity.simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:59:13.210216+00:00
 -- url     : https://prove2.me/theorems/e5756a03-a8b3-5698-bddd-9e5213d91bd6

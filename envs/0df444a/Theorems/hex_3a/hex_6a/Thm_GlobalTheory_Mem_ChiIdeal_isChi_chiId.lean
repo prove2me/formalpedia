@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6a.Thm_GlobalTheory_Mem_ChiIdeal_isChi_chiId
 -- name    : GlobalTheory.Mem.ChiIdeal.isChi_chiId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:27:42.627146+00:00
 -- url     : https://prove2.me/theorems/3a6abfdc-33c8-5ea0-a785-3a4a553b5b4f

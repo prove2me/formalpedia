@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3b.Thm_GlobalTheory_T_symmetricLevelChain_unfolded_position_exchange
 -- name    : GlobalTheory.T.symmetricLevelChain_unfolded_position_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:22.374347+00:00
 -- url     : https://prove2.me/theorems/313b39ff-605c-590c-810e-5a08c5486fa3

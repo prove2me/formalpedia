@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_03.Thm_GlobalTheory_Mem_SRe_TrPt_redK_mul
 -- name    : GlobalTheory.Mem.SRe.TrPt.redK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:34.1565+00:00
 -- url     : https://prove2.me/theorems/c403adff-d458-50a2-afb6-161d1a16dc0a

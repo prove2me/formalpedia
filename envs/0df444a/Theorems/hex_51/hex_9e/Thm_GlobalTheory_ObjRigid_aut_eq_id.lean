@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9e.Thm_GlobalTheory_ObjRigid_aut_eq_id
 -- name    : GlobalTheory.ObjRigid.aut_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:14:17.052404+00:00
 -- url     : https://prove2.me/theorems/519e4b5c-ee51-47d5-ba2b-47a130e0be21

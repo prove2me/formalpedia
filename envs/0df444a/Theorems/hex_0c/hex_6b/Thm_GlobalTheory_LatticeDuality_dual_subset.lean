@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6b.Thm_GlobalTheory_LatticeDuality_dual_subset
 -- name    : GlobalTheory.LatticeDuality.dual_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:12.771012+00:00
 -- url     : https://prove2.me/theorems/0c6b5a15-2e84-53c0-a9dc-6b72d2710a57

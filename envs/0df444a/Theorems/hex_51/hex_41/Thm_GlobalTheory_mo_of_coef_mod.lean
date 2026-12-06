@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_41.Thm_GlobalTheory_mo_of_coef_mod
 -- name    : GlobalTheory.mo_of_coef_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:52.566702+00:00
 -- url     : https://prove2.me/theorems/51419db5-fb96-5563-8fec-fec14ed87466

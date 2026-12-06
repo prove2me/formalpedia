@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_14.Thm_GlobalTheory_FormTies_levAct_mem_Mlat
 -- name    : GlobalTheory.FormTies.levAct_mem_Mlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:00:31.181649+00:00
 -- url     : https://prove2.me/theorems/901412fe-6e9b-55dd-943e-b524e21aed1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_55.Thm_GlobalTheory_ArchTrigBump_arch_bump_trig
 -- name    : GlobalTheory.ArchTrigBump.arch_bump_trig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:57.989957+00:00
 -- url     : https://prove2.me/theorems/dc55832c-843d-5ee4-9756-ba5a4c5eb9de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ae.Thm_GlobalTheory_MtInRat_ratIso_ratE
 -- name    : GlobalTheory.MtInRat.ratIso_ratE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:53:25.471716+00:00
 -- url     : https://prove2.me/theorems/25ae1c31-3333-5db2-9d09-37744f0058eb

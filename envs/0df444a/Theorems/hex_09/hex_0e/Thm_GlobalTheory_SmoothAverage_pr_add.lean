@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0e.Thm_GlobalTheory_SmoothAverage_pr_add
 -- name    : GlobalTheory.SmoothAverage.pr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:59:35.106825+00:00
 -- url     : https://prove2.me/theorems/090e665f-6e87-5c09-9ea5-fd9c04496431

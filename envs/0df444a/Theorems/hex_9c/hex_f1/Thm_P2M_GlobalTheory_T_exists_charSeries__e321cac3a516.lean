@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f1.Thm_P2M_GlobalTheory_T_exists_charSeries__e321cac3a516
 -- name    : P2M_GlobalTheory_T_exists_charSeries__e321cac3a516
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:53.651867+00:00
 -- url     : https://prove2.me/theorems/9cf1d750-ff40-50a8-8293-bef91668347a

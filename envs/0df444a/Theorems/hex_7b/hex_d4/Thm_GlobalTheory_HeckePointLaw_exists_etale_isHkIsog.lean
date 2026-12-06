@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_HeckePointLaw_exists_etale_isHkIsog
 -- name    : GlobalTheory.HeckePointLaw.exists_etale_isHkIsog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:20:38.408305+00:00
 -- url     : https://prove2.me/theorems/7bd42bb2-288b-5c3a-92f0-3538f98af562

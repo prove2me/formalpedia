@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7d.Thm_GlobalTheory_TraceIncl_exists_latSys
 -- name    : GlobalTheory.TraceIncl.exists_latSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:32:07.947351+00:00
 -- url     : https://prove2.me/theorems/f47dd8c1-d284-5cea-aaa5-858b7edf876e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9a.Thm_GlobalTheory_ShortRuleLinear_shortRule_linear
 -- name    : GlobalTheory.ShortRuleLinear.shortRule_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:44.716118+00:00
 -- url     : https://prove2.me/theorems/249a68d8-3107-5878-9472-d378cec95dad

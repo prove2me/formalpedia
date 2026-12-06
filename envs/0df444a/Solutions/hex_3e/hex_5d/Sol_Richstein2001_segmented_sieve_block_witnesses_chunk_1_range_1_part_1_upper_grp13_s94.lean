@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s94
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Nickrobbins95
 -- created : 2026-12-05T16:23:50.894399+00:00
 -- url     : https://prove2.me/submissions/a3f90f6e-e527-41c7-a168-47c829145b6d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_66.hex_ac.Def_GoldbachSieve
 import Mathlib.Algebra.Ring.Parity

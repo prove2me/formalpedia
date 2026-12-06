@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_23.Thm_GlobalTheory_T_germ_system_height_free
 -- name    : GlobalTheory.T.germ_system_height_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:05:16.421427+00:00
 -- url     : https://prove2.me/theorems/bd232179-c03b-5d67-a558-a51b68e8e2e2

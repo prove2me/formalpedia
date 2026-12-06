@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9b.Thm_GlobalTheory_LogResCurv_curvature_term_bounded
 -- name    : GlobalTheory.LogResCurv.curvature_term_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:06.855581+00:00
 -- url     : https://prove2.me/theorems/5a9bb4cb-425b-5634-a0db-358c97f62141

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_59.Thm_GlobalTheory_TopInv_PhiG_add
 -- name    : GlobalTheory.TopInv.PhiG_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:17.021409+00:00
 -- url     : https://prove2.me/theorems/fe59b368-a6e4-5551-8eb7-aeb857ae0905

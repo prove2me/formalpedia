@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_15.Thm_GlobalTheory_Mem_ThetaLevel_exists_level
 -- name    : GlobalTheory.Mem.ThetaLevel.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:49.297481+00:00
 -- url     : https://prove2.me/theorems/f115b95d-e69a-55d2-911b-c58b7974898b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_31.Thm_GlobalTheory_LoopC_RowGlue_glue_unimodular_iff
 -- name    : GlobalTheory.LoopC.RowGlue.glue_unimodular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:25.730128+00:00
 -- url     : https://prove2.me/theorems/013168bd-7a45-5fd8-b2c7-11106e5e00fb

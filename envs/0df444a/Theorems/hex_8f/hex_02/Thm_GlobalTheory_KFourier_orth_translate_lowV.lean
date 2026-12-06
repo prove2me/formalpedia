@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_02.Thm_GlobalTheory_KFourier_orth_translate_lowV
 -- name    : GlobalTheory.KFourier.orth_translate_lowV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:04.026495+00:00
 -- url     : https://prove2.me/theorems/8f02b0e6-6de7-54cb-88f3-2bb5e0be5d2b

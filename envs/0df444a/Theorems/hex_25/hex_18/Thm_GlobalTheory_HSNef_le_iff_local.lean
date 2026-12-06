@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_18.Thm_GlobalTheory_HSNef_le_iff_local
 -- name    : GlobalTheory.HSNef.le_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:55.347792+00:00
 -- url     : https://prove2.me/theorems/25189113-b190-56ac-aa03-9867309e5deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fe.Thm_GlobalTheory_Mem_Col2_OneLevel_reads_base
 -- name    : GlobalTheory.Mem.Col2.OneLevel.reads_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:43:44.089818+00:00
 -- url     : https://prove2.me/theorems/e4fec811-b448-537a-bc73-910f6b3401ab

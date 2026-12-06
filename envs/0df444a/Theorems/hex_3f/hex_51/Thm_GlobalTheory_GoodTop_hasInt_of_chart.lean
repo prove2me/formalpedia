@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_51.Thm_GlobalTheory_GoodTop_hasInt_of_chart
 -- name    : GlobalTheory.GoodTop.hasInt_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:57:29.47479+00:00
 -- url     : https://prove2.me/theorems/3f51e837-73ea-55c8-8c5c-477adfb94ca2

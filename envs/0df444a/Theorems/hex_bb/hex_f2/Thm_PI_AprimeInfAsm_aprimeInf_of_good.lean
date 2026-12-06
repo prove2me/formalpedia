@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f2.Thm_PI_AprimeInfAsm_aprimeInf_of_good
 -- name    : PI.AprimeInfAsm.aprimeInf_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:30:41.512238+00:00
 -- url     : https://prove2.me/theorems/bbf23595-518e-54cd-b7b0-3ecb3d0a963b

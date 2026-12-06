@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b2.Thm_GlobalTheory_Mem_Col2_OneLevel_mem_of_read
 -- name    : GlobalTheory.Mem.Col2.OneLevel.mem_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:41:48.998774+00:00
 -- url     : https://prove2.me/theorems/87b2384c-b9b8-5f3a-88df-7db08c61bd06

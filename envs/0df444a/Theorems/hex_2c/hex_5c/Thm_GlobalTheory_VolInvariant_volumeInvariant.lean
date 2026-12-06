@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5c.Thm_GlobalTheory_VolInvariant_volumeInvariant
 -- name    : GlobalTheory.VolInvariant.volumeInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:01.904002+00:00
 -- url     : https://prove2.me/theorems/2c5c958d-731d-517b-9a0e-cff016a829fe

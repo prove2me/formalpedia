@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_61.Thm_GlobalTheory_TraceFrames_toEAf_hO_eq_trace_frames
 -- name    : GlobalTheory.TraceFrames.toEAf_hO_eq_trace_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:41:26.373606+00:00
 -- url     : https://prove2.me/theorems/ac614f2d-f9c6-5efc-9a33-8068f8114066

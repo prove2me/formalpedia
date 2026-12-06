@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f4.Thm_GlobalTheory_ValuationOfMemIff_valuation_eq_of_mem_iff
 -- name    : GlobalTheory.ValuationOfMemIff.valuation_eq_of_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:08.709954+00:00
 -- url     : https://prove2.me/theorems/79f47a6a-9780-5936-8805-628f1004a265

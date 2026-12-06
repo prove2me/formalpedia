@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e3.Thm_GlobalTheory_HeckeConjPart_keeps
 -- name    : GlobalTheory.HeckeConjPart.keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:12.799068+00:00
 -- url     : https://prove2.me/theorems/dee312aa-39fb-5ea7-9204-c78c4a85e55f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1f.Thm_GlobalTheory_DefU_infU_eq_list_prod_embU
 -- name    : GlobalTheory.DefU.infU_eq_list_prod_embU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:10.262093+00:00
 -- url     : https://prove2.me/theorems/c31fe0d4-078c-5b7f-8e90-c568837e79fb

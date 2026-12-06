@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7a.Thm_PositivityTheory_ThKW_Eta_mem_SE_of_fin
 -- name    : PositivityTheory.ThKW.Eta.mem_SE_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:55:54.667261+00:00
 -- url     : https://prove2.me/theorems/fe7af1c9-3143-56cd-820b-e4d7448aefe8

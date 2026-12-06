@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_58.Thm_GlobalTheory_StepLaw_TypeDatum_char_law
 -- name    : GlobalTheory.StepLaw.TypeDatum.char_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:59.949637+00:00
 -- url     : https://prove2.me/theorems/cf586c63-6ebd-512e-a59a-57ecaaa46259

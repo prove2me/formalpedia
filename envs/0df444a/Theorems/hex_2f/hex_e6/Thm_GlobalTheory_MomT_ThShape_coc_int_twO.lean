@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e6.Thm_GlobalTheory_MomT_ThShape_coc_int_twO
 -- name    : GlobalTheory.MomT.ThShape.coc_int_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:23:47.262238+00:00
 -- url     : https://prove2.me/theorems/2fe619b1-5093-58ea-b1c5-d5d949e2aca7

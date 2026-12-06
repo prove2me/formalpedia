@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d4.Thm_GlobalTheory_T_sphericalHeckeScalarOnTypeSpaces_all_places
 -- name    : GlobalTheory.T.sphericalHeckeScalarOnTypeSpaces_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:25.374488+00:00
 -- url     : https://prove2.me/theorems/47d4a4fe-6e81-5270-aeba-fe2ed453f5ec

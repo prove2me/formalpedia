@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bd.Thm_GlobalTheory_SumHecke_isHalf_add_left
 -- name    : GlobalTheory.SumHecke.isHalf_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:47.536717+00:00
 -- url     : https://prove2.me/theorems/56bd5a3c-c265-510e-929f-4c3496adef8f

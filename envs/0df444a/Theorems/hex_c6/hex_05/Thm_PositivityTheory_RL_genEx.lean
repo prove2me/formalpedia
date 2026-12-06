@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_05.Thm_PositivityTheory_RL_genEx
 -- name    : PositivityTheory.RL.genEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:59:42.134477+00:00
 -- url     : https://prove2.me/theorems/c605cebd-2133-52df-8458-0ec454a76f03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_df.Thm_GlobalTheory_T_exists_full_torsion_number_field
 -- name    : GlobalTheory.T.exists_full_torsion_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:02.888517+00:00
 -- url     : https://prove2.me/theorems/a8dfc140-fca8-582a-9fe7-59196f70be3e

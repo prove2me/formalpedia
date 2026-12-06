@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_11.Thm_GlobalTheory_CompanionTheory_QredFlat_exact_quo
 -- name    : GlobalTheory.CompanionTheory.QredFlat.exact_quo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:22.232952+00:00
 -- url     : https://prove2.me/theorems/0311a34b-293a-5df3-b60e-3888c3bc2e1f

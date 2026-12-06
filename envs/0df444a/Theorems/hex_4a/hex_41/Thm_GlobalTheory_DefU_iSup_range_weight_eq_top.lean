@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_41.Thm_GlobalTheory_DefU_iSup_range_weight_eq_top
 -- name    : GlobalTheory.DefU.iSup_range_weight_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:27.921318+00:00
 -- url     : https://prove2.me/theorems/4a41aaa9-ccae-50ad-a52f-1b943e93d357

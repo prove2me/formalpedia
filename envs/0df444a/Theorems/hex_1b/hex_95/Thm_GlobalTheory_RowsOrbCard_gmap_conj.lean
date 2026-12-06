@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_95.Thm_GlobalTheory_RowsOrbCard_gmap_conj
 -- name    : GlobalTheory.RowsOrbCard.gmap_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:59:35.114348+00:00
 -- url     : https://prove2.me/theorems/1b951f5a-d9b9-5b56-867e-14e789bbe07d

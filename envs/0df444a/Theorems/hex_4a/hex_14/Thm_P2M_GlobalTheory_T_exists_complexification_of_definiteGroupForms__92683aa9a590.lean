@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_14.Thm_P2M_GlobalTheory_T_exists_complexification_of_definiteGroupForms__92683aa9a590
 -- name    : P2M_GlobalTheory_T_exists_complexification_of_definiteGroupForms__92683aa9a590
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:28.147529+00:00
 -- url     : https://prove2.me/theorems/4a149302-d764-513c-9a71-d807f94fad73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_11.Thm_GlobalTheory_T_cocycle_eq_log_cyclotomic_smul_add_coboundary
 -- name    : GlobalTheory.T.cocycle_eq_log_cyclotomic_smul_add_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T19:49:30.517004+00:00
 -- url     : https://prove2.me/theorems/9311f3e8-2465-50af-9ca5-70025605cb5a

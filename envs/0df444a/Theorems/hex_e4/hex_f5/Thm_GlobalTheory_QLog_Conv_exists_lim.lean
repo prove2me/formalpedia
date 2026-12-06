@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f5.Thm_GlobalTheory_QLog_Conv_exists_lim
 -- name    : GlobalTheory.QLog.Conv.exists_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:52.313671+00:00
 -- url     : https://prove2.me/theorems/e4f5a568-eae0-5c9c-a6a9-19a754c464e6

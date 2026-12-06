@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0a.Thm_GlobalTheory_ZM_moduli_of_deeper_level
 -- name    : GlobalTheory.ZM.moduli_of_deeper_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:39:09.916835+00:00
 -- url     : https://prove2.me/theorems/830aa887-64e0-5af3-b084-61f900572a93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9d.Thm_LabelConnected_Treewidth_tgraph_pretest
 -- name    : LabelConnected.Treewidth.tgraph_pretest
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:28:11.623581+00:00
 -- url     : https://prove2.me/theorems/c29dd25b-843c-4a60-b47e-6b6655bb2254

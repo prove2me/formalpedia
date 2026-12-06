@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ea.Thm_GlobalTheory_AbsHalfLevi_absHalf_det_div_eq_deltaHalf
 -- name    : GlobalTheory.AbsHalfLevi.absHalf_det_div_eq_deltaHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:49.347606+00:00
 -- url     : https://prove2.me/theorems/4dea40d2-1c51-50ce-bb40-9d70a2536f52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6b.Thm_GlobalTheory_ThetaRatSum_hasSum_lDiag_schr_rat
 -- name    : GlobalTheory.ThetaRatSum.hasSum_lDiag_schr_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:41.10863+00:00
 -- url     : https://prove2.me/theorems/036b0874-68fa-53a9-aeb5-56d5e8d127f5

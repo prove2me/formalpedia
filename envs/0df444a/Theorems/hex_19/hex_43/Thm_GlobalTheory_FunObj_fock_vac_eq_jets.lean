@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_43.Thm_GlobalTheory_FunObj_fock_vac_eq_jets
 -- name    : GlobalTheory.FunObj.fock_vac_eq_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:50:35.605434+00:00
 -- url     : https://prove2.me/theorems/1943d9b7-3b6c-58e7-8a4b-c2a333f0e892

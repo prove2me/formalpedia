@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_28.Thm_GlobalTheory_DownConv_dn_integrableOn
 -- name    : GlobalTheory.DownConv.dn_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:45.408516+00:00
 -- url     : https://prove2.me/theorems/fd284494-4daa-5c42-8d24-82ecf5a695d4

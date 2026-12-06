@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_41.Thm_GlobalTheory_T_besselExteriorPower_constant_bound_largeGap
 -- name    : GlobalTheory.T.besselExteriorPower_constant_bound_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:27:00.077368+00:00
 -- url     : https://prove2.me/theorems/3a41b54a-03cf-5c78-8779-bf253faeb390

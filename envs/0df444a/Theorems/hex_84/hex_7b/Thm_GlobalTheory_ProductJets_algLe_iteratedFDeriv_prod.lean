@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7b.Thm_GlobalTheory_ProductJets_algLe_iteratedFDeriv_prod
 -- name    : GlobalTheory.ProductJets.algLe_iteratedFDeriv_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:25.461563+00:00
 -- url     : https://prove2.me/theorems/847b862f-4209-5cb3-88be-6c09632618c8

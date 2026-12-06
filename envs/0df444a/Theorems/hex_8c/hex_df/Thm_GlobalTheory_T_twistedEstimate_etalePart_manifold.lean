@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_df.Thm_GlobalTheory_T_twistedEstimate_etalePart_manifold
 -- name    : GlobalTheory.T.twistedEstimate_etalePart_manifold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:35:01.641893+00:00
 -- url     : https://prove2.me/theorems/8cdf45e7-f828-5792-b4c1-35f85528d33c

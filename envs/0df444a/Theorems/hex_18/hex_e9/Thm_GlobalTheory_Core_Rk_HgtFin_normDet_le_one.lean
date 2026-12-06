@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e9.Thm_GlobalTheory_Core_Rk_HgtFin_normDet_le_one
 -- name    : GlobalTheory.Core.Rk.HgtFin.normDet_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:32.878632+00:00
 -- url     : https://prove2.me/theorems/18e92221-ba9a-511e-9f6e-f7877e9d7a14

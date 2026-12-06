@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_56.Thm_GlobalTheory_AmbMetric_exists_weight_ext_sigma
 -- name    : GlobalTheory.AmbMetric.exists_weight_ext_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:33:56.409772+00:00
 -- url     : https://prove2.me/theorems/2856ec34-e566-5a92-9ba4-6efb08f7f2bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_37.Thm_GlobalTheory_VolIndex_latLev_le_range
 -- name    : GlobalTheory.VolIndex.latLev_le_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:52:55.932973+00:00
 -- url     : https://prove2.me/theorems/bc370362-c762-5232-a345-8da04946c60e

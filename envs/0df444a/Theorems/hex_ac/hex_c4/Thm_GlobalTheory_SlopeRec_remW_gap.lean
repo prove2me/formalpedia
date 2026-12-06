@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c4.Thm_GlobalTheory_SlopeRec_remW_gap
 -- name    : GlobalTheory.SlopeRec.remW_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:19:45.647896+00:00
 -- url     : https://prove2.me/theorems/acc4889b-72fa-5efc-ad0a-6d251de0a627

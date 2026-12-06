@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9d.Thm_GlobalTheory_Core_Diag_oneOn_singleton_of_rows
 -- name    : GlobalTheory.Core.Diag.oneOn_singleton_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:22.46209+00:00
 -- url     : https://prove2.me/theorems/ba9df4c4-25ca-52ed-964a-719ee9b840df

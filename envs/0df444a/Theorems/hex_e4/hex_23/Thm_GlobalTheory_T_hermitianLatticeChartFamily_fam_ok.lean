@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_23.Thm_GlobalTheory_T_hermitianLatticeChartFamily_fam_ok
 -- name    : GlobalTheory.T.hermitianLatticeChartFamily_fam_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:40.044674+00:00
 -- url     : https://prove2.me/theorems/e423761c-c868-50cc-b5e1-e2ff91de91c8

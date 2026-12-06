@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0f.Thm_GlobalTheory_T_symmetricLevel_character_at_rational_point
 -- name    : GlobalTheory.T.symmetricLevel_character_at_rational_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:07.30391+00:00
 -- url     : https://prove2.me/theorems/ef0fe3f0-1948-5750-9694-4c2a18b073a9

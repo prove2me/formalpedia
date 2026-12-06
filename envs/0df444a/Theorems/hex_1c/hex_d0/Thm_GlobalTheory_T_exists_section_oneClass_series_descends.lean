@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d0.Thm_GlobalTheory_T_exists_section_oneClass_series_descends
 -- name    : GlobalTheory.T.exists_section_oneClass_series_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:19.454714+00:00
 -- url     : https://prove2.me/theorems/1cd05f8f-12c3-59e9-a0b0-61911bd9ae0b

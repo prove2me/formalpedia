@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_70.Thm_GlobalTheory_CompanionTheory_GE_Comb_qc_restrict
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.qc_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:03:23.871798+00:00
 -- url     : https://prove2.me/theorems/bb70f06a-862d-551a-bd8f-4e6ff2d87025

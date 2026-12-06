@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fd.Thm_GlobalTheory_StabCnt_corr_stab
 -- name    : GlobalTheory.StabCnt.corr_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:18:53.823984+00:00
 -- url     : https://prove2.me/theorems/1efd4585-987e-5f62-9a2f-138b197e24cd

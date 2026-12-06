@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c1.Thm_GlobalTheory_WeightProbe_act_pull
 -- name    : GlobalTheory.WeightProbe.act_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:02.708224+00:00
 -- url     : https://prove2.me/theorems/bcc1f63e-c7b3-5a06-8b99-93288ea1f53f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6e.Thm_PositivityTheory_Rg_Rsw_L_LMuId_transfer
 -- name    : PositivityTheory.Rg.Rsw.L.LMuId.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:07.160603+00:00
 -- url     : https://prove2.me/theorems/786e018b-262d-5d39-89f9-1c4c8c85c27e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e1.Thm_GlobalTheory_Mem_LiftGrow_reduction_unif
 -- name    : GlobalTheory.Mem.LiftGrow.reduction_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:56.195086+00:00
 -- url     : https://prove2.me/theorems/25e13a7b-5acf-590a-acba-98d6738c72f3

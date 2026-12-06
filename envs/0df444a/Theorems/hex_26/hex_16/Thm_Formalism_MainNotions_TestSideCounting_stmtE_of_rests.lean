@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_16.Thm_Formalism_MainNotions_TestSideCounting_stmtE_of_rests
 -- name    : Formalism.MainNotions.TestSideCounting.stmtE_of_rests
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:35:09.217527+00:00
 -- url     : https://prove2.me/theorems/26165943-e45f-5581-8a77-136a3c404193

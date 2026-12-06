@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_52.Thm_GlobalTheory_NL_JumpsSES_jumps_of_trivial
 -- name    : GlobalTheory.NL.JumpsSES.jumps_of_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:55:18.398535+00:00
 -- url     : https://prove2.me/theorems/3552de2e-abca-45b1-aaa9-5ac70e796d37

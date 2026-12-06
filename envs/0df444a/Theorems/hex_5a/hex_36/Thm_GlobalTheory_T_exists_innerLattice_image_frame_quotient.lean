@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_36.Thm_GlobalTheory_T_exists_innerLattice_image_frame_quotient
 -- name    : GlobalTheory.T.exists_innerLattice_image_frame_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:13.868108+00:00
 -- url     : https://prove2.me/theorems/5a36e102-308e-56d2-870f-10ab4cf16e70

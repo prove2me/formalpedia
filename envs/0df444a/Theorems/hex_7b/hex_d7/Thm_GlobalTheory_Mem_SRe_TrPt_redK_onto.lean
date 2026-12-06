@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_Mem_SRe_TrPt_redK_onto
 -- name    : GlobalTheory.Mem.SRe.TrPt.redK_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:29.71776+00:00
 -- url     : https://prove2.me/theorems/7bd76bb3-d134-539b-92c8-f505ee4246db

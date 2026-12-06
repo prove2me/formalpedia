@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_27.Thm_GlobalTheory_CompanionTheory_SiegelArch_frame_coeff
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.frame_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:20.949903+00:00
 -- url     : https://prove2.me/theorems/96275391-98da-5647-a82d-149637750c35

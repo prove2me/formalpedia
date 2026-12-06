@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d3.Thm_GlobalTheory_T_volume_unitaryMaximalCompact_eq_prod
 -- name    : GlobalTheory.T.volume_unitaryMaximalCompact_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:43.597197+00:00
 -- url     : https://prove2.me/theorems/1cd356d5-e5f7-5f07-95cd-66f6ffc6e9e6

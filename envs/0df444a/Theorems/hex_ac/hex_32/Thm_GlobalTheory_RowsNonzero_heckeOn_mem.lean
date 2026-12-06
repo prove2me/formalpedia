@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_32.Thm_GlobalTheory_RowsNonzero_heckeOn_mem
 -- name    : GlobalTheory.RowsNonzero.heckeOn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:41:53.888048+00:00
 -- url     : https://prove2.me/theorems/ac329b78-12b9-5980-987d-c642810590d0

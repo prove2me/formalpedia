@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2d.Thm_GlobalTheory_ArchTrigBump_exists_bounded_trig
 -- name    : GlobalTheory.ArchTrigBump.exists_bounded_trig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:28.929736+00:00
 -- url     : https://prove2.me/theorems/072df982-85ed-5ecc-85e3-2fefe99e7ddd

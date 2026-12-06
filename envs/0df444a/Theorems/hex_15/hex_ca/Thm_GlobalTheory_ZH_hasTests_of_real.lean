@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ca.Thm_GlobalTheory_ZH_hasTests_of_real
 -- name    : GlobalTheory.ZH.hasTests_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:21:06.215125+00:00
 -- url     : https://prove2.me/theorems/15ca3834-b01b-5df0-826a-97388e917275

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_57.Thm_GlobalTheory_T_range_goodProjector_baseLevel_twistedModel
 -- name    : GlobalTheory.T.range_goodProjector_baseLevel_twistedModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:20.457792+00:00
 -- url     : https://prove2.me/theorems/cb573721-b178-587f-8dea-929a77615a44

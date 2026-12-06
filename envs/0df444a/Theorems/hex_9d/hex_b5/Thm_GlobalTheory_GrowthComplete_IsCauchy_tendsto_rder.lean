@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b5.Thm_GlobalTheory_GrowthComplete_IsCauchy_tendsto_rder
 -- name    : GlobalTheory.GrowthComplete.IsCauchy.tendsto_rder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:25:38.151234+00:00
 -- url     : https://prove2.me/theorems/9db5c113-ba27-59a7-8eee-64d098d64afd

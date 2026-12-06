@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8f.Thm_GlobalTheory_T_adelicHeight_growth_of_cosetGrowth_unitaryPair
 -- name    : GlobalTheory.T.adelicHeight_growth_of_cosetGrowth_unitaryPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:11.954268+00:00
 -- url     : https://prove2.me/theorems/768ffea1-e9f9-5c3c-a054-b5c2a86377b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_68.Thm_GlobalTheory_LValNe_heckeL_ne_zero_int
 -- name    : GlobalTheory.LValNe.heckeL_ne_zero_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:28:11.779483+00:00
 -- url     : https://prove2.me/theorems/ab685e39-2459-5b29-83ab-3a1b91b15fde

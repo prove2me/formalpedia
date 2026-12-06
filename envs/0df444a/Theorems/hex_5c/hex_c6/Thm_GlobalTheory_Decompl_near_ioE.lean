@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c6.Thm_GlobalTheory_Decompl_near_ioE
 -- name    : GlobalTheory.Decompl.near_ioE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:38:53.11774+00:00
 -- url     : https://prove2.me/theorems/5cc66b69-c8c6-5d03-9069-5404707e0e69

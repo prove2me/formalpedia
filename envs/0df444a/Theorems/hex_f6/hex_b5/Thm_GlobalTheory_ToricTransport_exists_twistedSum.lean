@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b5.Thm_GlobalTheory_ToricTransport_exists_twistedSum
 -- name    : GlobalTheory.ToricTransport.exists_twistedSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:44.695347+00:00
 -- url     : https://prove2.me/theorems/f6b51ca7-c237-5922-8688-fb095b0d1151

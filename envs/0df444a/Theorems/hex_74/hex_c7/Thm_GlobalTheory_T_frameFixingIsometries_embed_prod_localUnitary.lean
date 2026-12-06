@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c7.Thm_GlobalTheory_T_frameFixingIsometries_embed_prod_localUnitary
 -- name    : GlobalTheory.T.frameFixingIsometries_embed_prod_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:17.100159+00:00
 -- url     : https://prove2.me/theorems/74c78878-f679-51fd-be78-b09c4d374385

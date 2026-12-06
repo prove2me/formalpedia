@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b4.Thm_GlobalTheory_PairingLine_pairing_line
 -- name    : GlobalTheory.PairingLine.pairing_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:11.35169+00:00
 -- url     : https://prove2.me/theorems/aab4acab-285a-5194-86e0-7d3ca8a1ff7f

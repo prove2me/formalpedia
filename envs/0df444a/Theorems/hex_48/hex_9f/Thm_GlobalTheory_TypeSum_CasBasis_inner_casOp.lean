@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9f.Thm_GlobalTheory_TypeSum_CasBasis_inner_casOp
 -- name    : GlobalTheory.TypeSum.CasBasis.inner_casOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:10.580083+00:00
 -- url     : https://prove2.me/theorems/489f07a6-be77-5515-b56a-87d070c42f18

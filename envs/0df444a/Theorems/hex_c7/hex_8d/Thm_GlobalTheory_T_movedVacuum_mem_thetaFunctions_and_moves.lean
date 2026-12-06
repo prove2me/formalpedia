@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8d.Thm_GlobalTheory_T_movedVacuum_mem_thetaFunctions_and_moves
 -- name    : GlobalTheory.T.movedVacuum_mem_thetaFunctions_and_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:40.194132+00:00
 -- url     : https://prove2.me/theorems/c78d9dfb-8472-50e4-83f0-3ec6b5d31653

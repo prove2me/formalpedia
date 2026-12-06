@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_12.Thm_GlobalTheory_BlochKatoLocalOfHyp_bkAll_of_blochKatoLocal
 -- name    : GlobalTheory.BlochKatoLocalOfHyp.bkAll_of_blochKatoLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:08.102479+00:00
 -- url     : https://prove2.me/theorems/08120846-d1fa-5860-a3d3-3b989da32ebe

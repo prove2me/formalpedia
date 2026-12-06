@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ad.Thm_GlobalTheory_ThK_Dbl_sl_coset
 -- name    : GlobalTheory.ThK.Dbl.sl_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:40.922765+00:00
 -- url     : https://prove2.me/theorems/03ad81fa-f495-5290-939f-055dd13b2ba4

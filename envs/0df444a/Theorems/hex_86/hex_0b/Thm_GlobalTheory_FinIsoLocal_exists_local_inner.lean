@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0b.Thm_GlobalTheory_FinIsoLocal_exists_local_inner
 -- name    : GlobalTheory.FinIsoLocal.exists_local_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:17:57.952279+00:00
 -- url     : https://prove2.me/theorems/860b3490-675a-52cb-b42c-5df10343e938

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_38.Thm_GlobalTheory_T_blockDiagonal_eigenvalue_le_of_casimir_nearMin
 -- name    : GlobalTheory.T.blockDiagonal_eigenvalue_le_of_casimir_nearMin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:35.006802+00:00
 -- url     : https://prove2.me/theorems/69383a74-474d-51cf-8b7b-80897a0a8607

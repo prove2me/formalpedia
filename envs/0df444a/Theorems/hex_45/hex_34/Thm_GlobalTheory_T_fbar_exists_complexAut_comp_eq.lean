@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_34.Thm_GlobalTheory_T_fbar_exists_complexAut_comp_eq
 -- name    : GlobalTheory.T.fbar_exists_complexAut_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:20.190431+00:00
 -- url     : https://prove2.me/theorems/4534e87e-5af7-5e16-808b-a408c51f5c22

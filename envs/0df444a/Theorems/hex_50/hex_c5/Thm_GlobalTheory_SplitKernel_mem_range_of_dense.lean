@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c5.Thm_GlobalTheory_SplitKernel_mem_range_of_dense
 -- name    : GlobalTheory.SplitKernel.mem_range_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:34.315354+00:00
 -- url     : https://prove2.me/theorems/50c5fba8-00a1-5c4d-979d-c21ae2f16fb6

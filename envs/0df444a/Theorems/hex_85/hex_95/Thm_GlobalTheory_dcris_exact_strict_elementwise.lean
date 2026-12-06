@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_95.Thm_GlobalTheory_dcris_exact_strict_elementwise
 -- name    : GlobalTheory.dcris_exact_strict_elementwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:46.576482+00:00
 -- url     : https://prove2.me/theorems/85953441-174f-5dde-81b0-fdeb7bb92c9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c4.Thm_GlobalTheory_CompanionTheory_GE_TwGen_isQuasicoherent_genSub
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.isQuasicoherent_genSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:12.317162+00:00
 -- url     : https://prove2.me/theorems/ffc4084b-f7dc-5828-8de9-bba22b6c85ae

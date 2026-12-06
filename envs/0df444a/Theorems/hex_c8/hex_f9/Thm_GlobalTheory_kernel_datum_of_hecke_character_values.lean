@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f9.Thm_GlobalTheory_kernel_datum_of_hecke_character_values
 -- name    : GlobalTheory.kernel_datum_of_hecke_character_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:26:48.20517+00:00
 -- url     : https://prove2.me/theorems/c8f98331-c2c8-5bdc-9e3c-fff59a38c854

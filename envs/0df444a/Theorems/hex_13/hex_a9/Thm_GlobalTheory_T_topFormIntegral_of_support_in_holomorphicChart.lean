@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a9.Thm_GlobalTheory_T_topFormIntegral_of_support_in_holomorphicChart
 -- name    : GlobalTheory.T.topFormIntegral_of_support_in_holomorphicChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:08:22.600769+00:00
 -- url     : https://prove2.me/theorems/13a99ea4-737b-5a79-adaa-0c56ce74deb4

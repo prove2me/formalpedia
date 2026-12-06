@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9b.Thm_GlobalTheory_NablaDensity_endo_eq_sum_sqAct
 -- name    : GlobalTheory.NablaDensity.endo_eq_sum_sqAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:58.951488+00:00
 -- url     : https://prove2.me/theorems/2d9b95a6-f213-5c3c-9fd0-78c0810236a5

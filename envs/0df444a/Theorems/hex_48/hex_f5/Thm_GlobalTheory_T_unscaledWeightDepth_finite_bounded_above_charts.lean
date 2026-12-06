@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f5.Thm_GlobalTheory_T_unscaledWeightDepth_finite_bounded_above_charts
 -- name    : GlobalTheory.T.unscaledWeightDepth_finite_bounded_above_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:23:30.381882+00:00
 -- url     : https://prove2.me/theorems/48f57c49-20d5-57fe-a0c3-9fc499ff1d4a

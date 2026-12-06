@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_48.Thm_GlobalTheory_ThetaAllChar_isThetaCont_mul
 -- name    : GlobalTheory.ThetaAllChar.isThetaCont_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:44.235185+00:00
 -- url     : https://prove2.me/theorems/d64872bb-2504-59e6-bc7e-96ec9793c0aa

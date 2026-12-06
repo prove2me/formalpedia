@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fa.Thm_GlobalTheory_CompanionTheory_RelSym_core
 -- name    : GlobalTheory.CompanionTheory.RelSym.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:52.208851+00:00
 -- url     : https://prove2.me/theorems/5bfaadfd-0441-5220-bb53-85de2cae7538

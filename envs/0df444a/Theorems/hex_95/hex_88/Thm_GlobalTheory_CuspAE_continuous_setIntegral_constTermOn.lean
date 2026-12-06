@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_88.Thm_GlobalTheory_CuspAE_continuous_setIntegral_constTermOn
 -- name    : GlobalTheory.CuspAE.continuous_setIntegral_constTermOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:27.047257+00:00
 -- url     : https://prove2.me/theorems/958823fc-f51c-5004-807d-609f56654b6c

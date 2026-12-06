@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_67.Thm_GlobalTheory_SmoothCrit_contDiff_pr
 -- name    : GlobalTheory.SmoothCrit.contDiff_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:36.090616+00:00
 -- url     : https://prove2.me/theorems/bf676a60-77bd-5cf5-883b-5c7ccd86c740

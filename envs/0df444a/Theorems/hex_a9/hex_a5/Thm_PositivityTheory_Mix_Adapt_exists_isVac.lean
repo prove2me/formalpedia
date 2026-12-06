@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a5.Thm_PositivityTheory_Mix_Adapt_exists_isVac
 -- name    : PositivityTheory.Mix.Adapt.exists_isVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:41.095968+00:00
 -- url     : https://prove2.me/theorems/a9a52483-3e10-525c-bd80-5b2923f8abd4

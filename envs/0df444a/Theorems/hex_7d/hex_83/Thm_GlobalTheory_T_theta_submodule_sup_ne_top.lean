@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_83.Thm_GlobalTheory_T_theta_submodule_sup_ne_top
 -- name    : GlobalTheory.T.theta_submodule_sup_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:08.846942+00:00
 -- url     : https://prove2.me/theorems/7d833144-6ec3-5fcc-bd52-2967f8644f1e

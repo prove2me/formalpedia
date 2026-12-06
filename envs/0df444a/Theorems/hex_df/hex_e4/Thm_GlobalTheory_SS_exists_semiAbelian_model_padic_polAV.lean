@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e4.Thm_GlobalTheory_SS_exists_semiAbelian_model_padic_polAV
 -- name    : GlobalTheory.SS.exists_semiAbelian_model_padic_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:43.931369+00:00
 -- url     : https://prove2.me/theorems/dfe4f2ee-4d01-5cca-9217-e730542bc20f

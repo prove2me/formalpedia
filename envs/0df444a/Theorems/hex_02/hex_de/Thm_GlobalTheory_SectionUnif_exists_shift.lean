@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_de.Thm_GlobalTheory_SectionUnif_exists_shift
 -- name    : GlobalTheory.SectionUnif.exists_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:22:12.809029+00:00
 -- url     : https://prove2.me/theorems/02de0505-8d88-5988-94b2-844cdf88405f

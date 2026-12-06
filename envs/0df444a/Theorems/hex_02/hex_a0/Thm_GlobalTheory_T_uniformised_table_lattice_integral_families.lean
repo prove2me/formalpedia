@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a0.Thm_GlobalTheory_T_uniformised_table_lattice_integral_families
 -- name    : GlobalTheory.T.uniformised_table_lattice_integral_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:49.219058+00:00
 -- url     : https://prove2.me/theorems/02a0c5d1-6b43-5fdb-97ed-cf6bc842ad45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_86.Thm_GlobalTheory_T_exists_formalGroupLaw_log_with_linearPart
 -- name    : GlobalTheory.T.exists_formalGroupLaw_log_with_linearPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:36.698491+00:00
 -- url     : https://prove2.me/theorems/7e86bfa0-8e73-51e5-81db-365190b33b81

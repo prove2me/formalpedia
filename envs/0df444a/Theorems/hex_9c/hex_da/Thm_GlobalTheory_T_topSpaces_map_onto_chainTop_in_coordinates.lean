@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_da.Thm_GlobalTheory_T_topSpaces_map_onto_chainTop_in_coordinates
 -- name    : GlobalTheory.T.topSpaces_map_onto_chainTop_in_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:06:04.649565+00:00
 -- url     : https://prove2.me/theorems/9cda7d9d-89e0-5a1d-aad6-230760f54ffe

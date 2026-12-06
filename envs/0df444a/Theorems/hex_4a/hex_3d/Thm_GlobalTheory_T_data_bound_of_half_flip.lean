@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3d.Thm_GlobalTheory_T_data_bound_of_half_flip
 -- name    : GlobalTheory.T.data_bound_of_half_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:10:45.70991+00:00
 -- url     : https://prove2.me/theorems/4a3d6d4e-122d-51eb-8c49-d704e87e69fd

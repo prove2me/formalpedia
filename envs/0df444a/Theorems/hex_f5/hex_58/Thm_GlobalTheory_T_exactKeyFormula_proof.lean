@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_58.Thm_GlobalTheory_T_exactKeyFormula_proof
 -- name    : GlobalTheory.T.exactKeyFormula_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:06:51.12864+00:00
 -- url     : https://prove2.me/theorems/f558cf71-0c87-5aa8-af53-f58b2164d11b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_GlobalTheory_T_flagClass_measure_bound_lattice_stabiliser
 -- name    : GlobalTheory.T.flagClass_measure_bound_lattice_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:47.226245+00:00
 -- url     : https://prove2.me/theorems/b89f1df0-af2e-5dae-bfd6-1f0602287324

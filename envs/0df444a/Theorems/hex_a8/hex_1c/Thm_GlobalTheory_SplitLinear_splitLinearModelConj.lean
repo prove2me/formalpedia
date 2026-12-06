@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1c.Thm_GlobalTheory_SplitLinear_splitLinearModelConj
 -- name    : GlobalTheory.SplitLinear.splitLinearModelConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:00.566002+00:00
 -- url     : https://prove2.me/theorems/a81c00ed-2c51-561f-8292-3abdd0df8b3d

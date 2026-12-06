@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9c.Thm_P2M_GroundTheory_Heights__Heights_Inter_PFSecRed_of_remaining_8b5236dfe2c6
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PFSecRed_of_remaining_8b5236dfe2c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:23.723946+00:00
 -- url     : https://prove2.me/theorems/b39c6eba-bd77-5df6-94f0-463757e8fb53

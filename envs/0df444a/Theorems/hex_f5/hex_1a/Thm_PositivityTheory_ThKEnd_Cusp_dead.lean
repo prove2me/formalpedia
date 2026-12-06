@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1a.Thm_PositivityTheory_ThKEnd_Cusp_dead
 -- name    : PositivityTheory.ThKEnd.Cusp.dead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:05:18.652514+00:00
 -- url     : https://prove2.me/theorems/f51a83a9-1551-5072-96a5-0e76ab6ae553

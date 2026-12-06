@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_25.Thm_GlobalTheory_SecRelation_exists_homogeneous_relation
 -- name    : GlobalTheory.SecRelation.exists_homogeneous_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:49.240862+00:00
 -- url     : https://prove2.me/theorems/5925c095-e4fa-58e0-82c3-bc4274443759

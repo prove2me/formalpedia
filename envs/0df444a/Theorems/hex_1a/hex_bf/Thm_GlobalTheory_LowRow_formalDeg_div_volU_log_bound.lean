@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bf.Thm_GlobalTheory_LowRow_formalDeg_div_volU_log_bound
 -- name    : GlobalTheory.LowRow.formalDeg_div_volU_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:02.896718+00:00
 -- url     : https://prove2.me/theorems/1abfbbb4-291c-5843-a110-957c86a3a048

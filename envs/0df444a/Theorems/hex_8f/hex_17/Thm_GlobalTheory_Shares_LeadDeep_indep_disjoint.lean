@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_17.Thm_GlobalTheory_Shares_LeadDeep_indep_disjoint
 -- name    : GlobalTheory.Shares.LeadDeep.indep_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:37.244309+00:00
 -- url     : https://prove2.me/theorems/8f1735d9-884d-5077-b3a2-2d3f27a3b78b

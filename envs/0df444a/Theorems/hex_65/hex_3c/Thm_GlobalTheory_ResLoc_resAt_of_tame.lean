@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3c.Thm_GlobalTheory_ResLoc_resAt_of_tame
 -- name    : GlobalTheory.ResLoc.resAt_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:54.630035+00:00
 -- url     : https://prove2.me/theorems/653cc740-8f94-52bd-b4dc-3ac3d69a78f4

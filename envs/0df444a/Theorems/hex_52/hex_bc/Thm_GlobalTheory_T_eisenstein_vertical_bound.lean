@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bc.Thm_GlobalTheory_T_eisenstein_vertical_bound
 -- name    : GlobalTheory.T.eisenstein_vertical_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:38.984212+00:00
 -- url     : https://prove2.me/theorems/52bc2576-33a3-5353-a6ed-246b2f6c9efa

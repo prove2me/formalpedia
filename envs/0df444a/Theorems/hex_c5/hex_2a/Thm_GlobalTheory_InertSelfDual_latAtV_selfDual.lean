@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2a.Thm_GlobalTheory_InertSelfDual_latAtV_selfDual
 -- name    : GlobalTheory.InertSelfDual.latAtV_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:53:23.291616+00:00
 -- url     : https://prove2.me/theorems/c52aaa58-948a-5178-8d74-c19ba6d9f9aa

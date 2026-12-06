@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f3.Thm_Formalism_FourierDecayAlt_P_CutHB_headBridge_of_rest
 -- name    : Formalism.FourierDecayAlt.P.CutHB.headBridge_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:50.434135+00:00
 -- url     : https://prove2.me/theorems/53f3ca72-4608-5ca8-acfd-8773dd21b28b

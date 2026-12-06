@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_23.Thm_GlobalTheory_T_gridRowLevel_zero_inf_unitary_eq_datumLevel
 -- name    : GlobalTheory.T.gridRowLevel_zero_inf_unitary_eq_datumLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:26:24.943275+00:00
 -- url     : https://prove2.me/theorems/6f23c434-497e-5ca9-b142-a5308cdf4a44

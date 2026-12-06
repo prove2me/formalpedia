@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_48.Thm_CrystallineSemistableComparison_HT_galT_tMor
 -- name    : CrystallineSemistableComparison.HT.galT_tMor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:37.026202+00:00
 -- url     : https://prove2.me/theorems/3348dbd6-bbfc-5333-a8c6-fd3f638014a2

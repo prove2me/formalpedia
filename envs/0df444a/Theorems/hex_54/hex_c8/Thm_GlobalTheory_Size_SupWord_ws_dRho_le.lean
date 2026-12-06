@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c8.Thm_GlobalTheory_Size_SupWord_ws_dRho_le
 -- name    : GlobalTheory.Size.SupWord.ws_dRho_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:12:33.741237+00:00
 -- url     : https://prove2.me/theorems/54c87a67-3129-5844-8a9b-fffd52646383

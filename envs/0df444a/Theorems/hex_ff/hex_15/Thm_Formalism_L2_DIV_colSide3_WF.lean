@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_15.Thm_Formalism_L2_DIV_colSide3_WF
 -- name    : Formalism.L2.DIV.colSide3_WF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:49:24.213098+00:00
 -- url     : https://prove2.me/theorems/ff151d76-923d-5847-a4f8-ef002f3d5bd1

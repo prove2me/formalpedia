@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0c.Thm_GlobalTheory_TwoFacCore_units_mod
 -- name    : GlobalTheory.TwoFacCore.units_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:17:50.473377+00:00
 -- url     : https://prove2.me/theorems/f70c2f1f-6bf5-5fac-9674-3636263b8d64

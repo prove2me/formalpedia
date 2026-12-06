@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_77.Thm_GlobalTheory_StdReps_exists_idem
 -- name    : GlobalTheory.StdReps.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:47:47.541103+00:00
 -- url     : https://prove2.me/theorems/ca777cc6-2013-5eec-9193-7eb92c83af33

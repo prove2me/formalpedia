@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_93.Thm_Gp91_GlobalTheory_T_bessel_gap_exists_functional
 -- name    : Gp91.GlobalTheory.T.bessel_gap_exists_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:57.919448+00:00
 -- url     : https://prove2.me/theorems/4e931da6-c85d-5ad6-92a3-782d9b7185ca

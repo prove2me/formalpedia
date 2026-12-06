@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ea.Thm_GlobalTheory_HolDict_ZClosed_zcusp_of_mem_closure
 -- name    : GlobalTheory.HolDict.ZClosed.zcusp_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:46.470243+00:00
 -- url     : https://prove2.me/theorems/bbeaf664-05f5-506c-a06e-be090a040f71

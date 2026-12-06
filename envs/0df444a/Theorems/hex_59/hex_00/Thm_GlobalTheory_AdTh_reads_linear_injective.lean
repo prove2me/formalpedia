@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_00.Thm_GlobalTheory_AdTh_reads_linear_injective
 -- name    : GlobalTheory.AdTh.reads_linear_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:24:35.44217+00:00
 -- url     : https://prove2.me/theorems/5900444c-18fb-5601-971d-6a00fa50ee7b

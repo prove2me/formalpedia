@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_be.Thm_GlobalTheory_NL_CompD_component_tied
 -- name    : GlobalTheory.NL.CompD.component_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:59.63115+00:00
 -- url     : https://prove2.me/theorems/f7be9a73-b388-5a6e-add6-2c5b5b2f45c8

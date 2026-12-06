@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0e.Thm_GlobalTheory_T_exists_universal_quasiProjective_siegelFamily_large_level
 -- name    : GlobalTheory.T.exists_universal_quasiProjective_siegelFamily_large_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:22.82984+00:00
 -- url     : https://prove2.me/theorems/a10ec572-1f0e-578f-a4a7-962c92530f9a

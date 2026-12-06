@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_05.Thm_GlobalTheory_CompanionTheory_GE_GNoeth_gradedNoeth
 -- name    : GlobalTheory.CompanionTheory.GE.GNoeth.gradedNoeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:43.218289+00:00
 -- url     : https://prove2.me/theorems/79056c2f-858d-5b71-9919-69366ad4db0a

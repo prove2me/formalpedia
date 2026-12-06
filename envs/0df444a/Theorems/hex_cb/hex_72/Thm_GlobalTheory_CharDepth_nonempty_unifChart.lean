@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_72.Thm_GlobalTheory_CharDepth_nonempty_unifChart
 -- name    : GlobalTheory.CharDepth.nonempty_unifChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:01:36.691357+00:00
 -- url     : https://prove2.me/theorems/cb72cd75-f952-5f5d-9b05-e07a27c58d4d

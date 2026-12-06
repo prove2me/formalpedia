@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_78.Thm_GlobalTheory_T_exists_analyticData_unitFrame_framedPoint
 -- name    : GlobalTheory.T.exists_analyticData_unitFrame_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:33:47.516162+00:00
 -- url     : https://prove2.me/theorems/277819fc-ef35-50c6-be5c-1a06d39b5076

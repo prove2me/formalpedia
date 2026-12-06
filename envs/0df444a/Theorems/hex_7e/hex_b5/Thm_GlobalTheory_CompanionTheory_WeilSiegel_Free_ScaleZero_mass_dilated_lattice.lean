@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b5.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_ScaleZero_mass_dilated_lattice
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.ScaleZero.mass_dilated_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:03:33.459817+00:00
 -- url     : https://prove2.me/theorems/7eb57aff-9186-5c9d-9ad3-e0af090d0b7f

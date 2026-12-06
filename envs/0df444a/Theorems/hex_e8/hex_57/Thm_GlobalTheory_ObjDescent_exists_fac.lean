@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_57.Thm_GlobalTheory_ObjDescent_exists_fac
 -- name    : GlobalTheory.ObjDescent.exists_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:04:07.477197+00:00
 -- url     : https://prove2.me/theorems/e857df27-8dbd-5fb0-8821-fc20da1088f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f3.Thm_CompanionTheory_NFCpt_nfTopDomAll_of_ptwC
 -- name    : CompanionTheory.NFCpt.nfTopDomAll_of_ptwC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:53:31.308513+00:00
 -- url     : https://prove2.me/theorems/0df32e2a-b174-5f86-aa23-d30268589821

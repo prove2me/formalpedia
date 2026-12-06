@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4f.Thm_GlobalTheory_NoFixOne_ext_kc
 -- name    : GlobalTheory.NoFixOne.ext_kc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:56.274365+00:00
 -- url     : https://prove2.me/theorems/e44fd7e0-ffb2-5575-b330-9c797cd0279f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_95.Thm_GlobalTheory_Vert_VertDiv_cls_const
 -- name    : GlobalTheory.Vert.VertDiv.cls_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:17.124063+00:00
 -- url     : https://prove2.me/theorems/ce955429-dc88-5642-b194-12aa239b44e2

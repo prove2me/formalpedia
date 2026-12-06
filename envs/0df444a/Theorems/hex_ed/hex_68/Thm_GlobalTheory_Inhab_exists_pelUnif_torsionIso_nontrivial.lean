@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_68.Thm_GlobalTheory_Inhab_exists_pelUnif_torsionIso_nontrivial
 -- name    : GlobalTheory.Inhab.exists_pelUnif_torsionIso_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:23:46.317434+00:00
 -- url     : https://prove2.me/theorems/ed68c090-5f0d-5887-bd21-f9472ed227ef

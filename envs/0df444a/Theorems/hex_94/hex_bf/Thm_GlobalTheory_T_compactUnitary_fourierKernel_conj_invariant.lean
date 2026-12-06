@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bf.Thm_GlobalTheory_T_compactUnitary_fourierKernel_conj_invariant
 -- name    : GlobalTheory.T.compactUnitary_fourierKernel_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:57:50.241207+00:00
 -- url     : https://prove2.me/theorems/94bf8f54-adce-56a5-99b2-30a785472192

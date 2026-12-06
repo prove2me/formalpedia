@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_70.Thm_GlobalTheory_SphLoc_isSpherical_of_sphAt
 -- name    : GlobalTheory.SphLoc.isSpherical_of_sphAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:22.132036+00:00
 -- url     : https://prove2.me/theorems/5c70663b-39c8-5c43-99b8-8f0854486c8c

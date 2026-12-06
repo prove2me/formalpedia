@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a2.Thm_GlobalTheory_TameWild_cob_lt_one_of_tame
 -- name    : GlobalTheory.TameWild.cob_lt_one_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:09.350085+00:00
 -- url     : https://prove2.me/theorems/d7a29f23-835c-57b4-a1e7-1a300b54ffcf

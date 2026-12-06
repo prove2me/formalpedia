@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_22.Thm_GlobalTheory_Proof_UnitaryWeightModels_rowTwU_of_models
 -- name    : GlobalTheory.Proof.UnitaryWeightModels.rowTwU_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:15.144326+00:00
 -- url     : https://prove2.me/theorems/51220c96-4736-505c-8ad5-bba27db2c612

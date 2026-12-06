@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ce.Thm_GlobalTheory_ThK_Dbl_Hgt_scale_core
 -- name    : GlobalTheory.ThK.Dbl.Hgt.scale_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:27.800408+00:00
 -- url     : https://prove2.me/theorems/b8ce3215-edc7-5e75-a524-bf0ac4b9e667

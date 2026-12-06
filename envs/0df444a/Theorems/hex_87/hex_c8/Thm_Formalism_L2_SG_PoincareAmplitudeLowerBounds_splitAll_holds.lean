@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c8.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_splitAll_holds
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.splitAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:12:09.131245+00:00
 -- url     : https://prove2.me/theorems/87c8e52d-8016-52f1-9a88-6458100325e9

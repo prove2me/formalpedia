@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_15.Thm_GlobalTheory_T_exists_characters_bounded_minor_eigenspace
 -- name    : GlobalTheory.T.exists_characters_bounded_minor_eigenspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:57.665172+00:00
 -- url     : https://prove2.me/theorems/5315d213-8074-5a83-a98f-6580fcd689b1

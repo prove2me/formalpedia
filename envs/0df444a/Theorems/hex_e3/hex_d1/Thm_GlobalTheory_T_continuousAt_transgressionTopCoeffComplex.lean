@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d1.Thm_GlobalTheory_T_continuousAt_transgressionTopCoeffComplex
 -- name    : GlobalTheory.T.continuousAt_transgressionTopCoeffComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:48.853871+00:00
 -- url     : https://prove2.me/theorems/e3d1f872-9b92-593f-ad3b-0186a385ed1e

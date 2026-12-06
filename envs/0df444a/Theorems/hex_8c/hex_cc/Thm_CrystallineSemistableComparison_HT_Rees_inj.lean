@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cc.Thm_CrystallineSemistableComparison_HT_Rees_inj
 -- name    : CrystallineSemistableComparison.HT.Rees.inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:59.386406+00:00
 -- url     : https://prove2.me/theorems/8ccc0431-254c-5704-945f-b53775b24047

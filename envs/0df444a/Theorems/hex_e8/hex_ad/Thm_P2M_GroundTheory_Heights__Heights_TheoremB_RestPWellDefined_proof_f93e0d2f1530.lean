@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ad.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_RestPWellDefined_proof_f93e0d2f1530
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_RestPWellDefined_proof_f93e0d2f1530
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:38:49.132506+00:00
 -- url     : https://prove2.me/theorems/e8ad0960-e2ee-544a-886b-ddf67eed5c90

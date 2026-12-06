@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_08.Thm_GlobalTheory_T_span_different_eq_localGenerator
 -- name    : GlobalTheory.T.span_different_eq_localGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:58.151649+00:00
 -- url     : https://prove2.me/theorems/8a089a59-49d5-590f-958b-fe2579472618

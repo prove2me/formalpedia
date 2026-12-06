@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c6.Thm_GlobalTheory_T_liftDefiniteForms_eq_unitaryForms_classSumPairing
 -- name    : GlobalTheory.T.liftDefiniteForms_eq_unitaryForms_classSumPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:03:38.681655+00:00
 -- url     : https://prove2.me/theorems/79c64261-be7a-5eac-aa01-7d1816dc568d

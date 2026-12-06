@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4a.Thm_GlobalTheory_LFun_isParamFunV_iff_of_mem_partFull
 -- name    : GlobalTheory.LFun.isParamFunV_iff_of_mem_partFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:21:51.509155+00:00
 -- url     : https://prove2.me/theorems/814ae7fb-7fbc-57bd-bd7e-545d828fd588

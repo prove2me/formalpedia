@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_91.Thm_GlobalTheory_UnifAfterExt_exists_finite_ext_uniformised
 -- name    : GlobalTheory.UnifAfterExt.exists_finite_ext_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:27.797582+00:00
 -- url     : https://prove2.me/theorems/db91985d-f2ec-5f01-a034-048c93635966

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d5.Thm_GlobalTheory_St_G_CyclicQuot_smul_mem_loc
 -- name    : GlobalTheory.St.G.CyclicQuot.smul_mem_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:44.076676+00:00
 -- url     : https://prove2.me/theorems/45d58ca7-0368-54b4-ab45-67a86c6bea99

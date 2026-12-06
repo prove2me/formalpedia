@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9d.Thm_GlobalTheory_NonzeroFlag_mem_typeSet
 -- name    : GlobalTheory.NonzeroFlag.mem_typeSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:26.470075+00:00
 -- url     : https://prove2.me/theorems/ae9dc7fd-276d-5826-ac63-5a12dbe27d34

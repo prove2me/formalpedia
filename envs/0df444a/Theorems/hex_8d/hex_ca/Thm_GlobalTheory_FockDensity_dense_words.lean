@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ca.Thm_GlobalTheory_FockDensity_dense_words
 -- name    : GlobalTheory.FockDensity.dense_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:55.682579+00:00
 -- url     : https://prove2.me/theorems/8dca9ffb-08bc-5a44-a151-436e5d909f54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_85.Thm_GlobalTheory_T_lebesgue_rootCoordinates_map_besselTorus_conj
 -- name    : GlobalTheory.T.lebesgue_rootCoordinates_map_besselTorus_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:37.762722+00:00
 -- url     : https://prove2.me/theorems/de85e56d-aec3-54dd-9465-b2d4bd521a66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a2.Thm_GlobalTheory_CompanionTheory_Ar_HF_generic_torsion
 -- name    : GlobalTheory.CompanionTheory.Ar.HF.generic_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:50:46.116848+00:00
 -- url     : https://prove2.me/theorems/90a2a017-58a8-59e1-a5c7-fa8ef7c8b4c8

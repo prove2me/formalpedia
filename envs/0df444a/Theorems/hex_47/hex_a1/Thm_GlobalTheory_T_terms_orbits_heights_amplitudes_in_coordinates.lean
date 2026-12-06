@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a1.Thm_GlobalTheory_T_terms_orbits_heights_amplitudes_in_coordinates
 -- name    : GlobalTheory.T.terms_orbits_heights_amplitudes_in_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:32:36.461851+00:00
 -- url     : https://prove2.me/theorems/47a14158-5196-52c1-98a5-91a8841c242d

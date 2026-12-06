@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5b.Thm_GlobalTheory_ThetaBound_Ext_eq_smul_iff
 -- name    : GlobalTheory.ThetaBound.Ext.eq_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:46.481685+00:00
 -- url     : https://prove2.me/theorems/345bda41-0d8f-53f3-8f8c-aa3e38558232

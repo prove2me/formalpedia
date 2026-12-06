@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_63.Thm_GlobalTheory_EisCont_onX_dblDec
 -- name    : GlobalTheory.EisCont.onX_dblDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:38.150622+00:00
 -- url     : https://prove2.me/theorems/3563c019-577e-5c36-9aa8-cab7b4b1739d

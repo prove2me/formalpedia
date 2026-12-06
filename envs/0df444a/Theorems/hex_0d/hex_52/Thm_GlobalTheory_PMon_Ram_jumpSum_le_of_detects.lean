@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_52.Thm_GlobalTheory_PMon_Ram_jumpSum_le_of_detects
 -- name    : GlobalTheory.PMon.Ram.jumpSum_le_of_detects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:32.625591+00:00
 -- url     : https://prove2.me/theorems/0d529c60-64ce-5988-86c1-3fae3fdd78b2

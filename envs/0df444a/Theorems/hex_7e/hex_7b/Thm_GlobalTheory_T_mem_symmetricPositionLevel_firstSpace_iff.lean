@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7b.Thm_GlobalTheory_T_mem_symmetricPositionLevel_firstSpace_iff
 -- name    : GlobalTheory.T.mem_symmetricPositionLevel_firstSpace_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:02.039999+00:00
 -- url     : https://prove2.me/theorems/7e7bf38a-d23d-5c93-8379-f66d70d13aa1

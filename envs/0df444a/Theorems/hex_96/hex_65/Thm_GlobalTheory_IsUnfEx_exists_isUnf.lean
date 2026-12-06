@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_65.Thm_GlobalTheory_IsUnfEx_exists_isUnf
 -- name    : GlobalTheory.IsUnfEx.exists_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:42:45.523431+00:00
 -- url     : https://prove2.me/theorems/96651f21-1e1c-5ffa-9dcb-77c377f0cf09

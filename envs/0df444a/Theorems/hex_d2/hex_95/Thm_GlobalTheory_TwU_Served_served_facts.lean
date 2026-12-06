@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_95.Thm_GlobalTheory_TwU_Served_served_facts
 -- name    : GlobalTheory.TwU.Served.served_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:50.482156+00:00
 -- url     : https://prove2.me/theorems/d29552eb-2bda-5302-9766-de9142b2ed8e

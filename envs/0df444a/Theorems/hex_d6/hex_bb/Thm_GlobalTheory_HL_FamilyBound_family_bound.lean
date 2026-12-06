@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bb.Thm_GlobalTheory_HL_FamilyBound_family_bound
 -- name    : GlobalTheory.HL.FamilyBound.family_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:52:41.004136+00:00
 -- url     : https://prove2.me/theorems/d6bb12e7-e0d3-5810-aa17-589f9329bb4e

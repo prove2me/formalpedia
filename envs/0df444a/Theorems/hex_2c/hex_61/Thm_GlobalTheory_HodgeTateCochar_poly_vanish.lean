@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_61.Thm_GlobalTheory_HodgeTateCochar_poly_vanish
 -- name    : GlobalTheory.HodgeTateCochar.poly_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:30:03.354139+00:00
 -- url     : https://prove2.me/theorems/2c61ec1b-90b2-50ad-8ff1-0a2fc3a20974

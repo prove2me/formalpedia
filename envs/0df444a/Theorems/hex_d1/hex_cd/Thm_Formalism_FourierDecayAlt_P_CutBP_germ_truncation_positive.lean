@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cd.Thm_Formalism_FourierDecayAlt_P_CutBP_germ_truncation_positive
 -- name    : Formalism.FourierDecayAlt.P.CutBP.germ_truncation_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:12:53.706478+00:00
 -- url     : https://prove2.me/theorems/d1cd0303-b850-5618-bccd-f3531f3375fa

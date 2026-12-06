@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_41.Thm_GlobalTheory_T_arith_global_maximum_principle_off_divisor
 -- name    : GlobalTheory.T.arith_global_maximum_principle_off_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:11.872109+00:00
 -- url     : https://prove2.me/theorems/634192e1-8462-5fcb-800e-f8b694272082

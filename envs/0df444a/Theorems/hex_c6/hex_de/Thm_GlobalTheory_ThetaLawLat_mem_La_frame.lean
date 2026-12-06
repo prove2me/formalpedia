@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_de.Thm_GlobalTheory_ThetaLawLat_mem_La_frame
 -- name    : GlobalTheory.ThetaLawLat.mem_La_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:20.833144+00:00
 -- url     : https://prove2.me/theorems/c6de26ba-4fb8-5058-a933-4da85d969ee9

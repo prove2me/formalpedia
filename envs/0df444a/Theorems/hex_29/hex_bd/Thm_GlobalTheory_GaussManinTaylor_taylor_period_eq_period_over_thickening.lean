@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_bd.Thm_GlobalTheory_GaussManinTaylor_taylor_period_eq_period_over_thickening
 -- name    : GlobalTheory.GaussManinTaylor.taylor_period_eq_period_over_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:18:19.142508+00:00
 -- url     : https://prove2.me/theorems/29bdf6ed-672d-5d87-be35-8277b750a7cc

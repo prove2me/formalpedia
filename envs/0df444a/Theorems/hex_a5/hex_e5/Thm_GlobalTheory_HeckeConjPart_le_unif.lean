@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e5.Thm_GlobalTheory_HeckeConjPart_le_unif
 -- name    : GlobalTheory.HeckeConjPart.le_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:21.166527+00:00
 -- url     : https://prove2.me/theorems/a5e57e21-54f7-5b29-a14d-b47867543fa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_28.Thm_ImbalPricing_theorem_5
 -- name    : ImbalPricing.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:37:44.495979+00:00
 -- url     : https://prove2.me/theorems/23282b19-b165-44cd-a5bb-c4fe18927312

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a1.Thm_GlobalTheory_T_integral_coboundary_representative_cocycle_rules
 -- name    : GlobalTheory.T.integral_coboundary_representative_cocycle_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:15.322864+00:00
 -- url     : https://prove2.me/theorems/86a1faa0-5354-57ff-8647-e905d53dcd4a

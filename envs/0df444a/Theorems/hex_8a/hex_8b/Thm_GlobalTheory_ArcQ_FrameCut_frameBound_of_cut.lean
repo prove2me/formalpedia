@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8b.Thm_GlobalTheory_ArcQ_FrameCut_frameBound_of_cut
 -- name    : GlobalTheory.ArcQ.FrameCut.frameBound_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:54:06.127645+00:00
 -- url     : https://prove2.me/theorems/8a8bfeb5-52af-518e-b054-8199fed1a59c

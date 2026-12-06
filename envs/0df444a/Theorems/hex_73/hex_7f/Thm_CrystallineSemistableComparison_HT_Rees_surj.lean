@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7f.Thm_CrystallineSemistableComparison_HT_Rees_surj
 -- name    : CrystallineSemistableComparison.HT.Rees.surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:48.181531+00:00
 -- url     : https://prove2.me/theorems/737fcf05-de95-5fc0-b876-b951e489d551

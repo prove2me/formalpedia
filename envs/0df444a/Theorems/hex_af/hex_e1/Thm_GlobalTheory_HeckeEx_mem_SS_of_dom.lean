@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e1.Thm_GlobalTheory_HeckeEx_mem_SS_of_dom
 -- name    : GlobalTheory.HeckeEx.mem_SS_of_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:16:43.771786+00:00
 -- url     : https://prove2.me/theorems/afe13752-ec09-5b83-a65e-298fcf450739

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_da.Thm_GlobalTheory_CompanionTheory_RelSym_wild_normal
 -- name    : GlobalTheory.CompanionTheory.RelSym.wild_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:05:07.93349+00:00
 -- url     : https://prove2.me/theorems/7bda7da4-bece-5976-ae84-20264a8aaf79

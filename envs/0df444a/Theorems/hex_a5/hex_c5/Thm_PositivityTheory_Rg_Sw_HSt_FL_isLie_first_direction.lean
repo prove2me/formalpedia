@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c5.Thm_PositivityTheory_Rg_Sw_HSt_FL_isLie_first_direction
 -- name    : PositivityTheory.Rg.Sw.HSt.FL.isLie_first_direction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:44.773574+00:00
 -- url     : https://prove2.me/theorems/a5c50947-2ffa-535a-b66c-1c4f96c90690

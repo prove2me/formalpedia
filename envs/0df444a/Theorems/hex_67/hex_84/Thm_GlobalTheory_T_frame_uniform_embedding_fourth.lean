@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_84.Thm_GlobalTheory_T_frame_uniform_embedding_fourth
 -- name    : GlobalTheory.T.frame_uniform_embedding_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:27.33337+00:00
 -- url     : https://prove2.me/theorems/67848c70-3673-56d6-8b2e-7dc0ed3c342a

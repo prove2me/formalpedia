@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e7.Thm_GlobalTheory_T_isLocallyConstant_heisenberg_lattice_vacuum_function
 -- name    : GlobalTheory.T.isLocallyConstant_heisenberg_lattice_vacuum_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:52:32.344009+00:00
 -- url     : https://prove2.me/theorems/4ee7b965-ddf0-5007-8a7e-e1b9c58ae7ac

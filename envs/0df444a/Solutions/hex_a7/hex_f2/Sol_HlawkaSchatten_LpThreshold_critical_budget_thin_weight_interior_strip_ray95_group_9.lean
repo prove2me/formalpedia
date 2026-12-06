@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HlawkaSchatten.LpThreshold.critical_budget_thin_weight_interior_strip_ray95_group_9
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @DavidDenisov
 -- created : 2026-11-28T20:57:24.983496+00:00
 -- url     : https://prove2.me/submissions/e854e431-9487-4173-ba27-d408ecdb2e25
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_9a.hex_2b.Thm_HlawkaSchatten_LpThreshold_critical_budget_thin_weight_interior_strip_ray95_group_9_r0
 import Theorems.hex_8f.hex_fb.Thm_HlawkaSchatten_LpThreshold_critical_budget_thin_weight_interior_strip_ray95_group_9_r1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1e.Thm_GlobalTheory_T_conjTranslatedRowEvaluation_intertwines_realGroup
 -- name    : GlobalTheory.T.conjTranslatedRowEvaluation_intertwines_realGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:41.752607+00:00
 -- url     : https://prove2.me/theorems/ed1ec9bb-a588-5020-a0a5-ccef0f7341a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_14.Thm_GlobalTheory_TypeAsm_HostArith_places
 -- name    : GlobalTheory.TypeAsm.HostArith.places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:45.582395+00:00
 -- url     : https://prove2.me/theorems/3c1493a6-1353-526a-abe5-3440c46695ce

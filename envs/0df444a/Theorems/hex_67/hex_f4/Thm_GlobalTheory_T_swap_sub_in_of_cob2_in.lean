@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f4.Thm_GlobalTheory_T_swap_sub_in_of_cob2_in
 -- name    : GlobalTheory.T.swap_sub_in_of_cob2_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:53:33.35228+00:00
 -- url     : https://prove2.me/theorems/67f4c632-1398-5f20-a425-d01273e17997

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_94.Thm_CrystallineSemistableComparison_HT_H2_Hyp_lin
 -- name    : CrystallineSemistableComparison.HT.H2.Hyp.lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:50:40.357954+00:00
 -- url     : https://prove2.me/theorems/48944bc6-3fde-56b6-9436-e6d5ce0e74ac

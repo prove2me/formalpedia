@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5a.Thm_GlobalTheory_ThetaBound_Prep_split_of_pullback
 -- name    : GlobalTheory.ThetaBound.Prep.split_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:18.758561+00:00
 -- url     : https://prove2.me/theorems/525a3372-96fe-5618-bed1-a747c250713a

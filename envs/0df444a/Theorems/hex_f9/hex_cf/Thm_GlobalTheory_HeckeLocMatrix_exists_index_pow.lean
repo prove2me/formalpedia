@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cf.Thm_GlobalTheory_HeckeLocMatrix_exists_index_pow
 -- name    : GlobalTheory.HeckeLocMatrix.exists_index_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:05.68481+00:00
 -- url     : https://prove2.me/theorems/f9cfe332-3225-5df1-8ab6-910639d5bd31

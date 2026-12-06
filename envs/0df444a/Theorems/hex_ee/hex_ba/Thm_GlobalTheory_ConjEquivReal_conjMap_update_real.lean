@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ba.Thm_GlobalTheory_ConjEquivReal_conjMap_update_real
 -- name    : GlobalTheory.ConjEquivReal.conjMap_update_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:38:59.956906+00:00
 -- url     : https://prove2.me/theorems/eeba8fec-8aad-517a-a4d3-ac4bbbf42a86

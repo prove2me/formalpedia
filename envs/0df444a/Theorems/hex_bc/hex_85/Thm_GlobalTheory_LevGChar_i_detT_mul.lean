@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_85.Thm_GlobalTheory_LevGChar_i_detT_mul
 -- name    : GlobalTheory.LevGChar.i_detT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:36:52.585243+00:00
 -- url     : https://prove2.me/theorems/bc85be4a-70e1-5d16-8e5e-26f06e9c18f8

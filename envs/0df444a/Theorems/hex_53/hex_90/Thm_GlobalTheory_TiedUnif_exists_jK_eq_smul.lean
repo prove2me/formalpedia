@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_90.Thm_GlobalTheory_TiedUnif_exists_jK_eq_smul
 -- name    : GlobalTheory.TiedUnif.exists_jK_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:23.117449+00:00
 -- url     : https://prove2.me/theorems/53905406-fb13-5e49-b684-1fad3c8ee500

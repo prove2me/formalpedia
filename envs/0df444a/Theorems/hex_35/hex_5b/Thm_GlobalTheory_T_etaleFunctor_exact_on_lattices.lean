@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5b.Thm_GlobalTheory_T_etaleFunctor_exact_on_lattices
 -- name    : GlobalTheory.T.etaleFunctor_exact_on_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:08.099214+00:00
 -- url     : https://prove2.me/theorems/355b5f1c-477b-55d6-8ca4-a545588843a3

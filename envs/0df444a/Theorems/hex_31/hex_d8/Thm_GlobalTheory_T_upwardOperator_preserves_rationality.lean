@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d8.Thm_GlobalTheory_T_upwardOperator_preserves_rationality
 -- name    : GlobalTheory.T.upwardOperator_preserves_rationality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:54.139732+00:00
 -- url     : https://prove2.me/theorems/31d87456-7a96-5a32-9c78-5988d6bc92fd

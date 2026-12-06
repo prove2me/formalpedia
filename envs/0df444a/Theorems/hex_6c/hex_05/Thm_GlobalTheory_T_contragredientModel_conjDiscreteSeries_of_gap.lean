@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_GlobalTheory_T_contragredientModel_conjDiscreteSeries_of_gap
 -- name    : GlobalTheory.T.contragredientModel_conjDiscreteSeries_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:41.853579+00:00
 -- url     : https://prove2.me/theorems/6c05f261-8944-53f1-952b-5fcc6907c07e

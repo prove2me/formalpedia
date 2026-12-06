@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5e.Thm_GlobalTheory_LeviShift_CptTriv_continuous_delta
 -- name    : GlobalTheory.LeviShift.CptTriv.continuous_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:44.14415+00:00
 -- url     : https://prove2.me/theorems/4b5eb1c5-ae70-53ac-8625-da4fcf32b4b0

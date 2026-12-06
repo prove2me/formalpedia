@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_37.Thm_GlobalTheory_Twist_OrthSum_selfDual_hsum
 -- name    : GlobalTheory.Twist.OrthSum.selfDual_hsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:54.996352+00:00
 -- url     : https://prove2.me/theorems/a8370966-6053-5151-a4a5-ea6c57308e0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b1.Thm_GlobalTheory_T_normalizedPullback_conjugate_translate_eq_translate_level
 -- name    : GlobalTheory.T.normalizedPullback_conjugate_translate_eq_translate_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:09.430113+00:00
 -- url     : https://prove2.me/theorems/09b1ebde-756b-5849-a637-abd1ce691585

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b5.Thm_Formalism_FourierDecayAlt_P_PBASM_thrS_pos
 -- name    : Formalism.FourierDecayAlt.P.PBASM.thrS_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:23.096273+00:00
 -- url     : https://prove2.me/theorems/22b5c92a-7f9e-568b-9963-9d18322669f0

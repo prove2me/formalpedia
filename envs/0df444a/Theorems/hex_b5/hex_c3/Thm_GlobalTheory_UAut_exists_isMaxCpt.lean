@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c3.Thm_GlobalTheory_UAut_exists_isMaxCpt
 -- name    : GlobalTheory.UAut.exists_isMaxCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:15.320234+00:00
 -- url     : https://prove2.me/theorems/b5c35d79-702d-5ada-8b5c-110d3a566004

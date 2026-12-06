@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_GlobalTheory_T_thetaSystem_hasTests_of_real_point
 -- name    : GlobalTheory.T.thetaSystem_hasTests_of_real_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:23:22.450771+00:00
 -- url     : https://prove2.me/theorems/6d969154-c103-5140-92b1-59237ff3ffc7

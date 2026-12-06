@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d3.Thm_GlobalTheory_Mem_PsiTie_psiPPTie_of_levOf
 -- name    : GlobalTheory.Mem.PsiTie.psiPPTie_of_levOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:41.186711+00:00
 -- url     : https://prove2.me/theorems/72d337ea-a232-576d-9ee7-b07bc92cb472

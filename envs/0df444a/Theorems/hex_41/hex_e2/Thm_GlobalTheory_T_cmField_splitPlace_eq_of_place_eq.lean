@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e2.Thm_GlobalTheory_T_cmField_splitPlace_eq_of_place_eq
 -- name    : GlobalTheory.T.cmField_splitPlace_eq_of_place_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:26.93989+00:00
 -- url     : https://prove2.me/theorems/41e28bcf-299b-5098-8dc2-f14a08d2297a

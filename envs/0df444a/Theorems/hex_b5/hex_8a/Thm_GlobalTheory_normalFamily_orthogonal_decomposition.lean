@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8a.Thm_GlobalTheory_normalFamily_orthogonal_decomposition
 -- name    : GlobalTheory.normalFamily_orthogonal_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:45:36.877626+00:00
 -- url     : https://prove2.me/theorems/b58ae469-a115-52ee-b220-e1fa2f19e589

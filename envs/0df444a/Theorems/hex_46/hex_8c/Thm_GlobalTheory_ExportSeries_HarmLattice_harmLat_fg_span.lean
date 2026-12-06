@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8c.Thm_GlobalTheory_ExportSeries_HarmLattice_harmLat_fg_span
 -- name    : GlobalTheory.ExportSeries.HarmLattice.harmLat_fg_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:50:11.343115+00:00
 -- url     : https://prove2.me/theorems/468c88a2-1e7b-59cf-a2e5-f1949f11e3b1

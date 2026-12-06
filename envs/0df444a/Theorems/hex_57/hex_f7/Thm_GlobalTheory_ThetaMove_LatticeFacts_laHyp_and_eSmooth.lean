@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f7.Thm_GlobalTheory_ThetaMove_LatticeFacts_laHyp_and_eSmooth
 -- name    : GlobalTheory.ThetaMove.LatticeFacts.laHyp_and_eSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:21.876157+00:00
 -- url     : https://prove2.me/theorems/57f78a48-6d9b-576e-9980-61e9803db67d

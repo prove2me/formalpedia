@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_77.Thm_GlobalTheory_FlagMeas_fundDom_volume_pos_lt_top
 -- name    : GlobalTheory.FlagMeas.fundDom_volume_pos_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:59:32.073624+00:00
 -- url     : https://prove2.me/theorems/3f776efa-a2e7-51eb-969b-9f85ae23e6df

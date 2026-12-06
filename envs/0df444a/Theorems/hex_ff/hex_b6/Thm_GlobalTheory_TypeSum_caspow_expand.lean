@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b6.Thm_GlobalTheory_TypeSum_caspow_expand
 -- name    : GlobalTheory.TypeSum.caspow_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:49.555943+00:00
 -- url     : https://prove2.me/theorems/ffb6a020-50af-582b-90e5-a5d26d036506

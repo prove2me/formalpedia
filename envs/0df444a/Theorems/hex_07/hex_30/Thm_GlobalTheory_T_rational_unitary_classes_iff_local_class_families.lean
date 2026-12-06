@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_30.Thm_GlobalTheory_T_rational_unitary_classes_iff_local_class_families
 -- name    : GlobalTheory.T.rational_unitary_classes_iff_local_class_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:41.801632+00:00
 -- url     : https://prove2.me/theorems/07304274-a885-575a-879e-1cb592f1ae92

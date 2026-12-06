@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0e.Thm_GlobalTheory_EX_hostEx_of_zeroFreeRegion
 -- name    : GlobalTheory.EX.hostEx_of_zeroFreeRegion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:31.756293+00:00
 -- url     : https://prove2.me/theorems/220e07a1-54af-5dd5-b3d6-5ee9dbceb7f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_49.Thm_GlobalTheory_SgGlob_ModFam_tmodU_injective
 -- name    : GlobalTheory.SgGlob.ModFam.tmodU_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:07.712743+00:00
 -- url     : https://prove2.me/theorems/5e49752f-855c-5eaf-8865-bf9d36b54dd2

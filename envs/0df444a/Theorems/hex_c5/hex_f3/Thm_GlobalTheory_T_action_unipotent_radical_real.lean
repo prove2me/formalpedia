@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f3.Thm_GlobalTheory_T_action_unipotent_radical_real
 -- name    : GlobalTheory.T.action_unipotent_radical_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:02:09.511367+00:00
 -- url     : https://prove2.me/theorems/c5f36879-db49-5e91-aed9-5de4e29d913d

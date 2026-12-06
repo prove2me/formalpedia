@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bd.Thm_GlobalTheory_T_weilPairing_iff_of_cubeLBPairingIso
 -- name    : GlobalTheory.T.weilPairing_iff_of_cubeLBPairingIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:47:25.388329+00:00
 -- url     : https://prove2.me/theorems/22bdc975-8f79-5017-a4fb-40a009ead219

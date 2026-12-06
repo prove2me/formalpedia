@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5c.Thm_P2M_GlobalTheory_l2ExtensionLogCanonical__ff4f8dd6a99b
 -- name    : P2M_GlobalTheory_l2ExtensionLogCanonical__ff4f8dd6a99b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:04:05.475886+00:00
 -- url     : https://prove2.me/theorems/2a5c9c82-7398-5f23-a16a-c9e8d0d692b6

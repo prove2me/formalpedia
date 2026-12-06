@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_91.Thm_GlobalTheory_MetricWeightTest_fundSet_pos
 -- name    : GlobalTheory.MetricWeightTest.fundSet_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:55:04.894338+00:00
 -- url     : https://prove2.me/theorems/cb919ca6-835f-5679-a04d-08ec9ef9d64d

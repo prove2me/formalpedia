@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_11.Thm_GlobalTheory_NormOneUnit_resChar_eq
 -- name    : GlobalTheory.NormOneUnit.resChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:34:05.835221+00:00
 -- url     : https://prove2.me/theorems/fe119f04-ae96-5057-85db-c44643185445

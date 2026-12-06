@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a6.Thm_GlobalTheory_ThetaMove_TwistSd_isSdLat_twO_expS
 -- name    : GlobalTheory.ThetaMove.TwistSd.isSdLat_twO_expS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:07.79215+00:00
 -- url     : https://prove2.me/theorems/aba62020-a684-5deb-947f-0c754510d65b

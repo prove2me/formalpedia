@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_75.Thm_GlobalTheory_DefiniteOps_opOf_comm
 -- name    : GlobalTheory.DefiniteOps.opOf_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:47.746997+00:00
 -- url     : https://prove2.me/theorems/e375a1f2-adf9-5e7e-bee1-86a205254d79

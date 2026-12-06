@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4c.Thm_GlobalTheory_HolDict_ZDecay_setIntegral_translate
 -- name    : GlobalTheory.HolDict.ZDecay.setIntegral_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:49.350136+00:00
 -- url     : https://prove2.me/theorems/5b4cf92e-e1a4-550e-803d-cadd4a22ed61

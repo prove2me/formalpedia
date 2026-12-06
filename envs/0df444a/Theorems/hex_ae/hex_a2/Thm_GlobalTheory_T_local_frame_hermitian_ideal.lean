@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a2.Thm_GlobalTheory_T_local_frame_hermitian_ideal
 -- name    : GlobalTheory.T.local_frame_hermitian_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:07:16.392016+00:00
 -- url     : https://prove2.me/theorems/aea2e8e8-14e4-5c59-b548-2a57f044d812

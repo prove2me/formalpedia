@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8e.Thm_GlobalTheory_LamSize_lamSup_le
 -- name    : GlobalTheory.LamSize.lamSup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:52.364396+00:00
 -- url     : https://prove2.me/theorems/db8e57f3-e519-5d59-9277-23c329fd7b3b

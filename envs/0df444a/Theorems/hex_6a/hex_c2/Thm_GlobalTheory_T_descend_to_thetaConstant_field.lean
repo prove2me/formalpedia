@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c2.Thm_GlobalTheory_T_descend_to_thetaConstant_field
 -- name    : GlobalTheory.T.descend_to_thetaConstant_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:33:56.03698+00:00
 -- url     : https://prove2.me/theorems/6ac2a855-086d-516c-8bf3-16ae2e8ba9d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_76.Thm_GlobalTheory_ZH_GoodOut_TT_eq_bot
 -- name    : GlobalTheory.ZH.GoodOut.TT_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:17.757258+00:00
 -- url     : https://prove2.me/theorems/0576fa70-cedb-59a7-9dc6-c5b3adec0302

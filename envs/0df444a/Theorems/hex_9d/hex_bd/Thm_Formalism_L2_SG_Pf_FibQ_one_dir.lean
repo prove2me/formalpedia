@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bd.Thm_Formalism_L2_SG_Pf_FibQ_one_dir
 -- name    : Formalism.L2.SG.Pf.FibQ.one_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:19:37.581073+00:00
 -- url     : https://prove2.me/theorems/9dbd1cd3-ac55-5ed3-8699-7342a6eeb03e

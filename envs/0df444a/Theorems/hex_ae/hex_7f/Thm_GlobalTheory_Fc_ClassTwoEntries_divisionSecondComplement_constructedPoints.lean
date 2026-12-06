@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7f.Thm_GlobalTheory_Fc_ClassTwoEntries_divisionSecondComplement_constructedPoints
 -- name    : GlobalTheory.Fc.ClassTwoEntries.divisionSecondComplement_constructedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:18:05.799983+00:00
 -- url     : https://prove2.me/theorems/ae7fccd4-4ed2-57ca-bc4d-8f1fb2c23964

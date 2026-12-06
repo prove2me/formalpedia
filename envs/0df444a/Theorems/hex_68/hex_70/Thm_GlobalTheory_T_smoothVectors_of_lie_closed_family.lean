@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_70.Thm_GlobalTheory_T_smoothVectors_of_lie_closed_family
 -- name    : GlobalTheory.T.smoothVectors_of_lie_closed_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:21.631512+00:00
 -- url     : https://prove2.me/theorems/68704b32-6b26-5866-9653-abdd65ccc73a

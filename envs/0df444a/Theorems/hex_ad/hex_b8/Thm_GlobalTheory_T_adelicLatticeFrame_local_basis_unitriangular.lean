@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b8.Thm_GlobalTheory_T_adelicLatticeFrame_local_basis_unitriangular
 -- name    : GlobalTheory.T.adelicLatticeFrame_local_basis_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:52.353121+00:00
 -- url     : https://prove2.me/theorems/adb89ec7-beef-53c0-a67e-23eb89d4e9e0

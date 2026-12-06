@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e8.Thm_GlobalTheory_SeriesSupport_rel_dual
 -- name    : GlobalTheory.SeriesSupport.rel_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:30.60287+00:00
 -- url     : https://prove2.me/theorems/a5e83100-be04-5cec-b786-0ec4f07e779b

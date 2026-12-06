@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_57.Thm_GlobalTheory_HypAdapt_exists_frame_of_sign
 -- name    : GlobalTheory.HypAdapt.exists_frame_of_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:37.704798+00:00
 -- url     : https://prove2.me/theorems/7c574560-d5ec-59e5-a2bd-8d36a9eb8f92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1e.Thm_GlobalTheory_SteepMult_CasDom_bracket_eq
 -- name    : GlobalTheory.SteepMult.CasDom.bracket_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:36.088487+00:00
 -- url     : https://prove2.me/theorems/011e3e32-974d-5a98-8a91-b3ea5517bb3a

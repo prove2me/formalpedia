@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0a.Thm_Formalism_MainNotions_TestSideCounting_restRep2
 -- name    : Formalism.MainNotions.TestSideCounting.restRep2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:08:05.139518+00:00
 -- url     : https://prove2.me/theorems/e80a7a5d-d6d9-45b2-bd91-dcac5a70bb5f

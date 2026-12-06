@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_36.Thm_GlobalTheory_ThK_Dbl_eisCont_of_reg
 -- name    : GlobalTheory.ThK.Dbl.eisCont_of_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:17:24.989546+00:00
 -- url     : https://prove2.me/theorems/44362dc4-707d-5267-b6d0-082d7acf3566

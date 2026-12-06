@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a1.Thm_GlobalTheory_ExpImage_exists_cycVal_eq_pow_mul
 -- name    : GlobalTheory.ExpImage.exists_cycVal_eq_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:43:43.033237+00:00
 -- url     : https://prove2.me/theorems/43a181c5-a45a-5d3a-9c53-c764730ab7ff

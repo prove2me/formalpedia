@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_dc.Thm_SheetDecomposition_baseUnifEx2_of
 -- name    : SheetDecomposition.baseUnifEx2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:16:29.040303+00:00
 -- url     : https://prove2.me/theorems/e2dcd743-2051-5fec-8db5-0995237ca7e7

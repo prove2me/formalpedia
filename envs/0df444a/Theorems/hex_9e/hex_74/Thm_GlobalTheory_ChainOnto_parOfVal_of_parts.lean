@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_74.Thm_GlobalTheory_ChainOnto_parOfVal_of_parts
 -- name    : GlobalTheory.ChainOnto.parOfVal_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:56:55.430015+00:00
 -- url     : https://prove2.me/theorems/9e74ddd5-7ae3-59d3-8d84-b2eb6ff6938a

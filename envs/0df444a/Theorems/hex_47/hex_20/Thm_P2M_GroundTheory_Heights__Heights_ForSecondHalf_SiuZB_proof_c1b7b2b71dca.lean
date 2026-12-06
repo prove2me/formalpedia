@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_20.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_SiuZB_proof_c1b7b2b71dca
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_SiuZB_proof_c1b7b2b71dca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:00:12.297336+00:00
 -- url     : https://prove2.me/theorems/4720696f-eabb-5c11-8717-a8bf9fa19315

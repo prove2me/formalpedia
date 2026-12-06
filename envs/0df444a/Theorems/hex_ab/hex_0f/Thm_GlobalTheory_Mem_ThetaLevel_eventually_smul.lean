@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0f.Thm_GlobalTheory_Mem_ThetaLevel_eventually_smul
 -- name    : GlobalTheory.Mem.ThetaLevel.eventually_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:32.060538+00:00
 -- url     : https://prove2.me/theorems/ab0fd0f9-66b5-5fbc-adb6-25275dbaec2a

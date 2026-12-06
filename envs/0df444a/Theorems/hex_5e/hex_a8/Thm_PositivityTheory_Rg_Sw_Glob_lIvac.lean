@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a8.Thm_PositivityTheory_Rg_Sw_Glob_lIvac
 -- name    : PositivityTheory.Rg.Sw.Glob.lIvac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:17:46.030932+00:00
 -- url     : https://prove2.me/theorems/5ea80281-103a-53a3-8da5-9c5097c8f2ab

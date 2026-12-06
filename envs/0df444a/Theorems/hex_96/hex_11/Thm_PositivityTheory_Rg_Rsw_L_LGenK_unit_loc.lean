@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_11.Thm_PositivityTheory_Rg_Rsw_L_LGenK_unit_loc
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.unit_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:43.615747+00:00
 -- url     : https://prove2.me/theorems/9611f11b-443c-5024-a4a2-591966ef20fb

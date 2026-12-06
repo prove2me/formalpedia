@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_34.Thm_GlobalTheory_Diag_PG_Inhab_exists_record
 -- name    : GlobalTheory.Diag.PG.Inhab.exists_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:17:19.84654+00:00
 -- url     : https://prove2.me/theorems/b834e984-ec0c-5cf5-b9f7-f128c59dd9da

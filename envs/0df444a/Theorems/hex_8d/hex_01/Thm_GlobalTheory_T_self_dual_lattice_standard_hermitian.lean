@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_01.Thm_GlobalTheory_T_self_dual_lattice_standard_hermitian
 -- name    : GlobalTheory.T.self_dual_lattice_standard_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:21.869003+00:00
 -- url     : https://prove2.me/theorems/8d013b95-382b-56f5-9358-e5372e6c0fbb

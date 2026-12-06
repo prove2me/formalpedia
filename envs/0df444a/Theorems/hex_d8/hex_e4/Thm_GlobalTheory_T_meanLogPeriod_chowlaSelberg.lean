@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e4.Thm_GlobalTheory_T_meanLogPeriod_chowlaSelberg
 -- name    : GlobalTheory.T.meanLogPeriod_chowlaSelberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:18.876944+00:00
 -- url     : https://prove2.me/theorems/d8e49881-9d0d-5c60-ad7d-ce670c49adce

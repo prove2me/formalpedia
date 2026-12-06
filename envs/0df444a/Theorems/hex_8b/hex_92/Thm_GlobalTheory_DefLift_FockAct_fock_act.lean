@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_92.Thm_GlobalTheory_DefLift_FockAct_fock_act
 -- name    : GlobalTheory.DefLift.FockAct.fock_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:30.783109+00:00
 -- url     : https://prove2.me/theorems/8b921460-c6be-5139-baad-f6c15f29a7e2

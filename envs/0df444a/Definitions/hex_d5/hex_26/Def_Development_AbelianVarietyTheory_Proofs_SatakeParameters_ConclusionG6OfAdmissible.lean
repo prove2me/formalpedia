@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_d5.hex_26.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ConclusionG6OfAdmissible
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_ConclusionG6OfAdmissible
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-05T18:58:17.276035+00:00
+-- url     : https://prove2.me/theorems/d526a9ee-3132-5058-a71a-75527b75c3b1
+-- title:
+--   Conclusion G6 Of Admissible
+-- statement:
+--   Definitions and structural lemmas for Conclusion G6 Of Admissible, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/ConclusionG6OfAdmissible.lean
+
+import Mathlib
+import Definitions.hex_0f.hex_dd.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HeckeCharEqOfLAdicRealisation
+import Definitions.hex_1f.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SixthDecompositionStatement
+import Definitions.hex_96.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SixthWeightStatementStatement
+import Definitions.hex_54.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SixthCharacterEqualityStatement
+import Definitions.hex_91.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_MuCharacterStatement
+import Definitions.hex_3a.hex_93.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsIrreducibleConstituentsCharpolyProductStatement
+import Definitions.hex_98.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_AbsIrreducibleConstituentRanksUniqueOfCharpolyStatement
+import Definitions.hex_58.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_EigencharacterOfSummandCharZeroStatement
+import Definitions.hex_09.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ValuationRingModelStatement
+import Definitions.hex_9e.hex_52.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_StringRankOneLengthAndMultisetSumSingletonStatement
+import Definitions.hex_ec.hex_af.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ResidueCountOfSsRankStatement
+import Definitions.hex_3b.hex_35.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PrvG6OfAllPartsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.ConjugateSelfDual Formalism.MainNotions Formalism.MainNotions.N Polynomial NumberField IsDedekindDomain ReciprocityTheory.Gal GlobalTheory.StringRepresentationDecomposition
+namespace GlobalTheory.ClosingSixth
+end GlobalTheory.ClosingSixth
+
+

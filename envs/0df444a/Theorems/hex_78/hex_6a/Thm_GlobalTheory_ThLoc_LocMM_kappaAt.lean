@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6a.Thm_GlobalTheory_ThLoc_LocMM_kappaAt
 -- name    : GlobalTheory.ThLoc.LocMM.kappaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:23:16.229619+00:00
 -- url     : https://prove2.me/theorems/786a0954-fd28-56aa-922d-1cef841cf1f5

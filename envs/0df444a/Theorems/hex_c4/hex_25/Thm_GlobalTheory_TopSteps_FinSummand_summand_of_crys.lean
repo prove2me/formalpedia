@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_25.Thm_GlobalTheory_TopSteps_FinSummand_summand_of_crys
 -- name    : GlobalTheory.TopSteps.FinSummand.summand_of_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:21.234638+00:00
 -- url     : https://prove2.me/theorems/c425ae37-6467-5e92-b5dc-e48622a7c3fb

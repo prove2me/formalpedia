@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_be.Thm_GlobalTheory_TwV_LbB_lbAtB_of
 -- name    : GlobalTheory.TwV.LbB.lbAtB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:54:26.062408+00:00
 -- url     : https://prove2.me/theorems/d0be319b-e62e-5a7a-8dd5-31d369306985

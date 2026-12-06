@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_74.Thm_GlobalTheory_UnrOffLevels_unrPl_of_good
 -- name    : GlobalTheory.UnrOffLevels.unrPl_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:59:47.853145+00:00
 -- url     : https://prove2.me/theorems/5974f1b3-8438-5a93-8005-1e1e1c803cf7

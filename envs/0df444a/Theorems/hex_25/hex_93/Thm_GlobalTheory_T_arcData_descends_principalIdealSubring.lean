@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_93.Thm_GlobalTheory_T_arcData_descends_principalIdealSubring
 -- name    : GlobalTheory.T.arcData_descends_principalIdealSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:38.862653+00:00
 -- url     : https://prove2.me/theorems/2593378d-0945-56c5-aa70-b3391466362a

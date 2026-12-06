@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_58.Thm_GlobalTheory_T_conj_translatedRowEvaluation_levelProjector_fixed
 -- name    : GlobalTheory.T.conj_translatedRowEvaluation_levelProjector_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:27.817484+00:00
 -- url     : https://prove2.me/theorems/8f5811dd-023c-5785-add5-0cdd5f6ba81a

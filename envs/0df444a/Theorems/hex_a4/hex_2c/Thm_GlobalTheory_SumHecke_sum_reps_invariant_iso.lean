@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2c.Thm_GlobalTheory_SumHecke_sum_reps_invariant_iso
 -- name    : GlobalTheory.SumHecke.sum_reps_invariant_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:29.705516+00:00
 -- url     : https://prove2.me/theorems/a42cbfed-a6c8-59bd-8009-27fd74fc66fb

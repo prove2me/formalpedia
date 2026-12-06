@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a9.Thm_GlobalTheory_LvT_Built_UpLaw_kAt_uk
 -- name    : GlobalTheory.LvT.Built.UpLaw.kAt_uk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:29.957045+00:00
 -- url     : https://prove2.me/theorems/e9a91b90-a343-5241-a308-a5eefb9017a3

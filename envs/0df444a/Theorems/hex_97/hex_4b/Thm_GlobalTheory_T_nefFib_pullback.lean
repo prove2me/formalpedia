@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4b.Thm_GlobalTheory_T_nefFib_pullback
 -- name    : GlobalTheory.T.nefFib_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:51.897994+00:00
 -- url     : https://prove2.me/theorems/974b74a4-d76d-5a2c-8be0-3af71e55d4cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_54.Thm_GlobalTheory_T_exists_adaptedNormalForm_relevantTerm
 -- name    : GlobalTheory.T.exists_adaptedNormalForm_relevantTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:44:02.23059+00:00
 -- url     : https://prove2.me/theorems/c354962a-a9c3-5577-b232-576bead9ebc6

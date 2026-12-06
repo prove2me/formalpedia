@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_20.Thm_GlobalTheory_T_exists_splitPrime_heckeTransfer_compositeLift
 -- name    : GlobalTheory.T.exists_splitPrime_heckeTransfer_compositeLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:00:57.83451+00:00
 -- url     : https://prove2.me/theorems/eb20bc5a-73b8-5da8-9759-6f9941083ba3

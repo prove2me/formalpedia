@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_01.Thm_GlobalTheory_ParaLevel_exists_parahoric_char
 -- name    : GlobalTheory.ParaLevel.exists_parahoric_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:13:28.01178+00:00
 -- url     : https://prove2.me/theorems/2e011eb4-dab2-579e-b263-9eec81151cb9

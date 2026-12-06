@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_13.Thm_CrystallineSemistableComparison_HT_HomP_red_sq
 -- name    : CrystallineSemistableComparison.HT.HomP.red_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:24:25.675423+00:00
 -- url     : https://prove2.me/theorems/f013f1bc-52b1-51e5-8beb-1f2693e7c623

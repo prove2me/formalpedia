@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_69.Thm_GlobalTheory_ShortAtField_shortValAt_eq_map
 -- name    : GlobalTheory.ShortAtField.shortValAt_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:17.894732+00:00
 -- url     : https://prove2.me/theorems/e06969da-8fd9-5123-8ec3-b7f7cf8f01c8

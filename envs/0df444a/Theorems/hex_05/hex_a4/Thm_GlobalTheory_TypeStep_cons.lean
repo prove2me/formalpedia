@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a4.Thm_GlobalTheory_TypeStep_cons
 -- name    : GlobalTheory.TypeStep.cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:19.550756+00:00
 -- url     : https://prove2.me/theorems/05a425a5-8b77-5e7f-b57b-b0acc1e15e83

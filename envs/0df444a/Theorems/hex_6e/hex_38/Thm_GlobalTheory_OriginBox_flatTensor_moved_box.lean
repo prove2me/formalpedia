@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_38.Thm_GlobalTheory_OriginBox_flatTensor_moved_box
 -- name    : GlobalTheory.OriginBox.flatTensor_moved_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:54:09.057783+00:00
 -- url     : https://prove2.me/theorems/6e3825e2-3396-5ab3-8580-382110e39bc8

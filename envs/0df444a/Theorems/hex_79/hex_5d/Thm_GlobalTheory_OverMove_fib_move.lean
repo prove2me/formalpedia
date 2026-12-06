@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5d.Thm_GlobalTheory_OverMove_fib_move
 -- name    : GlobalTheory.OverMove.fib_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:10:33.209125+00:00
 -- url     : https://prove2.me/theorems/795de75a-17a8-5248-bb66-8ff1ad15d11f

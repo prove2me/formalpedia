@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8d.Thm_GlobalTheory_KFourier_kFinFun_of_mem
 -- name    : GlobalTheory.KFourier.kFinFun_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:14.034+00:00
 -- url     : https://prove2.me/theorems/ca8d2306-2ee3-5c5d-979e-ae96b5439808

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9d.Thm_GlobalTheory_PerRedTw_reduction_perDecTw
 -- name    : GlobalTheory.PerRedTw.reduction_perDecTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:24:37.473153+00:00
 -- url     : https://prove2.me/theorems/259daff0-fac8-5048-81b7-17dd6f80c186

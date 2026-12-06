@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c1.Thm_GlobalTheory_EnvCommLie_goodOp_of_mem
 -- name    : GlobalTheory.EnvCommLie.goodOp_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:22.649262+00:00
 -- url     : https://prove2.me/theorems/73c17f0d-978f-538c-8b9d-8e048ecb57c0

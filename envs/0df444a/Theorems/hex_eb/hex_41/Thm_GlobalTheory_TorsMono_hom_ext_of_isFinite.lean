@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_41.Thm_GlobalTheory_TorsMono_hom_ext_of_isFinite
 -- name    : GlobalTheory.TorsMono.hom_ext_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:04.001691+00:00
 -- url     : https://prove2.me/theorems/eb41cca9-4f3f-5447-a893-7659feab95fc

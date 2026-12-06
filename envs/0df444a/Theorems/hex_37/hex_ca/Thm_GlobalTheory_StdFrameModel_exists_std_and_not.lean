@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ca.Thm_GlobalTheory_StdFrameModel_exists_std_and_not
 -- name    : GlobalTheory.StdFrameModel.exists_std_and_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:19:46.861456+00:00
 -- url     : https://prove2.me/theorems/37ca4ce5-7fd1-5865-ab6d-1fa6fc5d0942

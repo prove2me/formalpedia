@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_68.Thm_GlobalTheory_RowPar_cl_eq_of_isLocS
 -- name    : GlobalTheory.RowPar.cl_eq_of_isLocS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:29.515839+00:00
 -- url     : https://prove2.me/theorems/04688b1a-fdd6-51e6-a53d-113042efb2c1

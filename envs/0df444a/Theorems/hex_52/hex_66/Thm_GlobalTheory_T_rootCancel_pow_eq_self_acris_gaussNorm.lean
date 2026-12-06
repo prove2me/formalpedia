@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_66.Thm_GlobalTheory_T_rootCancel_pow_eq_self_acris_gaussNorm
 -- name    : GlobalTheory.T.rootCancel_pow_eq_self_acris_gaussNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:05.854362+00:00
 -- url     : https://prove2.me/theorems/5266d090-891c-5ccb-9f5f-eb15490d22ff

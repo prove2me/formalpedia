@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f1.Thm_FiniteEnergyPlane_exists_normalFrame_of_isEmbeddedHoloDisk
 -- name    : FiniteEnergyPlane.exists_normalFrame_of_isEmbeddedHoloDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:37:32.976345+00:00
 -- url     : https://prove2.me/theorems/b7f15a2c-d3b2-52ca-9b6b-a42464f6e239

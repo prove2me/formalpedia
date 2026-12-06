@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_90.Thm_GlobalTheory_T_stabiliser_splitting_adelic
 -- name    : GlobalTheory.T.stabiliser_splitting_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:34:36.280206+00:00
 -- url     : https://prove2.me/theorems/8090b2db-2209-5b52-b176-918b638675da

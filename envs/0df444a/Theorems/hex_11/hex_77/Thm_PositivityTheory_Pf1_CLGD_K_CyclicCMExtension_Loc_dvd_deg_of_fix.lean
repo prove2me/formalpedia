@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_Loc_dvd_deg_of_fix
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.Loc.dvd_deg_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:16.570358+00:00
 -- url     : https://prove2.me/theorems/1177fadb-bb34-5744-bfdd-2513bfcd2034

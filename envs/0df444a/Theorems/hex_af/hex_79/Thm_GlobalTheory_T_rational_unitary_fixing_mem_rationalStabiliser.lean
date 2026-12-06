@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_79.Thm_GlobalTheory_T_rational_unitary_fixing_mem_rationalStabiliser
 -- name    : GlobalTheory.T.rational_unitary_fixing_mem_rationalStabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:48.739026+00:00
 -- url     : https://prove2.me/theorems/af791760-2430-5d3b-824e-b75636243c5d

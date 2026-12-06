@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3e.Thm_GlobalTheory_CompanionTheory_SiegelArch_isCompact_unitaryFn
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.isCompact_unitaryFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:17.064537+00:00
 -- url     : https://prove2.me/theorems/3e3e5b37-74ae-515c-9c25-e28d072785ea

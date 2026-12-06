@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ed.Thm_GlobalTheory_LocOver_GlobOver_over_local
 -- name    : GlobalTheory.LocOver.GlobOver.over_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:57:05.425486+00:00
 -- url     : https://prove2.me/theorems/ffed4c0a-bef4-57c3-8969-5525e41c85fa

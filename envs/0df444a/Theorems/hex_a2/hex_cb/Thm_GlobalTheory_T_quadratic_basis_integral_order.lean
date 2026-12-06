@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cb.Thm_GlobalTheory_T_quadratic_basis_integral_order
 -- name    : GlobalTheory.T.quadratic_basis_integral_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:52:11.347763+00:00
 -- url     : https://prove2.me/theorems/a2cb3dfa-cb45-5781-9285-a0a962a1a834

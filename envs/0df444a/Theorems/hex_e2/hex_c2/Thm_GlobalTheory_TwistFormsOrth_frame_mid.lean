@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c2.Thm_GlobalTheory_TwistFormsOrth_frame_mid
 -- name    : GlobalTheory.TwistFormsOrth.frame_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:21.517607+00:00
 -- url     : https://prove2.me/theorems/e2c2ca18-dced-5bf3-bd78-3cc430beb128

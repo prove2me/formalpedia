@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_81.Thm_GlobalTheory_RatDenseEnd_ratDense
 -- name    : GlobalTheory.RatDenseEnd.ratDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:28.447669+00:00
 -- url     : https://prove2.me/theorems/ae817da6-0345-54dd-a3fe-ce161c168bdc

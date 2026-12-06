@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5e.Thm_GlobalTheory_multiplicity_linearCharacter_eq_characterSum_nOf_eq_charSum
 -- name    : GlobalTheory.multiplicity_linearCharacter_eq_characterSum.nOf_eq_charSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:39.719196+00:00
 -- url     : https://prove2.me/theorems/bc5e4366-072e-5553-aa3f-f4825e071881

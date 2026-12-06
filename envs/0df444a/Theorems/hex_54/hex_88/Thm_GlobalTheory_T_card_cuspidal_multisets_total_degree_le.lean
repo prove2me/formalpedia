@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_88.Thm_GlobalTheory_T_card_cuspidal_multisets_total_degree_le
 -- name    : GlobalTheory.T.card_cuspidal_multisets_total_degree_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:34.276237+00:00
 -- url     : https://prove2.me/theorems/548880fb-3f75-5056-b9d2-4275d307136b

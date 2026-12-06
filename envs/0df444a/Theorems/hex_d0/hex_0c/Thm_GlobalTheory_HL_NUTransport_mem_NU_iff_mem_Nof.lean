@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_GlobalTheory_HL_NUTransport_mem_NU_iff_mem_Nof
 -- name    : GlobalTheory.HL.NUTransport.mem_NU_iff_mem_Nof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:32.193798+00:00
 -- url     : https://prove2.me/theorems/d00c594d-ec7c-5913-903f-0a0ac18ea7ab

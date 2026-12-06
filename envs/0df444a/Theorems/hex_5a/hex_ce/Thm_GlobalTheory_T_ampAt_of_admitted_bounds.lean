@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ce.Thm_GlobalTheory_T_ampAt_of_admitted_bounds
 -- name    : GlobalTheory.T.ampAt_of_admitted_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:22.441426+00:00
 -- url     : https://prove2.me/theorems/5aced98c-63f1-5717-880e-a6ca0971ea29

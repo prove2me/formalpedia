@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0b.Thm_GlobalTheory_ZPartEig_eig_of_mem
 -- name    : GlobalTheory.ZPartEig.eig_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:57.998505+00:00
 -- url     : https://prove2.me/theorems/c50b2da5-21bd-5839-ac03-46c6a40bb3bd

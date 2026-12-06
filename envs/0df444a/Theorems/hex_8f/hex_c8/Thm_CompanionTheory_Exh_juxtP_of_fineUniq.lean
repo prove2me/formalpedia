@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c8.Thm_CompanionTheory_Exh_juxtP_of_fineUniq
 -- name    : CompanionTheory.Exh.juxtP_of_fineUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:16:18.837506+00:00
 -- url     : https://prove2.me/theorems/8fc8bb54-7478-538e-9637-29d34df012ae

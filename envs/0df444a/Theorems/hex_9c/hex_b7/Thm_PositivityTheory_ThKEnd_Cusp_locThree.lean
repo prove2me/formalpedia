@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b7.Thm_PositivityTheory_ThKEnd_Cusp_locThree
 -- name    : PositivityTheory.ThKEnd.Cusp.locThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:27.909765+00:00
 -- url     : https://prove2.me/theorems/9cb71d01-154d-58c5-9bf2-e15389436104

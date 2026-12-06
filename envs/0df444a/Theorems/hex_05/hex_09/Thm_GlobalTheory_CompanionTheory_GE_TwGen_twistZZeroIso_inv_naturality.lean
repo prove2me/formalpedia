@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_09.Thm_GlobalTheory_CompanionTheory_GE_TwGen_twistZZeroIso_inv_naturality
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.twistZZeroIso_inv_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:56.388283+00:00
 -- url     : https://prove2.me/theorems/0509132e-2d8c-5d68-8785-65475f2d10bc

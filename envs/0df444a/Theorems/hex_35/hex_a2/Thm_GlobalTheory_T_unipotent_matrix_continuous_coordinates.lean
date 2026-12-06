@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a2.Thm_GlobalTheory_T_unipotent_matrix_continuous_coordinates
 -- name    : GlobalTheory.T.unipotent_matrix_continuous_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:03.629425+00:00
 -- url     : https://prove2.me/theorems/35a2deb7-553b-55d5-aa83-1debbe93f8cd

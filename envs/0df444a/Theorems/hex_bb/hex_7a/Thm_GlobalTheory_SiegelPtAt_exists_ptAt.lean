@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7a.Thm_GlobalTheory_SiegelPtAt_exists_ptAt
 -- name    : GlobalTheory.SiegelPtAt.exists_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:42:59.145953+00:00
 -- url     : https://prove2.me/theorems/bb7aa20a-b559-55ab-b994-ab7299919072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b3.Thm_GlobalTheory_T_mem_cuspSections_of_dominated_rational_isometries
 -- name    : GlobalTheory.T.mem_cuspSections_of_dominated_rational_isometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:29.491207+00:00
 -- url     : https://prove2.me/theorems/f8b369b6-9429-5428-8486-9fdc7d53600a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cf.Thm_GlobalTheory_ThetaSupport_exists_chart_levels
 -- name    : GlobalTheory.ThetaSupport.exists_chart_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:09.713321+00:00
 -- url     : https://prove2.me/theorems/f2cf397b-1dba-5b70-a248-0b588d82efab

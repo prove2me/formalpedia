@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a4.Thm_GlobalTheory_T_exists_lattice_representative_normalised
 -- name    : GlobalTheory.T.exists_lattice_representative_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:42.943102+00:00
 -- url     : https://prove2.me/theorems/35a4e575-703b-52a8-a549-be318084ba59

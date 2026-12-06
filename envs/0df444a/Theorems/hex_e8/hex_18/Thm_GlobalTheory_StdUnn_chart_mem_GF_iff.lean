@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_18.Thm_GlobalTheory_StdUnn_chart_mem_GF_iff
 -- name    : GlobalTheory.StdUnn.chart_mem_GF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:25.417388+00:00
 -- url     : https://prove2.me/theorems/e818bc17-1f08-5af1-af0b-ef8925161948

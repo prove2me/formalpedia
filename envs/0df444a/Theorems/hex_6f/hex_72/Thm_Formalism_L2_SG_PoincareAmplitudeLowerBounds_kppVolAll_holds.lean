@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_72.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_kppVolAll_holds
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.kppVolAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:11:48.712123+00:00
 -- url     : https://prove2.me/theorems/6f72b03f-fda0-53a7-a42e-3b5b4571f478

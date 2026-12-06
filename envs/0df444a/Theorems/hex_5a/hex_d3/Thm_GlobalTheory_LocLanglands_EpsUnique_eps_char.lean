@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d3.Thm_GlobalTheory_LocLanglands_EpsUnique_eps_char
 -- name    : GlobalTheory.LocLanglands.EpsUnique.eps_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:10.242678+00:00
 -- url     : https://prove2.me/theorems/5ad3d507-3659-53c7-8628-7098e6b967cc

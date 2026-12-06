@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_31.Thm_GlobalTheory_T_heckeKernel_sum_eq_card_torsion_mul_trace
 -- name    : GlobalTheory.T.heckeKernel_sum_eq_card_torsion_mul_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:28.271599+00:00
 -- url     : https://prove2.me/theorems/8f319903-d314-5f94-a093-1d5cac83e089

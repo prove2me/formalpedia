@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0d.Thm_GlobalTheory_PtCore_twistedRho_conj_latTpsi
 -- name    : GlobalTheory.PtCore.twistedRho_conj_latTpsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:18.510683+00:00
 -- url     : https://prove2.me/theorems/490d5c01-e51e-5e38-8f95-d128e3ccfe2a

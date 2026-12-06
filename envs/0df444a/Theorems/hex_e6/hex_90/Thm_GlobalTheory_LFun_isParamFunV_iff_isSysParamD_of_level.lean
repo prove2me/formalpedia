@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_90.Thm_GlobalTheory_LFun_isParamFunV_iff_isSysParamD_of_level
 -- name    : GlobalTheory.LFun.isParamFunV_iff_isSysParamD_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:22:17.564164+00:00
 -- url     : https://prove2.me/theorems/e690f3e4-a62c-5232-8878-0671a1a8d524

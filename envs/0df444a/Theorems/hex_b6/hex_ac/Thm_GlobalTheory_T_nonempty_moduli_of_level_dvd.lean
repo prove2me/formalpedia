@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ac.Thm_GlobalTheory_T_nonempty_moduli_of_level_dvd
 -- name    : GlobalTheory.T.nonempty_moduli_of_level_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:17.939795+00:00
 -- url     : https://prove2.me/theorems/b6ac3061-b8be-55d2-b3be-8b2de8e22ccb

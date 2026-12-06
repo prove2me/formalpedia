@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_55.Thm_GlobalTheory_HolRead_KCpt_extremal_killed_compact
 -- name    : GlobalTheory.HolRead.KCpt.extremal_killed_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:14:59.14322+00:00
 -- url     : https://prove2.me/theorems/a9554a62-03b4-59f2-a6bc-37bf3d63d53b

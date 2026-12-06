@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_05.Thm_GlobalTheory_T_thetaKernel_moderateGrowth_with_seminorms
 -- name    : GlobalTheory.T.thetaKernel_moderateGrowth_with_seminorms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:33.792943+00:00
 -- url     : https://prove2.me/theorems/ed05a931-7ffe-551f-b63d-aa83c7d25d29

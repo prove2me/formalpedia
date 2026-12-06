@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fe.Thm_GlobalTheory_StdFrameModel_not_stdPsi_twist
 -- name    : GlobalTheory.StdFrameModel.not_stdPsi_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:20:02.357706+00:00
 -- url     : https://prove2.me/theorems/53fea940-731c-5195-9ee4-72a2cbbedd31

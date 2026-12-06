@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_35.Thm_GlobalTheory_Survey_CoverPinCounterexample_exists_trivial
 -- name    : GlobalTheory.Survey.CoverPinCounterexample.exists_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:38:07.124754+00:00
 -- url     : https://prove2.me/theorems/d93576b4-6b94-55ca-990a-b708f08ee59a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3b.Thm_GlobalTheory_CompanionTheory_GE_FormalShift_mem_formalK_of_factor
 -- name    : GlobalTheory.CompanionTheory.GE.FormalShift.mem_formalK_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:53.488471+00:00
 -- url     : https://prove2.me/theorems/4b3b5d37-283d-5d0c-827a-d6052c8b41c3

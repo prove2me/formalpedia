@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_df.Thm_GlobalTheory_ThK_Dbl_Dense_exists_box
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:24.279587+00:00
 -- url     : https://prove2.me/theorems/19df0612-b0b4-5df0-95af-abee379a5e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_db.Thm_GlobalTheory_LocalData_Towers_exists_transition
 -- name    : GlobalTheory.LocalData.Towers.exists_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:00:51.071565+00:00
 -- url     : https://prove2.me/theorems/f7db2ca9-c2a4-5282-ab7c-7be5232948c8

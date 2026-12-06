@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_98.Thm_GlobalTheory_Core_Ht2_analyticTies_trueCols
 -- name    : GlobalTheory.Core.Ht2.analyticTies_trueCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:47.756743+00:00
 -- url     : https://prove2.me/theorems/28982be0-8ae4-5b6b-9531-ff516cc72a31

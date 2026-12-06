@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f0.Thm_GlobalTheory_HWL_MatDecompl_decompletion
 -- name    : GlobalTheory.HWL.MatDecompl.decompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:19.164725+00:00
 -- url     : https://prove2.me/theorems/8ff0188e-eea4-59e2-bcbb-01c6095707d4

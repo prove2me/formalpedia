@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a0.Thm_GlobalTheory_SeedSec_o_eq_aDp_wA
 -- name    : GlobalTheory.SeedSec.o_eq_aDp_wA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:31.590548+00:00
 -- url     : https://prove2.me/theorems/96a0cf2b-f059-541d-b879-bffa4de9b7ea

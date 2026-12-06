@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ed.Thm_GlobalTheory_TraceIncl_HidaSetting_theta_mem_typeP
 -- name    : GlobalTheory.TraceIncl.HidaSetting.theta_mem_typeP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:29.712326+00:00
 -- url     : https://prove2.me/theorems/4bed9079-4cb7-5dd9-ab7c-6711657cd77b

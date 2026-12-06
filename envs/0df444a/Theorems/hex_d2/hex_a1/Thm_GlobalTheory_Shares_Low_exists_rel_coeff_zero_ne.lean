@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a1.Thm_GlobalTheory_Shares_Low_exists_rel_coeff_zero_ne
 -- name    : GlobalTheory.Shares.Low.exists_rel_coeff_zero_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:55.23848+00:00
 -- url     : https://prove2.me/theorems/d2a1e1eb-be0d-5477-8c20-49df073ddfa2

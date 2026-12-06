@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9c.Thm_GlobalTheory_ThetaSumDescent_evR_sum_mul
 -- name    : GlobalTheory.ThetaSumDescent.evR_sum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:03.184576+00:00
 -- url     : https://prove2.me/theorems/839c343f-133b-5f8b-854d-455f80acc4ed

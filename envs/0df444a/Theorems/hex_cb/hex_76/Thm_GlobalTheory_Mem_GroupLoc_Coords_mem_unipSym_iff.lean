@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_76.Thm_GlobalTheory_Mem_GroupLoc_Coords_mem_unipSym_iff
 -- name    : GlobalTheory.Mem.GroupLoc.Coords.mem_unipSym_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:19.583691+00:00
 -- url     : https://prove2.me/theorems/cb76229f-bfce-5824-a2b4-432cc993b4c7

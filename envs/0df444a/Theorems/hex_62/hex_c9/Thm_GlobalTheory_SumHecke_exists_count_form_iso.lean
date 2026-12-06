@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c9.Thm_GlobalTheory_SumHecke_exists_count_form_iso
 -- name    : GlobalTheory.SumHecke.exists_count_form_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:40.311425+00:00
 -- url     : https://prove2.me/theorems/62c94063-541f-5277-9b95-fbccafff4f79

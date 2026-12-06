@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_db.Thm_Formalism_FourierDecayAlt_P_CutBP_corS_of_cpt
 -- name    : Formalism.FourierDecayAlt.P.CutBP.corS_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:59:06.470385+00:00
 -- url     : https://prove2.me/theorems/9cdbec09-ff7a-5f8c-b285-13d625f6a5de

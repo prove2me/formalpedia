@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_dd.Thm_GlobalTheory_RepsInj_unitary_of_isUA
 -- name    : GlobalTheory.RepsInj.unitary_of_isUA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:58.913699+00:00
 -- url     : https://prove2.me/theorems/bbdd5e9d-6445-583e-a92f-eb8692f72731

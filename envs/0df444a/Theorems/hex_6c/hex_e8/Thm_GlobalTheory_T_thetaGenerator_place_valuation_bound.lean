@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e8.Thm_GlobalTheory_T_thetaGenerator_place_valuation_bound
 -- name    : GlobalTheory.T.thetaGenerator_place_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:37:32.129381+00:00
 -- url     : https://prove2.me/theorems/6ce8fe2b-cd52-526d-a4a1-635e8eb32396

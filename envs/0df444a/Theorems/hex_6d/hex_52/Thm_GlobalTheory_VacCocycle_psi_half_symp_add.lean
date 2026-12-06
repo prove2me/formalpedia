@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_52.Thm_GlobalTheory_VacCocycle_psi_half_symp_add
 -- name    : GlobalTheory.VacCocycle.psi_half_symp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:35:10.329576+00:00
 -- url     : https://prove2.me/theorems/6d52b115-ac3a-5912-bf39-e197fa2cbc9c

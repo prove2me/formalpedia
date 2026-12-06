@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_chartResidueDegreeAlgClosed_closed
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.chartResidueDegreeAlgClosed_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:41:23.24164+00:00
 -- url     : https://prove2.me/theorems/92a9a9f3-0751-5242-ad1b-8c03b03f6f28

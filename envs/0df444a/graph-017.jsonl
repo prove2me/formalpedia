@@ -32990,9 +32990,9 @@
 {"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_000", "child": "HlawkaSchatten_DiagonalConstruction_Normalization", "via": ["solution"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_000", "child": "HlawkaSchatten_DiagonalConstruction_ScalarBounds", "via": ["solution"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_000", "child": "HlawkaSchatten_GapComparison", "via": ["solution", "statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003", "child": "HlawkaSchatten_GapComparison", "via": ["statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["solution", "statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003", "child": "HlawkaSchatten_GapComparison", "via": ["solution", "statement"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s001_002", "child": "HlawkaSchatten.DiagonalCutoff16.coarse_failure_window00", "via": ["solution"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s001_002", "child": "HlawkaSchatten.DiagonalCutoff16.nonnegative_of_curvature_margins", "via": ["solution"]}
 {"parent": "HlawkaSchatten.DiagonalCutoff16.real_three_w000_s001_002", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["solution", "statement"]}

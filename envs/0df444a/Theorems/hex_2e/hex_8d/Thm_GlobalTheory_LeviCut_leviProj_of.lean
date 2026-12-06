@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8d.Thm_GlobalTheory_LeviCut_leviProj_of
 -- name    : GlobalTheory.LeviCut.leviProj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:33.639982+00:00
 -- url     : https://prove2.me/theorems/2e8de445-d681-551c-8352-000a36f9cc96

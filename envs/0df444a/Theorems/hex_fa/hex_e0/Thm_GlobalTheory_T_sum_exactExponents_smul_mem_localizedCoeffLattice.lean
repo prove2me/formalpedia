@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e0.Thm_GlobalTheory_T_sum_exactExponents_smul_mem_localizedCoeffLattice
 -- name    : GlobalTheory.T.sum_exactExponents_smul_mem_localizedCoeffLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:01.550193+00:00
 -- url     : https://prove2.me/theorems/fae08184-1dd0-5cd6-908b-9f01802efaf2

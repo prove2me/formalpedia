@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6e.Thm_GlobalTheory_NL_LatLow_lat_low
 -- name    : GlobalTheory.NL.LatLow.lat_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:00.093874+00:00
 -- url     : https://prove2.me/theorems/776e4be6-35df-5f2c-aa67-ce8c33aef2a2

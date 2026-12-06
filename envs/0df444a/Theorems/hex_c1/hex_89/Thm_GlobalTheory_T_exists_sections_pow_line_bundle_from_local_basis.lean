@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_89.Thm_GlobalTheory_T_exists_sections_pow_line_bundle_from_local_basis
 -- name    : GlobalTheory.T.exists_sections_pow_line_bundle_from_local_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:46.36887+00:00
 -- url     : https://prove2.me/theorems/c1891f09-8795-5064-98c0-c0f1db7d7eac

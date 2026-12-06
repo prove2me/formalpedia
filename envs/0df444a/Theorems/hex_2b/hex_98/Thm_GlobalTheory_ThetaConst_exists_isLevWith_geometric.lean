@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_98.Thm_GlobalTheory_ThetaConst_exists_isLevWith_geometric
 -- name    : GlobalTheory.ThetaConst.exists_isLevWith_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:59.414866+00:00
 -- url     : https://prove2.me/theorems/2b989ac7-8014-5797-b7ac-ee9e9545047b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_65.Thm_GlobalTheory_BSP_WDiv_div_monomial
 -- name    : GlobalTheory.BSP.WDiv.div_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:45.569677+00:00
 -- url     : https://prove2.me/theorems/91651ece-e64c-5247-9467-5322804837da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1a.Thm_GlobalTheory_TwBridge_Lev_mem_rationalFirstParabolic_iff_localGL_mem_rootExchange
 -- name    : GlobalTheory.TwBridge.Lev.mem_rationalFirstParabolic_iff_localGL_mem_rootExchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:00:11.422588+00:00
 -- url     : https://prove2.me/theorems/a81a1ceb-ae38-58f4-8858-998904793e01

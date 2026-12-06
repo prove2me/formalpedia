@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_59.Thm_GlobalTheory_SquareComm_LineDeriv_deriv_line_mem_algF
 -- name    : GlobalTheory.SquareComm.LineDeriv.deriv_line_mem_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:51:57.665565+00:00
 -- url     : https://prove2.me/theorems/1c596e34-6a42-5059-87a4-5893b21e66b1

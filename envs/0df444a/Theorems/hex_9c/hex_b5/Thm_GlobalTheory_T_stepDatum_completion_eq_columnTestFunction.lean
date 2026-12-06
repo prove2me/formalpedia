@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b5.Thm_GlobalTheory_T_stepDatum_completion_eq_columnTestFunction
 -- name    : GlobalTheory.T.stepDatum_completion_eq_columnTestFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:51.250435+00:00
 -- url     : https://prove2.me/theorems/9cb5744e-a42e-5826-b643-b6e8eea168df

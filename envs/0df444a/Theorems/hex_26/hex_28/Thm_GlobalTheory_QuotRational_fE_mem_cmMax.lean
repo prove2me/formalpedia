@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_28.Thm_GlobalTheory_QuotRational_fE_mem_cmMax
 -- name    : GlobalTheory.QuotRational.fE_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:54:48.809142+00:00
 -- url     : https://prove2.me/theorems/262887b2-7d66-5e80-920e-b1b4deda5769

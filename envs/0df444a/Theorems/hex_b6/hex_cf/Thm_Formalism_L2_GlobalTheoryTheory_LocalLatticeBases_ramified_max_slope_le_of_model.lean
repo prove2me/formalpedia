@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_cf.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_ramified_max_slope_le_of_model
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_max_slope_le_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T12:43:36.645348+00:00
 -- url     : https://prove2.me/theorems/b6cf5fff-fbfd-54ea-ab50-c3d7e9ce0111

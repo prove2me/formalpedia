@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_54.Thm_Formalism_MainNotions_TestSideCounting_theorem_II_closed_of_test_bound
 -- name    : Formalism.MainNotions.TestSideCounting.theorem_II_closed_of_test_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:21:19.272794+00:00
 -- url     : https://prove2.me/theorems/ba548caf-c5ed-50df-b7a2-173c8b116b53

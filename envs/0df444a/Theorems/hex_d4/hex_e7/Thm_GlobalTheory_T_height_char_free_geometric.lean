@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e7.Thm_GlobalTheory_T_height_char_free_geometric
 -- name    : GlobalTheory.T.height_char_free_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:55.652365+00:00
 -- url     : https://prove2.me/theorems/d4e7722a-68bb-52b9-88be-ef77ac6efa48

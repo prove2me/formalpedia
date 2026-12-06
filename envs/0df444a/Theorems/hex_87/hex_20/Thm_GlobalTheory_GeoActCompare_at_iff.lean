@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_20.Thm_GlobalTheory_GeoActCompare_at_iff
 -- name    : GlobalTheory.GeoActCompare.at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:00:22.616051+00:00
 -- url     : https://prove2.me/theorems/87208c63-8495-533c-8389-ce8ea18e8d40

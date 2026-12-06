@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_86.Thm_CompanionTheory_RgGu_NR_herm_ofB
 -- name    : CompanionTheory.RgGu.NR.herm_ofB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:52.778135+00:00
 -- url     : https://prove2.me/theorems/29868d36-275c-5a91-b2f4-92930959ece0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_05.Thm_GlobalTheory_SerSys_Bridge_labParam_of
 -- name    : GlobalTheory.SerSys.Bridge.labParam_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:03:08.984374+00:00
 -- url     : https://prove2.me/theorems/2c0502c8-174f-56c9-a048-221d2dff527b

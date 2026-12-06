@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c9.Thm_GlobalTheory_FlagBundle_lift_specializes_genericPoint
 -- name    : GlobalTheory.FlagBundle.lift_specializes_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:04.026189+00:00
 -- url     : https://prove2.me/theorems/dbc92737-174c-52ca-9584-c4de760ca826

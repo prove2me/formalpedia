@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_03.Thm_GlobalTheory_T_hermitianDatum_of_term_read_on_lattice
 -- name    : GlobalTheory.T.hermitianDatum_of_term_read_on_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:22.973772+00:00
 -- url     : https://prove2.me/theorems/97032c84-a968-50bf-a6e2-78b888d40c75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ce.Thm_GlobalTheory_RadicalOrb_integral_twist
 -- name    : GlobalTheory.RadicalOrb.integral_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:40.190063+00:00
 -- url     : https://prove2.me/theorems/b4cefce3-4a68-5d72-94a9-635b301db1d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_00.Thm_GlobalTheory_T_thetaLift_transfer_heckePoly_splitPrime
 -- name    : GlobalTheory.T.thetaLift_transfer_heckePoly_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:13:12.37431+00:00
 -- url     : https://prove2.me/theorems/9c000e76-1bad-5f6f-8d67-f92a2af48130

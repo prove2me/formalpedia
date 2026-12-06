@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_81.Thm_GlobalTheory_SelfDualStabConj_exists_conj_stabLoc
 -- name    : GlobalTheory.SelfDualStabConj.exists_conj_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:43:12.695493+00:00
 -- url     : https://prove2.me/theorems/7881013d-e2f2-5778-ba3c-437be9994902

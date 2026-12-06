@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_05.Thm_GlobalTheory_QLog_Conv_generate_of_step
 -- name    : GlobalTheory.QLog.Conv.generate_of_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:21.650737+00:00
 -- url     : https://prove2.me/theorems/09056194-d119-5d67-a73e-91d887a85c18

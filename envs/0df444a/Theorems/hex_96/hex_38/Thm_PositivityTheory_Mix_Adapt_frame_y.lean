@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_38.Thm_PositivityTheory_Mix_Adapt_frame_y
 -- name    : PositivityTheory.Mix.Adapt.frame_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:39.440437+00:00
 -- url     : https://prove2.me/theorems/9638c5f4-2331-588a-809a-0b97be7bdcd9

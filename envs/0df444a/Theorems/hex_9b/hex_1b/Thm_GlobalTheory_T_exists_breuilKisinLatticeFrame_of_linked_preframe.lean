@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_1b.Thm_GlobalTheory_T_exists_breuilKisinLatticeFrame_of_linked_preframe
 -- name    : GlobalTheory.T.exists_breuilKisinLatticeFrame_of_linked_preframe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:22.687516+00:00
 -- url     : https://prove2.me/theorems/9b1b75aa-bf7c-5473-9630-2496fa075920

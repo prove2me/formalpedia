@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f4.Thm_Formalism_IndefR_Eqv_KerDiag_densLow_model
 -- name    : Formalism.IndefR.Eqv.KerDiag.densLow_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:41.239656+00:00
 -- url     : https://prove2.me/theorems/c4f43a9e-4740-5259-a892-36d347222ca5

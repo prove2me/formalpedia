@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_33.Thm_GlobalTheory_T_exists_algebraicRoots_coeffFieldContainsTwistValues
 -- name    : GlobalTheory.T.exists_algebraicRoots_coeffFieldContainsTwistValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:08.366476+00:00
 -- url     : https://prove2.me/theorems/3933c7ca-3f2a-55b2-b2d7-1b30f4512354

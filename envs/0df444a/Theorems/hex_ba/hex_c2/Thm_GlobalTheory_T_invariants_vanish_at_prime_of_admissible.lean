@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c2.Thm_GlobalTheory_T_invariants_vanish_at_prime_of_admissible
 -- name    : GlobalTheory.T.invariants_vanish_at_prime_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:53.622327+00:00
 -- url     : https://prove2.me/theorems/bac22ceb-3939-53a5-aa5b-7edf8fdaf9f4

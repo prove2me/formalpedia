@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_cd.Thm_GlobalTheory_UnitBallBox_eq_sum_of_classes
 -- name    : GlobalTheory.UnitBallBox.eq_sum_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:35.322285+00:00
 -- url     : https://prove2.me/theorems/adcd818a-5237-56da-9e51-2567558158ed

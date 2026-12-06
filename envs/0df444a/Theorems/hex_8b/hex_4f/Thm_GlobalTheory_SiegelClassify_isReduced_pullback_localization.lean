@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4f.Thm_GlobalTheory_SiegelClassify_isReduced_pullback_localization
 -- name    : GlobalTheory.SiegelClassify.isReduced_pullback_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:28.744413+00:00
 -- url     : https://prove2.me/theorems/8b4feab9-df1b-548f-add8-f71b130dce0f

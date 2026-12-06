@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c7.Thm_Formalism_L2_GlobalTheoryTheory_Br_stabLF_of_fv
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stabLF_of_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:05:05.871174+00:00
 -- url     : https://prove2.me/theorems/55c7c678-b6c4-5d0b-bd90-a726b24eb272

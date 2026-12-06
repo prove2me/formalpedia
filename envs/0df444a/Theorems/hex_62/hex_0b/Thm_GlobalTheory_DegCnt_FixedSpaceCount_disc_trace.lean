@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0b.Thm_GlobalTheory_DegCnt_FixedSpaceCount_disc_trace
 -- name    : GlobalTheory.DegCnt.FixedSpaceCount.disc_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:36:55.002118+00:00
 -- url     : https://prove2.me/theorems/620b680b-182e-54f3-8011-56b389e5b8b4

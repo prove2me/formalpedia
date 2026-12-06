@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7e.Thm_GlobalTheory_SiegUnram_prim_of_isPEL
 -- name    : GlobalTheory.SiegUnram.prim_of_isPEL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:46.614566+00:00
 -- url     : https://prove2.me/theorems/ab7ec9a9-b851-5f9d-80c6-03184bfb93fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_28.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_ramified_lattice_props_of_model
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:23:19.266924+00:00
 -- url     : https://prove2.me/theorems/1328caa1-7bce-5f84-9f5e-6c59209a196f

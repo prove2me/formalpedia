@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_92.Thm_Formalism_FourierDecayAlt_P_side_one_positive
 -- name    : Formalism.FourierDecayAlt.P.side_one_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:13.762661+00:00
 -- url     : https://prove2.me/theorems/6b92821e-3b71-593d-8838-d1b8c7c8f2b2

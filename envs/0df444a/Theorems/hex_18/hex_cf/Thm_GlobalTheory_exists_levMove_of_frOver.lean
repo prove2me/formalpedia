@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cf.Thm_GlobalTheory_exists_levMove_of_frOver
 -- name    : GlobalTheory.exists_levMove_of_frOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:02:29.840684+00:00
 -- url     : https://prove2.me/theorems/18cfcaea-cd3f-54ea-9dee-1ad914b0a90a

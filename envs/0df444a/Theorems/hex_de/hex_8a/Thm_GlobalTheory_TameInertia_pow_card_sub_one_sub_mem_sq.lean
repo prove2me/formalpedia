@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8a.Thm_GlobalTheory_TameInertia_pow_card_sub_one_sub_mem_sq
 -- name    : GlobalTheory.TameInertia.pow_card_sub_one_sub_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:08.989428+00:00
 -- url     : https://prove2.me/theorems/de8a967b-e01d-5114-b5d3-82898aa0a0df

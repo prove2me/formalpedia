@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_20.Thm_GlobalTheory_T_bdR_filtration_ker_theta_generator_facts
 -- name    : GlobalTheory.T.bdR_filtration_ker_theta_generator_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:55:31.09062+00:00
 -- url     : https://prove2.me/theorems/c02055c1-0c8e-51cb-935a-bfb2cf829c75

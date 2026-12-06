@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_GlobalTheory_ThetaRuleValue_exists_field_isVtOver
 -- name    : GlobalTheory.ThetaRuleValue.exists_field_isVtOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:47.745535+00:00
 -- url     : https://prove2.me/theorems/c43951ad-7e59-452f-b552-c96e4e639258

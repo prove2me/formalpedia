@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c0.Thm_GlobalTheory_mem_range_wToC_of_pow_congr
 -- name    : GlobalTheory.mem_range_wToC_of_pow_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:55.757754+00:00
 -- url     : https://prove2.me/theorems/40c053b2-9fae-50d5-8367-0fcfcad9e353

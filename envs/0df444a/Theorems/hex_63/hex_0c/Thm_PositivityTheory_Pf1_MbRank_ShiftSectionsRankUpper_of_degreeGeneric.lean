@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0c.Thm_PositivityTheory_Pf1_MbRank_ShiftSectionsRankUpper_of_degreeGeneric
 -- name    : PositivityTheory.Pf1.MbRank.ShiftSectionsRankUpper.of_degreeGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:29.018657+00:00
 -- url     : https://prove2.me/theorems/630c4591-bfe5-5ef5-bb41-4a7994823281

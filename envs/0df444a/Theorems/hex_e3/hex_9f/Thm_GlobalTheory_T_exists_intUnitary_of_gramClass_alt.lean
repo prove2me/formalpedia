@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9f.Thm_GlobalTheory_T_exists_intUnitary_of_gramClass_alt
 -- name    : GlobalTheory.T.exists_intUnitary_of_gramClass_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:53.197239+00:00
 -- url     : https://prove2.me/theorems/e39fabeb-50fa-58ee-a413-165a25fa354a

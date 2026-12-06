@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c7.Thm_GlobalTheory_Twist_GLIndexLoc_index_loc
 -- name    : GlobalTheory.Twist.GLIndexLoc.index_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:42.140001+00:00
 -- url     : https://prove2.me/theorems/45c74fb8-044d-5b81-8773-31a6438384ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_17.Thm_GlobalTheory_FrameCompact_exists_maxCompact_of_frames
 -- name    : GlobalTheory.FrameCompact.exists_maxCompact_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:12.410602+00:00
 -- url     : https://prove2.me/theorems/e017269d-fa57-5ca8-aa23-839cb0fd3e80

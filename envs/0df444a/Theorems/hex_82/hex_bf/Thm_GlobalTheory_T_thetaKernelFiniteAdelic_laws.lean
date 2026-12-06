@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_bf.Thm_GlobalTheory_T_thetaKernelFiniteAdelic_laws
 -- name    : GlobalTheory.T.thetaKernelFiniteAdelic_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:20:55.372171+00:00
 -- url     : https://prove2.me/theorems/82bf46b4-d635-5678-9fb0-efa6446fc9a8

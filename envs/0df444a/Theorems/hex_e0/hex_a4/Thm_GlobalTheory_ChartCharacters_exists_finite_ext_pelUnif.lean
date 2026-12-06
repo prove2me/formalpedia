@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a4.Thm_GlobalTheory_ChartCharacters_exists_finite_ext_pelUnif
 -- name    : GlobalTheory.ChartCharacters.exists_finite_ext_pelUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:54:37.471498+00:00
 -- url     : https://prove2.me/theorems/e0a4e4f2-6339-56c0-917b-9f9cea9265e5

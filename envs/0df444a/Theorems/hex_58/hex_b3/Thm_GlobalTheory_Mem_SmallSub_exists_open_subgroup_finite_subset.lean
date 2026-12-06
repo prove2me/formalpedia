@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b3.Thm_GlobalTheory_Mem_SmallSub_exists_open_subgroup_finite_subset
 -- name    : GlobalTheory.Mem.SmallSub.exists_open_subgroup_finite_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:14:05.507066+00:00
 -- url     : https://prove2.me/theorems/58b34aae-bb24-5c69-bcda-ef3f4ad130b3

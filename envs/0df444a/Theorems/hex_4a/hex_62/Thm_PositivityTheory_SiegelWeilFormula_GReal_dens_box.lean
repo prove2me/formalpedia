@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_62.Thm_PositivityTheory_SiegelWeilFormula_GReal_dens_box
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.dens_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:13:04.26579+00:00
 -- url     : https://prove2.me/theorems/4a628254-2088-50b4-83f1-7640504206e6

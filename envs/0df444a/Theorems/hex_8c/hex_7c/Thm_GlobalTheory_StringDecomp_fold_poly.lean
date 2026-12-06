@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7c.Thm_GlobalTheory_StringDecomp_fold_poly
 -- name    : GlobalTheory.StringDecomp.fold_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:47.853691+00:00
 -- url     : https://prove2.me/theorems/8c7cf221-f32a-510c-bd8c-19f2550fedc8

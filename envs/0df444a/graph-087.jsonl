@@ -94414,14 +94414,14 @@
 {"parent": "GlobalTheory.UPel.HT.isSimpleRing_of_isSemisimpleRing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentralizerAlgO", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.isSimpleRing_of_isSemisimpleRing", "child": "GroundTheory_Brauer_DoubleCentralizer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.isSimpleRing_of_isSemisimpleRing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorOrderFaithfulLattice", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiberConjugationStripInvariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodMapMoebiusDenomUnitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodVectorMoebiusTransformStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralSymplecticPreimageEqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FundamentalDomainSymplecticPreimageStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInv", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtMapApply", "via": ["statement"]}
-{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodDatumCurvatureIntegralChangeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiberConjugationStripInvariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodMapMoebiusDenomUnitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodVectorMoebiusTransformStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralSymplecticPreimageEqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FundamentalDomainSymplecticPreimageStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtMapApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorsionForm.symplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodDatumCurvatureIntegralChangeStatement", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_excision_surjective_geometric_points_of_excision", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafWEqvRPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_excision_surjective_geometric_points_of_excision", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafBdCut", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_excision_surjective_geometric_points_of_excision", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPickPf", "via": ["solution", "statement"]}

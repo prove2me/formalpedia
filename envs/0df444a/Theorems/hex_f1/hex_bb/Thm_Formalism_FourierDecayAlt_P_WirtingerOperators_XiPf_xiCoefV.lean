@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bb.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_XiPf_xiCoefV
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiCoefV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:42:53.678438+00:00
 -- url     : https://prove2.me/theorems/f1bb09b0-9b45-559e-a21f-a26b7b6594f3

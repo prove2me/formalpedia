@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e4.Thm_GlobalTheory_Mem_Col2_LevFun_adAt_eps
 -- name    : GlobalTheory.Mem.Col2.LevFun.adAt_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:34.396482+00:00
 -- url     : https://prove2.me/theorems/49e4cbd1-dfcd-58a0-a1e8-d0bdb7921a59

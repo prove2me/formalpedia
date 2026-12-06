@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_64.Thm_Formalism_L2_SG_Pf_PCount_pSt_pSig
 -- name    : Formalism.L2.SG.Pf.PCount.pSt_pSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:19.802076+00:00
 -- url     : https://prove2.me/theorems/d464c661-f65f-5244-9822-01776e62244f

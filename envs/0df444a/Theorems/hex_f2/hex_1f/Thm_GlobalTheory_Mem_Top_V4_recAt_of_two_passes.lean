@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1f.Thm_GlobalTheory_Mem_Top_V4_recAt_of_two_passes
 -- name    : GlobalTheory.Mem.Top.V4.recAt_of_two_passes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:14:25.875826+00:00
 -- url     : https://prove2.me/theorems/f21feee8-bb31-5df3-92bd-9ae1d326d944

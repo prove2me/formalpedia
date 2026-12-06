@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_63.Thm_GlobalTheory_NL_ExtLattice_mem_N
 -- name    : GlobalTheory.NL.ExtLattice.mem_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:37:37.24231+00:00
 -- url     : https://prove2.me/theorems/e163d037-595a-5edc-8e4c-4e0701d351fa

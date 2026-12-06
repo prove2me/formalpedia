@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4e.Thm_GlobalTheory_T_transcendenceDegree_ratios_cuspForms_components
 -- name    : GlobalTheory.T.transcendenceDegree_ratios_cuspForms_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:52.960681+00:00
 -- url     : https://prove2.me/theorems/4b4e3230-7d4e-50d4-b741-f388c134b52a

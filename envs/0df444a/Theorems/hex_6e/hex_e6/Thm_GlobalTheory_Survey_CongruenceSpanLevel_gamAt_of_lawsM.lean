@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e6.Thm_GlobalTheory_Survey_CongruenceSpanLevel_gamAt_of_lawsM
 -- name    : GlobalTheory.Survey.CongruenceSpanLevel.gamAt_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:55.991455+00:00
 -- url     : https://prove2.me/theorems/6ee689a1-9388-5183-8cdc-0b467e057d49

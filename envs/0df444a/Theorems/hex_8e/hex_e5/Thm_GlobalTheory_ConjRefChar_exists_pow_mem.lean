@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e5.Thm_GlobalTheory_ConjRefChar_exists_pow_mem
 -- name    : GlobalTheory.ConjRefChar.exists_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:27.734653+00:00
 -- url     : https://prove2.me/theorems/8ee536a4-f50d-5e7b-b85b-75e754d32831

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_10.Thm_GlobalTheory_T_satakeTrivialBound_of_bounded_zonal_spherical_unitary
 -- name    : GlobalTheory.T.satakeTrivialBound_of_bounded_zonal_spherical_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:28.21691+00:00
 -- url     : https://prove2.me/theorems/a010fdf1-4d28-5ecd-844d-65ea9f0f2c44

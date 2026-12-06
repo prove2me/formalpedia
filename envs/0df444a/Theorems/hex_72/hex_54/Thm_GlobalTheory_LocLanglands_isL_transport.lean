@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_54.Thm_GlobalTheory_LocLanglands_isL_transport
 -- name    : GlobalTheory.LocLanglands.isL_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:57.528251+00:00
 -- url     : https://prove2.me/theorems/72543f02-9cad-584a-aab1-1e066f353e83

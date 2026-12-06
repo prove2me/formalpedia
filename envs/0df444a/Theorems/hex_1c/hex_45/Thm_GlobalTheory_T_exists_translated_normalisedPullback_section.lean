@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_45.Thm_GlobalTheory_T_exists_translated_normalisedPullback_section
 -- name    : GlobalTheory.T.exists_translated_normalisedPullback_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:23.557335+00:00
 -- url     : https://prove2.me/theorems/1c450917-eaa3-534f-a82c-d0bda35d7011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_82.Thm_GlobalTheory_LKRes_ResSplit_comp_sigKQ
 -- name    : GlobalTheory.LKRes.ResSplit.comp_sigKQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:27.820279+00:00
 -- url     : https://prove2.me/theorems/0f8251e9-25a7-59d3-89c8-c7d14386ace8

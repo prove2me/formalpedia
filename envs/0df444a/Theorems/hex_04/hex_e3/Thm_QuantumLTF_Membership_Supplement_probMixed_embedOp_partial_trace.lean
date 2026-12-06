@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e3.Thm_QuantumLTF_Membership_Supplement_probMixed_embedOp_partial_trace
 -- name    : QuantumLTF.Membership.Supplement.probMixed_embedOp_partial_trace
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-04T17:28:13.274635+00:00
 -- url     : https://prove2.me/theorems/04e3b578-5a3a-5dd9-a4c6-9164086a8112

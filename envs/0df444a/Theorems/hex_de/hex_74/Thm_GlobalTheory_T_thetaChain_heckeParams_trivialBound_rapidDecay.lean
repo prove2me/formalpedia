@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_74.Thm_GlobalTheory_T_thetaChain_heckeParams_trivialBound_rapidDecay
 -- name    : GlobalTheory.T.thetaChain_heckeParams_trivialBound_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:21.378983+00:00
 -- url     : https://prove2.me/theorems/de74556d-7cef-59ec-909e-ec4998a5b3b0

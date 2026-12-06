@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a7.Thm_GlobalTheory_T_exists_uniformisation_completeLocalNormalDomain
 -- name    : GlobalTheory.T.exists_uniformisation_completeLocalNormalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:22:36.2833+00:00
 -- url     : https://prove2.me/theorems/cea761e7-6421-5eb3-a214-ec9d2a4c4fd4

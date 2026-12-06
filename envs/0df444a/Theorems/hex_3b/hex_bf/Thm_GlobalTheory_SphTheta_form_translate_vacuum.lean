@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_bf.Thm_GlobalTheory_SphTheta_form_translate_vacuum
 -- name    : GlobalTheory.SphTheta.form_translate_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:07.393659+00:00
 -- url     : https://prove2.me/theorems/3bbfb67b-c62c-5889-b128-7928faf0a330

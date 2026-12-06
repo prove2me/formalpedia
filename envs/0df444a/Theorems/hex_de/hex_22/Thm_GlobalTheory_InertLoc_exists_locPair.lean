@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_22.Thm_GlobalTheory_InertLoc_exists_locPair
 -- name    : GlobalTheory.InertLoc.exists_locPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:42.864743+00:00
 -- url     : https://prove2.me/theorems/de2273fc-2043-5e95-b05f-2d0e3ae6aaac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c2.Thm_GlobalTheory_T_semiPos_of_pullback_generically_etale
 -- name    : GlobalTheory.T.semiPos_of_pullback_generically_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:39.502055+00:00
 -- url     : https://prove2.me/theorems/57c2f5b3-d6dc-5392-9b33-a0c8e9ff4832

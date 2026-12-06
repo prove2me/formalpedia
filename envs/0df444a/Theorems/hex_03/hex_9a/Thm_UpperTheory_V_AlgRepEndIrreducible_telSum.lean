@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9a.Thm_UpperTheory_V_AlgRepEndIrreducible_telSum
 -- name    : UpperTheory.V.AlgRepEndIrreducible.telSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:28:37.971257+00:00
 -- url     : https://prove2.me/theorems/039a51ad-3833-5b34-9d14-27b3ac4c707d

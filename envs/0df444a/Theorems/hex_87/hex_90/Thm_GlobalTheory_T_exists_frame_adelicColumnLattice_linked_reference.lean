@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_90.Thm_GlobalTheory_T_exists_frame_adelicColumnLattice_linked_reference
 -- name    : GlobalTheory.T.exists_frame_adelicColumnLattice_linked_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:38.020637+00:00
 -- url     : https://prove2.me/theorems/8790726e-0c15-5317-a0af-27164a1255d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_90.Thm_GlobalTheory_T_exists_adelicSchwartz_thetaDistributionSum_ne_zero
 -- name    : GlobalTheory.T.exists_adelicSchwartz_thetaDistributionSum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:06.902297+00:00
 -- url     : https://prove2.me/theorems/1b9063d5-15f1-5d0a-9b01-a73f8876c10d

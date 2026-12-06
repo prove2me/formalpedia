@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1c.Thm_GlobalTheory_closingFamilyX
 -- name    : GlobalTheory.closingFamilyX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:23:16.178151+00:00
 -- url     : https://prove2.me/theorems/f91c55af-a45f-5b15-9a95-1d3dca297cc6

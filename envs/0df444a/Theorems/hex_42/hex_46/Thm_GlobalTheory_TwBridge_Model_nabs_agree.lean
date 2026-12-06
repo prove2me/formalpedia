@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_46.Thm_GlobalTheory_TwBridge_Model_nabs_agree
 -- name    : GlobalTheory.TwBridge.Model.nabs_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:23.756606+00:00
 -- url     : https://prove2.me/theorems/42462258-a2d6-58a5-90c2-14ac612fd0d5

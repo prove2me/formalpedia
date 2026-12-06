@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0d.Thm_GlobalTheory_H1fGeneration_h1fGen_tied
 -- name    : GlobalTheory.H1fGeneration.h1fGen_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:22.004382+00:00
 -- url     : https://prove2.me/theorems/230de433-7016-545c-8de9-353b93b177f5

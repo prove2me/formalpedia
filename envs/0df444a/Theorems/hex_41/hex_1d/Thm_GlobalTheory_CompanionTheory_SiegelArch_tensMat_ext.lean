@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1d.Thm_GlobalTheory_CompanionTheory_SiegelArch_tensMat_ext
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.tensMat_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:16.189893+00:00
 -- url     : https://prove2.me/theorems/411de81c-1e6a-51e6-8382-93317438f427

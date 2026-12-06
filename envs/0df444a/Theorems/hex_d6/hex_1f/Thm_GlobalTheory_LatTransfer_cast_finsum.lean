@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1f.Thm_GlobalTheory_LatTransfer_cast_finsum
 -- name    : GlobalTheory.LatTransfer.cast_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:11:44.255746+00:00
 -- url     : https://prove2.me/theorems/d61f919f-b5dd-5c69-a54c-069bb5abe3a0

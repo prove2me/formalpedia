@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_48.Thm_GlobalTheory_T_gelfandTrace_conj_invertible_scalarMatrix
 -- name    : GlobalTheory.T.gelfandTrace_conj_invertible_scalarMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:15.577703+00:00
 -- url     : https://prove2.me/theorems/64487af0-1f74-59de-9a31-5dec89363ee6

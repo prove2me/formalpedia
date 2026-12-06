@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_eb.Thm_GlobalTheory_Mem_Col2_JetEx_VacEqPf_sd_lat
 -- name    : GlobalTheory.Mem.Col2.JetEx.VacEqPf.sd_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:42.602952+00:00
 -- url     : https://prove2.me/theorems/2aeb732b-68cc-5d12-844c-0f75326c612c

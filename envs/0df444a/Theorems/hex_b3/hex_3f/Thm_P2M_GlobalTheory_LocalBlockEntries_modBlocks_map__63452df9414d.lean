@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3f.Thm_P2M_GlobalTheory_LocalBlockEntries_modBlocks_map__63452df9414d
 -- name    : P2M_GlobalTheory_LocalBlockEntries_modBlocks_map__63452df9414d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:59.444117+00:00
 -- url     : https://prove2.me/theorems/b33f655e-197c-5a04-9f89-1b4c2cccc50e

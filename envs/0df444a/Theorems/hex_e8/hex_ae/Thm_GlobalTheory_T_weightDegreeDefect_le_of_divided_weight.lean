@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ae.Thm_GlobalTheory_T_weightDegreeDefect_le_of_divided_weight
 -- name    : GlobalTheory.T.weightDegreeDefect_le_of_divided_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:32.995426+00:00
 -- url     : https://prove2.me/theorems/e8aec247-c6a7-5e94-b2ad-dc4dbeb3e5e2

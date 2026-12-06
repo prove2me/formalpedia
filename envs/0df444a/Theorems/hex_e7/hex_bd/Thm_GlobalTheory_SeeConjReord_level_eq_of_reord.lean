@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bd.Thm_GlobalTheory_SeeConjReord_level_eq_of_reord
 -- name    : GlobalTheory.SeeConjReord.level_eq_of_reord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:41.548467+00:00
 -- url     : https://prove2.me/theorems/e7bdaf2d-be52-505e-9bfe-3ec069cfbb49

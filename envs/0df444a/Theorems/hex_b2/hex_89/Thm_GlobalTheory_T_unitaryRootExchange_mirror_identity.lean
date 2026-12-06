@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_89.Thm_GlobalTheory_T_unitaryRootExchange_mirror_identity
 -- name    : GlobalTheory.T.unitaryRootExchange_mirror_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:19:25.503907+00:00
 -- url     : https://prove2.me/theorems/b289cc0d-eb62-522e-b9ab-7c14bb4fff21

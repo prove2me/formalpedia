@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d6.Thm_GlobalTheory_PairLift_lowAll_of_lowFock
 -- name    : GlobalTheory.PairLift.lowAll_of_lowFock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:47:44.551723+00:00
 -- url     : https://prove2.me/theorems/bad6bf1a-53e6-5ebb-b88f-b5e9e5b17bcd

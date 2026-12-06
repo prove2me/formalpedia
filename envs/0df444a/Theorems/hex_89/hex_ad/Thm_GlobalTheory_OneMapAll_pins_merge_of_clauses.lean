@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ad.Thm_GlobalTheory_OneMapAll_pins_merge_of_clauses
 -- name    : GlobalTheory.OneMapAll.pins_merge_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:21.690362+00:00
 -- url     : https://prove2.me/theorems/89adc201-20af-5271-a010-adf1efd1b71e

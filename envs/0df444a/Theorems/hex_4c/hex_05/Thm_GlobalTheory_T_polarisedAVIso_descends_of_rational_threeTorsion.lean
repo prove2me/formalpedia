@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_05.Thm_GlobalTheory_T_polarisedAVIso_descends_of_rational_threeTorsion
 -- name    : GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:51.766159+00:00
 -- url     : https://prove2.me/theorems/4c051481-8a63-5dea-a815-823c5e006e42

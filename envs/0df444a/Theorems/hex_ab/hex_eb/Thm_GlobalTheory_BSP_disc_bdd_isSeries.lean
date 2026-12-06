@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_eb.Thm_GlobalTheory_BSP_disc_bdd_isSeries
 -- name    : GlobalTheory.BSP.disc_bdd_isSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:58.027426+00:00
 -- url     : https://prove2.me/theorems/abeb52c0-e716-5207-a0c5-c33705f0f04e

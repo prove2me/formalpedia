@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5e.Thm_GlobalTheory_ThLoc_ModelThree_goodModelThree
 -- name    : GlobalTheory.ThLoc.ModelThree.goodModelThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:45.812589+00:00
 -- url     : https://prove2.me/theorems/885ef9d0-5834-52f6-a36b-e760367697b5

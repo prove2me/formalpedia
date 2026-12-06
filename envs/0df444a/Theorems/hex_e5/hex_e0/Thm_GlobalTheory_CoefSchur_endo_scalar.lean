@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e0.Thm_GlobalTheory_CoefSchur_endo_scalar
 -- name    : GlobalTheory.CoefSchur.endo_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:54:24.705829+00:00
 -- url     : https://prove2.me/theorems/e5e0fda0-30fe-553e-a509-8e9011371bad

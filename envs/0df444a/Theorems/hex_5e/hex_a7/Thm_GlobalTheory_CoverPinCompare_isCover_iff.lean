@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a7.Thm_GlobalTheory_CoverPinCompare_isCover_iff
 -- name    : GlobalTheory.CoverPinCompare.isCover_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:26:05.608631+00:00
 -- url     : https://prove2.me/theorems/5ea75b88-7755-52a5-aa15-aed2c219d049

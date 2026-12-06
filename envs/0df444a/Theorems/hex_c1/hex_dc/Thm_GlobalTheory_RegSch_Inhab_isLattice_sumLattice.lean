@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_GlobalTheory_RegSch_Inhab_isLattice_sumLattice
 -- name    : GlobalTheory.RegSch.Inhab.isLattice_sumLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:03.172188+00:00
 -- url     : https://prove2.me/theorems/c1dca2d5-c56c-5fc3-a1a7-9e367849bcb2

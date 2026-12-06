@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_GlobalTheory_LocStdInt_lamStd_integral
 -- name    : GlobalTheory.LocStdInt.lamStd_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:41.247482+00:00
 -- url     : https://prove2.me/theorems/ccd0b19f-f6a7-56f0-9ccb-979f123ff4b7

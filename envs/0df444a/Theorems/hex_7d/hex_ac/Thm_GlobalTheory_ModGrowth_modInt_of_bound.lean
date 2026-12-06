@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ac.Thm_GlobalTheory_ModGrowth_modInt_of_bound
 -- name    : GlobalTheory.ModGrowth.modInt_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:59:00.939703+00:00
 -- url     : https://prove2.me/theorems/7dacbe24-1568-517c-98b4-0c8e5b4f5b4e

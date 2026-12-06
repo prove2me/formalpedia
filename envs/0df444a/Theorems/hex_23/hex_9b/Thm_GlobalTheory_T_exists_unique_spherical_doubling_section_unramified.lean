@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9b.Thm_GlobalTheory_T_exists_unique_spherical_doubling_section_unramified
 -- name    : GlobalTheory.T.exists_unique_spherical_doubling_section_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:10:59.737519+00:00
 -- url     : https://prove2.me/theorems/239b9346-4ddf-518d-aa44-f699a742d143

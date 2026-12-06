@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rotation_K_invariance_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-05T19:44:57.524573+00:00
+-- url     : https://prove2.me/submissions/ab2efeab-f266-4488-b8a7-08af22722b76
+
+import Definitions.hex_1e.hex_cb.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRCentre
+import Definitions.hex_69.hex_ec.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRSec
+import Definitions.hex_3a.hex_e0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRODE
+import Definitions.hex_01.hex_b5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRWirt
+import Definitions.hex_a7.hex_db.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRMatFrom
+import Definitions.hex_65.hex_80.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRFinFrom
+import Definitions.hex_a6.hex_92.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRRotK
+import Theorems.hex_4c.hex_ec.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTRRotK_of_mat_fin_centre_sec_ode_wirt
+import Theorems.hex_f0.hex_e8.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_centre_condition
+import Theorems.hex_6a.hex_4d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_finite_from_matrix
+import Theorems.hex_04.hex_65.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_matrix_form_holds
+import Theorems.hex_c7.hex_12.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_ode_holds
+import Theorems.hex_96.hex_2e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_section_holds
+import Theorems.hex_7c.hex_e1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_wirtinger_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.Gauge Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+namespace Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+theorem _root_.solution : GTRRotK :=
+  gTRRotK_of_mat_fin_centre_sec_ode_wirt rotation_matrix_form_holds rotation_finite_from_matrix rotation_centre_condition rotation_section_holds rotation_ode_holds rotation_wirtinger_holds
+end Formalism.FourierDecayAlt.P.CutMP.Gauge.GC

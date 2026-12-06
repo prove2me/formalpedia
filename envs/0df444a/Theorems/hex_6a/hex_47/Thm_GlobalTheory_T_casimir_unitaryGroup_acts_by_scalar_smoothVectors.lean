@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_47.Thm_GlobalTheory_T_casimir_unitaryGroup_acts_by_scalar_smoothVectors
 -- name    : GlobalTheory.T.casimir_unitaryGroup_acts_by_scalar_smoothVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:16.879512+00:00
 -- url     : https://prove2.me/theorems/6a47f92c-2c58-544f-bb81-c986ab63939c

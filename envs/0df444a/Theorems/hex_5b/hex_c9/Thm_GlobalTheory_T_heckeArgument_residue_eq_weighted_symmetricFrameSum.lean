@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c9.Thm_GlobalTheory_T_heckeArgument_residue_eq_weighted_symmetricFrameSum
 -- name    : GlobalTheory.T.heckeArgument_residue_eq_weighted_symmetricFrameSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:53:40.478753+00:00
 -- url     : https://prove2.me/theorems/5bc99300-3aaa-59f5-b90d-d681c53eaf21

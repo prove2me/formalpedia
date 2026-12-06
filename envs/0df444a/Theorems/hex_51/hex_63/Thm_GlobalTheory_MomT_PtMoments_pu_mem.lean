@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_63.Thm_GlobalTheory_MomT_PtMoments_pu_mem
 -- name    : GlobalTheory.MomT.PtMoments.pu_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:07.02649+00:00
 -- url     : https://prove2.me/theorems/5163da81-8a8d-553f-8b3d-3cbb248fa538

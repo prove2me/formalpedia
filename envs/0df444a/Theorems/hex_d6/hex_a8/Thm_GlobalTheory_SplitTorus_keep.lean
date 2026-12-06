@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a8.Thm_GlobalTheory_SplitTorus_keep
 -- name    : GlobalTheory.SplitTorus.keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:21:57.259743+00:00
 -- url     : https://prove2.me/theorems/d6a8590a-558d-53dd-90f1-8ddc4ef2faa7

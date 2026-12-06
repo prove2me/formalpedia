@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_68.Thm_GlobalTheory_TwU_map_sigRes
 -- name    : GlobalTheory.TwU.map_sigRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:53.020284+00:00
 -- url     : https://prove2.me/theorems/516821ea-6d51-59e5-96aa-1d1cdb9ec166

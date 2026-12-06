@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f1.Thm_CrystallineSemistableComparison_HT_comp_one
 -- name    : CrystallineSemistableComparison.HT.comp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:22.869052+00:00
 -- url     : https://prove2.me/theorems/eff151ce-6cd5-5b92-932e-212f5abe8ddb

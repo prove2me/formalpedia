@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_41.Thm_GlobalTheory_T_iwasawa_doubled_hermitian_space_nonsplit_place
 -- name    : GlobalTheory.T.iwasawa_doubled_hermitian_space_nonsplit_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:01:30.305852+00:00
 -- url     : https://prove2.me/theorems/9341c288-dd6d-5c9f-a6a6-0d01ca28bb6f

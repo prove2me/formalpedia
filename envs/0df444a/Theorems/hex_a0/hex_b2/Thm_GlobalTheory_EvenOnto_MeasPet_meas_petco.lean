@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b2.Thm_GlobalTheory_EvenOnto_MeasPet_meas_petco
 -- name    : GlobalTheory.EvenOnto.MeasPet.meas_petco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:15:43.585183+00:00
 -- url     : https://prove2.me/theorems/a0b29ea3-7b5a-52b5-a049-188a7bed72ed

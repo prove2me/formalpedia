@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d2.Thm_GlobalTheory_DefiniteEnd_endForms
 -- name    : GlobalTheory.DefiniteEnd.endForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:11.882377+00:00
 -- url     : https://prove2.me/theorems/5ad29faf-1d88-5aff-ab0a-7be26312d4e6

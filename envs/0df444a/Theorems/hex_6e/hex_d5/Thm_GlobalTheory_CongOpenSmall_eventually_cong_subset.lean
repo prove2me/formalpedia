@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d5.Thm_GlobalTheory_CongOpenSmall_eventually_cong_subset
 -- name    : GlobalTheory.CongOpenSmall.eventually_cong_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:47.421037+00:00
 -- url     : https://prove2.me/theorems/6ed5bc03-a8ab-5dd4-b589-2f5d9db32e78

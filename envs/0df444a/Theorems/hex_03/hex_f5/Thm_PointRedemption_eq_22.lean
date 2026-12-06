@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f5.Thm_PointRedemption_eq_22
 -- name    : PointRedemption.eq_22
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T03:13:27.044989+00:00
 -- url     : https://prove2.me/theorems/03f59dd8-26e0-4ddf-b0d2-0a4ae517ba52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1f.Thm_PositivityTheory_RL_derEx
 -- name    : PositivityTheory.RL.derEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:28:11.769013+00:00
 -- url     : https://prove2.me/theorems/b31fc156-baa3-5e67-97cf-dbe7c016842c

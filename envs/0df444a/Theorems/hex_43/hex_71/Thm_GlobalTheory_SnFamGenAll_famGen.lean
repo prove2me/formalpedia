@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_71.Thm_GlobalTheory_SnFamGenAll_famGen
 -- name    : GlobalTheory.SnFamGenAll.famGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:59:23.739853+00:00
 -- url     : https://prove2.me/theorems/4371420a-ef6c-5d1b-bcf9-9d567783fb30

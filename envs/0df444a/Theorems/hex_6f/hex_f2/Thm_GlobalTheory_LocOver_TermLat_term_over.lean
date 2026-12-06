@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f2.Thm_GlobalTheory_LocOver_TermLat_term_over
 -- name    : GlobalTheory.LocOver.TermLat.term_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:40.678314+00:00
 -- url     : https://prove2.me/theorems/6ff2f1fd-0324-5583-aabc-82ef52933d36

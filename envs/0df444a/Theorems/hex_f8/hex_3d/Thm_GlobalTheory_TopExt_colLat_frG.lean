@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3d.Thm_GlobalTheory_TopExt_colLat_frG
 -- name    : GlobalTheory.TopExt.colLat_frG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:59.604484+00:00
 -- url     : https://prove2.me/theorems/f83ddbb1-e64f-5565-91b8-f058114e6157

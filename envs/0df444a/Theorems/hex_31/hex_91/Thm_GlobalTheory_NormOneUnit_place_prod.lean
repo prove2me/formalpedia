@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_91.Thm_GlobalTheory_NormOneUnit_place_prod
 -- name    : GlobalTheory.NormOneUnit.place_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:42:38.246914+00:00
 -- url     : https://prove2.me/theorems/31913414-19bd-5930-8110-194dc4e929c8

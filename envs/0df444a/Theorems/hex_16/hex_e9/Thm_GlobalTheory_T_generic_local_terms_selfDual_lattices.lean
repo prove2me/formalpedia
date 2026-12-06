@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e9.Thm_GlobalTheory_T_generic_local_terms_selfDual_lattices
 -- name    : GlobalTheory.T.generic_local_terms_selfDual_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:10.036624+00:00
 -- url     : https://prove2.me/theorems/16e930a8-d9bf-5890-aac9-41f908641c3a

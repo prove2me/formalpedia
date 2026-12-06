@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d1.Thm_GlobalTheory_ThetaObjCompare_isMonHom_ev
 -- name    : GlobalTheory.ThetaObjCompare.isMonHom_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:03:42.069867+00:00
 -- url     : https://prove2.me/theorems/d3d11e16-7f56-5446-a272-ccfc42d54ba6

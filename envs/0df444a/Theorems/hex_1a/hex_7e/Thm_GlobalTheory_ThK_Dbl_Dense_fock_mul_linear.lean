@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7e.Thm_GlobalTheory_ThK_Dbl_Dense_fock_mul_linear
 -- name    : GlobalTheory.ThK.Dbl.Dense.fock_mul_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:35.600074+00:00
 -- url     : https://prove2.me/theorems/1a7ecc6f-0337-57fe-97af-09fb8c8eec8e

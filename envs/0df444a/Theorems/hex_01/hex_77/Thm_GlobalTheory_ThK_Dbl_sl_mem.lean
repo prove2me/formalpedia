@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_77.Thm_GlobalTheory_ThK_Dbl_sl_mem
 -- name    : GlobalTheory.ThK.Dbl.sl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:39.565207+00:00
 -- url     : https://prove2.me/theorems/0177068d-786e-5f91-b358-493d0f17a59d

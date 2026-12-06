@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0a.Thm_GlobalTheory_FrameNorm_norm
 -- name    : GlobalTheory.FrameNorm.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:28:51.64917+00:00
 -- url     : https://prove2.me/theorems/510a2dbd-2a80-5722-a03c-c75a12ce0ddb

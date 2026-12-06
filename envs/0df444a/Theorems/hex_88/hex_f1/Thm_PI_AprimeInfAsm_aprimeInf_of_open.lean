@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f1.Thm_PI_AprimeInfAsm_aprimeInf_of_open
 -- name    : PI.AprimeInfAsm.aprimeInf_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:28:21.31424+00:00
 -- url     : https://prove2.me/theorems/88f1fa0e-4b58-5a56-a668-cece246c68d1

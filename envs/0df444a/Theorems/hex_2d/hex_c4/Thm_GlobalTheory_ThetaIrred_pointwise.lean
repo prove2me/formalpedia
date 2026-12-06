@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c4.Thm_GlobalTheory_ThetaIrred_pointwise
 -- name    : GlobalTheory.ThetaIrred.pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:16.328481+00:00
 -- url     : https://prove2.me/theorems/2dc45e9a-0a65-5592-af63-2438a0beac58

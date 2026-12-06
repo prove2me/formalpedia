@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_37.Thm_GlobalTheory_T_unitary_factor_kernel
 -- name    : GlobalTheory.T.unitary_factor_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:55.105171+00:00
 -- url     : https://prove2.me/theorems/9937f082-36a3-5560-8d2d-9c8d12c51755

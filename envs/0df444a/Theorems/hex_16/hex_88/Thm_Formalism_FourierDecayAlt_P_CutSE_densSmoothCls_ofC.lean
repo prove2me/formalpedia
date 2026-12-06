@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_88.Thm_Formalism_FourierDecayAlt_P_CutSE_densSmoothCls_ofC
 -- name    : Formalism.FourierDecayAlt.P.CutSE.densSmoothCls_ofC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:00:56.890707+00:00
 -- url     : https://prove2.me/theorems/16880976-4448-5623-aef4-41ed17f00d15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_be.Thm_GlobalTheory_Mem_Col2_LevRead_residue_phi
 -- name    : GlobalTheory.Mem.Col2.LevRead.residue_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:14.502981+00:00
 -- url     : https://prove2.me/theorems/9ebe3fc4-1391-59fe-bf90-c8976bbcecb3

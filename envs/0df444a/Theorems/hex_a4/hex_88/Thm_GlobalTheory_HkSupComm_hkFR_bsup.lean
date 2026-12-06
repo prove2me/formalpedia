@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_88.Thm_GlobalTheory_HkSupComm_hkFR_bsup
 -- name    : GlobalTheory.HkSupComm.hkFR_bsup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:36.352601+00:00
 -- url     : https://prove2.me/theorems/a488ab42-a0e1-5998-9b6f-528190c62b7e

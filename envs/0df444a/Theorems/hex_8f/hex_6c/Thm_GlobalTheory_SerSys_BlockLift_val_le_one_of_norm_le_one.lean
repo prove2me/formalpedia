@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6c.Thm_GlobalTheory_SerSys_BlockLift_val_le_one_of_norm_le_one
 -- name    : GlobalTheory.SerSys.BlockLift.val_le_one_of_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:43.306046+00:00
 -- url     : https://prove2.me/theorems/8f6cac14-5898-5de2-9b69-953e3f281bfd

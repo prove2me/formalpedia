@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5f.Thm_GlobalTheory_KronMetric_kronMetric
 -- name    : GlobalTheory.KronMetric.kronMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:23:15.475536+00:00
 -- url     : https://prove2.me/theorems/dd5fa975-c659-5e7f-9ed5-554d2b606d16

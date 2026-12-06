@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e9.Thm_GlobalTheory_SatBoundInert_satakeBoundInert
 -- name    : GlobalTheory.SatBoundInert.satakeBoundInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:50:01.5973+00:00
 -- url     : https://prove2.me/theorems/e8e9778b-d831-5448-af81-53b938142a47

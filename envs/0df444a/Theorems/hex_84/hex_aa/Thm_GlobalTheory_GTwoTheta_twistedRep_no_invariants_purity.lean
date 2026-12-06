@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_aa.Thm_GlobalTheory_GTwoTheta_twistedRep_no_invariants_purity
 -- name    : GlobalTheory.GTwoTheta.twistedRep_no_invariants_purity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:20:06.899289+00:00
 -- url     : https://prove2.me/theorems/84aa21cd-142b-5853-ae71-14b374c9fb15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fb.Thm_GlobalTheory_LastStepParam_partition
 -- name    : GlobalTheory.LastStepParam.partition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:31.891063+00:00
 -- url     : https://prove2.me/theorems/2afb361b-fe5f-59a5-b3a0-880b0d8bf3bf

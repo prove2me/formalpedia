@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a6.Thm_GlobalTheory_CompRatModel_exists_splitLat
 -- name    : GlobalTheory.CompRatModel.exists_splitLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:15.966498+00:00
 -- url     : https://prove2.me/theorems/45a6fd2b-e4d4-593c-a984-fc8ede5b50a3

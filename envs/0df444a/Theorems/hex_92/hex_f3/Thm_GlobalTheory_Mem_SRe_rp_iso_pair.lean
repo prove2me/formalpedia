@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f3.Thm_GlobalTheory_Mem_SRe_rp_iso_pair
 -- name    : GlobalTheory.Mem.SRe.rp_iso_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:45.058688+00:00
 -- url     : https://prove2.me/theorems/92f345a6-e955-5bdd-be4e-62ad0d9e8b58

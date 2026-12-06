@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6f.Thm_GlobalTheory_MultAction_actRep
 -- name    : GlobalTheory.MultAction.actRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:35:16.068718+00:00
 -- url     : https://prove2.me/theorems/446fe195-2e8e-5a54-8a92-85a094fa1679

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_50.Thm_GlobalTheory_CompanionTheory_CellBij_jhMult_of_nonempty
 -- name    : GlobalTheory.CompanionTheory.CellBij.jhMult_of_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:01.394955+00:00
 -- url     : https://prove2.me/theorems/b350d2b3-64bb-5af4-b90a-a418f88c7b36

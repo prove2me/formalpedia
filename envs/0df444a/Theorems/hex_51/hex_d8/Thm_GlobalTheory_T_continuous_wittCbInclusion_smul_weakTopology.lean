@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d8.Thm_GlobalTheory_T_continuous_wittCbInclusion_smul_weakTopology
 -- name    : GlobalTheory.T.continuous_wittCbInclusion_smul_weakTopology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:22.324823+00:00
 -- url     : https://prove2.me/theorems/51d895b5-f177-56b8-85fb-2df649aefc1c

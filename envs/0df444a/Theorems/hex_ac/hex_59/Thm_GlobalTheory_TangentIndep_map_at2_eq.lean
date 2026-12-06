@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_59.Thm_GlobalTheory_TangentIndep_map_at2_eq
 -- name    : GlobalTheory.TangentIndep.map_at2_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:47.78341+00:00
 -- url     : https://prove2.me/theorems/ac5954c3-a454-58db-bbf4-f5dac38bf1ba

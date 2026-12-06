@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8c.Thm_GlobalTheory_TiedUnif_rhoIs_of_subsingleton
 -- name    : GlobalTheory.TiedUnif.rhoIs_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:23.782675+00:00
 -- url     : https://prove2.me/theorems/358c3466-28fc-50b8-b9cc-c44cd9be9a71

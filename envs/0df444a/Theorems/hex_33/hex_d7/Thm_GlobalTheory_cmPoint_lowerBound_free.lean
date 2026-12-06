@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d7.Thm_GlobalTheory_cmPoint_lowerBound_free
 -- name    : GlobalTheory.cmPoint_lowerBound_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:35.427725+00:00
 -- url     : https://prove2.me/theorems/33d7c9d2-e6bc-5649-812d-c059137c648c

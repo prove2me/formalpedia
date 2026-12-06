@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f5.Thm_GlobalTheory_ThetaTraceBC_pullRel_of_frMap
 -- name    : GlobalTheory.ThetaTraceBC.pullRel_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:35.680402+00:00
 -- url     : https://prove2.me/theorems/21f5b7d4-b7e3-546a-9c45-45f9d42d280d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f2.Thm_GlobalTheory_CompanionTheory_GE_KerSupp_propSupp_adjKer
 -- name    : GlobalTheory.CompanionTheory.GE.KerSupp.propSupp_adjKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:50.250571+00:00
 -- url     : https://prove2.me/theorems/b1f2993f-c9a3-587c-bf4d-33f4d9ad9c5e

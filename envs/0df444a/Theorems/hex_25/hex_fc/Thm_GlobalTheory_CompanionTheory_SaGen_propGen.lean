@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fc.Thm_GlobalTheory_CompanionTheory_SaGen_propGen
 -- name    : GlobalTheory.CompanionTheory.SaGen.propGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:11:52.955572+00:00
 -- url     : https://prove2.me/theorems/25fcd3ca-4667-59bd-8617-25369ba4ee25

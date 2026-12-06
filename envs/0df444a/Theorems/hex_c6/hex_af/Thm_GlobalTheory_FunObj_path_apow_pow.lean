@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_af.Thm_GlobalTheory_FunObj_path_apow_pow
 -- name    : GlobalTheory.FunObj.path_apow_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:25:50.938022+00:00
 -- url     : https://prove2.me/theorems/c6af22c1-b1b5-58b6-bd94-ad5476a85728

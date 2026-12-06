@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e2.Thm_GlobalTheory_LiftDat_dat_mkLevel_eq
 -- name    : GlobalTheory.LiftDat.dat_mkLevel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:57.700564+00:00
 -- url     : https://prove2.me/theorems/4ce23b2f-ed46-5253-b47f-0f713e00405f

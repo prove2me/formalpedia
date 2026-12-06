@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_87.Thm_PI_OmVd_omVBadT_of_isoX
 -- name    : PI.OmVd.omVBadT_of_isoX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:37.358484+00:00
 -- url     : https://prove2.me/theorems/a287186c-2360-5d16-ad1d-785098eec88c

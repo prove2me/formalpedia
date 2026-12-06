@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_26.Thm_GlobalTheory_MixModel_Check_mixT_heis_incX
 -- name    : GlobalTheory.MixModel.Check.mixT_heis_incX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T20:27:48.106623+00:00
 -- url     : https://prove2.me/theorems/8b262382-8032-5a73-8606-873fd2156431

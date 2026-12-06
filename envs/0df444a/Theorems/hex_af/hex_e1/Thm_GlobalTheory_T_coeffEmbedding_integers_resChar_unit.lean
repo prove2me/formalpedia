@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e1.Thm_GlobalTheory_T_coeffEmbedding_integers_resChar_unit
 -- name    : GlobalTheory.T.coeffEmbedding_integers_resChar_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:00.40251+00:00
 -- url     : https://prove2.me/theorems/afe18013-67a3-5b64-a22f-e1b0a45baa6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_da.Thm_GlobalTheory_T_twistedPlace_doubleCoset_volume_and_disjoint
 -- name    : GlobalTheory.T.twistedPlace_doubleCoset_volume_and_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:53:37.01425+00:00
 -- url     : https://prove2.me/theorems/02da9b4b-b0fa-595b-8faa-ab05d8333729

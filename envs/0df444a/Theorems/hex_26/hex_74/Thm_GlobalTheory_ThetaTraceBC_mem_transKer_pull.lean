@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_74.Thm_GlobalTheory_ThetaTraceBC_mem_transKer_pull
 -- name    : GlobalTheory.ThetaTraceBC.mem_transKer_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:01.459517+00:00
 -- url     : https://prove2.me/theorems/2674ddc5-2774-5a21-9d6d-aac7265b80f4

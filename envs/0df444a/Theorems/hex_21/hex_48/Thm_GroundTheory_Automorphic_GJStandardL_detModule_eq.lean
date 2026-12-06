@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_48.Thm_GroundTheory_Automorphic_GJStandardL_detModule_eq
 -- name    : GroundTheory.Automorphic.GJStandardL.detModule_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:33.147497+00:00
 -- url     : https://prove2.me/theorems/21481b07-42ca-57a9-89cc-64a56f47171f

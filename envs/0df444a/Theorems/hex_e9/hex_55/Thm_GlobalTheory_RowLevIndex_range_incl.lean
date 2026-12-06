@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_55.Thm_GlobalTheory_RowLevIndex_range_incl
 -- name    : GlobalTheory.RowLevIndex.range_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:52.76653+00:00
 -- url     : https://prove2.me/theorems/e955aa62-33e6-5e8b-aa8b-db9262fe363e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d7.Thm_GlobalTheory_ExpFrame_Tests_jumps_unique
 -- name    : GlobalTheory.ExpFrame.Tests.jumps_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:03.947461+00:00
 -- url     : https://prove2.me/theorems/6ed7f0aa-3b74-5227-ab30-f2f5103df64a

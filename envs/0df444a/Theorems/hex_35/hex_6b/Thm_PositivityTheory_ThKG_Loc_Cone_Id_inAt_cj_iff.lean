@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6b.Thm_PositivityTheory_ThKG_Loc_Cone_Id_inAt_cj_iff
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.inAt_cj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:57.222984+00:00
 -- url     : https://prove2.me/theorems/356b18a9-189c-563f-9447-b1ced51be8bb

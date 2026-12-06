@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ab.Thm_GlobalTheory_T_fourierTransform_cosetIndicator_eq_finiteColumnTransform
 -- name    : GlobalTheory.T.fourierTransform_cosetIndicator_eq_finiteColumnTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:45.702467+00:00
 -- url     : https://prove2.me/theorems/7dab7cc0-50ed-5a1d-8816-4ef0ed5e081f

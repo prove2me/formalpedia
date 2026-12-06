@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_14.Thm_GlobalTheory_Mem_Col2_GStep_lawBasis_of_ok
 -- name    : GlobalTheory.Mem.Col2.GStep.lawBasis_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:56:18.652492+00:00
 -- url     : https://prove2.me/theorems/9514d5eb-aabc-5fe2-bbc8-da2457815f2d

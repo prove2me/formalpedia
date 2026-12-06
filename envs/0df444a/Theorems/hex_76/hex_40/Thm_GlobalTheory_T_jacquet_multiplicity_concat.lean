@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_40.Thm_GlobalTheory_T_jacquet_multiplicity_concat
 -- name    : GlobalTheory.T.jacquet_multiplicity_concat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:40:55.102487+00:00
 -- url     : https://prove2.me/theorems/7640ca37-90d6-508b-bf7f-21a2cce1817a

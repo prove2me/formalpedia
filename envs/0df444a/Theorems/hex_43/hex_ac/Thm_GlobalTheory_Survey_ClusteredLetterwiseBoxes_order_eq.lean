@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ac.Thm_GlobalTheory_Survey_ClusteredLetterwiseBoxes_order_eq
 -- name    : GlobalTheory.Survey.ClusteredLetterwiseBoxes.order_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:15.107347+00:00
 -- url     : https://prove2.me/theorems/43acca21-4a25-588c-bb2d-a8c33f7f27d1

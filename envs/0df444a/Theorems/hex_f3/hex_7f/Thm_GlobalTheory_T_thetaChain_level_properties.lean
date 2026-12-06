@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7f.Thm_GlobalTheory_T_thetaChain_level_properties
 -- name    : GlobalTheory.T.thetaChain_level_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:19:19.668711+00:00
 -- url     : https://prove2.me/theorems/f37f7a56-177c-5409-b7f3-a09b2c308812

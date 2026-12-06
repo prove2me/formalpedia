@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ab.Thm_GlobalTheory_GKPort_Closure_casimir_kequiv
 -- name    : GlobalTheory.GKPort.Closure.casimir_kequiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:56.528406+00:00
 -- url     : https://prove2.me/theorems/79ab2087-e803-5367-90fb-510da888a409

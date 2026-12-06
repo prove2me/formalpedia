@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_00.Thm_P2M_GlobalTheory_Containment_division_one__a7ffeb9d4791
 -- name    : P2M_GlobalTheory_Containment_division_one__a7ffeb9d4791
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:55:57.671369+00:00
 -- url     : https://prove2.me/theorems/22006a66-b243-50c7-b910-636f55737ea8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_34.Thm_GlobalTheory_SymLevelDatum_redP_add_mul
 -- name    : GlobalTheory.SymLevelDatum.redP_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:18.177078+00:00
 -- url     : https://prove2.me/theorems/1c345271-5496-56ab-9cc7-6c8f08e19ddb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_95.Thm_GlobalTheory_TriangularFrames_lbIso_refine
 -- name    : GlobalTheory.TriangularFrames.lbIso_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:53.824483+00:00
 -- url     : https://prove2.me/theorems/aa954ab1-161e-5dfb-8c4a-c7d1e572e760

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5f.Thm_GlobalTheory_thetaValue_natural
 -- name    : GlobalTheory.thetaValue_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:46:35.793944+00:00
 -- url     : https://prove2.me/theorems/185faa5a-1f19-5cab-ad01-cd6a00190689

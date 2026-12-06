@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_14.Thm_Formalism_L2_KerInert_admissible_second_at_place
 -- name    : Formalism.L2.KerInert.admissible_second_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:25:58.817844+00:00
 -- url     : https://prove2.me/theorems/45140b4e-5711-5b84-bf66-2700b43176f3

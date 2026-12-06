@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_87.Thm_GlobalTheory_T_isVacuum_conj_of_negHermitianSpace
 -- name    : GlobalTheory.T.isVacuum_conj_of_negHermitianSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:19:22.290521+00:00
 -- url     : https://prove2.me/theorems/d5872f0a-832a-5fd6-afc7-3313dabb0270

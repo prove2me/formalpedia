@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f3.Thm_GlobalTheory_ArchRec_BasisChange_adapted_eq
 -- name    : GlobalTheory.ArchRec.BasisChange.adapted_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:29.143531+00:00
 -- url     : https://prove2.me/theorems/27f3dd30-59e1-5995-ac71-0903549007ed

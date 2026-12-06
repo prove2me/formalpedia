@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a7.Thm_GlobalTheory_T_hyperbolic_pair_split_torus
 -- name    : GlobalTheory.T.hyperbolic_pair_split_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:34.110399+00:00
 -- url     : https://prove2.me/theorems/6ca73874-74ad-595e-9216-39af6da38e65

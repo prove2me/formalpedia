@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e1.Thm_GlobalTheory_StdInfChar_exists_ker_sup_range
 -- name    : GlobalTheory.StdInfChar.exists_ker_sup_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:11.965737+00:00
 -- url     : https://prove2.me/theorems/e2e15424-f260-55b8-b588-879aa3646d2a

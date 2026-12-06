@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e9.Thm_GlobalTheory_DcosetCompl_le_spanE_inf
 -- name    : GlobalTheory.DcosetCompl.le_spanE_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:31:24.88306+00:00
 -- url     : https://prove2.me/theorems/ace93dc1-29d5-5cc5-b1bc-d3fd3d69f10a

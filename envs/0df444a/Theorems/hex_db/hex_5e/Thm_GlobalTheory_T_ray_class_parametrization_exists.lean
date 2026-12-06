@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5e.Thm_GlobalTheory_T_ray_class_parametrization_exists
 -- name    : GlobalTheory.T.ray_class_parametrization_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:19.640302+00:00
 -- url     : https://prove2.me/theorems/db5ea4e9-8b80-53a8-aef8-c996f5aee607

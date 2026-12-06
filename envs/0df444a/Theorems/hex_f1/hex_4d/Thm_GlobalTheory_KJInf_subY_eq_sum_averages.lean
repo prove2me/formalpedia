@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4d.Thm_GlobalTheory_KJInf_subY_eq_sum_averages
 -- name    : GlobalTheory.KJInf.subY_eq_sum_averages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:25.212347+00:00
 -- url     : https://prove2.me/theorems/f14d72c1-b090-592c-b278-36f926092fa9

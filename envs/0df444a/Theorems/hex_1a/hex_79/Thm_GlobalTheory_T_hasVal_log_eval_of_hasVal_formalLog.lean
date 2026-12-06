@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_79.Thm_GlobalTheory_T_hasVal_log_eval_of_hasVal_formalLog
 -- name    : GlobalTheory.T.hasVal_log_eval_of_hasVal_formalLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:40.900144+00:00
 -- url     : https://prove2.me/theorems/1a79dd61-424f-5f48-9ae6-0f9f87ec4cf6

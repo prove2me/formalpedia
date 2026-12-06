@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0d.Thm_GlobalTheory_SelfDualFirstProjAny_exists_pair_of_annihilator_any
 -- name    : GlobalTheory.SelfDualFirstProjAny.exists_pair_of_annihilator_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:35:39.664234+00:00
 -- url     : https://prove2.me/theorems/160d8958-8ae9-5cbe-a12b-48712f9eebff

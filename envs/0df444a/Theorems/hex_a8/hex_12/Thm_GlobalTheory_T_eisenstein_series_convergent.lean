@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_12.Thm_GlobalTheory_T_eisenstein_series_convergent
 -- name    : GlobalTheory.T.eisenstein_series_convergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:45:22.440942+00:00
 -- url     : https://prove2.me/theorems/a812ef3e-07e6-5edf-bd33-3fbb14081b3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_19.Thm_GlobalTheory_T_pAdicFrobeniusStickelberger_of_d7_datum
 -- name    : GlobalTheory.T.pAdicFrobeniusStickelberger_of_d7_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:59.484359+00:00
 -- url     : https://prove2.me/theorems/b419e50a-e20d-5a5a-8492-7526ccbc3796

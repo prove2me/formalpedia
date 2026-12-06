@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0b.Thm_GlobalTheory_NormSum_Term_bd_applyAt0
 -- name    : GlobalTheory.NormSum.Term.bd_applyAt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:54:05.418058+00:00
 -- url     : https://prove2.me/theorems/010b165e-ccfd-5e5c-89f8-1d1f09199191

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_37.Thm_GlobalTheory_ThK_Dbl_Ht_normInf_le
 -- name    : GlobalTheory.ThK.Dbl.Ht.normInf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:11.785562+00:00
 -- url     : https://prove2.me/theorems/ab37c040-5bff-574f-8c9e-4f8f949d662f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_GlobalTheory_PolIsoDescent_eq_of_torsion
 -- name    : GlobalTheory.PolIsoDescent.eq_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:11.430175+00:00
 -- url     : https://prove2.me/theorems/bf1c4c0c-007b-5de1-98dc-27810cd3a42a

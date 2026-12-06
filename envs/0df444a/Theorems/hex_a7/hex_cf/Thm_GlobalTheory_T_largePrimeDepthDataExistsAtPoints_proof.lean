@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cf.Thm_GlobalTheory_T_largePrimeDepthDataExistsAtPoints_proof
 -- name    : GlobalTheory.T.largePrimeDepthDataExistsAtPoints_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:17:15.610488+00:00
 -- url     : https://prove2.me/theorems/a7cfbedb-562e-5ed2-b9d7-5ded4165b848

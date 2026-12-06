@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_GlobalTheory_DegLine_deg_VandLine_of_gap
 -- name    : GlobalTheory.DegLine.deg_VandLine_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:34.461025+00:00
 -- url     : https://prove2.me/theorems/b018faa5-b2b1-530b-8aaa-6b872962b297

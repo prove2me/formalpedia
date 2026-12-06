@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ed.Thm_GlobalTheory_TwBridge_Lev_map_sclLat_iff
 -- name    : GlobalTheory.TwBridge.Lev.map_sclLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:34.44647+00:00
 -- url     : https://prove2.me/theorems/2bed068e-0057-574a-8710-acef0457defe

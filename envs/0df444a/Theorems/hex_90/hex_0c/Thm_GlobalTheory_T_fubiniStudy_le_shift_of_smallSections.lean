@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0c.Thm_GlobalTheory_T_fubiniStudy_le_shift_of_smallSections
 -- name    : GlobalTheory.T.fubiniStudy_le_shift_of_smallSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:05:55.240191+00:00
 -- url     : https://prove2.me/theorems/900cdf50-db00-5c6b-8324-508d8a989ef2

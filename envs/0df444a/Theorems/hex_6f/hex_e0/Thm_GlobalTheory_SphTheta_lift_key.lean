@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e0.Thm_GlobalTheory_SphTheta_lift_key
 -- name    : GlobalTheory.SphTheta.lift_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:16.782487+00:00
 -- url     : https://prove2.me/theorems/6fe09fb0-48e6-566b-9470-321a1706357e

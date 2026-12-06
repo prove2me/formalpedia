@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_39.Thm_GlobalTheory_ExportSeries_datumFn_eq_restrict
 -- name    : GlobalTheory.ExportSeries.datumFn_eq_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:46:00.491514+00:00
 -- url     : https://prove2.me/theorems/8e39c9b7-b944-53c2-9364-1069e2193be1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_90.Thm_GlobalTheory_T_jet_bound_log_average_le
 -- name    : GlobalTheory.T.jet_bound_log_average_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:19.671689+00:00
 -- url     : https://prove2.me/theorems/e8903919-1f77-5829-9031-ac604284f7c3

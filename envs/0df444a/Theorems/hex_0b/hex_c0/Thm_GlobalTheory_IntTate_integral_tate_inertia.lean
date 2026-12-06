@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c0.Thm_GlobalTheory_IntTate_integral_tate_inertia
 -- name    : GlobalTheory.IntTate.integral_tate_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:18.943888+00:00
 -- url     : https://prove2.me/theorems/0bc0ac5a-9e0b-572a-83b4-d03e99cf270f

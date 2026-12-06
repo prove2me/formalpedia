@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6e.Thm_GlobalTheory_LevelHecke_MovePair_pc_act_of_mulsF
 -- name    : GlobalTheory.LevelHecke.MovePair.pc_act_of_mulsF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:33.882979+00:00
 -- url     : https://prove2.me/theorems/2b6e3ed5-ebe1-54eb-a35a-3ec91ea1d19f

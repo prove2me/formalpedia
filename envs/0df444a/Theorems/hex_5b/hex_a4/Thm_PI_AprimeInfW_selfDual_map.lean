@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a4.Thm_PI_AprimeInfW_selfDual_map
 -- name    : PI.AprimeInfW.selfDual_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:57:53.172221+00:00
 -- url     : https://prove2.me/theorems/5ba40f51-dd9b-5f42-b8f7-e6889504d51b

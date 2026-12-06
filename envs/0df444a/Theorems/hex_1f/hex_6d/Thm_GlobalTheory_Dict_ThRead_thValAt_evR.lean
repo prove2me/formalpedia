@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6d.Thm_GlobalTheory_Dict_ThRead_thValAt_evR
 -- name    : GlobalTheory.Dict.ThRead.thValAt_evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:04:33.26242+00:00
 -- url     : https://prove2.me/theorems/1f6d01a0-3fe7-55ad-983a-b27638cfa64a

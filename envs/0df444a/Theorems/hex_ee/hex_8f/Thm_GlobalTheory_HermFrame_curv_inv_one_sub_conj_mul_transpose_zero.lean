@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8f.Thm_GlobalTheory_HermFrame_curv_inv_one_sub_conj_mul_transpose_zero
 -- name    : GlobalTheory.HermFrame.curv_inv_one_sub_conj_mul_transpose_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:33.143872+00:00
 -- url     : https://prove2.me/theorems/ee8f0616-2232-5cec-8708-87251f179392

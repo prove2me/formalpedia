@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a7.Thm_Formalism_L2_GlobalTheoryTheory_linkIn_of
 -- name    : Formalism.L2.GlobalTheoryTheory.linkIn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:56:38.488319+00:00
 -- url     : https://prove2.me/theorems/82a720dc-a478-50b2-a602-70644287022e

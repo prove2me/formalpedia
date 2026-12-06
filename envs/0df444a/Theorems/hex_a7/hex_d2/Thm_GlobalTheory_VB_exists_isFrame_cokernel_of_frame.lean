@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d2.Thm_GlobalTheory_VB_exists_isFrame_cokernel_of_frame
 -- name    : GlobalTheory.VB.exists_isFrame_cokernel_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:20.144481+00:00
 -- url     : https://prove2.me/theorems/a7d245a8-983f-5966-a927-db65826db705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_16.Thm_GlobalTheory_T_exists_coupled_tame_inertia_generator
 -- name    : GlobalTheory.T.exists_coupled_tame_inertia_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:47.439856+00:00
 -- url     : https://prove2.me/theorems/841622e3-c0f5-5acf-bd8f-798251da9718

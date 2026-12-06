@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cf.Thm_PositivityTheory_ThKF0_theta_moderate_growth_of_decay
 -- name    : PositivityTheory.ThKF0.theta_moderate_growth_of_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:55.222024+00:00
 -- url     : https://prove2.me/theorems/b8cfee8c-9a69-51ea-a064-db058b914faf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_68.Thm_GlobalTheory_T_exists_heckeKernelScheme_universal_reduced_bases
 -- name    : GlobalTheory.T.exists_heckeKernelScheme_universal_reduced_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:03.579632+00:00
 -- url     : https://prove2.me/theorems/41687c70-a713-5e7e-a14e-1070a66521aa

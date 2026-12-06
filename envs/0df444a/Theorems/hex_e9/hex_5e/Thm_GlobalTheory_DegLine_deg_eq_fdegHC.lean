@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5e.Thm_GlobalTheory_DegLine_deg_eq_fdegHC
 -- name    : GlobalTheory.DegLine.deg_eq_fdegHC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:07:00.817031+00:00
 -- url     : https://prove2.me/theorems/e95e3792-ae63-5d6d-acc5-5e22f71be770

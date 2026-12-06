@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5c.Thm_GlobalTheory_LvT_Built_Box_intAt_of_locTop
 -- name    : GlobalTheory.LvT.Built.Box.intAt_of_locTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:27.214411+00:00
 -- url     : https://prove2.me/theorems/155c2a3b-3aed-5af7-890e-86af804e9b67

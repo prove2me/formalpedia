@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9f.Thm_GlobalTheory_ThetaLocalDomain_main
 -- name    : GlobalTheory.ThetaLocalDomain.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:09:02.822155+00:00
 -- url     : https://prove2.me/theorems/2f9f9fc0-06b7-5465-be5e-1b842e9b12e3

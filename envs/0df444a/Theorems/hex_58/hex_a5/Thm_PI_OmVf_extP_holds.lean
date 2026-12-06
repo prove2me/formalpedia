@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a5.Thm_PI_OmVf_extP_holds
 -- name    : PI.OmVf.extP_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:14.627291+00:00
 -- url     : https://prove2.me/theorems/58a5ee3c-9f5c-5988-95bc-bb7dc7224556

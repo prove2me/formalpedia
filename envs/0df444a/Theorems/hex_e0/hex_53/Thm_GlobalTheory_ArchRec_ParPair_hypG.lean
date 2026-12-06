@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_53.Thm_GlobalTheory_ArchRec_ParPair_hypG
 -- name    : GlobalTheory.ArchRec.ParPair.hypG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:27.889569+00:00
 -- url     : https://prove2.me/theorems/e053bc5a-c99e-585f-8bfe-d9925c37b26c

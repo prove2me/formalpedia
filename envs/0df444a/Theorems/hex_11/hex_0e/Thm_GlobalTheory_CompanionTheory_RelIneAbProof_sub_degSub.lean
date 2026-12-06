@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0e.Thm_GlobalTheory_CompanionTheory_RelIneAbProof_sub_degSub
 -- name    : GlobalTheory.CompanionTheory.RelIneAbProof.sub_degSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:02.911998+00:00
 -- url     : https://prove2.me/theorems/110eccb3-dc0b-5b0b-8a8c-8d8a88c566c2

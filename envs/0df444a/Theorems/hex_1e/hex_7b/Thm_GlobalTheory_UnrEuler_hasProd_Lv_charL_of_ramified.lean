@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7b.Thm_GlobalTheory_UnrEuler_hasProd_Lv_charL_of_ramified
 -- name    : GlobalTheory.UnrEuler.hasProd_Lv_charL_of_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:35.383097+00:00
 -- url     : https://prove2.me/theorems/1e7b4924-d648-52b2-b279-7be675d832af

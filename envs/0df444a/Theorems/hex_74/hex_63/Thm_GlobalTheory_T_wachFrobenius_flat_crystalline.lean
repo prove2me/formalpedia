@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_63.Thm_GlobalTheory_T_wachFrobenius_flat_crystalline
 -- name    : GlobalTheory.T.wachFrobenius_flat_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:18.392488+00:00
 -- url     : https://prove2.me/theorems/746312ba-335a-5221-a09e-976296915e30

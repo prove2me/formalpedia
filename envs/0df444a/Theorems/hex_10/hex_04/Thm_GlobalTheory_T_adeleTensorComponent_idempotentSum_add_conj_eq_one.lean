@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_04.Thm_GlobalTheory_T_adeleTensorComponent_idempotentSum_add_conj_eq_one
 -- name    : GlobalTheory.T.adeleTensorComponent_idempotentSum_add_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:21:53.234283+00:00
 -- url     : https://prove2.me/theorems/10045cfb-fd59-5db1-84c1-a81232e7cc3f

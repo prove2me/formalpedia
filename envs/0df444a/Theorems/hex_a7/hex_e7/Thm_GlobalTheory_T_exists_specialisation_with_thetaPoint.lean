@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e7.Thm_GlobalTheory_T_exists_specialisation_with_thetaPoint
 -- name    : GlobalTheory.T.exists_specialisation_with_thetaPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:05.65698+00:00
 -- url     : https://prove2.me/theorems/a7e73da0-f852-5b58-9d12-37ee71466115

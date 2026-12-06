@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ab.Thm_FunctorialResolution_EmbeddedResolution_TransportedDivisor_isSmoothDivisor_iteratedComap
 -- name    : FunctorialResolution.EmbeddedResolution.TransportedDivisor.isSmoothDivisor_iteratedComap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:49.532296+00:00
 -- url     : https://prove2.me/theorems/22abc505-aec6-5cd0-97e7-561928920a98

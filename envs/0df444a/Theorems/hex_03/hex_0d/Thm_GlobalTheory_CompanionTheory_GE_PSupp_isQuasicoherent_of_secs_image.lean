@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0d.Thm_GlobalTheory_CompanionTheory_GE_PSupp_isQuasicoherent_of_secs_image
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.isQuasicoherent_of_secs_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:17.942251+00:00
 -- url     : https://prove2.me/theorems/030d4c09-c72a-5c36-8772-ae403055bdd2

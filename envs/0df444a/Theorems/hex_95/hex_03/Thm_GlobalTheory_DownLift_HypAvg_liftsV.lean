@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_03.Thm_GlobalTheory_DownLift_HypAvg_liftsV
 -- name    : GlobalTheory.DownLift.HypAvg.liftsV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:07.787455+00:00
 -- url     : https://prove2.me/theorems/95039f85-19b8-5b01-b07b-ed17b038bee3

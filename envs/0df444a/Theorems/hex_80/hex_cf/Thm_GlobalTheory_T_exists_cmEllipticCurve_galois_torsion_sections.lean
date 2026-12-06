@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cf.Thm_GlobalTheory_T_exists_cmEllipticCurve_galois_torsion_sections
 -- name    : GlobalTheory.T.exists_cmEllipticCurve_galois_torsion_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:51.835569+00:00
 -- url     : https://prove2.me/theorems/80cf92d1-32b4-5ef7-b669-18accbc142c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_51.Thm_GlobalTheory_SuppStage_mem_range_leviEmb
 -- name    : GlobalTheory.SuppStage.mem_range_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:19.001095+00:00
 -- url     : https://prove2.me/theorems/5a51aa65-9585-55fc-88fa-471ea9e306e6

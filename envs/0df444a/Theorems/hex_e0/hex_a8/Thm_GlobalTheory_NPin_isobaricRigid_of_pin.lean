@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_GlobalTheory_NPin_isobaricRigid_of_pin
 -- name    : GlobalTheory.NPin.isobaricRigid_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:19.865783+00:00
 -- url     : https://prove2.me/theorems/e0a8edb4-a26d-5c23-a14f-eb60272c4031

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cf.Thm_GlobalTheory_TypeSum_CasBasis_frame_word
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:42.635104+00:00
 -- url     : https://prove2.me/theorems/98cf03c9-d9ed-50dd-af99-5ee3a5b06685

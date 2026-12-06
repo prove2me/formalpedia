@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2f.Thm_GlobalTheory_InertRows_inert_rows
 -- name    : GlobalTheory.InertRows.inert_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:58:39.003253+00:00
 -- url     : https://prove2.me/theorems/5a2fa74a-c30a-5435-8cd6-10fc85ff046f

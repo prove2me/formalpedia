@@ -1,0 +1,66 @@
+-- Prove2me | solution 1 for PositivityTheory.HtPt.Ktw.a73
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T22:05:27.437948+00:00
+-- url     : https://prove2.me/submissions/d1de9a9c-8568-4634-bcd7-2b8c5a7a3aaa
+
+import Mathlib
+import Definitions.hex_a3.hex_3d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt
+import Definitions.hex_ff.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses
+import Definitions.hex_2a.hex_e7.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf
+import Definitions.hex_b4.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric
+import Definitions.hex_07.hex_ef.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_KleimanNefF
+import Definitions.hex_de.hex_79.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfIsSubvarAlt
+import Definitions.hex_ba.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ChartRingOverOneBlockBase
+import Definitions.hex_4d.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsSide
+import Definitions.hex_41.hex_6c.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfIsSubvar
+import Definitions.hex_23.hex_82.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsSumEqOneOfMulEqOne
+import Definitions.hex_78.hex_ec.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsTer
+import Definitions.hex_7e.hex_28.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ZpowMemSubringOfInvMem
+import Definitions.hex_d8.hex_9e.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A28
+import Definitions.hex_15.hex_24.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A53
+import Definitions.hex_f5.hex_bb.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins
+import Theorems.hex_e4.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_PointGenerated_proof_66102a22e900
+import Theorems.hex_ab.hex_32.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_BundleOfDeg_full_327da50055ec
+import Theorems.hex_18.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_ModelDimEq_full_4535df9d3339
+import Theorems.hex_79.hex_18.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_VeryAmpleNefPlusAmple_equiv_a86fac498c7d
+import Theorems.hex_39.hex_94.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_VeryAmpleNefPlusAmple_assembled_3d515e52b99e
+import Theorems.hex_d0.hex_d5.Thm_PositivityTheory_HtPt_Ktw_a39
+import Theorems.hex_f2.hex_a6.Thm_PositivityTheory_HtPt_Ktw_a43
+import Theorems.hex_d5.hex_e6.Thm_PositivityTheory_HtPt_Ktw_a48
+import Theorems.hex_ca.hex_ee.Thm_PositivityTheory_HtPt_Ktw_a51
+import Theorems.hex_1e.hex_a6.Thm_PositivityTheory_HtPt_Ktw_a55
+import Theorems.hex_5b.hex_7c.Thm_PositivityTheory_HtPt_Ktw_a61
+import Theorems.hex_0b.hex_c1.Thm_PositivityTheory_HtPt_Ktw_a62
+import Theorems.hex_6a.hex_85.Thm_PositivityTheory_HtPt_Ktw_a65
+import Theorems.hex_c1.hex_ff.Thm_PositivityTheory_HtPt_Ktw_a71
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+section
+namespace PositivityTheory.HtPt.Ktw
+theorem a72 (hR : GroundTheory.Heights₂.Heights.Kleiman.GenericPointSectionInput.Statement.{0, 0}) :
+    GroundTheory.Heights₂.Heights.Kleiman.VeryAmpleNefPlusAmple.Statement.{0, 0} :=
+  GroundTheory.Heights₂.Heights.Kleiman.VeryAmpleNefPlusAmple.assembled a39 a43 a48 a51 hR (a55 hR) a61 a62
+    GroundTheory.Heights₂.Heights.Kleiman.PointGenerated.proof
+end PositivityTheory.HtPt.Ktw
+end
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.HtPt PositivityTheory.HtPt.Ktw
+theorem solution (hR : GroundTheory.Heights₂.Heights.Kleiman.GenericPointSectionInput.Statement.{0, 0}) :
+    GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.Kleiman2.VeryAmpleNefPlusAmple.Statement := by
+  exact (GroundTheory.Heights₂.Heights.Kleiman.SectionsOverLocalization.VeryAmpleNefPlusAmple.equiv
+    GroundTheory.Heights₂.Heights.Kleiman.SectionsOverLocalization.BundleOfDeg.full a65 a71
+    GroundTheory.Heights₂.Heights.Kleiman.SectionsOverLocalization.ModelDimEq.full).mp (a72 hR)

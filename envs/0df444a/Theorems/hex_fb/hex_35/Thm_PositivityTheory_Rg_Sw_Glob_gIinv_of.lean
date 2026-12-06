@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_35.Thm_PositivityTheory_Rg_Sw_Glob_gIinv_of
 -- name    : PositivityTheory.Rg.Sw.Glob.gIinv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:15.957838+00:00
 -- url     : https://prove2.me/theorems/fb350926-fe24-5333-af1b-817b68c8fee2

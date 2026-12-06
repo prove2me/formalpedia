@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_89.Thm_Formalism_L2_KerInert_MMOnb_isLocONB_of_orthonormal
 -- name    : Formalism.L2.KerInert.MMOnb.isLocONB_of_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:12.915346+00:00
 -- url     : https://prove2.me/theorems/93897b38-31a3-5473-9f24-da05c9098ae2

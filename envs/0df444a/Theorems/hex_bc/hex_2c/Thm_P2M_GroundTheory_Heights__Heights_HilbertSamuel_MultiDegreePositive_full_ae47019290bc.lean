@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_MultiDegreePositive_full_ae47019290bc
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_MultiDegreePositive_full_ae47019290bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:13:52.767485+00:00
 -- url     : https://prove2.me/theorems/bc2cac9a-ba78-5fe1-843a-bc1ffe3f7552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_03.Thm_GlobalTheory_St_WittT_indep_of_dual
 -- name    : GlobalTheory.St.WittT.indep_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:18.513302+00:00
 -- url     : https://prove2.me/theorems/b103f2fe-7b67-56ba-b3b9-c6aa3025d751

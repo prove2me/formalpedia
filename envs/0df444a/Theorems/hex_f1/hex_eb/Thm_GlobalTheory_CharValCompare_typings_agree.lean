@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_eb.Thm_GlobalTheory_CharValCompare_typings_agree
 -- name    : GlobalTheory.CharValCompare.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:16:34.458477+00:00
 -- url     : https://prove2.me/theorems/f1eb3934-dc9e-5a8a-aca6-860bf0799953

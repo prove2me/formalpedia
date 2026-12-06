@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5b.Thm_GlobalTheory_SeeConjReord_exists_frame_reord
 -- name    : GlobalTheory.SeeConjReord.exists_frame_reord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:42.791866+00:00
 -- url     : https://prove2.me/theorems/215bd7c7-3abd-5bad-8427-c89bba087930

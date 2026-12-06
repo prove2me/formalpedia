@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_dc.Thm_GlobalTheory_ThetaLocalDomain_secBGenerates_of_isUnit
 -- name    : GlobalTheory.ThetaLocalDomain.secBGenerates_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:37.38603+00:00
 -- url     : https://prove2.me/theorems/a2dc0ba1-3fc6-54c2-a77f-f66ba74c27c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_88.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_rayRel_of_signs_9c70c89a0a9a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_rayRel_of_signs_9c70c89a0a9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:19.783454+00:00
 -- url     : https://prove2.me/theorems/1f88c6a5-078b-5253-b5c2-39fe680ae7d7

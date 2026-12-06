@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_38.Thm_GlobalTheory_SenMult_lines_of_coeff
 -- name    : GlobalTheory.SenMult.lines_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:05.566936+00:00
 -- url     : https://prove2.me/theorems/4838f97d-9d80-5b6f-8779-b7f27447c956

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8e.Thm_GlobalTheory_CompanionTheory_CatPrism_htpy_spec
 -- name    : GlobalTheory.CompanionTheory.CatPrism.htpy_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:29.663027+00:00
 -- url     : https://prove2.me/theorems/b58e15cd-d80a-5ec6-88bb-7d773194d394

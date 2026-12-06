@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_03.Thm_GlobalTheory_T_integralUnipotent_covolume_finite_bounded
 -- name    : GlobalTheory.T.integralUnipotent_covolume_finite_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:37:07.386662+00:00
 -- url     : https://prove2.me/theorems/dd032a92-e72d-5a0c-a3af-b8fcee55af81

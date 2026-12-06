@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8f.Thm_GlobalTheory_T_unitary_iwasawa_integration_formula_real_place
 -- name    : GlobalTheory.T.unitary_iwasawa_integration_formula_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:35.130798+00:00
 -- url     : https://prove2.me/theorems/058f785b-9598-5577-9b04-57abceba4b79

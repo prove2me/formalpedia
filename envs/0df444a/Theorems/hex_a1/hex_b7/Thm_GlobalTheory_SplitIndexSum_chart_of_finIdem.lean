@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b7.Thm_GlobalTheory_SplitIndexSum_chart_of_finIdem
 -- name    : GlobalTheory.SplitIndexSum.chart_of_finIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:29.168479+00:00
 -- url     : https://prove2.me/theorems/a1b7de83-dac6-5584-af57-45f265577456

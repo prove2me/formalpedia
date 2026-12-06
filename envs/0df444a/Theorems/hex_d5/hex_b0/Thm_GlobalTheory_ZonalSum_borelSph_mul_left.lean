@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b0.Thm_GlobalTheory_ZonalSum_borelSph_mul_left
 -- name    : GlobalTheory.ZonalSum.borelSph_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:52.020041+00:00
 -- url     : https://prove2.me/theorems/d5b00b27-babc-5a55-8bec-af7662d07d9c

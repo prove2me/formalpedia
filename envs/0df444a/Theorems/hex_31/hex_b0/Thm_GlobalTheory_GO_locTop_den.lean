@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b0.Thm_GlobalTheory_GO_locTop_den
 -- name    : GlobalTheory.GO.locTop_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:54:48.225306+00:00
 -- url     : https://prove2.me/theorems/31b07106-554a-5686-85c9-52cd3133a537

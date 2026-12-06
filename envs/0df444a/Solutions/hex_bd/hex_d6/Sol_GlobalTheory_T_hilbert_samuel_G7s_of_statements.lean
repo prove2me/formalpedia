@@ -1,0 +1,73 @@
+-- Prove2me | solution 1 for GlobalTheory.T.hilbert_samuel_G7s_of_statements
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T18:34:37.804926+00:00
+-- url     : https://prove2.me/submissions/2b94a0b7-a749-4ed3-9774-9382608772c3
+
+import Mathlib
+import Definitions.hex_84.hex_c3.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HilbertSamuelG7sOfStatements
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_be.hex_7b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRes
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_07.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith
+import Definitions.hex_1c.hex_ef.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsPieceDegree
+import Definitions.hex_a9.hex_83.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsEmbeddingPieces
+import Definitions.hex_b9.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_Statements
+import Definitions.hex_b0.hex_c8.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown
+import Definitions.hex_ff.hex_cb.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HilbertSamuelG7sOfStatementsStatement
+import Theorems.hex_d2.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_Giv_degreeGeneric_of_degree
+import Theorems.hex_8c.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_Giv_degree_of_system
+import Theorems.hex_d9.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_Small_smallCountUpper_of_moriwaki
+import Theorems.hex_63.hex_6c.Thm_GlobalTheory_T_embedding_pieces_of_intersection_and_resolution
+import Theorems.hex_fb.hex_3f.Thm_P2M_GlobalTheory_T_packing__7035a89c5d2c
+import Theorems.hex_f9.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeNefDual_proof_9a95d450165e
+import Theorems.hex_f1.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_EmbeddingWeight_proof_b2c9ea2c170a
+import Theorems.hex_d3.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NonvanishingDense_full_2bef73e25aa8
+import Theorems.hex_68.hex_9d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwistIntersectionAnyDegree_proof_ecc15e9fc89c
+import Theorems.hex_26.hex_f9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwistMetric_proof_f53476e52f1d
+import Theorems.hex_6f.hex_c5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_UnitApprox_proof_4d9665342e8d
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+set_option maxHeartbeats 1000000
+
+section
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.Small Filter Topology
+set_option maxHeartbeats 1000000
+theorem _root_.GlobalTheory.T.hodge_index_implies_height_bound : MoriwakiHSStatement → ArithmeticHilbertSamuelUpperBound := by
+  first | exact @GlobalTheory.CompanionTheory.Ar.Small.smallCountUpper_of_moriwaki | exact GlobalTheory.CompanionTheory.Ar.Small.smallCountUpper_of_moriwaki | (intros; apply GlobalTheory.CompanionTheory.Ar.Small.smallCountUpper_of_moriwaki <;> assumption)
+end
+section
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry Filter Topology NumberField
+namespace GlobalTheory.CompanionTheory.Ar.Giv
+theorem smallSections_upper_of_moriwaki :
+    ReciprocityTheory.ChartRestriction.G.Geo.ArithIntersectionSystemStatement → ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiHSStatement →
+      ReciprocityTheory.ChartRestriction.G.Geo.ResK.ResKStatement → ArithmeticHilbertSamuelUpperBoundNumberField := by
+  intro hAIS hHS hRes
+  have hDG : GroundTheory.Heights₂.Heights.Inter.DegreeGeneric.Statement :=
+    degreeGeneric_of_degree (degree_of_system hAIS)
+  have a0 := GroundTheory.Heights₂.Heights.HilbertSamuel.TwistIntersectionAnyDegree.proof (GlobalTheory.T.embedding_pieces_of_intersection_and_resolution hAIS hRes) hDG
+  have a1 := GroundTheory.Heights₂.Heights.HilbertSamuel.TwistMetric.proof
+    GroundTheory.Heights₂.Heights.HilbertSamuel.EmbeddingWeight.proof a0
+  exact GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeNefDual.proof (GlobalTheory.T.hodge_index_implies_height_bound hHS) GlobalTheory.T.packing'
+    GroundTheory.Heights₂.Heights.HilbertSamuel.UnitApprox.proof
+    GroundTheory.Heights₂.Heights.HilbertSamuel.NonvanishingDense.full a1
+end GlobalTheory.CompanionTheory.Ar.Giv
+end
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry Filter Topology NumberField
+set_option maxHeartbeats 1000000
+theorem solution : ReciprocityTheory.ChartRestriction.G.Geo.ArithIntersectionSystemStatement → ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiHSStatement → ReciprocityTheory.ChartRestriction.G.Geo.ResK.ResKStatement → ArithmeticHilbertSamuelUpperBoundNumberField := by
+  first | exact @GlobalTheory.CompanionTheory.Ar.Giv.smallSections_upper_of_moriwaki | exact GlobalTheory.CompanionTheory.Ar.Giv.smallSections_upper_of_moriwaki | (intros; apply GlobalTheory.CompanionTheory.Ar.Giv.smallSections_upper_of_moriwaki <;> assumption)

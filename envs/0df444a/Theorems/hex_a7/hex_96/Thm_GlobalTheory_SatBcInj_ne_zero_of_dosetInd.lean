@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_96.Thm_GlobalTheory_SatBcInj_ne_zero_of_dosetInd
 -- name    : GlobalTheory.SatBcInj.ne_zero_of_dosetInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:49:30.944558+00:00
 -- url     : https://prove2.me/theorems/a7969829-227b-5cf0-b777-a62b9df47de6

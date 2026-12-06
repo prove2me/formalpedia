@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4f.Thm_LevelTowerAlt_Gram_exists_gram
 -- name    : LevelTowerAlt.Gram.exists_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:01.701391+00:00
 -- url     : https://prove2.me/theorems/e34f1c96-08a8-5783-b5eb-34cf91329c40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d9.Thm_GlobalTheory_RegSch_Inhab_eq_zero_of_rat
 -- name    : GlobalTheory.RegSch.Inhab.eq_zero_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:02.483384+00:00
 -- url     : https://prove2.me/theorems/09d96cff-3903-5a4c-bd54-a57cc3898a92

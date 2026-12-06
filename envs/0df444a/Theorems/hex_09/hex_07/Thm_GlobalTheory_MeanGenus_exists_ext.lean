@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_07.Thm_GlobalTheory_MeanGenus_exists_ext
 -- name    : GlobalTheory.MeanGenus.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:18.467376+00:00
 -- url     : https://prove2.me/theorems/09071faa-eef5-5846-858d-5265a38ec912

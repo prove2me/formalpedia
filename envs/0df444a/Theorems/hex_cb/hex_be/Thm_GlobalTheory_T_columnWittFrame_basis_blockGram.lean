@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_be.Thm_GlobalTheory_T_columnWittFrame_basis_blockGram
 -- name    : GlobalTheory.T.columnWittFrame_basis_blockGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:15:46.791345+00:00
 -- url     : https://prove2.me/theorems/cbbe305a-e096-5022-902d-0cf81babcef7

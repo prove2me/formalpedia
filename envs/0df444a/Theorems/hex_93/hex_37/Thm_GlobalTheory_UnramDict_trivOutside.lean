@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_37.Thm_GlobalTheory_UnramDict_trivOutside
 -- name    : GlobalTheory.UnramDict.trivOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:19.010771+00:00
 -- url     : https://prove2.me/theorems/93373045-c999-5fd5-9dd5-0f6fb7684e12

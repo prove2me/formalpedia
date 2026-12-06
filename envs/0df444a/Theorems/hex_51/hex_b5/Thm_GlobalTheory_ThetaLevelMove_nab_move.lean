@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b5.Thm_GlobalTheory_ThetaLevelMove_nab_move
 -- name    : GlobalTheory.ThetaLevelMove.nab_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:06.973531+00:00
 -- url     : https://prove2.me/theorems/51b51305-fe91-5598-a159-e51593b5cf1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_dd.Thm_GlobalTheory_BranchNorm_coefOne_xi
 -- name    : GlobalTheory.BranchNorm.coefOne_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:29:43.563816+00:00
 -- url     : https://prove2.me/theorems/2edda5dd-4a73-5ea4-8873-7557c46f7bf4

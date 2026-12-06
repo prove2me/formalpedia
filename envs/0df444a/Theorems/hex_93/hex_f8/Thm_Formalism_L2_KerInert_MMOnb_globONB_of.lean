@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f8.Thm_Formalism_L2_KerInert_MMOnb_globONB_of
 -- name    : Formalism.L2.KerInert.MMOnb.globONB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:18:03.304653+00:00
 -- url     : https://prove2.me/theorems/93f823da-382e-5886-999b-0ec2c39cdb48

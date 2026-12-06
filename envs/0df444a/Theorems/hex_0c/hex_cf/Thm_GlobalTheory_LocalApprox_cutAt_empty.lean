@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_cf.Thm_GlobalTheory_LocalApprox_cutAt_empty
 -- name    : GlobalTheory.LocalApprox.cutAt_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:41:49.950485+00:00
 -- url     : https://prove2.me/theorems/0ccf1501-6984-5717-b159-8eb5cf04db46

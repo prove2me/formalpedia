@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_52.Thm_GlobalTheory_T_exists_transition_map_raised_models
 -- name    : GlobalTheory.T.exists_transition_map_raised_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:22.449651+00:00
 -- url     : https://prove2.me/theorems/31524027-c2c5-557a-9502-c740c4f63d4b

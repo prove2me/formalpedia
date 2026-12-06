@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_14.Thm_GlobalTheory_T_runDepthData_laws_and_finite_local_depth
 -- name    : GlobalTheory.T.runDepthData_laws_and_finite_local_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:44.00462+00:00
 -- url     : https://prove2.me/theorems/331413b3-24cd-5414-997d-216d035c0110

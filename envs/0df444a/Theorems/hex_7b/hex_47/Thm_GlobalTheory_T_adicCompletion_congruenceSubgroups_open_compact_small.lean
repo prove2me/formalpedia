@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_47.Thm_GlobalTheory_T_adicCompletion_congruenceSubgroups_open_compact_small
 -- name    : GlobalTheory.T.adicCompletion_congruenceSubgroups_open_compact_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:27:04.41471+00:00
 -- url     : https://prove2.me/theorems/7b47b580-df97-51da-9894-834f0d1e0650

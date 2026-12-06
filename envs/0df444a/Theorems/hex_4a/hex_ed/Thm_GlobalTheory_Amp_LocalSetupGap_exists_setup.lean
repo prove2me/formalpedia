@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ed.Thm_GlobalTheory_Amp_LocalSetupGap_exists_setup
 -- name    : GlobalTheory.Amp.LocalSetupGap.exists_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:22.348282+00:00
 -- url     : https://prove2.me/theorems/4aed2ceb-3cf8-5db4-a3c9-1f026f03a75d

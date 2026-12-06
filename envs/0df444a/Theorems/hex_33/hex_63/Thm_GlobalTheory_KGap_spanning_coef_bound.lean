@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_63.Thm_GlobalTheory_KGap_spanning_coef_bound
 -- name    : GlobalTheory.KGap.spanning_coef_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:01:19.008064+00:00
 -- url     : https://prove2.me/theorems/336356b3-b749-5fb3-ada5-ea36e0505d6b

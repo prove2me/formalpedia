@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fa.Thm_OtterAMM_TwoSided_fact_25
 -- name    : OtterAMM.TwoSided.fact_25
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:47:00.452198+00:00
 -- url     : https://prove2.me/theorems/15fa3f1d-7ff4-4c52-9405-f87b189a6c09

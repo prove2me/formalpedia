@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7c.Thm_GlobalTheory_KerWt_atPos_prod
 -- name    : GlobalTheory.KerWt.atPos_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:21.600406+00:00
 -- url     : https://prove2.me/theorems/e87c0be1-c89c-5d2f-9986-836eae48eda4

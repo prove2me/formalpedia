@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2b.Thm_GlobalTheory_T_weilRepresentation_split_support_projects_vacuum
 -- name    : GlobalTheory.T.weilRepresentation_split_support_projects_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:06:49.179929+00:00
 -- url     : https://prove2.me/theorems/332b365e-f31a-5a18-9e54-526732d9959d

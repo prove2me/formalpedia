@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_54.Thm_GlobalTheory_T_weakCompatibility_of_realRowSide_adelicChain
 -- name    : GlobalTheory.T.weakCompatibility_of_realRowSide_adelicChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:12.210427+00:00
 -- url     : https://prove2.me/theorems/a9542257-e556-5521-bd4e-455949fd3895

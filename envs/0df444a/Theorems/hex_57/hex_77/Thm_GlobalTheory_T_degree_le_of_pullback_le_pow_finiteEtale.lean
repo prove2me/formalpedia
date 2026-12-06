@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_77.Thm_GlobalTheory_T_degree_le_of_pullback_le_pow_finiteEtale
 -- name    : GlobalTheory.T.degree_le_of_pullback_le_pow_finiteEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:03.792691+00:00
 -- url     : https://prove2.me/theorems/57777540-30fe-5183-87e8-013a6eaf0847

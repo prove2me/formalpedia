@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c2.Thm_GlobalTheory_T_heckeStable_of_heckeFrame_polynomial_action
 -- name    : GlobalTheory.T.heckeStable_of_heckeFrame_polynomial_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:14.000359+00:00
 -- url     : https://prove2.me/theorems/2ec206cf-be6c-588d-a092-9a20c1e2b4b1

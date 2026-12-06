@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f1.Thm_GlobalTheory_TiltDiv_flat_pow_natDegree_eq_mul_unit
 -- name    : GlobalTheory.TiltDiv.flat_pow_natDegree_eq_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:30.564931+00:00
 -- url     : https://prove2.me/theorems/34f1c2ef-e8a4-5d9d-9c29-94f2f8dd6baa

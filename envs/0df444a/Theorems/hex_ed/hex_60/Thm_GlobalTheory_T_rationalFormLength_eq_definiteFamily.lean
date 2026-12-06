@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_60.Thm_GlobalTheory_T_rationalFormLength_eq_definiteFamily
 -- name    : GlobalTheory.T.rationalFormLength_eq_definiteFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:18.534241+00:00
 -- url     : https://prove2.me/theorems/ed60b963-8601-5f69-afe8-641dbd9be35e

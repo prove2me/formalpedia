@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6d.Thm_GlobalTheory_T_exists_unitaryTorus_traceForm_of_hermitian
 -- name    : GlobalTheory.T.exists_unitaryTorus_traceForm_of_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:10.972259+00:00
 -- url     : https://prove2.me/theorems/926d5fe0-e7c1-5dfe-b9a8-08d129c9a663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5e.Thm_GlobalTheory_FrameSpanLat_inf_span_eq
 -- name    : GlobalTheory.FrameSpanLat.inf_span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:25.978842+00:00
 -- url     : https://prove2.me/theorems/e55ed988-613a-571a-ad96-e5eda3901e05

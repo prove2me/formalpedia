@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_48.Thm_GlobalTheory_T_isGlueBaseData_of_isAdelicGlueVector
 -- name    : GlobalTheory.T.isGlueBaseData_of_isAdelicGlueVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:34.91474+00:00
 -- url     : https://prove2.me/theorems/ca489602-9785-5868-a963-3ab3efde8d19

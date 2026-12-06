@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_GlobalTheory_T_discrete_series_test_function_trace
 -- name    : GlobalTheory.T.discrete_series_test_function_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:48:04.407686+00:00
 -- url     : https://prove2.me/theorems/fad88422-73a7-53f5-8d53-452c9f53343b

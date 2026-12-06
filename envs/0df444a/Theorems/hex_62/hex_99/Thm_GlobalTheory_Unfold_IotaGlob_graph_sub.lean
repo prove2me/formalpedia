@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_99.Thm_GlobalTheory_Unfold_IotaGlob_graph_sub
 -- name    : GlobalTheory.Unfold.IotaGlob.graph_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:53:30.177748+00:00
 -- url     : https://prove2.me/theorems/6299dc45-6215-50b8-838f-f57661b8c541

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ca.Thm_GlobalTheory_T_adelicIsometry_transport_unique_mod_stabilizer
 -- name    : GlobalTheory.T.adelicIsometry_transport_unique_mod_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:23.184871+00:00
 -- url     : https://prove2.me/theorems/48cac982-0d5a-5a46-ba9a-7c67cf26a00c

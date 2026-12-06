@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8f.Thm_GlobalTheory_AbLaw_exists_basis_sec_of_isDiscreteValuationRing
 -- name    : GlobalTheory.AbLaw.exists_basis_sec_of_isDiscreteValuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:12:11.608484+00:00
 -- url     : https://prove2.me/theorems/db8fea53-3bb5-59ad-b238-2e19ff190576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4e.Thm_GlobalTheory_TypeAsm_LatticeOrthogonalComplement_quotEquiv
 -- name    : GlobalTheory.TypeAsm.LatticeOrthogonalComplement.quotEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:55:02.887221+00:00
 -- url     : https://prove2.me/theorems/114eaabe-2096-5b0d-b4aa-38bcc6deb69e

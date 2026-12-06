@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_32.Thm_GlobalTheory_Mem_Col2_LevTwist_stepZeroHermitianLevel_uniformiser_kills_values
 -- name    : GlobalTheory.Mem.Col2.LevTwist.stepZeroHermitianLevel_uniformiser_kills_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:53.506497+00:00
 -- url     : https://prove2.me/theorems/c932dc75-100d-5378-895e-283c19bfbeba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3c.Thm_GlobalTheory_T_scaledThetaLattice_le_supLattice_every_weight
 -- name    : GlobalTheory.T.scaledThetaLattice_le_supLattice_every_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:18.152733+00:00
 -- url     : https://prove2.me/theorems/fd3cd037-fdef-5901-a186-f6e0be09c51b

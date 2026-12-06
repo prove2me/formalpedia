@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_35.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_ell_muP
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.ell_muP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:37:03.832921+00:00
 -- url     : https://prove2.me/theorems/8435d37c-343a-5432-b1ed-3f9bb3759f25

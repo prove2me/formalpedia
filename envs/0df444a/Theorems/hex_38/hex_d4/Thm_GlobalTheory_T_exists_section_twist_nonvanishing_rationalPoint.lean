@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d4.Thm_GlobalTheory_T_exists_section_twist_nonvanishing_rationalPoint
 -- name    : GlobalTheory.T.exists_section_twist_nonvanishing_rationalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:18.244158+00:00
 -- url     : https://prove2.me/theorems/38d4cd92-8a2a-5a56-a16e-c92abc4bff07

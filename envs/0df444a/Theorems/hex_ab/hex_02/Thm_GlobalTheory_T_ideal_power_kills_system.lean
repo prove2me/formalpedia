@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_02.Thm_GlobalTheory_T_ideal_power_kills_system
 -- name    : GlobalTheory.T.ideal_power_kills_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:31.489488+00:00
 -- url     : https://prove2.me/theorems/ab02a5cb-7bdd-5885-a143-eeda6f29d6e8

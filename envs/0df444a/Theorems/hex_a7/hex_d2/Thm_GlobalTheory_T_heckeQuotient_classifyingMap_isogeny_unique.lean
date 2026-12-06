@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d2.Thm_GlobalTheory_T_heckeQuotient_classifyingMap_isogeny_unique
 -- name    : GlobalTheory.T.heckeQuotient_classifyingMap_isogeny_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:40:38.419302+00:00
 -- url     : https://prove2.me/theorems/a7d2e714-edd7-52ea-aa30-c02125f8537c

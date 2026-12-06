@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_db.Thm_GlobalTheory_Mem_Col2_TypeLev_rdLev_of_reads
 -- name    : GlobalTheory.Mem.Col2.TypeLev.rdLev_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:25:03.004492+00:00
 -- url     : https://prove2.me/theorems/6ddbaaa1-87a1-5e97-8509-b24c050d7b11

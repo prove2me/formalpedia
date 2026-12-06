@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_86.Thm_GlobalTheory_KFinCuspApprox_isCuspFun_avgN
 -- name    : GlobalTheory.KFinCuspApprox.isCuspFun_avgN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:59.398577+00:00
 -- url     : https://prove2.me/theorems/c686823b-9f48-5e19-a662-30fbfb1d64a2

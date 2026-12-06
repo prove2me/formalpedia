@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ed.Thm_GlobalTheory_T_diamondOperators_on_charts
 -- name    : GlobalTheory.T.diamondOperators_on_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:37.883562+00:00
 -- url     : https://prove2.me/theorems/09edf089-f48a-56dc-ae27-c1bf90788e49

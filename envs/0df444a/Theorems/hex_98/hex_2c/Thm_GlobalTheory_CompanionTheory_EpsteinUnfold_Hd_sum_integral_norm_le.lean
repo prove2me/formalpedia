@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2c.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_sum_integral_norm_le
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.sum_integral_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:53:07.142628+00:00
 -- url     : https://prove2.me/theorems/982c7a27-acc1-5bea-b7de-b2b27e7e3e49

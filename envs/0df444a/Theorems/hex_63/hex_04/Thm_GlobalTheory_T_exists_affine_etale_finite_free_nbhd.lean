@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_04.Thm_GlobalTheory_T_exists_affine_etale_finite_free_nbhd
 -- name    : GlobalTheory.T.exists_affine_etale_finite_free_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:33:02.64584+00:00
 -- url     : https://prove2.me/theorems/63046f3f-50f2-532a-8c89-a813f955d63e

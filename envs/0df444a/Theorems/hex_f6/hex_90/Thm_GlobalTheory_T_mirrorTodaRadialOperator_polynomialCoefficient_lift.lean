@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_90.Thm_GlobalTheory_T_mirrorTodaRadialOperator_polynomialCoefficient_lift
 -- name    : GlobalTheory.T.mirrorTodaRadialOperator_polynomialCoefficient_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:59.356969+00:00
 -- url     : https://prove2.me/theorems/f69065c3-73f1-5745-82fb-86372743b7e0

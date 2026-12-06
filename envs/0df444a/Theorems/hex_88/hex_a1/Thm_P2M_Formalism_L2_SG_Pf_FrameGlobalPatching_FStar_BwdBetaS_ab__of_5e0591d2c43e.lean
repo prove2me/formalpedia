@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a1.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BwdBetaS_ab__of_5e0591d2c43e
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BwdBetaS_ab__of_5e0591d2c43e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:19:31.095852+00:00
 -- url     : https://prove2.me/theorems/88a1785e-7af5-5084-aaaf-bfea3b34b60f

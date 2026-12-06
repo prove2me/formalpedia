@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_MartOT_Curtain_theorem_4_21
 -- name    : MartOT.Curtain.theorem_4_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:19:49.908089+00:00
 -- url     : https://prove2.me/theorems/fc24fdae-6db2-4373-ac6b-064a8e1ece55

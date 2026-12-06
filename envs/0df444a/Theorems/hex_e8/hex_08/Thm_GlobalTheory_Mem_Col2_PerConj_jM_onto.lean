@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_08.Thm_GlobalTheory_Mem_Col2_PerConj_jM_onto
 -- name    : GlobalTheory.Mem.Col2.PerConj.jM_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:54.98146+00:00
 -- url     : https://prove2.me/theorems/e808b3d4-7f02-5fd1-9501-8cac7a315a98

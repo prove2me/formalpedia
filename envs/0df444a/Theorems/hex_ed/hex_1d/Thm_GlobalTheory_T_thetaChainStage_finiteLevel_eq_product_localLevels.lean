@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1d.Thm_GlobalTheory_T_thetaChainStage_finiteLevel_eq_product_localLevels
 -- name    : GlobalTheory.T.thetaChainStage_finiteLevel_eq_product_localLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:44:53.151333+00:00
 -- url     : https://prove2.me/theorems/ed1d1c01-071f-5885-9f02-c22e702f7d4e

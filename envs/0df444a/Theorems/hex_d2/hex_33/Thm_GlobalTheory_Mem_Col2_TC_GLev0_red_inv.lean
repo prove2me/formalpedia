@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_33.Thm_GlobalTheory_Mem_Col2_TC_GLev0_red_inv
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.red_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:16:58.394752+00:00
 -- url     : https://prove2.me/theorems/d2339a23-f2c3-5dd7-ad81-54c40493968c

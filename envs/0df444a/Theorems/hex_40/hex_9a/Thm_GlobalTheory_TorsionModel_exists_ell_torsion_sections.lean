@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9a.Thm_GlobalTheory_TorsionModel_exists_ell_torsion_sections
 -- name    : GlobalTheory.TorsionModel.exists_ell_torsion_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:30.297511+00:00
 -- url     : https://prove2.me/theorems/409a3d61-245f-5f05-8e03-49fca0ac8e19

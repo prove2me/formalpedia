@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7f.Thm_GlobalTheory_WeilSupBound_uniform_level_pair
 -- name    : GlobalTheory.WeilSupBound.uniform_level_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:04.452712+00:00
 -- url     : https://prove2.me/theorems/057f6cca-faad-5023-a6a2-3a0282accfa9

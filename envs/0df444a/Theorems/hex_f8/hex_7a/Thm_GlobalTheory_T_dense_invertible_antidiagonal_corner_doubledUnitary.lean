@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7a.Thm_GlobalTheory_T_dense_invertible_antidiagonal_corner_doubledUnitary
 -- name    : GlobalTheory.T.dense_invertible_antidiagonal_corner_doubledUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:27:49.832005+00:00
 -- url     : https://prove2.me/theorems/f87a1422-ad4e-5523-9c34-a42ba6fcf762

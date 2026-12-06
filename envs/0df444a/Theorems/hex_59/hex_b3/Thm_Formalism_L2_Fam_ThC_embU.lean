@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b3.Thm_Formalism_L2_Fam_ThC_embU
 -- name    : Formalism.L2.Fam.ThC.embU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:13:59.697459+00:00
 -- url     : https://prove2.me/theorems/59b3be72-a8f5-5c0a-a383-93cf78ecea89

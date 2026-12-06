@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_31.Thm_GlobalTheory_CompanionTheory_RelSym_exists_centraliser
 -- name    : GlobalTheory.CompanionTheory.RelSym.exists_centraliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:59.761853+00:00
 -- url     : https://prove2.me/theorems/f431f1bb-dd34-53ac-ae67-161194fe027f

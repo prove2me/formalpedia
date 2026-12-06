@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_45.Thm_GlobalTheory_SmulMemOfIsLattice_exists_smul_mem_of_isLattice
 -- name    : GlobalTheory.SmulMemOfIsLattice.exists_smul_mem_of_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:29.991187+00:00
 -- url     : https://prove2.me/theorems/07459068-b94b-51e9-8e8d-1ef1d12bbb09

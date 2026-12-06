@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_43.Thm_GlobalTheory_ArcCM_killQ_of_gamAt
 -- name    : GlobalTheory.ArcCM.killQ_of_gamAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:10:32.682408+00:00
 -- url     : https://prove2.me/theorems/f44352fd-e043-5c48-8f08-efe91ffee2ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d1.Thm_GlobalTheory_T_unitaryScalar_eq_one_mod_of_fixes_simple_module
 -- name    : GlobalTheory.T.unitaryScalar_eq_one_mod_of_fixes_simple_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:03.732117+00:00
 -- url     : https://prove2.me/theorems/24d118ea-500c-5e00-bc67-bf0f42108cd2

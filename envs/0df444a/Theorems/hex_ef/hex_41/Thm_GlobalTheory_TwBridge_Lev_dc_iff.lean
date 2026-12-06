@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_41.Thm_GlobalTheory_TwBridge_Lev_dc_iff
 -- name    : GlobalTheory.TwBridge.Lev.dc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:52.064395+00:00
 -- url     : https://prove2.me/theorems/ef412730-35c1-5a6f-8080-cd8aa3af8c4f

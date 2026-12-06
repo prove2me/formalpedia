@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1f.Thm_GlobalTheory_PlaceLetters_caseA
 -- name    : GlobalTheory.PlaceLetters.caseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:25.251548+00:00
 -- url     : https://prove2.me/theorems/6b1fad92-6639-5858-b774-952d3ba13a68

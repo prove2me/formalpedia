@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_66.Thm_GlobalTheory_StdPar_isClosed_levi
 -- name    : GlobalTheory.StdPar.isClosed_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:24.091946+00:00
 -- url     : https://prove2.me/theorems/046678fa-6a8e-5a17-8087-455e58df685a

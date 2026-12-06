@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_71.Thm_Formalism_L2_DIV_nablaLeVV_holds
 -- name    : Formalism.L2.DIV.nablaLeVV_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T10:54:05.61832+00:00
 -- url     : https://prove2.me/theorems/b471e988-f4f2-5325-9e74-82c79c42ef82

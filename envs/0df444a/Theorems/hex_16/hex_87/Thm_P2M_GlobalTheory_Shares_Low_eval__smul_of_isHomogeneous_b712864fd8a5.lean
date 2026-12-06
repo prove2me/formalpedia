@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_87.Thm_P2M_GlobalTheory_Shares_Low_eval__smul_of_isHomogeneous_b712864fd8a5
 -- name    : P2M_GlobalTheory_Shares_Low_eval__smul_of_isHomogeneous_b712864fd8a5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.703018+00:00
 -- url     : https://prove2.me/theorems/16871b5c-7a6b-5849-addd-5f615f5771d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3b.Thm_GlobalTheory_T_integral_idempotent_mul_of_unit_topBlock_reductions
 -- name    : GlobalTheory.T.integral_idempotent_mul_of_unit_topBlock_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:29:49.76816+00:00
 -- url     : https://prove2.me/theorems/333b806c-5856-5110-ace8-acf167198670

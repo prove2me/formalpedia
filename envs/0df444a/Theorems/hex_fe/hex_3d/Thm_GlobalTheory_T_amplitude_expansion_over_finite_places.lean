@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3d.Thm_GlobalTheory_T_amplitude_expansion_over_finite_places
 -- name    : GlobalTheory.T.amplitude_expansion_over_finite_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:31:16.230141+00:00
 -- url     : https://prove2.me/theorems/fe3d6519-d3de-5901-8da6-12cf557e850c

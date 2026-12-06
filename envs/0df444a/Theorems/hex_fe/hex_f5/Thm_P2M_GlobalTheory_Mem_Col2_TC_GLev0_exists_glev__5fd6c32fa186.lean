@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_P2M_GlobalTheory_Mem_Col2_TC_GLev0_exists_glev__5fd6c32fa186
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_GLev0_exists_glev__5fd6c32fa186
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:02.103515+00:00
 -- url     : https://prove2.me/theorems/fef5e943-cb31-5933-818e-6bd74cec4ee2

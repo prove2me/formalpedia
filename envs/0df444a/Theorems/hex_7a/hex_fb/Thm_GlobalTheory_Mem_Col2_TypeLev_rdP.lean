@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fb.Thm_GlobalTheory_Mem_Col2_TypeLev_rdP
 -- name    : GlobalTheory.Mem.Col2.TypeLev.rdP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:40:45.413029+00:00
 -- url     : https://prove2.me/theorems/7afb5a76-eadb-5ead-9a33-e49f81fd9555

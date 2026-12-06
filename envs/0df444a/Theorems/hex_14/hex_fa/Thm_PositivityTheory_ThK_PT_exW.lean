@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fa.Thm_PositivityTheory_ThK_PT_exW
 -- name    : PositivityTheory.ThK.PT.exW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:48:43.343395+00:00
 -- url     : https://prove2.me/theorems/14fac8e6-afbb-56c3-8c35-2bc0e0410841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_49.Thm_GlobalTheory_ThetaMove_om_theta_eq_smul
 -- name    : GlobalTheory.ThetaMove.om_theta_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:31.205571+00:00
 -- url     : https://prove2.me/theorems/38490cd1-9aee-5314-9b0d-0b51a8b206bb

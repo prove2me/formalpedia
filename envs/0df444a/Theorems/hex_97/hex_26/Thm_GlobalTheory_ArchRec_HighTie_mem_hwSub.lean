@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_26.Thm_GlobalTheory_ArchRec_HighTie_mem_hwSub
 -- name    : GlobalTheory.ArchRec.HighTie.mem_hwSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:28.749338+00:00
 -- url     : https://prove2.me/theorems/9726a187-e9ef-55e2-a1b0-9eaa8451a439

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_be.Thm_GlobalTheory_T_exists_weight_bruhat_fundamental_domain_centralizer
 -- name    : GlobalTheory.T.exists_weight_bruhat_fundamental_domain_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:03.496698+00:00
 -- url     : https://prove2.me/theorems/4bbe054b-6897-5a9f-9d31-2da181044b32

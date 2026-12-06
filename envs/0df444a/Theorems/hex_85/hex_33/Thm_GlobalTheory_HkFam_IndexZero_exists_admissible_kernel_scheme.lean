@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_33.Thm_GlobalTheory_HkFam_IndexZero_exists_admissible_kernel_scheme
 -- name    : GlobalTheory.HkFam.IndexZero.exists_admissible_kernel_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:34.350334+00:00
 -- url     : https://prove2.me/theorems/8533c0d0-9877-5ec9-9147-d052ee7fc4ce

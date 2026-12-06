@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_32.Thm_GlobalTheory_T_card_stabilizer_innerDatum_rowDoubleCoset
 -- name    : GlobalTheory.T.card_stabilizer_innerDatum_rowDoubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:27:45.600321+00:00
 -- url     : https://prove2.me/theorems/0432cc32-383d-5513-85fb-1f20aa1924c4

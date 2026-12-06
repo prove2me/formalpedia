@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_61.Thm_GlobalTheory_Mass_RowMean_card_classes
 -- name    : GlobalTheory.Mass.RowMean.card_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:29.453042+00:00
 -- url     : https://prove2.me/theorems/3e615636-3efd-5f6a-ba7b-dd5289192bf6

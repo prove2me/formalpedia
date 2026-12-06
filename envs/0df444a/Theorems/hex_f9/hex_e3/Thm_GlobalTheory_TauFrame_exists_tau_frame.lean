@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e3.Thm_GlobalTheory_TauFrame_exists_tau_frame
 -- name    : GlobalTheory.TauFrame.exists_tau_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:23.413151+00:00
 -- url     : https://prove2.me/theorems/f9e35c9f-d20e-5502-8583-5e6e07f3bc25

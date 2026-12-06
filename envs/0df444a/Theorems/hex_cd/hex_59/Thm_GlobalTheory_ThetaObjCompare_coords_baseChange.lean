@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_59.Thm_GlobalTheory_ThetaObjCompare_coords_baseChange
 -- name    : GlobalTheory.ThetaObjCompare.coords_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:38.675323+00:00
 -- url     : https://prove2.me/theorems/cd594596-d6b0-5f82-a354-1f27d06a0234

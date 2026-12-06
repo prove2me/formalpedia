@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1d.Thm_GlobalTheory_T_exists_coeff_ne_zero_of_fourierJacobi_arcDatum
 -- name    : GlobalTheory.T.exists_coeff_ne_zero_of_fourierJacobi_arcDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:32:02.460278+00:00
 -- url     : https://prove2.me/theorems/131d4ab6-adb7-571c-93d6-bbeeeec77113

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_93.Thm_GlobalTheory_Mem_Col2_ChiFinTop_chi_top_root_rat
 -- name    : GlobalTheory.Mem.Col2.ChiFinTop.chi_top_root_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:37.5978+00:00
 -- url     : https://prove2.me/theorems/69935a03-b2e2-5856-8bfa-2004b9a634e0

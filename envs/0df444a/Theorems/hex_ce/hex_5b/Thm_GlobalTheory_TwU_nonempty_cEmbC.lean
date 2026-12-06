@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5b.Thm_GlobalTheory_TwU_nonempty_cEmbC
 -- name    : GlobalTheory.TwU.nonempty_cEmbC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:58.118187+00:00
 -- url     : https://prove2.me/theorems/ce5b05b2-80d5-589b-8846-d5e95b8d838d

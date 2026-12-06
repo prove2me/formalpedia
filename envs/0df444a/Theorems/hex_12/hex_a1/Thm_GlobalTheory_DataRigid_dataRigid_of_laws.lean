@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a1.Thm_GlobalTheory_DataRigid_dataRigid_of_laws
 -- name    : GlobalTheory.DataRigid.dataRigid_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:41:17.516269+00:00
 -- url     : https://prove2.me/theorems/12a187d9-a408-50a1-8c16-87f3c7864a29

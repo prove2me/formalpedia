@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_84.Thm_GlobalTheory_StdFrameModel_one_mem_intAf
 -- name    : GlobalTheory.StdFrameModel.one_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:20:02.612196+00:00
 -- url     : https://prove2.me/theorems/c084aca9-89d5-564f-a16d-1358f456d0c3

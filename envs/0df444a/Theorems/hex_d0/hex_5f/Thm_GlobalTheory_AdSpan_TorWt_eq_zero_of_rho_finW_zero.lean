@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5f.Thm_GlobalTheory_AdSpan_TorWt_eq_zero_of_rho_finW_zero
 -- name    : GlobalTheory.AdSpan.TorWt.eq_zero_of_rho_finW_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:11:07.831592+00:00
 -- url     : https://prove2.me/theorems/d05f0f1f-4214-52df-a21e-a5470eb7f624

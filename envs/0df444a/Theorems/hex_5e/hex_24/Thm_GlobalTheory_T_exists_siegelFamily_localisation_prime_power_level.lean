@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_24.Thm_GlobalTheory_T_exists_siegelFamily_localisation_prime_power_level
 -- name    : GlobalTheory.T.exists_siegelFamily_localisation_prime_power_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:30.839266+00:00
 -- url     : https://prove2.me/theorems/5e2447b9-bac0-54aa-b73e-6a9d81bcc055

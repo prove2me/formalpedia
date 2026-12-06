@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_34.Thm_GlobalTheory_ThetaLower_value_torus
 -- name    : GlobalTheory.ThetaLower.value_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:01.967653+00:00
 -- url     : https://prove2.me/theorems/e334c033-b5e0-50a6-8e8a-7762e3b5b49c

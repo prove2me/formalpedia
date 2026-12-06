@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_71.Thm_GlobalTheory_SerreTwist_whisker_comp_eq
 -- name    : GlobalTheory.SerreTwist.whisker_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:42.530346+00:00
 -- url     : https://prove2.me/theorems/2e718fa2-6fcb-5ddf-b846-cf23ac05e0cf

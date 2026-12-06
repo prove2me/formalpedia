@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_23.Thm_GlobalTheory_T_definite_group_vacuum_phase_independent_of_lattice
 -- name    : GlobalTheory.T.definite_group_vacuum_phase_independent_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:21:54.003917+00:00
 -- url     : https://prove2.me/theorems/df23ab10-e484-5f85-bf24-2f5e2225ca4b

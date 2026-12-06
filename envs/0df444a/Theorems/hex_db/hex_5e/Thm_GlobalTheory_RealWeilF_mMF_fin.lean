@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5e.Thm_GlobalTheory_RealWeilF_mMF_fin
 -- name    : GlobalTheory.RealWeilF.mMF_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:06:33.220523+00:00
 -- url     : https://prove2.me/theorems/db5ec0ad-0725-569f-b0e4-a7283e60dc10

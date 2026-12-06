@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e8.Thm_GlobalTheory_Core_Ht2_MovedDatumS_omPhi_locSmall_sharp
 -- name    : GlobalTheory.Core.Ht2.MovedDatumS.omPhi_locSmall_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:15.60446+00:00
 -- url     : https://prove2.me/theorems/e6e8be59-6cc2-5fb1-876f-bff07fbc9575

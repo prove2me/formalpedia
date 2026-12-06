@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_61.Thm_GlobalTheory_LocNoDef_noDefect_gen
 -- name    : GlobalTheory.LocNoDef.noDefect_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:39.627476+00:00
 -- url     : https://prove2.me/theorems/af61e81e-20c2-5257-9947-f0efb52ffc34

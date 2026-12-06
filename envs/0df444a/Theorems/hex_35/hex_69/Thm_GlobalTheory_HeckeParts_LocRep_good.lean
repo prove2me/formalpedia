@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_69.Thm_GlobalTheory_HeckeParts_LocRep_good
 -- name    : GlobalTheory.HeckeParts.LocRep.good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:42.145982+00:00
 -- url     : https://prove2.me/theorems/3569b65b-479a-5184-b44a-afd0b1411e45

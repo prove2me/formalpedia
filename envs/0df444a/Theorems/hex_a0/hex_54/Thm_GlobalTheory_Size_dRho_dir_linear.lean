@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_54.Thm_GlobalTheory_Size_dRho_dir_linear
 -- name    : GlobalTheory.Size.dRho_dir_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:10.28449+00:00
 -- url     : https://prove2.me/theorems/a0543c26-3f8e-55a5-acf2-8985a1e95462

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4b.Thm_GlobalTheory_FunObj_flatIntegrable_aaVac
 -- name    : GlobalTheory.FunObj.flatIntegrable_aaVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:25:43.985977+00:00
 -- url     : https://prove2.me/theorems/bd4b368c-6afd-5b84-a625-9bbba394c830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_93.Thm_GlobalTheory_T_setIntegral_leftCoset_shellIntegrand_eq_zero
 -- name    : GlobalTheory.T.setIntegral_leftCoset_shellIntegrand_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:00.184191+00:00
 -- url     : https://prove2.me/theorems/f293423d-6919-5bae-ac9d-6af9ce2e914a

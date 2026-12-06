@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fb.Thm_GlobalTheory_ThetaDecay_norm_coef_le
 -- name    : GlobalTheory.ThetaDecay.norm_coef_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:41:36.216993+00:00
 -- url     : https://prove2.me/theorems/64fb0c2c-c7d3-501d-8c22-b050aad6e962

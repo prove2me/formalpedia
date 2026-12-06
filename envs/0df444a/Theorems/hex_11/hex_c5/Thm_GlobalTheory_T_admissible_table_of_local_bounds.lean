@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c5.Thm_GlobalTheory_T_admissible_table_of_local_bounds
 -- name    : GlobalTheory.T.admissible_table_of_local_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:07.293083+00:00
 -- url     : https://prove2.me/theorems/11c5ee00-4fc1-5967-a6c2-dc2f380b7889

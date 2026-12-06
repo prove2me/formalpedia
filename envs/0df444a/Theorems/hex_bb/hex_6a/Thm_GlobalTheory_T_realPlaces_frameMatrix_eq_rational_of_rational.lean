@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6a.Thm_GlobalTheory_T_realPlaces_frameMatrix_eq_rational_of_rational
 -- name    : GlobalTheory.T.realPlaces_frameMatrix_eq_rational_of_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:07.641404+00:00
 -- url     : https://prove2.me/theorems/bb6afd72-4342-5b0c-9e23-9efefe13516f

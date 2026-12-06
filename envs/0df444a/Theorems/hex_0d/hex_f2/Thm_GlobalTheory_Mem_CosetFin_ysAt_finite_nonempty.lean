@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f2.Thm_GlobalTheory_Mem_CosetFin_ysAt_finite_nonempty
 -- name    : GlobalTheory.Mem.CosetFin.ysAt_finite_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:31.64516+00:00
 -- url     : https://prove2.me/theorems/0df25a5b-b802-5d6c-a615-d3d18d597957

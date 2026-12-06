@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_13.Thm_GlobalTheory_CptPartRestr_mem_cptPart_iff_forall
 -- name    : GlobalTheory.CptPartRestr.mem_cptPart_iff_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:32.428105+00:00
 -- url     : https://prove2.me/theorems/9413f730-f209-51dc-9d81-4cfebe5c61b9

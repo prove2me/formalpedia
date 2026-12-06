@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_20.Thm_GlobalTheory_Member_Inhab_exists_ctx_ok_at_lift
 -- name    : GlobalTheory.Member.Inhab.exists_ctx_ok_at_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:40:02.811676+00:00
 -- url     : https://prove2.me/theorems/d320e3ee-57b1-53eb-80bf-4cef7788b66d

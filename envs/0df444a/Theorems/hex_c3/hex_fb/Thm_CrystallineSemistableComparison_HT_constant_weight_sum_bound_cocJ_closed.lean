@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fb.Thm_CrystallineSemistableComparison_HT_constant_weight_sum_bound_cocJ_closed
 -- name    : CrystallineSemistableComparison.HT.constant_weight_sum_bound.cocJ_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:48.647634+00:00
 -- url     : https://prove2.me/theorems/c3fb3061-287b-58f3-8208-1d40b661c923

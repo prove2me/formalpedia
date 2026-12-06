@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_86.Thm_GlobalTheory_TauNorm_exists_bound
 -- name    : GlobalTheory.TauNorm.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:03.277863+00:00
 -- url     : https://prove2.me/theorems/5786da2c-7494-5531-963f-a8d6125492ef

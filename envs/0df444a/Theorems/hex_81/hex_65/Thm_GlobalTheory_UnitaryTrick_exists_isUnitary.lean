@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_65.Thm_GlobalTheory_UnitaryTrick_exists_isUnitary
 -- name    : GlobalTheory.UnitaryTrick.exists_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:28.221515+00:00
 -- url     : https://prove2.me/theorems/8165cee0-5e55-5937-83a6-4ce834cfd06e

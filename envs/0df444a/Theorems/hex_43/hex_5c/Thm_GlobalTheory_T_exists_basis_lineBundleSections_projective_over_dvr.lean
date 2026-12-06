@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_5c.Thm_GlobalTheory_T_exists_basis_lineBundleSections_projective_over_dvr
 -- name    : GlobalTheory.T.exists_basis_lineBundleSections_projective_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:54.251096+00:00
 -- url     : https://prove2.me/theorems/435cb9e1-3b34-5d15-9fe5-afe5bc60ba2c

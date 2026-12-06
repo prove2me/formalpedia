@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6a.Thm_GlobalTheory_Mem_LiftTheta_exists_thTie_of_coord
 -- name    : GlobalTheory.Mem.LiftTheta.exists_thTie_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:27.241381+00:00
 -- url     : https://prove2.me/theorems/296a7937-4695-5072-b6b4-7030a66d1fe4

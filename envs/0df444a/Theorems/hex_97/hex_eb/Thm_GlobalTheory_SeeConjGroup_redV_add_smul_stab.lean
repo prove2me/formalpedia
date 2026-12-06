@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_eb.Thm_GlobalTheory_SeeConjGroup_redV_add_smul_stab
 -- name    : GlobalTheory.SeeConjGroup.redV_add_smul_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:34.588579+00:00
 -- url     : https://prove2.me/theorems/97ebe729-3f0f-53df-9dac-c9e184ffbd68

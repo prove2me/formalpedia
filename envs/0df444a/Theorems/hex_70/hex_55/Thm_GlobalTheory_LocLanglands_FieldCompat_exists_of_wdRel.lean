@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_55.Thm_GlobalTheory_LocLanglands_FieldCompat_exists_of_wdRel
 -- name    : GlobalTheory.LocLanglands.FieldCompat.exists_of_wdRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:30.448827+00:00
 -- url     : https://prove2.me/theorems/70551a05-7ce7-5f30-9307-fce30c53eefe

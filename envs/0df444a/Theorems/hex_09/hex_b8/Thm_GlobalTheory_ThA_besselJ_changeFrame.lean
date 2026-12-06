@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b8.Thm_GlobalTheory_ThA_besselJ_changeFrame
 -- name    : GlobalTheory.ThA.besselJ_changeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:05.651152+00:00
 -- url     : https://prove2.me/theorems/09b8faef-b831-50f6-970f-80444edf6fdb

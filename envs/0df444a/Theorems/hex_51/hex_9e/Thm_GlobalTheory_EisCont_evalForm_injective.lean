@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9e.Thm_GlobalTheory_EisCont_evalForm_injective
 -- name    : GlobalTheory.EisCont.evalForm_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:46.409281+00:00
 -- url     : https://prove2.me/theorems/519e0ec1-fb37-5725-8b62-844f3c0eb85f

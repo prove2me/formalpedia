@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_60.Thm_GlobalTheory_T_average_det_char_monomial_eq_sum_prod_minors
 -- name    : GlobalTheory.T.average_det_char_monomial_eq_sum_prod_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:50:30.909492+00:00
 -- url     : https://prove2.me/theorems/ef60b8a3-e73f-5806-965e-ab496b2047a7

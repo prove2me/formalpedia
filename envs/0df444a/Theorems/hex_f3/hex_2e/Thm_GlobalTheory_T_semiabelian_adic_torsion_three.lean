@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2e.Thm_GlobalTheory_T_semiabelian_adic_torsion_three
 -- name    : GlobalTheory.T.semiabelian_adic_torsion_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:24.759833+00:00
 -- url     : https://prove2.me/theorems/f32e1fe7-18a0-5429-b579-9ace6140eb92

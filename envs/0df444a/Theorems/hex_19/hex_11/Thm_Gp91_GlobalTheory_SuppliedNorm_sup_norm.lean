@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_11.Thm_Gp91_GlobalTheory_SuppliedNorm_sup_norm
 -- name    : Gp91.GlobalTheory.SuppliedNorm.sup_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:05.047868+00:00
 -- url     : https://prove2.me/theorems/191141f0-45e5-5dfa-83a3-89e5c9ff2f88

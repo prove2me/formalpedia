@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e0.Thm_GlobalTheory_T_residues_of_completionAtPrimeWithUniformizer
 -- name    : GlobalTheory.T.residues_of_completionAtPrimeWithUniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:15:41.274153+00:00
 -- url     : https://prove2.me/theorems/92e010b9-b66d-542b-888b-c4dff339d6cc

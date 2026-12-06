@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5d.Thm_GlobalTheory_CompanionTheory_CuspTransfer_lintegral_resQ
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.lintegral_resQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:47.829116+00:00
 -- url     : https://prove2.me/theorems/b85dc820-b127-5968-bab3-9b1d9d851f57

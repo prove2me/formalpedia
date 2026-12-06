@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c9.Thm_GlobalTheory_T_openCellAmplitudeNorm_eq_const_div_degree_largeGap
 -- name    : GlobalTheory.T.openCellAmplitudeNorm_eq_const_div_degree_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:48:57.011648+00:00
 -- url     : https://prove2.me/theorems/e8c957e7-5c91-5994-b32c-602107dde2a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ce.Thm_GlobalTheory_T_deeper_level_base_model_finite_over_shallower
 -- name    : GlobalTheory.T.deeper_level_base_model_finite_over_shallower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:37.21931+00:00
 -- url     : https://prove2.me/theorems/73ce4465-e358-53e5-99d4-9f13ef97ddf1

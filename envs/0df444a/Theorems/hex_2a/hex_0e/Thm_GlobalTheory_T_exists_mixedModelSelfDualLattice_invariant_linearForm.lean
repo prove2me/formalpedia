@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0e.Thm_GlobalTheory_T_exists_mixedModelSelfDualLattice_invariant_linearForm
 -- name    : GlobalTheory.T.exists_mixedModelSelfDualLattice_invariant_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:59.527485+00:00
 -- url     : https://prove2.me/theorems/2a0e2297-cb3d-5023-9fc0-9e5489c5d2d9

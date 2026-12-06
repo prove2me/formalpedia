@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9f.Thm_GlobalTheory_FinalJoin_RecordRun_pageRun_record
 -- name    : GlobalTheory.FinalJoin.RecordRun.pageRun_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:49:09.122481+00:00
 -- url     : https://prove2.me/theorems/219faa5f-22ac-51ab-bbd4-36b350f71f12

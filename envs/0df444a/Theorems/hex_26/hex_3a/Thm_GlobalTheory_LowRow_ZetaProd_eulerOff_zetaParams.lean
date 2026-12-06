@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3a.Thm_GlobalTheory_LowRow_ZetaProd_eulerOff_zetaParams
 -- name    : GlobalTheory.LowRow.ZetaProd.eulerOff_zetaParams
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:05.814624+00:00
 -- url     : https://prove2.me/theorems/263ac876-94bd-5f6d-8bd4-3cfedd17eed3

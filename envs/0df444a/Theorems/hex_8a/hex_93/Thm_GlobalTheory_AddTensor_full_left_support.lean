@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_93.Thm_GlobalTheory_AddTensor_full_left_support
 -- name    : GlobalTheory.AddTensor.full_left_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:32:48.055037+00:00
 -- url     : https://prove2.me/theorems/8a930f59-b48a-5ea3-9c3e-daa11d5750f9

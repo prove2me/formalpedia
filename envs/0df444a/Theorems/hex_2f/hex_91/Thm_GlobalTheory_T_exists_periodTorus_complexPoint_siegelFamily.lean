@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_91.Thm_GlobalTheory_T_exists_periodTorus_complexPoint_siegelFamily
 -- name    : GlobalTheory.T.exists_periodTorus_complexPoint_siegelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:57.025528+00:00
 -- url     : https://prove2.me/theorems/2f91daa8-4865-5fb1-b01a-291d73629820

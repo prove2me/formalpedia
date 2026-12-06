@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_73.Thm_GlobalTheory_FlagMod_LowRank_eigFrames_top
 -- name    : GlobalTheory.FlagMod.LowRank.eigFrames_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:37.312332+00:00
 -- url     : https://prove2.me/theorems/ca733d7f-25ab-5310-9ae4-adc89a9bca9d

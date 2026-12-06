@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ef.Thm_GlobalTheory_HkSplit_hasQuot_image
 -- name    : GlobalTheory.HkSplit.hasQuot_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:47.950041+00:00
 -- url     : https://prove2.me/theorems/60efe7ae-4b4a-5fb0-aee5-d05dde0fa2b7

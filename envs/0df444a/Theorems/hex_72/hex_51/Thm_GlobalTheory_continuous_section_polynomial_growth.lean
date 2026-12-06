@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_51.Thm_GlobalTheory_continuous_section_polynomial_growth
 -- name    : GlobalTheory.continuous_section_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:12.159594+00:00
 -- url     : https://prove2.me/theorems/7251396c-c41b-5bca-8883-1eeaf1ff6b1b

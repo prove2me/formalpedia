@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b8.Thm_Formalism_L2_FormalSeriesBounds_FunEq_UU_int
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.UU_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:23:21.494047+00:00
 -- url     : https://prove2.me/theorems/0bb8022b-b2e5-512d-9048-2215f0c65075

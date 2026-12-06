@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7a.Thm_GlobalTheory_Adopt_finite_infinite_psi_bounds
 -- name    : GlobalTheory.Adopt.finite_infinite_psi_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:40:48.773765+00:00
 -- url     : https://prove2.me/theorems/cb7a5f9c-eff4-5f51-ba4b-3bb2a57c93a1

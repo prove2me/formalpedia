@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ed.Thm_GlobalTheory_T_tendsto_topVector_compactApproximants_bigCell
 -- name    : GlobalTheory.T.tendsto_topVector_compactApproximants_bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:43.145556+00:00
 -- url     : https://prove2.me/theorems/d1ed034e-4065-58ac-981b-f5509a29d094

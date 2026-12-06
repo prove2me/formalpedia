@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e9.Thm_GlobalTheory_eq_of_ev_eq_of_smoothOfRelativeDimension
 -- name    : GlobalTheory.eq_of_ev_eq_of_smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:41.868221+00:00
 -- url     : https://prove2.me/theorems/3ce9e74c-96d6-5232-8093-e166e100da26

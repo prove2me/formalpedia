@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9a.Thm_GlobalTheory_CuspQuot_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.CuspQuot.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:10.061045+00:00
 -- url     : https://prove2.me/theorems/949ab023-7dc5-5af2-81c8-bcb714db1509

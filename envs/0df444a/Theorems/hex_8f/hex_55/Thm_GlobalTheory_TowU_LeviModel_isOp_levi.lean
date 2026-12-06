@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_55.Thm_GlobalTheory_TowU_LeviModel_isOp_levi
 -- name    : GlobalTheory.TowU.LeviModel.isOp_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:13.231322+00:00
 -- url     : https://prove2.me/theorems/8f55a22f-64b2-5693-a872-7fba1d6fd8a6

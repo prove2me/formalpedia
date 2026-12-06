@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e8.Thm_GlobalTheory_CompanionTheory_GE_geClosedProj
 -- name    : GlobalTheory.CompanionTheory.GE.geClosedProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:17:21.31357+00:00
 -- url     : https://prove2.me/theorems/4fe82aac-9708-512b-a71d-58258184d533

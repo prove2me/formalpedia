@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_dc.Thm_GlobalTheory_T_moves_to_gives_integral_matrices
 -- name    : GlobalTheory.T.moves_to_gives_integral_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:25.437707+00:00
 -- url     : https://prove2.me/theorems/5fdcf8fc-7f53-545e-b2e3-6781963e0f49

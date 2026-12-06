@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_73.Thm_GlobalTheory_LevelActionLaws_frMove_transfer
 -- name    : GlobalTheory.LevelActionLaws.frMove_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:13.01447+00:00
 -- url     : https://prove2.me/theorems/e77354f0-88f7-5573-b972-3a880a714b59

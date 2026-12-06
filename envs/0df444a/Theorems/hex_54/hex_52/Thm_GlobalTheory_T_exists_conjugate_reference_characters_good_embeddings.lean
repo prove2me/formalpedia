@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_52.Thm_GlobalTheory_T_exists_conjugate_reference_characters_good_embeddings
 -- name    : GlobalTheory.T.exists_conjugate_reference_characters_good_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:35.992025+00:00
 -- url     : https://prove2.me/theorems/545223a7-0a07-5c75-9b83-003597ab83b6

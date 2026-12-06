@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_15.Thm_GlobalTheory_SmallFieldPieces_ray_qb
 -- name    : GlobalTheory.SmallFieldPieces.ray_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:52.718437+00:00
 -- url     : https://prove2.me/theorems/dd159c79-971c-5d72-8eaf-7b34295504d8

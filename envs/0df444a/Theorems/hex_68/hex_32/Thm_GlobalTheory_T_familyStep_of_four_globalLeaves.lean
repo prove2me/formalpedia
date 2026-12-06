@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_32.Thm_GlobalTheory_T_familyStep_of_four_globalLeaves
 -- name    : GlobalTheory.T.familyStep_of_four_globalLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:33:23.382288+00:00
 -- url     : https://prove2.me/theorems/6832ac00-fb64-5f2b-92d9-66ed2f1155c0

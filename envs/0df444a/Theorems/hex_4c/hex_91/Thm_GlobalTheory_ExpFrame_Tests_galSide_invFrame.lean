@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_91.Thm_GlobalTheory_ExpFrame_Tests_galSide_invFrame
 -- name    : GlobalTheory.ExpFrame.Tests.galSide_invFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:34.588332+00:00
 -- url     : https://prove2.me/theorems/4c91a70c-e75b-5dae-a971-7301c745bf7e

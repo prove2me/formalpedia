@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_50.Thm_GlobalTheory_DefStab_finite_locPart
 -- name    : GlobalTheory.DefStab.finite_locPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:55:01.63301+00:00
 -- url     : https://prove2.me/theorems/14501af7-d075-571d-9aed-5ecedeb65099

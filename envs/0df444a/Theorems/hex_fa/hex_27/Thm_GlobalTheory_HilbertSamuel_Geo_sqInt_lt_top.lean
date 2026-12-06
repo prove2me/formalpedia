@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_27.Thm_GlobalTheory_HilbertSamuel_Geo_sqInt_lt_top
 -- name    : GlobalTheory.HilbertSamuel.Geo.sqInt_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:41.329228+00:00
 -- url     : https://prove2.me/theorems/fa2724d5-a173-5e9a-97bc-3773b34b0113

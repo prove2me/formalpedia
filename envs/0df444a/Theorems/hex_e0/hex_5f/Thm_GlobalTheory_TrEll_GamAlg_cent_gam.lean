@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5f.Thm_GlobalTheory_TrEll_GamAlg_cent_gam
 -- name    : GlobalTheory.TrEll.GamAlg.cent_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:33.423677+00:00
 -- url     : https://prove2.me/theorems/e05fa016-6766-566b-aaef-d1da42d618cd

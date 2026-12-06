@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_11.Thm_GlobalTheory_NL_CompD_ddR_le
 -- name    : GlobalTheory.NL.CompD.ddR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:34.191604+00:00
 -- url     : https://prove2.me/theorems/3b111035-3256-5aac-8029-e0fa678cc5a9

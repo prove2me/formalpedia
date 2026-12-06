@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2a.Thm_GlobalTheory_T_base_theta_vector_is_vacuum_even_ranks
 -- name    : GlobalTheory.T.base_theta_vector_is_vacuum_even_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:55:25.008561+00:00
 -- url     : https://prove2.me/theorems/422a34c5-41de-5c0b-8f82-ec64095de946

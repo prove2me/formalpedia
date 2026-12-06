@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e5.Thm_GlobalTheory_LieLin_lie_eq_zero_of_integral
 -- name    : GlobalTheory.LieLin.lie_eq_zero_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:21.741463+00:00
 -- url     : https://prove2.me/theorems/1ce501ef-9ca2-53ba-9590-bcf721e10b13

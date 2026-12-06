@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1b.Thm_GlobalTheory_restPt_of_ptFam
 -- name    : GlobalTheory.restPt_of_ptFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:26:42.144163+00:00
 -- url     : https://prove2.me/theorems/421b6585-712b-5e77-9d53-89f19fbcdc6c

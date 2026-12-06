@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b0.Thm_GlobalTheory_T_frameDual_unipotentGroup_acts_unitriangular_onto
 -- name    : GlobalTheory.T.frameDual_unipotentGroup_acts_unitriangular_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:44:20.706268+00:00
 -- url     : https://prove2.me/theorems/ffb0bec1-6a91-5e3d-baa3-24d858f7de38

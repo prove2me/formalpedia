@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4e.Thm_GlobalTheory_T_exists_rosatiAction_weilPairing_balanced_triple
 -- name    : GlobalTheory.T.exists_rosatiAction_weilPairing_balanced_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:30.906682+00:00
 -- url     : https://prove2.me/theorems/694e961a-9539-5fdb-a004-9886d7fd745a

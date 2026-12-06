@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_67.Thm_GlobalTheory_StabCnt_nrat_conj
 -- name    : GlobalTheory.StabCnt.nrat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:22:50.793627+00:00
 -- url     : https://prove2.me/theorems/d867c293-dcb5-5aee-80c5-4786c7e62fde

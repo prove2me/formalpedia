@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_98.Thm_GlobalTheory_ThK_Dbl_dProd
 -- name    : GlobalTheory.ThK.Dbl.dProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:06.687354+00:00
 -- url     : https://prove2.me/theorems/9598407f-f98c-5463-8007-87313836df00

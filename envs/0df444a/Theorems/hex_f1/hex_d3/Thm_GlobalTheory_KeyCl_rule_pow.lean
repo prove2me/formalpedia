@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d3.Thm_GlobalTheory_KeyCl_rule_pow
 -- name    : GlobalTheory.KeyCl.rule_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:57.490509+00:00
 -- url     : https://prove2.me/theorems/f1d3fd86-6234-5d22-a383-74f1ba95f7f7

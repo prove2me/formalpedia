@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_eb.Thm_GlobalTheory_arcFam_closed
 -- name    : GlobalTheory.arcFam_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:44:35.023508+00:00
 -- url     : https://prove2.me/theorems/38eb4084-3453-5cda-804d-88191b9cc740

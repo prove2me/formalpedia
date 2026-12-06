@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_97.Thm_GlobalTheory_St_G_genusMatch_holds
 -- name    : GlobalTheory.St.G.genusMatch_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:47.624261+00:00
 -- url     : https://prove2.me/theorems/77978bf5-6df3-577f-843f-fabce796efb1

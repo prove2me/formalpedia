@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_58.Thm_GlobalTheory_LatCongImage_exists_single_mem_latHat
 -- name    : GlobalTheory.LatCongImage.exists_single_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:00.964706+00:00
 -- url     : https://prove2.me/theorems/a6583d6f-5035-5de8-a756-a22f1f8eb50f

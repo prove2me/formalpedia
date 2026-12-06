@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5d.Thm_GlobalTheory_CompanionTheory_LatCOK_exists_uniform_mem_sub
 -- name    : GlobalTheory.CompanionTheory.LatCOK.exists_uniform_mem_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:37:12.057074+00:00
 -- url     : https://prove2.me/theorems/ce5dfd12-db62-5ab6-a6ba-382b4a597cea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1c.Thm_GlobalTheory_T_amplitude_eq_smul_normalisedAmplitude_largeGap
 -- name    : GlobalTheory.T.amplitude_eq_smul_normalisedAmplitude_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:18:56.89961+00:00
 -- url     : https://prove2.me/theorems/431cb8b7-557c-5471-bf7b-ca9c2a30dc70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_47.Thm_GlobalTheory_T_l2_extension_etale_coordinates_finite_zeros
 -- name    : GlobalTheory.T.l2_extension_etale_coordinates_finite_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:26.328172+00:00
 -- url     : https://prove2.me/theorems/33475dd5-ac20-5714-a9c1-48514e16e663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ab.Thm_GlobalTheory_T_symmetricLevel_typePrime_datum_locally_small
 -- name    : GlobalTheory.T.symmetricLevel_typePrime_datum_locally_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:33.49132+00:00
 -- url     : https://prove2.me/theorems/00ab058f-1c58-5520-85fd-d00a6b837d99

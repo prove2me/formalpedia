@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d4.Thm_GlobalTheory_Mem_Col2_TC_GLev0_chi_eq
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:04.691165+00:00
 -- url     : https://prove2.me/theorems/1cd4d353-1280-5ff3-bc1c-8e15d16a7436

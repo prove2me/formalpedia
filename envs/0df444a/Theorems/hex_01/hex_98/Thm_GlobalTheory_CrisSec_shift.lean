@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_98.Thm_GlobalTheory_CrisSec_shift
 -- name    : GlobalTheory.CrisSec.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:32.556608+00:00
 -- url     : https://prove2.me/theorems/01986da1-6e4b-50e4-8b73-b04e29b38f68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b5.Thm_GlobalTheory_LieZero_lie_eq_zero
 -- name    : GlobalTheory.LieZero.lie_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:09.434666+00:00
 -- url     : https://prove2.me/theorems/d7b5dacf-2743-5710-a982-e4451e8f736a

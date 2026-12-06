@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e8.Thm_CrystallineSemistableComparison_HT_etP
 -- name    : CrystallineSemistableComparison.HT.etP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:11.869041+00:00
 -- url     : https://prove2.me/theorems/e9e88e32-3a1b-5487-a021-d23a38239525

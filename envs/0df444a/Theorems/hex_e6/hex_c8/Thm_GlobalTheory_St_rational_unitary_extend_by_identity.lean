@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c8.Thm_GlobalTheory_St_rational_unitary_extend_by_identity
 -- name    : GlobalTheory.St.rational_unitary_extend_by_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:18:53.54383+00:00
 -- url     : https://prove2.me/theorems/e6c82075-9100-596b-8e94-aa4dfdc93825

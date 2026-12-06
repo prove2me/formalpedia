@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9d.Thm_GlobalTheory_ThK_Dbl_Dense_mem_span_pf
 -- name    : GlobalTheory.ThK.Dbl.Dense.mem_span_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:42:43.999164+00:00
 -- url     : https://prove2.me/theorems/4c9dd74b-1f31-5228-9839-fb2a833a94f9

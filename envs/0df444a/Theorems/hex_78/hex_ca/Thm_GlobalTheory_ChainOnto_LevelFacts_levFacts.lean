@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ca.Thm_GlobalTheory_ChainOnto_LevelFacts_levFacts
 -- name    : GlobalTheory.ChainOnto.LevelFacts.levFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:55:55.441003+00:00
 -- url     : https://prove2.me/theorems/78ca75f3-4cc6-5198-8a0b-0b19e20538c5

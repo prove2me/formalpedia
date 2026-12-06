@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9a.Thm_GlobalTheory_T_definiteUnitaryLocalPoint_eq_map_rational
 -- name    : GlobalTheory.T.definiteUnitaryLocalPoint_eq_map_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:10:04.053274+00:00
 -- url     : https://prove2.me/theorems/2e9a1932-d0c9-5c0b-84c2-c3e1ebf1f90f

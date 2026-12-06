@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_46.Thm_CompanionTheory_RgGu_SRC_SrPerm_row_class
 -- name    : CompanionTheory.RgGu.SRC.SrPerm.row_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:59:35.793571+00:00
 -- url     : https://prove2.me/theorems/f64677ca-8fa5-52e7-8621-3a5e1c2fccb6

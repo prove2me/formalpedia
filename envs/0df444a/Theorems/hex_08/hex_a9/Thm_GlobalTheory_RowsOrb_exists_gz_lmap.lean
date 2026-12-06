@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a9.Thm_GlobalTheory_RowsOrb_exists_gz_lmap
 -- name    : GlobalTheory.RowsOrb.exists_gz_lmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:14.175501+00:00
 -- url     : https://prove2.me/theorems/08a9dd82-3cf7-5619-b383-8c81bf0dee99

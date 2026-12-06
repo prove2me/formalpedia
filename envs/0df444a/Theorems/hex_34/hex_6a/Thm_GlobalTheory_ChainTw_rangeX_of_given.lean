@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6a.Thm_GlobalTheory_ChainTw_rangeX_of_given
 -- name    : GlobalTheory.ChainTw.rangeX_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:17:29.475558+00:00
 -- url     : https://prove2.me/theorems/346a0e78-4e97-54c8-98a5-4997d1681c83

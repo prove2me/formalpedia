@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b2.Thm_GlobalTheory_CompanionTheory_GE_Uniform_span_range_eq_top_uniform
 -- name    : GlobalTheory.CompanionTheory.GE.Uniform.span_range_eq_top_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:34.476845+00:00
 -- url     : https://prove2.me/theorems/68b21fce-aa07-5c2b-b48d-efa28afb024e

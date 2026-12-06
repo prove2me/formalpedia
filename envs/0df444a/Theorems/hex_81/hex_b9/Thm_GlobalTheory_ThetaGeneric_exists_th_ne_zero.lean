@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b9.Thm_GlobalTheory_ThetaGeneric_exists_th_ne_zero
 -- name    : GlobalTheory.ThetaGeneric.exists_th_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:45:11.867367+00:00
 -- url     : https://prove2.me/theorems/81b98873-a152-50fc-826f-aa03b82eb514

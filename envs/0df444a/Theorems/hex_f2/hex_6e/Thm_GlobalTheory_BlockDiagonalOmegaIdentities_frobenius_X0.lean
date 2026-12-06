@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6e.Thm_GlobalTheory_BlockDiagonalOmegaIdentities_frobenius_X0
 -- name    : GlobalTheory.BlockDiagonalOmegaIdentities.frobenius_X0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:44:10.413688+00:00
 -- url     : https://prove2.me/theorems/f26e1966-464e-5841-812b-b1fd231c82d6

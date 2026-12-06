@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6d.Thm_GlobalTheory_T_flagLift_translation_mem_typeLevel_character
 -- name    : GlobalTheory.T.flagLift_translation_mem_typeLevel_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:22:57.362634+00:00
 -- url     : https://prove2.me/theorems/116d7f24-76e5-5282-b37d-7c7cb735f6bb

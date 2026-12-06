@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_99.Thm_GlobalTheory_T_exists_translateUnit_symmetric_formalGroup_point
 -- name    : GlobalTheory.T.exists_translateUnit_symmetric_formalGroup_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:38.440483+00:00
 -- url     : https://prove2.me/theorems/2f99695b-4fa3-5ef4-b713-89ad59fbffbb

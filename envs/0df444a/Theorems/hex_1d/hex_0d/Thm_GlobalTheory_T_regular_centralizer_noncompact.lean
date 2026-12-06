@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0d.Thm_GlobalTheory_T_regular_centralizer_noncompact
 -- name    : GlobalTheory.T.regular_centralizer_noncompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:48:30.232086+00:00
 -- url     : https://prove2.me/theorems/1d0d9186-9059-5bcf-b21a-7d348902830c

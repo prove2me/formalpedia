@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_94.Thm_GlobalTheory_HeightCounting_nonempty_wdSide_of_tie
 -- name    : GlobalTheory.HeightCounting.nonempty_wdSide_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:21.581531+00:00
 -- url     : https://prove2.me/theorems/6a94e6b6-99cd-5109-8986-2cb206e987ad

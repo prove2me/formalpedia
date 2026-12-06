@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_65.Thm_GlobalTheory_Mem_WtPar_infOf_lamLdef_eq_paramV
 -- name    : GlobalTheory.Mem.WtPar.infOf_lamLdef_eq_paramV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:04:26.608719+00:00
 -- url     : https://prove2.me/theorems/d165ca77-6b48-577a-b68b-fc0e134b9e8d

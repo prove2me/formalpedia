@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_17.Thm_GlobalTheory_MomEq_eq_and_alg
 -- name    : GlobalTheory.MomEq.eq_and_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:37.181852+00:00
 -- url     : https://prove2.me/theorems/11177f89-26af-5962-ab9f-038cc4102da7

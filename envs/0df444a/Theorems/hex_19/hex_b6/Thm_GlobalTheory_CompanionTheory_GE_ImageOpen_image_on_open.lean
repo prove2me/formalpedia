@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b6.Thm_GlobalTheory_CompanionTheory_GE_ImageOpen_image_on_open
 -- name    : GlobalTheory.CompanionTheory.GE.ImageOpen.image_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:47.500254+00:00
 -- url     : https://prove2.me/theorems/19b6b403-a904-5777-b57d-3fcbe97ffec0

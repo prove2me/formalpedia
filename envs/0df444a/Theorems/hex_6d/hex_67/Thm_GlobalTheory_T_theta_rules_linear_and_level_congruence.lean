@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_67.Thm_GlobalTheory_T_theta_rules_linear_and_level_congruence
 -- name    : GlobalTheory.T.theta_rules_linear_and_level_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:23:05.9431+00:00
 -- url     : https://prove2.me/theorems/6d67b68e-cd1b-5b41-a78f-650159a53b72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e1.Thm_GlobalTheory_St_G_MHat_mem_hat_Mq
 -- name    : GlobalTheory.St.G.MHat.mem_hat_Mq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:25.038959+00:00
 -- url     : https://prove2.me/theorems/58e1612a-94de-554b-93af-1ec5085a163f

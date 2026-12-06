@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_72.Thm_Formalism_FourierDecayAlt_P_CutBP_germ_data_top_level
 -- name    : Formalism.FourierDecayAlt.P.CutBP.germ_data_top_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:04:44.29872+00:00
 -- url     : https://prove2.me/theorems/ce721137-c156-5e3a-b4dd-1d5ae14ac62d

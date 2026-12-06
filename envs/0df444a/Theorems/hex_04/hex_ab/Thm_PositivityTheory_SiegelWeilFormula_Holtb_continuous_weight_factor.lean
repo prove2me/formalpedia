@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ab.Thm_PositivityTheory_SiegelWeilFormula_Holtb_continuous_weight_factor
 -- name    : PositivityTheory.SiegelWeilFormula.Holtb.continuous_weight_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:27.183405+00:00
 -- url     : https://prove2.me/theorems/04ab7baf-a04f-5c94-afe5-3cb90dee9375

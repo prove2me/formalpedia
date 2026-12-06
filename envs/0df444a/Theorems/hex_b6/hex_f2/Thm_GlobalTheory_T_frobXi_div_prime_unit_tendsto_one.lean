@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f2.Thm_GlobalTheory_T_frobXi_div_prime_unit_tendsto_one
 -- name    : GlobalTheory.T.frobXi_div_prime_unit_tendsto_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:39.182015+00:00
 -- url     : https://prove2.me/theorems/b6f2e2e1-4848-5ea3-898b-033d8ba75812

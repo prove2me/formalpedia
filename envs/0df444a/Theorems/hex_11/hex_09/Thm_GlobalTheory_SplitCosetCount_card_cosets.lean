@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_09.Thm_GlobalTheory_SplitCosetCount_card_cosets
 -- name    : GlobalTheory.SplitCosetCount.card_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:48:16.391979+00:00
 -- url     : https://prove2.me/theorems/11096236-86c6-59cb-9a50-c22a05f6d915

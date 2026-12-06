@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_05.Thm_FocusSetRB_theorem_1
 -- name    : FocusSetRB.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:48.641955+00:00
 -- url     : https://prove2.me/theorems/1a05afc5-da3a-4687-9179-004a93c1c5dd

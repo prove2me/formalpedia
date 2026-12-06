@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_InfSurj_list_prod_single
 -- name    : GlobalTheory.InfSurj.list_prod_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:00.343348+00:00
 -- url     : https://prove2.me/theorems/dd606e5d-0928-57bf-924e-a2b2729a4f2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f6.Thm_GlobalTheory_HypAdapt_exists_lattice_hyp
 -- name    : GlobalTheory.HypAdapt.exists_lattice_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:34.035113+00:00
 -- url     : https://prove2.me/theorems/08f67e9d-9144-5ca9-9a5e-845b63665f27

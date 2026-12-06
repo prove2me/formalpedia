@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8e.Thm_UpperTheory_Gal_TP_Loc_contraIrr
 -- name    : UpperTheory.Gal.TP.Loc.contraIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:04:28.447027+00:00
 -- url     : https://prove2.me/theorems/048e9e45-45b4-59bc-9dd5-2c6b335b9b25

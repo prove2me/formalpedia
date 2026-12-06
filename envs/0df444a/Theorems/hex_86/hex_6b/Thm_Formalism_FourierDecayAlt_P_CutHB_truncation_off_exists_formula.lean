@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6b.Thm_Formalism_FourierDecayAlt_P_CutHB_truncation_off_exists_formula
 -- name    : Formalism.FourierDecayAlt.P.CutHB.truncation_off_exists_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:49:57.697512+00:00
 -- url     : https://prove2.me/theorems/866b8992-ea93-5e6f-b4cf-b9f7273d3b6a

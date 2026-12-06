@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_33.Thm_FunctorialResolution_EmbeddedResolution_EmbeddingDatum_isomorphic_embeddedResolutionRule_enlargeAmbient
 -- name    : FunctorialResolution.EmbeddedResolution.EmbeddingDatum.isomorphic_embeddedResolutionRule_enlargeAmbient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:33:30.331468+00:00
 -- url     : https://prove2.me/theorems/323392fc-7e75-5889-a25d-ec116d49696c

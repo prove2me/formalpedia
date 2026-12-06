@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3b.Thm_GlobalTheory_FunObj_StdVertex_exists_std_vertex
 -- name    : GlobalTheory.FunObj.StdVertex.exists_std_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:16:01.448258+00:00
 -- url     : https://prove2.me/theorems/3b3bc6ce-1eca-5216-8823-e0f8d7d04975

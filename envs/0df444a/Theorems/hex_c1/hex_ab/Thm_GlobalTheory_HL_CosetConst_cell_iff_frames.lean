@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ab.Thm_GlobalTheory_HL_CosetConst_cell_iff_frames
 -- name    : GlobalTheory.HL.CosetConst.cell_iff_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:11:06.369487+00:00
 -- url     : https://prove2.me/theorems/c1ab6623-10be-5c6c-aad5-e4cd82732b2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3e.Thm_GlobalTheory_uniformisation_dvr_unconditional
 -- name    : GlobalTheory.uniformisation_dvr_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:41:28.828548+00:00
 -- url     : https://prove2.me/theorems/4a3e70e1-0e73-51df-8324-ca9d599cfd38

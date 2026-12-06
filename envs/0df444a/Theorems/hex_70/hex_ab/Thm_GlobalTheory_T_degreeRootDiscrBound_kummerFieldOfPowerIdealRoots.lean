@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ab.Thm_GlobalTheory_T_degreeRootDiscrBound_kummerFieldOfPowerIdealRoots
 -- name    : GlobalTheory.T.degreeRootDiscrBound_kummerFieldOfPowerIdealRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:19:28.164851+00:00
 -- url     : https://prove2.me/theorems/70ab9094-6856-556e-bcad-9f31c43d4f56

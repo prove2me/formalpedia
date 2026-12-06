@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1d.Thm_GlobalTheory_T_vacuum_entire_and_normalizedJets_algebraic
 -- name    : GlobalTheory.T.vacuum_entire_and_normalizedJets_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:56.670168+00:00
 -- url     : https://prove2.me/theorems/431d2842-2348-562a-8253-79b7e6622bbc

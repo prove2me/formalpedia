@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_93.Thm_GlobalTheory_AdTh_CoverVal_evR_eq_of_point
 -- name    : GlobalTheory.AdTh.CoverVal.evR_eq_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:39:38.214553+00:00
 -- url     : https://prove2.me/theorems/8393f971-2b77-51e9-949e-10117e15fb79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_86.Thm_GlobalTheory_etaJ_join
 -- name    : GlobalTheory.etaJ_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:59.447905+00:00
 -- url     : https://prove2.me/theorems/e586a093-3198-59e8-97e5-40f21424ceea

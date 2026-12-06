@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2a.Thm_GlobalTheory_T_formal_algebraisation_schemes
 -- name    : GlobalTheory.T.formal_algebraisation_schemes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:56.016367+00:00
 -- url     : https://prove2.me/theorems/752a9121-09a8-513e-b3df-6f16f8b292ad

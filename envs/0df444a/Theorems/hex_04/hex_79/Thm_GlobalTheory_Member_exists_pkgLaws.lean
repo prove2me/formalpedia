@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_79.Thm_GlobalTheory_Member_exists_pkgLaws
 -- name    : GlobalTheory.Member.exists_pkgLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:51.061482+00:00
 -- url     : https://prove2.me/theorems/047922e6-e5a1-5d49-ac3b-195d214f52ee

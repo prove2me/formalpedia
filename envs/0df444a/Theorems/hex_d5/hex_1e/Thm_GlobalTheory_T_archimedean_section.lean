@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1e.Thm_GlobalTheory_T_archimedean_section
 -- name    : GlobalTheory.T.archimedean_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:25:17.626208+00:00
 -- url     : https://prove2.me/theorems/d51e6686-adfe-55dd-b2ec-58436d4d7a90

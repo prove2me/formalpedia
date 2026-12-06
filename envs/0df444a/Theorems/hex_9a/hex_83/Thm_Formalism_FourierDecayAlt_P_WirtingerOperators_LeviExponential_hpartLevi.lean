@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_83.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_LeviExponential_hpartLevi
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.LeviExponential.hpartLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:07:45.991421+00:00
 -- url     : https://prove2.me/theorems/9a83c480-0cdb-5787-a0bd-a81785b9703e

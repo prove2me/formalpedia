@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cb.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_PolyLog_slab_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.slab_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:50:02.793569+00:00
 -- url     : https://prove2.me/theorems/cbcbbb1c-3fc3-55f6-8dea-1f0157e180e5

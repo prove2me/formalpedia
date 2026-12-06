@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9c.Thm_GlobalTheory_TwoLattices_mass_pos
 -- name    : GlobalTheory.TwoLattices.mass_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:58.912848+00:00
 -- url     : https://prove2.me/theorems/c09cfd4c-dc80-5d54-8fce-fbe5b57bcf9e

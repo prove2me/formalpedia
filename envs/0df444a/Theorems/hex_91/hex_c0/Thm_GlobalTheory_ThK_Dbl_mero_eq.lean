@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c0.Thm_GlobalTheory_ThK_Dbl_mero_eq
 -- name    : GlobalTheory.ThK.Dbl.mero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:43:29.694968+00:00
 -- url     : https://prove2.me/theorems/91c0a48b-8f11-5435-81e9-77addd59f7fb

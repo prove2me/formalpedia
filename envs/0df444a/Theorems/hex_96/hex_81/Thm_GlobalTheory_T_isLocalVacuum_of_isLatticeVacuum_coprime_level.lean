@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_81.Thm_GlobalTheory_T_isLocalVacuum_of_isLatticeVacuum_coprime_level
 -- name    : GlobalTheory.T.isLocalVacuum_of_isLatticeVacuum_coprime_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:16:04.789923+00:00
 -- url     : https://prove2.me/theorems/96812ea7-743c-5ecf-9b23-10e0521c46e4

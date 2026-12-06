@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e2.Thm_GlobalTheory_AdjLawPf_adj_heis
 -- name    : GlobalTheory.AdjLawPf.adj_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:03:29.348487+00:00
 -- url     : https://prove2.me/theorems/e3e2212f-8dc7-5562-903b-628ed61f2d05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ad.Thm_GlobalTheory_ChainTw_LevLoc_levLoc
 -- name    : GlobalTheory.ChainTw.LevLoc.levLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:17:00.761314+00:00
 -- url     : https://prove2.me/theorems/18add1ee-4967-530a-8307-4b8e6ed8bf90

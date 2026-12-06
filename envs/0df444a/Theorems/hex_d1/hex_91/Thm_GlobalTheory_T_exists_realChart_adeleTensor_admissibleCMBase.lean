@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_91.Thm_GlobalTheory_T_exists_realChart_adeleTensor_admissibleCMBase
 -- name    : GlobalTheory.T.exists_realChart_adeleTensor_admissibleCMBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:58.028487+00:00
 -- url     : https://prove2.me/theorems/d1915e95-ab11-58ec-b297-f2a8cead3bf0

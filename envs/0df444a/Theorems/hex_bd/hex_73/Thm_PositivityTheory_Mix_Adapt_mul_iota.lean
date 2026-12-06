@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_73.Thm_PositivityTheory_Mix_Adapt_mul_iota
 -- name    : PositivityTheory.Mix.Adapt.mul_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:46.372523+00:00
 -- url     : https://prove2.me/theorems/bd73d79c-3dfc-5a7d-8c6b-e7c61ee0e9a3

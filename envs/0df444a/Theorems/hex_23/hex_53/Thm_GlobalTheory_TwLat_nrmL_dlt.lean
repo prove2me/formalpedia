@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_53.Thm_GlobalTheory_TwLat_nrmL_dlt
 -- name    : GlobalTheory.TwLat.nrmL_dlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:16:42.949416+00:00
 -- url     : https://prove2.me/theorems/23538402-0139-54a8-bd8c-b9c1dab0d2ff

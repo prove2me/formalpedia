@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_83.Thm_GlobalTheory_HeckeAbsArch_eq_zero_of_normOne
 -- name    : GlobalTheory.HeckeAbsArch.eq_zero_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:07:22.295851+00:00
 -- url     : https://prove2.me/theorems/888361de-f8f2-5ca3-8019-439250fbeff1

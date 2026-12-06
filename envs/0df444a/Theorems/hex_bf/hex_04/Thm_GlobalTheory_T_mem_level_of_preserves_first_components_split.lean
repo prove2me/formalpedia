@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_04.Thm_GlobalTheory_T_mem_level_of_preserves_first_components_split
 -- name    : GlobalTheory.T.mem_level_of_preserves_first_components_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:14.752844+00:00
 -- url     : https://prove2.me/theorems/bf0475ab-2f36-599f-be5f-76510d2659cb

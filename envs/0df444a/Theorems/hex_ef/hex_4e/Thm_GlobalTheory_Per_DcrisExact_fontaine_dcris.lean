@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4e.Thm_GlobalTheory_Per_DcrisExact_fontaine_dcris
 -- name    : GlobalTheory.Per.DcrisExact.fontaine_dcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:38.573864+00:00
 -- url     : https://prove2.me/theorems/ef4e3e18-e1db-532d-a564-057d96b53302

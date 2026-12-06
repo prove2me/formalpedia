@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_02.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_measurability
 -- name    : Formalism.FourierDecayAlt.P.CutSE.spectral_measurability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:08.441809+00:00
 -- url     : https://prove2.me/theorems/9102f312-edca-5a80-80a3-f34a346f7427

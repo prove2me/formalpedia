@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_04.Thm_GlobalTheory_HQStepBlocks_main
 -- name    : GlobalTheory.HQStepBlocks.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:35:55.170851+00:00
 -- url     : https://prove2.me/theorems/db0412d2-0909-5022-8c51-3ac4380ed9cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0e.Thm_GlobalTheory_T_arith_hilbertSamuel_log_ball_count_tendsto
 -- name    : GlobalTheory.T.arith_hilbertSamuel_log_ball_count_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:48:21.650492+00:00
 -- url     : https://prove2.me/theorems/bd0edc2e-b80a-508e-9402-18cac9ac871a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_df.Thm_PositivityTheory_SiegelWeilFormula_RD_psi_nU
 -- name    : PositivityTheory.SiegelWeilFormula.RD.psi_nU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:50:44.918003+00:00
 -- url     : https://prove2.me/theorems/0bdf71b5-ca81-51f4-a250-d6d30907e5ba

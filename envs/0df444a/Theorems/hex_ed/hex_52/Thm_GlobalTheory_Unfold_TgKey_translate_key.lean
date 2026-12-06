@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_52.Thm_GlobalTheory_Unfold_TgKey_translate_key
 -- name    : GlobalTheory.Unfold.TgKey.translate_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:44.947884+00:00
 -- url     : https://prove2.me/theorems/ed52edeb-a990-57f6-87a2-fbe031268390

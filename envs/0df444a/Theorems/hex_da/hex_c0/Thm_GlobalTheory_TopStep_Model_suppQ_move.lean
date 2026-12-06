@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c0.Thm_GlobalTheory_TopStep_Model_suppQ_move
 -- name    : GlobalTheory.TopStep.Model.suppQ_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:14.077813+00:00
 -- url     : https://prove2.me/theorems/dac0e8a4-e52f-5073-a95d-d6b7fc2b0e9a

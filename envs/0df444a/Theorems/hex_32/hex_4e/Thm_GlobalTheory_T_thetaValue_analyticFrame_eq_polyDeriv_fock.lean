@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4e.Thm_GlobalTheory_T_thetaValue_analyticFrame_eq_polyDeriv_fock
 -- name    : GlobalTheory.T.thetaValue_analyticFrame_eq_polyDeriv_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:31.835606+00:00
 -- url     : https://prove2.me/theorems/324e6534-3ff7-5e1e-afd0-4d0db1addfed

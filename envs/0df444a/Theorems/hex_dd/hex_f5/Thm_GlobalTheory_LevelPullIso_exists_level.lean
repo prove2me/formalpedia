@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f5.Thm_GlobalTheory_LevelPullIso_exists_level
 -- name    : GlobalTheory.LevelPullIso.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:30:34.181719+00:00
 -- url     : https://prove2.me/theorems/ddf50d4c-fc76-549f-bc3a-9dfc12f894bd

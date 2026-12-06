@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_25.Thm_GlobalTheory_T_polarisedIso_commutes_fieldAutomorphism_of_torsion
 -- name    : GlobalTheory.T.polarisedIso_commutes_fieldAutomorphism_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:43.15239+00:00
 -- url     : https://prove2.me/theorems/61252b30-a604-52aa-bc7b-3946827370e1

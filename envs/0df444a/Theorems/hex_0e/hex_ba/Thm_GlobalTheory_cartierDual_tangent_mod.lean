@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ba.Thm_GlobalTheory_cartierDual_tangent_mod
 -- name    : GlobalTheory.cartierDual_tangent_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:15.507341+00:00
 -- url     : https://prove2.me/theorems/0ebaae68-aca3-5932-b020-2048c62c62f4

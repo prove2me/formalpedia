@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_25.Thm_GlobalTheory_ThK_Dbl_TC_exists_fac
 -- name    : GlobalTheory.ThK.Dbl.TC.exists_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:49.902429+00:00
 -- url     : https://prove2.me/theorems/6625a946-18fe-501d-8d30-88b15885804a

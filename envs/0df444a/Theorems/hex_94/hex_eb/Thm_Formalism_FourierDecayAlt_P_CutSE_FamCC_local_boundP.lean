@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_eb.Thm_Formalism_FourierDecayAlt_P_CutSE_FamCC_local_boundP
 -- name    : Formalism.FourierDecayAlt.P.CutSE.FamCC.local_boundP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:46.560717+00:00
 -- url     : https://prove2.me/theorems/94eb2a40-f280-563c-acc7-787fa9a19980

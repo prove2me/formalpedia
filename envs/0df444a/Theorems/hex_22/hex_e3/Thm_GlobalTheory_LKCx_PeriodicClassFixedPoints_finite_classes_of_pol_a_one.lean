@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e3.Thm_GlobalTheory_LKCx_PeriodicClassFixedPoints_finite_classes_of_pol_a_one
 -- name    : GlobalTheory.LKCx.PeriodicClassFixedPoints.finite_classes_of_pol_a_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:34:54.641868+00:00
 -- url     : https://prove2.me/theorems/22e33415-ff7c-5a37-8125-d51ba5bcd47a

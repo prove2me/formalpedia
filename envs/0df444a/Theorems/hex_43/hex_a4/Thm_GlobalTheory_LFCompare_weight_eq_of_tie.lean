@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a4.Thm_GlobalTheory_LFCompare_weight_eq_of_tie
 -- name    : GlobalTheory.LFCompare.weight_eq_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:49.410061+00:00
 -- url     : https://prove2.me/theorems/43a49879-44c8-5d9f-973a-6d308bfcb343

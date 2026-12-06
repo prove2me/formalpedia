@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_03.Thm_GlobalTheory_T_exists_frobenius_matrix_quasiLogarithm_basis
 -- name    : GlobalTheory.T.exists_frobenius_matrix_quasiLogarithm_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:30.679245+00:00
 -- url     : https://prove2.me/theorems/70032d18-b06b-5828-9b75-31d0a5bf66b2

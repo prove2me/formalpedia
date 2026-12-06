@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d1.Thm_GlobalTheory_DegLine_gap_near
 -- name    : GlobalTheory.DegLine.gap_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:16.055697+00:00
 -- url     : https://prove2.me/theorems/b0d1c749-1523-50c5-b5a4-7f50a8a9ff46

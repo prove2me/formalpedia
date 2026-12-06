@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_13.Thm_GlobalTheory_T_cubical_weil_pairing_iso_invariant
 -- name    : GlobalTheory.T.cubical_weil_pairing_iso_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:30.317828+00:00
 -- url     : https://prove2.me/theorems/20139f7a-acda-58dc-bff7-490a377b09a3

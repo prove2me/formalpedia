@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8b.Thm_UpperTheory_V_U3_model_of_pres
 -- name    : UpperTheory.V.U3.model_of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:26.537317+00:00
 -- url     : https://prove2.me/theorems/818bff2e-a8e6-5726-b109-c5eb2a4fabc2

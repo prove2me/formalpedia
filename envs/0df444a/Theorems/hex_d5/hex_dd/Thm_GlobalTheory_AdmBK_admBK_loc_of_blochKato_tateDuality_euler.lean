@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_dd.Thm_GlobalTheory_AdmBK_admBK_loc_of_blochKato_tateDuality_euler
 -- name    : GlobalTheory.AdmBK.admBK_loc_of_blochKato_tateDuality_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:41.727474+00:00
 -- url     : https://prove2.me/theorems/d5dd297e-cc97-5380-bf9f-9b0c24639e89

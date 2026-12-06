@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6b.Thm_GlobalTheory_CompanionTheory_LSocle_lSocleGL
 -- name    : GlobalTheory.CompanionTheory.LSocle.lSocleGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:39.771779+00:00
 -- url     : https://prove2.me/theorems/d86bc8ef-b1a7-5730-b214-6c83d85dc832

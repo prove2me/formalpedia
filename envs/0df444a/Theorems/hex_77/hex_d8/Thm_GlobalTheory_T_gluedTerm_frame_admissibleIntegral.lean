@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d8.Thm_GlobalTheory_T_gluedTerm_frame_admissibleIntegral
 -- name    : GlobalTheory.T.gluedTerm_frame_admissibleIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:47.605933+00:00
 -- url     : https://prove2.me/theorems/77d815d8-fa2a-5213-ab11-e3f232e3ac68

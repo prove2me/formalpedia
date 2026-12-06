@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b0.Thm_GlobalTheory_Mem_Top_V4_Model_ev_all
 -- name    : GlobalTheory.Mem.Top.V4.Model.ev_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:22.873708+00:00
 -- url     : https://prove2.me/theorems/90b094ee-64bb-5174-9ec8-3e30be4f0c65

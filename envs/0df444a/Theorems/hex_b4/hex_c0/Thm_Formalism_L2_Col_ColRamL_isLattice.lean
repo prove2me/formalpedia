@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c0.Thm_Formalism_L2_Col_ColRamL_isLattice
 -- name    : Formalism.L2.Col.ColRamL_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:52:05.851526+00:00
 -- url     : https://prove2.me/theorems/b4c037fd-8a4d-57f4-a7ee-224f9b72afef

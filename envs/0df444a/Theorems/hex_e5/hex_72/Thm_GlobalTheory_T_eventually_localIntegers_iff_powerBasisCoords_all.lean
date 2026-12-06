@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_72.Thm_GlobalTheory_T_eventually_localIntegers_iff_powerBasisCoords_all
 -- name    : GlobalTheory.T.eventually_localIntegers_iff_powerBasisCoords_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:29.700203+00:00
 -- url     : https://prove2.me/theorems/e572890d-12f8-546a-90c7-5e8cbdea8e01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d9.Thm_GlobalTheory_T_localLifting_admittedHypotheses_all
 -- name    : GlobalTheory.T.localLifting_admittedHypotheses_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:00.909482+00:00
 -- url     : https://prove2.me/theorems/0ed9bac5-f0e7-56ec-a6fd-3a7c862c8b2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d0.Thm_GlobalTheory_T_torsion_points_defined_generic
 -- name    : GlobalTheory.T.torsion_points_defined_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:28:20.753031+00:00
 -- url     : https://prove2.me/theorems/e5d0eb91-c89a-5613-86cd-d513b9840d75

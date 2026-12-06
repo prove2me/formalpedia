@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_91.Thm_GlobalTheory_TopPair_grid_cloud
 -- name    : GlobalTheory.TopPair.grid_cloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:31.956647+00:00
 -- url     : https://prove2.me/theorems/4e91310b-6e2b-55d8-99bd-9b75d5d0611d

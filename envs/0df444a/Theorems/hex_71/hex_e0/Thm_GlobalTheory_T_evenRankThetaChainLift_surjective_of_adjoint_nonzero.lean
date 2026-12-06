@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e0.Thm_GlobalTheory_T_evenRankThetaChainLift_surjective_of_adjoint_nonzero
 -- name    : GlobalTheory.T.evenRankThetaChainLift_surjective_of_adjoint_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:03.660107+00:00
 -- url     : https://prove2.me/theorems/71e0e1a9-bc42-596e-9220-a045ed25e760

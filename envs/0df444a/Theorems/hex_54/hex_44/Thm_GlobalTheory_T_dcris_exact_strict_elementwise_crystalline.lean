@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_44.Thm_GlobalTheory_T_dcris_exact_strict_elementwise_crystalline
 -- name    : GlobalTheory.T.dcris_exact_strict_elementwise_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:35.032066+00:00
 -- url     : https://prove2.me/theorems/5444395c-7f5d-5e5e-8ade-e5ec94cff1e8

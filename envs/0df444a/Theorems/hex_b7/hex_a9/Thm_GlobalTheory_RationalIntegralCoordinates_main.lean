@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a9.Thm_GlobalTheory_RationalIntegralCoordinates_main
 -- name    : GlobalTheory.RationalIntegralCoordinates.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T19:15:00.650453+00:00
 -- url     : https://prove2.me/theorems/b7a9d402-8aac-451f-8846-2f4335b9dad3

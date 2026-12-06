@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8d.Thm_GlobalTheory_HeckePointLaw_hkRelFr_unique
 -- name    : GlobalTheory.HeckePointLaw.hkRelFr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:27:06.503617+00:00
 -- url     : https://prove2.me/theorems/018dae44-8411-514f-8519-db520dbbcd11

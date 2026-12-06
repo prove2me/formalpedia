@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_PositivityTheory_SiegelWeilFormula_RD_locOp_nU
 -- name    : PositivityTheory.SiegelWeilFormula.RD.locOp_nU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:45.645346+00:00
 -- url     : https://prove2.me/theorems/84b02d2c-e239-5af1-b280-526716f203a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5b.Thm_GlobalTheory_PlaneSkewIdeal_col_spec
 -- name    : GlobalTheory.PlaneSkewIdeal.col_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:42.695997+00:00
 -- url     : https://prove2.me/theorems/865b36b9-36f3-5be2-a1ee-a98ce448d0af

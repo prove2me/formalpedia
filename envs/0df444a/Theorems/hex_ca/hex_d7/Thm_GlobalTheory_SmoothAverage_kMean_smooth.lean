@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d7.Thm_GlobalTheory_SmoothAverage_kMean_smooth
 -- name    : GlobalTheory.SmoothAverage.kMean_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:25.394123+00:00
 -- url     : https://prove2.me/theorems/cad7bdca-d136-5138-bdef-dc3185a61c0d

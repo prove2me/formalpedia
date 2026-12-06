@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f6.Thm_GlobalTheory_SphTheta_TorusFirst_sub_mem_iff
 -- name    : GlobalTheory.SphTheta.TorusFirst.sub_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:58:56.72316+00:00
 -- url     : https://prove2.me/theorems/40f6fd45-77cc-5f4c-b08a-883b8ccc5065

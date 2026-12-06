@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ea.Thm_GlobalTheory_TrivOnRead_trivOn_of_chrEq
 -- name    : GlobalTheory.TrivOnRead.trivOn_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:53:49.41099+00:00
 -- url     : https://prove2.me/theorems/b9eaac64-fe26-5071-ba42-f47c6b623ddc

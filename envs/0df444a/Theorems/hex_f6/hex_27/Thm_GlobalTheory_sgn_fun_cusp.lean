@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_27.Thm_GlobalTheory_sgn_fun_cusp
 -- name    : GlobalTheory.sgn_fun_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:43.296922+00:00
 -- url     : https://prove2.me/theorems/f627d19b-2cc5-50c2-98e9-166c50644e2a

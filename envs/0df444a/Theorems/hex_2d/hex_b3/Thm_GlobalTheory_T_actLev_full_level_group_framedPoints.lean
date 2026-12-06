@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b3.Thm_GlobalTheory_T_actLev_full_level_group_framedPoints
 -- name    : GlobalTheory.T.actLev_full_level_group_framedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:45:14.094505+00:00
 -- url     : https://prove2.me/theorems/2db3b162-4cdf-58aa-bedc-9cfc44ad9d03

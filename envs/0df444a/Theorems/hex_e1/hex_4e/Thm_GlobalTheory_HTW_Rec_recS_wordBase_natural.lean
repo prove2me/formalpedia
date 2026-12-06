@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4e.Thm_GlobalTheory_HTW_Rec_recS_wordBase_natural
 -- name    : GlobalTheory.HTW.Rec.recS_wordBase_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:45:01.905392+00:00
 -- url     : https://prove2.me/theorems/e14e9314-99a4-5ded-820d-895f80923fa3

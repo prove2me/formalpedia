@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_49.Thm_GlobalTheory_T_continuous_restrictedWeilFirstFactor_apply
 -- name    : GlobalTheory.T.continuous_restrictedWeilFirstFactor_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:03:14.901168+00:00
 -- url     : https://prove2.me/theorems/fa495d0d-3832-5667-9b16-4db4f705ecfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a0.Thm_GlobalTheory_Hk3_HoweDuality_Square_gen
 -- name    : GlobalTheory.Hk3.HoweDuality.Square.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:44.316067+00:00
 -- url     : https://prove2.me/theorems/bca0eaae-6b7e-5dd7-8d83-bef26ed95b38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_43.Thm_GlobalTheory_ThK_UnipDom_RatPt_vecMul_eq_zero_of_skew
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.vecMul_eq_zero_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:56.973841+00:00
 -- url     : https://prove2.me/theorems/b8433e59-6deb-5315-a2da-d5f966dced7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_07.Thm_CrystallineSemistableComparison_HT_RhoA_lift_gr
 -- name    : CrystallineSemistableComparison.HT.RhoA.lift_gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:07.757478+00:00
 -- url     : https://prove2.me/theorems/40071753-b38f-58b6-9e8a-763285981145

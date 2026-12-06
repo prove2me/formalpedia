@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a3.Thm_GlobalTheory_TypeSum_CasBasis_exists_eigen_casOp
 -- name    : GlobalTheory.TypeSum.CasBasis.exists_eigen_casOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:28.908491+00:00
 -- url     : https://prove2.me/theorems/d8a32264-350a-5a48-9c1f-5169b8b15c1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_X_notMem
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.X_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T09:38:03.002299+00:00
 -- url     : https://prove2.me/theorems/4827433c-bfa0-4771-ae69-84f937f1d2fd

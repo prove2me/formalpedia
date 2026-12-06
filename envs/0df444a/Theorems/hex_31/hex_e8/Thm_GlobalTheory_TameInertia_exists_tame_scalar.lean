@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e8.Thm_GlobalTheory_TameInertia_exists_tame_scalar
 -- name    : GlobalTheory.TameInertia.exists_tame_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:19.633287+00:00
 -- url     : https://prove2.me/theorems/31e81aad-5ae7-537e-ba9b-e9324467362c

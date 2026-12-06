@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f9.Thm_GlobalTheory_DefLift_FockAct_om_vac
 -- name    : GlobalTheory.DefLift.FockAct.om_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:26.037598+00:00
 -- url     : https://prove2.me/theorems/e3f9bd5a-711d-541c-95bd-1dd0c2d7f962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d7.Thm_GlobalTheory_CompanionTheory_GE_Krull_chart_fractions_subscheme
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.chart_fractions_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:06:22.122932+00:00
 -- url     : https://prove2.me/theorems/d8d7b8ad-cbf3-5036-b9f7-266e595eb2a7

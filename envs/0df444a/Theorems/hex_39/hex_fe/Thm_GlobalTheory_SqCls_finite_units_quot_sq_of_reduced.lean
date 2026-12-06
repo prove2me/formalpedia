@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fe.Thm_GlobalTheory_SqCls_finite_units_quot_sq_of_reduced
 -- name    : GlobalTheory.SqCls.finite_units_quot_sq_of_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:52.3477+00:00
 -- url     : https://prove2.me/theorems/39fe50d6-4f82-5244-94b5-5f23732ac991

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8c.Thm_PositivityTheory_ThK_PT_augAt_eq
 -- name    : PositivityTheory.ThK.PT.augAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:26:29.814765+00:00
 -- url     : https://prove2.me/theorems/bb8cc555-075b-5dfe-8039-12e90515f0c9

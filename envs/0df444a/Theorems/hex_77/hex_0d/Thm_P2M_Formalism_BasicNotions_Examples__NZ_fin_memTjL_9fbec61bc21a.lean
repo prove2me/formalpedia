@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0d.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_memTjL_9fbec61bc21a
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_memTjL_9fbec61bc21a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:18:05.934067+00:00
 -- url     : https://prove2.me/theorems/770d82c8-f8af-5b33-9c44-bfae4ef76728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_GlobalTheory_Mem_BesselIntegrable_besInt
 -- name    : GlobalTheory.Mem.BesselIntegrable.besInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:57.709788+00:00
 -- url     : https://prove2.me/theorems/20220f3b-979b-5647-b319-f6c8e08625d3

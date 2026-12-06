@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e2.Thm_GlobalTheory_T_standard_adelic_character_nontrivial_at_places
 -- name    : GlobalTheory.T.standard_adelic_character_nontrivial_at_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:34.73805+00:00
 -- url     : https://prove2.me/theorems/1be2234b-ca8f-5cb7-a130-35eda4e63054

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_11.Thm_GlobalTheory_T_exists_rowTerm_of_local_completions_terms
 -- name    : GlobalTheory.T.exists_rowTerm_of_local_completions_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:07:28.227506+00:00
 -- url     : https://prove2.me/theorems/1b116406-9075-58ee-82d7-0bea2b0b642a

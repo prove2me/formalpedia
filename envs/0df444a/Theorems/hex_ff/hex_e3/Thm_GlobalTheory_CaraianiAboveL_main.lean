@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_ff.hex_e3.Thm_GlobalTheory_CaraianiAboveL_main
+-- name    : GlobalTheory.CaraianiAboveL.main
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-12-05T19:57:15.399702+00:00
+-- url     : https://prove2.me/theorems/ffe36b11-6578-5515-8881-7932f4804aae
+-- title:
+--   Caraiani Above L: main
+-- statement:
+--   The Caraiani Above L construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LocalGlobalAboveL.lean#L20-L36
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LocalGlobalAboveL.lean#L20-L36
+
+import Mathlib
+import Definitions.hex_38.hex_25.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiLocalGlobal_db56e28909825885
+import Definitions.hex_a2.hex_ea.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__LocalGlobalAboveL_e35a00980d07d265
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_36.hex_f0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__LocalLanglandsGL_80fadadd04823059
+import Definitions.hex_18.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc
+import Definitions.hex_fa.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SemisimpleConjOfTraceEqualStatement
+import Definitions.hex_b4.hex_87.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_WeilTraceEqOfSameWdStatement
+import Definitions.hex_0e.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_FontaineParameterInvariantUnderConjugationStatement
+import Definitions.hex_d3.hex_89.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalGlobalAboveL
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_a4.hex_ad.Thm_GlobalTheory_ConjGal_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_f8.hex_bb.Thm_GlobalTheory_EmbExt_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c6.hex_38.Thm_GlobalTheory_PstConj_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_19.hex_7f.Thm_GlobalTheory_TraceConjWeil_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N
+open GlobalTheory.CuspRep GlobalTheory.WeilDeligne GlobalTheory.Pst GlobalTheory.LocLanglands GlobalTheory.HeckeGal GlobalTheory.LocGL GlobalTheory.GalOfCusp
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory GlobalTheory.CaraianiAboveL
+
+theorem GlobalTheory.CaraianiAboveL.main : GlobalTheory.Published.AutomorphicFormsFiniteGL → GlobalTheory.Published.LocalLanglandsGL → GlobalTheory.Published.CaraianiLocalGlobal →
+    GlobalTheory.Published.LocalGlobalAboveL := by sorry

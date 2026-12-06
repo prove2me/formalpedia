@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_16.Thm_GlobalTheory_Grid_Sep_density
 -- name    : GlobalTheory.Grid.Sep.density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:13.886167+00:00
 -- url     : https://prove2.me/theorems/de1606df-6645-5d1b-a39d-da23f713bfd4

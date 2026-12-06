@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3c.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_scale
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:44:08.393267+00:00
 -- url     : https://prove2.me/theorems/6f3c1715-a996-50f1-800d-7b6a15f14fe7

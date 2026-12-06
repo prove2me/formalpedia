@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bf.Thm_GlobalTheory_T_thetaPoint_determines_and_end_determined_torsion
 -- name    : GlobalTheory.T.thetaPoint_determines_and_end_determined_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:28.086328+00:00
 -- url     : https://prove2.me/theorems/bcbff9bf-a104-5c66-8db0-980c3f106cd9

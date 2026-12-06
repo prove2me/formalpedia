@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5c.Thm_GlobalTheory_WBlockExists_nUnimodLoc
 -- name    : GlobalTheory.WBlockExists.nUnimodLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:43.451521+00:00
 -- url     : https://prove2.me/theorems/a85c8d4b-e74e-5539-87f1-b70c6dfead37

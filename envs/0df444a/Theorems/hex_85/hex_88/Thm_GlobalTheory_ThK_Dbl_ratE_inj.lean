@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_88.Thm_GlobalTheory_ThK_Dbl_ratE_inj
 -- name    : GlobalTheory.ThK.Dbl.ratE_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:44:03.908458+00:00
 -- url     : https://prove2.me/theorems/85880ef5-7a41-5741-a481-54cfcf07f2d6

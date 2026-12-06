@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ee.Thm_GlobalTheory_KeyFamClosing_keyFam_one
 -- name    : GlobalTheory.KeyFamClosing.keyFam_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:27:49.110104+00:00
 -- url     : https://prove2.me/theorems/90eee8eb-862f-50ff-8521-398aaaac07f1

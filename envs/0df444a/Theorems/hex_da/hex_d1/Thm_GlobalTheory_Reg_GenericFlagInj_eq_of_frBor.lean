@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d1.Thm_GlobalTheory_Reg_GenericFlagInj_eq_of_frBor
 -- name    : GlobalTheory.Reg.GenericFlagInj.eq_of_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:57:07.852674+00:00
 -- url     : https://prove2.me/theorems/dad1f0e9-f179-511a-871d-4b46f381a83a

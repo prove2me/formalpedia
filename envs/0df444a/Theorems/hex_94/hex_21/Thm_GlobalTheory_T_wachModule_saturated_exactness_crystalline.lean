@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_T_wachModule_saturated_exactness_crystalline
 -- name    : GlobalTheory.T.wachModule_saturated_exactness_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:38:34.065891+00:00
 -- url     : https://prove2.me/theorems/9421c200-48eb-564f-b894-b2e4208a5c7a

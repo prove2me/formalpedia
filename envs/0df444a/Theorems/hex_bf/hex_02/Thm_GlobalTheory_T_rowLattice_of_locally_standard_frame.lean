@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_02.Thm_GlobalTheory_T_rowLattice_of_locally_standard_frame
 -- name    : GlobalTheory.T.rowLattice_of_locally_standard_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:30.464012+00:00
 -- url     : https://prove2.me/theorems/bf02c804-a842-5fb6-a654-a75472859a5d

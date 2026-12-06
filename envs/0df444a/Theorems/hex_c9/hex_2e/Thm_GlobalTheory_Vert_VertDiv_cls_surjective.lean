@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2e.Thm_GlobalTheory_Vert_VertDiv_cls_surjective
 -- name    : GlobalTheory.Vert.VertDiv.cls_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:28:32.282463+00:00
 -- url     : https://prove2.me/theorems/c92e5163-c307-5ce1-9e14-89d2c9c197bd

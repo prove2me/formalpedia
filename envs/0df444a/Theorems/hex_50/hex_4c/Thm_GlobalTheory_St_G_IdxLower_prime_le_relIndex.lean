@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4c.Thm_GlobalTheory_St_G_IdxLower_prime_le_relIndex
 -- name    : GlobalTheory.St.G.IdxLower.prime_le_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:02.715589+00:00
 -- url     : https://prove2.me/theorems/504c3e1b-f87c-518f-9690-9a1e79cd9be6

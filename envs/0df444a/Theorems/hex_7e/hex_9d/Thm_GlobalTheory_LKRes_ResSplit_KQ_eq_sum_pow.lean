@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9d.Thm_GlobalTheory_LKRes_ResSplit_KQ_eq_sum_pow
 -- name    : GlobalTheory.LKRes.ResSplit.KQ_eq_sum_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:37.163487+00:00
 -- url     : https://prove2.me/theorems/7e9d2c1a-f6eb-5de9-b347-621ef5fba47b

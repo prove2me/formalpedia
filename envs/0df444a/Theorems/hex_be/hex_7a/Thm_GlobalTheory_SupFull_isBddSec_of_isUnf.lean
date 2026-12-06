@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7a.Thm_GlobalTheory_SupFull_isBddSec_of_isUnf
 -- name    : GlobalTheory.SupFull.isBddSec_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:28.475499+00:00
 -- url     : https://prove2.me/theorems/be7aabd8-9682-5bdf-905d-29cdb1e203da

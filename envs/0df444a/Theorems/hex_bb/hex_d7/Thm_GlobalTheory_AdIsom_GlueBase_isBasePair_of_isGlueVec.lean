@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d7.Thm_GlobalTheory_AdIsom_GlueBase_isBasePair_of_isGlueVec
 -- name    : GlobalTheory.AdIsom.GlueBase.isBasePair_of_isGlueVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:36.603254+00:00
 -- url     : https://prove2.me/theorems/bbd7449b-d388-51ff-aa4d-c29735542fcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0e.Thm_PositivityTheory_SiegelWeilFormula_GReal_realWhitAll_of
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.realWhitAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:47.630085+00:00
 -- url     : https://prove2.me/theorems/cc0ebce6-ae8f-5417-aa57-57edd2d4faac

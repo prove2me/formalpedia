@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_37.Thm_GlobalTheory_T_exists_spanning_lieAlgebra_coef_sq_bound
 -- name    : GlobalTheory.T.exists_spanning_lieAlgebra_coef_sq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:54:48.626484+00:00
 -- url     : https://prove2.me/theorems/21375d3d-6991-5d85-990b-7cf679f950d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1c.Thm_GlobalTheory_RowsOrbCard_iota_mem
 -- name    : GlobalTheory.RowsOrbCard.iota_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:29.862216+00:00
 -- url     : https://prove2.me/theorems/ee1cdef3-029f-5af2-afb2-4a475127d86b

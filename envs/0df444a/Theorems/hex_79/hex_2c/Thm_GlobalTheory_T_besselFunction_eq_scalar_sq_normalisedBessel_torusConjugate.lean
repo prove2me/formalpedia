@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2c.Thm_GlobalTheory_T_besselFunction_eq_scalar_sq_normalisedBessel_torusConjugate
 -- name    : GlobalTheory.T.besselFunction_eq_scalar_sq_normalisedBessel_torusConjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:27:12.938762+00:00
 -- url     : https://prove2.me/theorems/792c36a7-e2c2-55d9-ae44-642d7ca7a5b7

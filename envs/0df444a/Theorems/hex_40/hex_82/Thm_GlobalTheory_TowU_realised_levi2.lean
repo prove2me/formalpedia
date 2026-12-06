@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_82.Thm_GlobalTheory_TowU_realised_levi2
 -- name    : GlobalTheory.TowU.realised_levi2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:19.790347+00:00
 -- url     : https://prove2.me/theorems/4082ca8d-5923-56c6-88e6-b93e31620890

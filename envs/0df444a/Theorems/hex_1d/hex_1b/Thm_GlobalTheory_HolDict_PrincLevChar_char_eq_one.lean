@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1b.Thm_GlobalTheory_HolDict_PrincLevChar_char_eq_one
 -- name    : GlobalTheory.HolDict.PrincLevChar.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:37.546953+00:00
 -- url     : https://prove2.me/theorems/1d1bba0d-d765-5e5b-9520-3c78a25d26c0

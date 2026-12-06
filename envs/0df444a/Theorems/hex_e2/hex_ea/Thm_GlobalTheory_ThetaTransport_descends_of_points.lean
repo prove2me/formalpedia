@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ea.Thm_GlobalTheory_ThetaTransport_descends_of_points
 -- name    : GlobalTheory.ThetaTransport.descends_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:50.84585+00:00
 -- url     : https://prove2.me/theorems/e2ea7d7e-1c66-5caf-8e69-f8d18fa31164

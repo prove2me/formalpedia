@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_64.Thm_GlobalTheory_UnitaryChar_char_eq_one
 -- name    : GlobalTheory.UnitaryChar.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:28.623617+00:00
 -- url     : https://prove2.me/theorems/c264e00e-6287-5377-be38-6addfdd86b2d

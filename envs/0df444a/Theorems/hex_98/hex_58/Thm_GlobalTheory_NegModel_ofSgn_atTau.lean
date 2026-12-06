@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_58.Thm_GlobalTheory_NegModel_ofSgn_atTau
 -- name    : GlobalTheory.NegModel.ofSgn_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:30.769849+00:00
 -- url     : https://prove2.me/theorems/98583dfb-ca1f-54b9-a9a5-cebf6f59d4c5

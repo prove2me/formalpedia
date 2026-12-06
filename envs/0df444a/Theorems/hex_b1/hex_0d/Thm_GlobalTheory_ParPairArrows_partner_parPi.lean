@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0d.Thm_GlobalTheory_ParPairArrows_partner_parPi
 -- name    : GlobalTheory.ParPairArrows.partner_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:59.94058+00:00
 -- url     : https://prove2.me/theorems/b10dda09-d220-5796-950c-a9247bd579f9

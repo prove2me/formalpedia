@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_59.Thm_GlobalTheory_CovRep_rep_of_basis
 -- name    : GlobalTheory.CovRep.rep_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:04:50.529526+00:00
 -- url     : https://prove2.me/theorems/2e59e229-5edb-5324-8ebe-55ab37712c11

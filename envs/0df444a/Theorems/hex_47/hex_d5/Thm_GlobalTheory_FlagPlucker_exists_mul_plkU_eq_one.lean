@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d5.Thm_GlobalTheory_FlagPlucker_exists_mul_plkU_eq_one
 -- name    : GlobalTheory.FlagPlucker.exists_mul_plkU_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:27.743656+00:00
 -- url     : https://prove2.me/theorems/47d5582f-5eff-5c22-96ff-36ea8620fcf8

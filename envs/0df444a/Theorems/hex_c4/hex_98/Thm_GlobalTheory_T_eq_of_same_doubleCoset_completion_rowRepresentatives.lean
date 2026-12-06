@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_98.Thm_GlobalTheory_T_eq_of_same_doubleCoset_completion_rowRepresentatives
 -- name    : GlobalTheory.T.eq_of_same_doubleCoset_completion_rowRepresentatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:42.78853+00:00
 -- url     : https://prove2.me/theorems/c498cf40-dfc3-51da-852b-c25d29c3df2c

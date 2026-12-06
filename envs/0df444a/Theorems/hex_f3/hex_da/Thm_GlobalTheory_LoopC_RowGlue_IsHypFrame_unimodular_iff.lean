@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_da.Thm_GlobalTheory_LoopC_RowGlue_IsHypFrame_unimodular_iff
 -- name    : GlobalTheory.LoopC.RowGlue.IsHypFrame.unimodular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:01:33.186149+00:00
 -- url     : https://prove2.me/theorems/f3da7a37-44a8-5d96-a3ac-c30bc2354cb9

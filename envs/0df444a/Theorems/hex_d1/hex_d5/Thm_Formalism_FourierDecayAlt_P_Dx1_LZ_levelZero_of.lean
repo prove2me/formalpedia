@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d5.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_levelZero_of
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.levelZero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:43:40.411602+00:00
 -- url     : https://prove2.me/theorems/d1d5ec7c-f265-40ca-90e4-356bb87b3388

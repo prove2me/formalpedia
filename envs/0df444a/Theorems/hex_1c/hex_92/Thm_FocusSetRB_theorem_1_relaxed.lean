@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_92.Thm_FocusSetRB_theorem_1_relaxed
 -- name    : FocusSetRB.theorem_1_relaxed
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:36.571989+00:00
 -- url     : https://prove2.me/theorems/1c9273d9-9538-4c58-9400-70e97805657c

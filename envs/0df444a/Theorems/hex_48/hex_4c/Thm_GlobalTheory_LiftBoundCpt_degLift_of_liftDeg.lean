@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4c.Thm_GlobalTheory_LiftBoundCpt_degLift_of_liftDeg
 -- name    : GlobalTheory.LiftBoundCpt.degLift_of_liftDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:39:31.43073+00:00
 -- url     : https://prove2.me/theorems/484cd720-032f-5101-bac2-8c69b554b2c6

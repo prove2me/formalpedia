@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_de.Thm_GlobalTheory_CompanionTheory_GE_Extend_extMap_app_image
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.extMap_app_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:23.314021+00:00
 -- url     : https://prove2.me/theorems/93de7f74-d01a-5500-8d78-58b112bc9182

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_62.Thm_GlobalTheory_Mem_GoodExpand_rg_expand
 -- name    : GlobalTheory.Mem.GoodExpand.rg_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:12.909636+00:00
 -- url     : https://prove2.me/theorems/7b628ebd-d4ed-5bdc-8c77-11b2115f088c

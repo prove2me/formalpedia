@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_20.Thm_GlobalTheory_T_standardChar_separates_integralFiniteAdeles
 -- name    : GlobalTheory.T.standardChar_separates_integralFiniteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:42.180486+00:00
 -- url     : https://prove2.me/theorems/5420eeba-2e4b-52c2-a42c-6540f4e6a1fc

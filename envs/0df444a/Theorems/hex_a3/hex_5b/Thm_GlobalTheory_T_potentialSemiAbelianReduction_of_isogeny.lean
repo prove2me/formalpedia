@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5b.Thm_GlobalTheory_T_potentialSemiAbelianReduction_of_isogeny
 -- name    : GlobalTheory.T.potentialSemiAbelianReduction_of_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:49.475465+00:00
 -- url     : https://prove2.me/theorems/a35b0e03-12b4-553b-a7c5-f0556b89b6d3

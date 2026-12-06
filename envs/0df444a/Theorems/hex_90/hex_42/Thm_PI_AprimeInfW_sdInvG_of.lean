@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_42.Thm_PI_AprimeInfW_sdInvG_of
 -- name    : PI.AprimeInfW.sdInvG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:00:58.163103+00:00
 -- url     : https://prove2.me/theorems/904252ed-0941-568e-b6a7-bce375e64885

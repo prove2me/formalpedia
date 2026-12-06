@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_87.Thm_GlobalTheory_InvolutionTraceUnit_extend_family
 -- name    : GlobalTheory.InvolutionTraceUnit.extend_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:29.969621+00:00
 -- url     : https://prove2.me/theorems/83872d71-192d-5abd-af4c-1cecd97a6306

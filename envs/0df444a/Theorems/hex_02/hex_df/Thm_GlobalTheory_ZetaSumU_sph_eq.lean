@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_df.Thm_GlobalTheory_ZetaSumU_sph_eq
 -- name    : GlobalTheory.ZetaSumU.sph_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:05.543919+00:00
 -- url     : https://prove2.me/theorems/02df7d82-5975-5bc4-b60c-2a0adf195024

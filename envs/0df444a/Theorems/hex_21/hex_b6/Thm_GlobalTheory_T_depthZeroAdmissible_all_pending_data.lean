@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b6.Thm_GlobalTheory_T_depthZeroAdmissible_all_pending_data
 -- name    : GlobalTheory.T.depthZeroAdmissible_all_pending_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:17.213059+00:00
 -- url     : https://prove2.me/theorems/21b6a2c9-04c5-5dc6-ba92-87b2a5ad0bfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_75.Thm_GlobalTheory_T_hecke_eigenvalue_at_base_frame
 -- name    : GlobalTheory.T.hecke_eigenvalue_at_base_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:31.887822+00:00
 -- url     : https://prove2.me/theorems/6d75836a-7281-5967-9d82-9747c7c4acd0

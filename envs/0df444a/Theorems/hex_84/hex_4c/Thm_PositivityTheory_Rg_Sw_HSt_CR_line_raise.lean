@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4c.Thm_PositivityTheory_Rg_Sw_HSt_CR_line_raise
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.line_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:58:52.466144+00:00
 -- url     : https://prove2.me/theorems/844cbf3d-93a5-5aa0-ad2f-ae878e6e85f7

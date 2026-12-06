@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0e.Thm_GlobalTheory_TwistChoice_exists_sides
 -- name    : GlobalTheory.TwistChoice.exists_sides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:49.137284+00:00
 -- url     : https://prove2.me/theorems/400e0655-44d3-55e6-afe0-3d249b9ba773

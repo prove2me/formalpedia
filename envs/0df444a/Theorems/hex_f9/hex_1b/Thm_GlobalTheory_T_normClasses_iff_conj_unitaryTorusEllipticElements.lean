@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1b.Thm_GlobalTheory_T_normClasses_iff_conj_unitaryTorusEllipticElements
 -- name    : GlobalTheory.T.normClasses_iff_conj_unitaryTorusEllipticElements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:21:44.72456+00:00
 -- url     : https://prove2.me/theorems/f91b2513-eb27-5042-a965-f178a81d46bb

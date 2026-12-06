@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dd.Thm_GlobalTheory_T_bounded_intertwiner_schur
 -- name    : GlobalTheory.T.bounded_intertwiner_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:12.40056+00:00
 -- url     : https://prove2.me/theorems/6dddbd70-178f-58f8-a9fc-4df525ce7139

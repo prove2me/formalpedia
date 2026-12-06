@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4c.Thm_PositivityTheory_Rg_Sw_HSt_CRSec_herm_zero_of
 -- name    : PositivityTheory.Rg.Sw.HSt.CRSec.herm_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:05:55.032808+00:00
 -- url     : https://prove2.me/theorems/e74c27f5-81b5-5ac7-a932-07245d9c029a

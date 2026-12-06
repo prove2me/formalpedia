@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_26.Thm_GlobalTheory_Dict_MarkLift_move_fibre
 -- name    : GlobalTheory.Dict.MarkLift.move_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:55.176714+00:00
 -- url     : https://prove2.me/theorems/58262ec1-08dc-5694-8c62-3cfc7dd0c0ed

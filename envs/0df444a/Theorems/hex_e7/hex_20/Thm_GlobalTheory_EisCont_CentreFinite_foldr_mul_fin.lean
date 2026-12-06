@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_20.Thm_GlobalTheory_EisCont_CentreFinite_foldr_mul_fin
 -- name    : GlobalTheory.EisCont.CentreFinite.foldr_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:12.805864+00:00
 -- url     : https://prove2.me/theorems/e720c860-aa1d-5d99-8428-a0bfe1f70e19

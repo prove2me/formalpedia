@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cf.Thm_GlobalTheory_CompanionTheory_BKDim_bkADim_of_tied
 -- name    : GlobalTheory.CompanionTheory.BKDim.bkADim_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:16:48.27646+00:00
 -- url     : https://prove2.me/theorems/79cfdf71-2efa-5602-a884-ca2707c2eaea

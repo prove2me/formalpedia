@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_10.Thm_GlobalTheory_SmallFieldPieces_qb_cycField
 -- name    : GlobalTheory.SmallFieldPieces.qb_cycField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:02:07.874462+00:00
 -- url     : https://prove2.me/theorems/92107243-476c-5ea5-ae55-33763859d0e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5e.Thm_GlobalTheory_CompanionTheory_GE_PSupp_supportedIn_badSet
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.supportedIn_badSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:24.260099+00:00
 -- url     : https://prove2.me/theorems/5a5ed30b-111e-53ad-b28e-0f9b270143f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a3.Thm_GlobalTheory_CuspSpectrum_Model_exists_ne_zero
 -- name    : GlobalTheory.CuspSpectrum.Model.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:16:49.284922+00:00
 -- url     : https://prove2.me/theorems/04a30f69-ff36-5ceb-a4d0-cf0e311d59c6

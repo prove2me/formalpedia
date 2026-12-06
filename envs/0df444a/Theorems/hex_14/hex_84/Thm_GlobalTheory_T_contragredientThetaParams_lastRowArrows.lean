@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_84.Thm_GlobalTheory_T_contragredientThetaParams_lastRowArrows
 -- name    : GlobalTheory.T.contragredientThetaParams_lastRowArrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:57.074124+00:00
 -- url     : https://prove2.me/theorems/1484b96c-7a91-56f3-aac0-70d1ebadc0e6

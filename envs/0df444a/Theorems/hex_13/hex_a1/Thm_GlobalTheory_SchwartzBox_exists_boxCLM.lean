@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a1.Thm_GlobalTheory_SchwartzBox_exists_boxCLM
 -- name    : GlobalTheory.SchwartzBox.exists_boxCLM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:47.845479+00:00
 -- url     : https://prove2.me/theorems/13a1debb-4501-5045-87ad-71dc8ab25a81

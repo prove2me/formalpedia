@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e2.Thm_P2M_GlobalTheory_T_exists_hwOf_fonOf_cmpOf__598e532f2864
 -- name    : P2M_GlobalTheory_T_exists_hwOf_fonOf_cmpOf__598e532f2864
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:54.879028+00:00
 -- url     : https://prove2.me/theorems/a3e23b0b-538a-5a15-be44-e6e9588d65dc

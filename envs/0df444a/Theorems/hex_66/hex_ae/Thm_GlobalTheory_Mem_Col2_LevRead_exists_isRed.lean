@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ae.Thm_GlobalTheory_Mem_Col2_LevRead_exists_isRed
 -- name    : GlobalTheory.Mem.Col2.LevRead.exists_isRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:08:08.114892+00:00
 -- url     : https://prove2.me/theorems/66ae401a-9d27-5867-8f3f-800ed3ba26b7

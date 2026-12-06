@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2a.Thm_GlobalTheory_jExists_all
 -- name    : GlobalTheory.jExists_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:52:14.795518+00:00
 -- url     : https://prove2.me/theorems/fa2af4a6-7b4c-586d-b294-7847143af46b

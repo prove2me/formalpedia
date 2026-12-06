@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b3.Thm_GlobalTheory_CompanionTheory_GE_PullSupp_propSupp_pullSys
 -- name    : GlobalTheory.CompanionTheory.GE.PullSupp.propSupp_pullSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:24.707632+00:00
 -- url     : https://prove2.me/theorems/46b3108f-dcb3-541c-8cfd-2f9d156bb093

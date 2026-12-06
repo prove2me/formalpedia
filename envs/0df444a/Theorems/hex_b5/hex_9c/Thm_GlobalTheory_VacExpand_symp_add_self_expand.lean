@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9c.Thm_GlobalTheory_VacExpand_symp_add_self_expand
 -- name    : GlobalTheory.VacExpand.symp_add_self_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:11.833556+00:00
 -- url     : https://prove2.me/theorems/b59cfd45-e3e7-5bb7-a76b-909724fc3cdf

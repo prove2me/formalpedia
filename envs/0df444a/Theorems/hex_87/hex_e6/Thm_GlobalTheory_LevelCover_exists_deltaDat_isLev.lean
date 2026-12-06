@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e6.Thm_GlobalTheory_LevelCover_exists_deltaDat_isLev
 -- name    : GlobalTheory.LevelCover.exists_deltaDat_isLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:51:50.071573+00:00
 -- url     : https://prove2.me/theorems/87e61027-e3d5-5eca-a6bf-cb817ff8df6d

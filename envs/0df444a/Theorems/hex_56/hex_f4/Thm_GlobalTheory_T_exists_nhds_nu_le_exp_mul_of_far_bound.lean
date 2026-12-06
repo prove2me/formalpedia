@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f4.Thm_GlobalTheory_T_exists_nhds_nu_le_exp_mul_of_far_bound
 -- name    : GlobalTheory.T.exists_nhds_nu_le_exp_mul_of_far_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:40:38.66953+00:00
 -- url     : https://prove2.me/theorems/56f46dc4-1596-57ac-8938-83ff7f1e6fda

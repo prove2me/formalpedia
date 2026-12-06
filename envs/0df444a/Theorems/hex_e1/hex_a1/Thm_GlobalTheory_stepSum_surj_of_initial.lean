@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a1.Thm_GlobalTheory_stepSum_surj_of_initial
 -- name    : GlobalTheory.stepSum_surj_of_initial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:43.917034+00:00
 -- url     : https://prove2.me/theorems/e1a16705-0258-5827-9138-b15d5d86cd9b

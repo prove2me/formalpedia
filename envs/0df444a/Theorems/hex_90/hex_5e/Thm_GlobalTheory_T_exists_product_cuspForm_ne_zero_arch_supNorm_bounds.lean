@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5e.Thm_GlobalTheory_T_exists_product_cuspForm_ne_zero_arch_supNorm_bounds
 -- name    : GlobalTheory.T.exists_product_cuspForm_ne_zero_arch_supNorm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:42.44068+00:00
 -- url     : https://prove2.me/theorems/905e23c2-c6ff-55fd-a638-e06d2f8aa81a

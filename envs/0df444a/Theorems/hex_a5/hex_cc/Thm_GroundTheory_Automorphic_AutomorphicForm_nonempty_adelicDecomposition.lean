@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cc.Thm_GroundTheory_Automorphic_AutomorphicForm_nonempty_adelicDecomposition
 -- name    : GroundTheory.Automorphic.AutomorphicForm.nonempty_adelicDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:00:08.011391+00:00
 -- url     : https://prove2.me/theorems/a5cc9108-e784-50df-94af-e27e61ba1c9b

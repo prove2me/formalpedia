@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_58.Thm_P2M_PositivityTheory_RgBcC_Cxd2_Alg_atTrace__9e36328fe073
 -- name    : P2M_PositivityTheory_RgBcC_Cxd2_Alg_atTrace__9e36328fe073
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:17:35.488486+00:00
 -- url     : https://prove2.me/theorems/6958b408-194a-56a4-84c4-7dfac5a7e918

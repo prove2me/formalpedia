@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b6.Thm_PositivityTheory_Exh_juxtP_of_fineUniq
 -- name    : PositivityTheory.Exh.juxtP_of_fineUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:14.819479+00:00
 -- url     : https://prove2.me/theorems/f4b6f45d-0664-5337-8659-762f123b7883

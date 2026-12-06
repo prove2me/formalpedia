@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cc.Thm_GlobalTheory_UnramifiedTrivial_unrTriv
 -- name    : GlobalTheory.UnramifiedTrivial.unrTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:20.205037+00:00
 -- url     : https://prove2.me/theorems/97cca2e9-b2e6-544e-8a98-54f4c48f33c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4a.Thm_GlobalTheory_Size_dRho_eq_sum_heisDer
 -- name    : GlobalTheory.Size.dRho_eq_sum_heisDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:12.764792+00:00
 -- url     : https://prove2.me/theorems/494a74d5-6f31-5e2d-9c21-bee98ff60355

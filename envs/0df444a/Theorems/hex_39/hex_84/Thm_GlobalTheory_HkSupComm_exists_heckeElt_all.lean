@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_84.Thm_GlobalTheory_HkSupComm_exists_heckeElt_all
 -- name    : GlobalTheory.HkSupComm.exists_heckeElt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:27.000592+00:00
 -- url     : https://prove2.me/theorems/398459ba-0d90-566a-b801-1184157e69cb

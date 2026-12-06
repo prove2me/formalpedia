@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ef.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_TubeCollarMass_55150e5336d4
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_TubeCollarMass_55150e5336d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:30:03.211856+00:00
 -- url     : https://prove2.me/theorems/10efdddb-21ff-5b0b-9028-880317fde4fd

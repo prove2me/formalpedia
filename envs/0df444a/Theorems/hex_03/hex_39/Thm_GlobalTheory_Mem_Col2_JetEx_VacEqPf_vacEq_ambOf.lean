@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_39.Thm_GlobalTheory_Mem_Col2_JetEx_VacEqPf_vacEq_ambOf
 -- name    : GlobalTheory.Mem.Col2.JetEx.VacEqPf.vacEq_ambOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:05:32.058157+00:00
 -- url     : https://prove2.me/theorems/0339ee32-98eb-59e4-a1f4-b0ed5c04a2fe

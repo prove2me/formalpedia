@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_71.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_infiniteEmbedding
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_infiniteEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:54.76504+00:00
 -- url     : https://prove2.me/theorems/dc71369d-ef44-5c2d-9a97-f8016d5fbbf2

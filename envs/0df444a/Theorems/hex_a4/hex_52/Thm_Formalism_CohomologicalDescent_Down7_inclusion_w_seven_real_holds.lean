@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_52.Thm_Formalism_CohomologicalDescent_Down7_inclusion_w_seven_real_holds
 -- name    : Formalism.CohomologicalDescent.Down7.inclusion_w_seven_real_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:35:04.648838+00:00
 -- url     : https://prove2.me/theorems/a452e797-a315-59b8-94eb-9b004b3960ec

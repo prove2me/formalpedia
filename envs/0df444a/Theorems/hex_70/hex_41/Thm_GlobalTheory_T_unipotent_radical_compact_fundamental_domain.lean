@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_41.Thm_GlobalTheory_T_unipotent_radical_compact_fundamental_domain
 -- name    : GlobalTheory.T.unipotent_radical_compact_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:58.312569+00:00
 -- url     : https://prove2.me/theorems/704143e9-99ed-5965-893a-2f8ba143c07c

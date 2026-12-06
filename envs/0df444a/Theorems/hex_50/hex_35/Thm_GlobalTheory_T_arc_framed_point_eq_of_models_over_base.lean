@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_35.Thm_GlobalTheory_T_arc_framed_point_eq_of_models_over_base
 -- name    : GlobalTheory.T.arc_framed_point_eq_of_models_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:03.521316+00:00
 -- url     : https://prove2.me/theorems/5035d4df-7aa6-5c54-8115-831fd4a630f5

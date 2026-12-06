@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b2.Thm_GlobalTheory_ThetaLevelMove_thValAt_move
 -- name    : GlobalTheory.ThetaLevelMove.thValAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:50.337529+00:00
 -- url     : https://prove2.me/theorems/0bb2f0d1-b4e8-5ca2-93d0-404741cf312c

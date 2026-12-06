@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ee.Thm_GlobalTheory_SplitEigen_adjoint_apply_of_eigen
 -- name    : GlobalTheory.SplitEigen.adjoint_apply_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:23.532499+00:00
 -- url     : https://prove2.me/theorems/e9eec9d2-621e-5a19-8b8e-c2a62b06543b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_52.Thm_GlobalTheory_PMon_Gauss_one_digit
 -- name    : GlobalTheory.PMon.Gauss.one_digit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:24.989616+00:00
 -- url     : https://prove2.me/theorems/80527b73-bec1-5131-a3e0-cc19f3f418f3

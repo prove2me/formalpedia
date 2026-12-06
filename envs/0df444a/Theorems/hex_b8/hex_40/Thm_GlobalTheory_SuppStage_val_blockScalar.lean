@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_40.Thm_GlobalTheory_SuppStage_val_blockScalar
 -- name    : GlobalTheory.SuppStage.val_blockScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:24.816283+00:00
 -- url     : https://prove2.me/theorems/b840393f-012a-5c74-8475-a51866aea8df

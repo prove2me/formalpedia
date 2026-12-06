@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_78.Thm_Formalism_L2_Fam_ThC_emb_fin
 -- name    : Formalism.L2.Fam.ThC.emb_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:06.880245+00:00
 -- url     : https://prove2.me/theorems/ac782d6f-3ddd-5d4b-b109-156ae3c9ff99

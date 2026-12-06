@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6f.Thm_Formalism_FourierDecayAlt_P_CutHL_star_torus_x0
 -- name    : Formalism.FourierDecayAlt.P.CutHL.star_torus_x0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:10:52.5375+00:00
 -- url     : https://prove2.me/theorems/a96f1607-9399-5a06-915d-66cbf51ff502

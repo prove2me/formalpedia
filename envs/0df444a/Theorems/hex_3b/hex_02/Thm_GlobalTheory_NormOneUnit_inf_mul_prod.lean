@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_02.Thm_GlobalTheory_NormOneUnit_inf_mul_prod
 -- name    : GlobalTheory.NormOneUnit.inf_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:36:58.291146+00:00
 -- url     : https://prove2.me/theorems/3b02f73d-640a-5264-a71c-d6a9774697af

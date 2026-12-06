@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8c.Thm_GlobalTheory_CompanionTheory_GE_KrullPts_exists_chart_primes
 -- name    : GlobalTheory.CompanionTheory.GE.KrullPts.exists_chart_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:21.263091+00:00
 -- url     : https://prove2.me/theorems/b58cabab-89ef-5bb4-ba5c-2b87e7905603

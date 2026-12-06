@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9a.Thm_GlobalTheory_TypeAsm_rowsMean
 -- name    : GlobalTheory.TypeAsm.rowsMean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:14.081456+00:00
 -- url     : https://prove2.me/theorems/789aaeff-7e7d-5f8b-a216-006df83cf945

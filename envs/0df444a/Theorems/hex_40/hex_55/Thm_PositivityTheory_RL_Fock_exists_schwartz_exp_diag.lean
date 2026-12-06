@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_55.Thm_PositivityTheory_RL_Fock_exists_schwartz_exp_diag
 -- name    : PositivityTheory.RL.Fock.exists_schwartz_exp_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:06:08.989776+00:00
 -- url     : https://prove2.me/theorems/40550d4c-e6f4-5a21-ab3c-3f796bf0c34b

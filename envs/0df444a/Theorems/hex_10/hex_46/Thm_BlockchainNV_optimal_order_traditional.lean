@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_46.Thm_BlockchainNV_optimal_order_traditional
 -- name    : BlockchainNV.optimal_order_traditional
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:42:17.912984+00:00
 -- url     : https://prove2.me/theorems/10466f37-83b1-45dc-a372-bc6fd421e59c

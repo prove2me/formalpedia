@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_interNumRed_eq_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.interNumRed_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:29.375428+00:00
 -- url     : https://prove2.me/theorems/3f706586-a099-5b9c-b94e-e5a1bb419514

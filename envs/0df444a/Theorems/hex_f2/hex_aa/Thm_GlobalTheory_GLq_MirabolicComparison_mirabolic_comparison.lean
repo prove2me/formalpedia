@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_aa.Thm_GlobalTheory_GLq_MirabolicComparison_mirabolic_comparison
 -- name    : GlobalTheory.GLq.MirabolicComparison.mirabolic_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:40.794554+00:00
 -- url     : https://prove2.me/theorems/f2aa65af-5339-524c-98e6-231f6968ab4a

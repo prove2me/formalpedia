@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_da.Thm_GlobalTheory_T_pow_mem_upperRamificationGroup_abelian_real
 -- name    : GlobalTheory.T.pow_mem_upperRamificationGroup_abelian_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:25.424147+00:00
 -- url     : https://prove2.me/theorems/b6da2321-e9ef-5ee5-82f9-1632774a9ca7

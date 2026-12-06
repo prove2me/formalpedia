@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c9.Thm_GlobalTheory_ExpFrame_heckeStable_heckeNat_of_isHecke
 -- name    : GlobalTheory.ExpFrame.heckeStable_heckeNat_of_isHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:07.892025+00:00
 -- url     : https://prove2.me/theorems/ecc97ae0-9dcb-5341-a233-d5c69f28e915

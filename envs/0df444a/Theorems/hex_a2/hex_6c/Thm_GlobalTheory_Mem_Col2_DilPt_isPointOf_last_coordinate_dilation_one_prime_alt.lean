@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6c.Thm_GlobalTheory_Mem_Col2_DilPt_isPointOf_last_coordinate_dilation_one_prime_alt
 -- name    : GlobalTheory.Mem.Col2.DilPt.isPointOf_last_coordinate_dilation_one_prime_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:55:32.16548+00:00
 -- url     : https://prove2.me/theorems/a26c17fc-0515-5c4b-a567-70c244fb9a44

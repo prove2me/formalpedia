@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fd.Thm_GlobalTheory_TransUnit_isUnit_eps
 -- name    : GlobalTheory.TransUnit.isUnit_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:36.364496+00:00
 -- url     : https://prove2.me/theorems/8dfd3b76-5de5-50eb-8754-c41e43a8e190

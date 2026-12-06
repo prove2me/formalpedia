@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bb.Thm_GlobalTheory_Mass_UnimodLoc_exists_isom_of_isUnimodularAt
 -- name    : GlobalTheory.Mass.UnimodLoc.exists_isom_of_isUnimodularAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:49:28.483181+00:00
 -- url     : https://prove2.me/theorems/36bb0488-47ca-5250-870c-c39f86b91fed

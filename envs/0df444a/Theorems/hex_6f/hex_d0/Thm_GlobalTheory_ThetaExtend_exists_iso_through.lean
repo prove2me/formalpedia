@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d0.Thm_GlobalTheory_ThetaExtend_exists_iso_through
 -- name    : GlobalTheory.ThetaExtend.exists_iso_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:15.628497+00:00
 -- url     : https://prove2.me/theorems/6fd005f6-c128-57c6-a6f1-d32862b5bdd3

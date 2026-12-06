@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_43.Thm_GlobalTheory_StabDet_exists_detAt_int
 -- name    : GlobalTheory.StabDet.exists_detAt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:39.771718+00:00
 -- url     : https://prove2.me/theorems/df43e753-4508-59a7-ad2f-6c9974c7a95d

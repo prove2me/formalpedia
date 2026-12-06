@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d2.Thm_GlobalTheory_Mem_Col2_TC_GLev0_exists_red_conj
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.exists_red_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:21:14.398157+00:00
 -- url     : https://prove2.me/theorems/5cd2a44c-c99d-559e-b6dc-2621b5cfbc4c

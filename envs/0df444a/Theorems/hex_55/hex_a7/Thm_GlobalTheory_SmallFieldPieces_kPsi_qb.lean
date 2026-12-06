@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a7.Thm_GlobalTheory_SmallFieldPieces_kPsi_qb
 -- name    : GlobalTheory.SmallFieldPieces.kPsi_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:04.513945+00:00
 -- url     : https://prove2.me/theorems/55a7bea6-22fc-4587-a36f-4853e4cddb9a

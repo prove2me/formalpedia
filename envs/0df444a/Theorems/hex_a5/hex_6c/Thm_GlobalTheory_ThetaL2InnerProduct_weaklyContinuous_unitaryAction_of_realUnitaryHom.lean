@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_GlobalTheory_ThetaL2InnerProduct_weaklyContinuous_unitaryAction_of_realUnitaryHom
 -- name    : GlobalTheory.ThetaL2InnerProduct.weaklyContinuous_unitaryAction_of_realUnitaryHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:05.515806+00:00
 -- url     : https://prove2.me/theorems/a56c7622-33d6-5529-af99-e981aad0dce1

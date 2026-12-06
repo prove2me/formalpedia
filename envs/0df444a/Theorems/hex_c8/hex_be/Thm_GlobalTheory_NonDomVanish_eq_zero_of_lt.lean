@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_be.Thm_GlobalTheory_NonDomVanish_eq_zero_of_lt
 -- name    : GlobalTheory.NonDomVanish.eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:37.982246+00:00
 -- url     : https://prove2.me/theorems/c8be17fa-ab93-551b-bdda-15c2bfa5f9d8

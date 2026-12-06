@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_78.Thm_GlobalTheory_Cusp_SmoothParam_hasFDerivAt_param
 -- name    : GlobalTheory.Cusp.SmoothParam.hasFDerivAt_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:35.438809+00:00
 -- url     : https://prove2.me/theorems/2678bb57-d7e2-5e78-8286-284be97cd26a

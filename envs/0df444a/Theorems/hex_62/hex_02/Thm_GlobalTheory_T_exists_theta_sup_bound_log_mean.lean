@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_02.Thm_GlobalTheory_T_exists_theta_sup_bound_log_mean
 -- name    : GlobalTheory.T.exists_theta_sup_bound_log_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:11:28.274381+00:00
 -- url     : https://prove2.me/theorems/620238e0-4713-5da8-b853-871955cc9dee

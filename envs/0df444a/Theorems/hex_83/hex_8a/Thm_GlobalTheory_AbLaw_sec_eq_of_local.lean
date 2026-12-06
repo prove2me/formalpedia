@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8a.Thm_GlobalTheory_AbLaw_sec_eq_of_local
 -- name    : GlobalTheory.AbLaw.sec_eq_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:55.347909+00:00
 -- url     : https://prove2.me/theorems/838a8421-8957-5cd5-a310-defffadf65f0

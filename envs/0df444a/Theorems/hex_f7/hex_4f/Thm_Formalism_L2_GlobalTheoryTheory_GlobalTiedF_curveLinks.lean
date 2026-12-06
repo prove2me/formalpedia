@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4f.Thm_Formalism_L2_GlobalTheoryTheory_GlobalTiedF_curveLinks
 -- name    : Formalism.L2.GlobalTheoryTheory.GlobalTiedF.curveLinks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:09:32.867841+00:00
 -- url     : https://prove2.me/theorems/f74f78da-4a55-5407-aaa1-76168d8d5b31

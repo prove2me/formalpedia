@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_GlobalTheory_HeckeUnitary_star_eigenvalue_mul
 -- name    : GlobalTheory.HeckeUnitary.star_eigenvalue_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:35.436475+00:00
 -- url     : https://prove2.me/theorems/3e4de5ca-ba35-5ab5-99c2-da56deb1897e

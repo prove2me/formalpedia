@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ab.Thm_GlobalTheory_MultHol_holAd_of_isMultMap
 -- name    : GlobalTheory.MultHol.holAd_of_isMultMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:21:35.655831+00:00
 -- url     : https://prove2.me/theorems/07abbda9-65c1-59b9-86ac-48b0b5b72433

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8a.Thm_GlobalTheory_T_exists_open_level_fixing_theta_function
 -- name    : GlobalTheory.T.exists_open_level_fixing_theta_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:27.999009+00:00
 -- url     : https://prove2.me/theorems/458a2004-6e87-5ad3-9626-65e73ce5a524

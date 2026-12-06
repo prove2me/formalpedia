@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0f.Thm_GlobalTheory_T_greenCuspidalCharsByRegularChars_proof
 -- name    : GlobalTheory.T.greenCuspidalCharsByRegularChars_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:41.276675+00:00
 -- url     : https://prove2.me/theorems/db0fd503-5882-557c-97cc-89994fd4eb62

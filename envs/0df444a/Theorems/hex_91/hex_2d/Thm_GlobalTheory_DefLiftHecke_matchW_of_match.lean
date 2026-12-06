@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2d.Thm_GlobalTheory_DefLiftHecke_matchW_of_match
 -- name    : GlobalTheory.DefLiftHecke.matchW_of_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:37:23.235943+00:00
 -- url     : https://prove2.me/theorems/912db3bf-f237-5c71-9d1b-18d0ec2f91f7

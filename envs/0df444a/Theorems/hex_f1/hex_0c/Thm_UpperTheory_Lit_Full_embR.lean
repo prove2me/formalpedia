@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0c.Thm_UpperTheory_Lit_Full_embR
 -- name    : UpperTheory.Lit.Full.embR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:14.644093+00:00
 -- url     : https://prove2.me/theorems/f10c6e76-aca2-5e28-9932-8411158f32d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_08.Thm_GlobalTheory_StabUnfold_RatPts_isImage_embA
 -- name    : GlobalTheory.StabUnfold.RatPts.isImage_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:32.498179+00:00
 -- url     : https://prove2.me/theorems/91086e16-82b6-5ca5-bae9-4de10493282f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c6.Thm_GlobalTheory_ThetaSumNe_exists_mem_schA_thetaSum_ne_zero
 -- name    : GlobalTheory.ThetaSumNe.exists_mem_schA_thetaSum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:23:00.619764+00:00
 -- url     : https://prove2.me/theorems/65c6e5a7-556d-5aa0-a315-3ef114a9f0e8

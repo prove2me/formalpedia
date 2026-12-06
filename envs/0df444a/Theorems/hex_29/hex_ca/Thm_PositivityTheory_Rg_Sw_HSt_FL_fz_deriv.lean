@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ca.Thm_PositivityTheory_Rg_Sw_HSt_FL_fz_deriv
 -- name    : PositivityTheory.Rg.Sw.HSt.FL.fz_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:54.708589+00:00
 -- url     : https://prove2.me/theorems/29ca467d-1a70-56c4-970b-46a967c6b5f3

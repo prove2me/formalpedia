@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_48.Thm_P2M_GlobalTheory_NL_PhiFlat_span___e4b4d2132582
 -- name    : P2M_GlobalTheory_NL_PhiFlat_span___e4b4d2132582
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.312088+00:00
 -- url     : https://prove2.me/theorems/05488fb5-490b-561f-8adc-1590549b3c95

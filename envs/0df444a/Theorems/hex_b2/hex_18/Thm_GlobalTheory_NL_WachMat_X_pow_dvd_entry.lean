@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_18.Thm_GlobalTheory_NL_WachMat_X_pow_dvd_entry
 -- name    : GlobalTheory.NL.WachMat.X_pow_dvd_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:36:02.834272+00:00
 -- url     : https://prove2.me/theorems/b2183943-7e96-563f-913c-d02e6cc84dc8

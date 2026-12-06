@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ab.Thm_GlobalTheory_Mem_Top_V4_Model_ev_exists_sizeData
 -- name    : GlobalTheory.Mem.Top.V4.Model.ev_exists_sizeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:26.426685+00:00
 -- url     : https://prove2.me/theorems/38ab038d-2a7e-53fc-9720-0dbc3c8d6a64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_57.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightSheet_eq_cuspW_of_fibre
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightSheet.eq_cuspW_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:37:06.134156+00:00
 -- url     : https://prove2.me/theorems/70577cb1-1cfa-5da2-972f-eebdb9cb1db6

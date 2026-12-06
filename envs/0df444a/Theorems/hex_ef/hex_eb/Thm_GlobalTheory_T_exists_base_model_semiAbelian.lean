@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_eb.Thm_GlobalTheory_T_exists_base_model_semiAbelian
 -- name    : GlobalTheory.T.exists_base_model_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:45.416707+00:00
 -- url     : https://prove2.me/theorems/efeb472e-fb65-5349-a095-3fac7c844641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_13.Thm_GlobalTheory_T_compact_element_gaussian_list
 -- name    : GlobalTheory.T.compact_element_gaussian_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:07:20.358147+00:00
 -- url     : https://prove2.me/theorems/96137581-324c-5010-828f-0a8ad0de14f5

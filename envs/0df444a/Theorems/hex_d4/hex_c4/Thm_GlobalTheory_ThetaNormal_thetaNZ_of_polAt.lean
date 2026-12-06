@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c4.Thm_GlobalTheory_ThetaNormal_thetaNZ_of_polAt
 -- name    : GlobalTheory.ThetaNormal.thetaNZ_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:51:23.407565+00:00
 -- url     : https://prove2.me/theorems/d4c4bef1-9ac2-5c9c-abae-7f7691a7eafa

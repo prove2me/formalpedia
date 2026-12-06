@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_16.Thm_GlobalTheory_ThetaTraceTest_hkTr_scale_iff
 -- name    : GlobalTheory.ThetaTraceTest.hkTr_scale_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:20:23.824407+00:00
 -- url     : https://prove2.me/theorems/c21671ad-65aa-5a21-b1ee-e3c9935a0d4c

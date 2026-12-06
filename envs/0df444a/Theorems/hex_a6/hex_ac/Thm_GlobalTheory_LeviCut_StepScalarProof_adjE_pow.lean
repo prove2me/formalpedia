@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ac.Thm_GlobalTheory_LeviCut_StepScalarProof_adjE_pow
 -- name    : GlobalTheory.LeviCut.StepScalarProof.adjE_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:16.555359+00:00
 -- url     : https://prove2.me/theorems/a6ac872e-39e3-5069-9f9a-660876dccc6e

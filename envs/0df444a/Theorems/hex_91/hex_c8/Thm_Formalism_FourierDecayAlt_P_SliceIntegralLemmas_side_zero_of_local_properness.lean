@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c8.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_side_zero_of_local_properness
 -- name    : Formalism.FourierDecayAlt.P.SliceIntegralLemmas.side_zero_of_local_properness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:49.553693+00:00
 -- url     : https://prove2.me/theorems/91c89c78-4abc-579c-a50f-eb7855a4956c

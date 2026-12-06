@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6b.Thm_GlobalTheory_CompanionTheory_SecInf_exists_section_matrix
 -- name    : GlobalTheory.CompanionTheory.SecInf.exists_section_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:29.16424+00:00
 -- url     : https://prove2.me/theorems/a16b7b4a-b778-5f9d-9627-b75ea4887322

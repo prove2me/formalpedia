@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_86.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_DelDividesDeg_proof_419b22e45ee9
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_DelDividesDeg_proof_419b22e45ee9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:28:07.568343+00:00
 -- url     : https://prove2.me/theorems/1286c700-ab29-587c-b365-d77c79386f1d

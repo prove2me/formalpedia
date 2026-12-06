@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2e.Thm_GlobalTheory_RealLift_VacBox_vac_box
 -- name    : GlobalTheory.RealLift.VacBox.vac_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:38.722747+00:00
 -- url     : https://prove2.me/theorems/2b2e4994-aa18-545c-8d6c-835e21513d1d

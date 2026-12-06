@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_44.Thm_GlobalTheory_T_productForm_isSection_pointwiseNorm_le
 -- name    : GlobalTheory.T.productForm_isSection_pointwiseNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:42.092604+00:00
 -- url     : https://prove2.me/theorems/624483ce-f409-53ca-b81b-8c8d26487f2c

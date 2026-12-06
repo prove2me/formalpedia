@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_29.Thm_GlobalTheory_ConjAvg_avg_eq_of_le
 -- name    : GlobalTheory.ConjAvg.avg_eq_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:13:03.608933+00:00
 -- url     : https://prove2.me/theorems/75290a5f-430a-593a-9919-1aa006592438

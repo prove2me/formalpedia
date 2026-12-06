@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fd.Thm_GlobalTheory_UU_exists_degData_fe_one
 -- name    : GlobalTheory.UU.exists_degData_fe_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:51:14.623693+00:00
 -- url     : https://prove2.me/theorems/41fd0a6a-8aa5-5b25-a536-c92873487e6b

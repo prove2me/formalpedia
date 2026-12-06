@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4a.Thm_UpperTheory_Lit_Bur_hyperbolic_frame_congruent_splitHermGram
 -- name    : UpperTheory.Lit.Bur.hyperbolic_frame_congruent_splitHermGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:10.765556+00:00
 -- url     : https://prove2.me/theorems/c34ae114-0dfa-5622-b1bb-976fb46e18ee

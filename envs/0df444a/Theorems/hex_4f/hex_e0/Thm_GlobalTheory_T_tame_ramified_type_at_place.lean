@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e0.Thm_GlobalTheory_T_tame_ramified_type_at_place
 -- name    : GlobalTheory.T.tame_ramified_type_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:09:58.403058+00:00
 -- url     : https://prove2.me/theorems/4fe0b0e9-2645-596b-8516-34e9720db2e7

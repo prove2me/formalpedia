@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_08.Thm_GlobalTheory_Shares_margins_of_definite
 -- name    : GlobalTheory.Shares.margins_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:08.20239+00:00
 -- url     : https://prove2.me/theorems/de082d16-c12a-5aae-b55f-ef27188a6c40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_07.Thm_GlobalTheory_Member_const_of_const_on_dictLat
 -- name    : GlobalTheory.Member.const_of_const_on_dictLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:42.209522+00:00
 -- url     : https://prove2.me/theorems/50076f09-2a37-588e-8ed3-cfe650645886

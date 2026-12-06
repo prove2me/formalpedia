@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9e.Thm_GlobalTheory_ZM_SiegelUniversal_exists_siegelFamily_siegRep
 -- name    : GlobalTheory.ZM.SiegelUniversal.exists_siegelFamily_siegRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:04.771429+00:00
 -- url     : https://prove2.me/theorems/e99e7240-3beb-5365-b7ab-c4728ccf390b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e6.Thm_GlobalTheory_TwU_twG_eq_tw
 -- name    : GlobalTheory.TwU.twG_eq_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:47:11.890231+00:00
 -- url     : https://prove2.me/theorems/1ae67aa9-00d7-5bf7-b48a-aaf374b3954e

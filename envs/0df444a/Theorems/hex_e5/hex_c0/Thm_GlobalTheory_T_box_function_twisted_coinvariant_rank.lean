@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c0.Thm_GlobalTheory_T_box_function_twisted_coinvariant_rank
 -- name    : GlobalTheory.T.box_function_twisted_coinvariant_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:02:03.828911+00:00
 -- url     : https://prove2.me/theorems/e5c04d53-1751-5de0-8863-df4cb60fe68b

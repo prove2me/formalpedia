@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_74.Thm_Formalism_CohomologicalDescent_E_recursion_inputs_exceptional
 -- name    : Formalism.CohomologicalDescent.E.recursion_inputs_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:50.563632+00:00
 -- url     : https://prove2.me/theorems/c17441a2-efe3-50b5-9c0c-aa6c1d1d4d36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0a.Thm_GlobalTheory_Mem_TorsionRam_dvd_discr_torsionField
 -- name    : GlobalTheory.Mem.TorsionRam.dvd_discr_torsionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:12:38.106001+00:00
 -- url     : https://prove2.me/theorems/b70a4cab-6bba-506a-ac66-2b9d1ef8481d

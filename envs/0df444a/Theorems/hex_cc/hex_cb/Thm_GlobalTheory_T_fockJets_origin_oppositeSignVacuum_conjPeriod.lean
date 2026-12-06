@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_cb.Thm_GlobalTheory_T_fockJets_origin_oppositeSignVacuum_conjPeriod
 -- name    : GlobalTheory.T.fockJets_origin_oppositeSignVacuum_conjPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:39:09.844569+00:00
 -- url     : https://prove2.me/theorems/cccb5b41-07c4-5086-96c3-a4a4a56c2c32

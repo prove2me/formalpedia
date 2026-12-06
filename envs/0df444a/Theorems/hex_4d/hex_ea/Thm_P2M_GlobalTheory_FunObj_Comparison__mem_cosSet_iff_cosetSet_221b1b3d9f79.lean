@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ea.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_cosSet_iff_cosetSet_221b1b3d9f79
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_cosSet_iff_cosetSet_221b1b3d9f79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:32:03.388614+00:00
 -- url     : https://prove2.me/theorems/4deaa5e2-eea8-522b-8393-78ee2c9b4369

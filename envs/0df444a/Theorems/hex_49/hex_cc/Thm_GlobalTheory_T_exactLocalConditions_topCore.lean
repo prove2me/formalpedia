@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cc.Thm_GlobalTheory_T_exactLocalConditions_topCore
 -- name    : GlobalTheory.T.exactLocalConditions_topCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:54.350487+00:00
 -- url     : https://prove2.me/theorems/49cc5b16-d40f-5f1e-b205-1820f4df0a9f

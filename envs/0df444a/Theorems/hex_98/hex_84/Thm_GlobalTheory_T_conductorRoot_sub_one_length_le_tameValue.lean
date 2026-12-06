@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_84.Thm_GlobalTheory_T_conductorRoot_sub_one_length_le_tameValue
 -- name    : GlobalTheory.T.conductorRoot_sub_one_length_le_tameValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:27:33.281902+00:00
 -- url     : https://prove2.me/theorems/98842dc4-7bd8-57cd-8bd3-40fc2d47ed3f

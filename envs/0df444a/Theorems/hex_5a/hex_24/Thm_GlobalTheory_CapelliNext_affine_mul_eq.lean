@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_24.Thm_GlobalTheory_CapelliNext_affine_mul_eq
 -- name    : GlobalTheory.CapelliNext.affine_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:19.929456+00:00
 -- url     : https://prove2.me/theorems/5a24b5ae-8d82-5fda-91e2-c707dd7f3904

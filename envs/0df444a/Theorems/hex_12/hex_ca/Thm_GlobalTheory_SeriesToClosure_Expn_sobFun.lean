@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ca.Thm_GlobalTheory_SeriesToClosure_Expn_sobFun
 -- name    : GlobalTheory.SeriesToClosure.Expn.sobFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:28.057099+00:00
 -- url     : https://prove2.me/theorems/12cad42c-ad1d-5cbb-9145-68dc8572772a

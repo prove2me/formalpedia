@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ce.Thm_GlobalTheory_GKLie_eword_coef
 -- name    : GlobalTheory.GKLie.eword_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:06:06.582084+00:00
 -- url     : https://prove2.me/theorems/e2ce1f40-c8a3-5652-81d1-6de6235f91f5

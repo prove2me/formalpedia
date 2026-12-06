@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6a.Thm_GlobalTheory_TwOrbConj_summand_rep
 -- name    : GlobalTheory.TwOrbConj.summand_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:06:55.586219+00:00
 -- url     : https://prove2.me/theorems/036a6607-374d-572b-859a-a722dc730f87

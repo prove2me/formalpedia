@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c3.Thm_GlobalTheory_hdim_twist_zero_le_of_cls_eq_add_nsmul
 -- name    : GlobalTheory.hdim_twist_zero_le_of_cls_eq_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:40.903484+00:00
 -- url     : https://prove2.me/theorems/2cc38192-bd6f-570c-bc7d-bb9510440c01

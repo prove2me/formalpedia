@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d5.Thm_GlobalTheory_SymChain_ExchangeProof_val_inv_mul_le_one
 -- name    : GlobalTheory.SymChain.ExchangeProof.val_inv_mul_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:22:28.019454+00:00
 -- url     : https://prove2.me/theorems/99d505b6-64b4-5894-807d-dfae493b4ae5

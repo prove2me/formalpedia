@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_60.Thm_GlobalTheory_NL_WCont_block_relation
 -- name    : GlobalTheory.NL.WCont.block_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:27.183149+00:00
 -- url     : https://prove2.me/theorems/8b605f53-8201-5af7-b701-0680fa7222fd

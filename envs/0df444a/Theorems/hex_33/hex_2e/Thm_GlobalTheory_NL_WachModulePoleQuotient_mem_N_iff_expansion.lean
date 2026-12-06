@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2e.Thm_GlobalTheory_NL_WachModulePoleQuotient_mem_N_iff_expansion
 -- name    : GlobalTheory.NL.WachModulePoleQuotient.mem_N_iff_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:50:19.900361+00:00
 -- url     : https://prove2.me/theorems/332e619c-be24-5cec-aba7-665500ffd25b

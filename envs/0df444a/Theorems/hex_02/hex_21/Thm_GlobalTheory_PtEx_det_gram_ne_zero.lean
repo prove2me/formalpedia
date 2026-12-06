@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_21.Thm_GlobalTheory_PtEx_det_gram_ne_zero
 -- name    : GlobalTheory.PtEx.det_gram_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:47.835167+00:00
 -- url     : https://prove2.me/theorems/02210c58-0f11-559e-92c6-f697f8e22b5d

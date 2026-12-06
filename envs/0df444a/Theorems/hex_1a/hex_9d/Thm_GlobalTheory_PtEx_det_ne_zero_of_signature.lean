@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9d.Thm_GlobalTheory_PtEx_det_ne_zero_of_signature
 -- name    : GlobalTheory.PtEx.det_ne_zero_of_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:49.587981+00:00
 -- url     : https://prove2.me/theorems/1a9dd5cc-5070-5ea6-93cc-6d348f0b38bc

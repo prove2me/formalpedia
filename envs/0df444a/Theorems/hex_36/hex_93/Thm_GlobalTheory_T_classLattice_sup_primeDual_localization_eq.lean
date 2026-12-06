@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_93.Thm_GlobalTheory_T_classLattice_sup_primeDual_localization_eq
 -- name    : GlobalTheory.T.classLattice_sup_primeDual_localization_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:53:05.847322+00:00
 -- url     : https://prove2.me/theorems/36934292-91b4-5263-be6c-716182555e24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ac.Thm_GlobalTheory_St_G_MHat_frame_indep
 -- name    : GlobalTheory.St.G.MHat.frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:51:06.118634+00:00
 -- url     : https://prove2.me/theorems/1dac089e-340a-5dc7-996b-341e6bba61f3

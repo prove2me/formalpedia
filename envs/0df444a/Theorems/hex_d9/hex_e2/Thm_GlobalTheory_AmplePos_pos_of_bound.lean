@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e2.Thm_GlobalTheory_AmplePos_pos_of_bound
 -- name    : GlobalTheory.AmplePos.pos_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:53.101308+00:00
 -- url     : https://prove2.me/theorems/d9e21982-56cd-516e-ad49-c0be251cd89a

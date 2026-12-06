@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_35.Thm_GlobalTheory_ExportSeries_Onto_map_harm_eq
 -- name    : GlobalTheory.ExportSeries.Onto.map_harm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:12:58.980287+00:00
 -- url     : https://prove2.me/theorems/7435bb7a-0806-584c-ba9d-9a17e1ec812c

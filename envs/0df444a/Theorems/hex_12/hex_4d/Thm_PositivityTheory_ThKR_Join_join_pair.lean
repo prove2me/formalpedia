@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4d.Thm_PositivityTheory_ThKR_Join_join_pair
 -- name    : PositivityTheory.ThKR.Join.join_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:28:29.560695+00:00
 -- url     : https://prove2.me/theorems/124d7ef0-9dbe-582e-a109-b08b25149898

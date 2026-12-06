@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ee.Thm_GlobalTheory_NearCount_block_count
 -- name    : GlobalTheory.NearCount.block_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:55:38.517171+00:00
 -- url     : https://prove2.me/theorems/d1ee3699-d88f-58d3-8dc5-4b065fea9d0a

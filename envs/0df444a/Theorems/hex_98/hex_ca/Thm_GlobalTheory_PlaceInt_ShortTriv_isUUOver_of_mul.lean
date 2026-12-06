@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ca.Thm_GlobalTheory_PlaceInt_ShortTriv_isUUOver_of_mul
 -- name    : GlobalTheory.PlaceInt.ShortTriv.isUUOver_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:43.471688+00:00
 -- url     : https://prove2.me/theorems/98ca7830-2104-5283-83a7-4961a7eb914f

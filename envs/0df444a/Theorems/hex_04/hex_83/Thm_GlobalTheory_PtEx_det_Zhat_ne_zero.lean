@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_83.Thm_GlobalTheory_PtEx_det_Zhat_ne_zero
 -- name    : GlobalTheory.PtEx.det_Zhat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:34.713561+00:00
 -- url     : https://prove2.me/theorems/0483ff0b-0b52-5f2d-a427-5fcecdb082f7

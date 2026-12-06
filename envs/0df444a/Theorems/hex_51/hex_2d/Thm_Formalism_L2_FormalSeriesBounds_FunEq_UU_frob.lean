@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2d.Thm_Formalism_L2_FormalSeriesBounds_FunEq_UU_frob
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.UU_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:20:48.116182+00:00
 -- url     : https://prove2.me/theorems/512d58e7-dda1-4b94-baa2-b30d2de7d43a

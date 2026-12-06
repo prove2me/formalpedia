@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_60.Thm_GlobalTheory_CompanionTheory_RgEisJRat_sig_entries
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.sig_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:10.101006+00:00
 -- url     : https://prove2.me/theorems/5e607b10-9ed0-5290-ad55-def380258f5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e0.Thm_GlobalTheory_Unfold_GlueOrbit_glue_local_orbits
 -- name    : GlobalTheory.Unfold.GlueOrbit.glue_local_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:36.749794+00:00
 -- url     : https://prove2.me/theorems/3fe03b76-0881-5b9c-b2c1-494d4a1a4d7f

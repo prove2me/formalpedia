@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_eb.Thm_GlobalTheory_T_rowFiniteTypes_isotypicParts_span_orthogonal
 -- name    : GlobalTheory.T.rowFiniteTypes_isotypicParts_span_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:19:45.489493+00:00
 -- url     : https://prove2.me/theorems/84eb623b-49a0-5981-940d-4c93ebd3eb3d

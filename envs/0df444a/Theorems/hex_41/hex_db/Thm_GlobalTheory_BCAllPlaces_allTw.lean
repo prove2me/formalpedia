@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_db.Thm_GlobalTheory_BCAllPlaces_allTw
 -- name    : GlobalTheory.BCAllPlaces.allTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:27.255473+00:00
 -- url     : https://prove2.me/theorems/41db2d17-960a-55c5-b510-41a66e7d6269

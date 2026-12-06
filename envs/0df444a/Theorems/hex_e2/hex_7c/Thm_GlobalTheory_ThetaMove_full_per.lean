@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7c.Thm_GlobalTheory_ThetaMove_full_per
 -- name    : GlobalTheory.ThetaMove.full_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:21.823827+00:00
 -- url     : https://prove2.me/theorems/e27c61d5-599f-5b42-bace-46412bf699d8

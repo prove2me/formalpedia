@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_05.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_setIntegral_conj
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.setIntegral_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:15.478964+00:00
 -- url     : https://prove2.me/theorems/5a059fbf-6c72-5158-8db5-e44fa2492eff

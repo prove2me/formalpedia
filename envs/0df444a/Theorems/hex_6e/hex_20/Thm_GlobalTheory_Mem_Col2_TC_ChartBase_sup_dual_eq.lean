@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_20.Thm_GlobalTheory_Mem_Col2_TC_ChartBase_sup_dual_eq
 -- name    : GlobalTheory.Mem.Col2.TC.ChartBase.sup_dual_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:40.771101+00:00
 -- url     : https://prove2.me/theorems/6e20a3b2-d73e-525e-ba74-b51a09f2072a

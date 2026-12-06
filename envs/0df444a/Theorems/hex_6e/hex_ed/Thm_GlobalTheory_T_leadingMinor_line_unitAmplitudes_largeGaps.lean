@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ed.Thm_GlobalTheory_T_leadingMinor_line_unitAmplitudes_largeGaps
 -- name    : GlobalTheory.T.leadingMinor_line_unitAmplitudes_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:42.230487+00:00
 -- url     : https://prove2.me/theorems/6eed0be9-3c44-59e8-a232-988482d8175f

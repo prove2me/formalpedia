@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_85.Thm_GlobalTheory_PlaceInt_HostChart_chBound_host
 -- name    : GlobalTheory.PlaceInt.HostChart.chBound_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:40.043182+00:00
 -- url     : https://prove2.me/theorems/ba85792a-10ad-5ce7-8a6a-fd08c2516fe8

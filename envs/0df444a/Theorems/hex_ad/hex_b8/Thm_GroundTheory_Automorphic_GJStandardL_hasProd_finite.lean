@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b8.Thm_GroundTheory_Automorphic_GJStandardL_hasProd_finite
 -- name    : GroundTheory.Automorphic.GJStandardL.hasProd_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:13.28094+00:00
 -- url     : https://prove2.me/theorems/adb8bd11-19a4-585c-9b75-d018f2cb4a62

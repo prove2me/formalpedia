@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d9.Thm_GlobalTheory_UpArrowConv_conj_thetaKO_mul_integrableOn
 -- name    : GlobalTheory.UpArrowConv.conj_thetaKO_mul_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:18:34.488437+00:00
 -- url     : https://prove2.me/theorems/91d959a0-e4d2-55a6-8143-7858331605bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d6.Thm_GlobalTheory_MuOffMove_term_eq
 -- name    : GlobalTheory.MuOffMove.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:22.46648+00:00
 -- url     : https://prove2.me/theorems/5bd60318-6985-5218-b810-8a72338dcd8a

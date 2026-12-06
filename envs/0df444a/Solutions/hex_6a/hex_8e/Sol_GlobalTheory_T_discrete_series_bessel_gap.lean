@@ -1,0 +1,353 @@
+-- Prove2me | solution 1 for GlobalTheory.T.discrete_series_bessel_gap
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T18:27:27.719567+00:00
+-- url     : https://prove2.me/submissions/296a19f6-72c3-4d93-949e-8c42c61e7d24
+
+import Mathlib
+import Definitions.hex_2b.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_DiscreteSeriesBesselGap
+import Definitions.hex_c2.hex_c8.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_OnePlaceKF
+import Definitions.hex_09.hex_f7.Def_Development_AbelianVarietyTheory_Definitions_Jets_SumIoPr
+import Definitions.hex_83.hex_ba.Def_Formalism_SharpRestriction_CuspSpanNormBounds_LeadMinorK
+import Definitions.hex_97.hex_af.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_DegVand
+import Definitions.hex_a7.hex_dc.Def_Formalism_LocalRingCardinality_DataTies
+import Definitions.hex_33.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_DiscreteSeriesBesselGapStatement
+import Theorems.hex_6f.hex_d7.Thm_Formalism_FourierDecayAlt_P_DDSmoothness_ae_UH_of_quot
+import Theorems.hex_ec.hex_16.Thm_Formalism_FourierDecayAlt_P_DDSmoothness_muSof_facts
+import Theorems.hex_ba.hex_ec.Thm_Formalism_QuantumDeterminants_GBasic_Hpk_herm
+import Theorems.hex_5c.hex_99.Thm_Formalism_QuantumDeterminants_GBasic_Hpk_sq
+import Theorems.hex_aa.hex_83.Thm_Formalism_REAL_Jm_mul_self
+import Theorems.hex_c5.hex_28.Thm_Formalism_REAL_isClosedEmbeddingMatrix
+import Theorems.hex_a3.hex_07.Thm_GlobalTheory_BesselIsometry_closable
+import Theorems.hex_a7.hex_a9.Thm_GlobalTheory_BesselIsometry_continuousOn_orbit
+import Theorems.hex_5a.hex_56.Thm_GlobalTheory_BesselIsometry_quotientMass_eq_eLpNorm_sq
+import Theorems.hex_5b.hex_9a.Thm_GlobalTheory_BesselIsometry_quotientMass_right_translation_invariant
+import Theorems.hex_8e.hex_56.Thm_GlobalTheory_BesselIsometry_sigmaFinite_of_quot
+import Theorems.hex_4f.hex_4d.Thm_GlobalTheory_BesselMapOne_dsigW_eq
+import Theorems.hex_51.hex_00.Thm_GlobalTheory_BesselMapOne_rep_of_isDSHpk
+import Theorems.hex_ff.hex_c9.Thm_GlobalTheory_BesselMapOne_smoothOnH_iff_mem
+import Theorems.hex_7f.hex_7f.Thm_GlobalTheory_BesselPeriodNonzero_nzOn_of_mass
+import Theorems.hex_e8.hex_76.Thm_GlobalTheory_ClosableSchur_norm_sq_eq
+import Theorems.hex_30.hex_c1.Thm_GlobalTheory_SmVec_IsTest_integrable
+import Theorems.hex_76.hex_8a.Thm_GlobalTheory_SmVec_WordCont_word_rep
+import Theorems.hex_66.hex_cb.Thm_GlobalTheory_SmVec_conj_mem_UH
+import Theorems.hex_fd.hex_1c.Thm_GlobalTheory_SmVec_conj_mem_lieG
+import Theorems.hex_83.hex_bf.Thm_GlobalTheory_SmVec_continuous_umat
+import Theorems.hex_0f.hex_15.Thm_GlobalTheory_SmVec_ext_inner_smooth
+import Theorems.hex_13.hex_00.Thm_GlobalTheory_SmVec_gard_mem
+import Theorems.hex_0c.hex_8e.Thm_GlobalTheory_SmVec_gram_unit
+import Theorems.hex_a8.hex_9f.Thm_GlobalTheory_SmVec_inner_gard
+import Theorems.hex_ea.hex_a5.Thm_GlobalTheory_SmVec_isURepOn_trRep
+import Theorems.hex_d6.hex_66.Thm_GlobalTheory_SmVec_isUnit_of_mem_UH
+import Theorems.hex_bf.hex_bc.Thm_GlobalTheory_SmVec_norm_gard_le
+import Theorems.hex_f0.hex_f6.Thm_GlobalTheory_SmVec_rep_mul
+import Theorems.hex_f8.hex_2d.Thm_GlobalTheory_SmVec_sigma_mem
+import Theorems.hex_75.hex_02.Thm_GlobalTheory_SmVec_word_adjoint
+import Theorems.hex_7f.hex_1e.Thm_GlobalTheory_SmVec_word_cons
+import Theorems.hex_72.hex_34.Thm_GlobalTheory_T_besselSubgroup_product_measure_isHaar
+import Theorems.hex_90.hex_49.Thm_GlobalTheory_T_gardingVector_derivative_eq_gardingVector
+import Theorems.hex_05.hex_f6.Thm_GlobalTheory_T_isMatGroup_GG_and_haar_right_invariant
+import Theorems.hex_1c.hex_ee.Thm_GlobalTheory_T_smooth_vector_word_action_continuous
+import Theorems.hex_42.hex_5d.Thm_GlobalTheory_T_sobolevContinuousForm_sum_lieWord_inner
+import Theorems.hex_bd.hex_cf.Thm_GlobalTheory_ThA_hcType_rep
+import Theorems.hex_0a.hex_9e.Thm_GlobalTheory_exists_kFin_ne_zero_of_cwCont
+import Theorems.hex_8d.hex_c0.Thm_PI_UnitaryGroupMassFormula_CapelliEig_smooth_right_action
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+set_option maxHeartbeats 1000000
+
+section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S Formalism.L2.Theta Formalism.IndefR.Mult GlobalTheory.SmVec MeasureTheory Matrix Filter
+open scoped TensorProduct ContDiff InnerProductSpace Topology
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.SobGarding
+variable {n : ℕ} {ε : Fin n → Bool} {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  {σ : Matrix (Fin n) (Fin n) ℂ → (H →L[ℂ] H)} {P G : Matrix (Fin n) (Fin n) ℂ}
+theorem inner_word_gard (hP : IsUnit P) (h : Pᴴ * Formalism.REAL.Jm ε * P = G) (hσ : IsURepOn (UJset ε) σ)
+    {φ : Matrix (Fin n) (Fin n) ℂ → ℝ} (hφ : IsTest φ) (l : List (Matrix (Fin n) (Fin n) ℂ))
+    (hl : ∀ X ∈ l, X ∈ lieG G) {w : H} (hw : w ∈ smSub G (trRep σ P)) (a : H) :
+    ⟪a, word (trRep σ P) l (gard ε σ φ w)⟫_ℂ
+      = ∫ g : Formalism.REAL.UJ ε, φ (umat g) • ⟪a, word (trRep σ P) l (σ (umat g) w)⟫_ℂ ∂(Formalism.REAL.muG ε) := by
+  have hc := GlobalTheory.T.smooth_vector_word_action_continuous n ε H σ P G hP h hσ l hl w hw
+  have key : ∀ y : H, ⟪y, ∫ g : Formalism.REAL.UJ ε, φ (umat g) • word (trRep σ P) l (σ (umat g) w) ∂(Formalism.REAL.muG ε)⟫_ℂ
+      = ∫ g : Formalism.REAL.UJ ε, φ (umat g) • ⟪y, word (trRep σ P) l (σ (umat g) w)⟫_ℂ ∂(Formalism.REAL.muG ε) := by
+    intro y
+    rw [← integral_inner (hφ.integrable hc)]
+    congr 1
+    funext g
+    rw [← Complex.coe_smul, inner_smul_right, Complex.real_smul]
+  rw [← key]
+  congr 1
+  refine ext_inner_smooth hP h hσ fun u hu => ?_
+  obtain ⟨u', -, h2⟩ := word_adjoint (gram_unit hP h) (isURepOn_trRep hP h hσ) hl hu
+  rw [key, h2 _ (gard_mem hP h hσ hφ w), inner_gard hσ hφ]
+  congr 1
+  funext g
+  rw [h2 _ (sigma_mem hP h hσ hw g.2)]
+end GlobalTheory.SobGarding
+end
+section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S Formalism.L2.Theta Formalism.IndefR.Mult GlobalTheory.SmVec MeasureTheory Matrix Filter
+open scoped TensorProduct ContDiff InnerProductSpace Topology
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.SobGarding
+variable {n : ℕ} {ε : Fin n → Bool} {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  {σ : Matrix (Fin n) (Fin n) ℂ → (H →L[ℂ] H)} {P G : Matrix (Fin n) (Fin n) ℂ}
+theorem word_gard (hP : IsUnit P) (h : Pᴴ * Formalism.REAL.Jm ε * P = G) (hσ : IsURepOn (UJset ε) σ)
+    {φ : Matrix (Fin n) (Fin n) ℂ → ℝ} (hφ : IsTest φ) (l : List (Matrix (Fin n) (Fin n) ℂ))
+    (hl : ∀ X ∈ l, X ∈ lieG G) :
+    ∃ φ', IsTest φ' ∧ ∀ w, word (trRep σ P) l (gard ε σ φ w) = gard ε σ φ' w := by
+  induction l with
+  | nil => exact ⟨φ, hφ, fun _ => rfl⟩
+  | cons X l ih =>
+    obtain ⟨φ', h1, h2⟩ := ih fun Y hY => hl Y (by simp [hY])
+    obtain ⟨ψ, hψ⟩ := GlobalTheory.T.gardingVector_derivative_eq_gardingVector n ε H σ P G hP h hσ φ' h1
+    exact ⟨ψ X, (hψ X).1, fun w => by rw [word_cons, h2, (hψ X).2 (hl X (by simp))]⟩
+end GlobalTheory.SobGarding
+end
+section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S Formalism.L2.Theta Formalism.IndefR.Mult GlobalTheory.SmVec MeasureTheory Matrix Filter
+open scoped TensorProduct ContDiff InnerProductSpace Topology
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.SobGarding
+variable {n : ℕ} {ε : Fin n → Bool} {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  {σ : Matrix (Fin n) (Fin n) ℂ → (H →L[ℂ] H)} {P G : Matrix (Fin n) (Fin n) ℂ}
+theorem sobCont_gard : ∀ (n : ℕ) (ε : Fin n → Bool) (H : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (σ : Matrix (Fin n) (Fin n) ℂ → (H →L[ℂ] H)) (P G : Matrix (Fin n) (Fin n) ℂ), IsUnit P → Pᴴ * Formalism.REAL.Jm ε * P = G → IsURepOn (UJset ε) σ → ∀ ℓ : H →ₗ[ℂ] ℂ, Sobolev₂ (lieG G) (trRep σ P) ℓ → (∀ φ, IsTest φ → ∃ C : ℝ, ∀ w, ‖ℓ (gard ε σ φ w)‖ ≤ C * ‖w‖) ∧ ∀ w ∈ smSub G (trRep σ P), (Continuous fun g : Formalism.REAL.UJ ε => ℓ (σ (umat g) w)) ∧ ∀ φ, IsTest φ → ℓ (gard ε σ φ w) = ∫ g : Formalism.REAL.UJ ε, φ (umat g) • ℓ (σ (umat g) w) ∂(Formalism.REAL.muG ε) := by
+  intro n ε H _ _ _ σ P G hP h hσ ℓ hℓ
+  obtain ⟨m, ls, a, hls, hrep⟩ := GlobalTheory.T.sobolevContinuousForm_sum_lieWord_inner n ε H σ P G hP h hσ ℓ hℓ
+  refine ⟨fun φ hφ => ?_, fun w hw => ?_⟩
+  · choose ψ _ hψ using fun i => word_gard hP h hσ hφ (ls i) (hls i)
+    refine ⟨∑ i, ‖a i‖ * ∫ g : Formalism.REAL.UJ ε, |ψ i (umat g)| ∂(Formalism.REAL.muG ε), fun w => ?_⟩
+    rw [hrep _ (gard_mem hP h hσ hφ w), Finset.sum_mul]
+    refine (norm_sum_le _ _).trans (Finset.sum_le_sum fun i _ => ?_)
+    rw [hψ, mul_assoc]
+    exact (norm_inner_le_norm _ _).trans (mul_le_mul_of_nonneg_left (norm_gard_le hσ _ w) (norm_nonneg _))
+  · have e : ∀ g : Formalism.REAL.UJ ε, ℓ (σ (umat g) w) = ∑ i, ⟪a i, word (trRep σ P) (ls i) (σ (umat g) w)⟫_ℂ :=
+      fun g => hrep _ (sigma_mem hP h hσ hw g.2)
+    have hc : ∀ i, Continuous fun g : Formalism.REAL.UJ ε => ⟪a i, word (trRep σ P) (ls i) (σ (umat g) w)⟫_ℂ :=
+      fun i => continuous_const.inner (GlobalTheory.T.smooth_vector_word_action_continuous n ε H σ P G hP h hσ (ls i) (hls i) w hw)
+    simp only [e]
+    refine ⟨continuous_finset_sum _ fun i _ => hc i, fun φ hφ => ?_⟩
+    rw [hrep _ (gard_mem hP h hσ hφ w)]
+    simp only [Finset.smul_sum]
+    rw [integral_finset_sum _ fun i _ => hφ.integrable (hc i)]
+    exact Finset.sum_congr rfl fun i _ => inner_word_gard hP h hσ hφ (ls i) (hls i) hw (a i)
+end GlobalTheory.SobGarding
+end
+section
+noncomputable section
+namespace GlobalTheory.BesselIsometry
+open BranchingSupport GlobalTheory.CellAmp GlobalTheory.Amp Formalism.BasicNotions Formalism.MainNotions.S Formalism.QuantumDeterminants Matrix MeasureTheory Finset
+open scoped InnerProductSpace ENNReal
+theorem besselQuotientMass_eq_const_mul_norm_sq_translates : ∀ (k r : ℕ) (ε : Fin (2 * r + k + 1) → Bool) (mu : Fin (2 * r + k + 1) → ℝ) (R : Rep k r) (Wp : Type) [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [CompleteSpace Wp] [FiniteDimensional ℂ Wp] (z : Fin (2 * r + k + 1) → ℂ) (π : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ → (Wp →L[ℂ] Wp)) (u : ℕ → ℝ) (μW μN μG νq : Measure (Mt k r)) (B : R.H → Wp) (w : R.H), R.IsDS ε mu → SideG k r z π u μW μN μG νq → IsBes R z π B → w ∈ R.sm → PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g w)) ≠ ⊤ → ∃ c : ℝ, 0 ≤ c ∧ ∀ v ∈ Formalism.FourierDecayAlt.ThreeDimData.DDsp R.σ w, PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g v)) = ENNReal.ofReal (c * ‖v‖ ^ 2) := by
+  intro k r ε mu R Wp _ _ _ _ z π u μW μN μG νq B w hR hS hB hw hfin
+  obtain ⟨-, hσ, -⟩ := GlobalTheory.BesselMapOne.rep_of_isDSHpk hR.2
+  obtain ⟨P, ⟨⟨hP, hG⟩, -⟩, -, -, hU, hI, -⟩ := hR.2
+  set σ' : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ → (R.H →L[ℂ] R.H) := fun g => R.σ (P⁻¹ * g * P)
+    with hσ'
+  have hd := (Matrix.isUnit_iff_isUnit_det P).1 hP
+  have e : GlobalTheory.SmVec.trRep σ' P = R.σ := funext fun g => by
+    unfold GlobalTheory.SmVec.trRep
+    simp only [hσ']
+    congr 1
+    simp only [← Matrix.mul_assoc, nonsing_inv_mul _ hd, Matrix.one_mul]
+    rw [Matrix.mul_assoc, nonsing_inv_mul _ hd, Matrix.mul_one]
+  have hs : ∀ v, v ∈ R.sm ↔ v ∈ GlobalTheory.SmVec.smSub (Hpk k r) R.σ :=
+    GlobalTheory.BesselMapOne.smoothOnH_iff_mem (Formalism.QuantumDeterminants.GBasic.Hpk_herm k r) (Formalism.QuantumDeterminants.GBasic.Hpk_sq k r) hσ
+  have hGu : IsUnit (Hpk k r) := GlobalTheory.SmVec.gram_unit hP hG
+  have hsm := PI.UnitaryGroupMassFormula.CapelliEig.smooth_right_action k r ε mu R.H R.σ hR.2
+  obtain ⟨hGG, -⟩ := GlobalTheory.T.isMatGroup_GG_and_haar_right_invariant k r
+  have hconj : ∀ g : Formalism.REAL.UJ ε, P⁻¹ * umat g * P ∈ BranchingSupport.GG k r := fun g => GlobalTheory.SmVec.conj_mem_UH hP hG g.2
+  have hmul : ∀ g ∈ BranchingSupport.GG k r, ∀ h ∈ BranchingSupport.GG k r, ∀ v, R.σ g (R.σ h v) = R.σ (g * h) v := fun g hg h hh v =>
+    (GlobalTheory.SmVec.rep_mul hσ hg hh v).symm
+  have hS' := hS
+  obtain ⟨hz, hT, ⟨u₀, hπ⟩, -, hW, hN, hHG, hq⟩ := hS'
+  obtain ⟨h0, h1⟩ := Formalism.FourierDecayAlt.P.DDSmoothness.muSof_facts hW hN
+  have hae : ∀ᵐ x ∂νq, Matrix.of x ∈ BranchingSupport.GG k r := Formalism.FourierDecayAlt.P.DDSmoothness.ae_UH_of_quot hHG.2.2.1 h0 h1 hq
+  haveI := hHG.1
+  haveI := (GlobalTheory.T.besselSubgroup_product_measure_isHaar k r z μW μN hz hT hW hN).2.2.1.1
+  haveI : SigmaFinite νq := sigmaFinite_of_quot h0 hq
+  haveI : SecondCountableTopology Wp := by
+    haveI : ProperSpace Wp := FiniteDimensional.proper ℂ Wp
+    infer_instance
+  have hπu := (GlobalTheory.ThA.hcType_rep k r z u₀ Wp π hz hT hπ).2.2.2.1
+  let L : R.smSub →ₗ[ℂ] Wp :=
+    { toFun := fun x => B x
+      map_add' := fun x y => hB.1 _ x.2 _ y.2
+      map_smul' := fun c x => hB.2.1 c _ x.2 }
+  obtain ⟨Bl, hBl⟩ := L.exists_extend
+  have hBl' : ∀ v ∈ R.sm, Bl v = B v := fun v hv => LinearMap.congr_fun hBl ⟨v, hv⟩
+  let a : R.H →ₗ[ℂ] (Mt k r → Wp) := LinearMap.pi fun x => Bl ∘ₗ (R.σ (Matrix.of x) : R.H →ₗ[ℂ] R.H)
+  have ha : ∀ v ∈ R.sm, ∀ x : Mt k r, Matrix.of x ∈ BranchingSupport.GG k r → a v x = B (R.σ (Matrix.of x) v) :=
+    fun v hv x hx => hBl' _ (hsm v hv _ hx)
+  have hcont : ∀ v ∈ R.sm, ContinuousOn (fun g => B (R.σ g v)) (BranchingSupport.GG k r) := fun v hv =>
+    continuousOn_orbit hR hB.1 hB.2.1 hB.2.2.2 hv
+  have hl2 : ∀ v ∈ R.sm, PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g v)) = eLpNorm (a v) 2 νq ^ 2 := fun v hv => by
+    rw [quotientMass_eq_eLpNorm_sq, eLpNorm_congr_ae (hae.mono fun x hx => ha v hv x hx)]
+  have hinv : ∀ v ∈ R.sm, ∀ g ∈ BranchingSupport.GG k r, eLpNorm (a (R.σ g v)) 2 νq = eLpNorm (a v) 2 νq := fun v hv g hg => by
+    have h2 := quotientMass_right_translation_invariant hS (hcont v hv) (by
+      rintro _ ⟨h, hh, m, hm, rfl⟩ x hx
+      rw [← hmul _ (hGG.2.2.1 _ hh.1 _ hm.1) _ hx, hB.2.2.1 h hh m hm _ (hsm v hv x hx), norm_smul, hπu h hh]
+      simp [Formalism.QuantumDeterminants.psi, Complex.norm_exp]) hg
+    have h3 : PI.BesselPeriodGGP.l2SG νq (fun x => B (R.σ x (R.σ g v))) =
+        PI.BesselPeriodGGP.l2SG νq (fun x => B (R.σ (x * g) v)) :=
+      lintegral_congr_ae (hae.mono fun x hx => by simp only [hmul _ hx _ hg])
+    rw [← h3, hl2 _ (hsm v hv g hg), hl2 v hv] at h2
+    exact (ENNReal.pow_right_strictMono two_ne_zero).injective h2
+  have hAm : MeasurableSet {x : Mt k r | Matrix.of x ∈ BranchingSupport.GG k r} := IsClosed.measurableSet (α := Mt k r) hGG.1
+  have hmeas : ∀ v ∈ R.sm, AEStronglyMeasurable (a v) νq := fun v hv => by
+    have hc : ContinuousOn (fun x : Mt k r => B (R.σ (Matrix.of x) v)) {x : Mt k r | Matrix.of x ∈ BranchingSupport.GG k r} :=
+      hcont v hv
+    have h2 := hc.aestronglyMeasurable (μ := νq) hAm
+    rw [Measure.restrict_eq_self_of_ae_mem (s := {x : Mt k r | Matrix.of x ∈ BranchingSupport.GG k r}) hae] at h2
+    exact h2.congr (hae.mono fun x hx => (ha v hv x hx).symm)
+  set D := Formalism.FourierDecayAlt.ThreeDimData.DDsp (k := k) (r := r) R.σ w with hDdef
+  have hDs : ∀ v ∈ D, v ∈ R.sm := fun v hv =>
+    (Submodule.span_le (p := R.smSub)).2 (by rintro _ ⟨g, hg, rfl⟩; exact hsm w hw g hg) hv
+  have hDst : ∀ g ∈ BranchingSupport.GG k r, ∀ v ∈ D, R.σ g v ∈ D := fun g hg v hv =>
+    (Submodule.span_le (p := D.comap (R.σ g : R.H →ₗ[ℂ] R.H))).2 (by
+      rintro _ ⟨h, hh, rfl⟩
+      exact Submodule.subset_span ⟨g * h, hGG.2.2.1 _ hg _ hh, (hmul g hg h hh w).symm⟩) hv
+  have hmem : ∀ v ∈ D, MemLp (a v) 2 νq := fun v hv => by
+    induction hv using Submodule.span_induction with
+    | mem y hy =>
+      obtain ⟨g, hg, rfl⟩ := hy
+      refine ⟨hmeas _ (hsm w hw g hg), ?_⟩
+      rw [hinv w hw g hg]
+      rw [hl2 w hw] at hfin
+      exact lt_top_iff_ne_top.2 fun h => hfin (by rw [h]; simp)
+    | zero => rw [map_zero]; exact MemLp.zero
+    | add x y _ _ hx hy => rw [map_add]; exact hx.add hy
+    | smul c x _ hx => rw [map_smul]; exact hx.const_smul c
+  let A₀ : D →ₗ[ℂ] Lp Wp 2 νq :=
+    { toFun := fun v => (hmem v v.2).toLp _
+      map_add' := fun v w => by
+        rw [← MemLp.toLp_add]
+        congr 1
+        simp
+      map_smul' := fun c w => by
+        rw [RingHom.id_apply, ← MemLp.toLp_const_smul]
+        congr 1
+        simp }
+  obtain ⟨A, hA⟩ := A₀.exists_extend
+  have hA' : ∀ v (hv : v ∈ D), A v = (hmem v hv).toLp _ := fun v hv => LinearMap.congr_fun hA ⟨v, hv⟩
+  have hAn : ∀ v ∈ D, ‖A v‖ = (eLpNorm (a v) 2 νq).toReal := fun v hv => by rw [hA' v hv, Lp.norm_toLp]
+  have hD' : ∀ g : Formalism.REAL.UJ ε, ∀ v ∈ D, σ' (umat g) v ∈ D := fun g => hDst _ (hconj g)
+  have hn' : ∀ g : Formalism.REAL.UJ ε, ∀ v ∈ D, ‖A (σ' (umat g) v)‖ = ‖A v‖ := fun g v hv => by
+    rw [hAn _ (hD' g v hv), hAn v hv]
+    exact congrArg _ (hinv v (hDs v hv) _ (hconj g))
+  have c1 : Continuous fun g : Formalism.REAL.UJ ε => P⁻¹ * umat g * P :=
+    (continuous_const.matrix_mul GlobalTheory.SmVec.continuous_umat).matrix_mul continuous_const
+  have hval : ∀ v ∈ D, ∀ (g : Formalism.REAL.UJ ε) (x : Mt k r), Matrix.of x ∈ BranchingSupport.GG k r →
+      a (σ' (umat g) v) x = B (R.σ (Matrix.of x * (P⁻¹ * umat g * P)) v) := fun v hv g x hx => by
+    rw [ha _ (hDs _ (hD' g v hv)) x hx, ← hmul _ hx _ (hconj g)]
+  have hcl := closable (ν := νq) hU D a A hD' (fun v hv => by rw [hA' v hv]; exact (hmem v hv).coeFn_toLp) hn'
+    (fun v hv => by
+      have hemb := (Formalism.REAL.isClosedEmbeddingMatrix (2 * r + k + 1) ε).1
+      haveI : SecondCountableTopology (Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ) :=
+        inferInstanceAs (SecondCountableTopology (Mt k r))
+      haveI : SecondCountableTopology (Formalism.REAL.UJ ε) := hemb.isEmbedding.secondCountableTopology
+      have hae2 : ∀ᵐ p ∂((Formalism.REAL.muG ε).prod νq), p ∈ Prod.snd ⁻¹' {x : Mt k r | Matrix.of x ∈ BranchingSupport.GG k r} :=
+        Measure.quasiMeasurePreserving_snd.ae hae
+      have c2 : Continuous fun p : Formalism.REAL.UJ ε × Mt k r => Matrix.of p.2 * (P⁻¹ * umat p.1 * P) :=
+        Continuous.matrix_mul (A := fun p : Formalism.REAL.UJ ε × Mt k r => Matrix.of p.2) continuous_snd
+          (c1.comp continuous_fst)
+      have hc := (hcont v (hDs v hv)).comp (s := Prod.snd ⁻¹' {x : Mt k r | Matrix.of x ∈ BranchingSupport.GG k r})
+        c2.continuousOn (fun p hp => hGG.2.2.1 _ hp _ (hconj p.1))
+      have h2 := hc.aestronglyMeasurable (μ := (Formalism.REAL.muG ε).prod νq) (measurable_snd hAm)
+      rw [Measure.restrict_eq_self_of_ae_mem hae2] at h2
+      exact h2.congr (hae2.mono fun p hp => (hval v hv p.1 p.2 hp).symm))
+    (hae.mono fun x hx => ⟨fun v hv => by
+        simp only [hval v hv _ x hx]
+        exact (hcont v (hDs v hv)).comp_continuous (continuous_const.matrix_mul c1)
+          fun g => hGG.2.2.1 _ hx _ (hconj g), fun ξ φ hφ => by
+      obtain ⟨C, Ws, hWs, hC⟩ := hB.2.2.2
+      have hsob : Formalism.L2.Theta.Sobolev₂ (GlobalTheory.SmVec.lieG (Hpk k r)) (GlobalTheory.SmVec.trRep σ' P)
+          ((innerSL ℂ ξ : Wp →ₗ[ℂ] ℂ) ∘ₗ (LinearMap.proj x) ∘ₗ a) := by
+        rw [e]
+        refine ⟨Ws.map fun l => l.map fun X => (Matrix.of x)⁻¹ * X * Matrix.of x, ‖ξ‖ * C, ?_, fun v hv => ?_⟩
+        · intro l hl X hX
+          obtain ⟨l', hl', rfl⟩ := List.mem_map.1 hl
+          obtain ⟨Y, hY, rfl⟩ := List.mem_map.1 hX
+          exact GlobalTheory.SmVec.conj_mem_lieG hGu hx (hWs l' hl' Y hY)
+        · have hv' := (hs v).2 hv
+          show ‖⟪ξ, a v x⟫_ℂ‖ ≤ _
+          rw [ha v hv' x hx, mul_assoc]
+          refine (norm_inner_le_norm _ _).trans (mul_le_mul_of_nonneg_left ?_ (norm_nonneg _))
+          refine (hC _ (hsm v hv' _ hx)).trans (le_of_eq ?_)
+          rw [List.map_map]
+          congr 2
+          refine List.map_congr_left fun l hl => ?_
+          rw [GlobalTheory.BesselMapOne.dsigW_eq]
+          exact (congrArg norm (GlobalTheory.SmVec.WordCont.word_rep hGu hσ hv hx (hWs l hl))).trans (hσ.2.1 _ hx _)
+      obtain ⟨q1, q2⟩ := GlobalTheory.SobGarding.sobCont_gard _ ε R.H σ' P _ hP hG hU _ hsob
+      exact ⟨q1 φ hφ, fun v hv => (q2 v (by rw [e]; exact (hs v).1 (hDs v hv))).2 φ hφ⟩⟩)
+  obtain ⟨c, hc⟩ := GlobalTheory.ClosableSchur.norm_sq_eq (Formalism.REAL.UJ ε) R.H (Lp Wp 2 νq) (fun g => σ' (umat g)) D
+    (fun g v => hU.2.1 _ g.2 v)
+    (fun g => by
+      have hm : ∀ (g : Formalism.REAL.UJ ε) (v : R.H), σ' (umat g) (σ' (umat g⁻¹) v) = v := by
+        intro g v
+        have e : σ' (umat g * umat g⁻¹) = _ := hU.1.2 _ g.2 _ (g⁻¹).2
+        have e1 : umat g * umat g⁻¹ = 1 := Units.mul_inv g.1
+        have e2 : σ' 1 = 1 := hU.1.1
+        rw [e1, e2] at e
+        exact (congrArg (fun T : R.H →L[ℂ] R.H => T v) e).symm
+      exact ⟨g⁻¹, fun v => by simpa only [inv_inv] using hm g⁻¹ v, hm g⟩)
+    (fun S hS h => hI S hS fun g hg v hv => by
+      have hu : IsUnit g := GlobalTheory.SmVec.isUnit_of_mem_UH (G := Formalism.REAL.Jm ε)
+        (IsUnit.of_mul_eq_one _ (Formalism.REAL.Jm_mul_self ε)) hg
+      exact h ⟨hu.unit, hg⟩ v hv)
+    hD' A hn' hcl
+  refine ⟨max c 0, le_max_right _ _, fun v hv => ?_⟩
+  have h2 : max c 0 * ‖v‖ ^ 2 = ‖A v‖ ^ 2 := by
+    have h3 := hc v hv
+    rcases le_total 0 c with h | h
+    · rw [max_eq_left h, h3]
+    · rw [max_eq_right h, zero_mul]
+      exact le_antisymm (sq_nonneg _) (h3 ▸ mul_nonpos_of_nonpos_of_nonneg h (sq_nonneg _))
+  rw [h2, hl2 v (hDs v hv), hAn v hv, ENNReal.ofReal_pow ENNReal.toReal_nonneg,
+    ENNReal.ofReal_toReal (hmem v hv).2.ne]
+end GlobalTheory.BesselIsometry
+end
+end
+section
+open BranchingSupport GlobalTheory.CellAmp GlobalTheory.Amp Formalism.BasicNotions Formalism.MainNotions.S Formalism.QuantumDeterminants Matrix MeasureTheory Finset
+open scoped InnerProductSpace ENNReal
+set_option maxHeartbeats 1000000
+theorem _root_.GlobalTheory.T.exists_l2SG_translates_eq_const_mul_norm_sq : ∀ (k r : ℕ) (ε : Fin (2 * r + k + 1) → Bool) (mu : Fin (2 * r + k + 1) → ℝ) (R : Rep k r) (Wp : Type) [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [CompleteSpace Wp] [FiniteDimensional ℂ Wp] (z : Fin (2 * r + k + 1) → ℂ) (π : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ → (Wp →L[ℂ] Wp)) (u : ℕ → ℝ) (μW μN μG νq : Measure (Mt k r)) (B : R.H → Wp) (w : R.H), R.IsDS ε mu → SideG k r z π u μW μN μG νq → IsBes R z π B → w ∈ R.sm → PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g w)) ≠ ⊤ → ∃ c : ℝ, 0 ≤ c ∧ ∀ v ∈ Formalism.FourierDecayAlt.ThreeDimData.DDsp R.σ w, PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g v)) = ENNReal.ofReal (c * ‖v‖ ^ 2) := by
+  first | exact @GlobalTheory.BesselIsometry.besselQuotientMass_eq_const_mul_norm_sq_translates | exact GlobalTheory.BesselIsometry.besselQuotientMass_eq_const_mul_norm_sq_translates | (intros; apply GlobalTheory.BesselIsometry.besselQuotientMass_eq_const_mul_norm_sq_translates <;> assumption)
+end
+section
+open BranchingSupport GlobalTheory.CellAmp GlobalTheory.Amp Formalism.BasicNotions Formalism.MainNotions.S Formalism.QuantumDeterminants Matrix MeasureTheory Finset
+open scoped InnerProductSpace ENNReal
+noncomputable section
+namespace GlobalTheory.BesselPeriodNonzero
+open Formalism.FourierDecayAlt.P.MatrixMultiplicationContinuity
+theorem exists_kFin_period_ne_zero : Hyps → ∀ (k r : ℕ) (ε : Fin (2 * r + k + 1) → Bool) (mu : Fin (2 * r + k + 1) → ℝ) (h : ℝ) (R : Rep k r) (Wp : Type) [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [CompleteSpace Wp] [FiniteDimensional ℂ Wp] (z : Fin (2 * r + k + 1) → ℂ) (π : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ → (Wp →L[ℂ] Wp)) (u : ℕ → ℝ) (μW μN μG νq : Measure (Mt k r)) (B l : R.H → Wp) (w : R.H), R.IsDS ε mu → GapAtLeast ε mu h → Formalism.FourierDecayAlt.ThreeDimData.GapOK k r h → SideG k r z π u μW μN μG νq → IsBes R z π B → R.KFin w → PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g w)) ≠ 0 → PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g w)) ≠ ⊤ → IsBeL R z π μW μN l → ∃ v, R.KFin v ∧ l v ≠ 0 := by
+  intro hy k r ε mu h R Wp _ _ _ _ z π u μW μN μG νq B l w hR hgap hok hS hB hwK h0 hfin hl
+  have hK : PI.KFinSmooth := hy.1.2.2.1
+  have hw : w ∈ R.sm := hK k r ε mu R.H R.σ hR.1 hR.2 w hwK
+  obtain ⟨c, hc, hiso⟩ := GlobalTheory.T.exists_l2SG_translates_eq_const_mul_norm_sq k r ε mu R Wp z π u μW μN μG νq B w hR hS hB hw hfin
+  exact GlobalTheory.exists_kFin_ne_zero_of_cwCont hK k r ε mu R hR Wp l hl.1.1 hl.1.2.1 hl.1.2.2.2
+    (nzOn_of_mass hy hR hgap hok hS hB hwK hc hiso h0 hl)
+end GlobalTheory.BesselPeriodNonzero
+end
+end
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open BranchingSupport GlobalTheory.CellAmp GlobalTheory.Amp Formalism.BasicNotions Formalism.MainNotions.S Formalism.QuantumDeterminants Matrix MeasureTheory Finset
+open scoped InnerProductSpace ENNReal
+set_option maxHeartbeats 1000000
+theorem solution : Hyps → ∀ (k r : ℕ) (ε : Fin (2 * r + k + 1) → Bool) (mu : Fin (2 * r + k + 1) → ℝ) (h : ℝ) (R : Rep k r) (Wp : Type) [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [CompleteSpace Wp] [FiniteDimensional ℂ Wp] (z : Fin (2 * r + k + 1) → ℂ) (π : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ → (Wp →L[ℂ] Wp)) (u : ℕ → ℝ) (μW μN μG νq : Measure (Mt k r)) (B l : R.H → Wp) (w : R.H), R.IsDS ε mu → GapAtLeast ε mu h → Formalism.FourierDecayAlt.ThreeDimData.GapOK k r h → SideG k r z π u μW μN μG νq → IsBes R z π B → R.KFin w → PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g w)) ≠ 0 → PI.BesselPeriodGGP.l2SG νq (fun g => B (R.σ g w)) ≠ ⊤ → IsBeL R z π μW μN l → ∃ v, R.KFin v ∧ l v ≠ 0 := by
+  first | exact @GlobalTheory.BesselPeriodNonzero.exists_kFin_period_ne_zero | exact GlobalTheory.BesselPeriodNonzero.exists_kFin_period_ne_zero | (intros; apply GlobalTheory.BesselPeriodNonzero.exists_kFin_period_ne_zero <;> assumption)

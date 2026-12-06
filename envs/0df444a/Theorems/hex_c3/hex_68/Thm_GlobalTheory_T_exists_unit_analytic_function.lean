@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_68.Thm_GlobalTheory_T_exists_unit_analytic_function
 -- name    : GlobalTheory.T.exists_unit_analytic_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:09.19132+00:00
 -- url     : https://prove2.me/theorems/c368b387-0a40-539b-a3f5-eee0e24c1671

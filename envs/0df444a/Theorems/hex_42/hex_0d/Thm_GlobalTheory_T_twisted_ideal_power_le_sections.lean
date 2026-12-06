@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0d.Thm_GlobalTheory_T_twisted_ideal_power_le_sections
 -- name    : GlobalTheory.T.twisted_ideal_power_le_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:00.080575+00:00
 -- url     : https://prove2.me/theorems/420ddd6c-b83e-5055-af8e-581a38fc3e47

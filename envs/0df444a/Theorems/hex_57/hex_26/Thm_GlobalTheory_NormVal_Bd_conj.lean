@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_26.Thm_GlobalTheory_NormVal_Bd_conj
 -- name    : GlobalTheory.NormVal.Bd.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:20.117739+00:00
 -- url     : https://prove2.me/theorems/5726c395-806a-58b6-ac7e-e273332d9dc5

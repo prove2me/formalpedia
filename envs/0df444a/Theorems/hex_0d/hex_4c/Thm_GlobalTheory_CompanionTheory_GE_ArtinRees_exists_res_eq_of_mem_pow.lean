@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4c.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_exists_res_eq_of_mem_pow
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.exists_res_eq_of_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:15.961522+00:00
 -- url     : https://prove2.me/theorems/0d4c9806-493f-51e9-a9be-28c309987f7d

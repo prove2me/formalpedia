@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_57.Thm_KaelblingPOMDP_Witness_optValue_convex
 -- name    : KaelblingPOMDP.Witness.optValue_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:12:46.269981+00:00
 -- url     : https://prove2.me/theorems/89574b9d-be56-403d-9e02-0324fb593179

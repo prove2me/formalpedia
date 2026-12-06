@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_25.Thm_GlobalTheory_T_frameClass_termCount_le_card_aut
 -- name    : GlobalTheory.T.frameClass_termCount_le_card_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:19.786418+00:00
 -- url     : https://prove2.me/theorems/e52579c4-c101-5994-b543-e0c37a7b9567

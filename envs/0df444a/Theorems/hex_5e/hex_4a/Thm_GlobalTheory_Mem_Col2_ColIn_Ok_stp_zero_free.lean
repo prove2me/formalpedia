@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4a.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_stp_zero_free
 -- name    : GlobalTheory.Mem.Col2.ColIn.Ok.stp_zero_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:59:25.653536+00:00
 -- url     : https://prove2.me/theorems/5e4ab69e-e19a-5571-80bd-7e0c81542d6b

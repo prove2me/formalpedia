@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ae.Thm_Formalism_L2_Col_MramH_muMax_le
 -- name    : Formalism.L2.Col.MramH_muMax_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:49:15.049376+00:00
 -- url     : https://prove2.me/theorems/2eae2a38-0284-58ea-a56e-1f0d10448612

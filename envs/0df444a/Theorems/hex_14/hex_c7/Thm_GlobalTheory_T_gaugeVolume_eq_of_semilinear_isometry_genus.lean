@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c7.Thm_GlobalTheory_T_gaugeVolume_eq_of_semilinear_isometry_genus
 -- name    : GlobalTheory.T.gaugeVolume_eq_of_semilinear_isometry_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:24.663374+00:00
 -- url     : https://prove2.me/theorems/14c7c676-9bc5-53a4-9661-90cbaa00012b

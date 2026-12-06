@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_61.Thm_GlobalTheory_FrameThetaCompare_transfer
 -- name    : GlobalTheory.FrameThetaCompare.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:07:12.623568+00:00
 -- url     : https://prove2.me/theorems/8f61fb98-6064-5c19-b474-792835692acd

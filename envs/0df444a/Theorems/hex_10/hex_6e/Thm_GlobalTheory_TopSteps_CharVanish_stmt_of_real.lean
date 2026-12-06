@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_GlobalTheory_TopSteps_CharVanish_stmt_of_real
 -- name    : GlobalTheory.TopSteps.CharVanish.stmt_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:54.018465+00:00
 -- url     : https://prove2.me/theorems/106e416b-2f30-5f90-9962-311e3c55d130

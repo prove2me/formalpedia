@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_58.Thm_GlobalTheory_RunWeightTest_main
 -- name    : GlobalTheory.RunWeightTest.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:33:28.654487+00:00
 -- url     : https://prove2.me/theorems/ba582fba-fbfb-5008-a76f-c499bff1f614

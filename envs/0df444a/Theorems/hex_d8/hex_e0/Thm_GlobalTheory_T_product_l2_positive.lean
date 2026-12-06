@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e0.Thm_GlobalTheory_T_product_l2_positive
 -- name    : GlobalTheory.T.product_l2_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:44.556219+00:00
 -- url     : https://prove2.me/theorems/d8e0f361-8aec-5b11-89ce-8575eecd60fd

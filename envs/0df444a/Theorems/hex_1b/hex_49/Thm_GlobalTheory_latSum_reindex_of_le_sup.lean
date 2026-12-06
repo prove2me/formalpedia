@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_49.Thm_GlobalTheory_latSum_reindex_of_le_sup
 -- name    : GlobalTheory.latSum_reindex_of_le_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:28.327287+00:00
 -- url     : https://prove2.me/theorems/1b49db4b-973f-51e4-9818-6bb4417dd19b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_GlobalTheory_ZH_exists_model_semiAbelian_of_geo
 -- name    : GlobalTheory.ZH.exists_model_semiAbelian_of_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:35.27755+00:00
 -- url     : https://prove2.me/theorems/c992cf50-3c56-5080-b020-2c35617dc0a4

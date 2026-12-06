@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9d.Thm_GlobalTheory_JointHarm_weights_of_minors
 -- name    : GlobalTheory.JointHarm.weights_of_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:00.343797+00:00
 -- url     : https://prove2.me/theorems/b49d512c-8e47-57e0-83da-b26a5ebd179b

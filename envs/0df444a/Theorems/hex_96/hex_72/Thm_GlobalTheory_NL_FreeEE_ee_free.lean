@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_72.Thm_GlobalTheory_NL_FreeEE_ee_free
 -- name    : GlobalTheory.NL.FreeEE.ee_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:33:58.750134+00:00
 -- url     : https://prove2.me/theorems/96724e72-65eb-50ed-942f-ea98f1811f00

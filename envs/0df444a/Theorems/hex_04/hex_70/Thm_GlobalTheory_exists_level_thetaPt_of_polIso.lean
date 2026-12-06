@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_70.Thm_GlobalTheory_exists_level_thetaPt_of_polIso
 -- name    : GlobalTheory.exists_level_thetaPt_of_polIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:36:06.116583+00:00
 -- url     : https://prove2.me/theorems/0470d660-27f9-57ac-8287-cfd96fd18230

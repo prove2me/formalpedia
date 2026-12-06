@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_GlobalTheory_T_eisenstein_half_holds
 -- name    : GlobalTheory.T.eisenstein_half_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:37.195404+00:00
 -- url     : https://prove2.me/theorems/c0193270-243d-591d-b82f-042d7d991603

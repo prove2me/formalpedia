@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_71.Thm_GlobalTheory_TowerCT_fub
 -- name    : GlobalTheory.TowerCT.fub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:16.705793+00:00
 -- url     : https://prove2.me/theorems/e871c8a6-7038-59a4-9709-03c1ce7239b1

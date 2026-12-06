@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_44.Thm_GlobalTheory_Mass_MaxGenus_exists_ext
 -- name    : GlobalTheory.Mass.MaxGenus.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:02.142559+00:00
 -- url     : https://prove2.me/theorems/1c44b967-5df9-52e5-8eca-b0596ee1e5af

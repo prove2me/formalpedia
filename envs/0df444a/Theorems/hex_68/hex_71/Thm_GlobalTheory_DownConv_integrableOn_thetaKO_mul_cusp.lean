@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_71.Thm_GlobalTheory_DownConv_integrableOn_thetaKO_mul_cusp
 -- name    : GlobalTheory.DownConv.integrableOn_thetaKO_mul_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:47:40.268956+00:00
 -- url     : https://prove2.me/theorems/687155c7-41e8-5fda-b363-f6a38948aa69

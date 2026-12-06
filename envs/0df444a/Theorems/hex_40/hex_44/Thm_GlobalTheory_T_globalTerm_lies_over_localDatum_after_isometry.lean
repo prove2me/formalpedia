@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_44.Thm_GlobalTheory_T_globalTerm_lies_over_localDatum_after_isometry
 -- name    : GlobalTheory.T.globalTerm_lies_over_localDatum_after_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:08:29.66158+00:00
 -- url     : https://prove2.me/theorems/404450bd-cf5f-5fc7-bd36-5abe2b80bf44

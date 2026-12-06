@@ -14860,14 +14860,14 @@
 {"parent": "ShipConsol_OneWH_Supplement_TwoWarehouse", "child": "ShipConsol_OneWH_Supplement_Control", "via": ["statement"]}
 {"parent": "ShipConsol_OneWH_Supplement_TwoWarehouse", "child": "ShipConsol_OneWH_Supplement_Variable", "via": ["statement"]}
 {"parent": "ShipConsol_OneWH_Supplement_Variable", "child": "ShipConsol_OneWH_Supplement_Control", "via": ["statement"]}
-{"parent": "ShippingContracts.eq_3_4", "child": "ShippingContracts_Model", "via": ["statement"]}
+{"parent": "ShippingContracts.eq_3_4", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
 {"parent": "ShippingContracts.expected_sales_gt", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
-{"parent": "ShippingContracts.lemma_2", "child": "ShippingContracts_Model", "via": ["statement"]}
-{"parent": "ShippingContracts.proposition_3", "child": "ShippingContracts_Model", "via": ["statement"]}
-{"parent": "ShippingContracts.theorem_2", "child": "ShippingContracts_Model", "via": ["statement"]}
-{"parent": "ShippingContracts.theorem_4", "child": "ShippingContracts_Model", "via": ["statement"]}
-{"parent": "ShippingContracts.theorem_7", "child": "ShippingContracts_Model", "via": ["statement"]}
-{"parent": "ShippingContracts.theorem_8", "child": "ShippingContracts_Model", "via": ["statement"]}
+{"parent": "ShippingContracts.lemma_2", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
+{"parent": "ShippingContracts.proposition_3", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
+{"parent": "ShippingContracts.theorem_2", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
+{"parent": "ShippingContracts.theorem_4", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
+{"parent": "ShippingContracts.theorem_7", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
+{"parent": "ShippingContracts.theorem_8", "child": "ShippingContracts_Model", "via": ["solution", "statement"]}
 {"parent": "ShirokovPM.atomic_barycenter", "child": "QAlgorithms_Papers_Independent_Support50_P34", "via": ["statement"]}
 {"parent": "ShirokovPM.barycenter_existsUnique_mem_closedHull", "child": "QAlgorithms_Papers_Independent_Support50_P34", "via": ["statement"]}
 {"parent": "ShirokovPM.barycenter_map_continuous_surjective", "child": "QAlgorithms_Papers_Independent_Support50_P34", "via": ["statement"]}
@@ -17181,7 +17181,7 @@
 {"parent": "SimplexProj.Condat.simplex_projection_threshold", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["solution", "statement"]}
 {"parent": "SimplexProj.Condat.simplex_projection_via_l1", "child": "SimplexProj_Condat_IsL1Projection", "via": ["statement"]}
 {"parent": "SimplexProj.Condat.simplex_projection_via_l1", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["statement"]}
-{"parent": "SimplexProj.Condat.subsequence_mean_le_threshold", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["statement"]}
+{"parent": "SimplexProj.Condat.subsequence_mean_le_threshold", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["solution", "statement"]}
 {"parent": "SimplexProj.Condat.threshold_root_bracket", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["solution", "statement"]}
 {"parent": "SimplexProj_Condat_IsL1Projection", "child": "SimplexProj_Condat_l1Ball", "via": ["statement"]}
 {"parent": "SimplexProj_Condat_IsSimplexProjection", "child": "SimplexProj_Condat_scaledSimplex", "via": ["statement"]}
@@ -44203,8 +44203,8 @@
 {"parent": "SplitDeliveryVRPTW.Known.exists_optimal_split_customers", "child": "SplitDeliveryVRPTW_Known_Solution", "via": ["solution", "statement"]}
 {"parent": "SplitDeliveryVRPTW_Known_Solution", "child": "SplitDeliveryVRPTW_Known_Instance", "via": ["statement"]}
 {"parent": "SplitPMSGame.core_properties", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
-{"parent": "SplitPMSGame.lemma_1", "child": "SplitPMSGame_marginalInc", "via": ["statement"]}
-{"parent": "SplitPMSGame.lemma_1", "child": "SplitPMSGame_pmsCost", "via": ["statement"]}
+{"parent": "SplitPMSGame.lemma_1", "child": "SplitPMSGame_marginalInc", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.lemma_1", "child": "SplitPMSGame_pmsCost", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.observation_1", "child": "SplitPMSGame_ConstrainedTotallyBalanced", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.observation_1", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.observation_2", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
@@ -44212,8 +44212,8 @@
 {"parent": "SplitPMSGame.pmsGame_totallyBalanced", "child": "SplitPMSGame_IsCoreAlloc", "via": ["statement"]}
 {"parent": "SplitPMSGame.pmsGame_totallyBalanced", "child": "SplitPMSGame_pmsCost", "via": ["statement"]}
 {"parent": "SplitPMSGame.proposition_A_1", "child": "SplitPMSGame_unitGame", "via": ["solution", "statement"]}
-{"parent": "SplitPMSGame.theorem_1", "child": "SplitPMSGame_marginalInc", "via": ["statement"]}
-{"parent": "SplitPMSGame.theorem_1", "child": "SplitPMSGame_pmsCost", "via": ["statement"]}
+{"parent": "SplitPMSGame.theorem_1", "child": "SplitPMSGame_marginalInc", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.theorem_1", "child": "SplitPMSGame_pmsCost", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.theorem_2", "child": "SplitPMSGame_IsCoreAlloc", "via": ["statement"]}
 {"parent": "SplitPMSGame.theorem_2", "child": "SplitPMSGame_unitGame", "via": ["statement"]}
 {"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_ConstrainedTotallyBalanced", "via": ["statement"]}
@@ -45588,29 +45588,29 @@
 {"parent": "SplitSat_Walk", "child": "SplitSat_Sizes", "via": ["statement"]}
 {"parent": "SponsoredAssort.claim_G_1", "child": "SponsoredAssort_choiceProb", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.claim_G_1", "child": "SponsoredAssort_others", "via": ["solution", "statement"]}
-{"parent": "SponsoredAssort.corollary_5_1", "child": "SponsoredAssort_IsIC", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_1", "child": "SponsoredAssort_others", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_1", "child": "SponsoredAssort_supp", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_IsBestSelector", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_IsIC", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_IsIR", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_nested", "via": ["statement"]}
-{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_partitionMech", "via": ["statement"]}
+{"parent": "SponsoredAssort.corollary_5_1", "child": "SponsoredAssort_IsIC", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_1", "child": "SponsoredAssort_others", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_1", "child": "SponsoredAssort_supp", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_IsBestSelector", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_IsIC", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_IsIR", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_nested", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.corollary_5_3", "child": "SponsoredAssort_partitionMech", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.display_p28", "child": "SponsoredAssort_IsBestSelector", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.display_p28", "child": "SponsoredAssort_partitionMech", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.display_p28", "child": "SponsoredAssort_singletons", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.display_p28", "child": "SponsoredAssort_worstCaseRatio", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.equation_1", "child": "SponsoredAssort_IsIC", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.equation_1", "child": "SponsoredAssort_supp", "via": ["solution", "statement"]}
-{"parent": "SponsoredAssort.g3_singleton", "child": "SponsoredAssort_firstBest", "via": ["statement"]}
-{"parent": "SponsoredAssort.g3_singleton", "child": "SponsoredAssort_pointEps", "via": ["statement"]}
-{"parent": "SponsoredAssort.g3_two_sellers", "child": "SponsoredAssort_IsIC", "via": ["statement"]}
-{"parent": "SponsoredAssort.g3_two_sellers", "child": "SponsoredAssort_firstBest", "via": ["statement"]}
-{"parent": "SponsoredAssort.g3_two_sellers", "child": "SponsoredAssort_pointEps", "via": ["statement"]}
-{"parent": "SponsoredAssort.g3_upper_bound", "child": "SponsoredAssort_IsIC", "via": ["statement"]}
-{"parent": "SponsoredAssort.g3_upper_bound", "child": "SponsoredAssort_firstBest", "via": ["statement"]}
+{"parent": "SponsoredAssort.g3_singleton", "child": "SponsoredAssort_firstBest", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.g3_singleton", "child": "SponsoredAssort_pointEps", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.g3_two_sellers", "child": "SponsoredAssort_IsIC", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.g3_two_sellers", "child": "SponsoredAssort_firstBest", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.g3_two_sellers", "child": "SponsoredAssort_pointEps", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.g3_upper_bound", "child": "SponsoredAssort_IsIC", "via": ["solution", "statement"]}
+{"parent": "SponsoredAssort.g3_upper_bound", "child": "SponsoredAssort_firstBest", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.lemma_2_3", "child": "SponsoredAssort_IsIC", "via": ["solution", "statement"]}
-{"parent": "SponsoredAssort.prior_independent", "child": "SponsoredAssort_gammaPI", "via": ["statement"]}
+{"parent": "SponsoredAssort.prior_independent", "child": "SponsoredAssort_gammaPI", "via": ["solution", "statement"]}
 {"parent": "SponsoredAssort.proposition_5_4", "child": "SponsoredAssort_IsBestSelector", "via": ["statement"]}
 {"parent": "SponsoredAssort.proposition_5_4", "child": "SponsoredAssort_gammaPI", "via": ["statement"]}
 {"parent": "SponsoredAssort.proposition_5_4", "child": "SponsoredAssort_partitionMech", "via": ["statement"]}
@@ -53679,8 +53679,8 @@
 {"parent": "StochModelWC.ProxSubgrad.theorem_3_4_eq_3_14", "child": "StochModelWC_ProxSubgrad_Algorithm31", "via": ["statement"]}
 {"parent": "StochModelWC.ProxSubgrad.theorem_3_4_eq_3_14", "child": "StochModelWC_ProxSubgrad_AssumptionA", "via": ["statement"]}
 {"parent": "StochModelWC.ProxSubgrad.theorem_3_4_eq_3_14", "child": "StochModelWC_ProxSubgrad_Basic", "via": ["statement"]}
-{"parent": "StochModelWC.StrongCvx.lemma_4_1", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["statement"]}
-{"parent": "StochModelWC.StrongCvx.lemma_4_1", "child": "StochModelWC_ModelBased_Basic", "via": ["statement"]}
+{"parent": "StochModelWC.StrongCvx.lemma_4_1", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["solution", "statement"]}
+{"parent": "StochModelWC.StrongCvx.lemma_4_1", "child": "StochModelWC_ModelBased_Basic", "via": ["solution", "statement"]}
 {"parent": "StochModelWC.StrongCvx.lemma_4_2_eq_4_8", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["statement"]}
 {"parent": "StochModelWC.StrongCvx.lemma_4_2_eq_4_8", "child": "StochModelWC_ModelBased_Basic", "via": ["statement"]}
 {"parent": "StochModelWC.StrongCvx.theorem_4_2", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["solution", "statement"]}
@@ -56185,13 +56185,13 @@
 {"parent": "SubSuperStoch.AsyncTrack.Mmat_subStochastic", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.error_system", "child": "SubSuperStoch_AsyncTrack_AsyncModel", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.error_system", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["solution", "statement"]}
-{"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_AsyncModel", "via": ["statement"]}
-{"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["statement"]}
-{"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["statement"]}
+{"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_AsyncModel", "via": ["solution", "statement"]}
+{"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["solution", "statement"]}
+{"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.theorem_2_4_1", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.theorem_2_4_2", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["solution", "statement"]}
-{"parent": "SubSuperStoch.AsyncTrack.theorem_3_3", "child": "SubSuperStoch_AsyncTrack_AsyncModel", "via": ["statement"]}
-{"parent": "SubSuperStoch.AsyncTrack.theorem_3_3", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["statement"]}
+{"parent": "SubSuperStoch.AsyncTrack.theorem_3_3", "child": "SubSuperStoch_AsyncTrack_AsyncModel", "via": ["solution", "statement"]}
+{"parent": "SubSuperStoch.AsyncTrack.theorem_3_3", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.SubSpec.chain_rowSum_bound", "child": "SubSuperStoch_SubSpec_Setting", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.SubSpec.deficient_rows_power_bound", "child": "SubSuperStoch_SubSpec_Setting", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.SubSpec.eigenvalue_pow_le_normInf", "child": "SubSuperStoch_SubSpec_Setting", "via": ["solution", "statement"]}
@@ -69318,7 +69318,7 @@
 {"parent": "SurelyBetter_CLB_Supplement_SupportConfig", "child": "SurelyBetter_CLB_Supplement_Family", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.eq_11_bellman", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.eq_18_iff_eq_13", "child": "SurgeAppt_FirstAvail_Model", "via": ["solution", "statement"]}
-{"parent": "SurgeAppt.FirstAvail.eq_18_suffices", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
+{"parent": "SurgeAppt.FirstAvail.eq_18_suffices", "child": "SurgeAppt_FirstAvail_Model", "via": ["solution", "statement"]}
 {"parent": "SurgeAppt.FirstAvail.eq_8_cost_bounded", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.policy_evaluation", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.proposition_1", "child": "SurgeAppt_FirstAvail_Model", "via": ["solution", "statement"]}
@@ -85589,8 +85589,8 @@
 {"parent": "TargetGranularity.SdVsMd.proposition_3", "child": "TargetGranularity.SdVsMd.sd_profit_bounded_below_small_cad", "via": ["solution"]}
 {"parent": "TargetGranularity.SdVsMd.proposition_3", "child": "TargetGranularity_SdVsMd_Model", "via": ["solution", "statement"]}
 {"parent": "TargetGranularity.SdVsMd.sd_profit_bounded_below_small_cad", "child": "TargetGranularity_SdVsMd_Model", "via": ["statement"]}
-{"parent": "TargetSupplyChain.centralized_uniform", "child": "TargetSupplyChain_Model", "via": ["statement"]}
-{"parent": "TargetSupplyChain.eq_9_10", "child": "TargetSupplyChain_Model", "via": ["statement"]}
+{"parent": "TargetSupplyChain.centralized_uniform", "child": "TargetSupplyChain_Model", "via": ["solution", "statement"]}
+{"parent": "TargetSupplyChain.eq_9_10", "child": "TargetSupplyChain_Model", "via": ["solution", "statement"]}
 {"parent": "TargetSupplyChain.lemma_1_uniform", "child": "TargetSupplyChain_Model", "via": ["statement"]}
 {"parent": "TargetSupplyChain.prop6_proof_ynt_le_ynn", "child": "TargetSupplyChain_ClosedForms", "via": ["statement"]}
 {"parent": "TargetSupplyChain.prop6_proof_ynt_le_ynn", "child": "TargetSupplyChain_Model", "via": ["statement"]}
@@ -87341,25 +87341,25 @@
 {"parent": "TeleparallelGravity.tetrad_and_fieldStrength_gauge_invariant", "child": "TeleparallelGravity_Defs", "via": ["solution", "statement"]}
 {"parent": "TeleparallelGravity.torsion_uu_eq_neg_contortion_uu", "child": "TeleparallelGravity_Defs", "via": ["solution", "statement"]}
 {"parent": "TeleparallelGravity.weitzenbock_eq_christoffel_add_contortion", "child": "TeleparallelGravity_Defs", "via": ["solution", "statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "QAlgorithms_Defs_QECC", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_bellVec", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_cliffordLevel", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_eprState", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_gateResource", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_pauliFrame", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_teleportOutput", "via": ["statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_bellVec", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_cliffordLevel", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_eprState", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_gateResource", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_pauliFrame", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.gate_teleportation_clifford_hierarchy", "child": "TeleportGates_Ck_teleportOutput", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.pauliFrame_mem_pauliGroup", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.pauliFrame_mem_pauliGroup", "child": "QAlgorithms_Defs_QECC", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.pauliFrame_mem_pauliGroup", "child": "TeleportGates_Ck_pauliFrame", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.teleportOutput_gateResource", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.teleportOutput_gateResource", "child": "TeleportGates_Ck_gateResource", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.teleportOutput_gateResource", "child": "TeleportGates_Ck_teleportOutput", "via": ["solution", "statement"]}
-{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_bellVec", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_eprState", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_pauliFrame", "via": ["statement"]}
-{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_teleportOutput", "via": ["statement"]}
+{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_bellVec", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_eprState", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_pauliFrame", "via": ["solution", "statement"]}
+{"parent": "TeleportGates.Ck.teleport_n_qubits", "child": "TeleportGates_Ck_teleportOutput", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.teleport_one_qubit", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.teleport_one_qubit", "child": "QAlgorithms_Defs_Gates", "via": ["solution", "statement"]}
 {"parent": "TeleportGates.Ck.teleport_one_qubit", "child": "TeleportGates_Ck_bell1", "via": ["solution", "statement"]}

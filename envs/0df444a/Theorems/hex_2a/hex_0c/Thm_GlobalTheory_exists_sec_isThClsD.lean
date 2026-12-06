@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0c.Thm_GlobalTheory_exists_sec_isThClsD
 -- name    : GlobalTheory.exists_sec_isThClsD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:53:13.006261+00:00
 -- url     : https://prove2.me/theorems/2a0cdc29-f2e5-5145-81c6-068f8ef90f96

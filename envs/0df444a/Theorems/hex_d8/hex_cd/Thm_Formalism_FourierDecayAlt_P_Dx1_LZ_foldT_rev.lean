@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cd.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_foldT_rev
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.foldT_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:41:16.968949+00:00
 -- url     : https://prove2.me/theorems/d8cd2adc-b67b-5109-8041-749a05a28c69

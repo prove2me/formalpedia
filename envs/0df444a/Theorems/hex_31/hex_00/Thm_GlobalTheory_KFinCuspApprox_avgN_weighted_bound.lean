@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_00.Thm_GlobalTheory_KFinCuspApprox_avgN_weighted_bound
 -- name    : GlobalTheory.KFinCuspApprox.avgN_weighted_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:13.688573+00:00
 -- url     : https://prove2.me/theorems/31004678-eb09-5f68-9a5a-b11dea9c7c35

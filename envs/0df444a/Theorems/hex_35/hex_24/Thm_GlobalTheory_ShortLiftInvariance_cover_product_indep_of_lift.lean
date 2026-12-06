@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_GlobalTheory_ShortLiftInvariance_cover_product_indep_of_lift
 -- name    : GlobalTheory.ShortLiftInvariance.cover_product_indep_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:57:00.149148+00:00
 -- url     : https://prove2.me/theorems/3524c20e-5803-5241-8306-520e5dadd3b8

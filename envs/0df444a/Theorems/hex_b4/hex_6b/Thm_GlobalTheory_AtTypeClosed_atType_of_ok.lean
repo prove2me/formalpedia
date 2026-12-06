@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6b.Thm_GlobalTheory_AtTypeClosed_atType_of_ok
 -- name    : GlobalTheory.AtTypeClosed.atType_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:55:58.39071+00:00
 -- url     : https://prove2.me/theorems/b46bbcc6-1b7e-514d-a764-575093f857fb

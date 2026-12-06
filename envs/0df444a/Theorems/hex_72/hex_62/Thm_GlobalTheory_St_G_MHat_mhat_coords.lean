@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_62.Thm_GlobalTheory_St_G_MHat_mhat_coords
 -- name    : GlobalTheory.St.G.MHat.mhat_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:22.551697+00:00
 -- url     : https://prove2.me/theorems/7262381a-db17-5bce-bb91-69293821b023

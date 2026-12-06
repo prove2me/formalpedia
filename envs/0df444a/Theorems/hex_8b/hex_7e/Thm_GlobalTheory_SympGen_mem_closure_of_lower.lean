@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7e.Thm_GlobalTheory_SympGen_mem_closure_of_lower
 -- name    : GlobalTheory.SympGen.mem_closure_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:32.440825+00:00
 -- url     : https://prove2.me/theorems/8b7e06c8-5afd-5a7f-9d70-3071f389c1e4

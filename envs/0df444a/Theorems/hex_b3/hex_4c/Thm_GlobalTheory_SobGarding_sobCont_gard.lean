@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4c.Thm_GlobalTheory_SobGarding_sobCont_gard
 -- name    : GlobalTheory.SobGarding.sobCont_gard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:58.641573+00:00
 -- url     : https://prove2.me/theorems/b34c9a2e-6137-597a-98c1-d6f62adf44c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c4.Thm_GlobalTheory_T_uniformisationExistence_and_torsion_statements
 -- name    : GlobalTheory.T.uniformisationExistence_and_torsion_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:14:45.627056+00:00
 -- url     : https://prove2.me/theorems/98c43f01-61e6-50ae-8721-8379409453ac

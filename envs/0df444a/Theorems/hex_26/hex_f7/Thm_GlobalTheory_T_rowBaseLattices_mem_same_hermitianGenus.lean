@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f7.Thm_GlobalTheory_T_rowBaseLattices_mem_same_hermitianGenus
 -- name    : GlobalTheory.T.rowBaseLattices_mem_same_hermitianGenus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:58:34.520615+00:00
 -- url     : https://prove2.me/theorems/26f708f3-0f1d-5fe9-871b-9e5fb2109e63

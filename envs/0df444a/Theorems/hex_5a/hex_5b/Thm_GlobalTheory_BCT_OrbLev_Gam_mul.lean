@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5b.Thm_GlobalTheory_BCT_OrbLev_Gam_mul
 -- name    : GlobalTheory.BCT.OrbLev.Gam_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:02.224421+00:00
 -- url     : https://prove2.me/theorems/5a5bae23-f3e9-54aa-8829-3d7bc061c8dc

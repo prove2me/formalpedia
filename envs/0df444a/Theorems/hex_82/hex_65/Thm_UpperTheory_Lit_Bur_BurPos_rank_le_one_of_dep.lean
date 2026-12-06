@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_65.Thm_UpperTheory_Lit_Bur_BurPos_rank_le_one_of_dep
 -- name    : UpperTheory.Lit.Bur.BurPos.rank_le_one_of_dep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:48.850008+00:00
 -- url     : https://prove2.me/theorems/8265ae6a-5810-51cc-b0b3-dd2ea1503eae

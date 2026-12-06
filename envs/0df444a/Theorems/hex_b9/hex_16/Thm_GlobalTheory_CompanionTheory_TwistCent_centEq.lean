@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_16.Thm_GlobalTheory_CompanionTheory_TwistCent_centEq
 -- name    : GlobalTheory.CompanionTheory.TwistCent.centEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:26.110542+00:00
 -- url     : https://prove2.me/theorems/b91605b2-78ca-555f-b3d3-0f20a5bebe43

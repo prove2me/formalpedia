@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_33.Thm_GlobalTheory_LogGrowth_twisted_extension_logGrowth
 -- name    : GlobalTheory.LogGrowth.twisted_extension_logGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:35.17783+00:00
 -- url     : https://prove2.me/theorems/e1332682-bd45-5349-abe2-5f212432d881

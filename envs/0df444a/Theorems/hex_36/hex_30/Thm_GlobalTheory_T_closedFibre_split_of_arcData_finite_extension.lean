@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_30.Thm_GlobalTheory_T_closedFibre_split_of_arcData_finite_extension
 -- name    : GlobalTheory.T.closedFibre_split_of_arcData_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:17.438911+00:00
 -- url     : https://prove2.me/theorems/3630dda3-4511-57e4-95ae-58b6e107942c

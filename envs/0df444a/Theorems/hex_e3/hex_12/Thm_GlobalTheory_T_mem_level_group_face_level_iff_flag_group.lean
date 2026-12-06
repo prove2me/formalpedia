@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_12.Thm_GlobalTheory_T_mem_level_group_face_level_iff_flag_group
 -- name    : GlobalTheory.T.mem_level_group_face_level_iff_flag_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:01:20.443803+00:00
 -- url     : https://prove2.me/theorems/e312ad91-0b7c-5c52-be62-2a0e3b6734c9

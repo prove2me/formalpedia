@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_32.Thm_GlobalTheory_T_exists_prime_pow_smul_le_of_localizations_eq_away
 -- name    : GlobalTheory.T.exists_prime_pow_smul_le_of_localizations_eq_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:51.633258+00:00
 -- url     : https://prove2.me/theorems/c032e8a5-6181-5e83-bbb8-22639ffb8ec6

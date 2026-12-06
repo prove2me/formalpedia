@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f7.Thm_GlobalTheory_T_fockHarmonics_sup_coinvariants_eq_top
 -- name    : GlobalTheory.T.fockHarmonics_sup_coinvariants_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:59.137039+00:00
 -- url     : https://prove2.me/theorems/87f734a6-73dd-546b-821f-90a8316e16b8

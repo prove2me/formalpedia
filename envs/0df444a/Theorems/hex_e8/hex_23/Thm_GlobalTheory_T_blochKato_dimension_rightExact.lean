@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_23.Thm_GlobalTheory_T_blochKato_dimension_rightExact
 -- name    : GlobalTheory.T.blochKato_dimension_rightExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:07.022731+00:00
 -- url     : https://prove2.me/theorems/e8236808-35b9-56dc-959c-33e348921ba1

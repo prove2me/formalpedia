@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5c.Thm_GlobalTheory_T_equalWordGenericBound_of_cutBound_positive
 -- name    : GlobalTheory.T.equalWordGenericBound_of_cutBound_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:50.551897+00:00
 -- url     : https://prove2.me/theorems/0f5ca1ac-3cd8-5828-8443-c7238c11514e

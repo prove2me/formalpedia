@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c3.Thm_GlobalTheory_LeviCut_gridInv_of_rankOne_rankTwo
 -- name    : GlobalTheory.LeviCut.gridInv_of_rankOne_rankTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:36:08.042082+00:00
 -- url     : https://prove2.me/theorems/4ac3dbcf-a7fd-5a23-890e-3e3a09f9dc37

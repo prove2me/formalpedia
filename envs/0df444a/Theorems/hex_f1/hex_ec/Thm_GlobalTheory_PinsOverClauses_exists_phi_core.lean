@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ec.Thm_GlobalTheory_PinsOverClauses_exists_phi_core
 -- name    : GlobalTheory.PinsOverClauses.exists_phi_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:44.733486+00:00
 -- url     : https://prove2.me/theorems/f1ecf4ba-a7a5-5ebb-9aff-df0ea0d5707e

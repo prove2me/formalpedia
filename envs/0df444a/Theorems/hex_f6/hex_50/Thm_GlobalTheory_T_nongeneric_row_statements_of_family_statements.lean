@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_50.Thm_GlobalTheory_T_nongeneric_row_statements_of_family_statements
 -- name    : GlobalTheory.T.nongeneric_row_statements_of_family_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:55.44688+00:00
 -- url     : https://prove2.me/theorems/f65090b7-f5f2-5326-ae43-a44f471cfb1a

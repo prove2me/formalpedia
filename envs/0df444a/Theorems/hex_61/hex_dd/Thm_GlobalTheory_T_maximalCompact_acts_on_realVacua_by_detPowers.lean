@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dd.Thm_GlobalTheory_T_maximalCompact_acts_on_realVacua_by_detPowers
 -- name    : GlobalTheory.T.maximalCompact_acts_on_realVacua_by_detPowers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:51:30.936885+00:00
 -- url     : https://prove2.me/theorems/61dd71f1-1a90-5cdb-9d46-2f7b911e4b5a

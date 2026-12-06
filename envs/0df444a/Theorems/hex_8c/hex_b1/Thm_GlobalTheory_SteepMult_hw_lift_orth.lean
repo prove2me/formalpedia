@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b1.Thm_GlobalTheory_SteepMult_hw_lift_orth
 -- name    : GlobalTheory.SteepMult.hw_lift_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:24.686568+00:00
 -- url     : https://prove2.me/theorems/8cb17b4a-d739-566b-97ff-2af0f2a98662

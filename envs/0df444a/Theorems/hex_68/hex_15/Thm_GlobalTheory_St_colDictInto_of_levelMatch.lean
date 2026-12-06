@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_15.Thm_GlobalTheory_St_colDictInto_of_levelMatch
 -- name    : GlobalTheory.St.colDictInto_of_levelMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:18:51.474265+00:00
 -- url     : https://prove2.me/theorems/68156b7f-5cf4-5b84-a9b3-348e9b6188ba

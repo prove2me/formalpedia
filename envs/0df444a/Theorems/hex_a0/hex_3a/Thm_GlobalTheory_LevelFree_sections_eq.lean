@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3a.Thm_GlobalTheory_LevelFree_sections_eq
 -- name    : GlobalTheory.LevelFree.sections_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:10.237958+00:00
 -- url     : https://prove2.me/theorems/a03ae10c-95d5-531c-884f-12dd8504fcc9

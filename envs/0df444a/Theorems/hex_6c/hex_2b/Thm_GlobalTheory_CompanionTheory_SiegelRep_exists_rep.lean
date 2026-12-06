@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_GlobalTheory_CompanionTheory_SiegelRep_exists_rep
 -- name    : GlobalTheory.CompanionTheory.SiegelRep.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:28:36.894492+00:00
 -- url     : https://prove2.me/theorems/6c2b269b-69f3-519c-b8d8-c13c36a98cfb

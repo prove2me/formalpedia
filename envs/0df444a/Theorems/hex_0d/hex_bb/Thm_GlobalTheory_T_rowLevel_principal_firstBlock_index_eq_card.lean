@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bb.Thm_GlobalTheory_T_rowLevel_principal_firstBlock_index_eq_card
 -- name    : GlobalTheory.T.rowLevel_principal_firstBlock_index_eq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:37.361991+00:00
 -- url     : https://prove2.me/theorems/0dbba436-fbf7-5173-b691-43c6dc0aa3f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_GlobalTheory_T_exists_splitPrime_GL_chart_of_unitaryGroup
 -- name    : GlobalTheory.T.exists_splitPrime_GL_chart_of_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:08.178488+00:00
 -- url     : https://prove2.me/theorems/c66db7bc-de52-5c00-b644-ae1a4dcdc4c2

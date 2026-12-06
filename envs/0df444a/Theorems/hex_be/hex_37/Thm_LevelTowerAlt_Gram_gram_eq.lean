@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_37.Thm_LevelTowerAlt_Gram_gram_eq
 -- name    : LevelTowerAlt.Gram.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:14.39617+00:00
 -- url     : https://prove2.me/theorems/be376148-91bb-5d0e-8b83-4c6b9b1dfbf3

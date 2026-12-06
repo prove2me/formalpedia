@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5c.Thm_GlobalTheory_CongOpenSmall_exists_small_ball
 -- name    : GlobalTheory.CongOpenSmall.exists_small_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:41.670409+00:00
 -- url     : https://prove2.me/theorems/855c7c0a-f5b3-584b-baf7-a45d43f9422e

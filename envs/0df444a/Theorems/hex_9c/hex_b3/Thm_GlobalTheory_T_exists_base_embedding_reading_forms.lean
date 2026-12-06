@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b3.Thm_GlobalTheory_T_exists_base_embedding_reading_forms
 -- name    : GlobalTheory.T.exists_base_embedding_reading_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:36.545234+00:00
 -- url     : https://prove2.me/theorems/9cb38091-9f7c-562c-99cd-5b24c164d105

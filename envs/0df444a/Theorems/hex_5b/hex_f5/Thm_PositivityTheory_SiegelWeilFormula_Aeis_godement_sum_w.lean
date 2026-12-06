@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f5.Thm_PositivityTheory_SiegelWeilFormula_Aeis_godement_sum_w
 -- name    : PositivityTheory.SiegelWeilFormula.Aeis.godement_sum_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:44:56.015944+00:00
 -- url     : https://prove2.me/theorems/5bf5d068-0d80-564d-a946-deaaebdf828a

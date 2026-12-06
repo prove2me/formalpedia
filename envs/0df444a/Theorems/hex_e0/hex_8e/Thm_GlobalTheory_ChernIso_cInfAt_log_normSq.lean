@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8e.Thm_GlobalTheory_ChernIso_cInfAt_log_normSq
 -- name    : GlobalTheory.ChernIso.cInfAt_log_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:27.15271+00:00
 -- url     : https://prove2.me/theorems/e08e2a4e-01dc-5ec3-aa0d-024ba53678a1

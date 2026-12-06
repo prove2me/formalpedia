@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e8.Thm_GlobalTheory_MonoVal_monomial_place
 -- name    : GlobalTheory.MonoVal.monomial_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:13:12.682464+00:00
 -- url     : https://prove2.me/theorems/15e805f5-ebc0-5e3a-93dd-075101dbbd4f

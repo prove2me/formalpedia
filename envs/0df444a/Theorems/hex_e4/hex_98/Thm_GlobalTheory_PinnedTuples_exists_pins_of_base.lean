@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_98.Thm_GlobalTheory_PinnedTuples_exists_pins_of_base
 -- name    : GlobalTheory.PinnedTuples.exists_pins_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:21.084812+00:00
 -- url     : https://prove2.me/theorems/e4988ddc-05e9-59b7-b5bc-eea24feff756

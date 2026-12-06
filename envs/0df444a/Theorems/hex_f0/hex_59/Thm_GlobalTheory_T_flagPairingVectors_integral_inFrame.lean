@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_59.Thm_GlobalTheory_T_flagPairingVectors_integral_inFrame
 -- name    : GlobalTheory.T.flagPairingVectors_integral_inFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:39.72928+00:00
 -- url     : https://prove2.me/theorems/f059ba6c-465e-58d8-a3bf-4f95b4971bf7

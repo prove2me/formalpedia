@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6e.Thm_GlobalTheory_T_exists_testGrid_from_levelChoiceGrid
 -- name    : GlobalTheory.T.exists_testGrid_from_levelChoiceGrid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:34.38504+00:00
 -- url     : https://prove2.me/theorems/b06ead05-73f5-5b86-be45-bf78e4564b7b

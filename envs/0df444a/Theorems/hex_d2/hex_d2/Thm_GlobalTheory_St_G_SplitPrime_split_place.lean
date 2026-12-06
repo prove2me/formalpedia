@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d2.Thm_GlobalTheory_St_G_SplitPrime_split_place
 -- name    : GlobalTheory.St.G.SplitPrime.split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:52:00.340019+00:00
 -- url     : https://prove2.me/theorems/d2d29cef-599c-5380-99d7-6ec94e12f2c0

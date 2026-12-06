@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cc.Thm_GlobalTheory_CompanionTheory_GE_Comb_alg_of
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.alg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:39.257533+00:00
 -- url     : https://prove2.me/theorems/cacc09ae-49d2-5b63-855d-c954a51a27c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0f.Thm_GlobalTheory_DefiniteMult_topMult_and_extV_injective
 -- name    : GlobalTheory.DefiniteMult.topMult_and_extV_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:44:07.533412+00:00
 -- url     : https://prove2.me/theorems/150f9521-a671-5237-bc03-e19452fb4be1

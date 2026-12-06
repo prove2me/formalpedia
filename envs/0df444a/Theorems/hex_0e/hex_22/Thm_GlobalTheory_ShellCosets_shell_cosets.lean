@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_22.Thm_GlobalTheory_ShellCosets_shell_cosets
 -- name    : GlobalTheory.ShellCosets.shell_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:36.226565+00:00
 -- url     : https://prove2.me/theorems/0e22fb34-f4b1-5225-a38b-aa6038ffa3bc

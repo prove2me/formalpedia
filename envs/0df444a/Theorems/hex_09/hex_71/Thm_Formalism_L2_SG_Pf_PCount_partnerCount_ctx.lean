@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_71.Thm_Formalism_L2_SG_Pf_PCount_partnerCount_ctx
 -- name    : Formalism.L2.SG.Pf.PCount.partnerCount_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:46.155416+00:00
 -- url     : https://prove2.me/theorems/097141a2-1196-5455-9a42-27e32b4ad0ed

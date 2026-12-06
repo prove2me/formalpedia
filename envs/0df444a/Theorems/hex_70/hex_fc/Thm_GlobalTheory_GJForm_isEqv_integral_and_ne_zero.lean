@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fc.Thm_GlobalTheory_GJForm_isEqv_integral_and_ne_zero
 -- name    : GlobalTheory.GJForm.isEqv_integral_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:33.314796+00:00
 -- url     : https://prove2.me/theorems/70fcc1d1-fcc8-5f0c-bff4-297524aa991e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_04.Thm_GlobalTheory_TypeSum_Elliptic_wordNorm_le
 -- name    : GlobalTheory.TypeSum.Elliptic.wordNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:04.706651+00:00
 -- url     : https://prove2.me/theorems/6c04ca8c-8072-5546-9bc4-4ddd00aca74d

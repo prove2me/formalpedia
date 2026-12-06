@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ad.Thm_GlobalTheory_FinFix_finite_fix_core
 -- name    : GlobalTheory.FinFix.finite_fix_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:45:56.44479+00:00
 -- url     : https://prove2.me/theorems/48ad47ff-e523-54df-ae41-1f09ba5b1207

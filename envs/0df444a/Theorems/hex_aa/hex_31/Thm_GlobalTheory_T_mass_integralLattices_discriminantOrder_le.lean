@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_31.Thm_GlobalTheory_T_mass_integralLattices_discriminantOrder_le
 -- name    : GlobalTheory.T.mass_integralLattices_discriminantOrder_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:03.596866+00:00
 -- url     : https://prove2.me/theorems/aa31ff6e-cd29-5978-9e47-f73f3d2ebf8a

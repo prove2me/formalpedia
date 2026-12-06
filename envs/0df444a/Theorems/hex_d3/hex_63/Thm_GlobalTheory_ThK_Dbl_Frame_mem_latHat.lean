@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_63.Thm_GlobalTheory_ThK_Dbl_Frame_mem_latHat
 -- name    : GlobalTheory.ThK.Dbl.Frame.mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:03:25.298155+00:00
 -- url     : https://prove2.me/theorems/d3638831-778a-5256-83c0-089cbbb8fe07

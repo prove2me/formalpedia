@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cd.Thm_GlobalTheory_EtaleBasis_decomplete
 -- name    : GlobalTheory.EtaleBasis.decomplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:09:46.407699+00:00
 -- url     : https://prove2.me/theorems/fbcd0eae-7a1b-5e92-9c4f-c73c245dab2a

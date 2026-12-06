@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_cf.Thm_GroundTheory_Arith_SchemeCoh_finite_reesCech
 -- name    : GroundTheory.Arith.SchemeCoh.finite_reesCech
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:30:37.533399+00:00
 -- url     : https://prove2.me/theorems/ffcff0dc-5bdc-5e6e-9002-60148d156c32

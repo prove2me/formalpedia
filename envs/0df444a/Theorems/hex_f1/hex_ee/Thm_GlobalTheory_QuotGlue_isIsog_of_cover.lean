@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ee.Thm_GlobalTheory_QuotGlue_isIsog_of_cover
 -- name    : GlobalTheory.QuotGlue.isIsog_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:54.389608+00:00
 -- url     : https://prove2.me/theorems/f1ee7ec3-df65-5e41-9dd1-3e4fc358b815

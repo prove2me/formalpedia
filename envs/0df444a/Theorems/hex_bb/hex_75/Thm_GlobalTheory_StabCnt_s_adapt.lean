@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_75.Thm_GlobalTheory_StabCnt_s_adapt
 -- name    : GlobalTheory.StabCnt.s_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:34:44.011835+00:00
 -- url     : https://prove2.me/theorems/bb757a27-ebad-5120-8116-f290409bbc58

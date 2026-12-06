@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3d.Thm_GlobalTheory_limBd_fpm_and_fpmSh
 -- name    : GlobalTheory.limBd_fpm_and_fpmSh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:02:56.322945+00:00
 -- url     : https://prove2.me/theorems/d73dc3cd-0ba0-5c10-b7ff-e5e8df1f3f20

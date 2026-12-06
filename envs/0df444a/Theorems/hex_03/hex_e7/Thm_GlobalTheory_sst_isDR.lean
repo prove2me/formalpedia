@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e7.Thm_GlobalTheory_sst_isDR
 -- name    : GlobalTheory.sst_isDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:21.126407+00:00
 -- url     : https://prove2.me/theorems/03e716f7-9c9c-5fd4-8c42-26f4d5c924c8

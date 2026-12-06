@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b7.Thm_GlobalTheory_RawLift_covolOne_integral_ratMul
 -- name    : GlobalTheory.RawLift.covolOne_integral_ratMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:34:41.816082+00:00
 -- url     : https://prove2.me/theorems/15b72974-2ac0-5c31-8a12-c022e53af747

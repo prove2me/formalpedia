@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_cd.Thm_Formalism_L2_DIV_linkDIV_L2R3_col
 -- name    : Formalism.L2.DIV.linkDIV_L2R3_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:49:33.857787+00:00
 -- url     : https://prove2.me/theorems/4ecd1503-a44b-58f1-8f28-d4ffb4b1404d

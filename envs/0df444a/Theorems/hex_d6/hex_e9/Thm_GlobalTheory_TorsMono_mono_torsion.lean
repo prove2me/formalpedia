@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e9.Thm_GlobalTheory_TorsMono_mono_torsion
 -- name    : GlobalTheory.TorsMono.mono_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:23.782164+00:00
 -- url     : https://prove2.me/theorems/d6e9aa79-cb08-5b90-b737-c3c91896673e

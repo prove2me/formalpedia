@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutHB.headBridge_of_rest
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T23:24:34.695418+00:00
+-- url     : https://prove2.me/submissions/4dd5757d-0769-489d-b713-3cf0f10cc863
+
+import Definitions.hex_8b.hex_83.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHBSupp
+import Definitions.hex_6d.hex_4b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RulesEq
+import Definitions.hex_0c.hex_cf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OneVariableLettersUnderIntegral
+import Definitions.hex_ad.hex_34.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LettersPassPartialBessel
+import Definitions.hex_cb.hex_08.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SideZeroOfLocalProperness
+import Definitions.hex_7e.hex_90.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ProperDomP
+import Definitions.hex_59.hex_84.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Side1PosOf
+import Definitions.hex_c8.hex_63.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SmoothTruncationInduction
+import Definitions.hex_26.hex_3d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WordSmoothPartialBessel
+import Definitions.hex_9b.hex_25.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHBFinal
+import Theorems.hex_8b.hex_8e.Thm_Formalism_FourierDecayAlt_P_CutHB_curveSmooth
+import Theorems.hex_95.hex_63.Thm_Formalism_FourierDecayAlt_P_CutHB_headBridge_of
+import Theorems.hex_91.hex_0c.Thm_Formalism_FourierDecayAlt_P_CutHB_pts
+import Theorems.hex_53.hex_86.Thm_Formalism_FourierDecayAlt_P_CutHB_supp_of
+import Theorems.hex_91.hex_c8.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_side_zero_of_local_properness
+import Theorems.hex_4b.hex_8f.Thm_Formalism_FourierDecayAlt_P_letters_pass_partial_bessel
+import Theorems.hex_27.hex_ed.Thm_Formalism_FourierDecayAlt_P_one_variable_letters_under_integral
+import Theorems.hex_e8.hex_9d.Thm_Formalism_FourierDecayAlt_P_rules_eq
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutHB
+theorem solution (hPr : ProperDomP) (hW : WordSmooth) (h1 : Side1) : LevelPointCoordinates.HeadBridge := by
+  exact headBridge_of Formalism.FourierDecayAlt.P.rules_eq hW pts curveSmooth (supp_of Formalism.FourierDecayAlt.P.letters_pass_partial_bessel hPr)
+    (Formalism.FourierDecayAlt.P.SliceIntegralLemmas.side_zero_of_local_properness hPr) h1 Formalism.FourierDecayAlt.P.one_variable_letters_under_integral

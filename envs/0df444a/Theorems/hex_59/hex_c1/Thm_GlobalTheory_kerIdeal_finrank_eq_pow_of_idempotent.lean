@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c1.Thm_GlobalTheory_kerIdeal_finrank_eq_pow_of_idempotent
 -- name    : GlobalTheory.kerIdeal_finrank_eq_pow_of_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:27:07.214722+00:00
 -- url     : https://prove2.me/theorems/59c1a7d6-ae0c-5a0c-8f6c-fdace869cef0

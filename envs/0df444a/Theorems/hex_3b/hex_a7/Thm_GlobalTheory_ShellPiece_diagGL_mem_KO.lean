@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a7.Thm_GlobalTheory_ShellPiece_diagGL_mem_KO
 -- name    : GlobalTheory.ShellPiece.diagGL_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:32.110318+00:00
 -- url     : https://prove2.me/theorems/3ba76e16-0591-5fd1-85d7-763ab08b5f1f

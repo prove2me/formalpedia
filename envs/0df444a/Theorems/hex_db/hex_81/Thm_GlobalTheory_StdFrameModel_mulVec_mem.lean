@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_81.Thm_GlobalTheory_StdFrameModel_mulVec_mem
 -- name    : GlobalTheory.StdFrameModel.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:56.375757+00:00
 -- url     : https://prove2.me/theorems/db81c151-21fd-5ba9-8152-377d50e1b61c

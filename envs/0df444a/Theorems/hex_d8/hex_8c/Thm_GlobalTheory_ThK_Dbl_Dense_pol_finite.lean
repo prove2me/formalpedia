@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8c.Thm_GlobalTheory_ThK_Dbl_Dense_pol_finite
 -- name    : GlobalTheory.ThK.Dbl.Dense.pol_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:58.406123+00:00
 -- url     : https://prove2.me/theorems/d88ccbb5-7074-59a9-828c-c446ba9084b7

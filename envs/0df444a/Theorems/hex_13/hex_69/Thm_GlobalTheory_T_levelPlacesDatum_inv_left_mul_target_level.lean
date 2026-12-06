@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_69.Thm_GlobalTheory_T_levelPlacesDatum_inv_left_mul_target_level
 -- name    : GlobalTheory.T.levelPlacesDatum_inv_left_mul_target_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:17:51.6775+00:00
 -- url     : https://prove2.me/theorems/13698c0f-8fb2-5779-9aa9-240fc829b2d8

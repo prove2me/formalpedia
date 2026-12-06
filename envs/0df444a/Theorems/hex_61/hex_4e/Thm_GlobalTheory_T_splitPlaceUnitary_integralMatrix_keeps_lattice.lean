@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4e.Thm_GlobalTheory_T_splitPlaceUnitary_integralMatrix_keeps_lattice
 -- name    : GlobalTheory.T.splitPlaceUnitary_integralMatrix_keeps_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:28.603487+00:00
 -- url     : https://prove2.me/theorems/614ead4e-ddbe-5a92-a0f3-273abeb1b910

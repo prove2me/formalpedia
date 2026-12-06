@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_27.Thm_GlobalTheory_T_coefficientSpace_endomorphism_scalar_schur
 -- name    : GlobalTheory.T.coefficientSpace_endomorphism_scalar_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:37.762603+00:00
 -- url     : https://prove2.me/theorems/f5271505-f5f2-5b93-9fb8-9fb47d677c65

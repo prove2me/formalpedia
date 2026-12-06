@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f6.Thm_GlobalTheory_SplitConjVal_eq_of_isEquiv
 -- name    : GlobalTheory.SplitConjVal.eq_of_isEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:13.634405+00:00
 -- url     : https://prove2.me/theorems/11f6533d-961c-5fab-ae74-6a6ae3ef2719

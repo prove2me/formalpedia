@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_66.Thm_GlobalTheory_T_frameFixingIsometry_ext_preserves_completions_ae
 -- name    : GlobalTheory.T.frameFixingIsometry_ext_preserves_completions_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:12.6863+00:00
 -- url     : https://prove2.me/theorems/ef66ce80-6270-5b4a-a65f-139130b7427b

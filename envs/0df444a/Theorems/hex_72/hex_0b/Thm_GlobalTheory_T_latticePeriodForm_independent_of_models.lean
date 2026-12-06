@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0b.Thm_GlobalTheory_T_latticePeriodForm_independent_of_models
 -- name    : GlobalTheory.T.latticePeriodForm_independent_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:10:07.864408+00:00
 -- url     : https://prove2.me/theorems/720b8b1e-3b7d-510a-aa13-fa033b71199b

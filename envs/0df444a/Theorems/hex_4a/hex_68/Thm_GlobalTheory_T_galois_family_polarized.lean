@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_68.Thm_GlobalTheory_T_galois_family_polarized
 -- name    : GlobalTheory.T.galois_family_polarized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:14.144208+00:00
 -- url     : https://prove2.me/theorems/4a68b381-f36d-5936-868f-bc054b6897b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ae.Thm_GlobalTheory_PsCo_PcEF_BlockEvaluationOffDiagonal_good
 -- name    : GlobalTheory.PsCo.PcEF.BlockEvaluationOffDiagonal.good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:11:39.752749+00:00
 -- url     : https://prove2.me/theorems/afae742b-6e58-5426-a8c4-93125a7ed045

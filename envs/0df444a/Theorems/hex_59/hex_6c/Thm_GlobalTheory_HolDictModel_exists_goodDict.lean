@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6c.Thm_GlobalTheory_HolDictModel_exists_goodDict
 -- name    : GlobalTheory.HolDictModel.exists_goodDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:11:09.784651+00:00
 -- url     : https://prove2.me/theorems/596c51e4-42b9-5a57-8099-b54bc7b8c6f0

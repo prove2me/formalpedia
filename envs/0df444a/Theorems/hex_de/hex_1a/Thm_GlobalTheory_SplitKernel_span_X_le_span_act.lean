@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1a.Thm_GlobalTheory_SplitKernel_span_X_le_span_act
 -- name    : GlobalTheory.SplitKernel.span_X_le_span_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:59.614867+00:00
 -- url     : https://prove2.me/theorems/de1ab654-73df-5841-8935-443ff74870f3

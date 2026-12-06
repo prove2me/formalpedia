@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_08.Thm_GlobalTheory_T_torusExtension_point_liesOver_after_field_extension
 -- name    : GlobalTheory.T.torusExtension_point_liesOver_after_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:17.435188+00:00
 -- url     : https://prove2.me/theorems/7608bbcf-5fbe-5a2c-878e-cffe8445c0e1

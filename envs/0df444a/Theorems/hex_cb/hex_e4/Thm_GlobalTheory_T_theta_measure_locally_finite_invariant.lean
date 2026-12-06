@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e4.Thm_GlobalTheory_T_theta_measure_locally_finite_invariant
 -- name    : GlobalTheory.T.theta_measure_locally_finite_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:50.691168+00:00
 -- url     : https://prove2.me/theorems/cbe4dc53-dd50-5f2c-8324-2887a5b14ce3

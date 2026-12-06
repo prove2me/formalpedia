@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c8.Thm_GlobalTheory_T_tameValues_galoisChar_form_residue_unit_character
 -- name    : GlobalTheory.T.tameValues_galoisChar_form_residue_unit_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:03:39.742997+00:00
 -- url     : https://prove2.me/theorems/e4c8e2cc-00df-5e08-9fb6-41572cde7c20

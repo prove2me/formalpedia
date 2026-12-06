@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_22.Thm_GlobalTheory_T_iwasawa_integration_formula_constant
 -- name    : GlobalTheory.T.iwasawa_integration_formula_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:37.954298+00:00
 -- url     : https://prove2.me/theorems/d322057d-6117-5581-b4ff-bee15bae039a

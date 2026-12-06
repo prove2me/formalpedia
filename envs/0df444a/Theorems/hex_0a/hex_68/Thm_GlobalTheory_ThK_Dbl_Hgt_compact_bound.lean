@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_68.Thm_GlobalTheory_ThK_Dbl_Hgt_compact_bound
 -- name    : GlobalTheory.ThK.Dbl.Hgt.compact_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:29.789499+00:00
 -- url     : https://prove2.me/theorems/0a6876fd-99e5-5339-b40c-ae96d20be300

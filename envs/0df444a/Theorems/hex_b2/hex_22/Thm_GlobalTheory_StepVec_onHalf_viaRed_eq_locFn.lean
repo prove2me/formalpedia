@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_22.Thm_GlobalTheory_StepVec_onHalf_viaRed_eq_locFn
 -- name    : GlobalTheory.StepVec.onHalf_viaRed_eq_locFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:03.941094+00:00
 -- url     : https://prove2.me/theorems/b22285e7-1339-5ddf-9182-2d61b9fa0276

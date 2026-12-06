@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_78.Thm_RobertsonSeymour1991_GM10_Grid_result_7_1
 -- name    : RobertsonSeymour1991.GM10.Grid.result_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:01:20.095081+00:00
 -- url     : https://prove2.me/theorems/e5788249-9b12-42ca-8344-3891f1b9b25a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_26.Thm_GlobalTheory_T_siegelFamilies_exist
 -- name    : GlobalTheory.T.siegelFamilies_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:47:52.481144+00:00
 -- url     : https://prove2.me/theorems/56260a23-7057-56ea-94e1-b9fbe1e6f6e3

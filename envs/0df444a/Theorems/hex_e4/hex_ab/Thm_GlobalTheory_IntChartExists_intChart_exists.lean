@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ab.Thm_GlobalTheory_IntChartExists_intChart_exists
 -- name    : GlobalTheory.IntChartExists.intChart_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:32:28.288943+00:00
 -- url     : https://prove2.me/theorems/e4abbe12-774d-5b74-b521-09c780aea2a4

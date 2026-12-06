@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_GlobalTheory_ValUnit_exists_pow_sub_one
 -- name    : GlobalTheory.ValUnit.exists_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:38.130701+00:00
 -- url     : https://prove2.me/theorems/51895b0e-749b-5f0d-bd54-4fbea5a280cb

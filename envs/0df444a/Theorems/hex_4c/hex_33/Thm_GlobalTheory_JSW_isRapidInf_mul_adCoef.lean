@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_33.Thm_GlobalTheory_JSW_isRapidInf_mul_adCoef
 -- name    : GlobalTheory.JSW.isRapidInf_mul_adCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:29.144064+00:00
 -- url     : https://prove2.me/theorems/4c331d71-0a04-5078-88fa-1173c961608c

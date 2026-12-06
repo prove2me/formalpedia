@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_17.Thm_GlobalTheory_ArchGramFibre_gram_densities
 -- name    : GlobalTheory.ArchGramFibre.gram_densities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:18.939348+00:00
 -- url     : https://prove2.me/theorems/6d17ecdf-0195-5059-a30d-a059b290c885

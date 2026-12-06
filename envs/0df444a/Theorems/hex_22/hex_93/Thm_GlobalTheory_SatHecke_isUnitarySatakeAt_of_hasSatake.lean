@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_93.Thm_GlobalTheory_SatHecke_isUnitarySatakeAt_of_hasSatake
 -- name    : GlobalTheory.SatHecke.isUnitarySatakeAt_of_hasSatake
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:46.579422+00:00
 -- url     : https://prove2.me/theorems/22930cf4-8cd7-5084-98ba-a340db0e0fa6

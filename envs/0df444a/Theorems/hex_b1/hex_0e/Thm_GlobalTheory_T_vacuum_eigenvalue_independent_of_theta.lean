@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0e.Thm_GlobalTheory_T_vacuum_eigenvalue_independent_of_theta
 -- name    : GlobalTheory.T.vacuum_eigenvalue_independent_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:37.774864+00:00
 -- url     : https://prove2.me/theorems/b10efd9e-f25a-5bf6-97df-180946c2416e

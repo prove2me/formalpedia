@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_58.Thm_GlobalTheory_PtTie_evI_eq_thExpr_ext
 -- name    : GlobalTheory.PtTie.evI_eq_thExpr_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:32.570375+00:00
 -- url     : https://prove2.me/theorems/c1580d2f-987b-59be-8e77-6bab1ba89f63

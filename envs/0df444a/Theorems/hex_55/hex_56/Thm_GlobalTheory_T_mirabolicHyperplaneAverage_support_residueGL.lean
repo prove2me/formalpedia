@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_56.Thm_GlobalTheory_T_mirabolicHyperplaneAverage_support_residueGL
 -- name    : GlobalTheory.T.mirabolicHyperplaneAverage_support_residueGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:47.508248+00:00
 -- url     : https://prove2.me/theorems/55563d5d-c1c3-5ed2-88a7-25737c1df631

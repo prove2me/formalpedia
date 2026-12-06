@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_db.Thm_GlobalTheory_TwistChoice_follows_of_sameField
 -- name    : GlobalTheory.TwistChoice.follows_of_sameField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:00.514646+00:00
 -- url     : https://prove2.me/theorems/7fdb8548-aeac-5066-b6cd-0e8a974c06f3

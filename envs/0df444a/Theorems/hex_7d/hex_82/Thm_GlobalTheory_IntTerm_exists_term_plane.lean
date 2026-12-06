@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_82.Thm_GlobalTheory_IntTerm_exists_term_plane
 -- name    : GlobalTheory.IntTerm.exists_term_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:38.546744+00:00
 -- url     : https://prove2.me/theorems/7d82b7fa-ae57-569d-9d51-7ecb6823a723

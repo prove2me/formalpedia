@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2c.Thm_GlobalTheory_NearCount_core_count
 -- name    : GlobalTheory.NearCount.core_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:00:34.130552+00:00
 -- url     : https://prove2.me/theorems/392ce1cd-22ac-487f-9cde-d04556fc8226

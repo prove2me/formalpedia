@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_81.Thm_GlobalTheory_StabCnt_onto_side
 -- name    : GlobalTheory.StabCnt.onto_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:33.220984+00:00
 -- url     : https://prove2.me/theorems/fb81329c-aca7-5a47-b9ef-b4579d5fe853

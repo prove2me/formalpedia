@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b6.Thm_GlobalTheory_T_reduction_mem_unipSym_of_flag_congruences
 -- name    : GlobalTheory.T.reduction_mem_unipSym_of_flag_congruences
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:54:12.981432+00:00
 -- url     : https://prove2.me/theorems/21b6f5c2-ec9c-55ee-be2c-d85e9dc10097

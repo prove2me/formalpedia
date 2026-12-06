@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_31.Thm_Formalism_L2_SG_Pf_PCount_inOrbP_of_orb
 -- name    : Formalism.L2.SG.Pf.PCount.inOrbP_of_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:33.210147+00:00
 -- url     : https://prove2.me/theorems/ef31e9bd-fa7b-5062-b2cb-6917048cfa35

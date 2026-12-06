@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutBP_normal_form_compact_support_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.normal_form_compact_support_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:22:28.918702+00:00
 -- url     : https://prove2.me/theorems/d98bbe60-e24a-562b-8c5c-c8a17e03a5ea

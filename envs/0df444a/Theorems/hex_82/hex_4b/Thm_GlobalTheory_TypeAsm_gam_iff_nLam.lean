@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4b.Thm_GlobalTheory_TypeAsm_gam_iff_nLam
 -- name    : GlobalTheory.TypeAsm.gam_iff_nLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:37.850936+00:00
 -- url     : https://prove2.me/theorems/824b6b15-d932-55e0-8089-85912d1f1eab

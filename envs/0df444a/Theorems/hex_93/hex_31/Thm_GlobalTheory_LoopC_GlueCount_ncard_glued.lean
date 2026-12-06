@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_31.Thm_GlobalTheory_LoopC_GlueCount_ncard_glued
 -- name    : GlobalTheory.LoopC.GlueCount.ncard_glued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:57.886486+00:00
 -- url     : https://prove2.me/theorems/93314c6c-9e65-5b19-b152-0ae8dbdd55f3

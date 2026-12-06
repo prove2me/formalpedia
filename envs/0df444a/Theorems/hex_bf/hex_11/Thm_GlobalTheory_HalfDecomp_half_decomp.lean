@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_11.Thm_GlobalTheory_HalfDecomp_half_decomp
 -- name    : GlobalTheory.HalfDecomp.half_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:30:26.580294+00:00
 -- url     : https://prove2.me/theorems/bf11c342-0038-5cbe-ba6e-dcbf1d852c13

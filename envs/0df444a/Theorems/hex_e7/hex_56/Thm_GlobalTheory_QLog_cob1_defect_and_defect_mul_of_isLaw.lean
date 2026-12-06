@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_56.Thm_GlobalTheory_QLog_cob1_defect_and_defect_mul_of_isLaw
 -- name    : GlobalTheory.QLog.cob1_defect_and_defect_mul_of_isLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:50.561904+00:00
 -- url     : https://prove2.me/theorems/e756295f-edba-5862-baa1-c30f330b76c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_82.Thm_GlobalTheory_ThK_Dbl_neg_iff
 -- name    : GlobalTheory.ThK.Dbl.neg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:04.43224+00:00
 -- url     : https://prove2.me/theorems/ad828aa9-3d7e-51c2-8cf6-bebfe1eaa1a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_06.Thm_GlobalTheory_TraceIncl_kern_laws
 -- name    : GlobalTheory.TraceIncl.kern_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:41:12.295061+00:00
 -- url     : https://prove2.me/theorems/1406f427-e441-5e84-9dd1-07d3b23d52da

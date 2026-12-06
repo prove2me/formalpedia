@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_11.Thm_GlobalTheory_T_isFundamentalDomain_saturated_fundamentalSet_frames
 -- name    : GlobalTheory.T.isFundamentalDomain_saturated_fundamentalSet_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:46.80684+00:00
 -- url     : https://prove2.me/theorems/7c116d3f-fc6c-573c-8de6-6504af77de18

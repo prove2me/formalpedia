@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_11.Thm_GlobalTheory_T_pAdicEvaluation_subst_compatible_thickening
 -- name    : GlobalTheory.T.pAdicEvaluation_subst_compatible_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:50.787563+00:00
 -- url     : https://prove2.me/theorems/3c110bdf-5888-549a-89ef-92bc498c0376

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_49.Thm_Formalism_L2_DIV_division_height_bound_columns
 -- name    : Formalism.L2.DIV.division_height_bound_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:24:09.605279+00:00
 -- url     : https://prove2.me/theorems/2149180f-d3dd-584c-aa20-5a0e9876a9fc

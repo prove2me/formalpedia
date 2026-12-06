@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_48.Thm_GlobalTheory_T_exists_integralIdempotent_splitPlace_cmFiniteAdeles
 -- name    : GlobalTheory.T.exists_integralIdempotent_splitPlace_cmFiniteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:07.099126+00:00
 -- url     : https://prove2.me/theorems/a04800fe-0fb5-57c5-a7ec-932b13c77ec8

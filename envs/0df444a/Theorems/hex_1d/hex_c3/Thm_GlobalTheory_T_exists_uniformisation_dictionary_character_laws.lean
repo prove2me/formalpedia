@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c3.Thm_GlobalTheory_T_exists_uniformisation_dictionary_character_laws
 -- name    : GlobalTheory.T.exists_uniformisation_dictionary_character_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:59.984991+00:00
 -- url     : https://prove2.me/theorems/1dc31ee4-b1ca-5775-9424-e93915471d0d

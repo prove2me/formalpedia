@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5a.Thm_Formalism_L2_SG_Pf_Coef_coefProd_of_steps
 -- name    : Formalism.L2.SG.Pf.Coef.coefProd_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:00:32.910052+00:00
 -- url     : https://prove2.me/theorems/315abb12-8216-586f-a372-32ec668cc3cc

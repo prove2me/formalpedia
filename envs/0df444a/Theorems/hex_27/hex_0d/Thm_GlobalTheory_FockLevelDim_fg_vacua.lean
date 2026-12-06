@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0d.Thm_GlobalTheory_FockLevelDim_fg_vacua
 -- name    : GlobalTheory.FockLevelDim.fg_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:58:01.517838+00:00
 -- url     : https://prove2.me/theorems/270d1b3b-9ce8-5574-8d6f-c5cd6756a8fd

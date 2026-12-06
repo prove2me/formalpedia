@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2c.Thm_GlobalTheory_T_partialColumnFourier_eq_finiteFourierSum_depth
 -- name    : GlobalTheory.T.partialColumnFourier_eq_finiteFourierSum_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:12:23.219678+00:00
 -- url     : https://prove2.me/theorems/342c0e29-a3d2-510a-a4b7-54b58bbe7cf2

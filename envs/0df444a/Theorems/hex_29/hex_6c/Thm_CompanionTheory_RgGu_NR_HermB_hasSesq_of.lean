@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6c.Thm_CompanionTheory_RgGu_NR_HermB_hasSesq_of
 -- name    : CompanionTheory.RgGu.NR.HermB.hasSesq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:49.404397+00:00
 -- url     : https://prove2.me/theorems/296c7d8f-a624-5eb4-a0bb-df05302c97df

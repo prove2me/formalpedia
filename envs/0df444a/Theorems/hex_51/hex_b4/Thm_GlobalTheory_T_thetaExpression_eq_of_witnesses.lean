@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b4.Thm_GlobalTheory_T_thetaExpression_eq_of_witnesses
 -- name    : GlobalTheory.T.thetaExpression_eq_of_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:20.857715+00:00
 -- url     : https://prove2.me/theorems/51b4f79b-8355-57e6-bdcf-b0b73d0e6258

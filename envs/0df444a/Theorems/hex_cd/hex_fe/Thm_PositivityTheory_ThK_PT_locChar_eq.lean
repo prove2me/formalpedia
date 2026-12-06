@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fe.Thm_PositivityTheory_ThK_PT_locChar_eq
 -- name    : PositivityTheory.ThK.PT.locChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:07.155546+00:00
 -- url     : https://prove2.me/theorems/cdfe7209-965f-528c-9a15-586c7cd93c7e

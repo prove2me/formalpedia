@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1d.Thm_GlobalTheory_FrameRescale_exists_unit_res
 -- name    : GlobalTheory.FrameRescale.exists_unit_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:59.192673+00:00
 -- url     : https://prove2.me/theorems/b91d56ce-a6f7-57cf-ab32-27e72f5094f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8d.Thm_Formalism_FourierDecayAlt_P_PartialBesselProperness_pbWords_core
 -- name    : Formalism.FourierDecayAlt.P.PartialBesselProperness.pbWords_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:38:28.978846+00:00
 -- url     : https://prove2.me/theorems/3f8d9da2-21f1-516f-8e61-f719d308f79b

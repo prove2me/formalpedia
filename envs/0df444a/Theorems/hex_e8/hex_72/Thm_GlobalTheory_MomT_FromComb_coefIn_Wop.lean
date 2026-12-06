@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_72.Thm_GlobalTheory_MomT_FromComb_coefIn_Wop
 -- name    : GlobalTheory.MomT.FromComb.coefIn_Wop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:21:06.797772+00:00
 -- url     : https://prove2.me/theorems/e872f602-74b2-5f51-b727-610f84dd5946

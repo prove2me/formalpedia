@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9f.Thm_GlobalTheory_SphTheta_IntTranslate_v_diag_le
 -- name    : GlobalTheory.SphTheta.IntTranslate.v_diag_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:35.117042+00:00
 -- url     : https://prove2.me/theorems/cc9f7b2c-ac79-5325-9101-a8ad70d56cf9

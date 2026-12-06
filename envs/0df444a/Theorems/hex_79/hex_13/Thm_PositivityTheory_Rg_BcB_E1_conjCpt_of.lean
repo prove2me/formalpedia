@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_13.Thm_PositivityTheory_Rg_BcB_E1_conjCpt_of
 -- name    : PositivityTheory.Rg.BcB.E1.conjCpt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:19.438755+00:00
 -- url     : https://prove2.me/theorems/79133a4b-8764-55fa-b965-c0e8cfeaeb4d

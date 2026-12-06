@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cf.Thm_GlobalTheory_T_exists_localModelSystems_ampleFrames
 -- name    : GlobalTheory.T.exists_localModelSystems_ampleFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:24:45.651343+00:00
 -- url     : https://prove2.me/theorems/b8cfe7c2-78fe-5a71-9ee9-411f8a32c9de

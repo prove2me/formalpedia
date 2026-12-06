@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6f.Thm_GlobalTheory_CompanionTheory_RapidDecay_frameWt_div_le_div_ratio
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.frameWt_div_le_div_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:41.003699+00:00
 -- url     : https://prove2.me/theorems/8e6f0df4-280c-50db-8a76-f6aab80fbdd5

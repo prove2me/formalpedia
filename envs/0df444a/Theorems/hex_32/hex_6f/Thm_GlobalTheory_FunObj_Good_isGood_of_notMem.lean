@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6f.Thm_GlobalTheory_FunObj_Good_isGood_of_notMem
 -- name    : GlobalTheory.FunObj.Good.isGood_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:47:46.825542+00:00
 -- url     : https://prove2.me/theorems/326f4d1a-f4f8-5051-816f-bc625f84c37f

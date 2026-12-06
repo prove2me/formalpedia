@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_72.Thm_GlobalTheory_ThK_Dbl_schToPol_of
 -- name    : GlobalTheory.ThK.Dbl.schToPol_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:40.039507+00:00
 -- url     : https://prove2.me/theorems/e7720eda-929b-563b-b7e4-bd7d356cba1f

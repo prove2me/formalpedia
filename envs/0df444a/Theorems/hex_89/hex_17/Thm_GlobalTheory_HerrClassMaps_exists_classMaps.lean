@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_17.Thm_GlobalTheory_HerrClassMaps_exists_classMaps
 -- name    : GlobalTheory.HerrClassMaps.exists_classMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:03.644123+00:00
 -- url     : https://prove2.me/theorems/8917b855-cc7a-5a9a-9575-8a548fa65c83

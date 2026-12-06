@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_93.Thm_GlobalTheory_T_lintegral_siegelCone_inv_modulus_lt_top_weil
 -- name    : GlobalTheory.T.lintegral_siegelCone_inv_modulus_lt_top_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:15:52.314125+00:00
 -- url     : https://prove2.me/theorems/5a934895-5437-56bf-b10b-9f31f97994db

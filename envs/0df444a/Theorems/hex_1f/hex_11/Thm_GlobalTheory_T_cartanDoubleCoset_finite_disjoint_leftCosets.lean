@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_11.Thm_GlobalTheory_T_cartanDoubleCoset_finite_disjoint_leftCosets
 -- name    : GlobalTheory.T.cartanDoubleCoset_finite_disjoint_leftCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:50.805555+00:00
 -- url     : https://prove2.me/theorems/1f11b2e5-11bc-54a8-950e-a5752a91b59a

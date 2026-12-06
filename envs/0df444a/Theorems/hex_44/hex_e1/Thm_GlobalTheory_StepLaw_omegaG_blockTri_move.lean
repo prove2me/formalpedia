@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e1.Thm_GlobalTheory_StepLaw_omegaG_blockTri_move
 -- name    : GlobalTheory.StepLaw.omegaG_blockTri_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:31.949218+00:00
 -- url     : https://prove2.me/theorems/44e16a87-e38a-5529-94be-692678e0f254

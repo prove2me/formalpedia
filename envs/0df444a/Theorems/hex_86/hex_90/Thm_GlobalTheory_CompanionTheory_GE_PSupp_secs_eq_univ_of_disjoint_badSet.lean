@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_90.Thm_GlobalTheory_CompanionTheory_GE_PSupp_secs_eq_univ_of_disjoint_badSet
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.secs_eq_univ_of_disjoint_badSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:28.192421+00:00
 -- url     : https://prove2.me/theorems/86908b71-bab3-5ec9-be60-bbc79e3fad46

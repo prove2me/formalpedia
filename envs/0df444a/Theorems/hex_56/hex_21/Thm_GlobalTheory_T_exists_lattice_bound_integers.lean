@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_21.Thm_GlobalTheory_T_exists_lattice_bound_integers
 -- name    : GlobalTheory.T.exists_lattice_bound_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:48:53.61277+00:00
 -- url     : https://prove2.me/theorems/56212afa-8097-54a1-9a96-a0ebdc87c230

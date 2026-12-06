@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_61.Thm_GlobalTheory_CompanionTheory_GE_FormalShift_zeroth_cohomology_ideal_transfer
 -- name    : GlobalTheory.CompanionTheory.GE.FormalShift.zeroth_cohomology_ideal_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:27.703483+00:00
 -- url     : https://prove2.me/theorems/8561faa3-93f3-5617-b8f0-320c4ec39d44

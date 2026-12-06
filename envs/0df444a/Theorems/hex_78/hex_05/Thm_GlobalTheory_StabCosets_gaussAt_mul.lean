@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_05.Thm_GlobalTheory_StabCosets_gaussAt_mul
 -- name    : GlobalTheory.StabCosets.gaussAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:23.318811+00:00
 -- url     : https://prove2.me/theorems/780541f6-9046-5beb-b7b0-41861278ab55

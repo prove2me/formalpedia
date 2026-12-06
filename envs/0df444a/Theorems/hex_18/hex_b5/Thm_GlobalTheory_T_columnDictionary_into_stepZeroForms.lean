@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b5.Thm_GlobalTheory_T_columnDictionary_into_stepZeroForms
 -- name    : GlobalTheory.T.columnDictionary_into_stepZeroForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:10.405298+00:00
 -- url     : https://prove2.me/theorems/18b5c8f4-7e36-51dd-bf35-4d53b571f385

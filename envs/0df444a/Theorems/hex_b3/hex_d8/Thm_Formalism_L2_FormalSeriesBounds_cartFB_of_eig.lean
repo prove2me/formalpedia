@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d8.Thm_Formalism_L2_FormalSeriesBounds_cartFB_of_eig
 -- name    : Formalism.L2.FormalSeriesBounds.cartFB_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:37:26.676221+00:00
 -- url     : https://prove2.me/theorems/b3d83301-eff4-587e-b362-53734ff2e5eb

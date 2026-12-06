@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_96.Thm_GlobalTheory_T_leviForms_transport_to_orthonormal_chart_origin
 -- name    : GlobalTheory.T.leviForms_transport_to_orthonormal_chart_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:03:01.937469+00:00
 -- url     : https://prove2.me/theorems/8c96ff8f-e097-5e56-b539-9113cc1c2262

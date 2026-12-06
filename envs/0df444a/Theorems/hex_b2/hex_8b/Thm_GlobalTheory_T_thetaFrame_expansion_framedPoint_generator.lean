@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8b.Thm_GlobalTheory_T_thetaFrame_expansion_framedPoint_generator
 -- name    : GlobalTheory.T.thetaFrame_expansion_framedPoint_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:59.308719+00:00
 -- url     : https://prove2.me/theorems/b28b0c50-e6e7-582d-9bfa-a50a0ede6e62

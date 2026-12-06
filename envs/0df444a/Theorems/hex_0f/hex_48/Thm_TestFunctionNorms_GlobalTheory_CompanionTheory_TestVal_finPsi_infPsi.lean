@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_48.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_finPsi_infPsi
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.finPsi_infPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:48:10.755772+00:00
 -- url     : https://prove2.me/theorems/0f48dbe6-d3e1-5659-85ef-4d23192c718f

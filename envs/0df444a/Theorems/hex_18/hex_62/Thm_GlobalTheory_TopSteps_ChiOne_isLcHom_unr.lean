@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_62.Thm_GlobalTheory_TopSteps_ChiOne_isLcHom_unr
 -- name    : GlobalTheory.TopSteps.ChiOne.isLcHom_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:03.221927+00:00
 -- url     : https://prove2.me/theorems/1862b8a8-21e6-5db2-9b89-d803b8a350eb

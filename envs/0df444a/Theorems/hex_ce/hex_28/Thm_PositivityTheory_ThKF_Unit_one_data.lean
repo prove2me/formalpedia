@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_28.Thm_PositivityTheory_ThKF_Unit_one_data
 -- name    : PositivityTheory.ThKF.Unit.one_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T13:45:26.971343+00:00
 -- url     : https://prove2.me/theorems/ce28aeb8-9964-49e5-bb28-1477cd5d9dd7

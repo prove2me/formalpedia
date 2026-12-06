@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_42.Thm_GlobalTheory_T_genericTerms_scalarClasses_form_family
 -- name    : GlobalTheory.T.genericTerms_scalarClasses_form_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:15.947885+00:00
 -- url     : https://prove2.me/theorems/9942655e-d7b6-5417-acfd-0cf05a3c8e33

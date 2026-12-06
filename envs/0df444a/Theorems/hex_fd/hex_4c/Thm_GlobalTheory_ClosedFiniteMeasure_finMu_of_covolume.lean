@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4c.Thm_GlobalTheory_ClosedFiniteMeasure_finMu_of_covolume
 -- name    : GlobalTheory.ClosedFiniteMeasure.finMu_of_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T11:05:20.090264+00:00
 -- url     : https://prove2.me/theorems/fd4c6f9e-9b29-5426-835a-a3ec752473f5

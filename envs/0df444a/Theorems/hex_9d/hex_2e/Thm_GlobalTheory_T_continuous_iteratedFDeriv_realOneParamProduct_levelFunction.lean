@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2e.Thm_GlobalTheory_T_continuous_iteratedFDeriv_realOneParamProduct_levelFunction
 -- name    : GlobalTheory.T.continuous_iteratedFDeriv_realOneParamProduct_levelFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:51:00.688476+00:00
 -- url     : https://prove2.me/theorems/9d2eb3de-f2ac-5aef-a2f6-3c63323ee191

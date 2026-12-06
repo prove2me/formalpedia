@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f3.Thm_PositivityTheory_ThKF_cartan_conjugacy_holds
 -- name    : PositivityTheory.ThKF.cartan_conjugacy_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:41:43.185159+00:00
 -- url     : https://prove2.me/theorems/b7f3d6dc-fd6a-55fd-87b2-63496a94b53c

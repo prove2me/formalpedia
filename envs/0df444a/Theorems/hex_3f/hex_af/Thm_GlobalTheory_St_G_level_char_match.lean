@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_af.Thm_GlobalTheory_St_G_level_char_match
 -- name    : GlobalTheory.St.G.level_char_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:30.851741+00:00
 -- url     : https://prove2.me/theorems/3faf3e7f-e106-53f1-8185-dbdb39ee19b2

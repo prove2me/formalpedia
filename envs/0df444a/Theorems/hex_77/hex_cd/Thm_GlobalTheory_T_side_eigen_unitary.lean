@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cd.Thm_GlobalTheory_T_side_eigen_unitary
 -- name    : GlobalTheory.T.side_eigen_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:13.396212+00:00
 -- url     : https://prove2.me/theorems/77cdf1fb-fa6a-5e8c-af55-61cd8104a12b

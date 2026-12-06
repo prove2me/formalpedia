@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c3.Thm_GlobalTheory_Mass_UnimodLoc_exists_isom
 -- name    : GlobalTheory.Mass.UnimodLoc.exists_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:46.58016+00:00
 -- url     : https://prove2.me/theorems/56c30a5b-938c-59e3-a43e-0ba4c9780a01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_71.Thm_GlobalTheory_TiedUnif_indep_span_of_tie
 -- name    : GlobalTheory.TiedUnif.indep_span_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:19:56.710146+00:00
 -- url     : https://prove2.me/theorems/b771a4bc-1568-5f9c-9331-72cbf08a38f8

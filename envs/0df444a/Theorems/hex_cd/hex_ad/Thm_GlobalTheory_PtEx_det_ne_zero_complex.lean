@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ad.Thm_GlobalTheory_PtEx_det_ne_zero_complex
 -- name    : GlobalTheory.PtEx.det_ne_zero_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:22.369287+00:00
 -- url     : https://prove2.me/theorems/cdad04a0-820f-5010-b451-e16df541705b

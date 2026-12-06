@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e5.Thm_GlobalTheory_T_dvr_specialization_eigen_frame
 -- name    : GlobalTheory.T.dvr_specialization_eigen_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:27.451825+00:00
 -- url     : https://prove2.me/theorems/42e520cb-f0e9-5e74-8bf2-80044e6317a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_de.Thm_PositivityTheory_ThKR_Join_two_data
 -- name    : PositivityTheory.ThKR.Join.two_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:55:01.558379+00:00
 -- url     : https://prove2.me/theorems/88dea2e0-a05b-5b76-8a59-20e74739a1e5

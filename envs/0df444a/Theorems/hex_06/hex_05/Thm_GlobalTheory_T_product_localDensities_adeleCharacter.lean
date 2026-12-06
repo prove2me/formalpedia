@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_05.Thm_GlobalTheory_T_product_localDensities_adeleCharacter
 -- name    : GlobalTheory.T.product_localDensities_adeleCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:09.32055+00:00
 -- url     : https://prove2.me/theorems/0605abe4-0b0a-52a8-920d-f73024e2950b

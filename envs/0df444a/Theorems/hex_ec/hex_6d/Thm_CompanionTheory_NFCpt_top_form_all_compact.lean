@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6d.Thm_CompanionTheory_NFCpt_top_form_all_compact
 -- name    : CompanionTheory.NFCpt.top_form_all_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:42:31.198356+00:00
 -- url     : https://prove2.me/theorems/ec6d13c8-e753-5769-89e6-3b3096bdf12a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7d.Thm_GlobalTheory_Twist_GLIndexLoc_card_GL_real_eq
 -- name    : GlobalTheory.Twist.GLIndexLoc.card_GL_real_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:27.653608+00:00
 -- url     : https://prove2.me/theorems/0c7db686-34df-5891-943d-94c6d80e0d64

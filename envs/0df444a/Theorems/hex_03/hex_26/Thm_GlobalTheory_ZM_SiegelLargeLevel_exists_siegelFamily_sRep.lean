@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_26.Thm_GlobalTheory_ZM_SiegelLargeLevel_exists_siegelFamily_sRep
 -- name    : GlobalTheory.ZM.SiegelLargeLevel.exists_siegelFamily_sRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:53:51.958505+00:00
 -- url     : https://prove2.me/theorems/0326c88b-daf0-5f1c-bf35-c6b9b0e25fa1

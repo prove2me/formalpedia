@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6f.Thm_GlobalTheory_LocOver_TermLat_datum_of_lattice
 -- name    : GlobalTheory.LocOver.TermLat.datum_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:27:52.266031+00:00
 -- url     : https://prove2.me/theorems/b96fb1a1-c41e-5bc1-bfc6-36697b485522

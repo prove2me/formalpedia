@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_30.Thm_GlobalTheory_NormSum_Term_bd_coord
 -- name    : GlobalTheory.NormSum.Term.bd_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:53:25.404515+00:00
 -- url     : https://prove2.me/theorems/1030be3c-0257-550f-8c1f-e5044a61db92

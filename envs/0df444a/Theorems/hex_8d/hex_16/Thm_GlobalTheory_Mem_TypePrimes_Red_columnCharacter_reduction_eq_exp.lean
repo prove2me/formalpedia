@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_16.Thm_GlobalTheory_Mem_TypePrimes_Red_columnCharacter_reduction_eq_exp
 -- name    : GlobalTheory.Mem.TypePrimes.Red.columnCharacter_reduction_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:10:49.105795+00:00
 -- url     : https://prove2.me/theorems/8d160897-8cad-5140-855e-ac74f4bc0a4a

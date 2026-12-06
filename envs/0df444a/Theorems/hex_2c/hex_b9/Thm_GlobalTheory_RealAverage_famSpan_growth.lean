@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b9.Thm_GlobalTheory_RealAverage_famSpan_growth
 -- name    : GlobalTheory.RealAverage.famSpan_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:50.990682+00:00
 -- url     : https://prove2.me/theorems/2cb99d7e-4e11-5239-ab85-9c34cd4a0efc

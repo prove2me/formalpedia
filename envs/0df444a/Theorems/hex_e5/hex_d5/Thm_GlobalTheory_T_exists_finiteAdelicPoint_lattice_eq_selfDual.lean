@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d5.Thm_GlobalTheory_T_exists_finiteAdelicPoint_lattice_eq_selfDual
 -- name    : GlobalTheory.T.exists_finiteAdelicPoint_lattice_eq_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:19:50.617759+00:00
 -- url     : https://prove2.me/theorems/e5d523ea-9c8d-526a-a371-3f155c613969

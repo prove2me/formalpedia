@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b1.Thm_GlobalTheory_UnifMap_unif_to_unif
 -- name    : GlobalTheory.UnifMap.unif_to_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:30.967573+00:00
 -- url     : https://prove2.me/theorems/b4b1aefe-6134-50e9-8334-d0bedc8d5ea0

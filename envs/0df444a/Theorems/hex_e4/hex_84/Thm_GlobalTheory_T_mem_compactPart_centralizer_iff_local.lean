@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_84.Thm_GlobalTheory_T_mem_compactPart_centralizer_iff_local
 -- name    : GlobalTheory.T.mem_compactPart_centralizer_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:27.138079+00:00
 -- url     : https://prove2.me/theorems/e484d824-3be9-56ef-97e0-2c94068a24a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1e.Thm_GlobalTheory_SerreSections_exists_mul_eq_of_polynomial_growth
 -- name    : GlobalTheory.SerreSections.exists_mul_eq_of_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:40.077492+00:00
 -- url     : https://prove2.me/theorems/7b1e8e4e-440c-5061-8100-333a44cdd7a8

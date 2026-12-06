@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_66.Thm_GlobalTheory_StabYFin_span_top_of_mul
 -- name    : GlobalTheory.StabYFin.span_top_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:46.268339+00:00
 -- url     : https://prove2.me/theorems/096639ea-9707-5c85-8bb0-9bf0fd6157b3

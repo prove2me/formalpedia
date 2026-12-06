@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5d.Thm_GlobalTheory_ThK_Dbl_mem_stab
 -- name    : GlobalTheory.ThK.Dbl.mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:40.184429+00:00
 -- url     : https://prove2.me/theorems/685d44af-016e-523f-862a-7ad7800194fb

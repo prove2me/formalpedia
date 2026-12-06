@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_00.Thm_GlobalTheory_NL_LevInj_expansion_basis
 -- name    : GlobalTheory.NL.LevInj.expansion_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:16:08.777632+00:00
 -- url     : https://prove2.me/theorems/7b00d07a-1157-5f67-acca-c8807fc66b4c

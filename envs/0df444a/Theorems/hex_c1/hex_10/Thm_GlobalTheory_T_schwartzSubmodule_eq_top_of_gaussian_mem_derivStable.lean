@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_10.Thm_GlobalTheory_T_schwartzSubmodule_eq_top_of_gaussian_mem_derivStable
 -- name    : GlobalTheory.T.schwartzSubmodule_eq_top_of_gaussian_mem_derivStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:28.844466+00:00
 -- url     : https://prove2.me/theorems/c110d859-e881-5be6-add0-0a7611f175c2

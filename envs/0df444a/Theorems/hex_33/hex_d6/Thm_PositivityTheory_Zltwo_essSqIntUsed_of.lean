@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d6.Thm_PositivityTheory_Zltwo_essSqIntUsed_of
 -- name    : PositivityTheory.Zltwo.essSqIntUsed_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:44.76272+00:00
 -- url     : https://prove2.me/theorems/33d60faa-74f7-54a0-8fac-b59b09668779

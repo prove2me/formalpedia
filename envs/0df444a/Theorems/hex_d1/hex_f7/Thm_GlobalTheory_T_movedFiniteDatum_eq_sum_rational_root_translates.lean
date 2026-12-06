@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f7.Thm_GlobalTheory_T_movedFiniteDatum_eq_sum_rational_root_translates
 -- name    : GlobalTheory.T.movedFiniteDatum_eq_sum_rational_root_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:40:33.889596+00:00
 -- url     : https://prove2.me/theorems/d1f7c461-1f0e-5fec-beca-c7e2a18eeb59

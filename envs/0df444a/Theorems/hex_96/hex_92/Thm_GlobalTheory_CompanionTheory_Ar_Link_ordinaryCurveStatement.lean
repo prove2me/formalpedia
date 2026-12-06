@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_Link_ordinaryCurveStatement
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.ordinaryCurveStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:36:21.635256+00:00
 -- url     : https://prove2.me/theorems/9692ccf8-de63-507a-8bf1-a5419f53a12b

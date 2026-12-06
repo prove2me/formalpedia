@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_34.Thm_GlobalTheory_DefU_admitted_admissible_finiteMult
 -- name    : GlobalTheory.DefU.admitted.admissible_finiteMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:52.926102+00:00
 -- url     : https://prove2.me/theorems/e0343d3c-d867-5c39-9418-72be206ddd38

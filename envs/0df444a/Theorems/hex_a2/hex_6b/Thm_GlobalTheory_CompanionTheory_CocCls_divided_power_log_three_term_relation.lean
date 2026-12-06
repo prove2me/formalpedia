@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6b.Thm_GlobalTheory_CompanionTheory_CocCls_divided_power_log_three_term_relation
 -- name    : GlobalTheory.CompanionTheory.CocCls.divided_power_log_three_term_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:31:01.361851+00:00
 -- url     : https://prove2.me/theorems/a26bef71-2391-5bbd-b83e-b2f213d874d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0a.Thm_Formalism_L2_G_Pend_polDel_hv_nu
 -- name    : Formalism.L2.G.Pend.polDel_hv_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:17:44.96308+00:00
 -- url     : https://prove2.me/theorems/110a5868-4096-5b5c-9dd1-e1fb864d98ab

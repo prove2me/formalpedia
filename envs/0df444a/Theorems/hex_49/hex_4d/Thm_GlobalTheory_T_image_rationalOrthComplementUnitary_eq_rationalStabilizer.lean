@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4d.Thm_GlobalTheory_T_image_rationalOrthComplementUnitary_eq_rationalStabilizer
 -- name    : GlobalTheory.T.image_rationalOrthComplementUnitary_eq_rationalStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:20.98093+00:00
 -- url     : https://prove2.me/theorems/494de187-dc32-500b-ac4f-5815e51340ed

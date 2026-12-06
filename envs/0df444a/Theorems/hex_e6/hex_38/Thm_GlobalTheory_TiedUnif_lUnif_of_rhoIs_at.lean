@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_38.Thm_GlobalTheory_TiedUnif_lUnif_of_rhoIs_at
 -- name    : GlobalTheory.TiedUnif.lUnif_of_rhoIs_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:20:11.042247+00:00
 -- url     : https://prove2.me/theorems/e638376f-d42c-54fe-a031-1529370431c8

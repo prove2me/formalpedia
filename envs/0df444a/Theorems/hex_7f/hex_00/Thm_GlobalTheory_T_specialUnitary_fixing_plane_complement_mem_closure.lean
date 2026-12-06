@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_GlobalTheory_T_specialUnitary_fixing_plane_complement_mem_closure
 -- name    : GlobalTheory.T.specialUnitary_fixing_plane_complement_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:06.471599+00:00
 -- url     : https://prove2.me/theorems/7f002e2c-9f74-555b-80c0-68a5910f8f7f

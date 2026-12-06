@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a4.Thm_Formalism_L2_GlobalTheoryTheory_Br_transpose_gFull_eq_dOT_of_eq_transpose
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.transpose_gFull_eq_dOT_of_eq_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:00:37.519799+00:00
 -- url     : https://prove2.me/theorems/12a46e9a-5b91-5d48-b5e5-98bfab7eeac2

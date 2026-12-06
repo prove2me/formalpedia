@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a0.Thm_GlobalTheory_T_rowsGenus_weightedSumComparison
 -- name    : GlobalTheory.T.rowsGenus_weightedSumComparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:09.276411+00:00
 -- url     : https://prove2.me/theorems/eba0bda6-9be7-5af0-a28f-1ab61faec927

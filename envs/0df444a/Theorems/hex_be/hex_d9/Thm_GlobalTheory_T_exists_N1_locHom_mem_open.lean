@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d9.Thm_GlobalTheory_T_exists_N1_locHom_mem_open
 -- name    : GlobalTheory.T.exists_N1_locHom_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:57.484023+00:00
 -- url     : https://prove2.me/theorems/bed9c35b-6fd2-599f-a82a-3754131ed2d4

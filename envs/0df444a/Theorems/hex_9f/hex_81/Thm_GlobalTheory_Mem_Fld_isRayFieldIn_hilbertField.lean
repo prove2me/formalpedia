@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_81.Thm_GlobalTheory_Mem_Fld_isRayFieldIn_hilbertField
 -- name    : GlobalTheory.Mem.Fld.isRayFieldIn_hilbertField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:36.545477+00:00
 -- url     : https://prove2.me/theorems/9f81284e-761c-59e8-bf39-af4b777cce88

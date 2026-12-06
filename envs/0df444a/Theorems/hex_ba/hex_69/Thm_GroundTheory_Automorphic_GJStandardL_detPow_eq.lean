@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_69.Thm_GroundTheory_Automorphic_GJStandardL_detPow_eq
 -- name    : GroundTheory.Automorphic.GJStandardL.detPow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:37.843028+00:00
 -- url     : https://prove2.me/theorems/ba69c1c9-50c7-5c00-aac5-234e385bcd6d

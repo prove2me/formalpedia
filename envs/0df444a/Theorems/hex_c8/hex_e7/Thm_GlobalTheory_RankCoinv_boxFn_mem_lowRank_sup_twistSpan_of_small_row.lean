@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e7.Thm_GlobalTheory_RankCoinv_boxFn_mem_lowRank_sup_twistSpan_of_small_row
 -- name    : GlobalTheory.RankCoinv.boxFn_mem_lowRank_sup_twistSpan_of_small_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:36:05.922918+00:00
 -- url     : https://prove2.me/theorems/c8e791c1-3b3e-5961-bc98-cf4c4d31d55e

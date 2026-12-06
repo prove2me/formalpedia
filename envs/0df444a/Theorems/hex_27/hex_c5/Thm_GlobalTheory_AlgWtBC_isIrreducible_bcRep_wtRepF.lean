@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c5.Thm_GlobalTheory_AlgWtBC_isIrreducible_bcRep_wtRepF
 -- name    : GlobalTheory.AlgWtBC.isIrreducible_bcRep_wtRepF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:21:16.254197+00:00
 -- url     : https://prove2.me/theorems/27c54fc9-70db-52ba-bb84-33bc1664fa06

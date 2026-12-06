@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d7.Thm_GlobalTheory_PsiNontriv_psiAt_ne_one
 -- name    : GlobalTheory.PsiNontriv.psiAt_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:16:56.11072+00:00
 -- url     : https://prove2.me/theorems/cbd718e0-f624-51dc-aed1-67803881b3d2

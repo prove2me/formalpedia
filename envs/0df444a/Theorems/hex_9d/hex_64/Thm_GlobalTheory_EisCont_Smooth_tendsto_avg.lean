@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_64.Thm_GlobalTheory_EisCont_Smooth_tendsto_avg
 -- name    : GlobalTheory.EisCont.Smooth.tendsto_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:34.17667+00:00
 -- url     : https://prove2.me/theorems/9d649bd6-ad34-54c9-af70-e351324fea07

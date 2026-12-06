@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d1.Thm_GlobalTheory_T_zetaIntegral_block_translate_of_flip_datum
 -- name    : GlobalTheory.T.zetaIntegral_block_translate_of_flip_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:16.451704+00:00
 -- url     : https://prove2.me/theorems/14d1dc34-83f4-5aae-8321-f4528cb6d4b7

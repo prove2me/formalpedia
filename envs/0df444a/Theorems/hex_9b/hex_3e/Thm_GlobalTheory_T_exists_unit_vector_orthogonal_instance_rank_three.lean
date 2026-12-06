@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_GlobalTheory_T_exists_unit_vector_orthogonal_instance_rank_three
 -- name    : GlobalTheory.T.exists_unit_vector_orthogonal_instance_rank_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:51.858276+00:00
 -- url     : https://prove2.me/theorems/9b3e88d2-2de5-5b45-9a91-8fa71faa8666

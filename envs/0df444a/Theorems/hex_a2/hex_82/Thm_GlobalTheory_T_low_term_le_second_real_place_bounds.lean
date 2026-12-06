@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_82.Thm_GlobalTheory_T_low_term_le_second_real_place_bounds
 -- name    : GlobalTheory.T.low_term_le_second_real_place_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:50.066404+00:00
 -- url     : https://prove2.me/theorems/a28243a5-4e8c-5eba-bcb8-f9b804b2d2f9

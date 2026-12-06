@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_34.Thm_GlobalTheory_T_similitude_invariance
 -- name    : GlobalTheory.T.similitude_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:08.175641+00:00
 -- url     : https://prove2.me/theorems/89346c0c-018a-586b-a414-d7674b9a150f

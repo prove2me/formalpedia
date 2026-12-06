@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_60.Thm_PositivityTheory_ThK_Vac_mem_latAtV
 -- name    : PositivityTheory.ThK.Vac.mem_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:52:33.682048+00:00
 -- url     : https://prove2.me/theorems/cd603d1c-fe4a-5555-8dc2-7b8f453415a1

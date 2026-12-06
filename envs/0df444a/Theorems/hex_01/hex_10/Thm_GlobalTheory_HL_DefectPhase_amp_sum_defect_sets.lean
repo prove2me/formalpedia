@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_10.Thm_GlobalTheory_HL_DefectPhase_amp_sum_defect_sets
 -- name    : GlobalTheory.HL.DefectPhase.amp_sum_defect_sets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:52:28.568781+00:00
 -- url     : https://prove2.me/theorems/0110139c-5f9d-505d-8b20-6bdb0af5175e

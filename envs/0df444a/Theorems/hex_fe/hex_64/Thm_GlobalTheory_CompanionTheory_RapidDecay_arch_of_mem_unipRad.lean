@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_64.Thm_GlobalTheory_CompanionTheory_RapidDecay_arch_of_mem_unipRad
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.arch_of_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:16.031484+00:00
 -- url     : https://prove2.me/theorems/fe640373-f597-56da-905b-478d8c240460

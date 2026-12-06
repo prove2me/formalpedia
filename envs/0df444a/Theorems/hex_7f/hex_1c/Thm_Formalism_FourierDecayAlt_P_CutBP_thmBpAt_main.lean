@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1c.Thm_Formalism_FourierDecayAlt_P_CutBP_thmBpAt_main
 -- name    : Formalism.FourierDecayAlt.P.CutBP.thmBpAt_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:25:50.897742+00:00
 -- url     : https://prove2.me/theorems/7f1cd075-d368-530b-be44-7ff21dc1ecc9

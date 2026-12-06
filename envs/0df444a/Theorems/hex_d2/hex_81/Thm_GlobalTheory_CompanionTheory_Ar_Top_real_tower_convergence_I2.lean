@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_81.Thm_GlobalTheory_CompanionTheory_Ar_Top_real_tower_convergence_I2
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.real_tower_convergence_I2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:59:56.700027+00:00
 -- url     : https://prove2.me/theorems/d28104c1-0a92-51a1-b3d0-7ada027c0774

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cb.Thm_HlawkaSchatten_LpThreshold_critical_affine_wing_chart_2_group_0_split_000
 -- name    : HlawkaSchatten.LpThreshold.critical_affine_wing_chart_2_group_0_split_000
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-28T15:55:16.332049+00:00
 -- url     : https://prove2.me/theorems/9ccb08cf-7d2e-5447-a369-2df430525fbb

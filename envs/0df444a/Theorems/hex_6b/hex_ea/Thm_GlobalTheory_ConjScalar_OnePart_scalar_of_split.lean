@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ea.Thm_GlobalTheory_ConjScalar_OnePart_scalar_of_split
 -- name    : GlobalTheory.ConjScalar.OnePart.scalar_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:54:51.623532+00:00
 -- url     : https://prove2.me/theorems/6bea52af-d821-50fa-bcf7-1228194a8be5

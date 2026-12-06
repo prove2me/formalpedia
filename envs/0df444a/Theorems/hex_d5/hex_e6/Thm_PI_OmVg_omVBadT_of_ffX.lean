@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e6.Thm_PI_OmVg_omVBadT_of_ffX
 -- name    : PI.OmVg.omVBadT_of_ffX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:28.87207+00:00
 -- url     : https://prove2.me/theorems/d5e6e483-9917-5677-af00-fdf906db0ae7

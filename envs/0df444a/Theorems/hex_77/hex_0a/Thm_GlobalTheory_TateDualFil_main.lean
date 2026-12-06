@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0a.Thm_GlobalTheory_TateDualFil_main
 -- name    : GlobalTheory.TateDualFil.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:29.806992+00:00
 -- url     : https://prove2.me/theorems/770aac23-face-5229-8e1c-76e85845a511

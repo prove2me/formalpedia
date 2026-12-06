@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_44.Thm_GlobalTheory_ThetaRuleValue_map_evI_eq_thExpr
 -- name    : GlobalTheory.ThetaRuleValue.map_evI_eq_thExpr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:38.114274+00:00
 -- url     : https://prove2.me/theorems/6e44b860-f7b2-5154-bc6c-c314d3a49947

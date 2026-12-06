@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1a.Thm_GlobalTheory_ConvSmooth_hasFDerivAt_integral_smul_param
 -- name    : GlobalTheory.ConvSmooth.hasFDerivAt_integral_smul_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:59.081585+00:00
 -- url     : https://prove2.me/theorems/961af06f-ae38-52c2-ac37-263649f646cc

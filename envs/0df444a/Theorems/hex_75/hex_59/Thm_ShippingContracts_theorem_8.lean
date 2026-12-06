@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_59.Thm_ShippingContracts_theorem_8
 -- name    : ShippingContracts.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:37.856062+00:00
 -- url     : https://prove2.me/theorems/75596dc2-fec6-4f2f-913e-4c3e2218da5a

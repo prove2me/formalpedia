@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_46.Thm_GlobalTheory_T_card_exactGramIntegralFrameClasses_le
 -- name    : GlobalTheory.T.card_exactGramIntegralFrameClasses_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:20:40.400131+00:00
 -- url     : https://prove2.me/theorems/0f464bf8-2c26-508d-a6eb-e02aa40fa9e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_97.Thm_GlobalTheory_PlaceLimit_tendsto_components
 -- name    : GlobalTheory.PlaceLimit.tendsto_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:06.591906+00:00
 -- url     : https://prove2.me/theorems/1e9753bf-d95e-591a-a39d-ac7a5d3e3ed2

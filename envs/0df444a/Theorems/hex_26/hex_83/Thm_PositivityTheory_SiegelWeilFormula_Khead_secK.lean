@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_83.Thm_PositivityTheory_SiegelWeilFormula_Khead_secK
 -- name    : PositivityTheory.SiegelWeilFormula.Khead.secK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:36:31.532874+00:00
 -- url     : https://prove2.me/theorems/26836ddd-8ca3-5583-83df-80184ec19892

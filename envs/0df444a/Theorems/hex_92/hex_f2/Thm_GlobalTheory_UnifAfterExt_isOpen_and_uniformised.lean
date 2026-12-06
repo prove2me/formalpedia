@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f2.Thm_GlobalTheory_UnifAfterExt_isOpen_and_uniformised
 -- name    : GlobalTheory.UnifAfterExt.isOpen_and_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:56.163534+00:00
 -- url     : https://prove2.me/theorems/92f2018e-4bdb-52ea-9797-653b8fa809b4

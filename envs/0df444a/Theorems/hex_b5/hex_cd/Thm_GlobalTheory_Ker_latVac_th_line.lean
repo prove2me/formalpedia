@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cd.Thm_GlobalTheory_Ker_latVac_th_line
 -- name    : GlobalTheory.Ker.latVac_th_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:22:12.392152+00:00
 -- url     : https://prove2.me/theorems/b5cd9ef8-9db5-5e3e-ac4f-62e3c9a52d5b

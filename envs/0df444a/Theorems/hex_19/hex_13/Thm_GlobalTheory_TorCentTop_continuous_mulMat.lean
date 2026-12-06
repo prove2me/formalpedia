@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_13.Thm_GlobalTheory_TorCentTop_continuous_mulMat
 -- name    : GlobalTheory.TorCentTop.continuous_mulMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:09.492676+00:00
 -- url     : https://prove2.me/theorems/1913cc77-e76c-5b7a-82cd-7b220185e74d

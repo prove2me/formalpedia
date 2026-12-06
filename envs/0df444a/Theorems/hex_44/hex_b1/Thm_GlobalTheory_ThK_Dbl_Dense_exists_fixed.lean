@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b1.Thm_GlobalTheory_ThK_Dbl_Dense_exists_fixed
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:41.309773+00:00
 -- url     : https://prove2.me/theorems/44b1c33d-b92c-583f-9e50-2f75f832d478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_24.Thm_GlobalTheory_T_functional_equation_all_degrees_algebraic_closure
 -- name    : GlobalTheory.T.functional_equation_all_degrees_algebraic_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:33.035763+00:00
 -- url     : https://prove2.me/theorems/0d248eaf-3cf4-570e-96ab-848bd04cdc4d

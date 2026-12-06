@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a3.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_ta_thMoved
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.ta_thMoved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:38.799349+00:00
 -- url     : https://prove2.me/theorems/d4a317de-1435-5f0d-bb7b-bf3a2ac07b8b

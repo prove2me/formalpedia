@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7f.Thm_GlobalTheory_PELFromSiegel_exists_isPEL_extension
 -- name    : GlobalTheory.PELFromSiegel.exists_isPEL_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:41.362046+00:00
 -- url     : https://prove2.me/theorems/e27f4030-f19c-57af-8171-45f90850fe74

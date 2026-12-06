@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2a.Thm_GlobalTheory_PendOf_EigSpanProof_all_central
 -- name    : GlobalTheory.PendOf.EigSpanProof.all_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:24.691882+00:00
 -- url     : https://prove2.me/theorems/ec2ae7e2-fff9-5c36-b356-12ef466358d9

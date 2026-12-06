@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ed.Thm_GlobalTheory_TraceIncl_KernLaws_kern_level
 -- name    : GlobalTheory.TraceIncl.KernLaws.kern_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:39.460038+00:00
 -- url     : https://prove2.me/theorems/01eda0c8-1465-5f13-9655-7a60778478f8

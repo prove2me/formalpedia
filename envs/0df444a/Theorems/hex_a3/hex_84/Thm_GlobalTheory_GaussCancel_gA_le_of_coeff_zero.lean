@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_84.Thm_GlobalTheory_GaussCancel_gA_le_of_coeff_zero
 -- name    : GlobalTheory.GaussCancel.gA_le_of_coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:05:31.6333+00:00
 -- url     : https://prove2.me/theorems/a3846d82-69f5-58f2-b63d-105d8eb7eba3

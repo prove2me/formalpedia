@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_58.Thm_GroundTheory_Automorphic_GL2Classical_gkfSpan_liftCusp_irreducible
 -- name    : GroundTheory.Automorphic.GL2Classical.gkfSpan_liftCusp_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:21:56.314461+00:00
 -- url     : https://prove2.me/theorems/4e580aa7-3eb3-5b6c-9648-98b8d8135199

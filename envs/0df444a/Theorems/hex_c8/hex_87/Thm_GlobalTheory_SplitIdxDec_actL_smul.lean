@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_87.Thm_GlobalTheory_SplitIdxDec_actL_smul
 -- name    : GlobalTheory.SplitIdxDec.actL_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:26.200468+00:00
 -- url     : https://prove2.me/theorems/c887083d-aec0-58a1-9db6-faea125a9a8d

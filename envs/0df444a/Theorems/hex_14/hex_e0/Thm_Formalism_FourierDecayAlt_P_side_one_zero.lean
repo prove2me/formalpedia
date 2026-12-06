@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e0.Thm_Formalism_FourierDecayAlt_P_side_one_zero
 -- name    : Formalism.FourierDecayAlt.P.side_one_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:37:31.861919+00:00
 -- url     : https://prove2.me/theorems/14e0931f-dc4b-57a7-9ed5-3eb6f8d99ca4

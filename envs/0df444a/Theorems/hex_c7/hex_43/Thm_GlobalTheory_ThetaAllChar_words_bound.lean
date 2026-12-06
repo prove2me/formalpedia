@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_43.Thm_GlobalTheory_ThetaAllChar_words_bound
 -- name    : GlobalTheory.ThetaAllChar.words_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:26.133493+00:00
 -- url     : https://prove2.me/theorems/c743832d-4d71-58a0-a515-f71cbf0eb351

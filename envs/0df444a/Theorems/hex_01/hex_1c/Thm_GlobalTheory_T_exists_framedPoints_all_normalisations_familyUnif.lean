@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1c.Thm_GlobalTheory_T_exists_framedPoints_all_normalisations_familyUnif
 -- name    : GlobalTheory.T.exists_framedPoints_all_normalisations_familyUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:21:14.223837+00:00
 -- url     : https://prove2.me/theorems/011c9128-203e-501a-a8db-021ede96a97f

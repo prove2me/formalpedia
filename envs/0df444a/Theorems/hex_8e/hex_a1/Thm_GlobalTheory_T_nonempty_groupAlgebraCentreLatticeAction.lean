@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a1.Thm_GlobalTheory_T_nonempty_groupAlgebraCentreLatticeAction
 -- name    : GlobalTheory.T.nonempty_groupAlgebraCentreLatticeAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:15.074839+00:00
 -- url     : https://prove2.me/theorems/8ea1e53d-9f8b-55c9-b200-8489abfc84ec

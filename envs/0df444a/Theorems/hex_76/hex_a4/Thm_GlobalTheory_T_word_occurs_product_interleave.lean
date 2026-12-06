@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a4.Thm_GlobalTheory_T_word_occurs_product_interleave
 -- name    : GlobalTheory.T.word_occurs_product_interleave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:00.903727+00:00
 -- url     : https://prove2.me/theorems/76a41acb-fdbc-5785-a616-b00172d9bab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a1.Thm_GlobalTheory_T_log_resolution_reindexed
 -- name    : GlobalTheory.T.log_resolution_reindexed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:28.316128+00:00
 -- url     : https://prove2.me/theorems/e7a19e94-ce58-50db-96a3-4012067f5711

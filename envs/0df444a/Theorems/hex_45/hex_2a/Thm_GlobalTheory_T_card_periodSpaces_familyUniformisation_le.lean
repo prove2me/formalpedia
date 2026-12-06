@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2a.Thm_GlobalTheory_T_card_periodSpaces_familyUniformisation_le
 -- name    : GlobalTheory.T.card_periodSpaces_familyUniformisation_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:02.820286+00:00
 -- url     : https://prove2.me/theorems/452a8b3f-7d07-5bf7-86ab-e8d495c9e441

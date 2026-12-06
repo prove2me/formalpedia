@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c0.Thm_GlobalTheory_T_cmFamily_finite_unramified_over_siegelFamily
 -- name    : GlobalTheory.T.cmFamily_finite_unramified_over_siegelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:15.845961+00:00
 -- url     : https://prove2.me/theorems/bac05f9b-e2fc-55bb-b588-b3c6ad9741ae

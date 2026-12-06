@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_49.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_pairAt_bound
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.pairAt_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:24.087741+00:00
 -- url     : https://prove2.me/theorems/be493769-0ef9-5b38-b902-d193e4fff663

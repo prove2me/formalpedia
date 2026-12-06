@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e7.Thm_GlobalTheory_T_pull_eq_of_nat_trans
 -- name    : GlobalTheory.T.pull_eq_of_nat_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:16.617909+00:00
 -- url     : https://prove2.me/theorems/04e77382-410c-5b04-9dc4-4cc7de6f4a2f

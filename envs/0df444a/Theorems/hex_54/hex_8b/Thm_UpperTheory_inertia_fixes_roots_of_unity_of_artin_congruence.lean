@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8b.Thm_UpperTheory_inertia_fixes_roots_of_unity_of_artin_congruence
 -- name    : UpperTheory.inertia_fixes_roots_of_unity_of_artin_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:51.933724+00:00
 -- url     : https://prove2.me/theorems/548b7fba-f97c-57ba-991f-b15300f1a7ba

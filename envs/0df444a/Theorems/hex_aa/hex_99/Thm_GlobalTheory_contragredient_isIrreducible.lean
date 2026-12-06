@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_99.Thm_GlobalTheory_contragredient_isIrreducible
 -- name    : GlobalTheory.contragredient_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:03.045055+00:00
 -- url     : https://prove2.me/theorems/aa996def-6cee-5c05-ab2b-799a5a7d7d45

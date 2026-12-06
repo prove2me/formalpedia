@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_GlobalTheory_T_thetaNet_dimension_and_pointCount_bound
 -- name    : GlobalTheory.T.thetaNet_dimension_and_pointCount_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:13.487297+00:00
 -- url     : https://prove2.me/theorems/7a08fe2b-4c28-5ead-8935-d35806dbb992

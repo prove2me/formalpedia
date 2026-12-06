@@ -1,0 +1,123 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_AutoClose_RegConeLimit_74aee35dcc7c
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T17:47:37.383801+00:00
+-- url     : https://prove2.me/submissions/84c1b99a-6db3-4c3e-b89b-d7c19d21fb75
+
+import Definitions.hex_c8.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_Assembly
+import Definitions.hex_5b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly
+import Definitions.hex_2b.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchFillDimension
+import Definitions.hex_e5.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchGermDimOne
+import Definitions.hex_0b.hex_3a.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBranchOffHypersurface
+import Definitions.hex_5f.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCentredDiscCoverCurve
+import Definitions.hex_ce.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCurveMinimalPrimeQuotient
+import Definitions.hex_fb.hex_64.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDiscriminantSheetCover
+import Definitions.hex_cf.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDominantFibreBound
+import Definitions.hex_51.hex_47.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHolomorphicFibreInfinite
+import Definitions.hex_e0.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLelongLimitOffZero
+import Definitions.hex_a1.hex_6e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalDimComponentBound
+import Definitions.hex_05.hex_53.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLogIntegrable
+import Definitions.hex_09.hex_7e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPlaceOnComponent
+import Definitions.hex_7d.hex_f9.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PReducedNormalisationPlace
+import Definitions.hex_fb.hex_33.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegConeLimit
+import Definitions.hex_18.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetImageArea
+import Definitions.hex_23.hex_88.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable
+import Definitions.hex_8f.hex_44.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVarIntAdd
+import Definitions.hex_36.hex_1b.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVarMassNearSmall
+import Definitions.hex_34.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PZeroDimIsolated
+import Definitions.hex_5e.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_HausdorffMeasureEuclideanSpaceEqVolume
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_fb.hex_65.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_CentredDiscCoverCurveHolds
+import Theorems.hex_9b.hex_1c.Thm_P2M_GroundTheory_Heights__Heights_AreaMultiplicityWeight_proof_f6b8c938b125
+import Theorems.hex_fe.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_ConeBallFinite_proof_a68a291609d2
+import Theorems.hex_e2.hex_04.Thm_P2M_GroundTheory_Heights__Heights_ConeFibreDegree_full_485787ef1c0e
+import Theorems.hex_ac.hex_d0.Thm_P2M_GroundTheory_Heights__Heights_ConeFiniteFibreDim_proof_905ae11107c4
+import Theorems.hex_79.hex_34.Thm_P2M_GroundTheory_Heights__Heights_ConeFsLogIntegrable_proof_f583b043a7ab
+import Theorems.hex_d5.hex_24.Thm_P2M_GroundTheory_Heights__Heights_ConeGraphCover_proof_f3201e462c5d
+import Theorems.hex_04.hex_24.Thm_P2M_GroundTheory_Heights__Heights_ConeHyperplaneNull_full_b0e853c94fb5
+import Theorems.hex_78.hex_93.Thm_P2M_GroundTheory_Heights__Heights_ConeIntegralMass_proof_0af09eb068df
+import Theorems.hex_0f.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_ConeJacMeasurable_proof_d10b79c0fe5d
+import Theorems.hex_cb.hex_00.Thm_P2M_GroundTheory_Heights__Heights_ConeKrullDimLe_proof_c1f5f4470879
+import Theorems.hex_cb.hex_34.Thm_P2M_GroundTheory_Heights__Heights_ConeMassOfFibre_of_open_6f5a63e96ddd
+import Theorems.hex_f5.hex_d4.Thm_P2M_GroundTheory_Heights__Heights_ConeSlabBound_full_532ab7daf3e5
+import Theorems.hex_2e.hex_61.Thm_P2M_GroundTheory_Heights__Heights_ConeSmoothLocalGraph_proof_f25eb5df3510
+import Theorems.hex_b9.hex_e3.Thm_P2M_GroundTheory_Heights__Heights_ConeTangentDim_proof_fd72e607a545
+import Theorems.hex_f6.hex_76.Thm_P2M_GroundTheory_Heights__Heights_ConormalGenerationGeneric_proof_f41f288e0b9b
+import Theorems.hex_97.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_FrameJacobianGeneric_proof_1ca593bfb056
+import Theorems.hex_ae.hex_59.Thm_P2M_GroundTheory_Heights__Heights_GraphAreaFibre_proof_474689c51549
+import Theorems.hex_2a.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_GraphAreaHolomorphic_full_bab68ef35b00
+import Theorems.hex_26.hex_40.Thm_P2M_GroundTheory_Heights__Heights_GraphAreaIntegral_proof_d778110fc310
+import Theorems.hex_86.hex_7b.Thm_P2M_GroundTheory_Heights__Heights_HolomorphicImplicitGraph_proof_32f8f2cccda3
+import Theorems.hex_14.hex_54.Thm_P2M_GroundTheory_Heights__Heights_JacobianRankGeneric_proof_63329d51f704
+import Theorems.hex_b3.hex_93.Thm_P2M_GroundTheory_Heights__Heights_KernelProjMeasurable_proof_63aa1cdc1b32
+import Theorems.hex_88.hex_a1.Thm_P2M_GroundTheory_Heights__Heights_NullSmaller_full_3a48c1382c30
+import Theorems.hex_35.hex_30.Thm_P2M_GroundTheory_Heights__Heights_PolyLocalGenerators_proof_538c5ddaf450
+import Theorems.hex_6e.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_RegConeLimit_proof_54f0ee3ca621
+import Theorems.hex_6e.hex_ee.Thm_P2M_GroundTheory_Heights__Heights_TangentGaussInvariant_proof_075d9f73ece7
+import Theorems.hex_4a.hex_0f.Thm_P2M_GroundTheory_Heights__Heights_TangentJacComp_proof_e66001b4f48a
+import Theorems.hex_8f.hex_96.Thm_P2M_GroundTheory_Heights__Heights_TangentJacCompress_proof_6c5bd3592131
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+
+section
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights
+theorem ConeMassOfFibre.full : ConeMassOfFibre.Statement :=
+  (ConeMassOfFibre.of_open
+    ConeFiniteFibreDim.proof
+    (ConeGraphCover.proof
+      ConeFiniteFibreDim.proof
+      (ConeTangentDim.proof
+        (ConeKrullDimLe.proof ConeFiniteFibreDim.proof)
+        NullSmaller.full
+        (FrameJacobianGeneric.proof JacobianRankGeneric.proof ConormalGenerationGeneric.proof))
+      (ConeSmoothLocalGraph.proof PolyLocalGenerators.proof HolomorphicImplicitGraph.proof))
+    (ConeJacMeasurable.proof TangentJacCompress.proof KernelProjMeasurable.proof)
+    (ConeTangentDim.proof
+      (ConeKrullDimLe.proof ConeFiniteFibreDim.proof)
+      NullSmaller.full
+      (FrameJacobianGeneric.proof JacobianRankGeneric.proof ConormalGenerationGeneric.proof))
+    (GraphAreaFibre.proof
+      (GraphAreaIntegral.proof GraphAreaHolomorphic.full)
+      TangentJacComp.proof
+      AreaMultiplicityWeight.proof)
+    TangentGaussInvariant.proof)
+end GroundTheory.Heights₂.Heights
+end
+section
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights
+theorem ConeIntegralMass.full : ConeIntegralMass.Statement :=
+  (ConeIntegralMass.proof ConeFibreDegree.full ConeMassOfFibre.full)
+end GroundTheory.Heights₂.Heights
+end
+section
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights
+theorem ConeBallFinite.full : ConeBallFinite.Statement :=
+  (ConeBallFinite.proof ConeIntegralMass.full)
+end GroundTheory.Heights₂.Heights
+end
+section
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights
+theorem ConeFsLogIntegrable.full : ConeFsLogIntegrable.Statement :=
+  (ConeFsLogIntegrable.proof ConeBallFinite.full ConeSlabBound.full)
+end GroundTheory.Heights₂.Heights
+end
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+theorem solution : GroundTheory.Heights₂.Heights.RegConeLimit.Statement := by
+  exact @GroundTheory.Heights₂.Heights.RegConeLimit.proof GroundTheory.Heights₂.Heights.ConeBallFinite.full GroundTheory.Heights₂.Heights.ConeFsLogIntegrable.full GroundTheory.Heights₂.Heights.ConeHyperplaneNull.full

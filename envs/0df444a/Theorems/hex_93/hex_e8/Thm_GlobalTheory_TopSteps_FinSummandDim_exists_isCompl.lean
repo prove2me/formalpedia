@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e8.Thm_GlobalTheory_TopSteps_FinSummandDim_exists_isCompl
 -- name    : GlobalTheory.TopSteps.FinSummandDim.exists_isCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:28.55917+00:00
 -- url     : https://prove2.me/theorems/93e88e68-9a84-56e1-beba-66d3a01e9a7a

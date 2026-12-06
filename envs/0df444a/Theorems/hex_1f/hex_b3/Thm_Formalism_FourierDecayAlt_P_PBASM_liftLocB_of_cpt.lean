@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b3.Thm_Formalism_FourierDecayAlt_P_PBASM_liftLocB_of_cpt
 -- name    : Formalism.FourierDecayAlt.P.PBASM.liftLocB_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:29.063484+00:00
 -- url     : https://prove2.me/theorems/1fb37e53-5fb9-573c-ae48-6c9216a9ed3f

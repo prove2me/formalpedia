@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_dd.Thm_GlobalTheory_PlaceLimit_eq_mix_of_mul
 -- name    : GlobalTheory.PlaceLimit.eq_mix_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:40.935105+00:00
 -- url     : https://prove2.me/theorems/a2dd69f6-fb77-55a6-9a68-56ea8c3db478

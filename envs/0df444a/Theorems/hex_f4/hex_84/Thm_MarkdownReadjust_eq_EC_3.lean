@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_84.Thm_MarkdownReadjust_eq_EC_3
 -- name    : MarkdownReadjust.eq_EC_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:16:49.351334+00:00
 -- url     : https://prove2.me/theorems/f4844d49-bef9-4454-9d59-893bc89b0abc

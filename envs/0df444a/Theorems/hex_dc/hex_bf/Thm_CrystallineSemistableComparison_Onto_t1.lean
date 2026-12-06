@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bf.Thm_CrystallineSemistableComparison_Onto_t1
 -- name    : CrystallineSemistableComparison.Onto.t1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:51.83438+00:00
 -- url     : https://prove2.me/theorems/dcbf2385-c896-5b94-954b-01b187949eb1

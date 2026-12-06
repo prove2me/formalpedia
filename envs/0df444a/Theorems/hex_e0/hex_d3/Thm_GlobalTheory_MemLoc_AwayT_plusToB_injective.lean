@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d3.Thm_GlobalTheory_MemLoc_AwayT_plusToB_injective
 -- name    : GlobalTheory.MemLoc.AwayT.plusToB_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:50.341708+00:00
 -- url     : https://prove2.me/theorems/e0d37c0c-0611-5885-99c6-4478d72c92da

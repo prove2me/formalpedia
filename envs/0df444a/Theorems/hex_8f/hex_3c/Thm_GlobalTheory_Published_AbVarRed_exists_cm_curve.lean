@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3c.Thm_GlobalTheory_Published_AbVarRed_exists_cm_curve
 -- name    : GlobalTheory.Published.AbVarRed.exists_cm_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:03:19.630433+00:00
 -- url     : https://prove2.me/theorems/8f3cf211-a450-5538-93b2-0ae9bc500b97

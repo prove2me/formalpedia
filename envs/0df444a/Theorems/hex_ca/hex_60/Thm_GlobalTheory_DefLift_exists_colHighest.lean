@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_60.Thm_GlobalTheory_DefLift_exists_colHighest
 -- name    : GlobalTheory.DefLift.exists_colHighest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:37:55.988249+00:00
 -- url     : https://prove2.me/theorems/ca603f35-7871-53b9-8d8c-8b8c88965039

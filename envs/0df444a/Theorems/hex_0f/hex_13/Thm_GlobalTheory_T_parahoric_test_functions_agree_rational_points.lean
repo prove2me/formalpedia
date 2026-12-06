@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_13.Thm_GlobalTheory_T_parahoric_test_functions_agree_rational_points
 -- name    : GlobalTheory.T.parahoric_test_functions_agree_rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:04:40.488143+00:00
 -- url     : https://prove2.me/theorems/0f1388d2-70e3-5878-a40e-be2d1035536a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5e.Thm_GlobalTheory_T_wachLattice_usedProperties_of_admitted
 -- name    : GlobalTheory.T.wachLattice_usedProperties_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:00:00.566485+00:00
 -- url     : https://prove2.me/theorems/d75e96ab-bc93-568f-b60b-86e1c68ce8fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a0.Thm_GlobalTheory_T_exists_veryAmple_bound_ringAction_pullback
 -- name    : GlobalTheory.T.exists_veryAmple_bound_ringAction_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:31.940545+00:00
 -- url     : https://prove2.me/theorems/a7a0e660-a6e3-5b17-b2b8-f4a9c3b467e8

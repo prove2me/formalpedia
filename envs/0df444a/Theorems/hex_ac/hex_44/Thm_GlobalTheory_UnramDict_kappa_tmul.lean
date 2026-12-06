@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_44.Thm_GlobalTheory_UnramDict_kappa_tmul
 -- name    : GlobalTheory.UnramDict.kappa_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:41.080942+00:00
 -- url     : https://prove2.me/theorems/ac442649-3f3e-55ca-a9d4-e47b46b7e28b

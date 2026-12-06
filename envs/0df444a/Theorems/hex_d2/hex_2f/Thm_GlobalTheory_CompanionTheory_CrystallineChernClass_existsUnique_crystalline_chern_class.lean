@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2f.Thm_GlobalTheory_CompanionTheory_CrystallineChernClass_existsUnique_crystalline_chern_class
 -- name    : GlobalTheory.CompanionTheory.CrystallineChernClass.existsUnique_crystalline_chern_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:13.564485+00:00
 -- url     : https://prove2.me/theorems/d22fd9e8-9c13-5130-96d8-b530d6c99e02

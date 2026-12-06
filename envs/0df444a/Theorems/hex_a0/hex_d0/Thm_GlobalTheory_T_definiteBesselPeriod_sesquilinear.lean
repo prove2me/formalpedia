@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d0.Thm_GlobalTheory_T_definiteBesselPeriod_sesquilinear
 -- name    : GlobalTheory.T.definiteBesselPeriod_sesquilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:23:32.173915+00:00
 -- url     : https://prove2.me/theorems/a0d01fc1-3e1c-5b0f-80c1-cfe3ca09f402

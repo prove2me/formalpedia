@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_40.Thm_GlobalTheory_FlagZ_isImmersion_plPt_cellGL
 -- name    : GlobalTheory.FlagZ.isImmersion_plPt_cellGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:56.843772+00:00
 -- url     : https://prove2.me/theorems/de400e0a-a04a-51ca-9ad1-252f01c46a3c

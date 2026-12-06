@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3e.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_exists_local
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:11:51.47479+00:00
 -- url     : https://prove2.me/theorems/3b3e9586-cd03-5869-a9d1-6d21c3bb60ec

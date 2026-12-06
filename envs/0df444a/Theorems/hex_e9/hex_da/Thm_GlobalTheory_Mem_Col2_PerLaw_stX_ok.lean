@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_da.Thm_GlobalTheory_Mem_Col2_PerLaw_stX_ok
 -- name    : GlobalTheory.Mem.Col2.PerLaw.stX_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:49:16.346489+00:00
 -- url     : https://prove2.me/theorems/e9daafa5-29fe-579f-8123-04eaeb754939

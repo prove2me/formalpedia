@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0d.Thm_GlobalTheory_T_mixed_cross_identity_genericFibre
 -- name    : GlobalTheory.T.mixed_cross_identity_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:06.943946+00:00
 -- url     : https://prove2.me/theorems/e40d8dd4-5c2d-5dd9-8d36-fd6bdc63b09b

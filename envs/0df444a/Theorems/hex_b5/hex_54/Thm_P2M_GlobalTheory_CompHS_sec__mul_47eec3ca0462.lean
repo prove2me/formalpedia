@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_54.Thm_P2M_GlobalTheory_CompHS_sec__mul_47eec3ca0462
 -- name    : P2M_GlobalTheory_CompHS_sec__mul_47eec3ca0462
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:08.873621+00:00
 -- url     : https://prove2.me/theorems/b5544ff6-4e41-566b-a348-cf9ab1754254

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e6.Thm_GlobalTheory_IntTerm_Term_inS_props
 -- name    : GlobalTheory.IntTerm.Term.inS.props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:51:46.866264+00:00
 -- url     : https://prove2.me/theorems/c5e6eada-3333-5872-b8a0-d481f139655d

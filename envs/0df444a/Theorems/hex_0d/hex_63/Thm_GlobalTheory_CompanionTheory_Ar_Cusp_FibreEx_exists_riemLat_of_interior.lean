@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_63.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_FibreEx_exists_riemLat_of_interior
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.FibreEx.exists_riemLat_of_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:23:19.01751+00:00
 -- url     : https://prove2.me/theorems/0d63d9aa-de53-5f21-a232-f27b7ceb682c

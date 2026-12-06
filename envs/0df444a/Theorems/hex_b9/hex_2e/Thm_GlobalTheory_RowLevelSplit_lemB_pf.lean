@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2e.Thm_GlobalTheory_RowLevelSplit_lemB_pf
 -- name    : GlobalTheory.RowLevelSplit.lemB_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:48:18.537544+00:00
 -- url     : https://prove2.me/theorems/b92e7f72-5982-5625-bb2b-ebea4bbf54f1

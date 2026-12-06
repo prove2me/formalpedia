@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_71.Thm_GlobalTheory_UnboxQk_unbox_isIota
 -- name    : GlobalTheory.UnboxQk.unbox_isIota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:44.624506+00:00
 -- url     : https://prove2.me/theorems/b6712e9d-b529-5271-a87b-9ab9424b0488

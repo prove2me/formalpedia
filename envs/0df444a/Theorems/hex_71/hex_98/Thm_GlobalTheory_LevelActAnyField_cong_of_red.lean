@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_98.Thm_GlobalTheory_LevelActAnyField_cong_of_red
 -- name    : GlobalTheory.LevelActAnyField.cong_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:52.35072+00:00
 -- url     : https://prove2.me/theorems/7198e1c1-c3a7-5757-9023-001698c2ccfd

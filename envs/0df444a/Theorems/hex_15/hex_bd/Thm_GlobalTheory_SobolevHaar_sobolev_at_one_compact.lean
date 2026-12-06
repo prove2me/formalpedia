@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bd.Thm_GlobalTheory_SobolevHaar_sobolev_at_one_compact
 -- name    : GlobalTheory.SobolevHaar.sobolev_at_one_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:10.029338+00:00
 -- url     : https://prove2.me/theorems/15bd3cd2-8d7e-51b1-812f-93099f8db53f

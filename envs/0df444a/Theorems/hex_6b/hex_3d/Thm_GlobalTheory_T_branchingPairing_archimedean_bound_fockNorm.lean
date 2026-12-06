@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3d.Thm_GlobalTheory_T_branchingPairing_archimedean_bound_fockNorm
 -- name    : GlobalTheory.T.branchingPairing_archimedean_bound_fockNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:26:44.94083+00:00
 -- url     : https://prove2.me/theorems/6b3d85cb-1a0c-5027-9341-a6413e2bb406

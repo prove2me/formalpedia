@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_08.Thm_GlobalTheory_FitHecke_Q_conj_of
 -- name    : GlobalTheory.FitHecke.Q_conj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:24:49.022336+00:00
 -- url     : https://prove2.me/theorems/be088f2f-54a0-530b-b78f-7bbd75f2abe3

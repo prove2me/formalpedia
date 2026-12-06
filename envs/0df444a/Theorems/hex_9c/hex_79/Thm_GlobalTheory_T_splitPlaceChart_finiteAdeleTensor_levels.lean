@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_GlobalTheory_T_splitPlaceChart_finiteAdeleTensor_levels
 -- name    : GlobalTheory.T.splitPlaceChart_finiteAdeleTensor_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:29.538653+00:00
 -- url     : https://prove2.me/theorems/9c79af70-fee7-592b-926d-5d7ce7a851aa

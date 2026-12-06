@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_01.Thm_GlobalTheory_T_integralJets_normalisedTheta_translates_away_disc
 -- name    : GlobalTheory.T.integralJets_normalisedTheta_translates_away_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:56.081754+00:00
 -- url     : https://prove2.me/theorems/9f016aa0-00c6-549b-8bff-df167670924f

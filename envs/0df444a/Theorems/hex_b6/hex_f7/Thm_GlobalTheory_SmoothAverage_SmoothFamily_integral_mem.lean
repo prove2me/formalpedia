@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f7.Thm_GlobalTheory_SmoothAverage_SmoothFamily_integral_mem
 -- name    : GlobalTheory.SmoothAverage.SmoothFamily.integral_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:46.067195+00:00
 -- url     : https://prove2.me/theorems/b6f72c20-7a04-5a04-ba00-5f337daf5b57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0a.Thm_GlobalTheory_T_quasiLogarithm_period_eq_tangent_hodgeTate
 -- name    : GlobalTheory.T.quasiLogarithm_period_eq_tangent_hodgeTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:06.772602+00:00
 -- url     : https://prove2.me/theorems/460ad421-0e2d-59ed-9456-2ad2b3754484

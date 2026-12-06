@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ab.Thm_GlobalTheory_PMon_Ram_senFinite_of_noTower
 -- name    : GlobalTheory.PMon.Ram.senFinite_of_noTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:42.357517+00:00
 -- url     : https://prove2.me/theorems/3cab50ce-2633-5785-a207-57ee166860c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f6.Thm_GlobalTheory_T_exists_finset_latSum_thInd_eq_sum
 -- name    : GlobalTheory.T.exists_finset_latSum_thInd_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:01.163949+00:00
 -- url     : https://prove2.me/theorems/6df624a2-fcb4-589d-bd2b-5c36b895ebec

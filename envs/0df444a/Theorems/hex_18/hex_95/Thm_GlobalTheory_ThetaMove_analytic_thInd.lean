@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_95.Thm_GlobalTheory_ThetaMove_analytic_thInd
 -- name    : GlobalTheory.ThetaMove.analytic_thInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:56.39782+00:00
 -- url     : https://prove2.me/theorems/1895d8ff-696d-5def-a778-2051fb37540a

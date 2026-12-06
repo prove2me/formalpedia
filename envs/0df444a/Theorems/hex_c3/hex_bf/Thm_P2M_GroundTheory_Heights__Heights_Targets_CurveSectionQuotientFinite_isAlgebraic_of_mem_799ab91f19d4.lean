@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bf.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_isAlgebraic_of_mem_799ab91f19d4
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_isAlgebraic_of_mem_799ab91f19d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:31:54.400148+00:00
 -- url     : https://prove2.me/theorems/c3bf3d0f-de3a-5c7d-aa81-fdbd32e4122a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e2.Thm_WilliamsonShmoys_triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3
 -- name    : WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T11:40:53.692836+00:00
 -- url     : https://prove2.me/theorems/dce20a20-710b-44dd-8ad7-f418770ab84e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6b.Thm_GlobalTheory_Mem_Col2_TC_intV_coe_eq_inclE_of_T_mem
 -- name    : GlobalTheory.Mem.Col2.TC.intV_coe_eq_inclE_of_T_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:52.309306+00:00
 -- url     : https://prove2.me/theorems/726b2323-2883-5984-9a7e-df5bd726923a

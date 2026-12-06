@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5b.Thm_GlobalTheory_T_exists_orthComplement_unitVector_same_fields
 -- name    : GlobalTheory.T.exists_orthComplement_unitVector_same_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:04.430467+00:00
 -- url     : https://prove2.me/theorems/2f5ba204-0ab0-5651-bb8e-a869cd0a0b35

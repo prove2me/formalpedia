@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d5.Thm_GlobalTheory_Hk3_LabDet_eq_of_split
 -- name    : GlobalTheory.Hk3.LabDet.eq_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:45:44.440714+00:00
 -- url     : https://prove2.me/theorems/cad5aadd-b135-5e2b-a3f0-af2e76b533b5

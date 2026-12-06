@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_25.Thm_GlobalTheory_SymBridge_mem_KO_iff_intAt_isUnit_det
 -- name    : GlobalTheory.SymBridge.mem_KO_iff_intAt_isUnit_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:17.969962+00:00
 -- url     : https://prove2.me/theorems/f525aa9a-74ce-5dc6-85cc-f2bc31c825a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d5.Thm_GlobalTheory_TwInputs_EigModel_eig_twist
 -- name    : GlobalTheory.TwInputs.EigModel.eig_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:20:32.302486+00:00
 -- url     : https://prove2.me/theorems/a7d567d1-43b7-5b0a-a014-8c8b6158bb15

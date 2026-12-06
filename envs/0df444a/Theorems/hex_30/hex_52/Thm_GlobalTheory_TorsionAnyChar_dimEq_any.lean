@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_52.Thm_GlobalTheory_TorsionAnyChar_dimEq_any
 -- name    : GlobalTheory.TorsionAnyChar.dimEq_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:48.026646+00:00
 -- url     : https://prove2.me/theorems/3052beda-9f88-51a8-8a71-35d93b35e6e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_60.Thm_GlobalTheory_RatAnnihF_ratLF_annihilator
 -- name    : GlobalTheory.RatAnnihF.ratLF_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:03:06.641351+00:00
 -- url     : https://prove2.me/theorems/68603ad3-e7f3-5553-b51d-b470105e9636

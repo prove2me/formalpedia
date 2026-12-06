@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_87.Thm_Formalism_L2_FormalSeriesBounds_SelfLinear_aLin_int
 -- name    : Formalism.L2.FormalSeriesBounds.SelfLinear.aLin_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:10:39.426381+00:00
 -- url     : https://prove2.me/theorems/6c873a2a-c2c0-5128-a578-7a93092a5653

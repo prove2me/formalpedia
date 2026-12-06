@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_88.Thm_GlobalTheory_T_weil_pairing_pullback_iff
 -- name    : GlobalTheory.T.weil_pairing_pullback_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:18:50.388374+00:00
 -- url     : https://prove2.me/theorems/2788bcfb-9e11-55c0-9d98-bc4bd2d17aff

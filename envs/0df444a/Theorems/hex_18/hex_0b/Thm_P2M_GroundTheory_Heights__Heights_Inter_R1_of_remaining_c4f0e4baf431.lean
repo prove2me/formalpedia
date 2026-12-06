@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_Inter_R1_of_remaining_c4f0e4baf431
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_R1_of_remaining_c4f0e4baf431
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:39:11.623609+00:00
 -- url     : https://prove2.me/theorems/180bb2bf-f1ff-578f-bf68-df39c3ebb06c

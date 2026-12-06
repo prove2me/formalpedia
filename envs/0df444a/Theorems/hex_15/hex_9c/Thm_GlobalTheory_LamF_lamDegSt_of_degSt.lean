@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9c.Thm_GlobalTheory_LamF_lamDegSt_of_degSt
 -- name    : GlobalTheory.LamF.lamDegSt_of_degSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:22.336497+00:00
 -- url     : https://prove2.me/theorems/159c58b7-b0fb-5ff0-818a-500e67e1cfdf

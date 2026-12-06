@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ce.Thm_GlobalTheory_TrEll_RatClasses_hasCls_of_mapsCls
 -- name    : GlobalTheory.TrEll.RatClasses.hasCls_of_mapsCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:16.180231+00:00
 -- url     : https://prove2.me/theorems/66ceace1-d793-51be-a3ad-38fa2bd14bac

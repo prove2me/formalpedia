@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_35.Thm_Formalism_FourierDecayAlt_P_theorem_A_built
 -- name    : Formalism.FourierDecayAlt.P.theorem_A_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:31.816827+00:00
 -- url     : https://prove2.me/theorems/dd355bcb-3921-51c7-8202-2da44a0215f9

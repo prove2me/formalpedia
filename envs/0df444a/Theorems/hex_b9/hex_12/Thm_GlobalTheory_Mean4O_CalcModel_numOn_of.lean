@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_Mean4O_CalcModel_numOn_of
 -- name    : GlobalTheory.Mean4O.CalcModel.numOn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:49.444694+00:00
 -- url     : https://prove2.me/theorems/b91214a5-1761-5436-b2a1-942205b88d6c

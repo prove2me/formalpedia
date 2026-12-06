@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_17.Thm_Formalism_FourierDecayAlt_P_CutBPEq_thmBpAt_eq_of_shiftR
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.thmBpAt_eq_of_shiftR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:54:32.311478+00:00
 -- url     : https://prove2.me/theorems/6117ea44-73b4-5a68-859a-ce2eaf7ac3f8

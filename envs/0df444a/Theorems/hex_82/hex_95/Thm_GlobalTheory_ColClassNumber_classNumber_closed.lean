@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_95.Thm_GlobalTheory_ColClassNumber_classNumber_closed
 -- name    : GlobalTheory.ColClassNumber.classNumber_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:09:20.344588+00:00
 -- url     : https://prove2.me/theorems/82955da6-7864-52a8-b975-2266101ed39f

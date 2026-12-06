@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_12.Thm_GlobalTheory_T_levelPrimeData_ok_of_trueColumnChoices
 -- name    : GlobalTheory.T.levelPrimeData_ok_of_trueColumnChoices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:02.075511+00:00
 -- url     : https://prove2.me/theorems/d3129565-12db-54f8-946b-0af01d3b848c

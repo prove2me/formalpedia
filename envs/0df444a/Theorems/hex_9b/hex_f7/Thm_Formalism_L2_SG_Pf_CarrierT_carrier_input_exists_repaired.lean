@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f7.Thm_Formalism_L2_SG_Pf_CarrierT_carrier_input_exists_repaired
 -- name    : Formalism.L2.SG.Pf.CarrierT.carrier_input_exists_repaired
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:52.398809+00:00
 -- url     : https://prove2.me/theorems/9bf72d3b-c670-55fb-afcd-c5b79eba1af1

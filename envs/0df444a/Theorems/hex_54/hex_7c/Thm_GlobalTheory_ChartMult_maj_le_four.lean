@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7c.Thm_GlobalTheory_ChartMult_maj_le_four
 -- name    : GlobalTheory.ChartMult.maj_le_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:58:40.696305+00:00
 -- url     : https://prove2.me/theorems/547cf428-8c3a-5425-9ec2-706a2846dc02

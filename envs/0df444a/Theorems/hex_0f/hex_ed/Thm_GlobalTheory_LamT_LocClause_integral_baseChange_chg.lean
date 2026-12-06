@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ed.Thm_GlobalTheory_LamT_LocClause_integral_baseChange_chg
 -- name    : GlobalTheory.LamT.LocClause.integral_baseChange_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:36:55.324863+00:00
 -- url     : https://prove2.me/theorems/0fed0657-8ebb-5fcb-9704-5a391d511267

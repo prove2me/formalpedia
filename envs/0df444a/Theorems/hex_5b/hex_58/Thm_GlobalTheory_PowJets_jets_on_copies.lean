@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_58.Thm_GlobalTheory_PowJets_jets_on_copies
 -- name    : GlobalTheory.PowJets.jets_on_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:01.267307+00:00
 -- url     : https://prove2.me/theorems/5b587ad8-5d1c-58cd-9295-8b2d8ec2fed6

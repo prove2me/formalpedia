@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_75.Thm_GlobalTheory_T_doublingNorm_det_splitPlace_lattice_intersection
 -- name    : GlobalTheory.T.doublingNorm_det_splitPlace_lattice_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:40.126683+00:00
 -- url     : https://prove2.me/theorems/e475fde7-2bbd-5245-8d5f-97fe2c612dc4

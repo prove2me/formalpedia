@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7d.Thm_GlobalTheory_T_tateDual_deRham_and_filZero_dim_all
 -- name    : GlobalTheory.T.tateDual_deRham_and_filZero_dim_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:11.001484+00:00
 -- url     : https://prove2.me/theorems/627d7b3c-4b43-5238-bbf0-10e005a1fbb7

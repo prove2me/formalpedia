@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b4.Thm_GlobalTheory_T_heckeUOperator_rational_invertible_ramifiedForms
 -- name    : GlobalTheory.T.heckeUOperator_rational_invertible_ramifiedForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:24.558925+00:00
 -- url     : https://prove2.me/theorems/83b42a3c-1e92-5536-b2d6-1a8a550580e7

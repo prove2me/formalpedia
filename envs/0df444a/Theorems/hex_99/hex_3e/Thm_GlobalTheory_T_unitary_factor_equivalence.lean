@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3e.Thm_GlobalTheory_T_unitary_factor_equivalence
 -- name    : GlobalTheory.T.unitary_factor_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:33.515723+00:00
 -- url     : https://prove2.me/theorems/993eba04-8d05-55c2-b269-cc28958d2f22

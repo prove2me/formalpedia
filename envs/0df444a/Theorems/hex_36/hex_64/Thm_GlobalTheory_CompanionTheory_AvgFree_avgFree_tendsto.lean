@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_64.Thm_GlobalTheory_CompanionTheory_AvgFree_avgFree_tendsto
 -- name    : GlobalTheory.CompanionTheory.AvgFree.avgFree_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:55:30.716275+00:00
 -- url     : https://prove2.me/theorems/36640f2d-215a-5c13-80f1-2c01e06eaad6

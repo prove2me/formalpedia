@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_97.Thm_GlobalTheory_ArcQ_IntChg_integral_scal
 -- name    : GlobalTheory.ArcQ.IntChg.integral_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:12.619911+00:00
 -- url     : https://prove2.me/theorems/ff976a8b-7fe8-5310-a5eb-60a45be7b1b3

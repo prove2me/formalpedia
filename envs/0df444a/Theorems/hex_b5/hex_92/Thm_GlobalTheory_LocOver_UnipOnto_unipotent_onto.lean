@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_92.Thm_GlobalTheory_LocOver_UnipOnto_unipotent_onto
 -- name    : GlobalTheory.LocOver.UnipOnto.unipotent_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:12.674989+00:00
 -- url     : https://prove2.me/theorems/b5926f6a-5a57-5b04-912d-0fff4874400c

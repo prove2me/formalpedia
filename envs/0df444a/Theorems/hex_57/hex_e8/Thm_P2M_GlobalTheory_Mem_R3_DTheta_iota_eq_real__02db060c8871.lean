@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e8.Thm_P2M_GlobalTheory_Mem_R3_DTheta_iota_eq_real__02db060c8871
 -- name    : P2M_GlobalTheory_Mem_R3_DTheta_iota_eq_real__02db060c8871
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:24.72524+00:00
 -- url     : https://prove2.me/theorems/57e86d1b-f887-5ed0-95c8-f94a579525eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_92.Thm_GlobalTheory_TypeAsm_fr_indep
 -- name    : GlobalTheory.TypeAsm.fr_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:51.128486+00:00
 -- url     : https://prove2.me/theorems/6c9227de-948a-5520-af77-92811568cf05

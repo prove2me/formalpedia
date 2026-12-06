@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b5.Thm_GlobalTheory_St_G_FirstFactorFrame_fst_dual
 -- name    : GlobalTheory.St.G.FirstFactorFrame.fst_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:57.859479+00:00
 -- url     : https://prove2.me/theorems/93b5625d-9f97-57a3-8557-6b651238e4b3

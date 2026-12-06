@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2d.Thm_GlobalTheory_T_xiQuotient_invariants_lift_rationally
 -- name    : GlobalTheory.T.xiQuotient_invariants_lift_rationally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:56.972399+00:00
 -- url     : https://prove2.me/theorems/f42dd16d-c541-5f03-bafd-ddd95adc3c01

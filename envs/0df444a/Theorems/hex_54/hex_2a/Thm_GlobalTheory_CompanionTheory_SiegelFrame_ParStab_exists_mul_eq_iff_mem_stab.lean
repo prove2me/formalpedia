@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2a.Thm_GlobalTheory_CompanionTheory_SiegelFrame_ParStab_exists_mul_eq_iff_mem_stab
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.ParStab.exists_mul_eq_iff_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:25:58.648398+00:00
 -- url     : https://prove2.me/theorems/542aa99d-2436-5b4f-a4b4-b557cc5cea3b

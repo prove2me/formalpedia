@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_74.Thm_GlobalTheory_LatVacSign_heisO_finRat_sign
 -- name    : GlobalTheory.LatVacSign.heisO_finRat_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:45:03.609754+00:00
 -- url     : https://prove2.me/theorems/fe74bf73-98aa-545d-9e91-55a8141ac5e6

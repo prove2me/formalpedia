@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_72.Thm_GlobalTheory_AmplitudeConst_prod_normSq_eq
 -- name    : GlobalTheory.AmplitudeConst.prod_normSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:39:20.241819+00:00
 -- url     : https://prove2.me/theorems/a472f16b-e32b-5499-9ca7-0a519b11b57f

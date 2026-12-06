@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1c.Thm_GlobalTheory_InvTranspose_divInd_theta
 -- name    : GlobalTheory.InvTranspose.divInd_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:19.066191+00:00
 -- url     : https://prove2.me/theorems/ae1c284f-ac5b-5e91-bb11-2e0d987f4d61

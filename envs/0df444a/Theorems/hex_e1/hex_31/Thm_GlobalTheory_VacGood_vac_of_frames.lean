@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_31.Thm_GlobalTheory_VacGood_vac_of_frames
 -- name    : GlobalTheory.VacGood.vac_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:51.402469+00:00
 -- url     : https://prove2.me/theorems/e1310a09-b77e-51b8-81d3-325e194905b5

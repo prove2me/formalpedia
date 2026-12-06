@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fe.Thm_GlobalTheory_Mem_TorsionDegree_finrank_torsionField_le
 -- name    : GlobalTheory.Mem.TorsionDegree.finrank_torsionField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:00:24.976423+00:00
 -- url     : https://prove2.me/theorems/41fe8b4f-9e86-5fa4-9054-151c2b93ad61

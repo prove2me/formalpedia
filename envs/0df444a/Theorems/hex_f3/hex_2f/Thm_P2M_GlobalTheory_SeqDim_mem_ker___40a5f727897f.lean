@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2f.Thm_P2M_GlobalTheory_SeqDim_mem_ker___40a5f727897f
 -- name    : P2M_GlobalTheory_SeqDim_mem_ker___40a5f727897f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:39.945957+00:00
 -- url     : https://prove2.me/theorems/f32f1d9c-28dd-5684-9eb6-b076bcb39da4

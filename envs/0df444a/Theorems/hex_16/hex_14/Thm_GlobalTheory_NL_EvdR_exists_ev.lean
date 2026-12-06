@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_14.Thm_GlobalTheory_NL_EvdR_exists_ev
 -- name    : GlobalTheory.NL.EvdR.exists_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:11.460258+00:00
 -- url     : https://prove2.me/theorems/16145875-4914-5596-b70b-84a350db5faf

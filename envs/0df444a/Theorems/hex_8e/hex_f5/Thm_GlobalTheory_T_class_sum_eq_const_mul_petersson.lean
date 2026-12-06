@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f5.Thm_GlobalTheory_T_class_sum_eq_const_mul_petersson
 -- name    : GlobalTheory.T.class_sum_eq_const_mul_petersson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:51.530478+00:00
 -- url     : https://prove2.me/theorems/8ef56496-113d-5b41-ad38-0a3cafa2ffbb

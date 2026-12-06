@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e1.Thm_GlobalTheory_CompanionTheory_GE_TwGen_mem_twSecs_of_mem_twPow
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.mem_twSecs_of_mem_twPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:33.585478+00:00
 -- url     : https://prove2.me/theorems/01e1ba87-3752-557e-be4c-3eeee71c5ea6

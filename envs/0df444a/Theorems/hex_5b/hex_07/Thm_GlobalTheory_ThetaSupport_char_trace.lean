@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_07.Thm_GlobalTheory_ThetaSupport_char_trace
 -- name    : GlobalTheory.ThetaSupport.char_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:45.103486+00:00
 -- url     : https://prove2.me/theorems/5b079d1e-38dc-5add-b6f2-852d0ef9fa64

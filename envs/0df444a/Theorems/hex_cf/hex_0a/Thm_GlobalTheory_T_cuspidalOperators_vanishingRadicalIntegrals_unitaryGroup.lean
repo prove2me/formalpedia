@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0a.Thm_GlobalTheory_T_cuspidalOperators_vanishingRadicalIntegrals_unitaryGroup
 -- name    : GlobalTheory.T.cuspidalOperators_vanishingRadicalIntegrals_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:44:22.517733+00:00
 -- url     : https://prove2.me/theorems/cf0a9951-2d28-5fec-9657-0c4f99f4f7f7

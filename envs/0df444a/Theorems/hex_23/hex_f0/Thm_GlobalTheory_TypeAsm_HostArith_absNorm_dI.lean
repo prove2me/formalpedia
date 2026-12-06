@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f0.Thm_GlobalTheory_TypeAsm_HostArith_absNorm_dI
 -- name    : GlobalTheory.TypeAsm.HostArith.absNorm_dI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:47:58.710183+00:00
 -- url     : https://prove2.me/theorems/23f09a46-7275-53fb-825f-bb2813754963

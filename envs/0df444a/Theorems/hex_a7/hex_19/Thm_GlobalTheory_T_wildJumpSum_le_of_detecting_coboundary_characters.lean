@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_19.Thm_GlobalTheory_T_wildJumpSum_le_of_detecting_coboundary_characters
 -- name    : GlobalTheory.T.wildJumpSum_le_of_detecting_coboundary_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:55.197989+00:00
 -- url     : https://prove2.me/theorems/a71944f1-5e78-5609-adef-e88922697b9e

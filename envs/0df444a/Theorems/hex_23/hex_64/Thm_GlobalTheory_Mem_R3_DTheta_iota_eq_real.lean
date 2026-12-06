@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_64.Thm_GlobalTheory_Mem_R3_DTheta_iota_eq_real
 -- name    : GlobalTheory.Mem.R3.DTheta.iota_eq_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:03.475736+00:00
 -- url     : https://prove2.me/theorems/23640d6d-6f00-5db0-9065-29b24b79d431

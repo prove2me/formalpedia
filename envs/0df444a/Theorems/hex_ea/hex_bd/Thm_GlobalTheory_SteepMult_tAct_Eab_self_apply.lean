@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_bd.Thm_GlobalTheory_SteepMult_tAct_Eab_self_apply
 -- name    : GlobalTheory.SteepMult.tAct_Eab_self_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:57.245362+00:00
 -- url     : https://prove2.me/theorems/eabd2f9a-21fe-51d2-b0c6-e7b94310f69f

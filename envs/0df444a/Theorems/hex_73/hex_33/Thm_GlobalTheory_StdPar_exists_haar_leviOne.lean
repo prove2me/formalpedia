@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_33.Thm_GlobalTheory_StdPar_exists_haar_leviOne
 -- name    : GlobalTheory.StdPar.exists_haar_leviOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:56.947898+00:00
 -- url     : https://prove2.me/theorems/7333f8f6-3d96-5c63-91dc-3bd1fec4d334

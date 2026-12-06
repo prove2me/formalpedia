@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_41.Thm_DiscreteGroups_sglob_DzType_Kon_named_family
 -- name    : DiscreteGroups.sglob.DzType.Kon.named_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:26.130545+00:00
 -- url     : https://prove2.me/theorems/0b4177c6-56ee-5e14-bbd8-3d0d32ad5c68

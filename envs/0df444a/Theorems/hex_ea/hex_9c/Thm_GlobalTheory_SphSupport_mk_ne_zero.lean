@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9c.Thm_GlobalTheory_SphSupport_mk_ne_zero
 -- name    : GlobalTheory.SphSupport.mk_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:08.819321+00:00
 -- url     : https://prove2.me/theorems/ea9c3fa8-96a1-5eaa-ae3d-16db3494f712

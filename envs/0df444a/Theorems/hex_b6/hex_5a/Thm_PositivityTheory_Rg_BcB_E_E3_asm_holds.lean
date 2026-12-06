@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5a.Thm_PositivityTheory_Rg_BcB_E_E3_asm_holds
 -- name    : PositivityTheory.Rg.BcB.E.E3.asm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:00:11.272431+00:00
 -- url     : https://prove2.me/theorems/b65a39cd-ffbe-5407-8d29-805375656127

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_77.Thm_Formalism_FourierDecayAlt_P_left_fubini_normalized_tower
 -- name    : Formalism.FourierDecayAlt.P.left_fubini_normalized_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:03.413773+00:00
 -- url     : https://prove2.me/theorems/677765b6-04e0-57fb-89d8-ca415b48a885

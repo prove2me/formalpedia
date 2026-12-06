@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b0.Thm_GlobalTheory_T_global_graph_eq_of_local_iota_agree
 -- name    : GlobalTheory.T.global_graph_eq_of_local_iota_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:28.372815+00:00
 -- url     : https://prove2.me/theorems/b9b09af4-ffd7-518b-9548-bc2d3f1e2906

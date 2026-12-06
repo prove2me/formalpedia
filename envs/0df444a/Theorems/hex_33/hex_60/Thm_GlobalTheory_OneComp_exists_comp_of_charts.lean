@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_60.Thm_GlobalTheory_OneComp_exists_comp_of_charts
 -- name    : GlobalTheory.OneComp.exists_comp_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:33:51.005052+00:00
 -- url     : https://prove2.me/theorems/3360031a-2d16-5070-a80c-719890022efd

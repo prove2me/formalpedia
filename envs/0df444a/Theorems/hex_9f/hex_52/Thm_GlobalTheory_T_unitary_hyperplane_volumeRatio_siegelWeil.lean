@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_52.Thm_GlobalTheory_T_unitary_hyperplane_volumeRatio_siegelWeil
 -- name    : GlobalTheory.T.unitary_hyperplane_volumeRatio_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:20:20.017438+00:00
 -- url     : https://prove2.me/theorems/9f52f2d8-441c-588a-962e-dccf1db80de6

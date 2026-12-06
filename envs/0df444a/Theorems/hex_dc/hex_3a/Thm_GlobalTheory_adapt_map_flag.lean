@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_3a.Thm_GlobalTheory_adapt_map_flag
 -- name    : GlobalTheory.adapt_map_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:38.250053+00:00
 -- url     : https://prove2.me/theorems/dc3a8028-a84b-5e88-9797-4f34e5dde4f1

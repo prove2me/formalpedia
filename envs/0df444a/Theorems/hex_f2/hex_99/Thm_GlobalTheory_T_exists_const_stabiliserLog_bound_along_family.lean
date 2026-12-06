@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_99.Thm_GlobalTheory_T_exists_const_stabiliserLog_bound_along_family
 -- name    : GlobalTheory.T.exists_const_stabiliserLog_bound_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:38.876253+00:00
 -- url     : https://prove2.me/theorems/f29992c6-93dd-5f03-b90c-99b8c33d58df

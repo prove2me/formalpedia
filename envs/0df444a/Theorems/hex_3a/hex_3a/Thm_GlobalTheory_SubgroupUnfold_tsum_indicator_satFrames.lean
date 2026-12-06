@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3a.Thm_GlobalTheory_SubgroupUnfold_tsum_indicator_satFrames
 -- name    : GlobalTheory.SubgroupUnfold.tsum_indicator_satFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:31.057494+00:00
 -- url     : https://prove2.me/theorems/3a3a7bff-7ca9-560f-84e7-432f659033cf

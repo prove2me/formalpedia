@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9c.Thm_GlobalTheory_T_exists_thetaVectorFamily_of_curveDatum
 -- name    : GlobalTheory.T.exists_thetaVectorFamily_of_curveDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:02.901705+00:00
 -- url     : https://prove2.me/theorems/959c3235-822c-59cb-b65d-65b4f88dfa5c

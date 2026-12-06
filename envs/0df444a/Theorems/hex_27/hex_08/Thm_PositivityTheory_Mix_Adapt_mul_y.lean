@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_08.Thm_PositivityTheory_Mix_Adapt_mul_y
 -- name    : PositivityTheory.Mix.Adapt.mul_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:01.323088+00:00
 -- url     : https://prove2.me/theorems/27082b8f-b294-59e8-9d30-8dd8725f11f5

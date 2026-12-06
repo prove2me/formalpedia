@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_70.Thm_GlobalTheory_SymBridge_TopAgree_intAt_div
 -- name    : GlobalTheory.SymBridge.TopAgree.intAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:00.312185+00:00
 -- url     : https://prove2.me/theorems/0670920c-c2f5-57d0-84bb-71a4700c0353

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8a.Thm_GlobalTheory_T_splitThetaGrid_isAdmissible_flipTensor
 -- name    : GlobalTheory.T.splitThetaGrid_isAdmissible_flipTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:18:04.439916+00:00
 -- url     : https://prove2.me/theorems/5f8a2952-a152-5e36-9760-0f8e921dd7b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cf.Thm_GlobalTheory_T_moduli_level_quotient_by_finite_group
 -- name    : GlobalTheory.T.moduli_level_quotient_by_finite_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:48:36.246594+00:00
 -- url     : https://prove2.me/theorems/becf05c1-984b-434e-bb9b-6cd61fb3ff61

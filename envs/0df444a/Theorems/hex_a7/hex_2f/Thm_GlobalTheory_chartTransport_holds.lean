@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2f.Thm_GlobalTheory_chartTransport_holds
 -- name    : GlobalTheory.chartTransport_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:41:54.514488+00:00
 -- url     : https://prove2.me/theorems/a72fac28-2bd4-54a1-bf8d-0921584c3212

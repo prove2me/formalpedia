@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_67.Thm_GlobalTheory_JetBlock_normSq_eq
 -- name    : GlobalTheory.JetBlock.normSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:23.261657+00:00
 -- url     : https://prove2.me/theorems/aa676d97-6ed2-5339-a44f-862e4383a6c5

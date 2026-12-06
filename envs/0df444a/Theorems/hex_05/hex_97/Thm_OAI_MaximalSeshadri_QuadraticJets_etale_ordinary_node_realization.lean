@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_97.Thm_OAI_MaximalSeshadri_QuadraticJets_etale_ordinary_node_realization
 -- name    : OAI.MaximalSeshadri.QuadraticJets.etale_ordinary_node_realization
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:09:57.799503+00:00
 -- url     : https://prove2.me/theorems/0597ec09-a2c5-49c9-9de7-15bf7733eba5

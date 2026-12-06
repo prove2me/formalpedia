@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bf.Thm_GlobalTheory_T_zarhinProjectiveModel_of_semistableReduction
 -- name    : GlobalTheory.T.zarhinProjectiveModel_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:52.14592+00:00
 -- url     : https://prove2.me/theorems/53bf5898-a0a4-5abd-89fa-6f37a851198b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_45.Thm_GlobalTheory_UT_ThetaAverage_sumV_average
 -- name    : GlobalTheory.UT.ThetaAverage.sumV_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:29.589131+00:00
 -- url     : https://prove2.me/theorems/aa45dd27-8f6a-5856-81f9-047de4af399f

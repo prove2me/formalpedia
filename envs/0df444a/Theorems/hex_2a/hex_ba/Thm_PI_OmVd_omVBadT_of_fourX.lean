@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ba.Thm_PI_OmVd_omVBadT_of_fourX
 -- name    : PI.OmVd.omVBadT_of_fourX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:12.892103+00:00
 -- url     : https://prove2.me/theorems/2abae4be-3e6b-5bdc-a5b3-118ec2655003

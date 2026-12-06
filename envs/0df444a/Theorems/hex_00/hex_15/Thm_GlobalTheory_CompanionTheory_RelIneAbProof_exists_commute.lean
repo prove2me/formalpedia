@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_15.Thm_GlobalTheory_CompanionTheory_RelIneAbProof_exists_commute
 -- name    : GlobalTheory.CompanionTheory.RelIneAbProof.exists_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:07.677627+00:00
 -- url     : https://prove2.me/theorems/00152b71-7c06-51fb-88f7-cf999cedc2ce

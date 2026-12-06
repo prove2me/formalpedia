@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fe.Thm_GlobalTheory_ZM_exists_tObj_of_veryDense
 -- name    : GlobalTheory.ZM.exists_tObj_of_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:17:46.854154+00:00
 -- url     : https://prove2.me/theorems/f1fe24c2-2d3e-5a64-944e-157c8bf28f8a

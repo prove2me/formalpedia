@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_87.Thm_GlobalTheory_ChiGridModel_exists_line
 -- name    : GlobalTheory.ChiGridModel.exists_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:11.605983+00:00
 -- url     : https://prove2.me/theorems/8e8770ab-a74a-54d0-a14b-7a80a5fb3021

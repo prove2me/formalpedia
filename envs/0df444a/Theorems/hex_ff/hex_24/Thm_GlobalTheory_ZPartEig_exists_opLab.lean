@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_24.Thm_GlobalTheory_ZPartEig_exists_opLab
 -- name    : GlobalTheory.ZPartEig.exists_opLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:57.943586+00:00
 -- url     : https://prove2.me/theorems/ff243343-b13c-5026-b15c-ca6767403543

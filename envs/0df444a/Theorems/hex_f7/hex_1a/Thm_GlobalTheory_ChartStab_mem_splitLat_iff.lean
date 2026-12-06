@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1a.Thm_GlobalTheory_ChartStab_mem_splitLat_iff
 -- name    : GlobalTheory.ChartStab.mem_splitLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:53:47.001857+00:00
 -- url     : https://prove2.me/theorems/f71a3fbd-03c4-548b-818b-06b5762d02dd

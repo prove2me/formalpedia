@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_27.Thm_GlobalTheory_T_row_lattices_same_inner_differ_by_rational_unipotent
 -- name    : GlobalTheory.T.row_lattices_same_inner_differ_by_rational_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:32:11.221988+00:00
 -- url     : https://prove2.me/theorems/bf27f4e6-1908-5a7c-949f-1897e19e6ad7

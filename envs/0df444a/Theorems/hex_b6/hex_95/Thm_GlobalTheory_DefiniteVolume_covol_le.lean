@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_95.Thm_GlobalTheory_DefiniteVolume_covol_le
 -- name    : GlobalTheory.DefiniteVolume.covol_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:36:34.922109+00:00
 -- url     : https://prove2.me/theorems/b6955b73-d6c3-51db-8934-d7bf0ba034d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7e.Thm_P2M_GlobalTheory_BKLim_WApprox____lt_one_3f3d979cc2f7
 -- name    : P2M_GlobalTheory_BKLim_WApprox____lt_one_3f3d979cc2f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:41.128853+00:00
 -- url     : https://prove2.me/theorems/f47ed81d-2621-5f47-b9c8-e39191893863

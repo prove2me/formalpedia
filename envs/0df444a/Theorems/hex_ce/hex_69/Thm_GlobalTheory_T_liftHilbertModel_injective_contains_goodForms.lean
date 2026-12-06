@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_69.Thm_GlobalTheory_T_liftHilbertModel_injective_contains_goodForms
 -- name    : GlobalTheory.T.liftHilbertModel_injective_contains_goodForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:49.807769+00:00
 -- url     : https://prove2.me/theorems/ce694228-e658-5903-a71e-ec0a643621c9

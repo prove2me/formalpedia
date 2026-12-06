@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_56.Thm_GlobalTheory_exists_nonneg_const_discriminant_term_le_budget_family
 -- name    : GlobalTheory.exists_nonneg_const_discriminant_term_le_budget_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:54.991103+00:00
 -- url     : https://prove2.me/theorems/77562c40-195d-5c06-a88b-89878e9cb639

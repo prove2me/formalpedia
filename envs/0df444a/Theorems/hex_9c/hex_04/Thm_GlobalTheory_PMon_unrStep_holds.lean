@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_04.Thm_GlobalTheory_PMon_unrStep_holds
 -- name    : GlobalTheory.PMon.unrStep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:18.53503+00:00
 -- url     : https://prove2.me/theorems/9c0403dd-8c06-567d-8e88-bf26e907b647

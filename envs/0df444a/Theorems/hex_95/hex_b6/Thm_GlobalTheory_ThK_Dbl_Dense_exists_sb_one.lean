@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b6.Thm_GlobalTheory_ThK_Dbl_Dense_exists_sb_one
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_sb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:34:26.675156+00:00
 -- url     : https://prove2.me/theorems/95b61b9f-e0ae-5a96-9fb6-5b3399f52a10

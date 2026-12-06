@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_21.Thm_GlobalTheory_SumRepAdd_wd_sum_above
 -- name    : GlobalTheory.SumRepAdd.wd_sum_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:12.515352+00:00
 -- url     : https://prove2.me/theorems/8a21b55f-458a-5415-846a-bf74a0d65115

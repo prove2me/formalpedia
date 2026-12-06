@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e7.Thm_GlobalTheory_T_complete_module_noetherian_realization
 -- name    : GlobalTheory.T.complete_module_noetherian_realization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:17.324559+00:00
 -- url     : https://prove2.me/theorems/d5e78552-8955-500e-b203-d1178e2b7731

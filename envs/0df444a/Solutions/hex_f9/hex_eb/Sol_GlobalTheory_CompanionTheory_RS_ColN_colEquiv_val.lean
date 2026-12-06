@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.RS.ColN.colEquiv_val
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-05T20:48:05.269497+00:00
+-- url     : https://prove2.me/submissions/9b52b109-bb65-47ca-adf1-8d5a6e51e64b
+
+import Mathlib
+import Definitions.hex_d7.hex_2f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_ColumnConjugationMeasure
+import Definitions.hex_e1.hex_b1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeasurableInnerIBlkU
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open GlobalTheory.CuspGeneric GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.DiscSpec PositivityTheory.jumpWindows PositivityTheory.RgJS
+open GroundTheory.Automorphic GroundTheory.Automorphic.FourierWhittaker GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.Spherical
+open scoped ENNReal ComplexConjugate
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.RS GlobalTheory.CompanionTheory.RS.ColN
+open PositivityTheory.AdelicQuotientData
+variable {E : Type} [Field E] [NumberField E] {k : ℕ}
+namespace GlobalTheory.CompanionTheory.RS.ColN
+theorem _root_.solution (m : ℕ) (c : UnipotentBlockColumnIndex k m m → E) (γ : ({γ | GlobalTheory m γ} : Set (GL (Fin k) E))) :
+    (colEquiv m (c, γ)).1 = blkU c * γ.1 := rfl
+end GlobalTheory.CompanionTheory.RS.ColN

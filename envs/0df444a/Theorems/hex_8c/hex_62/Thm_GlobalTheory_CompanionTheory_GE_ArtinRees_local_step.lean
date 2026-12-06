@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_62.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_local_step
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.local_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:45.171859+00:00
 -- url     : https://prove2.me/theorems/8c62137c-8e48-5a1a-b7e7-7f7aac6577c5

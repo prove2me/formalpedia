@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2b.Thm_GlobalTheory_InvariantLift_invariants_lift
 -- name    : GlobalTheory.InvariantLift.invariants_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:19.669047+00:00
 -- url     : https://prove2.me/theorems/1a2b2a32-c41e-5a50-a5fc-c433fd937b87

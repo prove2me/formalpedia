@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_32.Thm_GlobalTheory_LocalApprox_exists_local_approx
 -- name    : GlobalTheory.LocalApprox.exists_local_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:51.002251+00:00
 -- url     : https://prove2.me/theorems/6f328908-f594-5c84-94e2-d77df29d89b5

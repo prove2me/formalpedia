@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_53.Thm_GlobalTheory_FlagZ_Plane_height_eq_zero_off_chart
 -- name    : GlobalTheory.FlagZ.Plane.height_eq_zero_off_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:17.529618+00:00
 -- url     : https://prove2.me/theorems/345348af-fd5c-59b6-b943-336629681d8a

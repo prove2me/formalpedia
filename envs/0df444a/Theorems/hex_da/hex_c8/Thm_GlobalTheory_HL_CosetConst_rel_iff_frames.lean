@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c8.Thm_GlobalTheory_HL_CosetConst_rel_iff_frames
 -- name    : GlobalTheory.HL.CosetConst.rel_iff_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:09:30.838693+00:00
 -- url     : https://prove2.me/theorems/dac889e6-83f9-560c-81ca-4bdf596c1352

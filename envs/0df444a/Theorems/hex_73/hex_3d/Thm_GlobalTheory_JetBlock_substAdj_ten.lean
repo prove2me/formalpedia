@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3d.Thm_GlobalTheory_JetBlock_substAdj_ten
 -- name    : GlobalTheory.JetBlock.substAdj_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:17.085008+00:00
 -- url     : https://prove2.me/theorems/733d90ab-34a9-52e4-be59-66cf21d399ae

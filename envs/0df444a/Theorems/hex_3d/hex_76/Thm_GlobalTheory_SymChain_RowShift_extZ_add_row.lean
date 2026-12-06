@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_76.Thm_GlobalTheory_SymChain_RowShift_extZ_add_row
 -- name    : GlobalTheory.SymChain.RowShift.extZ_add_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:58.765571+00:00
 -- url     : https://prove2.me/theorems/3d762ac3-01c5-5fa6-81c7-abd5e6216b0c

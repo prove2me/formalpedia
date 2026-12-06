@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_88.Thm_ParallelLotteries_lemma_7
 -- name    : ParallelLotteries.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:36:53.822761+00:00
 -- url     : https://prove2.me/theorems/d988c42b-4ed4-4e7c-8baf-37284212a12c

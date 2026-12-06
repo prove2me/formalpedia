@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b1.Thm_GlobalTheory_TraceIncl_exists_w0C_eq
 -- name    : GlobalTheory.TraceIncl.exists_w0C_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:12.549304+00:00
 -- url     : https://prove2.me/theorems/8fb1ee57-326f-5a4a-9260-c7e9573fbd5e

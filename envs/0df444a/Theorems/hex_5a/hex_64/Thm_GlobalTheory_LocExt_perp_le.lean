@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_64.Thm_GlobalTheory_LocExt_perp_le
 -- name    : GlobalTheory.LocExt.perp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:47.977526+00:00
 -- url     : https://prove2.me/theorems/5a64bd35-16d3-5e43-8353-843612f175b2

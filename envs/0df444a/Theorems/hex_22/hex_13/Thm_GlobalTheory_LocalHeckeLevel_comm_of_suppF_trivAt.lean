@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_13.Thm_GlobalTheory_LocalHeckeLevel_comm_of_suppF_trivAt
 -- name    : GlobalTheory.LocalHeckeLevel.comm_of_suppF_trivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:13.243755+00:00
 -- url     : https://prove2.me/theorems/2213e125-8a7d-5246-a436-9a7497606a8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b4.Thm_GlobalTheory_T_admissibleComplementTwo_along_family
 -- name    : GlobalTheory.T.admissibleComplementTwo_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:04.423596+00:00
 -- url     : https://prove2.me/theorems/2ab4de4f-4a69-5483-a503-30ec66e08b77

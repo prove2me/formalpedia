@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0e.Thm_GlobalTheory_LabEq_isLab_W_iff
 -- name    : GlobalTheory.LabEq.isLab_W_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:51:11.8488+00:00
 -- url     : https://prove2.me/theorems/4c0e6515-4708-59e3-b343-de575d25a6b3

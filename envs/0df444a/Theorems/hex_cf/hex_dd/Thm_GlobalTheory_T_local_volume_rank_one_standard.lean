@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dd.Thm_GlobalTheory_T_local_volume_rank_one_standard
 -- name    : GlobalTheory.T.local_volume_rank_one_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:19:58.890829+00:00
 -- url     : https://prove2.me/theorems/cfddf296-ca2e-588c-b1c2-1b38fa1e5e6c

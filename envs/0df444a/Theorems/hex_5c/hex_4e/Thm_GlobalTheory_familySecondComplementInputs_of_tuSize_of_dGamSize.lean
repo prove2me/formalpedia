@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4e.Thm_GlobalTheory_familySecondComplementInputs_of_tuSize_of_dGamSize
 -- name    : GlobalTheory.familySecondComplementInputs_of_tuSize_of_dGamSize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:06.621987+00:00
 -- url     : https://prove2.me/theorems/5c4e3758-02c1-5a4a-a033-cdf6aec6ec2a

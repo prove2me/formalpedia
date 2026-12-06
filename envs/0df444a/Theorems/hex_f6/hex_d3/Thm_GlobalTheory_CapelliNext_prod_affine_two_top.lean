@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d3.Thm_GlobalTheory_CapelliNext_prod_affine_two_top
 -- name    : GlobalTheory.CapelliNext.prod_affine_two_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:45.607299+00:00
 -- url     : https://prove2.me/theorems/f6d34352-bedc-5639-9dc9-1037011d79da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2c.Thm_GlobalTheory_TieLat_tie_AA_fg
 -- name    : GlobalTheory.TieLat.tie_AA_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:03.254188+00:00
 -- url     : https://prove2.me/theorems/d92c500b-b302-5f06-8048-03d8ea71a67f

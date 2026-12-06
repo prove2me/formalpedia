@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c8.Thm_GlobalTheory_T_local_rank_one_zero_fibre_volume
 -- name    : GlobalTheory.T.local_rank_one_zero_fibre_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:53:12.06195+00:00
 -- url     : https://prove2.me/theorems/98c81c10-0f32-5223-b86b-e0689573d94a

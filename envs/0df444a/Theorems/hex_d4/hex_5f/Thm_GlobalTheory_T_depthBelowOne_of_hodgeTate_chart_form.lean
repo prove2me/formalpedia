@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5f.Thm_GlobalTheory_T_depthBelowOne_of_hodgeTate_chart_form
 -- name    : GlobalTheory.T.depthBelowOne_of_hodgeTate_chart_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:27.593619+00:00
 -- url     : https://prove2.me/theorems/d45f152b-8e8a-5f58-8f2b-5d90b9c98b59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_16.Thm_GlobalTheory_IdTorus_mat_eq_of_isIdTorusElt
 -- name    : GlobalTheory.IdTorus.mat_eq_of_isIdTorusElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:48.434961+00:00
 -- url     : https://prove2.me/theorems/3316dcc0-c9fb-5754-92a1-265a3878aadc

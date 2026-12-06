@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8c.Thm_Formalism_L2_PairingIndexBounds_Ent_pending_tuple_admissible
 -- name    : Formalism.L2.PairingIndexBounds.Ent.pending_tuple_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:47:08.835337+00:00
 -- url     : https://prove2.me/theorems/d58c8f4c-fca0-5904-aa02-0474c6091da5

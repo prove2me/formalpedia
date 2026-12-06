@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cf.Thm_GlobalTheory_IntegralPull_exists_unif_of_split
 -- name    : GlobalTheory.IntegralPull.exists_unif_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:25:33.310657+00:00
 -- url     : https://prove2.me/theorems/14cffb01-d691-5a0f-84ce-b53e27ddea39

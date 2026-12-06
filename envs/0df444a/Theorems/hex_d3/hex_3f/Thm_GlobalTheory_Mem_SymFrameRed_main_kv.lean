@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3f.Thm_GlobalTheory_Mem_SymFrameRed_main_kv
 -- name    : GlobalTheory.Mem.SymFrameRed.main_kv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:57:15.316827+00:00
 -- url     : https://prove2.me/theorems/d33f3ac4-7f40-5ed5-8376-8496db1e0ff9

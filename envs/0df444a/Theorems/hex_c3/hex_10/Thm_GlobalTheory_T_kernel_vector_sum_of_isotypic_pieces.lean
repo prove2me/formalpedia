@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_10.Thm_GlobalTheory_T_kernel_vector_sum_of_isotypic_pieces
 -- name    : GlobalTheory.T.kernel_vector_sum_of_isotypic_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:16.732421+00:00
 -- url     : https://prove2.me/theorems/c3102dbf-ded1-5dad-b15b-c22ad948b99e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_17.Thm_GlobalTheory_T_germ_symmetricTranslate_fibre_eq_model
 -- name    : GlobalTheory.T.germ_symmetricTranslate_fibre_eq_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:02.51865+00:00
 -- url     : https://prove2.me/theorems/e7177ffc-e9ed-5efb-903e-14eec40b0fd5

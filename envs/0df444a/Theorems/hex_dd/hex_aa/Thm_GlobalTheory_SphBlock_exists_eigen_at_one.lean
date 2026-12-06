@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_aa.Thm_GlobalTheory_SphBlock_exists_eigen_at_one
 -- name    : GlobalTheory.SphBlock.exists_eigen_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:59:05.673425+00:00
 -- url     : https://prove2.me/theorems/ddaa83d5-134e-53db-82b3-7836da4d187b

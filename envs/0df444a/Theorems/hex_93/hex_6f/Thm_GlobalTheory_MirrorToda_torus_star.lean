@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6f.Thm_GlobalTheory_MirrorToda_torus_star
 -- name    : GlobalTheory.MirrorToda.torus_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:02.088517+00:00
 -- url     : https://prove2.me/theorems/936fcd43-5503-51ad-9f32-e9cbd17611a5

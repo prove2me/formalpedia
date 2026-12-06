@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d2.Thm_GlobalTheory_HeightCounting_FormsStep_hkB_charpoly_splits
 -- name    : GlobalTheory.HeightCounting.FormsStep.hkB_charpoly_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:54.003313+00:00
 -- url     : https://prove2.me/theorems/bcd27418-a161-5a89-aead-744ca1ec2d2f

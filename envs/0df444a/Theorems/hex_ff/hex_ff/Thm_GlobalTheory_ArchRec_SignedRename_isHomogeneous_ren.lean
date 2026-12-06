@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ff.Thm_GlobalTheory_ArchRec_SignedRename_isHomogeneous_ren
 -- name    : GlobalTheory.ArchRec.SignedRename.isHomogeneous_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:11:00.289183+00:00
 -- url     : https://prove2.me/theorems/ffff9657-37bb-5242-80b7-92a6d3229ef7

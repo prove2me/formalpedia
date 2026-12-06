@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_2a.Thm_GlobalTheory_RowsOrb_Basic_lmap_basic
 -- name    : GlobalTheory.RowsOrb.Basic.lmap_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:24.984362+00:00
 -- url     : https://prove2.me/theorems/3d2adb52-248e-55eb-8c65-3eb3b25e6a59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cc.Thm_GlobalTheory_T_torusOperator_eigen_of_expansion_single_class
 -- name    : GlobalTheory.T.torusOperator_eigen_of_expansion_single_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:48:15.580947+00:00
 -- url     : https://prove2.me/theorems/2bcce717-1e2e-5ee4-8e9d-6f4721a873ae

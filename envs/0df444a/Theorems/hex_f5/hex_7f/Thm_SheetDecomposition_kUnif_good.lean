@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7f.Thm_SheetDecomposition_kUnif_good
 -- name    : SheetDecomposition.kUnif_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:17:15.907361+00:00
 -- url     : https://prove2.me/theorems/f57fce29-2126-57a1-8ea4-6310c21b5040

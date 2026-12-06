@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2f.Thm_GlobalTheory_T_exists_tau_component_frame_of_lattice
 -- name    : GlobalTheory.T.exists_tau_component_frame_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:33.380403+00:00
 -- url     : https://prove2.me/theorems/902f546c-68ec-50c4-acb2-55bd3e06385d

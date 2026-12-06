@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d7.Thm_GlobalTheory_SteepMult_section1_mem_orthogonal_ker
 -- name    : GlobalTheory.SteepMult.section1_mem_orthogonal_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:25.605974+00:00
 -- url     : https://prove2.me/theorems/55d750f5-3166-5188-9d60-3be4023b49af

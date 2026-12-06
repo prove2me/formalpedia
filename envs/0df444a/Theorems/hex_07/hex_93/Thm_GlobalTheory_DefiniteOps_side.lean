@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_93.Thm_GlobalTheory_DefiniteOps_side
 -- name    : GlobalTheory.DefiniteOps.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:43:13.540774+00:00
 -- url     : https://prove2.me/theorems/07930126-3761-5be5-87e5-dae3493c50d3

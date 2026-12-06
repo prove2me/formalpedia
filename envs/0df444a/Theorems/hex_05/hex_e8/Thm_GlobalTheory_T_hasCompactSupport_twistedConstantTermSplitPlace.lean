@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e8.Thm_GlobalTheory_T_hasCompactSupport_twistedConstantTermSplitPlace
 -- name    : GlobalTheory.T.hasCompactSupport_twistedConstantTermSplitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:26.086062+00:00
 -- url     : https://prove2.me/theorems/05e815a8-c47e-510d-b132-ba18e6304361

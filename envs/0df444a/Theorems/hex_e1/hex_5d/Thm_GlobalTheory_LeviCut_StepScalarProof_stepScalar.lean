@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5d.Thm_GlobalTheory_LeviCut_StepScalarProof_stepScalar
 -- name    : GlobalTheory.LeviCut.StepScalarProof.stepScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:41.131621+00:00
 -- url     : https://prove2.me/theorems/e15dc57d-ffbe-566e-add9-d83b9ae5efd1

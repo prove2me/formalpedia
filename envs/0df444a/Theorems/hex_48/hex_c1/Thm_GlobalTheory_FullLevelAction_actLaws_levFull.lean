@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c1.Thm_GlobalTheory_FullLevelAction_actLaws_levFull
 -- name    : GlobalTheory.FullLevelAction.actLaws_levFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:23:04.250845+00:00
 -- url     : https://prove2.me/theorems/48c10ad3-487e-5842-82fd-5279583c3b99

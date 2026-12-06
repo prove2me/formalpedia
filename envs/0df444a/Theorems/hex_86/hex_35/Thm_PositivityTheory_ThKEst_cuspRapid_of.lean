@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_35.Thm_PositivityTheory_ThKEst_cuspRapid_of
 -- name    : PositivityTheory.ThKEst.cuspRapid_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:13:39.404523+00:00
 -- url     : https://prove2.me/theorems/86357175-3035-5aeb-9e04-985399063e74

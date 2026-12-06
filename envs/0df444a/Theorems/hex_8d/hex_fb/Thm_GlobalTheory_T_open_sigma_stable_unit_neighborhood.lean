@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fb.Thm_GlobalTheory_T_open_sigma_stable_unit_neighborhood
 -- name    : GlobalTheory.T.open_sigma_stable_unit_neighborhood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:37.660367+00:00
 -- url     : https://prove2.me/theorems/8dfbe343-0dd0-545c-b72c-47ef110e5341

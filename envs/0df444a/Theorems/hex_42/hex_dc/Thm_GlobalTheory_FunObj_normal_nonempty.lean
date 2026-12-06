@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_dc.Thm_GlobalTheory_FunObj_normal_nonempty
 -- name    : GlobalTheory.FunObj.normal_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:50:34.485177+00:00
 -- url     : https://prove2.me/theorems/42dc8bcd-272f-5f06-a3a2-75f63ba4ad96

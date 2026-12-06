@@ -1,0 +1,122 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.HT.H2.Hyp.add
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T19:32:42.245234+00:00
+-- url     : https://prove2.me/submissions/9091d576-94fb-4ade-8af2-9ca90a8f56e5
+
+import Mathlib
+import Definitions.hex_09.hex_14.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_FirstChernHodgeTateCompatAlt
+import Definitions.hex_14.hex_05.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_RedPullPd
+import Definitions.hex_9e.hex_bb.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports
+import Definitions.hex_da.hex_5f.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_Same
+import Definitions.hex_83.hex_e4.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_GammaIndependence_PullRId
+import Definitions.hex_df.hex_a2.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_CompId
+import Definitions.hex_c8.hex_bf.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HarishChandraFormulaStatement
+import Theorems.hex_c5.hex_13.Thm_CrystallineSemistableComparison_HT_H2_ACo_hom
+import Theorems.hex_79.hex_be.Thm_CrystallineSemistableComparison_HT_H2_Hyp_rho
+import Theorems.hex_44.hex_8c.Thm_CrystallineSemistableComparison_HT_H2_aCo
+import Theorems.hex_30.hex_71.Thm_CrystallineSemistableComparison_HT_H2_comp_id
+import Theorems.hex_c5.hex_73.Thm_CrystallineSemistableComparison_HT_pd_id
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+set_option autoImplicit false
+
+section
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.LogCris DividedPowers
+namespace CrystallineSemistableComparison.HT.H2
+open Pb
+variable {l : ℕ} [Fact l.Prime] {K : IntermediateField ℚ_[l] (PadicAlgCl l)} {Y : CB l K}
+theorem co_hom (hC : CoEx l K) (hμ : HomMu l K) {m m' : ℕ} {L : Lv Y m} {L' : Lv Y m'} {sΛ : Y.Λ →+* Y.Λ}
+    {sn : ∀ n, Y.R n →+* Y.R n} {sC : ℂ_[l] →+* ℂ_[l]} {c : ℂ_[l]} (h : LHom L L' sΛ sn sC c) {M N : Model l K} (hM : M.Sm) (hN : N.Sm)
+    (u : M.X ⟶ N.X) (hu : u ≫ N.p = M.p) {r : ℕ} (j : ℕ) (hr : r < m') (w : HG (L.QB N) r j) (a : ℕ)
+    (φ : Module.Dual K (Hdg M.q a j)) :
+    coL L' M r j (h.fW u hu r j w) a φ =
+      c ^ (r - a) * sC (coL L N r j w a (φ ∘ₗ pullH (Model.genMap u hu) (Model.genMap_q u hu) a j)) := by
+  have := (aCo hC L hN j (hr.trans_le h.le)).hom (aCo hC L' hM j hr) le_rfl sC h.θ h.oB (h.fW u hu r j)
+    (fun a => pullH (Model.genMap u hu) (Model.genMap_q u hu) a j) (fun a => h.cB ^ (r - a)) (fun a _ y => hμ h u hu a r j y) w a φ
+  rw [map_pow, h.θc] at this
+  exact this
+end CrystallineSemistableComparison.HT.H2
+end
+end
+section
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.LogCris DividedPowers
+namespace CrystallineSemistableComparison.HT.H2
+open Pb
+variable {l : ℕ} [Fact l.Prime] {K : IntermediateField ℚ_[l] (PadicAlgCl l)} {Y : CB l K}
+theorem down (hC : CoEx l K) (hR : HomRho l K) (hμ : HomMu l K) (hF : KForm) {m m' : ℕ} {L : Lv Y m} {L' : Lv Y m'}
+    (h : LHom L L' (RingHom.id _) (fun _ => RingHom.id _) (RingHom.id _) 1) {M : Model l K} (hM : M.Sm) {r j : ℕ} (hr : r < m')
+    (x : Y.Fam M r j) (w : HG (L.QB M) r j) (hw : L.Rho x w) : ∃ w', L'.Rho x w' ∧ coL L' M r j w' = coL L M r j w := by
+  have h1 := hR h (𝟙 M.X) (Category.id_comp _) (pullM Y (𝟙 M.X) (Category.id_comp _)) (fun _ _ _ => rfl) r j x w hw
+  have e : (fun n => (pdOm (pullM Y (𝟙 M.X) (Category.id_comp _) n) (RingHom.id _) (h.cris n) r).pull j (x n)) = x :=
+    funext fun n => pd_id (pullM Y (𝟙 M.X) (Category.id_comp _) n) (h.cris n) (fun _ => rfl)
+      (fun B₀ y => Category.comp_id (show Spec B₀ ⟶ M.X from y.1.2)) r j (x n)
+  rw [e] at h1
+  refine ⟨_, h1, funext fun a => AddMonoidHom.ext fun φ => ?_⟩
+  rw [co_hom hC hμ h hM hM _ _ j hr, comp_id hF, one_pow, one_mul]; rfl
+end CrystallineSemistableComparison.HT.H2
+end
+end
+section
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.LogCris DividedPowers
+namespace CrystallineSemistableComparison.HT.H2
+open Pb
+variable {l : ℕ} [Fact l.Prime] {K : IntermediateField ℚ_[l] (PadicAlgCl l)} {Y : CB l K}
+variable (S : ∀ m, Lv Y (m + 1))
+variable {S}
+namespace Hyp
+variable (H : Hyp S) {M : Model l K} (hM : M.Sm)
+include H hM
+theorem gam_eq {r j m : ℕ} (hm : r ≤ m) {x : Y.Fam M r j} (hx : CB.Comp x) {w : HG ((S m).QB M) r j} (hw : (S m).Rho x w) :
+    gam S x = coL (S m) M r j w := by
+  induction m, hm using Nat.le_induction with
+  | base =>
+    rw [gam, dif_pos ⟨w, hw⟩]
+    exact congrArg _ ((H.ex.ex (S r) M hM r j r.lt_succ_self x hx).unique (Exists.choose_spec ⟨w, hw⟩) hw)
+  | succ m hm ih =>
+    obtain ⟨w', h1, h2⟩ := down H.co H.hom H.mu H.form (H.dn m).some hM (Nat.lt_succ_of_le hm) x w hw
+    exact (ih h1).trans h2
+end Hyp
+end CrystallineSemistableComparison.HT.H2
+end
+end
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.LogCris DividedPowers
+open CrystallineSemistableComparison CrystallineSemistableComparison.HT CrystallineSemistableComparison.HT.H2
+open Pb
+variable {l : ℕ} [Fact l.Prime] {K : IntermediateField ℚ_[l] (PadicAlgCl l)} {Y : CB l K}
+variable (S : ∀ m, Lv Y (m + 1))
+variable {S}
+open CrystallineSemistableComparison.HT.H2.Hyp
+variable (H : Hyp S) {M : Model l K} (hM : M.Sm)
+include H hM
+theorem solution {r j : ℕ} {x y : Y.Fam M r j} (hx : CB.Comp x) (hy : CB.Comp y) (hxy : CB.Comp (x + y)) (a : ℕ) :
+    gam S (x + y) a = gam S x a + gam S y a := by
+  obtain ⟨w, hw⟩ := H.rho hM le_rfl hx
+  obtain ⟨w', hw'⟩ := H.rho hM le_rfl hy
+  rw [H.gam_eq hM le_rfl hxy (H.ex.add _ _ _ _ _ _ _ _ hw hw'), H.gam_eq hM le_rfl hx hw, H.gam_eq hM le_rfl hy hw', map_add]
+  rfl

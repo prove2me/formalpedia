@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7e.Thm_GlobalTheory_CurvMarginClosed_curv_and_margin_closed
 -- name    : GlobalTheory.CurvMarginClosed.curv_and_margin_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:50:49.289706+00:00
 -- url     : https://prove2.me/theorems/1b7e4b80-fd55-5793-9a53-3dca49a85f93

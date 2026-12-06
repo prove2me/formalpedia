@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1d.Thm_GlobalTheory_GrassModel_TopRead_topCoeff_eq_topBig
 -- name    : GlobalTheory.GrassModel.TopRead.topCoeff_eq_topBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:09.588461+00:00
 -- url     : https://prove2.me/theorems/5c1db5a8-7eee-552b-968a-7494f923318a

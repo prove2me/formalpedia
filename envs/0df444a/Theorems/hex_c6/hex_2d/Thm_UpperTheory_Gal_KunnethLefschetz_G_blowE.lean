@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2d.Thm_UpperTheory_Gal_KunnethLefschetz_G_blowE
 -- name    : UpperTheory.Gal.KunnethLefschetz.G.blowE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:45.252968+00:00
 -- url     : https://prove2.me/theorems/c62d00d0-0ff0-5d02-a324-3114f1e814ba

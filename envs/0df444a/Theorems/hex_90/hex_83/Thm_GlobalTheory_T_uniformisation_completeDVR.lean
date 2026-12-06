@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_83.Thm_GlobalTheory_T_uniformisation_completeDVR
 -- name    : GlobalTheory.T.uniformisation_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:06.424005+00:00
 -- url     : https://prove2.me/theorems/9083f5fe-bc4e-5b38-82d2-44bdf8b7c03a

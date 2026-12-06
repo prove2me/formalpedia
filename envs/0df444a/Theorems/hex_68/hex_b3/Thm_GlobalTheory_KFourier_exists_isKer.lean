@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b3.Thm_GlobalTheory_KFourier_exists_isKer
 -- name    : GlobalTheory.KFourier.exists_isKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:21.868155+00:00
 -- url     : https://prove2.me/theorems/68b3a16b-7d26-5b45-9d0f-c36ccd9a04e3

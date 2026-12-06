@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1a.Thm_GlobalTheory_T_localLevelDatum_eq_function_of_residueReduction
 -- name    : GlobalTheory.T.localLevelDatum_eq_function_of_residueReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:53.286759+00:00
 -- url     : https://prove2.me/theorems/1f1ab161-4c9c-5adb-829e-00e8433f9ee1

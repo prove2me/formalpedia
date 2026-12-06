@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1d.Thm_GlobalTheory_T_primitive_root_hodge_cpt
 -- name    : GlobalTheory.T.primitive_root_hodge_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:56.121455+00:00
 -- url     : https://prove2.me/theorems/d81dd00d-6890-51b7-b1b9-9cb59600e62a

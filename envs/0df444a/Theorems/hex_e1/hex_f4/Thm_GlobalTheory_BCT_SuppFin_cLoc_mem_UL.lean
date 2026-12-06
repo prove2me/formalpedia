@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f4.Thm_GlobalTheory_BCT_SuppFin_cLoc_mem_UL
 -- name    : GlobalTheory.BCT.SuppFin.cLoc_mem_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:22:30.494513+00:00
 -- url     : https://prove2.me/theorems/e1f47d78-a489-5522-82f9-533dad59abea

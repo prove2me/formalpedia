@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_86.Thm_GlobalTheory_T_heckeQuotient_of_open_cover_reduced_base
 -- name    : GlobalTheory.T.heckeQuotient_of_open_cover_reduced_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:00.970253+00:00
 -- url     : https://prove2.me/theorems/c186c89a-bd94-5ba7-a3f8-c46728d95b9a

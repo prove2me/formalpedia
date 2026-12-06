@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2b.Thm_CompanionTheory_Groth_class_parabolic_product
 -- name    : CompanionTheory.Groth.class_parabolic_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:51:53.919574+00:00
 -- url     : https://prove2.me/theorems/842be67b-9f98-5384-b1ba-142943a403a6

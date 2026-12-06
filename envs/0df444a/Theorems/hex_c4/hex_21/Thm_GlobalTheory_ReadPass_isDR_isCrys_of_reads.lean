@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_21.Thm_GlobalTheory_ReadPass_isDR_isCrys_of_reads
 -- name    : GlobalTheory.ReadPass.isDR_isCrys_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:29.520492+00:00
 -- url     : https://prove2.me/theorems/c4217510-0913-5696-80d5-b31cec69563b

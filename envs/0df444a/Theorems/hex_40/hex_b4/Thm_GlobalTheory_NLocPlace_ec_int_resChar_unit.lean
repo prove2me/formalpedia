@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_GlobalTheory_NLocPlace_ec_int_resChar_unit
 -- name    : GlobalTheory.NLocPlace.ec_int_resChar_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:25.430815+00:00
 -- url     : https://prove2.me/theorems/40b40b2c-824e-5be1-8077-82112c81c1c1

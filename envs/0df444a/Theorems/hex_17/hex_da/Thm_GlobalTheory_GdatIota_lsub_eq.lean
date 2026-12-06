@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_da.Thm_GlobalTheory_GdatIota_lsub_eq
 -- name    : GlobalTheory.GdatIota.lsub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:07:15.519137+00:00
 -- url     : https://prove2.me/theorems/17da6729-1312-5fb6-ba23-a0e8b3054391

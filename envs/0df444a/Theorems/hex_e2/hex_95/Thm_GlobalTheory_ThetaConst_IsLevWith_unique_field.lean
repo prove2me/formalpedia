@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_95.Thm_GlobalTheory_ThetaConst_IsLevWith_unique_field
 -- name    : GlobalTheory.ThetaConst.IsLevWith.unique_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:41.927417+00:00
 -- url     : https://prove2.me/theorems/e29548ff-37ce-5e09-8a17-55dadf670cd8

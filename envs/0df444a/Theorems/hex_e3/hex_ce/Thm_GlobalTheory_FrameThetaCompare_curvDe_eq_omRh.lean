@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ce.Thm_GlobalTheory_FrameThetaCompare_curvDe_eq_omRh
 -- name    : GlobalTheory.FrameThetaCompare.curvDe_eq_omRh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:07:12.619685+00:00
 -- url     : https://prove2.me/theorems/e3ce2427-96d1-5d90-900b-0acc7b3424ac

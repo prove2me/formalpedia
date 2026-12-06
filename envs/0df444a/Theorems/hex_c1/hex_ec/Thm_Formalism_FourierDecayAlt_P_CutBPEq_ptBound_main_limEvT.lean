@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ec.Thm_Formalism_FourierDecayAlt_P_CutBPEq_ptBound_main_limEvT
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.ptBound_main_limEvT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:06:33.34369+00:00
 -- url     : https://prove2.me/theorems/c1ec5aa7-a544-444c-a60d-4ea4b71db824

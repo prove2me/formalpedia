@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c9.Thm_GlobalTheory_ChernIso_isCInf_ofIso
 -- name    : GlobalTheory.ChernIso.isCInf_ofIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:47.458161+00:00
 -- url     : https://prove2.me/theorems/8fc99345-f7c4-5ca9-8327-6fa279e612a8

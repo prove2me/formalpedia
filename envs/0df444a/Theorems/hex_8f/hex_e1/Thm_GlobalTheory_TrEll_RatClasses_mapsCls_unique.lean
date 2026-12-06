@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e1.Thm_GlobalTheory_TrEll_RatClasses_mapsCls_unique
 -- name    : GlobalTheory.TrEll.RatClasses.mapsCls_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:30.410265+00:00
 -- url     : https://prove2.me/theorems/8fe1208f-671e-52cf-9fd1-d154a29208b6

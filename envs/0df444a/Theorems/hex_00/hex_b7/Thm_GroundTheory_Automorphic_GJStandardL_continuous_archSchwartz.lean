@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b7.Thm_GroundTheory_Automorphic_GJStandardL_continuous_archSchwartz
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_archSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:59.350653+00:00
 -- url     : https://prove2.me/theorems/00b7fbf7-31e2-5a92-9680-0322109762d9

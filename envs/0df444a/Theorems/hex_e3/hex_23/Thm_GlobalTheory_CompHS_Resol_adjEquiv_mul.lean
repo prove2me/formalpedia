@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_23.Thm_GlobalTheory_CompHS_Resol_adjEquiv_mul
 -- name    : GlobalTheory.CompHS.Resol.adjEquiv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:19.8568+00:00
 -- url     : https://prove2.me/theorems/e323f23c-b3f3-5144-bc78-ed1d4faf08a0

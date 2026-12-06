@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1a.Thm_GlobalTheory_T_exists_localUnitary_lattices_of_level
 -- name    : GlobalTheory.T.exists_localUnitary_lattices_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:40.098648+00:00
 -- url     : https://prove2.me/theorems/931a18d8-5bd1-5952-9109-aa13a54ea89b

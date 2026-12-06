@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_22.Thm_PositivityTheory_jumpWindows_convergence_entries_general_linear
 -- name    : PositivityTheory.jumpWindows.convergence_entries_general_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:11.257125+00:00
 -- url     : https://prove2.me/theorems/e622a334-99ea-5e79-a648-4c42011f0915

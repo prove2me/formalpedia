@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_80.Thm_TargetSupplyChain_eq_9_10
 -- name    : TargetSupplyChain.eq_9_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T20:22:03.034019+00:00
 -- url     : https://prove2.me/theorems/e980f65f-564e-42e5-b346-941218e33e5b

@@ -29341,24 +29341,24 @@
 {"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_IsArrivalPath", "via": ["statement"]}
 {"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_accepted", "via": ["statement"]}
 {"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
-{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_Admissible", "via": ["statement"]}
-{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_IsLPOptimal", "via": ["statement"]}
-{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_IsScaledFamily", "via": ["statement"]}
-{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
-{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_revenue", "via": ["statement"]}
-{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_value", "via": ["statement"]}
-{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_Admissible", "via": ["statement"]}
-{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_IsLPOptimal", "via": ["statement"]}
-{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_IsScaledFamily", "via": ["statement"]}
-{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
-{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_revenue", "via": ["statement"]}
-{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_value", "via": ["statement"]}
-{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_Admissible", "via": ["statement"]}
-{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_IsLPOptimal", "via": ["statement"]}
-{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_IsScaledFamily", "via": ["statement"]}
-{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
-{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_revenue", "via": ["statement"]}
-{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_value", "via": ["statement"]}
+{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_Admissible", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_IsScaledFamily", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_revenue", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_value", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_Admissible", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_IsScaledFamily", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_revenue", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.lpPolicy_admissible", "child": "LPAllocRM_value", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_Admissible", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_IsScaledFamily", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_revenue", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_value", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_Admissible", "via": ["statement"]}
 {"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_IsLPOptimal", "via": ["statement"]}
 {"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_IsScaledFamily", "via": ["statement"]}
@@ -60203,9 +60203,9 @@
 {"parent": "LabelConnected.Treewidth.lemma_6_1", "child": "LabelConnected_Treewidth_Multigraph", "via": ["statement"]}
 {"parent": "LabelConnected.Treewidth.lemma_6_1", "child": "LabelConnected_Treewidth_Witnesses", "via": ["statement"]}
 {"parent": "LabelConnected.Treewidth.lemma_6_1", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
-{"parent": "LabelConnected.Treewidth.phi_factorization", "child": "LabelConnected_Treewidth_Partitions", "via": ["statement"]}
-{"parent": "LabelConnected.Treewidth.tgraph_pretest", "child": "LabelConnected_Treewidth_Multigraph", "via": ["statement"]}
-{"parent": "LabelConnected.Treewidth.tgraph_pretest", "child": "LabelConnected_Treewidth_Witnesses", "via": ["statement"]}
+{"parent": "LabelConnected.Treewidth.phi_factorization", "child": "LabelConnected_Treewidth_Partitions", "via": ["solution", "statement"]}
+{"parent": "LabelConnected.Treewidth.tgraph_pretest", "child": "LabelConnected_Treewidth_Multigraph", "via": ["solution", "statement"]}
+{"parent": "LabelConnected.Treewidth.tgraph_pretest", "child": "LabelConnected_Treewidth_Witnesses", "via": ["solution", "statement"]}
 {"parent": "LabelConnected.Treewidth.theorem_4_1", "child": "LabelConnected_Treewidth_Multigraph", "via": ["statement"]}
 {"parent": "LabelConnected.Treewidth.theorem_4_1", "child": "LabelConnected_Treewidth_Temporal", "via": ["statement"]}
 {"parent": "LabelConnected.Treewidth.theorem_4_1", "child": "LabelConnected_Treewidth_Witnesses", "via": ["statement"]}
@@ -80738,25 +80738,25 @@
 {"parent": "LatentMixDRO_midObj", "child": "LatentMixDRO_lpRisk", "via": ["statement"]}
 {"parent": "LatentMixDRO_popR", "child": "LatentMixDRO_holderClass", "via": ["statement"]}
 {"parent": "LatentRobust.boundaryRisk_lp_le_l2", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
-{"parent": "LatentRobust.closed_form_bound", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
-{"parent": "LatentRobust.closed_form_bound", "child": "LatentRobust_hStar", "via": ["statement"]}
-{"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
-{"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_hStar", "via": ["statement"]}
-{"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_hStarGLM", "via": ["statement"]}
-{"parent": "LatentRobust.ell2_boundary_risk_bound", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
-{"parent": "LatentRobust.ell2_boundary_risk_bound", "child": "LatentRobust_hStar", "via": ["statement"]}
-{"parent": "LatentRobust.ell2_boundary_risk_bound", "child": "LatentRobust_sigmaMin", "via": ["statement"]}
+{"parent": "LatentRobust.closed_form_bound", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.closed_form_bound", "child": "LatentRobust_hStar", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_hStar", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.corollary_2_3", "child": "LatentRobust_hStarGLM", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.ell2_boundary_risk_bound", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.ell2_boundary_risk_bound", "child": "LatentRobust_hStar", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.ell2_boundary_risk_bound", "child": "LatentRobust_sigmaMin", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.eq_17", "child": "LatentRobust_lpNorm", "via": ["solution", "statement"]}
-{"parent": "LatentRobust.eq_19", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
-{"parent": "LatentRobust.eq_19", "child": "LatentRobust_hStar", "via": ["statement"]}
-{"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_pinv", "via": ["statement"]}
-{"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_sigmaMin", "via": ["statement"]}
+{"parent": "LatentRobust.eq_19", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.eq_19", "child": "LatentRobust_hStar", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_pinv", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_sigmaMin", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_sgn", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.rho_ball_subset", "child": "LatentRobust_lpNorm", "via": ["solution", "statement"]}
-{"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
-{"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_hStar", "via": ["statement"]}
-{"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_sigmaMin", "via": ["statement"]}
+{"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_hStar", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_sigmaMin", "via": ["solution", "statement"]}
 {"parent": "LatentRobust_boundaryRisk", "child": "LatentRobust_lpNorm", "via": ["statement"]}
 {"parent": "LatentRobust_glmLaw", "child": "LatentRobust_latentFeature", "via": ["statement"]}
 {"parent": "LatentRobust_gmmLaw", "child": "LatentRobust_latentFeature", "via": ["statement"]}
@@ -97206,8 +97206,8 @@
 {"parent": "LeblSCV.BallPolydisc.rothstein", "child": "LeblSCV_BallPolydisc_IsProperMapOn", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.BallPolydisc.rothstein", "child": "LeblSCV_BallPolydisc_unitBall", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.BallPolydisc.rothstein", "child": "LeblSCV_BallPolydisc_unitPolydisc", "via": ["solution", "statement"]}
-{"parent": "LeblSCV.BallPolydisc.sphere_contains_no_analytic_discs", "child": "LeblSCV_BallPolydisc_ContainsNoAnalyticDiscs", "via": ["statement"]}
-{"parent": "LeblSCV.BallPolydisc.sphere_contains_no_analytic_discs", "child": "LeblSCV_BallPolydisc_unitSphere", "via": ["statement"]}
+{"parent": "LeblSCV.BallPolydisc.sphere_contains_no_analytic_discs", "child": "LeblSCV_BallPolydisc_ContainsNoAnalyticDiscs", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.BallPolydisc.sphere_contains_no_analytic_discs", "child": "LeblSCV_BallPolydisc_unitSphere", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Bergman.bergmanKernel_eq_tsum_orthonormal", "child": "LeblSCV.Bergman.reproducing_property", "via": ["solution"]}
 {"parent": "LeblSCV.Bergman.bergmanKernel_eq_tsum_orthonormal", "child": "LeblSCV.Bergman.sup_le_bergman_norm", "via": ["solution"]}
 {"parent": "LeblSCV.Bergman.bergmanKernel_eq_tsum_orthonormal", "child": "LeblSCV_Bergman_IsCompleteOrthonormalSystem", "via": ["solution", "statement"]}
@@ -97250,7 +97250,7 @@
 {"parent": "LeblSCV.Dolbeault.dolbeault_polydisc", "child": "LeblSCV_Shared_wirtingerBar", "via": ["solution"]}
 {"parent": "LeblSCV.Dolbeault.domainOfHolomorphy_of_dolbeault", "child": "LeblSCV_Dolbeault_DolbeaultVanishes", "via": ["statement"]}
 {"parent": "LeblSCV.Dolbeault.domainOfHolomorphy_of_dolbeault", "child": "LeblSCV_Shared_IsDomainOfHolomorphy", "via": ["statement"]}
-{"parent": "LeblSCV.Dolbeault.smooth_cousin_I", "child": "LeblSCV_Dolbeault_IsCousinISolvable", "via": ["statement"]}
+{"parent": "LeblSCV.Dolbeault.smooth_cousin_I", "child": "LeblSCV_Dolbeault_IsCousinISolvable", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Germs.germRing_equiv_zero", "child": "LeblSCV_Germs_holomorphicGerms", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Germs.germRing_irreducible_prime_succ", "child": "LeblSCV.Germs.weierstrass_division", "via": ["solution"]}
 {"parent": "LeblSCV.Germs.germRing_irreducible_prime_succ", "child": "LeblSCV.Germs.weierstrass_preparation", "via": ["solution"]}

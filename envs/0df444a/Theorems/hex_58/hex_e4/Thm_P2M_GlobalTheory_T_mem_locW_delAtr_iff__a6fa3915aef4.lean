@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e4.Thm_P2M_GlobalTheory_T_mem_locW_delAtr_iff__a6fa3915aef4
 -- name    : P2M_GlobalTheory_T_mem_locW_delAtr_iff__a6fa3915aef4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:28:52.808006+00:00
 -- url     : https://prove2.me/theorems/58e4163d-1739-5854-9456-ebad03b63a36

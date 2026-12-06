@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9d.Thm_GlobalTheory_T_modulus_unramifiedChar_det_heckeDoubleCoset_split
 -- name    : GlobalTheory.T.modulus_unramifiedChar_det_heckeDoubleCoset_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:57:02.346715+00:00
 -- url     : https://prove2.me/theorems/569dda3f-91ec-5934-88ee-31f75098edb7

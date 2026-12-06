@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HlawkaSchatten.LpThreshold.critical_affine_wing_chart_2_group_0
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @DavidDenisov
 -- created : 2026-11-28T15:56:15.016078+00:00
 -- url     : https://prove2.me/submissions/3035569d-9d80-4452-9fc0-b09166ff7534
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_9c.hex_cb.Thm_HlawkaSchatten_LpThreshold_critical_affine_wing_chart_2_group_0_split_000
 import Theorems.hex_f2.hex_a2.Thm_HlawkaSchatten_LpThreshold_critical_affine_wing_chart_2_group_0_split_001

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_71.Thm_GlobalTheory_TwU_SiteSys_sysTw_sites
 -- name    : GlobalTheory.TwU.SiteSys.sysTw_sites
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:34.861644+00:00
 -- url     : https://prove2.me/theorems/e8718146-1119-55b5-9a6f-8ebf58e10667

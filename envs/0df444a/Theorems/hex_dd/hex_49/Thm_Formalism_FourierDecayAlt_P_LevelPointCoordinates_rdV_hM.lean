@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_49.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_rdV_hM
 -- name    : Formalism.FourierDecayAlt.P.LevelPointCoordinates.rdV_hM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:59:47.425067+00:00
 -- url     : https://prove2.me/theorems/dd49d7e0-fd38-5598-9fa8-fdbcf54425d4

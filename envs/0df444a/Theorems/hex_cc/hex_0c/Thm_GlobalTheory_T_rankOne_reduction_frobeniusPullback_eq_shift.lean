@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0c.Thm_GlobalTheory_T_rankOne_reduction_frobeniusPullback_eq_shift
 -- name    : GlobalTheory.T.rankOne_reduction_frobeniusPullback_eq_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:55.961751+00:00
 -- url     : https://prove2.me/theorems/cc0cc84e-9a13-5735-8081-bffb03e10d59

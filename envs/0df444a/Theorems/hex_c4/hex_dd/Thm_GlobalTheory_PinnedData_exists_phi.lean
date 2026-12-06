@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_dd.Thm_GlobalTheory_PinnedData_exists_phi
 -- name    : GlobalTheory.PinnedData.exists_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:15:37.026209+00:00
 -- url     : https://prove2.me/theorems/c4dd9e16-e92f-545d-ae31-67d878f8a3f5

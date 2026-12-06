@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_51.Thm_GlobalTheory_SnFam_Gen_stepFamG_of_fam
 -- name    : GlobalTheory.SnFam.Gen.stepFamG_of_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:59:20.539835+00:00
 -- url     : https://prove2.me/theorems/e251c75a-8b9a-5935-9f10-e0c1abca0f45

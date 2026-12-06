@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_00.Thm_GlobalTheory_T_generated_subsheaf_add_le_sup
 -- name    : GlobalTheory.T.generated_subsheaf_add_le_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:55.198931+00:00
 -- url     : https://prove2.me/theorems/9600374d-fb26-5f2e-a9a8-0e29268c0a22

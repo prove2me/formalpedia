@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_eb.Thm_GlobalTheory_T_exists_minorProduct_translate_jointLowestWeight
 -- name    : GlobalTheory.T.exists_minorProduct_translate_jointLowestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:02.175451+00:00
 -- url     : https://prove2.me/theorems/c6eb46ba-37a7-5f27-ba42-24751a625be7

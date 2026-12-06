@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_90.Thm_GlobalTheory_T_localBesselJFactor_all_words_of_gap
 -- name    : GlobalTheory.T.localBesselJFactor_all_words_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:22:13.942902+00:00
 -- url     : https://prove2.me/theorems/6c905a4e-cbdb-5ad0-bc98-00f07ca313ab

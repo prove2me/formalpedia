@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8c.Thm_GlobalTheory_T_closedDiscGaugeCompletion_zero_one_properties
 -- name    : GlobalTheory.T.closedDiscGaugeCompletion_zero_one_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:10.656835+00:00
 -- url     : https://prove2.me/theorems/5c8c8003-6058-5a28-884c-3215dfaa1868

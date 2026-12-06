@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9c.Thm_GlobalTheory_T_witt_twist_invariant_basis_change
 -- name    : GlobalTheory.T.witt_twist_invariant_basis_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:14.698213+00:00
 -- url     : https://prove2.me/theorems/1c9cf521-4c6d-5b44-a372-ad691d57f9d5

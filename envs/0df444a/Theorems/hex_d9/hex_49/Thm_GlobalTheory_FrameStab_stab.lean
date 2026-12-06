@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_49.Thm_GlobalTheory_FrameStab_stab
 -- name    : GlobalTheory.FrameStab.stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:16:20.354656+00:00
 -- url     : https://prove2.me/theorems/d949fffa-f95c-58b3-a297-89fd6e822c97

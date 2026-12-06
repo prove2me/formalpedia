@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_28.Thm_GlobalTheory_NL_WCont_prod_dvd
 -- name    : GlobalTheory.NL.WCont.prod_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:03.435781+00:00
 -- url     : https://prove2.me/theorems/7828121b-c794-5c14-82a3-e4ea3edd395f

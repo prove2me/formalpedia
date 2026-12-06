@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_86.Thm_GlobalTheory_ThK_Dbl_exists_h90_eq_of_normOne
 -- name    : GlobalTheory.ThK.Dbl.exists_h90_eq_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:23.335593+00:00
 -- url     : https://prove2.me/theorems/a78656bb-6c5d-5c49-85b9-08c4ac53345e

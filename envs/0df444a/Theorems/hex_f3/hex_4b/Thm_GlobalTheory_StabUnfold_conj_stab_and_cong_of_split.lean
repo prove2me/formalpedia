@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_4b.Thm_GlobalTheory_StabUnfold_conj_stab_and_cong_of_split
 -- name    : GlobalTheory.StabUnfold.conj_stab_and_cong_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:43.264314+00:00
 -- url     : https://prove2.me/theorems/f34b97be-31e7-5e48-8651-3afa96562f4e

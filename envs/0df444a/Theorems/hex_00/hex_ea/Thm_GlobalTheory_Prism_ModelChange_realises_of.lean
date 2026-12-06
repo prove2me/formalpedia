@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ea.Thm_GlobalTheory_Prism_ModelChange_realises_of
 -- name    : GlobalTheory.Prism.ModelChange.realises_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:37.299662+00:00
 -- url     : https://prove2.me/theorems/00eae011-ae02-5cfe-a0df-594449c11b1a

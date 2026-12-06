@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f9.Thm_Formalism_FourierDecayAlt_P_CutBPEq_ptBound_main
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.ptBound_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:22:02.814165+00:00
 -- url     : https://prove2.me/theorems/31f928c5-d9c5-5944-8867-e43f63419d9e

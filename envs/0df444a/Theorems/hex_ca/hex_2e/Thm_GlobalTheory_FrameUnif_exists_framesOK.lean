@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2e.Thm_GlobalTheory_FrameUnif_exists_framesOK
 -- name    : GlobalTheory.FrameUnif.exists_framesOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:23:52.631056+00:00
 -- url     : https://prove2.me/theorems/ca2e4dd6-f9aa-5796-8dbd-e11b3e0090ad

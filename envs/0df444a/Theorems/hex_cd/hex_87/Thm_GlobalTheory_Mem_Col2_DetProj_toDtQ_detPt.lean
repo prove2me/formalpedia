@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_87.Thm_GlobalTheory_Mem_Col2_DetProj_toDtQ_detPt
 -- name    : GlobalTheory.Mem.Col2.DetProj.toDtQ_detPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:10.894662+00:00
 -- url     : https://prove2.me/theorems/cd873121-a162-5b50-a9fa-0a78251d92a8

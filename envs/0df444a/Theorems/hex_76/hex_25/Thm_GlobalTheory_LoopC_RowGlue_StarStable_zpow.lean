@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_GlobalTheory_LoopC_RowGlue_StarStable_zpow
 -- name    : GlobalTheory.LoopC.RowGlue.StarStable.zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:02:14.808318+00:00
 -- url     : https://prove2.me/theorems/76256c16-00c0-5b5a-a665-46ad7bf62e9a

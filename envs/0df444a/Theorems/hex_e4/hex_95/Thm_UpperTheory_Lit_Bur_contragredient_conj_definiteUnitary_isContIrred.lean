@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_95.Thm_UpperTheory_Lit_Bur_contragredient_conj_definiteUnitary_isContIrred
 -- name    : UpperTheory.Lit.Bur.contragredient_conj_definiteUnitary_isContIrred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:02.892745+00:00
 -- url     : https://prove2.me/theorems/e4958635-14ec-599b-aa5c-9749b8ba76f2

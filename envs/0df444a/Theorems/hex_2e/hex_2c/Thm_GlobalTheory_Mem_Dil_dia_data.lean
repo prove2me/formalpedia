@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2c.Thm_GlobalTheory_Mem_Dil_dia_data
 -- name    : GlobalTheory.Mem.Dil.dia_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:00:17.316205+00:00
 -- url     : https://prove2.me/theorems/2e2cf922-fdcf-560c-a81e-2c2a05785317

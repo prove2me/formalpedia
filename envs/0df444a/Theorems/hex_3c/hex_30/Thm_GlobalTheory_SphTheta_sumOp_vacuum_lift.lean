@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_30.Thm_GlobalTheory_SphTheta_sumOp_vacuum_lift
 -- name    : GlobalTheory.SphTheta.sumOp_vacuum_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:49.33487+00:00
 -- url     : https://prove2.me/theorems/3c3083a0-d440-5d33-b7f3-a7d79ce45319

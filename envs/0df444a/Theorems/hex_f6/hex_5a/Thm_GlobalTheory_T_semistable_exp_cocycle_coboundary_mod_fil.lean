@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5a.Thm_GlobalTheory_T_semistable_exp_cocycle_coboundary_mod_fil
 -- name    : GlobalTheory.T.semistable_exp_cocycle_coboundary_mod_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:35.124524+00:00
 -- url     : https://prove2.me/theorems/f65a53a2-1f56-5e3e-96de-641d8edf5686

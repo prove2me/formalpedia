@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0f.Thm_GlobalTheory_T_globalInnerDatum_eq_iff_local_data_eq
 -- name    : GlobalTheory.T.globalInnerDatum_eq_iff_local_data_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:27.640359+00:00
 -- url     : https://prove2.me/theorems/040f52eb-4ddc-5227-b303-e251dc49fd25

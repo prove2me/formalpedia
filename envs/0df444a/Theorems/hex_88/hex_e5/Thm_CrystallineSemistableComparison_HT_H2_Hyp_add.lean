@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e5.Thm_CrystallineSemistableComparison_HT_H2_Hyp_add
 -- name    : CrystallineSemistableComparison.HT.H2.Hyp.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:21.96616+00:00
 -- url     : https://prove2.me/theorems/88e5d41f-e105-53a2-af94-c5733fc1100c

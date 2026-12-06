@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e1.Thm_GlobalTheory_CompanionTheory_GE_Extend_mem_secs_extSub
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.mem_secs_extSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:28.374908+00:00
 -- url     : https://prove2.me/theorems/99e15d4e-0833-5556-8b9b-285d575abebc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_74.Thm_GlobalTheory_T_almost_norm_class_count
 -- name    : GlobalTheory.T.almost_norm_class_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:03.847685+00:00
 -- url     : https://prove2.me/theorems/f7746434-7e3c-563b-b4d3-eb9210223fb4

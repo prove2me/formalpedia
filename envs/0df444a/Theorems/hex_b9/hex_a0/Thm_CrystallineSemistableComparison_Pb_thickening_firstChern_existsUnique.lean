@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a0.Thm_CrystallineSemistableComparison_Pb_thickening_firstChern_existsUnique
 -- name    : CrystallineSemistableComparison.Pb.thickening_firstChern_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:24:42.622611+00:00
 -- url     : https://prove2.me/theorems/b9a09ab0-d097-592a-aaae-e76673496f24

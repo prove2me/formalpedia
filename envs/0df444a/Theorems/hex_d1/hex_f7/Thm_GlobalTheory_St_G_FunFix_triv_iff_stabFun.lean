@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f7.Thm_GlobalTheory_St_G_FunFix_triv_iff_stabFun
 -- name    : GlobalTheory.St.G.FunFix.triv_iff_stabFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:24.2716+00:00
 -- url     : https://prove2.me/theorems/d1f7b73b-d1dd-5d63-90c4-64bdfb2e1be6

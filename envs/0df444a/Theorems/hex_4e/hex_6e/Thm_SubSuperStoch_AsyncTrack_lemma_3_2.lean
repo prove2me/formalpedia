@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6e.Thm_SubSuperStoch_AsyncTrack_lemma_3_2
 -- name    : SubSuperStoch.AsyncTrack.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:44:39.20862+00:00
 -- url     : https://prove2.me/theorems/4e6e9357-143d-40c8-8263-6627384ae396

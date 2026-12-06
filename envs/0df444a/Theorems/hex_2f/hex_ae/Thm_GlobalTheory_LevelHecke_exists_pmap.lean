@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ae.Thm_GlobalTheory_LevelHecke_exists_pmap
 -- name    : GlobalTheory.LevelHecke.exists_pmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:55.824793+00:00
 -- url     : https://prove2.me/theorems/2fae2d4b-cd0e-5bc0-b6ab-9f8f2d34add4

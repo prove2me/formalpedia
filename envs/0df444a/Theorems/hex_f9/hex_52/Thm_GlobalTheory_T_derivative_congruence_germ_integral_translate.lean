@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_52.Thm_GlobalTheory_T_derivative_congruence_germ_integral_translate
 -- name    : GlobalTheory.T.derivative_congruence_germ_integral_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:24.539397+00:00
 -- url     : https://prove2.me/theorems/f9521319-d819-5ac6-9ffa-80703210a45a

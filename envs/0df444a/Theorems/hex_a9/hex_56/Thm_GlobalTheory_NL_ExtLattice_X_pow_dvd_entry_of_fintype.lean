@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_56.Thm_GlobalTheory_NL_ExtLattice_X_pow_dvd_entry_of_fintype
 -- name    : GlobalTheory.NL.ExtLattice.X_pow_dvd_entry_of_fintype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:37:30.602259+00:00
 -- url     : https://prove2.me/theorems/a956f051-20b1-5adf-a419-cede9392f683

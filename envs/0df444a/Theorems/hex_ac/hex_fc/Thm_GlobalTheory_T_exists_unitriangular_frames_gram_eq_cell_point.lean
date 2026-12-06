@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fc.Thm_GlobalTheory_T_exists_unitriangular_frames_gram_eq_cell_point
 -- name    : GlobalTheory.T.exists_unitriangular_frames_gram_eq_cell_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:54:16.725571+00:00
 -- url     : https://prove2.me/theorems/acfcf0d1-de97-537c-b022-5329f1814a84

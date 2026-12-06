@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_11.Thm_GlobalTheory_ImageHeightUnique_formHeight_linSubst
 -- name    : GlobalTheory.ImageHeightUnique.formHeight_linSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:17:41.44223+00:00
 -- url     : https://prove2.me/theorems/ce11ad0f-b1e4-541c-9691-843d5e13cc60

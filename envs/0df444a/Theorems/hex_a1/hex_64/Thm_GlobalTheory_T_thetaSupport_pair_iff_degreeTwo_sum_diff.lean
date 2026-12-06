@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_64.Thm_GlobalTheory_T_thetaSupport_pair_iff_degreeTwo_sum_diff
 -- name    : GlobalTheory.T.thetaSupport_pair_iff_degreeTwo_sum_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:22.948916+00:00
 -- url     : https://prove2.me/theorems/a1646f14-c7a1-53c5-acaa-05912b9b3c27

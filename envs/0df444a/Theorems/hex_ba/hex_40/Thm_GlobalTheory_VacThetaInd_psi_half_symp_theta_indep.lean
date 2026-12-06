@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_40.Thm_GlobalTheory_VacThetaInd_psi_half_symp_theta_indep
 -- name    : GlobalTheory.VacThetaInd.psi_half_symp_theta_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:24.186008+00:00
 -- url     : https://prove2.me/theorems/ba400c28-a17f-500a-959f-47512f925c73

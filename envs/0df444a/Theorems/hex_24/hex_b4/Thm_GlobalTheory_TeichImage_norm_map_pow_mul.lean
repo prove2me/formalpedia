@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b4.Thm_GlobalTheory_TeichImage_norm_map_pow_mul
 -- name    : GlobalTheory.TeichImage.norm_map_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:20.862846+00:00
 -- url     : https://prove2.me/theorems/24b456e7-3728-5a34-8cf9-1c0bbb8c9495

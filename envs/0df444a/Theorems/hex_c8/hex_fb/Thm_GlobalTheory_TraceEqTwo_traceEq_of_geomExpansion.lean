@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fb.Thm_GlobalTheory_TraceEqTwo_traceEq_of_geomExpansion
 -- name    : GlobalTheory.TraceEqTwo.traceEq_of_geomExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:09:06.692842+00:00
 -- url     : https://prove2.me/theorems/c8fb4b12-1328-5abb-85a3-3b5fd47af608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0f.Thm_GlobalTheory_T_hermitianDual_subset_of_integral_gram
 -- name    : GlobalTheory.T.hermitianDual_subset_of_integral_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:21.278626+00:00
 -- url     : https://prove2.me/theorems/8c0f30db-3c7c-5cf3-99cc-c0877a68cef6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_88.Thm_GlobalTheory_T_words_on_weighted_casimir_eigenvectors_bounded_frame
 -- name    : GlobalTheory.T.words_on_weighted_casimir_eigenvectors_bounded_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:37.422208+00:00
 -- url     : https://prove2.me/theorems/f6884ab9-65e0-597a-8bdf-8bac1fccbf51

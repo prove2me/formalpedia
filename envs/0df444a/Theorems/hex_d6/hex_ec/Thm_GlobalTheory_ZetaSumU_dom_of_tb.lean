@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ec.Thm_GlobalTheory_ZetaSumU_dom_of_tb
 -- name    : GlobalTheory.ZetaSumU.dom_of_tb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:21.384267+00:00
 -- url     : https://prove2.me/theorems/d6ec5457-3c2d-5ea4-b9e9-7c0597d85cc3

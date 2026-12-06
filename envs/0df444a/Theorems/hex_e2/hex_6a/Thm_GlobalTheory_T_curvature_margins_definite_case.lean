@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6a.Thm_GlobalTheory_T_curvature_margins_definite_case
 -- name    : GlobalTheory.T.curvature_margins_definite_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:44.084506+00:00
 -- url     : https://prove2.me/theorems/e26af2c3-9c92-55e6-b7cb-3f3dddcc93c8

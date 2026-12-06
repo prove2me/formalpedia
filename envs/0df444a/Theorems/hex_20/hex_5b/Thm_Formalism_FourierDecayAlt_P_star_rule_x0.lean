@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5b.Thm_Formalism_FourierDecayAlt_P_star_rule_x0
 -- name    : Formalism.FourierDecayAlt.P.star_rule_x0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:17:11.356175+00:00
 -- url     : https://prove2.me/theorems/205b17ae-ae1a-54cd-9617-66c633b5b964

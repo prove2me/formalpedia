@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6f.Thm_GlobalTheory_StabConjIndex_relIndex_conj_comm
 -- name    : GlobalTheory.StabConjIndex.relIndex_conj_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:18:45.928485+00:00
 -- url     : https://prove2.me/theorems/e46f3008-1ef5-5f37-8427-43c797d7c87f

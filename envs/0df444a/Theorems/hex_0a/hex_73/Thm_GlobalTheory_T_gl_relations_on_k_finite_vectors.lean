@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_73.Thm_GlobalTheory_T_gl_relations_on_k_finite_vectors
 -- name    : GlobalTheory.T.gl_relations_on_k_finite_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:23:36.21862+00:00
 -- url     : https://prove2.me/theorems/0a73c39f-64aa-5a4c-aace-863f9087c2ed

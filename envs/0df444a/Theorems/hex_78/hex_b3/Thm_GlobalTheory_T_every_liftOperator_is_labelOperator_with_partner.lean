@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b3.Thm_GlobalTheory_T_every_liftOperator_is_labelOperator_with_partner
 -- name    : GlobalTheory.T.every_liftOperator_is_labelOperator_with_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:21.752284+00:00
 -- url     : https://prove2.me/theorems/78b353b2-76b4-577c-a435-bd55797a1e06

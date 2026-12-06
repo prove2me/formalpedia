@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_98.Thm_GlobalTheory_BigDat_heisPt_box
 -- name    : GlobalTheory.BigDat.heisPt_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:16.110991+00:00
 -- url     : https://prove2.me/theorems/999856d1-ff5e-5004-9b20-75fd5fe6ae19

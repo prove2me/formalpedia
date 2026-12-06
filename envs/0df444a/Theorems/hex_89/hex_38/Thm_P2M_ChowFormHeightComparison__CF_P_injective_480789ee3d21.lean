@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_38.Thm_P2M_ChowFormHeightComparison__CF_P_injective_480789ee3d21
 -- name    : P2M_ChowFormHeightComparison__CF_P_injective_480789ee3d21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:29.733178+00:00
 -- url     : https://prove2.me/theorems/8938ebbb-cd9d-52e4-81c9-cba7e4f12ba9

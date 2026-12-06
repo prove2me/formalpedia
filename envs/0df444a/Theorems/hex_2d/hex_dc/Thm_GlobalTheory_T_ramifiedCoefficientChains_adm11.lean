@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_dc.Thm_GlobalTheory_T_ramifiedCoefficientChains_adm11
 -- name    : GlobalTheory.T.ramifiedCoefficientChains_adm11
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:36:28.984512+00:00
 -- url     : https://prove2.me/theorems/2ddcc16c-b44d-5dfb-85f8-c08f7138c817

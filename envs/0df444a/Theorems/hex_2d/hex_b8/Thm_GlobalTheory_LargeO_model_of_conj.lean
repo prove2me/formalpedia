@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b8.Thm_GlobalTheory_LargeO_model_of_conj
 -- name    : GlobalTheory.LargeO.model_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:44:09.643588+00:00
 -- url     : https://prove2.me/theorems/2db8a3d0-933c-5a53-8f8a-6d17075fc95e

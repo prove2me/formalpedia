@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4e.Thm_GlobalTheory_ThetaIntAdm_exists_admissible_form_convergent_thetaIntegral
 -- name    : GlobalTheory.ThetaIntAdm.exists_admissible_form_convergent_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:02:35.197223+00:00
 -- url     : https://prove2.me/theorems/144e506d-4108-59c7-a7be-b915aba91745

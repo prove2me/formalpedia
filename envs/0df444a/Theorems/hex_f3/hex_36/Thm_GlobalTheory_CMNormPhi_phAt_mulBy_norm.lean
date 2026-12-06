@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_36.Thm_GlobalTheory_CMNormPhi_phAt_mulBy_norm
 -- name    : GlobalTheory.CMNormPhi.phAt_mulBy_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:11:57.270963+00:00
 -- url     : https://prove2.me/theorems/f33675f7-95ae-5d32-96b6-cd3b2bc200c3

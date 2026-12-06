@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_36.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_qmin_pull
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.qmin_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:14:03.083041+00:00
 -- url     : https://prove2.me/theorems/6a36691c-6fa7-5e2e-8ddc-ee33e13ecdf0

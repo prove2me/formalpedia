@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c5.Thm_GlobalTheory_TwoLattices_dsum_prop
 -- name    : GlobalTheory.TwoLattices.dsum_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:35.088805+00:00
 -- url     : https://prove2.me/theorems/15c51175-9ab1-5b05-87d9-619c71d7978f

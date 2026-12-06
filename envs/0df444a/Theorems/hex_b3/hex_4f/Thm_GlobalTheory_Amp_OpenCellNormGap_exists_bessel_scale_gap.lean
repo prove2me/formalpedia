@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4f.Thm_GlobalTheory_Amp_OpenCellNormGap_exists_bessel_scale_gap
 -- name    : GlobalTheory.Amp.OpenCellNormGap.exists_bessel_scale_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:32:49.62147+00:00
 -- url     : https://prove2.me/theorems/b34f3b4c-df00-5188-a312-4178cafa3b10

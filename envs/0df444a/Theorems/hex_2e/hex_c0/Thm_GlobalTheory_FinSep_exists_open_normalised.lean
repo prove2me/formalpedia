@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c0.Thm_GlobalTheory_FinSep_exists_open_normalised
 -- name    : GlobalTheory.FinSep.exists_open_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:26.357777+00:00
 -- url     : https://prove2.me/theorems/2ec051e1-07ba-504c-85ed-795e968b64e1

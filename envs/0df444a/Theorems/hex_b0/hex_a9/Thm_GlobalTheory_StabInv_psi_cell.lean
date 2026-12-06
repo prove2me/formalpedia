@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a9.Thm_GlobalTheory_StabInv_psi_cell
 -- name    : GlobalTheory.StabInv.psi_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:08.735985+00:00
 -- url     : https://prove2.me/theorems/b0a98740-6540-5149-bcc6-3f0236bc286c

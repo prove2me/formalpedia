@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2f.Thm_CrystallineSemistableComparison_HT_etale_firstChern_exists
 -- name    : CrystallineSemistableComparison.HT.etale_firstChern_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:52:06.273492+00:00
 -- url     : https://prove2.me/theorems/ca2f7a5f-30bd-5a0c-bd0b-d65e9723a994

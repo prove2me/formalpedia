@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f3.Thm_GlobalTheory_CompanionTheory_GE_Comb_propSupp_restrict
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.propSupp_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:52.994563+00:00
 -- url     : https://prove2.me/theorems/3ff36b5f-7253-5795-8424-018c09a077d6

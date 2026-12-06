@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b7.Thm_Formalism_L2_DIV_nb_le_VV
 -- name    : Formalism.L2.DIV.nb_le_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:43:02.442542+00:00
 -- url     : https://prove2.me/theorems/d4b7d067-cca3-5ad0-832a-af0c4976e166

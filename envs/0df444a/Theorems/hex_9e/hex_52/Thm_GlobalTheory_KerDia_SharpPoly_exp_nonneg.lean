@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_52.Thm_GlobalTheory_KerDia_SharpPoly_exp_nonneg
 -- name    : GlobalTheory.KerDia.SharpPoly.exp_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:06.103018+00:00
 -- url     : https://prove2.me/theorems/9e52c039-956b-5394-8b5c-7e99a726d5ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b7.Thm_GlobalTheory_T_hermitianFockNorm_adjugateSubst_symm_le
 -- name    : GlobalTheory.T.hermitianFockNorm_adjugateSubst_symm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:57:55.730147+00:00
 -- url     : https://prove2.me/theorems/ffb7eb6e-5fae-5601-b582-bc41a6bf494c

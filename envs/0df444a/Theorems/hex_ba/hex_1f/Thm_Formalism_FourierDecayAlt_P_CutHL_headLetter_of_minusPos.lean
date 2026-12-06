@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1f.Thm_Formalism_FourierDecayAlt_P_CutHL_headLetter_of_minusPos
 -- name    : Formalism.FourierDecayAlt.P.CutHL.headLetter_of_minusPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:39.893245+00:00
 -- url     : https://prove2.me/theorems/ba1f2e97-52f3-5a64-a348-353cd5afcc2b

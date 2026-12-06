@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_97.Thm_GlobalTheory_AutMult_Model_plane_disc_not_cusp
 -- name    : GlobalTheory.AutMult.Model.plane_disc_not_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:58:53.844353+00:00
 -- url     : https://prove2.me/theorems/eb97785e-17b9-5dbb-bee2-7b6ab830007f

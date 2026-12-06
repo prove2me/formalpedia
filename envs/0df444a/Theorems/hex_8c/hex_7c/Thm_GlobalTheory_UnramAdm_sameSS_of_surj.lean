@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7c.Thm_GlobalTheory_UnramAdm_sameSS_of_surj
 -- name    : GlobalTheory.UnramAdm.sameSS_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:13.868908+00:00
 -- url     : https://prove2.me/theorems/8c7c2a7d-cb6e-5d6b-9ddc-0ed74355c026

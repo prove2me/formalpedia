@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_07.Thm_GlobalTheory_SublevelFin_muF_sublevel_lt_top
 -- name    : GlobalTheory.SublevelFin.muF_sublevel_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:07:15.163643+00:00
 -- url     : https://prove2.me/theorems/aa0738ed-8288-5e52-8e3a-07d1675eab48

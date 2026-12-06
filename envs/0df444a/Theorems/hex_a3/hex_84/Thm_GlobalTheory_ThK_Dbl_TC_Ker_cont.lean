@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_84.Thm_GlobalTheory_ThK_Dbl_TC_Ker_cont
 -- name    : GlobalTheory.ThK.Dbl.TC.Ker.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:13.526894+00:00
 -- url     : https://prove2.me/theorems/a3849c60-7789-599a-ab89-9f1608ef5b95

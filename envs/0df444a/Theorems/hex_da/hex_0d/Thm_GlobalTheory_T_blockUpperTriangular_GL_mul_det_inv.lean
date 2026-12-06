@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0d.Thm_GlobalTheory_T_blockUpperTriangular_GL_mul_det_inv
 -- name    : GlobalTheory.T.blockUpperTriangular_GL_mul_det_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:43:20.464219+00:00
 -- url     : https://prove2.me/theorems/da0d6d5e-ad89-52cc-bebb-6bd35e7f463d

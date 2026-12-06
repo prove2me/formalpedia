@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e1.Thm_GlobalTheory_TorusCentRow_row_scalar
 -- name    : GlobalTheory.TorusCentRow.row_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:53.004858+00:00
 -- url     : https://prove2.me/theorems/12e17755-797e-587e-b56b-c252d9911d69

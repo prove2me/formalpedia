@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a3.Thm_GlobalTheory_ThBe0_isFrob_of_rootOfUnity
 -- name    : GlobalTheory.ThBe0.isFrob_of_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:34.060687+00:00
 -- url     : https://prove2.me/theorems/bfa30dac-5420-5df4-8f01-cdfdb9c4bb13

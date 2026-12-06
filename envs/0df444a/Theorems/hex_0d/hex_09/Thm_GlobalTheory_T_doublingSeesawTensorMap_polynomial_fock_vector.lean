@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_09.Thm_GlobalTheory_T_doublingSeesawTensorMap_polynomial_fock_vector
 -- name    : GlobalTheory.T.doublingSeesawTensorMap_polynomial_fock_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:12:07.489882+00:00
 -- url     : https://prove2.me/theorems/0d09d044-01cf-54ac-9c7f-1237eb6896b4

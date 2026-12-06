@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2c.Thm_GlobalTheory_St_G_SplitPrime_ncard_base
 -- name    : GlobalTheory.St.G.SplitPrime.ncard_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:50.114615+00:00
 -- url     : https://prove2.me/theorems/602c0dde-c607-5999-843b-8776dba20515

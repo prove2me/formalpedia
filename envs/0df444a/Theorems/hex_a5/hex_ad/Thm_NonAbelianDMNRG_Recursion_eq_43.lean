@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ad.Thm_NonAbelianDMNRG_Recursion_eq_43
 -- name    : NonAbelianDMNRG.Recursion.eq_43
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:17.289103+00:00
 -- url     : https://prove2.me/theorems/a5ade8aa-493c-4973-baac-9194eb8be0ef

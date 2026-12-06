@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_14.Thm_GlobalTheory_KeyGroup_keyStab_subgroup
 -- name    : GlobalTheory.KeyGroup.keyStab_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:30:23.522793+00:00
 -- url     : https://prove2.me/theorems/3314ce62-5d05-57cc-a7e7-5d063d7e5355

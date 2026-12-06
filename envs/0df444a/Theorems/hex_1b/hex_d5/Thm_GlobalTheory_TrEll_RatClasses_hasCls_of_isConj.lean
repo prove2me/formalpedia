@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d5.Thm_GlobalTheory_TrEll_RatClasses_hasCls_of_isConj
 -- name    : GlobalTheory.TrEll.RatClasses.hasCls_of_isConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:23.107052+00:00
 -- url     : https://prove2.me/theorems/1bd5a006-be4e-5a48-85bb-d05b85e88f1d

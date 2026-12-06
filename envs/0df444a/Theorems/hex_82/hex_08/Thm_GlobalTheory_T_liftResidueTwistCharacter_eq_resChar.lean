@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_08.Thm_GlobalTheory_T_liftResidueTwistCharacter_eq_resChar
 -- name    : GlobalTheory.T.liftResidueTwistCharacter_eq_resChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:50:39.70577+00:00
 -- url     : https://prove2.me/theorems/82082111-66ed-592a-a0c4-87583a790313

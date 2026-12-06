@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ca.Thm_Formalism_L2_Col_MramH_mu_le
 -- name    : Formalism.L2.Col.MramH_mu_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:59:05.649147+00:00
 -- url     : https://prove2.me/theorems/bfcae498-9b21-537b-9b13-d6e4deba5a80

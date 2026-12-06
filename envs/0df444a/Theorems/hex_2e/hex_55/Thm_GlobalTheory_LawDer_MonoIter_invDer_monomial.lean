@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_55.Thm_GlobalTheory_LawDer_MonoIter_invDer_monomial
 -- name    : GlobalTheory.LawDer.MonoIter.invDer_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:30:57.927346+00:00
 -- url     : https://prove2.me/theorems/2e553ee3-cd7b-54d7-b340-6283450f3813

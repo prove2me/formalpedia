@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d7.Thm_GlobalTheory_ThK_Dbl_hasExp_nu
 -- name    : GlobalTheory.ThK.Dbl.hasExp_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:39.717195+00:00
 -- url     : https://prove2.me/theorems/7ad7b9b8-d762-5d04-9b90-917bb74ca2b2

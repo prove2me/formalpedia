@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_80.Thm_GlobalTheory_TwV_LbB_lbAt_gen
 -- name    : GlobalTheory.TwV.LbB.lbAt_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:06.273668+00:00
 -- url     : https://prove2.me/theorems/4c805948-9d9c-51f4-8b1f-0b4e27eb3fd9

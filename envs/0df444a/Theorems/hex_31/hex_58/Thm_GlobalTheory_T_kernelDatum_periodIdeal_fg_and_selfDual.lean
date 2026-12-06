@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_58.Thm_GlobalTheory_T_kernelDatum_periodIdeal_fg_and_selfDual
 -- name    : GlobalTheory.T.kernelDatum_periodIdeal_fg_and_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:19.807818+00:00
 -- url     : https://prove2.me/theorems/31585c81-6eea-5ce1-863c-cb1aaf7e6136

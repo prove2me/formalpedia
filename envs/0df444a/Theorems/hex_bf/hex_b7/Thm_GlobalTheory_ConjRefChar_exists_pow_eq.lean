@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b7.Thm_GlobalTheory_ConjRefChar_exists_pow_eq
 -- name    : GlobalTheory.ConjRefChar.exists_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:41.193486+00:00
 -- url     : https://prove2.me/theorems/bfb7882e-b6bd-5f81-88ad-a278120965b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_GlobalTheory_NoFixOne_no_fixed_fock_polynomial
 -- name    : GlobalTheory.NoFixOne.no_fixed_fock_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:56.103486+00:00
 -- url     : https://prove2.me/theorems/a937f6d5-86b8-5627-86a9-e19ebee34b6e

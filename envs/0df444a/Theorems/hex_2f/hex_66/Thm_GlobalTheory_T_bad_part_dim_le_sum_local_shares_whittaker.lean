@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_66.Thm_GlobalTheory_T_bad_part_dim_le_sum_local_shares_whittaker
 -- name    : GlobalTheory.T.bad_part_dim_le_sum_local_shares_whittaker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:20:34.743635+00:00
 -- url     : https://prove2.me/theorems/2f66984e-6c59-5690-ba6a-a129cf90c797

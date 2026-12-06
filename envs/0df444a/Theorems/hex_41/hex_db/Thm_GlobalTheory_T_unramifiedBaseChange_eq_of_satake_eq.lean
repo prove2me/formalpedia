@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_db.Thm_GlobalTheory_T_unramifiedBaseChange_eq_of_satake_eq
 -- name    : GlobalTheory.T.unramifiedBaseChange_eq_of_satake_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:42.669992+00:00
 -- url     : https://prove2.me/theorems/41db6492-277c-5f09-855a-08433236075a

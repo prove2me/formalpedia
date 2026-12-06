@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_14.Thm_GlobalTheory_CompanionTheory_GE_supsecs
 -- name    : GlobalTheory.CompanionTheory.GE.supsecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:35.877531+00:00
 -- url     : https://prove2.me/theorems/df1438cc-74a9-5e7d-9adf-c8354c72adb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_GlobalTheory_Mem_HostFrames_thin_size
 -- name    : GlobalTheory.Mem.HostFrames.thin_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:30.973249+00:00
 -- url     : https://prove2.me/theorems/099fa722-8567-5687-aa0c-0407b0db3a66

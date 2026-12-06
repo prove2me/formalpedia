@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6e.Thm_GlobalTheory_SlopeRec_thetaExp_kap_eq
 -- name    : GlobalTheory.SlopeRec.thetaExp_kap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:25.854522+00:00
 -- url     : https://prove2.me/theorems/6c6e4b95-4fa1-56d3-941d-bf78b589db7d

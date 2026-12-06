@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_GlobalTheory_T_theta_function_archimedean_frame
 -- name    : GlobalTheory.T.theta_function_archimedean_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:32:46.380829+00:00
 -- url     : https://prove2.me/theorems/72530dc6-07bd-52d9-bde4-03d9d6d89f7f

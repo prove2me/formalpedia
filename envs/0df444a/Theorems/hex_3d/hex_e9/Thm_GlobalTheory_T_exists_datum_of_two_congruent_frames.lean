@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e9.Thm_GlobalTheory_T_exists_datum_of_two_congruent_frames
 -- name    : GlobalTheory.T.exists_datum_of_two_congruent_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:46:13.61333+00:00
 -- url     : https://prove2.me/theorems/3de981d9-2b9f-587b-bf28-1f143d515b49

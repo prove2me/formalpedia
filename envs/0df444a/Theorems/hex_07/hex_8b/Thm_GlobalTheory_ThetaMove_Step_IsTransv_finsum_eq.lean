@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8b.Thm_GlobalTheory_ThetaMove_Step_IsTransv_finsum_eq
 -- name    : GlobalTheory.ThetaMove.Step.IsTransv.finsum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:43.823023+00:00
 -- url     : https://prove2.me/theorems/078bf8ed-b848-508f-b0e7-98473cd4ab12

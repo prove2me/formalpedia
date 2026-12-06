@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_69.Thm_GlobalTheory_ThetaGLRank_rkSub_succ_n
 -- name    : GlobalTheory.ThetaGLRank.rkSub_succ_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:47:34.381232+00:00
 -- url     : https://prove2.me/theorems/f96919c4-dedf-5608-92bf-5dc33d07f4ba

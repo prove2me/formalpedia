@@ -21393,33 +21393,33 @@
 {"parent": "BlockchainMarketPower.util_nb", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower.welfare_chain", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower_Model", "child": "BlockchainMarketPower_BernoulliProduct", "via": ["statement"]}
-{"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_PiStar", "via": ["statement"]}
+{"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_PiStar", "via": ["solution", "statement"]}
 {"parent": "BlockchainNV.compound_demand_law", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
 {"parent": "BlockchainNV.compound_demand_law", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
-{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_PiStar", "via": ["statement"]}
-{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_condExpProfit", "via": ["statement"]}
-{"parent": "BlockchainNV.expected_sales_blockchain", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.expected_sales_blockchain", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.expected_sales_traditional", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.expected_sales_traditional", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.optimal_order_blockchain", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.optimal_order_blockchain", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.optimal_order_blockchain", "child": "BlockchainNV_condExpProfit", "via": ["statement"]}
-{"parent": "BlockchainNV.optimal_order_traditional", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.optimal_order_traditional", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.optimal_order_traditional", "child": "BlockchainNV_tradExpProfit", "via": ["statement"]}
+{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_PiStar", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.conditional_optimal_profit", "child": "BlockchainNV_condExpProfit", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.expected_sales_blockchain", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.expected_sales_blockchain", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.expected_sales_traditional", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.expected_sales_traditional", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.optimal_order_blockchain", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.optimal_order_blockchain", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.optimal_order_blockchain", "child": "BlockchainNV_condExpProfit", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.optimal_order_traditional", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.optimal_order_traditional", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.optimal_order_traditional", "child": "BlockchainNV_tradExpProfit", "via": ["solution", "statement"]}
 {"parent": "BlockchainNV.theorem_1", "child": "BlockchainNV_IsModel", "via": ["statement"]}
 {"parent": "BlockchainNV.theorem_1", "child": "BlockchainNV_Params", "via": ["statement"]}
 {"parent": "BlockchainNV.theorem_1", "child": "BlockchainNV_PiStar", "via": ["statement"]}
 {"parent": "BlockchainNV.theorem_1", "child": "BlockchainNV_PiStarO", "via": ["statement"]}
-{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_IsModel", "via": ["statement"]}
-{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_Params", "via": ["statement"]}
-{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_PiStarO", "via": ["statement"]}
-{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_tradExpProfit", "via": ["statement"]}
+{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_IsModel", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_Params", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_PiStarO", "via": ["solution", "statement"]}
+{"parent": "BlockchainNV.traditional_optimal_profit", "child": "BlockchainNV_tradExpProfit", "via": ["solution", "statement"]}
 {"parent": "BlockchainNV_IsModel", "child": "BlockchainNV_Params", "via": ["statement"]}
 {"parent": "BlockchainNV_PiStar", "child": "BlockchainNV_condExpProfit", "via": ["statement"]}
 {"parent": "BlockchainNV_PiStarO", "child": "BlockchainNV_tradExpProfit", "via": ["statement"]}

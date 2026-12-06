@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_68.Thm_GlobalTheory_T_exists_good_cm_point_of_integral_cm_object
 -- name    : GlobalTheory.T.exists_good_cm_point_of_integral_cm_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:29.647307+00:00
 -- url     : https://prove2.me/theorems/9a68b881-a1b2-52e4-a967-93ecfd960ee9

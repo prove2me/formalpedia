@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bd.Thm_GlobalTheory_T_unfoldedThetaRule_archimedeanValue_bound
 -- name    : GlobalTheory.T.unfoldedThetaRule_archimedeanValue_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:14.725993+00:00
 -- url     : https://prove2.me/theorems/80bda3ad-6f34-5266-bc76-7eb107914a5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c3.Thm_GlobalTheory_St_G_midLat_selfDual_pairing
 -- name    : GlobalTheory.St.G.midLat_selfDual_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:51.859585+00:00
 -- url     : https://prove2.me/theorems/b7c36699-f911-5db6-9a74-11d8f93e36a4

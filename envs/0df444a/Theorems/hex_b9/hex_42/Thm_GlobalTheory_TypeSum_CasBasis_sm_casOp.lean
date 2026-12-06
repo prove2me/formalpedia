@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_42.Thm_GlobalTheory_TypeSum_CasBasis_sm_casOp
 -- name    : GlobalTheory.TypeSum.CasBasis.sm_casOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:34.030179+00:00
 -- url     : https://prove2.me/theorems/b9420d4e-8571-56bd-a715-a2fec7aeea3f

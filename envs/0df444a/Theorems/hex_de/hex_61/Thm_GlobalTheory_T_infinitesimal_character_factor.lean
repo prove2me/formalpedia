@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_61.Thm_GlobalTheory_T_infinitesimal_character_factor
 -- name    : GlobalTheory.T.infinitesimal_character_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:48.859978+00:00
 -- url     : https://prove2.me/theorems/de619d65-afc9-5d74-863c-858354a1b2a3

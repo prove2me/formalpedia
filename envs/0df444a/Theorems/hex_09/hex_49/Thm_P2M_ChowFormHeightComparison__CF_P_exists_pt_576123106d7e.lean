@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_49.Thm_P2M_ChowFormHeightComparison__CF_P_exists_pt_576123106d7e
 -- name    : P2M_ChowFormHeightComparison__CF_P_exists_pt_576123106d7e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:53.237369+00:00
 -- url     : https://prove2.me/theorems/0949d76e-cfe9-55ac-9739-9307df87bc9e

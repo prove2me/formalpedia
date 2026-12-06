@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_74.Thm_GlobalTheory_EnvCommLie_goodOp_derOp
 -- name    : GlobalTheory.EnvCommLie.goodOp_derOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:53.987484+00:00
 -- url     : https://prove2.me/theorems/5974762b-62fb-50fa-acc0-dfb71d814abe

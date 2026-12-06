@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fc.Thm_GroundTheory_Global_DirichletHecke_absNorm_conductor_heckeCharacter
 -- name    : GroundTheory.Global.DirichletHecke.absNorm_conductor_heckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:56:33.765709+00:00
 -- url     : https://prove2.me/theorems/a7fce8b1-93aa-51cf-95c4-e265ee1e7b75

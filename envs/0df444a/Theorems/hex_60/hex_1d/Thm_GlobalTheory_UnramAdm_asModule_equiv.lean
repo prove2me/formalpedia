@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_1d.Thm_GlobalTheory_UnramAdm_asModule_equiv
 -- name    : GlobalTheory.UnramAdm.asModule_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:45.829896+00:00
 -- url     : https://prove2.me/theorems/601d6a58-e52e-5e9d-95f1-eb74cc3b13bb

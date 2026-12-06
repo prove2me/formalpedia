@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f8.Thm_Formalism_L2_SG_Pf_StabIntLat_mem_stabInt_iff_twist
 -- name    : Formalism.L2.SG.Pf.StabIntLat.mem_stabInt_iff_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:39.649699+00:00
 -- url     : https://prove2.me/theorems/b6f80580-56e4-532f-b8c5-e4a4eaa01e76

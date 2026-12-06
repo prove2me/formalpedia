@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_68.Thm_GlobalTheory_ThK_Dbl_Prs_cl_fin
 -- name    : GlobalTheory.ThK.Dbl.Prs.cl_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:17.364349+00:00
 -- url     : https://prove2.me/theorems/68684cf9-fc83-511a-b2f8-d4b9549260bc

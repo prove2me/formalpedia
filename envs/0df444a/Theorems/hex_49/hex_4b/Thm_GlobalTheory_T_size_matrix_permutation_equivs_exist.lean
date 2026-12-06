@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4b.Thm_GlobalTheory_T_size_matrix_permutation_equivs_exist
 -- name    : GlobalTheory.T.size_matrix_permutation_equivs_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:15.195484+00:00
 -- url     : https://prove2.me/theorems/494b0199-d5d1-5f44-88b6-9f4012b337bc

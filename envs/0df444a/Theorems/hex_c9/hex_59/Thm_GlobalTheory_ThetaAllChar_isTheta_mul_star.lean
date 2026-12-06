@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_59.Thm_GlobalTheory_ThetaAllChar_isTheta_mul_star
 -- name    : GlobalTheory.ThetaAllChar.isTheta_mul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:01:56.025671+00:00
 -- url     : https://prove2.me/theorems/c9598a5d-fba6-5b66-8f2d-dd1317c293a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_dc.Thm_GlobalTheory_EisLineModel_exists_h
 -- name    : GlobalTheory.EisLineModel.exists_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:38.905526+00:00
 -- url     : https://prove2.me/theorems/f6dcd39e-8c89-5f95-bbd1-dd471337d7bf

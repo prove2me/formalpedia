@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e7.Thm_GlobalTheory_ShortBlock_inZh_append
 -- name    : GlobalTheory.ShortBlock.inZh_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:26.576433+00:00
 -- url     : https://prove2.me/theorems/1de7bf8b-dc15-5b48-9e31-c3e14e785094

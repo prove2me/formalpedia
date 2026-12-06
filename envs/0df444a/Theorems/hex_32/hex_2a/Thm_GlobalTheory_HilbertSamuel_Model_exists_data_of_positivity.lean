@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2a.Thm_GlobalTheory_HilbertSamuel_Model_exists_data_of_positivity
 -- name    : GlobalTheory.HilbertSamuel.Model.exists_data_of_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:32.745478+00:00
 -- url     : https://prove2.me/theorems/322a5063-db7f-5341-9c6a-9c91a4dbd85e

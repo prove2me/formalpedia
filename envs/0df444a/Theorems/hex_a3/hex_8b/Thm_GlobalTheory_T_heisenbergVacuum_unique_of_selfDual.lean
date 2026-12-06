@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8b.Thm_GlobalTheory_T_heisenbergVacuum_unique_of_selfDual
 -- name    : GlobalTheory.T.heisenbergVacuum_unique_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:20.244061+00:00
 -- url     : https://prove2.me/theorems/a38b1a19-ab04-5646-abe0-a8977fb07f3c

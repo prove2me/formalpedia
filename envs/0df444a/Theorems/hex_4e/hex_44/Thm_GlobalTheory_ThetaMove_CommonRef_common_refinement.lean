@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_44.Thm_GlobalTheory_ThetaMove_CommonRef_common_refinement
 -- name    : GlobalTheory.ThetaMove.CommonRef.common_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:28.687432+00:00
 -- url     : https://prove2.me/theorems/4e4412ec-e203-51ee-a414-dbfc555ef7f0

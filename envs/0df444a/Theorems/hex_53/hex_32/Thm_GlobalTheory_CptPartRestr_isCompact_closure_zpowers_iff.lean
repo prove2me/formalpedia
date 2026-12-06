@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_32.Thm_GlobalTheory_CptPartRestr_isCompact_closure_zpowers_iff
 -- name    : GlobalTheory.CptPartRestr.isCompact_closure_zpowers_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:20.142088+00:00
 -- url     : https://prove2.me/theorems/5332f1a7-c7d4-5948-b351-3232d1cbd083

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d6.Thm_GlobalTheory_HalfAverage_isHalf_mul
 -- name    : GlobalTheory.HalfAverage.isHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:08.631208+00:00
 -- url     : https://prove2.me/theorems/3ed65290-562b-5d4f-bc74-de82a29f9a21

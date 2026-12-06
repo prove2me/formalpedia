@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_57.Thm_GlobalTheory_TameTau_isClosed_singleton_of_isAdic
 -- name    : GlobalTheory.TameTau.isClosed_singleton_of_isAdic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:45.657042+00:00
 -- url     : https://prove2.me/theorems/37572f1a-69c3-5341-b73c-feb5fdbbf16b

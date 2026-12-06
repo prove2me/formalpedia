@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_96.Thm_GlobalTheory_T_supremum_constant_log_bound
 -- name    : GlobalTheory.T.supremum_constant_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:13:09.814608+00:00
 -- url     : https://prove2.me/theorems/9f96a13c-89e5-55d1-a892-29bb8f3785aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_03.Thm_GlobalTheory_ShortBlock_mul_mem_HHa
 -- name    : GlobalTheory.ShortBlock.mul_mem_HHa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:43.159861+00:00
 -- url     : https://prove2.me/theorems/b8036122-7c3a-5b2e-921f-2759e4bb3192

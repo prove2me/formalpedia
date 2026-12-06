@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_70.Thm_GlobalTheory_T_unfoldingIntegral_eq_finiteSum_overNumberField
 -- name    : GlobalTheory.T.unfoldingIntegral_eq_finiteSum_overNumberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:39.710606+00:00
 -- url     : https://prove2.me/theorems/2370acf0-c607-53d4-ad31-e3a1fafc8837

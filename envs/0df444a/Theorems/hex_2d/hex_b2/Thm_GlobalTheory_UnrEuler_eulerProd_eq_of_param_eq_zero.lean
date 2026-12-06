@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b2.Thm_GlobalTheory_UnrEuler_eulerProd_eq_of_param_eq_zero
 -- name    : GlobalTheory.UnrEuler.eulerProd_eq_of_param_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:12.338098+00:00
 -- url     : https://prove2.me/theorems/2db2d989-05a0-507a-8987-c333d0bf4f8d

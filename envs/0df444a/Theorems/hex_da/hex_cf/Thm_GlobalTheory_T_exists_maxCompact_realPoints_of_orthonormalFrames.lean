@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cf.Thm_GlobalTheory_T_exists_maxCompact_realPoints_of_orthonormalFrames
 -- name    : GlobalTheory.T.exists_maxCompact_realPoints_of_orthonormalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:56.819909+00:00
 -- url     : https://prove2.me/theorems/dacfe7ff-0554-50e7-affc-a2ce78d39982

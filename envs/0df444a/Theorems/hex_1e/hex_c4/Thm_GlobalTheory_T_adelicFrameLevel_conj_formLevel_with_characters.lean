@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c4.Thm_GlobalTheory_T_adelicFrameLevel_conj_formLevel_with_characters
 -- name    : GlobalTheory.T.adelicFrameLevel_conj_formLevel_with_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:35.720594+00:00
 -- url     : https://prove2.me/theorems/1ec4188b-2833-548e-87cf-8e7b1fd13250

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e0.Thm_GlobalTheory_T_exists_orth_pull_isTranslSum_of_isThetaTrace
 -- name    : GlobalTheory.T.exists_orth_pull_isTranslSum_of_isThetaTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:13.891902+00:00
 -- url     : https://prove2.me/theorems/d1e0bcbf-0928-580c-90fc-551a924dd7f9

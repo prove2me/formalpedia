@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_49.Thm_GlobalTheory_IwRed_summand_sub
 -- name    : GlobalTheory.IwRed.summand_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:21.928948+00:00
 -- url     : https://prove2.me/theorems/a449f92b-d79b-53c8-8ee8-607ef245344c

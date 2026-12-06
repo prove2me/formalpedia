@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4d.Thm_GlobalTheory_RowsOrb_Basic_lmap_prim
 -- name    : GlobalTheory.RowsOrb.Basic.lmap_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:19.433727+00:00
 -- url     : https://prove2.me/theorems/ea4d7fbc-5b42-501e-bfed-6e95ea313504

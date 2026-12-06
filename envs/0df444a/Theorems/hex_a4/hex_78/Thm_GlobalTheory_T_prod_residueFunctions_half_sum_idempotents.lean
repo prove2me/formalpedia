@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_78.Thm_GlobalTheory_T_prod_residueFunctions_half_sum_idempotents
 -- name    : GlobalTheory.T.prod_residueFunctions_half_sum_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:26.646656+00:00
 -- url     : https://prove2.me/theorems/a47884a9-5fe5-5a82-9458-1370fd4cdaca

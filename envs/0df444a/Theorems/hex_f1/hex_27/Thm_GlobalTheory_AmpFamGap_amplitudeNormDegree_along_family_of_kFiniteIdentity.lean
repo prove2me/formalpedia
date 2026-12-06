@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_27.Thm_GlobalTheory_AmpFamGap_amplitudeNormDegree_along_family_of_kFiniteIdentity
 -- name    : GlobalTheory.AmpFamGap.amplitudeNormDegree_along_family_of_kFiniteIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:01:52.956574+00:00
 -- url     : https://prove2.me/theorems/f127cb82-4d2b-5329-b1f1-0aba35854184

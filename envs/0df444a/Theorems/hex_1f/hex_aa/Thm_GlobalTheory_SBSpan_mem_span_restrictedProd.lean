@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_aa.Thm_GlobalTheory_SBSpan_mem_span_restrictedProd
 -- name    : GlobalTheory.SBSpan.mem_span_restrictedProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:24:33.16588+00:00
 -- url     : https://prove2.me/theorems/1faad8bd-2f1a-530e-aa31-eae65ae8eded

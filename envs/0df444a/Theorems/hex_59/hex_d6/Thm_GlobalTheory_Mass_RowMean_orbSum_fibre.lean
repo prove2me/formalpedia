@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d6.Thm_GlobalTheory_Mass_RowMean_orbSum_fibre
 -- name    : GlobalTheory.Mass.RowMean.orbSum_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:08:58.469084+00:00
 -- url     : https://prove2.me/theorems/59d64f07-451d-5709-8797-972bbe9cc3fd

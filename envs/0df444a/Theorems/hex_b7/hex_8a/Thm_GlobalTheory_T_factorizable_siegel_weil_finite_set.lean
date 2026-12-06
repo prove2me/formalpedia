@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8a.Thm_GlobalTheory_T_factorizable_siegel_weil_finite_set
 -- name    : GlobalTheory.T.factorizable_siegel_weil_finite_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:06:36.527044+00:00
 -- url     : https://prove2.me/theorems/b78a1d98-19cf-5dc4-89c7-7f2229c7689b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_bf.Thm_GlobalTheory_SplitTorus_conj_mul_conj
 -- name    : GlobalTheory.SplitTorus.conj_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:08.217387+00:00
 -- url     : https://prove2.me/theorems/19bff9c4-0113-528b-a094-854b5fe8bd12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_18.Thm_GlobalTheory_SublevelFinIndex_lev_of_red
 -- name    : GlobalTheory.SublevelFinIndex.lev_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:38.70759+00:00
 -- url     : https://prove2.me/theorems/dc182bc2-bd79-5147-afcb-5915f17c5445

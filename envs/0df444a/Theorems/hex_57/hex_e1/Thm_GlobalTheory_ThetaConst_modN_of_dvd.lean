@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e1.Thm_GlobalTheory_ThetaConst_modN_of_dvd
 -- name    : GlobalTheory.ThetaConst.modN_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:32.982847+00:00
 -- url     : https://prove2.me/theorems/57e14cfc-7ee6-577b-a309-39b41195b36e

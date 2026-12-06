@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ea.Thm_P2M_GlobalTheory_FunObj_Comparison__local_factors_9085b5e9d1a7
 -- name    : P2M_GlobalTheory_FunObj_Comparison__local_factors_9085b5e9d1a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:57:06.682485+00:00
 -- url     : https://prove2.me/theorems/81eabb4b-30da-53fb-a0e4-3397915ac749

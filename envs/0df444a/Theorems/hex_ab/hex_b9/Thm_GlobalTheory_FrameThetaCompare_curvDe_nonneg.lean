@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b9.Thm_GlobalTheory_FrameThetaCompare_curvDe_nonneg
 -- name    : GlobalTheory.FrameThetaCompare.curvDe_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:07:21.165584+00:00
 -- url     : https://prove2.me/theorems/abb95393-74fa-521f-817e-d9fff9b1e44b

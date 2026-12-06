@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_32.Thm_GlobalTheory_LoopC_RowGlue_mem_genus_of_unimodular
 -- name    : GlobalTheory.LoopC.RowGlue.mem_genus_of_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:37.81068+00:00
 -- url     : https://prove2.me/theorems/7d32db55-ff11-5dc4-b77e-5712cada7fc3

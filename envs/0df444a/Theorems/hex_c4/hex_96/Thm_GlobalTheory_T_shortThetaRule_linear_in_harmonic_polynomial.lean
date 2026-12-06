@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_96.Thm_GlobalTheory_T_shortThetaRule_linear_in_harmonic_polynomial
 -- name    : GlobalTheory.T.shortThetaRule_linear_in_harmonic_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:49.869626+00:00
 -- url     : https://prove2.me/theorems/c4960e85-2bdf-5403-a526-a178617c15eb

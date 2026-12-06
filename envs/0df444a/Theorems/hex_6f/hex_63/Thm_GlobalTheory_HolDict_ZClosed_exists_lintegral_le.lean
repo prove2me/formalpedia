@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_63.Thm_GlobalTheory_HolDict_ZClosed_exists_lintegral_le
 -- name    : GlobalTheory.HolDict.ZClosed.exists_lintegral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:28.539273+00:00
 -- url     : https://prove2.me/theorems/6f63acf4-f101-5151-b1cf-d9d3ed044218

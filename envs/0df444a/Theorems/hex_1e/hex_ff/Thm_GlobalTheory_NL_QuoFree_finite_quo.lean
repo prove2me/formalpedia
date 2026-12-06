@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ff.Thm_GlobalTheory_NL_QuoFree_finite_quo
 -- name    : GlobalTheory.NL.QuoFree.finite_quo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:20.721228+00:00
 -- url     : https://prove2.me/theorems/1eff9db0-2e8e-57eb-ae35-68222f906073

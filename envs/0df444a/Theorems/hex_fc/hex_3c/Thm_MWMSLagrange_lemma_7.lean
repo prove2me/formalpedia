@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3c.Thm_MWMSLagrange_lemma_7
 -- name    : MWMSLagrange.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:02:42.499996+00:00
 -- url     : https://prove2.me/theorems/fc3caafc-2074-4020-8e88-0ef3ac614bea

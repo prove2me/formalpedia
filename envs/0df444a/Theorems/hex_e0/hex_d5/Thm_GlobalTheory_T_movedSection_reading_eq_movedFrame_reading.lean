@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d5.Thm_GlobalTheory_T_movedSection_reading_eq_movedFrame_reading
 -- name    : GlobalTheory.T.movedSection_reading_eq_movedFrame_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:47.501489+00:00
 -- url     : https://prove2.me/theorems/e0d512dd-fd48-5b77-ad03-0c20f670c9b0

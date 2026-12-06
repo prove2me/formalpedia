@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_DegAntisym_proof_a3145aad28ae
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_DegAntisym_proof_a3145aad28ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:38:30.797309+00:00
 -- url     : https://prove2.me/theorems/42e19989-47b1-5795-ab00-998d90934dfe

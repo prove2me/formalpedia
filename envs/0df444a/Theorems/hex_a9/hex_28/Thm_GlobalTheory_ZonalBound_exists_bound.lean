@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_28.Thm_GlobalTheory_ZonalBound_exists_bound
 -- name    : GlobalTheory.ZonalBound.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:52.526277+00:00
 -- url     : https://prove2.me/theorems/a92852cd-2430-5988-9bea-958837984e49

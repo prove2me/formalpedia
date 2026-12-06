@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_25.Thm_GlobalTheory_T_isometry_matching_lattices_matches_spherical_ops
 -- name    : GlobalTheory.T.isometry_matching_lattices_matches_spherical_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:33.832272+00:00
 -- url     : https://prove2.me/theorems/b625b55c-70ed-52bc-b1d5-f9ff2f1c3a5d

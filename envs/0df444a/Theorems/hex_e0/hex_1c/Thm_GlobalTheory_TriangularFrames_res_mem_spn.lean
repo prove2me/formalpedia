@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1c.Thm_GlobalTheory_TriangularFrames_res_mem_spn
 -- name    : GlobalTheory.TriangularFrames.res_mem_spn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:02.310125+00:00
 -- url     : https://prove2.me/theorems/e01cde6f-9bb4-58d5-9c38-3967acf9097d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_da.Thm_GlobalTheory_T_chartBall_weightPotential_density_bounds
 -- name    : GlobalTheory.T.chartBall_weightPotential_density_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:21:53.463291+00:00
 -- url     : https://prove2.me/theorems/14da0baa-dfd6-5880-b9ae-a7e6c06b446c

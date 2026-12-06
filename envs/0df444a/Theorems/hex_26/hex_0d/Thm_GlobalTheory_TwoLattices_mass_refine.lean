@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0d.Thm_GlobalTheory_TwoLattices_mass_refine
 -- name    : GlobalTheory.TwoLattices.mass_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:03.960721+00:00
 -- url     : https://prove2.me/theorems/260d387f-7ae4-54eb-ba45-51bd79aa2cd5

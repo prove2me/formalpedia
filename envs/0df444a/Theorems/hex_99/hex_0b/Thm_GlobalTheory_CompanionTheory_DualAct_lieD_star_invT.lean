@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0b.Thm_GlobalTheory_CompanionTheory_DualAct_lieD_star_invT
 -- name    : GlobalTheory.CompanionTheory.DualAct.lieD_star_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:26.751476+00:00
 -- url     : https://prove2.me/theorems/990bf3d5-1a2e-59de-8e2e-e18e688fe9c1

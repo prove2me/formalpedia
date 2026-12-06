@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7b.Thm_GlobalTheory_Mem_Col2_TypeLev_nonempty_cmp
 -- name    : GlobalTheory.Mem.Col2.TypeLev.nonempty_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:05:08.577424+00:00
 -- url     : https://prove2.me/theorems/707b9f18-b924-5b51-bfc4-4c48ca1b0c72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_Formalism_L2_Col_integral_delta_ne_bot
 -- name    : Formalism.L2.Col.integral_delta_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:58:34.107151+00:00
 -- url     : https://prove2.me/theorems/2080e2c4-2089-5ec7-81ae-7ef7a934b458

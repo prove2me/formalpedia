@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7b.Thm_GlobalTheory_T_exists_conj_split_point_lattice_linear_map
 -- name    : GlobalTheory.T.exists_conj_split_point_lattice_linear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:25.630272+00:00
 -- url     : https://prove2.me/theorems/cd7b4a61-67e8-5c1e-b91b-45e97a1cdbc1

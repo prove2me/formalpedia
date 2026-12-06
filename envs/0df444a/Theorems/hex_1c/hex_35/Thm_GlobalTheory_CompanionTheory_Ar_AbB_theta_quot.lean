@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_AbB_theta_quot
 -- name    : GlobalTheory.CompanionTheory.Ar.AbB.theta_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:43.70069+00:00
 -- url     : https://prove2.me/theorems/1c351e7b-2e2f-56b2-ba37-7f0cba5e633b

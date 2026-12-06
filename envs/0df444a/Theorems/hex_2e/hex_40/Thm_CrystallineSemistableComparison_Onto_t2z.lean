@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_40.Thm_CrystallineSemistableComparison_Onto_t2z
 -- name    : CrystallineSemistableComparison.Onto.t2z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:57.253186+00:00
 -- url     : https://prove2.me/theorems/2e4098e9-ad00-503f-b3c6-00f283097dbb

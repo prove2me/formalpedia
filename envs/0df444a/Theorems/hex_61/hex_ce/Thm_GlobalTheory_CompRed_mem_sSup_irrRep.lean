@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ce.Thm_GlobalTheory_CompRed_mem_sSup_irrRep
 -- name    : GlobalTheory.CompRed.mem_sSup_irrRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:52:05.587395+00:00
 -- url     : https://prove2.me/theorems/61ce36fd-81f8-552a-9254-09d2c3b22928

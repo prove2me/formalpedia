@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_GlobalTheory_LKRes_ResSplit_Tau_exists_tau
 -- name    : GlobalTheory.LKRes.ResSplit.Tau.exists_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:50.768191+00:00
 -- url     : https://prove2.me/theorems/a2159974-35b4-5116-9af8-51bb30844d05

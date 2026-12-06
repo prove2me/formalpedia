@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b0.Thm_GlobalTheory_SplitCompat_compAt_map_eq_of_loc_eq
 -- name    : GlobalTheory.SplitCompat.compAt_map_eq_of_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:09.304669+00:00
 -- url     : https://prove2.me/theorems/8ab0ea3e-cff8-520c-adff-e2d2171fe0ed

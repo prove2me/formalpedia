@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_51.Thm_GlobalTheory_T_sum_borelSpherical_doubleCosetReps_mul
 -- name    : GlobalTheory.T.sum_borelSpherical_doubleCosetReps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:40.433691+00:00
 -- url     : https://prove2.me/theorems/0e51a8e4-89b0-592e-bb2b-67bda34e3a22

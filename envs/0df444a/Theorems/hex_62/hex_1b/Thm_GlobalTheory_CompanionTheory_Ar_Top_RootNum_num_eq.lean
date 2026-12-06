@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_Top_RootNum_num_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.RootNum.num_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:30:26.273725+00:00
 -- url     : https://prove2.me/theorems/621b21b6-549d-5526-8930-ceffa7eeb97b

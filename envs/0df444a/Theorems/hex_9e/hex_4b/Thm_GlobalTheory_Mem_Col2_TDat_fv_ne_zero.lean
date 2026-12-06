@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4b.Thm_GlobalTheory_Mem_Col2_TDat_fv_ne_zero
 -- name    : GlobalTheory.Mem.Col2.TDat.fv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:33.079138+00:00
 -- url     : https://prove2.me/theorems/9e4b08a5-247d-59bb-9ed9-c10467a5c8ca

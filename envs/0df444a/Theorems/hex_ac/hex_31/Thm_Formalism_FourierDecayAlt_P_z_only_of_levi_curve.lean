@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_31.Thm_Formalism_FourierDecayAlt_P_z_only_of_levi_curve
 -- name    : Formalism.FourierDecayAlt.P.z_only_of_levi_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:02.051492+00:00
 -- url     : https://prove2.me/theorems/ac31263f-d9ae-5a4f-b7e9-8a2d4ca50513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_56.Thm_GlobalTheory_ConvSmooth_contDiff_integral_conj_mul
 -- name    : GlobalTheory.ConvSmooth.contDiff_integral_conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:30.66842+00:00
 -- url     : https://prove2.me/theorems/3d5633e1-5a6e-5958-afdd-1ec60f938171

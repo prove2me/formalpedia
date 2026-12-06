@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0d.Thm_GlobalTheory_CongOpenSmall_isCompact_cong
 -- name    : GlobalTheory.CongOpenSmall.isCompact_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:31.151957+00:00
 -- url     : https://prove2.me/theorems/000df0a8-f06e-556b-a79d-ae3654d02b71

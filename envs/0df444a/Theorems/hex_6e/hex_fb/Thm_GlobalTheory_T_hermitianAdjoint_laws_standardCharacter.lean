@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fb.Thm_GlobalTheory_T_hermitianAdjoint_laws_standardCharacter
 -- name    : GlobalTheory.T.hermitianAdjoint_laws_standardCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:27.874198+00:00
 -- url     : https://prove2.me/theorems/6efb627f-8074-56f7-95dd-fd24c71fc57a

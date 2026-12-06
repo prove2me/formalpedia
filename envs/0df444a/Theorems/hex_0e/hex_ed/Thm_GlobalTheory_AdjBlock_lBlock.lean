@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ed.Thm_GlobalTheory_AdjBlock_lBlock
 -- name    : GlobalTheory.AdjBlock.lBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:17:27.504595+00:00
 -- url     : https://prove2.me/theorems/0eedbec1-05a5-5a3e-87bc-ba5ea48f2951

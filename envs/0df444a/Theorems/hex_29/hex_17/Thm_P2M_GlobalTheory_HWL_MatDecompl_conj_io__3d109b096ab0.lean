@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_17.Thm_P2M_GlobalTheory_HWL_MatDecompl_conj_io__3d109b096ab0
 -- name    : P2M_GlobalTheory_HWL_MatDecompl_conj_io__3d109b096ab0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:30.264275+00:00
 -- url     : https://prove2.me/theorems/29175dcc-8558-5080-8b5d-b380bcbf2525

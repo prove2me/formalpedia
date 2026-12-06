@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_30.Thm_GlobalTheory_T_formal_line_bundle_very_ample_system
 -- name    : GlobalTheory.T.formal_line_bundle_very_ample_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:10.245663+00:00
 -- url     : https://prove2.me/theorems/8130581b-0b17-594e-81b1-a7b05dce39fb

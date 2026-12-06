@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ec.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_near_bound
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.near_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:23.844717+00:00
 -- url     : https://prove2.me/theorems/28ec6a1d-d8e0-59ec-aa82-2673bbbacfe2

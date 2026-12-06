@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6c.Thm_GlobalTheory_T_parahoricSublevel_finiteIndex_more_places
 -- name    : GlobalTheory.T.parahoricSublevel_finiteIndex_more_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:24:49.695889+00:00
 -- url     : https://prove2.me/theorems/8e6cf7bb-6e59-529e-8595-4762a4ba2850

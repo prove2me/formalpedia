@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9a.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_inFibre_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.inFibre_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T10:28:44.140672+00:00
 -- url     : https://prove2.me/theorems/589ade49-2718-52a5-b907-30be2141e875

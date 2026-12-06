@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c1.Thm_GlobalTheory_HTLat_Tate_eq_one_of_pow_eq_one_of_lev_two
 -- name    : GlobalTheory.HTLat.Tate.eq_one_of_pow_eq_one_of_lev_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:30.21134+00:00
 -- url     : https://prove2.me/theorems/59c16f3e-c721-5c2a-ab8f-e1bc360d691f

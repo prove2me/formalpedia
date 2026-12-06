@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_75.Thm_GlobalTheory_HolDictModel_exists_goodDict_of_discreteSeries
 -- name    : GlobalTheory.HolDictModel.exists_goodDict_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:17:40.809491+00:00
 -- url     : https://prove2.me/theorems/cb75c7ea-285e-52ab-ad1f-f930ffc4e6c4

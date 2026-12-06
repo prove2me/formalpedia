@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_32.Thm_GlobalTheory_DiscSMO_isSpehOf_of_iso
 -- name    : GlobalTheory.DiscSMO.isSpehOf_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:32:35.912977+00:00
 -- url     : https://prove2.me/theorems/313228b0-2d35-586c-b62c-e71c74653bf2

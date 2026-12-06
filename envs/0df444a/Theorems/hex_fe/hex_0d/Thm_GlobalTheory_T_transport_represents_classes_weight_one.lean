@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0d.Thm_GlobalTheory_T_transport_represents_classes_weight_one
 -- name    : GlobalTheory.T.transport_represents_classes_weight_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:23.265076+00:00
 -- url     : https://prove2.me/theorems/fe0df8bf-9482-541d-b327-c34c73167222

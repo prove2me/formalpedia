@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6f.Thm_GlobalTheory_Adelic_vecHeight_smul_algebraMap
 -- name    : GlobalTheory.Adelic.vecHeight_smul_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:58:41.257355+00:00
 -- url     : https://prove2.me/theorems/ed6ffa68-fae5-5d43-b185-bb2c4f33cd83

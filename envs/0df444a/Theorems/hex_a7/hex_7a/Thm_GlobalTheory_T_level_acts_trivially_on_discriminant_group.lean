@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7a.Thm_GlobalTheory_T_level_acts_trivially_on_discriminant_group
 -- name    : GlobalTheory.T.level_acts_trivially_on_discriminant_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:20.117474+00:00
 -- url     : https://prove2.me/theorems/a77aabdb-116c-56fe-beaf-6030f66d01eb

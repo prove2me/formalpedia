@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a0.Thm_GlobalTheory_WBlockExists_realPlaceFunctionBlockExists_of_bessel_coef
 -- name    : GlobalTheory.WBlockExists.realPlaceFunctionBlockExists_of_bessel_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:21.833629+00:00
 -- url     : https://prove2.me/theorems/f0a088f7-a3a0-54d7-ba99-cee6230628d3

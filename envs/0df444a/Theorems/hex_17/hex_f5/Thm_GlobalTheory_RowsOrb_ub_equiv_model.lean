@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f5.Thm_GlobalTheory_RowsOrb_ub_equiv_model
 -- name    : GlobalTheory.RowsOrb.ub_equiv_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:56.789366+00:00
 -- url     : https://prove2.me/theorems/17f54178-43e5-5a86-b995-0b2d26b4c5d2

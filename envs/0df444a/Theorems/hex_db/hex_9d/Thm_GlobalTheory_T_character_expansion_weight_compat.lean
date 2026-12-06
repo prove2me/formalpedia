@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9d.Thm_GlobalTheory_T_character_expansion_weight_compat
 -- name    : GlobalTheory.T.character_expansion_weight_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:04.656287+00:00
 -- url     : https://prove2.me/theorems/db9d7fd6-ab3c-5226-88c6-165dfc5dbba6

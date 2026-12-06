@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5c.Thm_GlobalTheory_GrowthComplete_complete
 -- name    : GlobalTheory.GrowthComplete.complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:27.23648+00:00
 -- url     : https://prove2.me/theorems/f65cb791-638b-5ca1-b667-d344d31ac4dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f8.Thm_GlobalTheory_Mem_Isom_IsoMat_tr_mem_SmFun
 -- name    : GlobalTheory.Mem.Isom.IsoMat.tr_mem_SmFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:54.442877+00:00
 -- url     : https://prove2.me/theorems/89f8ac5a-8958-52f5-b7cd-3fa30e0351d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_de.Thm_GlobalTheory_ThK_Dbl_nonZeroAn_of
 -- name    : GlobalTheory.ThK.Dbl.nonZeroAn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:00.909355+00:00
 -- url     : https://prove2.me/theorems/63de9d20-6af3-5ef1-a908-709bca87c7a4

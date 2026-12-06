@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a8.Thm_GlobalTheory_TraceIncl_sum_translate
 -- name    : GlobalTheory.TraceIncl.sum_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:23.75428+00:00
 -- url     : https://prove2.me/theorems/caa8f39f-0912-5658-8352-028cb431da29

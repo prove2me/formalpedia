@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e5.Thm_GlobalTheory_T_proper_pushforward_coherent
 -- name    : GlobalTheory.T.proper_pushforward_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:48:09.877674+00:00
 -- url     : https://prove2.me/theorems/b1e5a310-a009-5537-832b-5567932c255b

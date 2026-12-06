@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_4e.Thm_GlobalTheory_MeanGenus_stab_orth
 -- name    : GlobalTheory.MeanGenus.stab_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:12:00.38597+00:00
 -- url     : https://prove2.me/theorems/d44ea434-6b3b-5b08-a5ce-e631e436232b

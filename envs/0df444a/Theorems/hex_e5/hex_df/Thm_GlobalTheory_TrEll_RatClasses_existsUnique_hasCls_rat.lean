@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_df.Thm_GlobalTheory_TrEll_RatClasses_existsUnique_hasCls_rat
 -- name    : GlobalTheory.TrEll.RatClasses.existsUnique_hasCls_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:30.425924+00:00
 -- url     : https://prove2.me/theorems/e5df1228-bed7-5760-9d80-0343179f3ab4

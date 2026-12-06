@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1f.Thm_GlobalTheory_T_rowsMeanC_holds
 -- name    : GlobalTheory.T.rowsMeanC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:54.667612+00:00
 -- url     : https://prove2.me/theorems/f91f757a-ba90-59b4-84ea-78156ddd8f53

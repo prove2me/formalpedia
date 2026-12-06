@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cf.Thm_GlobalTheory_HodgeAt_phiS_mem_Fil
 -- name    : GlobalTheory.HodgeAt.phiS_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:36:52.395748+00:00
 -- url     : https://prove2.me/theorems/a2cf705e-6770-5a1d-a4a8-49bb8ff32040

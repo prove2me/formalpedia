@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2a.Thm_GlobalTheory_T_dbarDeriv_cutoff_normSq_bound_annulus
 -- name    : GlobalTheory.T.dbarDeriv_cutoff_normSq_bound_annulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:21.688482+00:00
 -- url     : https://prove2.me/theorems/c62ae02d-0fa9-528d-9dca-47dc586f4b9a

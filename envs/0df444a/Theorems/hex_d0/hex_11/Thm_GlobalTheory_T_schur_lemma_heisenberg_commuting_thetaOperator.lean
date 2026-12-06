@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_11.Thm_GlobalTheory_T_schur_lemma_heisenberg_commuting_thetaOperator
 -- name    : GlobalTheory.T.schur_lemma_heisenberg_commuting_thetaOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:41.683978+00:00
 -- url     : https://prove2.me/theorems/d0115947-72a8-5572-9e43-22552ff37b79

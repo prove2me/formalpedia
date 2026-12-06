@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e6.Thm_GlobalTheory_BarStd_stdOver
 -- name    : GlobalTheory.BarStd.stdOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:56:00.455455+00:00
 -- url     : https://prove2.me/theorems/90e63159-ba95-5513-bdf0-c5bdd2e4b058

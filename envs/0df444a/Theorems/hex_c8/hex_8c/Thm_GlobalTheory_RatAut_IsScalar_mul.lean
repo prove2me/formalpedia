@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8c.Thm_GlobalTheory_RatAut_IsScalar_mul
 -- name    : GlobalTheory.RatAut.IsScalar.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:45.157129+00:00
 -- url     : https://prove2.me/theorems/c88c0ed7-bd5d-54b7-8318-5c7528eae32c

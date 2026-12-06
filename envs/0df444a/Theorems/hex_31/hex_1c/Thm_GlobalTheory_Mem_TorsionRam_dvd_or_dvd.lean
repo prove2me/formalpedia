@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1c.Thm_GlobalTheory_Mem_TorsionRam_dvd_or_dvd
 -- name    : GlobalTheory.Mem.TorsionRam.dvd_or_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:41:55.50953+00:00
 -- url     : https://prove2.me/theorems/311cc988-acc8-5278-bdd7-c68c1e6916e3

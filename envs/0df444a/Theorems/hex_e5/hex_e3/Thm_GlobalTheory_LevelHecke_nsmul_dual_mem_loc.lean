@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e3.Thm_GlobalTheory_LevelHecke_nsmul_dual_mem_loc
 -- name    : GlobalTheory.LevelHecke.nsmul_dual_mem_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:07.839011+00:00
 -- url     : https://prove2.me/theorems/e5e336b0-0c77-557e-9dd3-766d76ce72fe

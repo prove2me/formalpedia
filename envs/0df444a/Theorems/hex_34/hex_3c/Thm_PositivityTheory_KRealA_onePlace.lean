@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3c.Thm_PositivityTheory_KRealA_onePlace
 -- name    : PositivityTheory.KRealA.onePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:04:15.071846+00:00
 -- url     : https://prove2.me/theorems/343c7ab0-ba22-516d-b4dc-f57d4388f423

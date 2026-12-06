@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_06.Thm_GlobalTheory_MinkowskiTate_dv_succ_of_pow_eq_one
 -- name    : GlobalTheory.MinkowskiTate.dv_succ_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:36.11314+00:00
 -- url     : https://prove2.me/theorems/1306b074-305c-5754-859f-e6f4b4761a8a

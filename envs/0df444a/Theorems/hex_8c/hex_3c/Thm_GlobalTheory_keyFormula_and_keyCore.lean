@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3c.Thm_GlobalTheory_keyFormula_and_keyCore
 -- name    : GlobalTheory.keyFormula_and_keyCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:45:17.138705+00:00
 -- url     : https://prove2.me/theorems/8c3ca042-196e-5724-93a0-51e6c8dfc621

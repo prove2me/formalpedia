@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e5.Thm_GlobalTheory_SgGlob_ModFam_tmod_injective
 -- name    : GlobalTheory.SgGlob.ModFam.tmod_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:00.316768+00:00
 -- url     : https://prove2.me/theorems/93e5da75-658d-5ceb-8817-777f793cd787

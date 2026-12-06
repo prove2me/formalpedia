@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_37.Thm_GlobalTheory_WeakHolFamily_exists_isModerateForm_seq
 -- name    : GlobalTheory.WeakHolFamily.exists_isModerateForm_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:18.472342+00:00
 -- url     : https://prove2.me/theorems/1a374a25-cb3d-5451-80a6-06e2687256b5

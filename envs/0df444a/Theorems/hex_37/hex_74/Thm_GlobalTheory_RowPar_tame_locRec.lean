@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_74.Thm_GlobalTheory_RowPar_tame_locRec
 -- name    : GlobalTheory.RowPar.tame_locRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:45.590822+00:00
 -- url     : https://prove2.me/theorems/3774c8a2-dc8e-59a3-82a5-1fc904690e34

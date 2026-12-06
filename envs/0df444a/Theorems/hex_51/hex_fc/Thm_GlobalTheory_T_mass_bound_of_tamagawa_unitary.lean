@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fc.Thm_GlobalTheory_T_mass_bound_of_tamagawa_unitary
 -- name    : GlobalTheory.T.mass_bound_of_tamagawa_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T13:39:24.639832+00:00
 -- url     : https://prove2.me/theorems/51fc64c0-d4e6-500b-8dc7-7b1b54d673fe

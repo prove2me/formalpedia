@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_7a.Thm_GlobalTheory_Mem_LastGrp_levG_le_JSymG
 -- name    : GlobalTheory.Mem.LastGrp.levG_le_JSymG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:33.910105+00:00
 -- url     : https://prove2.me/theorems/317aba47-4b7e-5389-915c-bedfa660cd1c

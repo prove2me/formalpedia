@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e2.Thm_GlobalTheory_T_rootsOfUnity_mem_rayClassField_of_multiple
 -- name    : GlobalTheory.T.rootsOfUnity_mem_rayClassField_of_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:47.168316+00:00
 -- url     : https://prove2.me/theorems/0fe2e3fe-fad6-5543-bafa-75772f18409e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ae.Thm_GlobalTheory_T_unitary_form_orthogonal_complement
 -- name    : GlobalTheory.T.unitary_form_orthogonal_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:12.49227+00:00
 -- url     : https://prove2.me/theorems/d4ae70fc-792f-5beb-8452-9e4c57766ce8

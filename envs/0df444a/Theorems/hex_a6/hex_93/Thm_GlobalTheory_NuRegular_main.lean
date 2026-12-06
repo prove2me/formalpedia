@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_93.Thm_GlobalTheory_NuRegular_main
 -- name    : GlobalTheory.NuRegular.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:29:20.910345+00:00
 -- url     : https://prove2.me/theorems/a693ff27-bf71-5926-982d-e4bc072996fc

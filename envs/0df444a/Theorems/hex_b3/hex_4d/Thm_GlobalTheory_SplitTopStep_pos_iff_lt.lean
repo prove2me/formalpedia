@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4d.Thm_GlobalTheory_SplitTopStep_pos_iff_lt
 -- name    : GlobalTheory.SplitTopStep.pos_iff_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:16:07.14795+00:00
 -- url     : https://prove2.me/theorems/b34da62a-ec4b-5187-a702-7742d0326c6f

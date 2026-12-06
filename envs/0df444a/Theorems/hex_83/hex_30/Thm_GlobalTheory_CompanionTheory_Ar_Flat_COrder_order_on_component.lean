@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_30.Thm_GlobalTheory_CompanionTheory_Ar_Flat_COrder_order_on_component
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.COrder.order_on_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:55.225213+00:00
 -- url     : https://prove2.me/theorems/8330b66c-400d-5567-9930-8707eeb6ba08

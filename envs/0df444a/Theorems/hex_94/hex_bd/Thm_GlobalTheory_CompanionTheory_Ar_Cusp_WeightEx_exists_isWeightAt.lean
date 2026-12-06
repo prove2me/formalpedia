@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightEx_exists_isWeightAt
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightEx.exists_isWeightAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:44:42.295484+00:00
 -- url     : https://prove2.me/theorems/94bd4021-5c7b-55a6-8052-4af11bdf357d

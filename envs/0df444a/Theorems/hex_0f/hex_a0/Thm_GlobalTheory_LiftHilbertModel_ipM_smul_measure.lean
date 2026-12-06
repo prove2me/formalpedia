@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_GlobalTheory_LiftHilbertModel_ipM_smul_measure
 -- name    : GlobalTheory.LiftHilbertModel.ipM_smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:46.661663+00:00
 -- url     : https://prove2.me/theorems/0fa0629a-aff4-5bd1-9db9-7c63708562ee

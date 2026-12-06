@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b3.Thm_GlobalTheory_T_continuous_cochain_of_deRham_coboundary
 -- name    : GlobalTheory.T.continuous_cochain_of_deRham_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:53.879664+00:00
 -- url     : https://prove2.me/theorems/72b3845a-2e16-5732-bf96-9bc46f069e65

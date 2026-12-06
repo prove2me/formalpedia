@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7b.Thm_GlobalTheory_T_unitaryGroup_hensel_step_families
 -- name    : GlobalTheory.T.unitaryGroup_hensel_step_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:26.423193+00:00
 -- url     : https://prove2.me/theorems/037be88c-41ed-5868-b730-d9d67e16e02e

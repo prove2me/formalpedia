@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_17.Thm_GlobalTheory_T_torusElement_charpoly_regular_centralizer
 -- name    : GlobalTheory.T.torusElement_charpoly_regular_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:37:30.943798+00:00
 -- url     : https://prove2.me/theorems/32178eb8-d78c-5173-98d3-97a77f7cf92b

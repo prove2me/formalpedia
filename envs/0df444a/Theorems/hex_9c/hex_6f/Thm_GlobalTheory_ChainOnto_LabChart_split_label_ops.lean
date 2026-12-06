@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6f.Thm_GlobalTheory_ChainOnto_LabChart_split_label_ops
 -- name    : GlobalTheory.ChainOnto.LabChart.split_label_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:48:24.872825+00:00
 -- url     : https://prove2.me/theorems/9c6fb99e-9791-532c-83a1-955b828a070d

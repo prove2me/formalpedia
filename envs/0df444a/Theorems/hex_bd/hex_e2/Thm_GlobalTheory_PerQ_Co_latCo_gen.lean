@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e2.Thm_GlobalTheory_PerQ_Co_latCo_gen
 -- name    : GlobalTheory.PerQ.Co.latCo_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:59:06.28547+00:00
 -- url     : https://prove2.me/theorems/bde250c3-174e-595a-8491-66a44e6e048a

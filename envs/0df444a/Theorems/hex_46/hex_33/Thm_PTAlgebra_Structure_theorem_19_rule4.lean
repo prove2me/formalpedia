@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_33.Thm_PTAlgebra_Structure_theorem_19_rule4
 -- name    : PTAlgebra.Structure.theorem_19_rule4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:32:09.827732+00:00
 -- url     : https://prove2.me/theorems/463375dd-9901-4faa-a243-0444eeade611

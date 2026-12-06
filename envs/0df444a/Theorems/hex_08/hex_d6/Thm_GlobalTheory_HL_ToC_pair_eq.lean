@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d6.Thm_GlobalTheory_HL_ToC_pair_eq
 -- name    : GlobalTheory.HL.ToC.pair_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:17.434488+00:00
 -- url     : https://prove2.me/theorems/08d6236d-dbc8-5d3b-8acc-0d40887ec0f9

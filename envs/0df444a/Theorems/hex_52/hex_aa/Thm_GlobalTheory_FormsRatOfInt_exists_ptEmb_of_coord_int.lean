@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_aa.Thm_GlobalTheory_FormsRatOfInt_exists_ptEmb_of_coord_int
 -- name    : GlobalTheory.FormsRatOfInt.exists_ptEmb_of_coord_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:03:08.96119+00:00
 -- url     : https://prove2.me/theorems/52aab84f-f726-5494-8062-b82da5b8ecc3

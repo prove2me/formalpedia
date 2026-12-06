@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_df.Thm_GlobalTheory_T_exists_partialFourier_columnBlock_schwartzBruhat
 -- name    : GlobalTheory.T.exists_partialFourier_columnBlock_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:33:46.861482+00:00
 -- url     : https://prove2.me/theorems/ccdf460f-14f5-598e-ace8-358d4cf9773b

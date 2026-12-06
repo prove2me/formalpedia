@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6d.Thm_GlobalTheory_T_standardThetaPair_second_isSchwartzBruhat_conjHalf
 -- name    : GlobalTheory.T.standardThetaPair_second_isSchwartzBruhat_conjHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:16:15.874254+00:00
 -- url     : https://prove2.me/theorems/f26d32cd-d76f-585c-8214-4b9d1252fb21

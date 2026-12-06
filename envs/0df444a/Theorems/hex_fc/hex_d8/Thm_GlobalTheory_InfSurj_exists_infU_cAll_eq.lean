@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d8.Thm_GlobalTheory_InfSurj_exists_infU_cAll_eq
 -- name    : GlobalTheory.InfSurj.exists_infU_cAll_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:41.268551+00:00
 -- url     : https://prove2.me/theorems/fcd8f7d3-8422-557e-8126-e66b39b38dee

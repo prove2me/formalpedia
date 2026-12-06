@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_10.Thm_GlobalTheory_SigmaAdd_gap_taylor
 -- name    : GlobalTheory.SigmaAdd.gap_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:28.035588+00:00
 -- url     : https://prove2.me/theorems/1910432c-f4ab-5ada-afe3-b22e8f5460b3

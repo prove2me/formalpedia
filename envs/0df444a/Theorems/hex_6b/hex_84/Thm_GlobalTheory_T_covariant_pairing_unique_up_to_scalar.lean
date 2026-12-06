@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_84.Thm_GlobalTheory_T_covariant_pairing_unique_up_to_scalar
 -- name    : GlobalTheory.T.covariant_pairing_unique_up_to_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:54.955201+00:00
 -- url     : https://prove2.me/theorems/6b849571-3054-58dd-9090-7b178c1f191d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fa.Thm_PositivityTheory_Rg_Sw_HSt_CRSec_fderiv_fM_inj
 -- name    : PositivityTheory.Rg.Sw.HSt.CRSec.fderiv_fM_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:23.305695+00:00
 -- url     : https://prove2.me/theorems/eafadd7e-d9ec-5f18-86af-5ac9b841e212

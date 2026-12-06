@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_40.Thm_GlobalTheory_InertNbr_quot_equiv
 -- name    : GlobalTheory.InertNbr.quot_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:17.106585+00:00
 -- url     : https://prove2.me/theorems/f040faff-837a-51a0-bfdc-046afe1690bf

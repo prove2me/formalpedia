@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ff.Thm_GlobalTheory_GdatIota_lsub_adapt
 -- name    : GlobalTheory.GdatIota.lsub_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:00:36.641517+00:00
 -- url     : https://prove2.me/theorems/b6ffc544-0538-5d71-9121-d9175340adb0

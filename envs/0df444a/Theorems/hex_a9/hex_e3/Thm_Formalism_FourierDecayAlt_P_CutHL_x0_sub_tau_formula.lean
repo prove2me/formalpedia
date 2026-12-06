@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutHL_x0_sub_tau_formula
 -- name    : Formalism.FourierDecayAlt.P.CutHL.x0_sub_tau_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:11:00.267508+00:00
 -- url     : https://prove2.me/theorems/a9e3ed95-cfbc-5ea2-9dbf-a535e67d758b

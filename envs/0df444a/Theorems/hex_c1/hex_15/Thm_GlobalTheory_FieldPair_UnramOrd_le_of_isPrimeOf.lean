@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_15.Thm_GlobalTheory_FieldPair_UnramOrd_le_of_isPrimeOf
 -- name    : GlobalTheory.FieldPair.UnramOrd.le_of_isPrimeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:53:36.579348+00:00
 -- url     : https://prove2.me/theorems/c115beca-a6b5-5ae2-b30c-606551cb17a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_de.Thm_GlobalTheory_BCT_LocMem_cj_pLoc_pFin
 -- name    : GlobalTheory.BCT.LocMem.cj_pLoc_pFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:22.719091+00:00
 -- url     : https://prove2.me/theorems/62deba4d-2524-587f-8702-847121054343

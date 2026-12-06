@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0f.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_xlam_eq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.xlam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:05.490171+00:00
 -- url     : https://prove2.me/theorems/530f4ccb-ef65-5dc9-a957-3dd026088e6c

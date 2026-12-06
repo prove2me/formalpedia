@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7d.Thm_GlobalTheory_SlopeRec_nonneg_of_mem_cStarSet
 -- name    : GlobalTheory.SlopeRec.nonneg_of_mem_cStarSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:45.822535+00:00
 -- url     : https://prove2.me/theorems/a57d1254-6ab7-5023-9bd9-7b81fbbbf6e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f4.Thm_GlobalTheory_HeckePointLaw_exists_hkRelFr
 -- name    : GlobalTheory.HeckePointLaw.exists_hkRelFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:05.319045+00:00
 -- url     : https://prove2.me/theorems/2ff42363-ccc3-5be5-8db1-9427b5cd45b4

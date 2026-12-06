@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9f.Thm_GlobalTheory_TauFrame_frame_of_dec
 -- name    : GlobalTheory.TauFrame.frame_of_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:25.19985+00:00
 -- url     : https://prove2.me/theorems/ca9fc2c3-fea4-5010-8799-8a05fb340734

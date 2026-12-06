@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_59.Thm_GlobalTheory_T_adelicColumnLattice_eq_spanPart_transportedFrame
 -- name    : GlobalTheory.T.adelicColumnLattice_eq_spanPart_transportedFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:01:17.960767+00:00
 -- url     : https://prove2.me/theorems/0f5902a3-bd4a-57c9-89f8-a4d6c2140531

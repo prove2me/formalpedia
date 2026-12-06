@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e2.Thm_PI_AprimeInfW_aprimeInf_of_pushSteps
 -- name    : PI.AprimeInfW.aprimeInf_of_pushSteps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:42.156464+00:00
 -- url     : https://prove2.me/theorems/67e25f5d-eba1-5cc7-81bd-7c9d8a7e48ce

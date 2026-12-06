@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e6.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_finite_curveSectionMod_78454f26fcc9
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_finite_curveSectionMod_78454f26fcc9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:31:45.832347+00:00
 -- url     : https://prove2.me/theorems/ffe69e32-2aea-59b8-9366-28d191a1f743

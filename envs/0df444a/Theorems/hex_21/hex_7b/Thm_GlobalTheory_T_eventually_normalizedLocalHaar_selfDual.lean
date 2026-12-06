@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7b.Thm_GlobalTheory_T_eventually_normalizedLocalHaar_selfDual
 -- name    : GlobalTheory.T.eventually_normalizedLocalHaar_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:40.077581+00:00
 -- url     : https://prove2.me/theorems/217b531b-ce66-5420-b642-b765974729ff

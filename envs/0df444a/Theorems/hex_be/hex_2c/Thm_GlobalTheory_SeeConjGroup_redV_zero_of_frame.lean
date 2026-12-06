@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2c.Thm_GlobalTheory_SeeConjGroup_redV_zero_of_frame
 -- name    : GlobalTheory.SeeConjGroup.redV_zero_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:41:33.047184+00:00
 -- url     : https://prove2.me/theorems/be2ce7a9-252b-54ed-abc6-c0f459cfa66f

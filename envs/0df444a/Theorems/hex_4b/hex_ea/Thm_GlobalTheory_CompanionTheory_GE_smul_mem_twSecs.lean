@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ea.Thm_GlobalTheory_CompanionTheory_GE_smul_mem_twSecs
 -- name    : GlobalTheory.CompanionTheory.GE.smul_mem_twSecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:52.163246+00:00
 -- url     : https://prove2.me/theorems/4bea97f3-be71-5f3c-a017-99095ac4d197

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_27.Thm_GlobalTheory_St_gramN_unitary_isUnit
 -- name    : GlobalTheory.St.gramN_unitary_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:53.612802+00:00
 -- url     : https://prove2.me/theorems/a6270a82-24f2-5cc5-9244-5f36e1715886

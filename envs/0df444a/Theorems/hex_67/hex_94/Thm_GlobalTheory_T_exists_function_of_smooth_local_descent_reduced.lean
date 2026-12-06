@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_94.Thm_GlobalTheory_T_exists_function_of_smooth_local_descent_reduced
 -- name    : GlobalTheory.T.exists_function_of_smooth_local_descent_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:31.884006+00:00
 -- url     : https://prove2.me/theorems/679473c6-9353-5fcd-9b00-8703bd555432

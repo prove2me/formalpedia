@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_11.Thm_GlobalTheory_T_nonGenericCorankOnePairsBound_of_splitFiniteRealRow
 -- name    : GlobalTheory.T.nonGenericCorankOnePairsBound_of_splitFiniteRealRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:52.147038+00:00
 -- url     : https://prove2.me/theorems/f311557d-e521-5449-a5ad-3678d99c6085

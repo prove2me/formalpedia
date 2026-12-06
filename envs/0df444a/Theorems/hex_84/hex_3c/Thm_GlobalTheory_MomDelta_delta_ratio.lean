@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3c.Thm_GlobalTheory_MomDelta_delta_ratio
 -- name    : GlobalTheory.MomDelta.delta_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:40.348128+00:00
 -- url     : https://prove2.me/theorems/843c39d1-04a1-531e-bad1-cbf37bfbce87

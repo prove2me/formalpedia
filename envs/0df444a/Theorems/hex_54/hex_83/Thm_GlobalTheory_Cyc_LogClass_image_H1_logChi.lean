@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_83.Thm_GlobalTheory_Cyc_LogClass_image_H1_logChi
 -- name    : GlobalTheory.Cyc.LogClass.image_H1_logChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:14:54.313389+00:00
 -- url     : https://prove2.me/theorems/5483c730-9923-4c44-ac03-02d440348b9f

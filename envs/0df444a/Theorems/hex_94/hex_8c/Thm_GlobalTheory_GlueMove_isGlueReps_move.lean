@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8c.Thm_GlobalTheory_GlueMove_isGlueReps_move
 -- name    : GlobalTheory.GlueMove.isGlueReps_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:56.437768+00:00
 -- url     : https://prove2.me/theorems/948c9699-6262-56ab-9a3b-ba48ea587fc8

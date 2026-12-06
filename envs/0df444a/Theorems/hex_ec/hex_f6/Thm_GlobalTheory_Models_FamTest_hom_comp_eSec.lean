@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f6.Thm_GlobalTheory_Models_FamTest_hom_comp_eSec
 -- name    : GlobalTheory.Models.FamTest.hom_comp_eSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:27.172217+00:00
 -- url     : https://prove2.me/theorems/ecf68b57-65f3-501f-b39c-7b57cb71721c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_39.Thm_GroundTheory_PAdicHodge_ACris_theta_mem_range_of_phi_eq
 -- name    : GroundTheory.PAdicHodge.ACris.theta_mem_range_of_phi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:07:14.562952+00:00
 -- url     : https://prove2.me/theorems/c6398b1a-2e96-543b-8f84-5c3a209a534f

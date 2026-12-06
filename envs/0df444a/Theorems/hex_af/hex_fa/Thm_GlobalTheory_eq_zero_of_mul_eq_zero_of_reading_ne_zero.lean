@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fa.Thm_GlobalTheory_eq_zero_of_mul_eq_zero_of_reading_ne_zero
 -- name    : GlobalTheory.eq_zero_of_mul_eq_zero_of_reading_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:34.048762+00:00
 -- url     : https://prove2.me/theorems/affad959-e11a-5982-a9a1-a613678d4d5e

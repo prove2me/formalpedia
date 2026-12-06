@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4e.Thm_GlobalTheory_FormalPic_FLB_ofPull_comp
 -- name    : GlobalTheory.FormalPic.FLB.ofPull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:08.375138+00:00
 -- url     : https://prove2.me/theorems/304e2d6f-a381-5f22-a451-d498266e3718

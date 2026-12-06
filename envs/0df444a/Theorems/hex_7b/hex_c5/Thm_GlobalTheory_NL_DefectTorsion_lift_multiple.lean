@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c5.Thm_GlobalTheory_NL_DefectTorsion_lift_multiple
 -- name    : GlobalTheory.NL.DefectTorsion.lift_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:50.425951+00:00
 -- url     : https://prove2.me/theorems/7bc5f727-2aed-5a38-beb9-a3f690f030a2

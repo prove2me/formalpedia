@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8c.Thm_CombOpt_MatchingPolytope_proposition_6_16
 -- name    : CombOpt.MatchingPolytope.proposition_6_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:09:11.935992+00:00
 -- url     : https://prove2.me/theorems/d78c84e8-3d7c-4167-9caa-102f36593f37

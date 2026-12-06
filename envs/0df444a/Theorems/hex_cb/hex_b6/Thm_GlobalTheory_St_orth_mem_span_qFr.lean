@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b6.Thm_GlobalTheory_St_orth_mem_span_qFr
 -- name    : GlobalTheory.St.orth_mem_span_qFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:08.178633+00:00
 -- url     : https://prove2.me/theorems/cbb63962-f086-579e-b66a-e091d6af214e

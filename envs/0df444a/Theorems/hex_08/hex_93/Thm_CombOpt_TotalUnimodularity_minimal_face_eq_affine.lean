@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_93.Thm_CombOpt_TotalUnimodularity_minimal_face_eq_affine
 -- name    : CombOpt.TotalUnimodularity.minimal_face_eq_affine
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:05:51.890973+00:00
 -- url     : https://prove2.me/theorems/08931554-3b0e-407d-acb4-0ccf1afbff82

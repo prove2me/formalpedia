@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bf.Thm_GlobalTheory_StdLatImg_symm_mem_gen
 -- name    : GlobalTheory.StdLatImg.symm_mem_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:43.114927+00:00
 -- url     : https://prove2.me/theorems/2ebf1d5f-6cfe-5c7a-a2ae-d28828c8e615

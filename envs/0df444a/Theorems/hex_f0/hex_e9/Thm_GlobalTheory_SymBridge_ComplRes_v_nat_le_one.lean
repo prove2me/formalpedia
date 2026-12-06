@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e9.Thm_GlobalTheory_SymBridge_ComplRes_v_nat_le_one
 -- name    : GlobalTheory.SymBridge.ComplRes.v_nat_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:00.040973+00:00
 -- url     : https://prove2.me/theorems/f0e977b8-ce4a-536e-b3c8-8d3abd991dab

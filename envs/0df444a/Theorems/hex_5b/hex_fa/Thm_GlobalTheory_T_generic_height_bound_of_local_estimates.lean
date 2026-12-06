@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fa.Thm_GlobalTheory_T_generic_height_bound_of_local_estimates
 -- name    : GlobalTheory.T.generic_height_bound_of_local_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:37.169069+00:00
 -- url     : https://prove2.me/theorems/5bfa077c-6bd7-5031-a2bc-62596a3bd6bc

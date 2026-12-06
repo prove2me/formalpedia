@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e8.Thm_GlobalTheory_T_blochKato_localCondition_all_localizations
 -- name    : GlobalTheory.T.blochKato_localCondition_all_localizations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:05.908249+00:00
 -- url     : https://prove2.me/theorems/77e8debb-05c9-5d12-95ff-8b7f1abddd07

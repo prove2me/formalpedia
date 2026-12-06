@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_StabCnt_cong_mod
 -- name    : GlobalTheory.StabCnt.cong_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:02.47414+00:00
 -- url     : https://prove2.me/theorems/dd609098-c2b1-5aa1-971e-c1d620047988

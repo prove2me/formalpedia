@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cf.Thm_GlobalTheory_T_unipotentRadical_integral_points_covolume
 -- name    : GlobalTheory.T.unipotentRadical_integral_points_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:02.091578+00:00
 -- url     : https://prove2.me/theorems/f7cfb654-0933-567c-822e-7c1a0b688848

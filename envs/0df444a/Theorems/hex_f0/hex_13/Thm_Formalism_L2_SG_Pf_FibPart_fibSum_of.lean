@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_13.Thm_Formalism_L2_SG_Pf_FibPart_fibSum_of
 -- name    : Formalism.L2.SG.Pf.FibPart.fibSum_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:33.637346+00:00
 -- url     : https://prove2.me/theorems/f013954f-3f50-5cc1-a291-c851fae63036

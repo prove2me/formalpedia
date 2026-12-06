@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2a.Thm_Formalism_FourierDecayAlt_P_CutSE_FamCC_ccle_unif
 -- name    : Formalism.FourierDecayAlt.P.CutSE.FamCC.ccle_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:09.670793+00:00
 -- url     : https://prove2.me/theorems/842a958f-5496-51f4-9f55-3fd1df92f9a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cf.Thm_GlobalTheory_FrameEquiv_mulFun_eq_one_of_eq_one_on_maxCompact
 -- name    : GlobalTheory.FrameEquiv.mulFun_eq_one_of_eq_one_on_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:53:30.367963+00:00
 -- url     : https://prove2.me/theorems/02cf381e-8d9d-5d45-b03e-4602c364076d

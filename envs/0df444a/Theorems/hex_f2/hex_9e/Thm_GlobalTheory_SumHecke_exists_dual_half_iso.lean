@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9e.Thm_GlobalTheory_SumHecke_exists_dual_half_iso
 -- name    : GlobalTheory.SumHecke.exists_dual_half_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:37.999042+00:00
 -- url     : https://prove2.me/theorems/f29ea120-53d1-581c-8f81-796b69641f42

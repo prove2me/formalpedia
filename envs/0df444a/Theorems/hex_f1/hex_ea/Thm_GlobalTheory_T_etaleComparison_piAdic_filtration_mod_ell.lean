@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ea.Thm_GlobalTheory_T_etaleComparison_piAdic_filtration_mod_ell
 -- name    : GlobalTheory.T.etaleComparison_piAdic_filtration_mod_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:59:28.729495+00:00
 -- url     : https://prove2.me/theorems/f1ea1e83-33d9-5e4e-8c7f-36bbb7ae5ad8

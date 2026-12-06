@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c0.Thm_GlobalTheory_T_normalisedLift_amplitude_eq_covolume_mul_local
 -- name    : GlobalTheory.T.normalisedLift_amplitude_eq_covolume_mul_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:20.658878+00:00
 -- url     : https://prove2.me/theorems/11c06f4e-4cd7-5374-9642-5c2fa58b721f

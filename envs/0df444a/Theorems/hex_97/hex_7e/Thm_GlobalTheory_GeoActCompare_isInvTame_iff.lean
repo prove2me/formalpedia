@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7e.Thm_GlobalTheory_GeoActCompare_isInvTame_iff
 -- name    : GlobalTheory.GeoActCompare.isInvTame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:26.899233+00:00
 -- url     : https://prove2.me/theorems/977e93f8-0534-53d2-a493-120263eefc94

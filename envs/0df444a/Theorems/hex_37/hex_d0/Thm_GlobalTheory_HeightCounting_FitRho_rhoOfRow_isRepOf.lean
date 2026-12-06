@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d0.Thm_GlobalTheory_HeightCounting_FitRho_rhoOfRow_isRepOf
 -- name    : GlobalTheory.HeightCounting.FitRho.rhoOfRow_isRepOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:10:21.812385+00:00
 -- url     : https://prove2.me/theorems/37d0cdf6-d092-580e-b009-ac8a70743b68

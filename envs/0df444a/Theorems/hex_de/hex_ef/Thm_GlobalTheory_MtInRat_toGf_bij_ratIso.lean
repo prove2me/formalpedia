@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_GlobalTheory_MtInRat_toGf_bij_ratIso
 -- name    : GlobalTheory.MtInRat.toGf_bij_ratIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:38:19.325586+00:00
 -- url     : https://prove2.me/theorems/deef3ecf-e57f-581f-b1cb-1eec41cf97de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2e.Thm_GlobalTheory_T_sqrt_integral_norm_sq_le_integral_kernel_mul_translate
 -- name    : GlobalTheory.T.sqrt_integral_norm_sq_le_integral_kernel_mul_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:13:43.375294+00:00
 -- url     : https://prove2.me/theorems/1c2ec843-32b6-55cb-a516-9cc89e1a9d58

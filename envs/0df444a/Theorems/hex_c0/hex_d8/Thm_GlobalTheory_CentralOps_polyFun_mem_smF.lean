@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d8.Thm_GlobalTheory_CentralOps_polyFun_mem_smF
 -- name    : GlobalTheory.CentralOps.polyFun_mem_smF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:57.095566+00:00
 -- url     : https://prove2.me/theorems/c0d8b9a0-95fa-5eae-9550-055795b75a8e

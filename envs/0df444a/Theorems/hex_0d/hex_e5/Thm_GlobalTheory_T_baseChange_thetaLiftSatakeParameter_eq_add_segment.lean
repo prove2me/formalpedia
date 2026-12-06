@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e5.Thm_GlobalTheory_T_baseChange_thetaLiftSatakeParameter_eq_add_segment
 -- name    : GlobalTheory.T.baseChange_thetaLiftSatakeParameter_eq_add_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:23.520344+00:00
 -- url     : https://prove2.me/theorems/0de5dfae-ecf2-5859-9595-85470aed8857

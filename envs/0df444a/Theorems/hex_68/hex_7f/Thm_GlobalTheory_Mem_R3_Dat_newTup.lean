@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7f.Thm_GlobalTheory_Mem_R3_Dat_newTup
 -- name    : GlobalTheory.Mem.R3.Dat.newTup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:16:07.227711+00:00
 -- url     : https://prove2.me/theorems/687ff141-63ad-5d51-b9e2-e73a29bf8e91

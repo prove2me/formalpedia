@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9a.Thm_GlobalTheory_T_crystalline_character_jump_one_at_embedding
 -- name    : GlobalTheory.T.crystalline_character_jump_one_at_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:32.909028+00:00
 -- url     : https://prove2.me/theorems/b19a45e3-cc9f-5ae7-9073-e67261a8d42b

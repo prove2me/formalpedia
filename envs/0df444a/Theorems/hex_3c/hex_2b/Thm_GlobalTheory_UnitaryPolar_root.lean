@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2b.Thm_GlobalTheory_UnitaryPolar_root
 -- name    : GlobalTheory.UnitaryPolar.root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:55.143832+00:00
 -- url     : https://prove2.me/theorems/3c2bf0ab-8ad3-5652-8f34-33cd538787bd

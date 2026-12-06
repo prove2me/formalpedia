@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_44.Thm_GlobalTheory_LeviIdx_lift_unitary
 -- name    : GlobalTheory.LeviIdx.lift_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:33.518487+00:00
 -- url     : https://prove2.me/theorems/9d44c9f4-ed3c-5258-9033-7bd9e1f57b82

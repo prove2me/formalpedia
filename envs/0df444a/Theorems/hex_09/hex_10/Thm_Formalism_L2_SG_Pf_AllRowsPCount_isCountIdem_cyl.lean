@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_10.Thm_Formalism_L2_SG_Pf_AllRowsPCount_isCountIdem_cyl
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.isCountIdem_cyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:30.137477+00:00
 -- url     : https://prove2.me/theorems/09101513-4f1d-5fa3-9d1d-ebf1b5580bd9

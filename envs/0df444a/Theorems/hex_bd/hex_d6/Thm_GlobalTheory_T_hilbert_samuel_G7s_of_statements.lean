@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d6.Thm_GlobalTheory_T_hilbert_samuel_G7s_of_statements
 -- name    : GlobalTheory.T.hilbert_samuel_G7s_of_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:20.287832+00:00
 -- url     : https://prove2.me/theorems/bdd62861-08f0-52d7-ba99-931ff675fe4b

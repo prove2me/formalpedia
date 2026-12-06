@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_00.Thm_GlobalTheory_TopSteps_CharVanish_cls_eq_zero
 -- name    : GlobalTheory.TopSteps.CharVanish.cls_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:17.692303+00:00
 -- url     : https://prove2.me/theorems/7200b91c-e015-56d6-bbcb-3fd93ef3db9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_51.Thm_GlobalTheory_FunObj_LocTensor_isNatDatum_squareFlip
 -- name    : GlobalTheory.FunObj.LocTensor.isNatDatum_squareFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:59:51.418011+00:00
 -- url     : https://prove2.me/theorems/f7512ae9-7eb8-5a13-94d0-b289f9245438

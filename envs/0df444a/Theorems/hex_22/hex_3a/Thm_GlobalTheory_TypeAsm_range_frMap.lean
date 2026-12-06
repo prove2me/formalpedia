@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3a.Thm_GlobalTheory_TypeAsm_range_frMap
 -- name    : GlobalTheory.TypeAsm.range_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:10.713884+00:00
 -- url     : https://prove2.me/theorems/223aa45a-d659-50d3-a3b0-58ec231eb1d4

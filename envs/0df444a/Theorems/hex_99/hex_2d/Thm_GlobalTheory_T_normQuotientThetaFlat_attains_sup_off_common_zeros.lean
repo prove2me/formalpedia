@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2d.Thm_GlobalTheory_T_normQuotientThetaFlat_attains_sup_off_common_zeros
 -- name    : GlobalTheory.T.normQuotientThetaFlat_attains_sup_off_common_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:28.001623+00:00
 -- url     : https://prove2.me/theorems/992d6a8c-f108-51fd-b96f-ad1de0596088

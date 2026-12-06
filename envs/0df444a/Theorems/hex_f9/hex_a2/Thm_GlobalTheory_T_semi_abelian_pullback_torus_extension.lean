@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a2.Thm_GlobalTheory_T_semi_abelian_pullback_torus_extension
 -- name    : GlobalTheory.T.semi_abelian_pullback_torus_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:30:01.650466+00:00
 -- url     : https://prove2.me/theorems/f9a23a3b-33dc-58b8-9a2e-ed66c0084f9a

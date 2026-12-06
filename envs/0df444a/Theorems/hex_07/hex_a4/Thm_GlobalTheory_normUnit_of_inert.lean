@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a4.Thm_GlobalTheory_normUnit_of_inert
 -- name    : GlobalTheory.normUnit_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:39.141834+00:00
 -- url     : https://prove2.me/theorems/07a4876b-9655-50d9-9e27-12dd2a80ac49

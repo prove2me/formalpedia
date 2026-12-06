@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_18.Thm_GlobalTheory_T_exists_weakTopology_wachImage_isClosed
 -- name    : GlobalTheory.T.exists_weakTopology_wachImage_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:09.427221+00:00
 -- url     : https://prove2.me/theorems/1a18a14e-d112-573b-a827-229190dd7679

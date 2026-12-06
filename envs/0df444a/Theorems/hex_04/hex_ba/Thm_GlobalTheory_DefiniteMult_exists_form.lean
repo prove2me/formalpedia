@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ba.Thm_GlobalTheory_DefiniteMult_exists_form
 -- name    : GlobalTheory.DefiniteMult.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:31:48.756884+00:00
 -- url     : https://prove2.me/theorems/04ba8bd7-f724-5038-9b12-7d41f7c659ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_99.Thm_GlobalTheory_CompanionTheory_GE_TwGen_genSub_le_powSub
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.genSub_le_powSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:32.7705+00:00
 -- url     : https://prove2.me/theorems/7b995cd5-1c22-540a-b0bf-419e62cf4df6

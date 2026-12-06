@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cc.Thm_GlobalTheory_UnipRadUnit_expG_mem_flagN
 -- name    : GlobalTheory.UnipRadUnit.expG_mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:58.651374+00:00
 -- url     : https://prove2.me/theorems/40cc7805-a71a-5964-a3d1-1eb15f8a748f

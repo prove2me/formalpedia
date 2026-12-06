@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b6.Thm_GlobalTheory_HL_GCoordEx_cval_unit_fin
 -- name    : GlobalTheory.HL.GCoordEx.cval_unit_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:29.512704+00:00
 -- url     : https://prove2.me/theorems/b5b61c98-c73a-592a-9191-1e106c6cf5a3

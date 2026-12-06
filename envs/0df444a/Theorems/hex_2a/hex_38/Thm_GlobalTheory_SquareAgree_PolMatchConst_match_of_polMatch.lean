@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_38.Thm_GlobalTheory_SquareAgree_PolMatchConst_match_of_polMatch
 -- name    : GlobalTheory.SquareAgree.PolMatchConst.match_of_polMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:49:12.817488+00:00
 -- url     : https://prove2.me/theorems/2a38bf5b-bf7b-5e8c-8f9b-502d8ac0cdf3

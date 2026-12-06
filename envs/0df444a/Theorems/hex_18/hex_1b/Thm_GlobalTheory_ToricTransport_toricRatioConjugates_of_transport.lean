@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1b.Thm_GlobalTheory_ToricTransport_toricRatioConjugates_of_transport
 -- name    : GlobalTheory.ToricTransport.toricRatioConjugates_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:16:20.007259+00:00
 -- url     : https://prove2.me/theorems/181b8155-4785-56e9-b4ac-be8c214cd872

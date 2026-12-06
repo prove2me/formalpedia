@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c6.Thm_GlobalTheory_T_thetaFrameFamilies_differ_by_valuationZero_unit
 -- name    : GlobalTheory.T.thetaFrameFamilies_differ_by_valuationZero_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:40:49.794777+00:00
 -- url     : https://prove2.me/theorems/d1c61571-bd25-5525-ba69-ed130b5145ca

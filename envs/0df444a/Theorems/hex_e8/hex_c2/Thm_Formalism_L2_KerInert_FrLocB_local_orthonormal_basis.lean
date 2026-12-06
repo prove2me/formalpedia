@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c2.Thm_Formalism_L2_KerInert_FrLocB_local_orthonormal_basis
 -- name    : Formalism.L2.KerInert.FrLocB.local_orthonormal_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:26.008833+00:00
 -- url     : https://prove2.me/theorems/e8c276db-48a8-57a8-ae10-ef410a25cf61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2d.Thm_GlobalTheory_T_mem_wachN_iff_expansion
 -- name    : GlobalTheory.T.mem_wachN_iff_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:01:00.033573+00:00
 -- url     : https://prove2.me/theorems/bb2debad-dcb2-5819-8031-cfe97f42eb52

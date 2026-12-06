@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1e.Thm_GlobalTheory_FirstRowLevel_toXf_mem_of_is
 -- name    : GlobalTheory.FirstRowLevel.toXf_mem_of_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:09:50.191074+00:00
 -- url     : https://prove2.me/theorems/3e1e70e2-7820-5043-abb9-952bb1ea57cf

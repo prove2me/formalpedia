@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ed.Thm_GlobalTheory_Cusp_contDiff_constTermOn_param
 -- name    : GlobalTheory.Cusp.contDiff_constTermOn_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:37.362608+00:00
 -- url     : https://prove2.me/theorems/e5ed3a47-0c54-5e27-b252-1e394e8ea08f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_48.Thm_UpperTheory_V_AlgRepEndIrreducible_telDer
 -- name    : UpperTheory.V.AlgRepEndIrreducible.telDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:57:33.526726+00:00
 -- url     : https://prove2.me/theorems/5b489bea-067e-5182-873d-ff4364e11b3f

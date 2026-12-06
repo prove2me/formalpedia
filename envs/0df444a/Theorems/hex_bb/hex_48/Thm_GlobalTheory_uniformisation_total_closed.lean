@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_48.Thm_GlobalTheory_uniformisation_total_closed
 -- name    : GlobalTheory.uniformisation_total_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:46:16.017522+00:00
 -- url     : https://prove2.me/theorems/bb483ec6-10ee-58a8-aaa7-d45702b0a612

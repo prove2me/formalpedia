@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_39.Thm_Formalism_L2_FormalSeriesBounds_rowTieSelf_std
 -- name    : Formalism.L2.FormalSeriesBounds.rowTieSelf_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:28:14.571104+00:00
 -- url     : https://prove2.me/theorems/8a39de6e-f14d-5e60-8338-5006dfccc883

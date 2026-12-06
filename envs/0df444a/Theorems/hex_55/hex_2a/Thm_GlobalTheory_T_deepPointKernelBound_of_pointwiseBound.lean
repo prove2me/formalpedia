@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2a.Thm_GlobalTheory_T_deepPointKernelBound_of_pointwiseBound
 -- name    : GlobalTheory.T.deepPointKernelBound_of_pointwiseBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:22.037531+00:00
 -- url     : https://prove2.me/theorems/552aeaa1-ed3b-54fd-bcee-9a8f1cfb76cc

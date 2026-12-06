@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_df.Thm_GlobalTheory_ThK_Dbl_le_elim_l
 -- name    : GlobalTheory.ThK.Dbl.le_elim_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:19.145717+00:00
 -- url     : https://prove2.me/theorems/a2dfbe8f-2a12-54f7-a3e7-01347cae52dd

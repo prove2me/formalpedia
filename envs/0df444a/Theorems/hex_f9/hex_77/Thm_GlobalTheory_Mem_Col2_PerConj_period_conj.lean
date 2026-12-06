@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_77.Thm_GlobalTheory_Mem_Col2_PerConj_period_conj
 -- name    : GlobalTheory.Mem.Col2.PerConj.period_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:09:36.413493+00:00
 -- url     : https://prove2.me/theorems/f977e856-7c42-5687-be7f-9d52af522ac9

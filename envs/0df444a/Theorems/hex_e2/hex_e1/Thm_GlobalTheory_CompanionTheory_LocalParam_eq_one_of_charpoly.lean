@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e1.Thm_GlobalTheory_CompanionTheory_LocalParam_eq_one_of_charpoly
 -- name    : GlobalTheory.CompanionTheory.LocalParam.eq_one_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:51.7233+00:00
 -- url     : https://prove2.me/theorems/e2e1aff4-fc4e-5436-87e0-ab5becbfd9ac

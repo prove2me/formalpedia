@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6a.Thm_GlobalTheory_T_isUnimodular_of_local_standardLattice_translates
 -- name    : GlobalTheory.T.isUnimodular_of_local_standardLattice_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:55.503325+00:00
 -- url     : https://prove2.me/theorems/a36a6a9b-cc1a-5b94-84d4-f724638e5371

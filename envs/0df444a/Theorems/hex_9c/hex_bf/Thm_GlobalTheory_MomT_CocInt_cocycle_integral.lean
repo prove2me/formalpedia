@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bf.Thm_GlobalTheory_MomT_CocInt_cocycle_integral
 -- name    : GlobalTheory.MomT.CocInt.cocycle_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:29:40.637961+00:00
 -- url     : https://prove2.me/theorems/9cbfd757-539d-5573-a98f-4c36e4dd1fb2

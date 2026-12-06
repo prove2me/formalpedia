@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4d.Thm_GlobalTheory_T_exists_sphericalCombination_of_fixed_localTranslates
 -- name    : GlobalTheory.T.exists_sphericalCombination_of_fixed_localTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:45.873489+00:00
 -- url     : https://prove2.me/theorems/8d4d918b-8200-576b-a063-49ba68844551

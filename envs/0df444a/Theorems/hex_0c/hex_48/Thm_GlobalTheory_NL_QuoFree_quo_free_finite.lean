@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_48.Thm_GlobalTheory_NL_QuoFree_quo_free_finite
 -- name    : GlobalTheory.NL.QuoFree.quo_free_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:43.013956+00:00
 -- url     : https://prove2.me/theorems/0c48b4b7-8998-5809-a929-7a13c61ec11e

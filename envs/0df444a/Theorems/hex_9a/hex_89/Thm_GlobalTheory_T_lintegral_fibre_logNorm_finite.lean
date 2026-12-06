@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_89.Thm_GlobalTheory_T_lintegral_fibre_logNorm_finite
 -- name    : GlobalTheory.T.lintegral_fibre_logNorm_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:26.161071+00:00
 -- url     : https://prove2.me/theorems/9a89cd90-8590-5d3e-93dd-1eb6bce9cd74

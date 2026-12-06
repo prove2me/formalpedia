@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d3.Thm_GlobalTheory_MeanGenus_rowLat_gmap
 -- name    : GlobalTheory.MeanGenus.rowLat_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:29.323464+00:00
 -- url     : https://prove2.me/theorems/c6d38782-61e2-5513-becc-a730d17edafa

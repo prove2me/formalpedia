@@ -21160,19 +21160,19 @@
 {"parent": "GlobalTheory.T.nonempty_structureSheafCohomologyModel_of_quasiIso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyStructureSheafCohomologyModelOfQuasiIsoStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_structureSheafCohomologyModel_of_quasiIso", "child": "GlobalTheory.AbCoh.nonempty_model_of_quasiIso", "via": ["solution"]}
 {"parent": "GlobalTheory.T.nonempty_structureSheafCohomologyModel_of_quasiIso", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianHodgeDeRham_0e03413a4fcf6a02", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_NormConst", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NonemptyThetaDataFlagDomainModels", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NonemptyThetaDataFlagDomainModelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Statements_HyperbolicHypotheses_HypothesesInhabitedHyperbolic", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AllTest", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RdOrbIntOfLatZ", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Landherr__ExistsNormTensor_9eff20d6b37353d0", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_NormConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NonemptyThetaDataFlagDomainModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NonemptyThetaDataFlagDomainModelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Development_AbelianVarietyTheory_Statements_HyperbolicHypotheses_HypothesesInhabitedHyperbolic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AllTest", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RdOrbIntOfLatZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Landherr__ExistsNormTensor_9eff20d6b37353d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainPointBound", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainPointBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nontrivial_split_subtorus_not_central", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CentralizerTensorForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nontrivial_split_subtorus_not_central", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NontrivialSplitSubtorusNotCentral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nontrivial_split_subtorus_not_central", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_NontrivialSplitSubtorusNotCentralStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_5e.Thm_GlobalTheory_ThK_Dbl_big_of
 -- name    : GlobalTheory.ThK.Dbl.big_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:37.451268+00:00
 -- url     : https://prove2.me/theorems/025eb9fd-8dd8-5dc2-bf92-c6866156ed3c

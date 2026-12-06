@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0a.Thm_GlobalTheory_T_exists_trait_specialisation_of_mem_closure_thetaPoints
 -- name    : GlobalTheory.T.exists_trait_specialisation_of_mem_closure_thetaPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:14.318236+00:00
 -- url     : https://prove2.me/theorems/890a366b-b604-56e1-9ca7-cfbcd309b110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_95.Thm_GlobalTheory_T_minimal_parabolic_mem_partial_flag
 -- name    : GlobalTheory.T.minimal_parabolic_mem_partial_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:34.82958+00:00
 -- url     : https://prove2.me/theorems/3195f268-15c0-52d3-8d4f-6339ace8cbab

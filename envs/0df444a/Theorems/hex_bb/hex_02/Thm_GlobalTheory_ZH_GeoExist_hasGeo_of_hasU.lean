@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_02.Thm_GlobalTheory_ZH_GeoExist_hasGeo_of_hasU
 -- name    : GlobalTheory.ZH.GeoExist.hasGeo_of_hasU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:55:20.371043+00:00
 -- url     : https://prove2.me/theorems/bb0216ee-b669-5adf-982a-7a2a6a7af3db

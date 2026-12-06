@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c4.Thm_GlobalTheory_T_equalWords_nonGeneric_estimates_chain
 -- name    : GlobalTheory.T.equalWords_nonGeneric_estimates_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:14:55.725379+00:00
 -- url     : https://prove2.me/theorems/5cc45dc6-f926-5922-b00d-6df0cb3731a1

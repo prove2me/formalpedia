@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7b.Thm_GlobalTheory_Proof_exists_monodromy_eq_leadingCoeff_breuilKisinDescent_exists_Mon_eq_Lc_cls
 -- name    : GlobalTheory.Proof.exists_monodromy_eq_leadingCoeff_breuilKisinDescent.exists_Mon_eq_Lc_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:23:53.764285+00:00
 -- url     : https://prove2.me/theorems/357b7073-c24c-5abd-b136-252aaf493217

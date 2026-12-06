@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e7.Thm_GlobalTheory_IdTorus_exists_UJ_torusMat
 -- name    : GlobalTheory.IdTorus.exists_UJ_torusMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:36.82696+00:00
 -- url     : https://prove2.me/theorems/aae750d7-f849-5299-9754-cdd2995b9ed1

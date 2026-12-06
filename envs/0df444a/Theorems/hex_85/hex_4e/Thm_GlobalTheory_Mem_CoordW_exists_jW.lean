@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4e.Thm_GlobalTheory_Mem_CoordW_exists_jW
 -- name    : GlobalTheory.Mem.CoordW.exists_jW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:03.604621+00:00
 -- url     : https://prove2.me/theorems/854e71ee-3574-5490-b7b0-0a2a6cfb3b8f

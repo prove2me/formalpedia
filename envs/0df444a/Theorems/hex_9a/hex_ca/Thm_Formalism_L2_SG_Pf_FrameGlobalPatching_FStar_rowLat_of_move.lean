@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ca.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_rowLat_of_move
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.rowLat_of_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:42.77564+00:00
 -- url     : https://prove2.me/theorems/9acaca36-2603-53fd-93de-152cce6cc907

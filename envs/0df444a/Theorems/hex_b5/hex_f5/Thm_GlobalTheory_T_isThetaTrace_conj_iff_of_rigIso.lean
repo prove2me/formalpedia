@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f5.Thm_GlobalTheory_T_isThetaTrace_conj_iff_of_rigIso
 -- name    : GlobalTheory.T.isThetaTrace_conj_iff_of_rigIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:43.875908+00:00
 -- url     : https://prove2.me/theorems/b5f54493-6986-54e1-b679-af3ff6da6299

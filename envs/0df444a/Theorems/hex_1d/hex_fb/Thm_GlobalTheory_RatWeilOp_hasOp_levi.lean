@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fb.Thm_GlobalTheory_RatWeilOp_hasOp_levi
 -- name    : GlobalTheory.RatWeilOp.hasOp_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:43.239652+00:00
 -- url     : https://prove2.me/theorems/1dfb43ba-bf49-5fbc-a595-df51a954498a

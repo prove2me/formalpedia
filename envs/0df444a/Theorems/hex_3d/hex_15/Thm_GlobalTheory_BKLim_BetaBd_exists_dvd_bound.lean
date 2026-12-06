@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_15.Thm_GlobalTheory_BKLim_BetaBd_exists_dvd_bound
 -- name    : GlobalTheory.BKLim.BetaBd.exists_dvd_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:38.599382+00:00
 -- url     : https://prove2.me/theorems/3d15f64a-ec66-5794-bb90-c29ab0a52145

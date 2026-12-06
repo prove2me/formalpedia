@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e0.Thm_GlobalTheory_T_exists_satakeParameter_trivialBound_unramifiedUnitary
 -- name    : GlobalTheory.T.exists_satakeParameter_trivialBound_unramifiedUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:05.09053+00:00
 -- url     : https://prove2.me/theorems/73e065ee-7d83-5bc3-90d4-6c6222e94867

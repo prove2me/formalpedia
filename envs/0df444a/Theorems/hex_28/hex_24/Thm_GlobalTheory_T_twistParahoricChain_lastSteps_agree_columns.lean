@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_24.Thm_GlobalTheory_T_twistParahoricChain_lastSteps_agree_columns
 -- name    : GlobalTheory.T.twistParahoricChain_lastSteps_agree_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:00:12.235803+00:00
 -- url     : https://prove2.me/theorems/28249fc7-9be7-57d7-9c3c-303f057c1d3a

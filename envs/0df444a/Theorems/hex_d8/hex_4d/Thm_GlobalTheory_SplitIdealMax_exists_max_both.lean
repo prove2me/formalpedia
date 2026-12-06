@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4d.Thm_GlobalTheory_SplitIdealMax_exists_max_both
 -- name    : GlobalTheory.SplitIdealMax.exists_max_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:49.262277+00:00
 -- url     : https://prove2.me/theorems/d84d1a08-8f10-511d-ab47-0a0d882dc0e3

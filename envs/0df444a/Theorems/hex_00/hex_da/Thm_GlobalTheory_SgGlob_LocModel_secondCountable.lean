@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_da.Thm_GlobalTheory_SgGlob_LocModel_secondCountable
 -- name    : GlobalTheory.SgGlob.LocModel.secondCountable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:06.61878+00:00
 -- url     : https://prove2.me/theorems/00da7560-c9dc-5b44-97e0-ef315588ae06

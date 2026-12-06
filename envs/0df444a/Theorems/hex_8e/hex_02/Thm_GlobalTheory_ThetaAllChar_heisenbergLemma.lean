@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_02.Thm_GlobalTheory_ThetaAllChar_heisenbergLemma
 -- name    : GlobalTheory.ThetaAllChar.heisenbergLemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:08.02733+00:00
 -- url     : https://prove2.me/theorems/8e028ef0-c08b-572e-a7bf-c4398530db7b

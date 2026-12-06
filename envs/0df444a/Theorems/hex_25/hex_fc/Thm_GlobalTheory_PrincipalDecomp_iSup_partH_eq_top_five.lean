@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fc.Thm_GlobalTheory_PrincipalDecomp_iSup_partH_eq_top_five
 -- name    : GlobalTheory.PrincipalDecomp.iSup_partH_eq_top_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:35:21.336898+00:00
 -- url     : https://prove2.me/theorems/25fc8b1b-78ca-5d6d-b0bd-ed91227ef991

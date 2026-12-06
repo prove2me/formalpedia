@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_87.Thm_PI_OmVd_uniPrim
 -- name    : PI.OmVd.uniPrim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:59:33.322716+00:00
 -- url     : https://prove2.me/theorems/2787a740-4c83-5972-81d5-56d5105c7eb1

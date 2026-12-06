@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9b.Thm_CombOpt_ChvatalRank_closure_rational_polyhedron
 -- name    : CombOpt.ChvatalRank.closure_rational_polyhedron
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:08:42.259088+00:00
 -- url     : https://prove2.me/theorems/bf9bfb1d-7104-48e0-bccb-2d220d11850f

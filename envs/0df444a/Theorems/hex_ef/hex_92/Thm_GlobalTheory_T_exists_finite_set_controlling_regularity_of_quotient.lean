@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_92.Thm_GlobalTheory_T_exists_finite_set_controlling_regularity_of_quotient
 -- name    : GlobalTheory.T.exists_finite_set_controlling_regularity_of_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:34.002486+00:00
 -- url     : https://prove2.me/theorems/ef922178-5f57-5322-abb6-df1a8148c8f9

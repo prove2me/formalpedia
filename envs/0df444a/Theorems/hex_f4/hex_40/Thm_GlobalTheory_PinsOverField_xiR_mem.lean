@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_40.Thm_GlobalTheory_PinsOverField_xiR_mem
 -- name    : GlobalTheory.PinsOverField.xiR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:09.043313+00:00
 -- url     : https://prove2.me/theorems/f440e227-ec75-5980-8217-1aac805c1fac

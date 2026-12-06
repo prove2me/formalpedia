@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_be.Thm_GlobalTheory_NL_CrystallineBase_lam_exists
 -- name    : GlobalTheory.NL.CrystallineBase.lam_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:16:13.815356+00:00
 -- url     : https://prove2.me/theorems/b2be8c71-2c45-5044-a6f1-eca6b2eeba1a

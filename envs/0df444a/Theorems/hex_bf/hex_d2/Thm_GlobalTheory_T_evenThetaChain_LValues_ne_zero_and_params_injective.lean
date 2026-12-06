@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d2.Thm_GlobalTheory_T_evenThetaChain_LValues_ne_zero_and_params_injective
 -- name    : GlobalTheory.T.evenThetaChain_LValues_ne_zero_and_params_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:26.747567+00:00
 -- url     : https://prove2.me/theorems/bfd2249a-49ec-5604-a587-4080b90234fa

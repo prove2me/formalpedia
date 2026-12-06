@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f1.Thm_GlobalTheory_T_exists_detecting_characters_congr_filtration
 -- name    : GlobalTheory.T.exists_detecting_characters_congr_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:12.953224+00:00
 -- url     : https://prove2.me/theorems/0ef11b89-3104-53f2-a995-c1c382809d57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f8.Thm_GlobalTheory_ThK_Dbl_euler_half
 -- name    : GlobalTheory.ThK.Dbl.euler_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:01.712937+00:00
 -- url     : https://prove2.me/theorems/01f86737-06cd-5577-a13d-cd202f0b281a

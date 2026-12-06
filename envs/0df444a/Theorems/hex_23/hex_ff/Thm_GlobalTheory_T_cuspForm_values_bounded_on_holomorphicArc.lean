@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ff.Thm_GlobalTheory_T_cuspForm_values_bounded_on_holomorphicArc
 -- name    : GlobalTheory.T.cuspForm_values_bounded_on_holomorphicArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:04.814844+00:00
 -- url     : https://prove2.me/theorems/23ff82f4-d1ac-54e2-aa53-a0081aaefe71

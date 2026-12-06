@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_54.Thm_GlobalTheory_SymBridge_PsiStep_withCol_toLoc
 -- name    : GlobalTheory.SymBridge.PsiStep.withCol_toLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:56:35.463643+00:00
 -- url     : https://prove2.me/theorems/ba54a263-886e-5ec2-9cf4-1cdf19d39d32

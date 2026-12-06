@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_dc.Thm_GlobalTheory_EulerTw_Comm_cFin_idem
 -- name    : GlobalTheory.EulerTw.Comm.cFin_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:19.408412+00:00
 -- url     : https://prove2.me/theorems/e2dcab62-e2e2-595f-bad3-074006879d29

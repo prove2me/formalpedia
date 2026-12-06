@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5d.Thm_GlobalTheory_T_levelChange_extends_base_model
 -- name    : GlobalTheory.T.levelChange_extends_base_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:00.286545+00:00
 -- url     : https://prove2.me/theorems/9b5dcd24-be59-52a1-a3f2-3b5aa40d560c

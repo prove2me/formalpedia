@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_40.Thm_GlobalTheory_LvT_Built_ValLat_valB_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.valB_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:38.223018+00:00
 -- url     : https://prove2.me/theorems/7a40c517-fa39-573a-a4b0-58b160a7a4d0

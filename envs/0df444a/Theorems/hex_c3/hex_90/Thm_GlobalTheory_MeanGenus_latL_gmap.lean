@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_90.Thm_GlobalTheory_MeanGenus_latL_gmap
 -- name    : GlobalTheory.MeanGenus.latL_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:18:31.47995+00:00
 -- url     : https://prove2.me/theorems/c390f0cb-a5e1-5715-9c1d-8840f96eafbb

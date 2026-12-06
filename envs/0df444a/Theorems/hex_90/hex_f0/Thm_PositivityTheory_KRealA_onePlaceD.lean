@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f0.Thm_PositivityTheory_KRealA_onePlaceD
 -- name    : PositivityTheory.KRealA.onePlaceD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:03:43.135471+00:00
 -- url     : https://prove2.me/theorems/90f04cef-7145-592e-8cde-8ac2617bba57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_35.Thm_GlobalTheory_SiegelSet_lintegral_cone_decay_lt_top
 -- name    : GlobalTheory.SiegelSet.lintegral_cone_decay_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:25:13.182233+00:00
 -- url     : https://prove2.me/theorems/79357261-a967-5c48-8edb-2b42bc295863

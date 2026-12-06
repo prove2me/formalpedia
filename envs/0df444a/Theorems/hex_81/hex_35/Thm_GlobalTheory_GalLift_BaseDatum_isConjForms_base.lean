@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_35.Thm_GlobalTheory_GalLift_BaseDatum_isConjForms_base
 -- name    : GlobalTheory.GalLift.BaseDatum.isConjForms_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:12:52.657156+00:00
 -- url     : https://prove2.me/theorems/8135a68c-a3fd-5244-8c2a-fd8dc0cfd9d2

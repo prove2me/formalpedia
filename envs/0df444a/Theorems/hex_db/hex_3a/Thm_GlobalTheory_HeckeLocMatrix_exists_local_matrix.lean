@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3a.Thm_GlobalTheory_HeckeLocMatrix_exists_local_matrix
 -- name    : GlobalTheory.HeckeLocMatrix.exists_local_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:43.695241+00:00
 -- url     : https://prove2.me/theorems/db3ab94c-9bff-5729-b96e-fa21db8fb08b

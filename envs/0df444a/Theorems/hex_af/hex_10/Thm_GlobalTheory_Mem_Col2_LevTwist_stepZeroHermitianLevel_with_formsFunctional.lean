@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_10.Thm_GlobalTheory_Mem_Col2_LevTwist_stepZeroHermitianLevel_with_formsFunctional
 -- name    : GlobalTheory.Mem.Col2.LevTwist.stepZeroHermitianLevel_with_formsFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:01.707237+00:00
 -- url     : https://prove2.me/theorems/af100d88-4cf9-5331-ad63-171b20d11dd6

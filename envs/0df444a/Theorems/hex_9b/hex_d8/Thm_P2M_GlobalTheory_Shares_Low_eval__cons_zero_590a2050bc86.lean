@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d8.Thm_P2M_GlobalTheory_Shares_Low_eval__cons_zero_590a2050bc86
 -- name    : P2M_GlobalTheory_Shares_Low_eval__cons_zero_590a2050bc86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:58.193418+00:00
 -- url     : https://prove2.me/theorems/9bd845c4-2edd-5c52-b911-eae62cb38200

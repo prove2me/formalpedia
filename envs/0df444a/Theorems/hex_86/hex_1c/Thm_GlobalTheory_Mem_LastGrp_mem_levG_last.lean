@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1c.Thm_GlobalTheory_Mem_LastGrp_mem_levG_last
 -- name    : GlobalTheory.Mem.LastGrp.mem_levG_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:55:02.86067+00:00
 -- url     : https://prove2.me/theorems/861ccdeb-e36b-5887-ad11-9e3ffcfd07e8

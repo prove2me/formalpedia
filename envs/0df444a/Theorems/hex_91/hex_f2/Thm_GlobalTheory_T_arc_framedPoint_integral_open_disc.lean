@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f2.Thm_GlobalTheory_T_arc_framedPoint_integral_open_disc
 -- name    : GlobalTheory.T.arc_framedPoint_integral_open_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:02.792282+00:00
 -- url     : https://prove2.me/theorems/91f2b493-974b-5501-9ef9-c238a20730bb

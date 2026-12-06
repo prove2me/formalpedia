@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_69.Thm_GlobalTheory_TestFibre_exists_span_translates_of_eq_sq
 -- name    : GlobalTheory.TestFibre.exists_span_translates_of_eq_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:13.795387+00:00
 -- url     : https://prove2.me/theorems/9569a351-8275-5e6e-8949-5db677401713

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1e.Thm_GlobalTheory_TorsionKill_kill_complex
 -- name    : GlobalTheory.TorsionKill.kill_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:11.215847+00:00
 -- url     : https://prove2.me/theorems/0b1e15b9-540f-5313-b565-a7e0fb979364

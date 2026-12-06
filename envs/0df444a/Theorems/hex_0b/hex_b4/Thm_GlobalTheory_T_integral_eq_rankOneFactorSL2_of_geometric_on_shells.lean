@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b4.Thm_GlobalTheory_T_integral_eq_rankOneFactorSL2_of_geometric_on_shells
 -- name    : GlobalTheory.T.integral_eq_rankOneFactorSL2_of_geometric_on_shells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:27.587364+00:00
 -- url     : https://prove2.me/theorems/0bb40156-9cf2-5e95-9bca-2031b61a50a8

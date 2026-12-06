@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ad.Thm_GlobalTheory_CompanionTheory_TowerAct_hom_ext
 -- name    : GlobalTheory.CompanionTheory.TowerAct.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:11.17222+00:00
 -- url     : https://prove2.me/theorems/73ad88af-dac4-5fc4-a23c-06980d56711f

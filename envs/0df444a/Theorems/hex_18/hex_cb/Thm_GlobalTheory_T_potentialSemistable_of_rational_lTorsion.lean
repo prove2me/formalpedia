@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cb.Thm_GlobalTheory_T_potentialSemistable_of_rational_lTorsion
 -- name    : GlobalTheory.T.potentialSemistable_of_rational_lTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:46.956532+00:00
 -- url     : https://prove2.me/theorems/18cbd23d-8377-5190-86d6-5dc23c7dc595

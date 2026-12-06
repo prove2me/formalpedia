@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c7.Thm_GlobalTheory_T_level_and_hecke_of_zero_signature
 -- name    : GlobalTheory.T.level_and_hecke_of_zero_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:35.62129+00:00
 -- url     : https://prove2.me/theorems/f3c7f7c9-10a1-5586-880b-7069da1cce01

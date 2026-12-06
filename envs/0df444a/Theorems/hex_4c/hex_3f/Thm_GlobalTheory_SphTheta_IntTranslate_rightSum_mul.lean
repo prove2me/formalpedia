@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3f.Thm_GlobalTheory_SphTheta_IntTranslate_rightSum_mul
 -- name    : GlobalTheory.SphTheta.IntTranslate.rightSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:57.321755+00:00
 -- url     : https://prove2.me/theorems/4c3f2030-be93-5812-90da-68b43eb6ec8e

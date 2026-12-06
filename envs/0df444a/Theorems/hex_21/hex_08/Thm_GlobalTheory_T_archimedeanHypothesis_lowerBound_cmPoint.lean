@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_08.Thm_GlobalTheory_T_archimedeanHypothesis_lowerBound_cmPoint
 -- name    : GlobalTheory.T.archimedeanHypothesis_lowerBound_cmPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:42.67048+00:00
 -- url     : https://prove2.me/theorems/21088a2f-2c59-5f65-a329-4bab5993a024

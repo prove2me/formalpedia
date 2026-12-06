@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a3.Thm_GlobalTheory_ThetaExtend_bij_of_pairing
 -- name    : GlobalTheory.ThetaExtend.bij_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:37.681244+00:00
 -- url     : https://prove2.me/theorems/89a3fa80-769c-555e-950b-0df2c2199548

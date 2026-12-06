@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_GlobalTheory_T_integral_cocycle_of_generator_and_fixing
 -- name    : GlobalTheory.T.integral_cocycle_of_generator_and_fixing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:15.608779+00:00
 -- url     : https://prove2.me/theorems/980b7fb8-0bf7-5ad0-b8d5-7db91deea45a

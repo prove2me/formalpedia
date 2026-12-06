@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fd.Thm_GlobalTheory_Mem_LiftForms_coord_facts
 -- name    : GlobalTheory.Mem.LiftForms.coord_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:04.792292+00:00
 -- url     : https://prove2.me/theorems/31fda83b-54c6-56bc-bd44-a3fdbe657352

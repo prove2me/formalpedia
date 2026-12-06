@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a1.Thm_GlobalTheory_SemiCharValue_exists_semichar_value
 -- name    : GlobalTheory.SemiCharValue.exists_semichar_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:29.023749+00:00
 -- url     : https://prove2.me/theorems/56a1fa53-018f-58e6-ad70-ca5bc3dc7343

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_32.Thm_GlobalTheory_RankCoinv_Nbhd_exists_bound
 -- name    : GlobalTheory.RankCoinv.Nbhd.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:05.556149+00:00
 -- url     : https://prove2.me/theorems/46328e12-1ccd-51e5-9d01-e99493bb9cc0

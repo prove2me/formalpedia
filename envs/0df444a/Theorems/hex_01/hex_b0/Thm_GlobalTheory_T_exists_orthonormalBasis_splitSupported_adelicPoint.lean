@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b0.Thm_GlobalTheory_T_exists_orthonormalBasis_splitSupported_adelicPoint
 -- name    : GlobalTheory.T.exists_orthonormalBasis_splitSupported_adelicPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:48.343861+00:00
 -- url     : https://prove2.me/theorems/01b0fe99-e037-5ceb-ac08-70cf08e1d363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_49.Thm_GlobalTheory_T_smallSections_twistedPower_encard_eq_ball
 -- name    : GlobalTheory.T.smallSections_twistedPower_encard_eq_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:32:59.83294+00:00
 -- url     : https://prove2.me/theorems/5b496098-aab6-5c54-8209-01ac4bda55a3

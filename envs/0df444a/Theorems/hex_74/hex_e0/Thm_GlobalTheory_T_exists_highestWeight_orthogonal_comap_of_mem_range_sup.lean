@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e0.Thm_GlobalTheory_T_exists_highestWeight_orthogonal_comap_of_mem_range_sup
 -- name    : GlobalTheory.T.exists_highestWeight_orthogonal_comap_of_mem_range_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:23.224761+00:00
 -- url     : https://prove2.me/theorems/74e00ca3-1f58-5381-8e87-622fa610f579

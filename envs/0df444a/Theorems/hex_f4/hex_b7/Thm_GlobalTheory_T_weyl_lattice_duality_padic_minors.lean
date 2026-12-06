@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b7.Thm_GlobalTheory_T_weyl_lattice_duality_padic_minors
 -- name    : GlobalTheory.T.weyl_lattice_duality_padic_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:02.616937+00:00
 -- url     : https://prove2.me/theorems/f4b79292-9cb4-57c1-9246-81acd4d87c8a

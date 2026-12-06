@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_48.Thm_GlobalTheory_SymCob_coeff_cob1_low_degree_vanish
 -- name    : GlobalTheory.SymCob.coeff_cob1_low_degree_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:20.057689+00:00
 -- url     : https://prove2.me/theorems/19484cba-f250-52fc-8833-a6bf4d4011b5

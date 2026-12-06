@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_15.Thm_GlobalTheory_Shares_exists_anFacts_record
 -- name    : GlobalTheory.Shares.exists_anFacts_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:23.90775+00:00
 -- url     : https://prove2.me/theorems/59159eb9-0c7c-5f7c-91d1-aa4974708db6

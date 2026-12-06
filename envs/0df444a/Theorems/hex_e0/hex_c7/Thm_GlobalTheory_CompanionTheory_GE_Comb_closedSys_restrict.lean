@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c7.Thm_GlobalTheory_CompanionTheory_GE_Comb_closedSys_restrict
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.closedSys_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:40.225528+00:00
 -- url     : https://prove2.me/theorems/e0c71c91-76f2-5a84-bfe8-49d079cbb4a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_68.Thm_GlobalTheory_AboveL_trace_eq_of_trace_mul_pow
 -- name    : GlobalTheory.AboveL.trace_eq_of_trace_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:50.009407+00:00
 -- url     : https://prove2.me/theorems/32687bc1-506f-54bc-9f66-8c8429a1d974

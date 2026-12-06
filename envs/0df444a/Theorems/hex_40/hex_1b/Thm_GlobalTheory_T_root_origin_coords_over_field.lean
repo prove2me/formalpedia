@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1b.Thm_GlobalTheory_T_root_origin_coords_over_field
 -- name    : GlobalTheory.T.root_origin_coords_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:06.76243+00:00
 -- url     : https://prove2.me/theorems/401bfd3f-32c7-5e28-a9ec-01e69290051f

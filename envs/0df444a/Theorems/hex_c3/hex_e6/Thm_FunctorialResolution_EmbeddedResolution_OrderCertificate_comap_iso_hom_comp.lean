@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e6.Thm_FunctorialResolution_EmbeddedResolution_OrderCertificate_comap_iso_hom_comp
 -- name    : FunctorialResolution.EmbeddedResolution.OrderCertificate.comap_iso_hom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:11:32.7898+00:00
 -- url     : https://prove2.me/theorems/c3e61a08-3b04-5d56-898b-25d73125a762

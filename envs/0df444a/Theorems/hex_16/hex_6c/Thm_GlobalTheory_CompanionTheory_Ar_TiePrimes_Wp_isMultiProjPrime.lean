@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6c.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_Wp_isMultiProjPrime
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.Wp_isMultiProjPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T10:15:40.18344+00:00
 -- url     : https://prove2.me/theorems/166c2085-c000-4dae-924c-5904b297202e

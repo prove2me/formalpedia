@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d9.Thm_GlobalTheory_LiftRows_Inh_goodTypes_of_typesTrue
 -- name    : GlobalTheory.LiftRows.Inh.goodTypes_of_typesTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:08.715846+00:00
 -- url     : https://prove2.me/theorems/4fd9fab8-9194-5c33-9a98-dd756e05b364

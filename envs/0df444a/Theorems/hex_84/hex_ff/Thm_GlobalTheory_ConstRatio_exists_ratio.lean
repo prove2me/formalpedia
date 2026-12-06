@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ff.Thm_GlobalTheory_ConstRatio_exists_ratio
 -- name    : GlobalTheory.ConstRatio.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:23:33.969435+00:00
 -- url     : https://prove2.me/theorems/84ff3dcd-98cd-5aa9-b87f-22adeb65dd5d

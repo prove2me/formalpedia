@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8c.Thm_PositivityTheory_ThKEnd_Two_Mod_av
 -- name    : PositivityTheory.ThKEnd.Two.Mod.av
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:45.154483+00:00
 -- url     : https://prove2.me/theorems/f98cb51c-72fe-5e26-8e07-1b9ed17b5fe5

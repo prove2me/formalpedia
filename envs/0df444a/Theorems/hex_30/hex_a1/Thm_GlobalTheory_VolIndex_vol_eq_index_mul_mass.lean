@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a1.Thm_GlobalTheory_VolIndex_vol_eq_index_mul_mass
 -- name    : GlobalTheory.VolIndex.vol_eq_index_mul_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:10.06155+00:00
 -- url     : https://prove2.me/theorems/30a188d9-7d5c-53dc-b7bb-15d38ec0fb6d

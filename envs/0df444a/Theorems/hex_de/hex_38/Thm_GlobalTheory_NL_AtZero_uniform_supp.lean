@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_38.Thm_GlobalTheory_NL_AtZero_uniform_supp
 -- name    : GlobalTheory.NL.AtZero.uniform_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:02:31.438826+00:00
 -- url     : https://prove2.me/theorems/de38ce50-c3f7-5986-bc6c-e31d850f989b

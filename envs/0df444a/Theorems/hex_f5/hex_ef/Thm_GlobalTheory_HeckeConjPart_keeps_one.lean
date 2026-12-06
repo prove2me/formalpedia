@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ef.Thm_GlobalTheory_HeckeConjPart_keeps_one
 -- name    : GlobalTheory.HeckeConjPart.keeps_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:39.206855+00:00
 -- url     : https://prove2.me/theorems/f5ef1623-85b0-5cef-b2e9-b438a0ee299d

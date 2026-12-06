@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9d.Thm_GlobalTheory_TopSpan_topSpan
 -- name    : GlobalTheory.TopSpan.topSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:07.453556+00:00
 -- url     : https://prove2.me/theorems/159d9dd7-239b-5cc2-ab98-df1e39deef44

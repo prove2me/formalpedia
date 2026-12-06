@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0c.Thm_GlobalTheory_BCT_TraceBlocks_secM_mem_eqvM
 -- name    : GlobalTheory.BCT.TraceBlocks.secM_mem_eqvM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:15.262759+00:00
 -- url     : https://prove2.me/theorems/bb0cf376-3a74-55fe-a1ee-be42e2e2c135

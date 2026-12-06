@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_15.Thm_GlobalTheory_T_exists_unitary_elementaryDivisors_splitPrime
 -- name    : GlobalTheory.T.exists_unitary_elementaryDivisors_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:56.278255+00:00
 -- url     : https://prove2.me/theorems/4515d156-5ccd-53b0-ab34-c2f365e18800

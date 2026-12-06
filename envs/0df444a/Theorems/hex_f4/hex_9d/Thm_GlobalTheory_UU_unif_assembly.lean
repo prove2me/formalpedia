@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9d.Thm_GlobalTheory_UU_unif_assembly
 -- name    : GlobalTheory.UU.unif_assembly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:34.901178+00:00
 -- url     : https://prove2.me/theorems/f49dc0c5-356f-5279-9459-42e6111c8320

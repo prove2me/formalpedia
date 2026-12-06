@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b0.Thm_FarhiQAOA_Concentration_eq_29_v2
 -- name    : FarhiQAOA.Concentration.eq_29_v2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:33:13.678984+00:00
 -- url     : https://prove2.me/theorems/d3b0e193-1055-4235-bcff-5bb12d0e8991

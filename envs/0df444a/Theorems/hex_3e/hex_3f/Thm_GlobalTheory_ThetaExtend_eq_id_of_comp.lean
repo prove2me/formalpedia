@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3f.Thm_GlobalTheory_ThetaExtend_eq_id_of_comp
 -- name    : GlobalTheory.ThetaExtend.eq_id_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:48.77248+00:00
 -- url     : https://prove2.me/theorems/3e3f225a-e496-5b81-917e-6b7355ddb19d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a0.Thm_GlobalTheory_T_mirabolic_trace_ge_whittakerDimension_GLn
 -- name    : GlobalTheory.T.mirabolic_trace_ge_whittakerDimension_GLn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:00.795067+00:00
 -- url     : https://prove2.me/theorems/b1a024f0-d11d-5f28-aed2-6c7732e00fe0

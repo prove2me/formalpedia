@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8e.Thm_GlobalTheory_SmoothMultilinear_act_list
 -- name    : GlobalTheory.SmoothMultilinear.act_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:42:06.04615+00:00
 -- url     : https://prove2.me/theorems/338e457d-c029-5e93-bb59-12cbdfea9337

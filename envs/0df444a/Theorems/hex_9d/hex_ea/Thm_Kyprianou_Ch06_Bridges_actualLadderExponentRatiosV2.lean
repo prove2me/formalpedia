@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ea.Thm_Kyprianou_Ch06_Bridges_actualLadderExponentRatiosV2
 -- name    : Kyprianou.Ch06.Bridges.actualLadderExponentRatiosV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:05:38.741958+00:00
 -- url     : https://prove2.me/theorems/9dea7e0b-172f-53c3-9482-9a2d4e6fc56c

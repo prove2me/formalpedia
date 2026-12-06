@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e1.Thm_GlobalTheory_HL_NoCancellation_ampSq_le_height_mul_mass
 -- name    : GlobalTheory.HL.NoCancellation.ampSq_le_height_mul_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:52.553714+00:00
 -- url     : https://prove2.me/theorems/6ae125a3-63dc-5d41-84a1-ddc37f0410b1

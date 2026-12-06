@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_GlobalTheory_CompanionTheory_GE_Step_shortExact_lvl_zero
 -- name    : GlobalTheory.CompanionTheory.GE.Step.shortExact_lvl_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:36.841503+00:00
 -- url     : https://prove2.me/theorems/b61603fa-2dec-51ed-88f2-c26b46cda9ab

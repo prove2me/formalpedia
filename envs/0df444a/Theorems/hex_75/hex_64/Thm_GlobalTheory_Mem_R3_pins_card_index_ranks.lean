@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_64.Thm_GlobalTheory_Mem_R3_pins_card_index_ranks
 -- name    : GlobalTheory.Mem.R3.pins_card_index_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:44:43.076832+00:00
 -- url     : https://prove2.me/theorems/7564dec5-059d-5f4f-8de3-3fe09c068890

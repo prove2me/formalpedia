@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e1.Thm_GlobalTheory_ZonalBound_trivialBound_of_ne_zero
 -- name    : GlobalTheory.ZonalBound.trivialBound_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:35.89773+00:00
 -- url     : https://prove2.me/theorems/25e13154-0b52-53d5-ba31-135a147c072c

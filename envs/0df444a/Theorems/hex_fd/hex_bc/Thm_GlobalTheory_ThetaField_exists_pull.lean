@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_bc.Thm_GlobalTheory_ThetaField_exists_pull
 -- name    : GlobalTheory.ThetaField.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:59.294995+00:00
 -- url     : https://prove2.me/theorems/fdbc16ff-e516-576a-90ae-00295f5cd316

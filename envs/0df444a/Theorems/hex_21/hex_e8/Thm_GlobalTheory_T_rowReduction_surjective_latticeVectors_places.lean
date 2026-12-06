@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e8.Thm_GlobalTheory_T_rowReduction_surjective_latticeVectors_places
 -- name    : GlobalTheory.T.rowReduction_surjective_latticeVectors_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:53.044805+00:00
 -- url     : https://prove2.me/theorems/21e8590f-6960-5875-b78b-1d90cf210361

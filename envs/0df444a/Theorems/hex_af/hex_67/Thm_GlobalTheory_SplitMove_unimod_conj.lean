@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_67.Thm_GlobalTheory_SplitMove_unimod_conj
 -- name    : GlobalTheory.SplitMove.unimod_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:06.606953+00:00
 -- url     : https://prove2.me/theorems/af6710c2-7a4a-5dbe-86e8-43bcd5f8b13d

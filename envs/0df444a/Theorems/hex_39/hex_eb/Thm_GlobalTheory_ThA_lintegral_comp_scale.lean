@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_eb.Thm_GlobalTheory_ThA_lintegral_comp_scale
 -- name    : GlobalTheory.ThA.lintegral_comp_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:59.487631+00:00
 -- url     : https://prove2.me/theorems/39eb6edd-73a4-550c-a397-c091af67dff3

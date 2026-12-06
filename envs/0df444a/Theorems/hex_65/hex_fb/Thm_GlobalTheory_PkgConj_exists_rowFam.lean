@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fb.Thm_GlobalTheory_PkgConj_exists_rowFam
 -- name    : GlobalTheory.PkgConj.exists_rowFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:10:56.479726+00:00
 -- url     : https://prove2.me/theorems/65fbeeab-9434-52ee-8af2-54d859b1628a

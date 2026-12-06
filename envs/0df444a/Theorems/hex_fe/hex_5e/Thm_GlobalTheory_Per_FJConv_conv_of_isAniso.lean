@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5e.Thm_GlobalTheory_Per_FJConv_conv_of_isAniso
 -- name    : GlobalTheory.Per.FJConv.conv_of_isAniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:30:46.091321+00:00
 -- url     : https://prove2.me/theorems/fe5e4860-a791-53f9-8fa9-80d8b69d07f1

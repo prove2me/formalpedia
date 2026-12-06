@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5b.Thm_GlobalTheory_T_thetaFunction_level_and_schrodinger_bounded_support
 -- name    : GlobalTheory.T.thetaFunction_level_and_schrodinger_bounded_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:52:11.908319+00:00
 -- url     : https://prove2.me/theorems/ea5b8156-1109-51ca-a269-a41def3c903d

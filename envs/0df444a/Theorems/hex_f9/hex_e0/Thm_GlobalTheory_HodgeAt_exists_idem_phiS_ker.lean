@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_GlobalTheory_HodgeAt_exists_idem_phiS_ker
 -- name    : GlobalTheory.HodgeAt.exists_idem_phiS_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:06.705859+00:00
 -- url     : https://prove2.me/theorems/f9e09e8e-60a7-59de-b4a6-de269f5d14fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_49.Thm_GlobalTheory_ZH_exists_isComb_translates_of_nuGe
 -- name    : GlobalTheory.ZH.exists_isComb_translates_of_nuGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:45:36.379715+00:00
 -- url     : https://prove2.me/theorems/4449c055-04ca-56a8-aada-a89e9852eba3

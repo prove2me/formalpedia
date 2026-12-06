@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_be.Thm_GlobalTheory_T_congruences_reduction_mem_symmetricUnipotent
 -- name    : GlobalTheory.T.congruences_reduction_mem_symmetricUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:32.44679+00:00
 -- url     : https://prove2.me/theorems/11bea5fe-d64d-5793-8830-d61b22233091

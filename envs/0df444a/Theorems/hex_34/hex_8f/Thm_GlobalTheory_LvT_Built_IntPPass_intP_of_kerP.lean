@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_LvT_Built_IntPPass_intP_of_kerP
 -- name    : GlobalTheory.LvT.Built.IntPPass.intP_of_kerP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:19.141126+00:00
 -- url     : https://prove2.me/theorems/348f3482-1b41-59cb-b20f-761d79bd1320

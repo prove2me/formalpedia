@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8f.Thm_GlobalTheory_PlaceLetters_embOf_frob
 -- name    : GlobalTheory.PlaceLetters.embOf_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:35.877234+00:00
 -- url     : https://prove2.me/theorems/1c8ff75a-75e1-54fd-a16a-d34ba71d8a55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ab.Thm_GlobalTheory_T_torus_extension_lie_lattice
 -- name    : GlobalTheory.T.torus_extension_lie_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:33.141153+00:00
 -- url     : https://prove2.me/theorems/97ab18fa-c7e6-5b85-9c2b-ae44e8905386

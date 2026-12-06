@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_af.Thm_GlobalTheory_HeckeKeepsGood_heckeKeeps
 -- name    : GlobalTheory.HeckeKeepsGood.heckeKeeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:36.832187+00:00
 -- url     : https://prove2.me/theorems/c6afbd3c-7192-5518-93ab-66f922ec76bb

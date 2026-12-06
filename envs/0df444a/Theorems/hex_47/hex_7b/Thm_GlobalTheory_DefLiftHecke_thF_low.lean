@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7b.Thm_GlobalTheory_DefLiftHecke_thF_low
 -- name    : GlobalTheory.DefLiftHecke.thF_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:33:07.025919+00:00
 -- url     : https://prove2.me/theorems/477be626-1d49-5552-a3d0-8384aecb3e56

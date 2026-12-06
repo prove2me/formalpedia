@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_22.Thm_GlobalTheory_T_exists_testFamilies_projectedTranslationOperators
 -- name    : GlobalTheory.T.exists_testFamilies_projectedTranslationOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:20.918415+00:00
 -- url     : https://prove2.me/theorems/d42238a7-1dc2-5d5f-b4f1-ea741b5e32d0

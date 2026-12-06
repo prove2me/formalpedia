@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4c.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_rr0Def_b4161994be4a
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_rr0Def_b4161994be4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:18:07.495422+00:00
 -- url     : https://prove2.me/theorems/c84c37c8-e95b-523c-b426-802b5e2f365a

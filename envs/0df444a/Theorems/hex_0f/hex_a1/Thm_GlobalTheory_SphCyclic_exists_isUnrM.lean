@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a1.Thm_GlobalTheory_SphCyclic_exists_isUnrM
 -- name    : GlobalTheory.SphCyclic.exists_isUnrM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:03:01.232794+00:00
 -- url     : https://prove2.me/theorems/0fa1ec62-98ef-541f-a2f6-cc260c77bc8e

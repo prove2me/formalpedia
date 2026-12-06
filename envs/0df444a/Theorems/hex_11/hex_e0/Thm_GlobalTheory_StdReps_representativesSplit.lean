@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e0.Thm_GlobalTheory_StdReps_representativesSplit
 -- name    : GlobalTheory.StdReps.representativesSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:07.205663+00:00
 -- url     : https://prove2.me/theorems/11e007ed-6173-568d-b02f-aa49cbc4e21f

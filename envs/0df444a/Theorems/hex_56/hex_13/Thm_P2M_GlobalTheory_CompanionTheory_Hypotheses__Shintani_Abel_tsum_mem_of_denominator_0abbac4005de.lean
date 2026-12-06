@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_13.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_tsum_mem_of_denominator_0abbac4005de
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_tsum_mem_of_denominator_0abbac4005de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:25.404812+00:00
 -- url     : https://prove2.me/theorems/56138201-bff9-5d02-abcd-b316896e8784

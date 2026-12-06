@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a9.Thm_GlobalTheory_HoweR_diag_eig_le_of_cas_min
 -- name    : GlobalTheory.HoweR.diag_eig_le_of_cas_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:43.956938+00:00
 -- url     : https://prove2.me/theorems/55a961ef-6210-51fd-9fad-3aa01b64a708

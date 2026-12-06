@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_eb.Thm_GlobalTheory_T_levelCover_pullback_reading_eq_unitConst_pow_mul
 -- name    : GlobalTheory.T.levelCover_pullback_reading_eq_unitConst_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:07:22.356203+00:00
 -- url     : https://prove2.me/theorems/a1eb59e9-60e0-5a98-ac78-63ca251b0870

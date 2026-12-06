@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_64.Thm_GlobalTheory_XiIntegral_discr_mul_xi_integral
 -- name    : GlobalTheory.XiIntegral.discr_mul_xi_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:39.608331+00:00
 -- url     : https://prove2.me/theorems/6464dcc6-a046-5ad4-842a-adfc12b530a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d2.Thm_GlobalTheory_Cyc_LogClass_exists_coeff
 -- name    : GlobalTheory.Cyc.LogClass.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T20:38:43.894745+00:00
 -- url     : https://prove2.me/theorems/b4d2a6f3-55b4-53b5-9d26-088a2170c2af

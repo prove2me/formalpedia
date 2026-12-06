@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_71.Thm_GlobalTheory_HeckeRowsCompare_exists_inertTie
 -- name    : GlobalTheory.HeckeRowsCompare.exists_inertTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:22:00.481282+00:00
 -- url     : https://prove2.me/theorems/cb71e2bd-d563-5049-bb5f-8c8c51a36d72

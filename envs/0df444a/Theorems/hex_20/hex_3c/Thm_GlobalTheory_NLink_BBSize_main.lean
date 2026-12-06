@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3c.Thm_GlobalTheory_NLink_BBSize_main
 -- name    : GlobalTheory.NLink.BBSize.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:07.261999+00:00
 -- url     : https://prove2.me/theorems/203c3186-bb5f-5bed-9721-62876a85a220

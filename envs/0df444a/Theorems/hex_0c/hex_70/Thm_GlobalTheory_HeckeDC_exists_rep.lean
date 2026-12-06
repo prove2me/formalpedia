@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_70.Thm_GlobalTheory_HeckeDC_exists_rep
 -- name    : GlobalTheory.HeckeDC.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:07:03.454046+00:00
 -- url     : https://prove2.me/theorems/0c706870-3646-5c64-971a-30eab548cfd8

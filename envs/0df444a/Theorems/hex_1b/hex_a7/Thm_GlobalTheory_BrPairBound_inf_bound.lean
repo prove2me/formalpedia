@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a7.Thm_GlobalTheory_BrPairBound_inf_bound
 -- name    : GlobalTheory.BrPairBound.inf_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:56:40.997867+00:00
 -- url     : https://prove2.me/theorems/1ba764da-be95-5129-872e-9d124c5b7f01

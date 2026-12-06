@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7a.Thm_GlobalTheory_T_filtration_map_equivariant
 -- name    : GlobalTheory.T.filtration_map_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:01.362788+00:00
 -- url     : https://prove2.me/theorems/777a0708-3bf0-5b73-af93-39cedc70e4fb

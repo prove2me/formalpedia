@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c0.Thm_GlobalTheory_CMEndo_endInt_all
 -- name    : GlobalTheory.CMEndo.endInt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:10:39.359145+00:00
 -- url     : https://prove2.me/theorems/a9c04f5c-4126-5c4d-86e5-1cde3c38f70f

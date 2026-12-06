@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1c.Thm_Formalism_L2_FormalSeriesBounds_first_unit_series_integral
 -- name    : Formalism.L2.FormalSeriesBounds.first_unit_series_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:32:35.340998+00:00
 -- url     : https://prove2.me/theorems/191cdc51-6483-4b11-a98d-66c7ee976ed1

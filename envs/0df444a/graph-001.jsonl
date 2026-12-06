@@ -17350,10 +17350,10 @@
 {"parent": "Avram2004.Canadized.ito_identity", "child": "Avram2004_Shared_reflected", "via": ["statement"]}
 {"parent": "Avram2004.Canadized.ito_identity", "child": "Avram2004_Shared_scaleFun", "via": ["statement"]}
 {"parent": "Avram2004.Canadized.ito_identity", "child": "Avram2004_Shared_tiltedScale", "via": ["statement"]}
-{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_IsSNLevy", "via": ["statement"]}
-{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_Standing", "via": ["statement"]}
-{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_scaleFun", "via": ["statement"]}
-{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_tiltedScale", "via": ["statement"]}
+{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_IsSNLevy", "via": ["solution", "statement"]}
+{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_Standing", "via": ["solution", "statement"]}
+{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_scaleFun", "via": ["solution", "statement"]}
+{"parent": "Avram2004.Canadized.lemma2_i_decreasing", "child": "Avram2004_Shared_tiltedScale", "via": ["solution", "statement"]}
 {"parent": "Avram2004.Canadized.lemma3_value_at_tau", "child": "Avram2004_Canadized_canadizedProblem", "via": ["statement"]}
 {"parent": "Avram2004.Canadized.lemma3_value_at_tau", "child": "Avram2004_Shared_IsSNLevy", "via": ["statement"]}
 {"parent": "Avram2004.Canadized.lemma3_value_at_tau", "child": "Avram2004_Shared_Standing", "via": ["statement"]}
@@ -96253,9 +96253,9 @@
 {"parent": "BanditCovariates.ABSE.theorem_5_1_alpha_infty", "child": "BanditCovariates_ABSE_Policy", "via": ["statement"]}
 {"parent": "BanditCovariates.SE.bound_2_2", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.bound_2_5", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
-{"parent": "BanditCovariates.SE.lemma_A_1", "child": "BanditCovariates_SE_MartingaleDifference", "via": ["statement"]}
+{"parent": "BanditCovariates.SE.lemma_A_1", "child": "BanditCovariates_SE_MartingaleDifference", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.maximal_azuma", "child": "BanditCovariates_SE_MartingaleDifference", "via": ["solution", "statement"]}
-{"parent": "BanditCovariates.SE.phi_bound", "child": "BanditCovariates_SE_Setting", "via": ["statement"]}
+{"parent": "BanditCovariates.SE.phi_bound", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.phi_variation", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.theorem_2_1", "child": "BanditCovariates_SE_Setting", "via": ["statement"]}
 {"parent": "BanditCovariates_ABSE_Cells", "child": "BanditCovariates_ABSE_Setting", "via": ["statement"]}

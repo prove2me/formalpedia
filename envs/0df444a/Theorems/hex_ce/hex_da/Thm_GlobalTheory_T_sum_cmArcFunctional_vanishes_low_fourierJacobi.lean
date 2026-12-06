@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_da.Thm_GlobalTheory_T_sum_cmArcFunctional_vanishes_low_fourierJacobi
 -- name    : GlobalTheory.T.sum_cmArcFunctional_vanishes_low_fourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:55.083564+00:00
 -- url     : https://prove2.me/theorems/ceda98b3-12ec-5667-bcf9-2bf92259bdf6

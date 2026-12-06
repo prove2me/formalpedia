@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_38.Thm_Formalism_FourierDecayAlt_P_CutHL_torus_action_x0
 -- name    : Formalism.FourierDecayAlt.P.CutHL.torus_action_x0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:10:56.416063+00:00
 -- url     : https://prove2.me/theorems/29385366-7d64-52c5-9089-a9270c901fce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8a.Thm_GlobalTheory_LvT_Built_ValLat_valB_single
 -- name    : GlobalTheory.LvT.Built.ValLat.valB_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:23.811078+00:00
 -- url     : https://prove2.me/theorems/d68a86d3-44a0-5537-9a9c-8c7ffaa9812c

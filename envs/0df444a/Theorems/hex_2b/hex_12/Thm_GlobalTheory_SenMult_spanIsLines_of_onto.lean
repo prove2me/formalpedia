@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_12.Thm_GlobalTheory_SenMult_spanIsLines_of_onto
 -- name    : GlobalTheory.SenMult.spanIsLines_of_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:23.531265+00:00
 -- url     : https://prove2.me/theorems/2b12c159-e135-5f7d-9b52-d1206a1b3b20

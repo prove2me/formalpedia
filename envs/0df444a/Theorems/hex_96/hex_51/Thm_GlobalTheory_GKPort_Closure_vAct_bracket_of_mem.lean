@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_51.Thm_GlobalTheory_GKPort_Closure_vAct_bracket_of_mem
 -- name    : GlobalTheory.GKPort.Closure.vAct_bracket_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:17.99227+00:00
 -- url     : https://prove2.me/theorems/96511d23-e7ca-5271-adbb-3068a1870200

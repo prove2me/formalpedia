@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bc.Thm_GlobalTheory_BranchFormula_onePlace
 -- name    : GlobalTheory.BranchFormula.onePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:02:49.668724+00:00
 -- url     : https://prove2.me/theorems/2bbc9d65-ddfc-51df-8248-8c865689f874

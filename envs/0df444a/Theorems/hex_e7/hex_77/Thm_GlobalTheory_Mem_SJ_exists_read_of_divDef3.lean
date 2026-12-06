@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_Mem_SJ_exists_read_of_divDef3
 -- name    : GlobalTheory.Mem.SJ.exists_read_of_divDef3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:15.297563+00:00
 -- url     : https://prove2.me/theorems/e7774a2d-6464-5742-890f-3c7c97a54cca

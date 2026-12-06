@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7b.Thm_GlobalTheory_Mem_SJ_RowIso_seeIso
 -- name    : GlobalTheory.Mem.SJ.RowIso.seeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:17:10.866305+00:00
 -- url     : https://prove2.me/theorems/757be4a2-b9c9-5c03-8d68-a63d22210dda

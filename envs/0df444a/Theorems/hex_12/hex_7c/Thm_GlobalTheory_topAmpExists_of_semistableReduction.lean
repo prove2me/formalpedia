@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7c.Thm_GlobalTheory_topAmpExists_of_semistableReduction
 -- name    : GlobalTheory.topAmpExists_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:29:09.931245+00:00
 -- url     : https://prove2.me/theorems/127c30b0-b92d-57be-a76c-48d20087f20d

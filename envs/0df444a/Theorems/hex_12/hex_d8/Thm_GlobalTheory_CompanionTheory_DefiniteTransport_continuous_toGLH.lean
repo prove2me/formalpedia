@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d8.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_continuous_toGLH
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.continuous_toGLH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:00.092022+00:00
 -- url     : https://prove2.me/theorems/12d8c446-72f7-5785-a99a-8fe76e20536b

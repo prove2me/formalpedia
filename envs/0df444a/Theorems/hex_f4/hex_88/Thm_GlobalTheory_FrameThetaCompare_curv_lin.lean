@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_88.Thm_GlobalTheory_FrameThetaCompare_curv_lin
 -- name    : GlobalTheory.FrameThetaCompare.curv_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:07:22.57443+00:00
 -- url     : https://prove2.me/theorems/f488eacc-1144-5d2e-9969-60dc82f7a59a

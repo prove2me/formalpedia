@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_56.Thm_GlobalTheory_T_ordinary_curve_statement_holds
 -- name    : GlobalTheory.T.ordinary_curve_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:38.515078+00:00
 -- url     : https://prove2.me/theorems/6656a7c6-78ed-5a8a-8055-cba401225238

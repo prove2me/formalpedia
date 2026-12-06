@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_44.Thm_GlobalTheory_LocalFactorUnitary_isLocal_om_gAt
 -- name    : GlobalTheory.LocalFactorUnitary.isLocal_om_gAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:29.317688+00:00
 -- url     : https://prove2.me/theorems/29446ac5-6e32-5790-891f-24ffedb2ca3d

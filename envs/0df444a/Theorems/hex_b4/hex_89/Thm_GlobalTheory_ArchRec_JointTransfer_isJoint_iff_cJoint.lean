@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_89.Thm_GlobalTheory_ArchRec_JointTransfer_isJoint_iff_cJoint
 -- name    : GlobalTheory.ArchRec.JointTransfer.isJoint_iff_cJoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:24.81813+00:00
 -- url     : https://prove2.me/theorems/b4892458-3852-544d-b356-9e039b58f7c3

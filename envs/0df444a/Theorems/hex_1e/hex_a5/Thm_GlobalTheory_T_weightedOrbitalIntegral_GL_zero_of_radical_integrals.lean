@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a5.Thm_GlobalTheory_T_weightedOrbitalIntegral_GL_zero_of_radical_integrals
 -- name    : GlobalTheory.T.weightedOrbitalIntegral_GL_zero_of_radical_integrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:41.789583+00:00
 -- url     : https://prove2.me/theorems/1ea5415d-1705-5411-8bc9-71bc164fc777

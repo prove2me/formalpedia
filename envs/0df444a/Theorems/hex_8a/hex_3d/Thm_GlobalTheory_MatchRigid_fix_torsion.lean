@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3d.Thm_GlobalTheory_MatchRigid_fix_torsion
 -- name    : GlobalTheory.MatchRigid.fix_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:59:26.889627+00:00
 -- url     : https://prove2.me/theorems/8a3dbf78-ed17-5fd7-b2b9-a5360f075fd1

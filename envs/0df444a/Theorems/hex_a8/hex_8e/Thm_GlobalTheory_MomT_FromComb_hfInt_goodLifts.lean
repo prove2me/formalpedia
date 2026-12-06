@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8e.Thm_GlobalTheory_MomT_FromComb_hfInt_goodLifts
 -- name    : GlobalTheory.MomT.FromComb.hfInt_goodLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:27.082385+00:00
 -- url     : https://prove2.me/theorems/a88e6003-8cb9-59b8-8196-9bec5a0515be

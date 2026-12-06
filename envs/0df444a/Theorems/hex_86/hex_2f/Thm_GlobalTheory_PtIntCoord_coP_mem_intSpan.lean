@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2f.Thm_GlobalTheory_PtIntCoord_coP_mem_intSpan
 -- name    : GlobalTheory.PtIntCoord.coP_mem_intSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:00:33.402326+00:00
 -- url     : https://prove2.me/theorems/862f9b2a-94ee-5d89-94b0-6a5b73df0e6c

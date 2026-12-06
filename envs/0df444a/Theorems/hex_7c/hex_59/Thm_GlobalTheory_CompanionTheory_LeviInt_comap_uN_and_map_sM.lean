@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_59.Thm_GlobalTheory_CompanionTheory_LeviInt_comap_uN_and_map_sM
 -- name    : GlobalTheory.CompanionTheory.LeviInt.comap_uN_and_map_sM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:02.37486+00:00
 -- url     : https://prove2.me/theorems/7c59938d-b20d-5733-8279-a98324aa583e

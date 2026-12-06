@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b8.Thm_DPDeconstructed_theorem_3_3_refactored_optimality
 -- name    : DPDeconstructed.theorem_3_3_refactored_optimality
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:48:43.847668+00:00
 -- url     : https://prove2.me/theorems/5cb8b0f3-c9e4-4232-80c2-c4201071e07e

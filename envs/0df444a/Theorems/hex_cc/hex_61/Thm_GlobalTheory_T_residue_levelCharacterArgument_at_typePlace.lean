@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_61.Thm_GlobalTheory_T_residue_levelCharacterArgument_at_typePlace
 -- name    : GlobalTheory.T.residue_levelCharacterArgument_at_typePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:02:46.144201+00:00
 -- url     : https://prove2.me/theorems/cc6106ab-f243-5d22-adb1-877cf1390488

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b7.Thm_GlobalTheory_TrEll_comm_of_alpha
 -- name    : GlobalTheory.TrEll.comm_of_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:47.191534+00:00
 -- url     : https://prove2.me/theorems/0eb7f8cb-4b6e-5fe9-8f5e-77a8c727f7e6

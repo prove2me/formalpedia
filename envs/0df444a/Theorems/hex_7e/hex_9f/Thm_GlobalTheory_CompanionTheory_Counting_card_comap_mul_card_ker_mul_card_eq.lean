@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_GlobalTheory_CompanionTheory_Counting_card_comap_mul_card_ker_mul_card_eq
 -- name    : GlobalTheory.CompanionTheory.Counting.card_comap_mul_card_ker_mul_card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:40:14.013415+00:00
 -- url     : https://prove2.me/theorems/7e9fe268-7f12-584a-8bbe-9ef54a97eec0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cf.Thm_GlobalTheory_PairingLine_contrR_neg
 -- name    : GlobalTheory.PairingLine.contrR_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:10.820123+00:00
 -- url     : https://prove2.me/theorems/e0cf485e-aa18-54d0-9915-d148e4c58fb2

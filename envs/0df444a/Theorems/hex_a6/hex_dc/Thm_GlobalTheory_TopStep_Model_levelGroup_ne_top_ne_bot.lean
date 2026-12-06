@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dc.Thm_GlobalTheory_TopStep_Model_levelGroup_ne_top_ne_bot
 -- name    : GlobalTheory.TopStep.Model.levelGroup_ne_top_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:20:10.466829+00:00
 -- url     : https://prove2.me/theorems/a6dca7db-77ad-5c73-86b9-17d55ca66af0

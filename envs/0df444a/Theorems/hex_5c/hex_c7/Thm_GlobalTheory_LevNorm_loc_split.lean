@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c7.Thm_GlobalTheory_LevNorm_loc_split
 -- name    : GlobalTheory.LevNorm.loc_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:38:44.348868+00:00
 -- url     : https://prove2.me/theorems/5cc7e2ac-ea8b-4b15-b4eb-040b7b0c57f6

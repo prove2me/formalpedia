@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_96.Thm_GlobalTheory_FlagMod_LowRank_str_gen
 -- name    : GlobalTheory.FlagMod.LowRank.str_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:26.977374+00:00
 -- url     : https://prove2.me/theorems/bc96d303-0a7f-5c8c-8fae-5f081d456c27

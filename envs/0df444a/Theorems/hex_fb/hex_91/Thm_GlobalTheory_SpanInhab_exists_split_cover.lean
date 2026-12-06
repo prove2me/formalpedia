@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_91.Thm_GlobalTheory_SpanInhab_exists_split_cover
 -- name    : GlobalTheory.SpanInhab.exists_split_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:59:10.480708+00:00
 -- url     : https://prove2.me/theorems/fb91e7e7-932f-5b66-b8df-7733ebc7c739

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3d.Thm_GlobalTheory_CharInfPlace_chrEq_infLoc
 -- name    : GlobalTheory.CharInfPlace.chrEq_infLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:19:33.417036+00:00
 -- url     : https://prove2.me/theorems/393dac72-5d40-56a4-98a6-f7a4c3287328

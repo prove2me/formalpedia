@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fb.Thm_GlobalTheory_T_typePlaces_localDatum_blockTriangular_law
 -- name    : GlobalTheory.T.typePlaces_localDatum_blockTriangular_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:30.858968+00:00
 -- url     : https://prove2.me/theorems/47fb717a-2863-592f-aaad-988cc9826868

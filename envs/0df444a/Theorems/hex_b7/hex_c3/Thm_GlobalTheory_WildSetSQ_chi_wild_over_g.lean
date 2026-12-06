@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c3.Thm_GlobalTheory_WildSetSQ_chi_wild_over_g
 -- name    : GlobalTheory.WildSetSQ.chi_wild_over_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:53.984453+00:00
 -- url     : https://prove2.me/theorems/b7c3b9de-c46d-5930-b40e-8517b5d58aa2

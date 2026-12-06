@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ac.Thm_GlobalTheory_DualOne_isCrys_of_isDual1
 -- name    : GlobalTheory.DualOne.isCrys_of_isDual1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:42:58.35801+00:00
 -- url     : https://prove2.me/theorems/10ac041d-81bc-5ac0-8aae-863778f0948e

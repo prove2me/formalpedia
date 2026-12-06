@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7f.Thm_GlobalTheory_ExpImage_exists_inv_pow_one_add
 -- name    : GlobalTheory.ExpImage.exists_inv_pow_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:20.810254+00:00
 -- url     : https://prove2.me/theorems/287f1095-0113-59bc-874d-77c13a8bedbf

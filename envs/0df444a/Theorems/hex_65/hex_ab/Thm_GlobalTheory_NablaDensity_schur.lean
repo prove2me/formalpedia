@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ab.Thm_GlobalTheory_NablaDensity_schur
 -- name    : GlobalTheory.NablaDensity.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:59.306326+00:00
 -- url     : https://prove2.me/theorems/65ab2235-5191-59d0-9db5-18b9c22efadc

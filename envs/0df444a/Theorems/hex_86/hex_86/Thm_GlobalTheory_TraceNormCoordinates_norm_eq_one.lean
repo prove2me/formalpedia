@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_86.Thm_GlobalTheory_TraceNormCoordinates_norm_eq_one
 -- name    : GlobalTheory.TraceNormCoordinates.norm_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:41.64511+00:00
 -- url     : https://prove2.me/theorems/86866802-0b72-50d8-8f45-5a56d99ecb50

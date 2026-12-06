@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d1.Thm_ArcFlowBPP_exact_cover_of_cover
 -- name    : ArcFlowBPP.exact_cover_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:07:06.298139+00:00
 -- url     : https://prove2.me/theorems/a4d1a588-1521-4b62-9fed-8a22f4d57d84

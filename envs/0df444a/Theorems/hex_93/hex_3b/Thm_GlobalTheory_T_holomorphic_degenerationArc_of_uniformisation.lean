@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3b.Thm_GlobalTheory_T_holomorphic_degenerationArc_of_uniformisation
 -- name    : GlobalTheory.T.holomorphic_degenerationArc_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:38.181702+00:00
 -- url     : https://prove2.me/theorems/933bda43-c1fb-58ab-9e63-b206409b2ca6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5b.Thm_GlobalTheory_ParHeckeTransfer_sum_eq_genVal
 -- name    : GlobalTheory.ParHeckeTransfer.sum_eq_genVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:25.994971+00:00
 -- url     : https://prove2.me/theorems/7d5bb2da-25f2-5325-a762-6d2a5aa43783

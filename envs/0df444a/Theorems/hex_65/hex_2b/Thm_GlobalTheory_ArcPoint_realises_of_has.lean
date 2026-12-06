@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2b.Thm_GlobalTheory_ArcPoint_realises_of_has
 -- name    : GlobalTheory.ArcPoint.realises_of_has
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:06:15.235747+00:00
 -- url     : https://prove2.me/theorems/652b0447-a958-5237-beb0-22ea3dfbbda8

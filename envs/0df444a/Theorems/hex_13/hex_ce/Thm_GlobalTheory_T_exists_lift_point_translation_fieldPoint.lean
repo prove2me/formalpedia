@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ce.Thm_GlobalTheory_T_exists_lift_point_translation_fieldPoint
 -- name    : GlobalTheory.T.exists_lift_point_translation_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:48.033984+00:00
 -- url     : https://prove2.me/theorems/13ce0c3f-2c27-5eb4-8675-6f5524937b10

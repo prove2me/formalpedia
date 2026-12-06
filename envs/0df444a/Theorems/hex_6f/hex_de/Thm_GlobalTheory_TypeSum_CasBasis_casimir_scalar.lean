@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_de.Thm_GlobalTheory_TypeSum_CasBasis_casimir_scalar
 -- name    : GlobalTheory.TypeSum.CasBasis.casimir_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:38.230001+00:00
 -- url     : https://prove2.me/theorems/6fde95a1-c417-5e79-8ba5-75467e42d2f1

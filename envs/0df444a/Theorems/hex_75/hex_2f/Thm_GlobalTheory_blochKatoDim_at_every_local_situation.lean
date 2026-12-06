@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2f.Thm_GlobalTheory_blochKatoDim_at_every_local_situation
 -- name    : GlobalTheory.blochKatoDim_at_every_local_situation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:53.991383+00:00
 -- url     : https://prove2.me/theorems/752fea13-4364-5e94-b03f-302700073ac1

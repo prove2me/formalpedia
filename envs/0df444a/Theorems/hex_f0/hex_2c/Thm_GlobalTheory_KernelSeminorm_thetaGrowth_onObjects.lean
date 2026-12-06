@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2c.Thm_GlobalTheory_KernelSeminorm_thetaGrowth_onObjects
 -- name    : GlobalTheory.KernelSeminorm.thetaGrowth_onObjects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:45:58.560721+00:00
 -- url     : https://prove2.me/theorems/f02c79f9-9c98-55d3-95fb-0370ea9ea563

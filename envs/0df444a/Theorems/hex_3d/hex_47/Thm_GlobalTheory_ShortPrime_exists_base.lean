@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_47.Thm_GlobalTheory_ShortPrime_exists_base
 -- name    : GlobalTheory.ShortPrime.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:45.957095+00:00
 -- url     : https://prove2.me/theorems/3d47b798-a369-5162-bc4d-08bba11780bb

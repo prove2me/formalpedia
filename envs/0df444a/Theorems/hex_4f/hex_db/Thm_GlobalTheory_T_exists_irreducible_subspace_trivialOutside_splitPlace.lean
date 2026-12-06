@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_db.Thm_GlobalTheory_T_exists_irreducible_subspace_trivialOutside_splitPlace
 -- name    : GlobalTheory.T.exists_irreducible_subspace_trivialOutside_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:59:16.794575+00:00
 -- url     : https://prove2.me/theorems/4fdbcfb5-b463-5304-8039-3634f049f38d

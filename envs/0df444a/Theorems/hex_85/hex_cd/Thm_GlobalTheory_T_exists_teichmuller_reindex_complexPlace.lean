@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cd.Thm_GlobalTheory_T_exists_teichmuller_reindex_complexPlace
 -- name    : GlobalTheory.T.exists_teichmuller_reindex_complexPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:33:13.668743+00:00
 -- url     : https://prove2.me/theorems/85cde8ac-200f-5ae0-bfa5-66a4fcf64f5a

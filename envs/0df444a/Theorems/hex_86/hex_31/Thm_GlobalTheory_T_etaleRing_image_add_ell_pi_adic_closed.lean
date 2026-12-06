@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_31.Thm_GlobalTheory_T_etaleRing_image_add_ell_pi_adic_closed
 -- name    : GlobalTheory.T.etaleRing_image_add_ell_pi_adic_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:41.625811+00:00
 -- url     : https://prove2.me/theorems/8631aad9-b89c-5b42-9734-f8328dc9f84f

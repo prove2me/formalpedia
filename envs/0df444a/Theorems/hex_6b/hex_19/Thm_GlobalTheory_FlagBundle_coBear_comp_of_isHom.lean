@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_19.Thm_GlobalTheory_FlagBundle_coBear_comp_of_isHom
 -- name    : GlobalTheory.FlagBundle.coBear_comp_of_isHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:14:50.010313+00:00
 -- url     : https://prove2.me/theorems/6b193d2f-6201-5c9b-8d02-9100e5869274

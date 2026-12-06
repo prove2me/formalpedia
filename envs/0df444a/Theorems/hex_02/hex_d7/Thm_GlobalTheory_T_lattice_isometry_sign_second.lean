@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d7.Thm_GlobalTheory_T_lattice_isometry_sign_second
 -- name    : GlobalTheory.T.lattice_isometry_sign_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:15:59.788425+00:00
 -- url     : https://prove2.me/theorems/02d7afa3-0a06-5dfe-bc7d-6354b261b068

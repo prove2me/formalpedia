@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_56.Thm_GlobalTheory_T_splitPlace_firstFactor_localFrame
 -- name    : GlobalTheory.T.splitPlace_firstFactor_localFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:40.092406+00:00
 -- url     : https://prove2.me/theorems/75567b7f-77f4-5e30-9ef5-4298cdb56abe

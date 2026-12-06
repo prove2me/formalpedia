@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_05.Thm_GlobalTheory_VolOnto_exists_frame
 -- name    : GlobalTheory.VolOnto.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:30.830482+00:00
 -- url     : https://prove2.me/theorems/5a0593e1-290c-5c8c-bd8e-8ee9dea62d4a

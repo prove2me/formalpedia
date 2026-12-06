@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f3.Thm_GlobalTheory_MemN_exists_nStage_tameChi
 -- name    : GlobalTheory.MemN.exists_nStage_tameChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:03:52.00342+00:00
 -- url     : https://prove2.me/theorems/5ef35df4-3cd8-5a49-bb60-b5d0d82bb017

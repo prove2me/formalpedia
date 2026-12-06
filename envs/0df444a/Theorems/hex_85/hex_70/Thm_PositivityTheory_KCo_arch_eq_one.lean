@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_70.Thm_PositivityTheory_KCo_arch_eq_one
 -- name    : PositivityTheory.KCo.arch_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:07:48.681601+00:00
 -- url     : https://prove2.me/theorems/85708a29-0dc2-4a11-b45c-76afb35c7ad3

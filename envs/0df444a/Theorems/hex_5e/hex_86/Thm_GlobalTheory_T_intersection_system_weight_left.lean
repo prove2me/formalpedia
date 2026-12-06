@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_86.Thm_GlobalTheory_T_intersection_system_weight_left
 -- name    : GlobalTheory.T.intersection_system_weight_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:29.792434+00:00
 -- url     : https://prove2.me/theorems/5e860aa6-6dca-580c-86e2-4073969d055e

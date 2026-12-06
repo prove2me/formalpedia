@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_76.Thm_GlobalTheory_MemLoc_PhiXiUnit_exists_unit
 -- name    : GlobalTheory.MemLoc.PhiXiUnit.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:24.265265+00:00
 -- url     : https://prove2.me/theorems/e17666f1-0006-5350-b9c8-4307aaa7b4a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_20.Thm_GlobalTheory_T_torusPoints_level_weights_from_orthogonal_labels
 -- name    : GlobalTheory.T.torusPoints_level_weights_from_orthogonal_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:50.106097+00:00
 -- url     : https://prove2.me/theorems/9820a5d8-2eb7-5845-b3ad-fd034d969a1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_71.Thm_GlobalTheory_FitGal_galTied_withLoc
 -- name    : GlobalTheory.FitGal.galTied_withLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:47:36.263886+00:00
 -- url     : https://prove2.me/theorems/64715797-1426-5b6f-a551-3f39422d7ca9

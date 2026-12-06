@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8c.Thm_GlobalTheory_T_formalChart_natMultiple_eval_properties
 -- name    : GlobalTheory.T.formalChart_natMultiple_eval_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:12.964617+00:00
 -- url     : https://prove2.me/theorems/f28c6da9-f157-57c3-89a7-be554e9a13d6

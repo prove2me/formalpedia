@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3a.Thm_GlobalTheory_StdReps_Carries_eventually
 -- name    : GlobalTheory.StdReps.Carries.eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:06.30652+00:00
 -- url     : https://prove2.me/theorems/b13a801b-7e3d-52a1-bb18-fe0d2ef133b4

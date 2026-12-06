@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_04.Thm_GlobalTheory_BCT_HintLevel_finsum_prod_fst
 -- name    : GlobalTheory.BCT.HintLevel.finsum_prod_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:48.175496+00:00
 -- url     : https://prove2.me/theorems/d1040431-de10-5c8f-a04e-14944e745b34

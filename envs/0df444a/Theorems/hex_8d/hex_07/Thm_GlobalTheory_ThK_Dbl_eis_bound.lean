@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_07.Thm_GlobalTheory_ThK_Dbl_eis_bound
 -- name    : GlobalTheory.ThK.Dbl.eis_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:41.077431+00:00
 -- url     : https://prove2.me/theorems/8d074d20-4f08-5c9d-b205-26d188cf5ebc

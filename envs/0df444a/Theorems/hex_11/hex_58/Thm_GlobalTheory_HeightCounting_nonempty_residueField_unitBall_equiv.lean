@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_58.Thm_GlobalTheory_HeightCounting_nonempty_residueField_unitBall_equiv
 -- name    : GlobalTheory.HeightCounting.nonempty_residueField_unitBall_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:37:32.594917+00:00
 -- url     : https://prove2.me/theorems/11584239-5eff-5d96-bb1e-0d01c94ddcea

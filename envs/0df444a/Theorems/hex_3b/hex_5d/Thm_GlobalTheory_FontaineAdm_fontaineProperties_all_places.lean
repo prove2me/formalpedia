@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5d.Thm_GlobalTheory_FontaineAdm_fontaineProperties_all_places
 -- name    : GlobalTheory.FontaineAdm.fontaineProperties_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:59:21.850436+00:00
 -- url     : https://prove2.me/theorems/3b5d92de-6467-5fc1-9186-1133c04ecbc8

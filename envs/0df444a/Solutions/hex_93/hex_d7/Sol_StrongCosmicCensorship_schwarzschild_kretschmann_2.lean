@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for StrongCosmicCensorship.schwarzschild_kretschmann
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-30T01:17:30.828255+00:00
 -- url     : https://prove2.me/submissions/ffcaaf16-1d4b-47e8-b05b-efff83f5914d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d4.hex_02.Thm_StrongCosmicCensorship_schwarzschild_interior_coordinate_frame_contraction
 import Theorems.hex_69.hex_08.Thm_GeneralRelativity_Schwarzschild_SchwarzschildSpacetime_ricci_flat_and_kretschmann

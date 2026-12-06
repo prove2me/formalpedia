@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_23.Thm_GlobalTheory_T_detFactorDepth_eq_chart_value_and_sum
 -- name    : GlobalTheory.T.detFactorDepth_eq_chart_value_and_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:28:37.498816+00:00
 -- url     : https://prove2.me/theorems/eb23872e-44c5-5a82-893f-e0dd1273ad5a

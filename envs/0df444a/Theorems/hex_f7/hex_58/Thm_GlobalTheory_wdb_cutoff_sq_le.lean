@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_58.Thm_GlobalTheory_wdb_cutoff_sq_le
 -- name    : GlobalTheory.wdb_cutoff_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:59.454988+00:00
 -- url     : https://prove2.me/theorems/f7580c7e-c947-562d-b142-d6ead9ac2856

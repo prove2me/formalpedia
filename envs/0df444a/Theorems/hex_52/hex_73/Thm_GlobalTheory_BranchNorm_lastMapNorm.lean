@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_GlobalTheory_BranchNorm_lastMapNorm
 -- name    : GlobalTheory.BranchNorm.lastMapNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:30:02.8875+00:00
 -- url     : https://prove2.me/theorems/52739f53-79a3-5256-b1e0-b9a379afce4f

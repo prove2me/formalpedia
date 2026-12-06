@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fe.Thm_UpperTheory_V_Af_BlochKatoSelmerVanishes_of_surjective
 -- name    : UpperTheory.V.Af.BlochKatoSelmerVanishes.of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:41.773479+00:00
 -- url     : https://prove2.me/theorems/63fe0ece-012d-5ab9-8f29-bb824016ad81

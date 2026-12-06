@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6d.Thm_GlobalTheory_T_holomorphic_form_frame_expansion
 -- name    : GlobalTheory.T.holomorphic_form_frame_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:33.350178+00:00
 -- url     : https://prove2.me/theorems/ac6dd13e-251a-5ac6-9ad4-84e1c3f91d12

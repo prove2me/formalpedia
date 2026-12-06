@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3f.Thm_GlobalTheory_HolDict_IntoSec_exists_twist
 -- name    : GlobalTheory.HolDict.IntoSec.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:00.391439+00:00
 -- url     : https://prove2.me/theorems/6c3fef6e-4e8c-5ca1-9b43-7abff9b5148a

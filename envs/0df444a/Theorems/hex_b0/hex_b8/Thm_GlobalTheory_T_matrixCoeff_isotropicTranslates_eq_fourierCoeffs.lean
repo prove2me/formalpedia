@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b8.Thm_GlobalTheory_T_matrixCoeff_isotropicTranslates_eq_fourierCoeffs
 -- name    : GlobalTheory.T.matrixCoeff_isotropicTranslates_eq_fourierCoeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:43.416408+00:00
 -- url     : https://prove2.me/theorems/b0b8bf9a-1221-5f95-b5de-80472110782d

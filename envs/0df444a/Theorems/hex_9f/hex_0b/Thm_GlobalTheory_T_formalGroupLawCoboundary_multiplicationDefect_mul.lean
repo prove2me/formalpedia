@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0b.Thm_GlobalTheory_T_formalGroupLawCoboundary_multiplicationDefect_mul
 -- name    : GlobalTheory.T.formalGroupLawCoboundary_multiplicationDefect_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:28.783004+00:00
 -- url     : https://prove2.me/theorems/9f0b3265-1288-5329-8004-2a3b77c89e62

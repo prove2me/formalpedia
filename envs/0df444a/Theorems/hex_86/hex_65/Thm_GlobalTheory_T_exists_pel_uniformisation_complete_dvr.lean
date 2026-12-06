@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_65.Thm_GlobalTheory_T_exists_pel_uniformisation_complete_dvr
 -- name    : GlobalTheory.T.exists_pel_uniformisation_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:01:25.636618+00:00
 -- url     : https://prove2.me/theorems/866562b9-12b2-5d09-8005-45297dd0951b

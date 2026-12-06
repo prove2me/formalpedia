@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_de.Thm_GlobalTheory_CompanionTheory_HeckeBound_heckeSpectral_of_maxExpStrict
 -- name    : GlobalTheory.CompanionTheory.HeckeBound.heckeSpectral_of_maxExpStrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:39:17.029869+00:00
 -- url     : https://prove2.me/theorems/b2de108a-3ad4-5671-a7f2-e337c3a8841b

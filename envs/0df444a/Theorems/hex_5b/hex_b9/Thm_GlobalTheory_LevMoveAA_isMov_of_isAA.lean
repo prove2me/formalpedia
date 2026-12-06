@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b9.Thm_GlobalTheory_LevMoveAA_isMov_of_isAA
 -- name    : GlobalTheory.LevMoveAA.isMov_of_isAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:18.98298+00:00
 -- url     : https://prove2.me/theorems/5bb9d4eb-d077-53ee-9846-06cee2f7b671

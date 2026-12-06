@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_14.Thm_GlobalTheory_stepFamC_of_globalLeaves
 -- name    : GlobalTheory.stepFamC_of_globalLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:54:01.289475+00:00
 -- url     : https://prove2.me/theorems/eb14ca0b-c360-5b47-9aad-93ee962fc473

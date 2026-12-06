@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_60.Thm_GlobalTheory_T_genusMass_eq_sum_over_rationalGroup_orbits
 -- name    : GlobalTheory.T.genusMass_eq_sum_over_rationalGroup_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:57.781543+00:00
 -- url     : https://prove2.me/theorems/b460b211-14a7-5831-998d-6392ae847d25

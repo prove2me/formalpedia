@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bc.Thm_GlobalTheory_T_theta_convolution_anisotropic
 -- name    : GlobalTheory.T.theta_convolution_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:53:29.769358+00:00
 -- url     : https://prove2.me/theorems/86bce6ca-d927-5c8a-8484-bd95084bf046

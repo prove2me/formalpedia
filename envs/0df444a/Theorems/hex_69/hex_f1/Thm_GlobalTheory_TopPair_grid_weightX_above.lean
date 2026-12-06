@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f1.Thm_GlobalTheory_TopPair_grid_weightX_above
 -- name    : GlobalTheory.TopPair.grid_weightX_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:36.825475+00:00
 -- url     : https://prove2.me/theorems/69f13186-749e-5a41-b89f-8d5a45cbf958

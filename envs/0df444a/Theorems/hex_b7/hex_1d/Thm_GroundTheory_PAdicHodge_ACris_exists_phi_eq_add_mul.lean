@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1d.Thm_GroundTheory_PAdicHodge_ACris_exists_phi_eq_add_mul
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phi_eq_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:27:38.247629+00:00
 -- url     : https://prove2.me/theorems/b71dd42d-d0bd-5786-8862-ed1bb82e8faf

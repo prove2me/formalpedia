@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b9.Thm_P2M_GlobalTheory_HeckeLifts__rat_of_intw_b55c999adbbf
 -- name    : P2M_GlobalTheory_HeckeLifts__rat_of_intw_b55c999adbbf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:00.763327+00:00
 -- url     : https://prove2.me/theorems/dcb97e82-3b03-532a-b403-4d643d342c4a

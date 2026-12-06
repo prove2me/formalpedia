@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_de.Thm_Avram2004_Canadized_lemma2_i_decreasing
 -- name    : Avram2004.Canadized.lemma2_i_decreasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T06:39:21.509986+00:00
 -- url     : https://prove2.me/theorems/20dee7c6-6680-429b-a728-e780925c6c64

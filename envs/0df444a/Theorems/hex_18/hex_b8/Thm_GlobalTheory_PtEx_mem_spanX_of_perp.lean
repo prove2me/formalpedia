@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b8.Thm_GlobalTheory_PtEx_mem_spanX_of_perp
 -- name    : GlobalTheory.PtEx.mem_spanX_of_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:56.751621+00:00
 -- url     : https://prove2.me/theorems/18b83cbd-e9c0-5249-8e45-dc1db068dce0

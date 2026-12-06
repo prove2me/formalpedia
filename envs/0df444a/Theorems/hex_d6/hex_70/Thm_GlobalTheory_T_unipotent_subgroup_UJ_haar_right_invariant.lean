@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_70.Thm_GlobalTheory_T_unipotent_subgroup_UJ_haar_right_invariant
 -- name    : GlobalTheory.T.unipotent_subgroup_UJ_haar_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:45.43489+00:00
 -- url     : https://prove2.me/theorems/d6706529-164b-5444-9847-f0e17046f819

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f3.Thm_GlobalTheory_LeviVec_detU_neg
 -- name    : GlobalTheory.LeviVec.detU_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:48:35.894644+00:00
 -- url     : https://prove2.me/theorems/0bf3127e-e382-5208-a194-38e0618c0718

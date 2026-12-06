@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f9.Thm_GlobalTheory_T_unitriangular_change_frame_unipotent
 -- name    : GlobalTheory.T.unitriangular_change_frame_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:21.394422+00:00
 -- url     : https://prove2.me/theorems/06f984bc-4c3e-51f9-b46d-b9897a095d1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_86.Thm_GlobalTheory_T_thetaZero_mean_log_norm_conjugates_of_weber
 -- name    : GlobalTheory.T.thetaZero_mean_log_norm_conjugates_of_weber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:02.925626+00:00
 -- url     : https://prove2.me/theorems/26865935-3bdf-577f-9546-89a91ebaaa1e

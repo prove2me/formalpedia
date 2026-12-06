@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_99.Thm_GlobalTheory_SemiPosBir_PosOn_of_inter
 -- name    : GlobalTheory.SemiPosBir.PosOn.of_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:07.327536+00:00
 -- url     : https://prove2.me/theorems/dc99bc5e-aa07-5880-81fd-6d249d0242de

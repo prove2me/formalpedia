@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_95.Thm_Zls_FreeSingleHomotopyEquivDiscreteChains_casselmanSuffSq
 -- name    : Zls.FreeSingleHomotopyEquivDiscreteChains.casselmanSuffSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:07.164488+00:00
 -- url     : https://prove2.me/theorems/6a950876-1129-55c4-a523-6581f1cd0e76

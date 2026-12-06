@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_21.Thm_GlobalTheory_MuConj_g_notMem
 -- name    : GlobalTheory.MuConj.g_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:13:06.246979+00:00
 -- url     : https://prove2.me/theorems/7d2164aa-1163-5454-b61e-62f6e7f3fd96

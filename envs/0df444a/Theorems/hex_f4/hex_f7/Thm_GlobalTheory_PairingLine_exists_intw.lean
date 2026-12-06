@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f7.Thm_GlobalTheory_PairingLine_exists_intw
 -- name    : GlobalTheory.PairingLine.exists_intw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:20.314143+00:00
 -- url     : https://prove2.me/theorems/f4f77656-8278-5905-996a-2513638cc655

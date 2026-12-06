@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cb.Thm_GlobalTheory_T_exists_frobeniusSeries_acris_untilt
 -- name    : GlobalTheory.T.exists_frobeniusSeries_acris_untilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:34.888129+00:00
 -- url     : https://prove2.me/theorems/bdcb6f25-6028-5d53-b23d-7964938bd226

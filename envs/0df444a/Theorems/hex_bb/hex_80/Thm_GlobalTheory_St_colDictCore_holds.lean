@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_80.Thm_GlobalTheory_St_colDictCore_holds
 -- name    : GlobalTheory.St.colDictCore_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:43.515109+00:00
 -- url     : https://prove2.me/theorems/bb800afe-c14e-58a5-9e98-a8a63341a892

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_82.Thm_GlobalTheory_InertSph_exists_inv_keeps_latAt
 -- name    : GlobalTheory.InertSph.exists_inv_keeps_latAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:03:23.041502+00:00
 -- url     : https://prove2.me/theorems/f7824ae6-dffc-587b-bffd-1a78324c07b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_33.Thm_GlobalTheory_DefiniteOps_definite_ops
 -- name    : GlobalTheory.DefiniteOps.definite_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:42:49.771561+00:00
 -- url     : https://prove2.me/theorems/8833ac3d-e58b-55b4-8232-49281e324bc3

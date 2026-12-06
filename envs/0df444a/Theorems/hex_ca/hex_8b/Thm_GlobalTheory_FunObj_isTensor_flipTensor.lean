@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8b.Thm_GlobalTheory_FunObj_isTensor_flipTensor
 -- name    : GlobalTheory.FunObj.isTensor_flipTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:19:09.730412+00:00
 -- url     : https://prove2.me/theorems/ca8b5980-96cd-5906-9456-afa666a8cab4

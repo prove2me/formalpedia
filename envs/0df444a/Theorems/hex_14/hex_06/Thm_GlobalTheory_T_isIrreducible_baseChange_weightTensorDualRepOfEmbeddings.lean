@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_06.Thm_GlobalTheory_T_isIrreducible_baseChange_weightTensorDualRepOfEmbeddings
 -- name    : GlobalTheory.T.isIrreducible_baseChange_weightTensorDualRepOfEmbeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:16.121926+00:00
 -- url     : https://prove2.me/theorems/1406de58-5cc2-506b-938c-1b64af0b7023

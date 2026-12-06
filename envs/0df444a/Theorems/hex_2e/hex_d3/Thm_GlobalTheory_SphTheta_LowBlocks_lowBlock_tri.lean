@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d3.Thm_GlobalTheory_SphTheta_LowBlocks_lowBlock_tri
 -- name    : GlobalTheory.SphTheta.LowBlocks.lowBlock_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:23.450612+00:00
 -- url     : https://prove2.me/theorems/2ed3d264-bfee-567f-a58e-55d8b4c288f4

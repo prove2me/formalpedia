@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c9.Thm_GlobalTheory_T_irreducible_subquotient_eigenvector
 -- name    : GlobalTheory.T.irreducible_subquotient_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:55.025653+00:00
 -- url     : https://prove2.me/theorems/2ac97778-e59e-5b7e-b348-7b7b4c5ef031

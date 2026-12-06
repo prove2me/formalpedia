@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c2.Thm_GlobalTheory_T_exists_orthonormalFrame_complement_realPlaces
 -- name    : GlobalTheory.T.exists_orthonormalFrame_complement_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:11.097182+00:00
 -- url     : https://prove2.me/theorems/83c284a4-b520-5155-8f8f-02725faff122

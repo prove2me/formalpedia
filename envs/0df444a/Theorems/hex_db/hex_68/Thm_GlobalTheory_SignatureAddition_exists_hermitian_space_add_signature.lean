@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_SignatureAddition_exists_hermitian_space_add_signature
 -- name    : GlobalTheory.SignatureAddition.exists_hermitian_space_add_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:55.512994+00:00
 -- url     : https://prove2.me/theorems/db6835cf-f901-5abc-b756-b05e11f7e85c

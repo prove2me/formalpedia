@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_83.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_gaPlusTh_of
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.gaPlusTh_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:42:30.560645+00:00
 -- url     : https://prove2.me/theorems/328363e5-7b54-5fb5-be16-df744f8c221b

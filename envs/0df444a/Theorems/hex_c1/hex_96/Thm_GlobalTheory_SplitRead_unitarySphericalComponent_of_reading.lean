@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_96.Thm_GlobalTheory_SplitRead_unitarySphericalComponent_of_reading
 -- name    : GlobalTheory.SplitRead.unitarySphericalComponent_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:26.265628+00:00
 -- url     : https://prove2.me/theorems/c196b1a6-d920-58c4-bfd8-9b2b5b2979a7

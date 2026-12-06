@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5b.Thm_GlobalTheory_St_G_FrameSpan_span_mod
 -- name    : GlobalTheory.St.G.FrameSpan.span_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:20.081204+00:00
 -- url     : https://prove2.me/theorems/325b8ca1-61a3-52df-b3b2-e6f9052511c5

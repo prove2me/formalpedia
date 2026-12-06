@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_53.Thm_GlobalTheory_PullLevelOne_expands_pull_level_one
 -- name    : GlobalTheory.PullLevelOne.expands_pull_level_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:59:39.957483+00:00
 -- url     : https://prove2.me/theorems/035300f5-6b94-518c-9fa2-b239a5abce2e

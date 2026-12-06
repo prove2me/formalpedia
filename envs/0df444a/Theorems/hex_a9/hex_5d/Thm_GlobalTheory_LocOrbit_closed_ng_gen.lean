@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5d.Thm_GlobalTheory_LocOrbit_closed_ng_gen
 -- name    : GlobalTheory.LocOrbit.closed_ng_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:17:30.353768+00:00
 -- url     : https://prove2.me/theorems/a95d02db-a104-529e-92c8-077d5bb45ce5

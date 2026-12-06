@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d3.Thm_GlobalTheory_Mem_Col2_IdxEx_LocMatch_loc_match
 -- name    : GlobalTheory.Mem.Col2.IdxEx.LocMatch.loc_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:50.911583+00:00
 -- url     : https://prove2.me/theorems/30d3d606-2fb2-588b-bacb-cfd947bc00a2

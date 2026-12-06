@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_43.Thm_GlobalTheory_ThetaBound_Prep_exists_local_restrict
 -- name    : GlobalTheory.ThetaBound.Prep.exists_local_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:03.61854+00:00
 -- url     : https://prove2.me/theorems/6c432c1a-25a5-52a4-b31e-14106c08cac9

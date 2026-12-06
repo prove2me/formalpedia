@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_55.Thm_GlobalTheory_Hk3_ConjMatch_match_conj
 -- name    : GlobalTheory.Hk3.ConjMatch.match_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:17.255441+00:00
 -- url     : https://prove2.me/theorems/ec55eaa4-9629-564e-aceb-b533a1be2a91

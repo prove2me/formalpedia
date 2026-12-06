@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ee.Thm_GlobalTheory_T_tensorLatticeSplitPlace_eq_add_componentParts
 -- name    : GlobalTheory.T.tensorLatticeSplitPlace_eq_add_componentParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:37:07.09688+00:00
 -- url     : https://prove2.me/theorems/82ee7b01-130d-5305-beda-f81d72d6644e

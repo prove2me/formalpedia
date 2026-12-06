@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_GlobalTheory_T_zarhinGeometric_of_semistableReduction
 -- name    : GlobalTheory.T.zarhinGeometric_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:15:06.941594+00:00
 -- url     : https://prove2.me/theorems/4f908072-5392-55df-86f9-279b90f34f88

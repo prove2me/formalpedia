@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d6.Thm_GlobalTheory_ParHecke_StringEig_genVal_add_segL
 -- name    : GlobalTheory.ParHecke.StringEig.genVal_add_segL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:46:03.441799+00:00
 -- url     : https://prove2.me/theorems/15d64d11-f84c-5868-8da9-0ebae16c65aa

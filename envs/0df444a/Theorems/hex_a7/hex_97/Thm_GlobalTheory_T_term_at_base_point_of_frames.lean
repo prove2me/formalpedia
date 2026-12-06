@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_97.Thm_GlobalTheory_T_term_at_base_point_of_frames
 -- name    : GlobalTheory.T.term_at_base_point_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:40:02.738185+00:00
 -- url     : https://prove2.me/theorems/a7975cb4-b733-5b6f-9eb9-30a647e9c0ec

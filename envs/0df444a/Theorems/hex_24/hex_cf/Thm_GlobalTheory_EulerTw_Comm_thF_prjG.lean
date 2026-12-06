@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cf.Thm_GlobalTheory_EulerTw_Comm_thF_prjG
 -- name    : GlobalTheory.EulerTw.Comm.thF_prjG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:54.586976+00:00
 -- url     : https://prove2.me/theorems/24cf8acc-6397-54f9-bf0e-0699be788e76

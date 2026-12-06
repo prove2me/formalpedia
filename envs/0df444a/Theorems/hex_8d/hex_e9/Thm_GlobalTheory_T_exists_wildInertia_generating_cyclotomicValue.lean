@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e9.Thm_GlobalTheory_T_exists_wildInertia_generating_cyclotomicValue
 -- name    : GlobalTheory.T.exists_wildInertia_generating_cyclotomicValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:12.473934+00:00
 -- url     : https://prove2.me/theorems/8de99084-e1d8-59d5-8b60-8e33872a5992

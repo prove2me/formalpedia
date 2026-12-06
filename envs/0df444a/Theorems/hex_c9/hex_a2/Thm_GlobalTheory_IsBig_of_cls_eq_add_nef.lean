@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a2.Thm_GlobalTheory_IsBig_of_cls_eq_add_nef
 -- name    : GlobalTheory.IsBig.of_cls_eq_add_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:45:25.819488+00:00
 -- url     : https://prove2.me/theorems/c9a29b1f-be44-552b-a3ad-66f59956f047

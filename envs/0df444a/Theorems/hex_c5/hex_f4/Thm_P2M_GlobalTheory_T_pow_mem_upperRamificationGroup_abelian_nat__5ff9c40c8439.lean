@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f4.Thm_P2M_GlobalTheory_T_pow_mem_upperRamificationGroup_abelian_nat__5ff9c40c8439
 -- name    : P2M_GlobalTheory_T_pow_mem_upperRamificationGroup_abelian_nat__5ff9c40c8439
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:19.893717+00:00
 -- url     : https://prove2.me/theorems/c5f46825-949e-5884-a188-5225a60c8477

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3b.Thm_GlobalTheory_CompanionTheory_CocCls_d_yc
 -- name    : GlobalTheory.CompanionTheory.CocCls.d_yc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:30:50.139349+00:00
 -- url     : https://prove2.me/theorems/193b8328-4e6c-534d-86ed-751cdd4b2070

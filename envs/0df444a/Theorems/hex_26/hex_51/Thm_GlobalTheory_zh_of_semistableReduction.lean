@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_51.Thm_GlobalTheory_zh_of_semistableReduction
 -- name    : GlobalTheory.zh_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:29:59.939291+00:00
 -- url     : https://prove2.me/theorems/26519fe9-54ce-5dbc-94b5-e36c1a9e0626

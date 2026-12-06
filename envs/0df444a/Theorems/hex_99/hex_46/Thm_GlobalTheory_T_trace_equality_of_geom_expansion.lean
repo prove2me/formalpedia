@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_46.Thm_GlobalTheory_T_trace_equality_of_geom_expansion
 -- name    : GlobalTheory.T.trace_equality_of_geom_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:06:13.45+00:00
 -- url     : https://prove2.me/theorems/99460be1-037a-53cf-bc7f-4465c8d9b1f6

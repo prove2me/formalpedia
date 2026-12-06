@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ec.Thm_GlobalTheory_T_torus_extension_abelian_quotient
 -- name    : GlobalTheory.T.torus_extension_abelian_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:38.839339+00:00
 -- url     : https://prove2.me/theorems/0cecce4d-064a-54fe-ac67-16fa937df5f9

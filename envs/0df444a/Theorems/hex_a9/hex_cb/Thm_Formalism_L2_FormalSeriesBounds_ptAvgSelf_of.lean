@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cb.Thm_Formalism_L2_FormalSeriesBounds_ptAvgSelf_of
 -- name    : Formalism.L2.FormalSeriesBounds.ptAvgSelf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:15:03.019532+00:00
 -- url     : https://prove2.me/theorems/a9cbfd8f-664c-5b74-95fb-1f3fc6124acb

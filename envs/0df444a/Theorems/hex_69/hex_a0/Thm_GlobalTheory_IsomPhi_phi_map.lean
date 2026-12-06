@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a0.Thm_GlobalTheory_IsomPhi_phi_map
 -- name    : GlobalTheory.IsomPhi.phi_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:09:52.963404+00:00
 -- url     : https://prove2.me/theorems/69a0d30b-aa94-59de-aa2a-1f9b374aae8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_74.Thm_GlobalTheory_InertExchange_exists_pow_smul_le_of_locP_eq
 -- name    : GlobalTheory.InertExchange.exists_pow_smul_le_of_locP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:51.478905+00:00
 -- url     : https://prove2.me/theorems/ed74d1b6-6bc3-5648-949b-0b35fd4800db

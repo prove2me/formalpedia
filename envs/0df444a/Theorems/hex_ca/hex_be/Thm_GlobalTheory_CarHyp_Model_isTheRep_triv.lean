@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_be.Thm_GlobalTheory_CarHyp_Model_isTheRep_triv
 -- name    : GlobalTheory.CarHyp.Model.isTheRep_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:45.279808+00:00
 -- url     : https://prove2.me/theorems/cabe418c-1a65-500f-8196-8143f01ef7e8

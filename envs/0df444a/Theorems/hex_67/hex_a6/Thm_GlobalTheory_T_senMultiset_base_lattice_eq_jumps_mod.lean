@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a6.Thm_GlobalTheory_T_senMultiset_base_lattice_eq_jumps_mod
 -- name    : GlobalTheory.T.senMultiset_base_lattice_eq_jumps_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:03.354339+00:00
 -- url     : https://prove2.me/theorems/67a60b92-91d8-5502-a1f6-354cbd645ab7

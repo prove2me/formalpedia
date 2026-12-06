@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_58.Thm_GlobalTheory_T_sphericalEigenvalues_independent_of_standardFrame
 -- name    : GlobalTheory.T.sphericalEigenvalues_independent_of_standardFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:21:35.859582+00:00
 -- url     : https://prove2.me/theorems/3758ecde-015c-52c2-942f-84e7430f8b54

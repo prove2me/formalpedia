@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f3.Thm_GlobalTheory_SmoothAverage_SmoothFamily_word_integral
 -- name    : GlobalTheory.SmoothAverage.SmoothFamily.word_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:59:05.686207+00:00
 -- url     : https://prove2.me/theorems/c1f35545-c5f2-531f-b021-e386192f4ee4

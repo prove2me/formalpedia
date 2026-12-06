@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_10.Thm_GlobalTheory_DefLiftHecke_thF_match
 -- name    : GlobalTheory.DefLiftHecke.thF_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:32:51.142327+00:00
 -- url     : https://prove2.me/theorems/8d107ce8-2573-5948-91fe-2001ef852e17

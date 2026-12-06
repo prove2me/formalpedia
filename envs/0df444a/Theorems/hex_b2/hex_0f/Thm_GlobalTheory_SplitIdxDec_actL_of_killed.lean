@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0f.Thm_GlobalTheory_SplitIdxDec_actL_of_killed
 -- name    : GlobalTheory.SplitIdxDec.actL_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:50.229154+00:00
 -- url     : https://prove2.me/theorems/b20ffce2-6dc9-59bd-98c5-7c2b08f48743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a0.Thm_GlobalTheory_GeoTie_NumPt_exists_ptC_of_finExt
 -- name    : GlobalTheory.GeoTie.NumPt.exists_ptC_of_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:42.688805+00:00
 -- url     : https://prove2.me/theorems/8ca0c3a1-573e-51a2-9b39-167663073ced

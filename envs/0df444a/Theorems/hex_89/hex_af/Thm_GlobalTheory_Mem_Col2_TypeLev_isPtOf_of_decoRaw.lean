@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_af.Thm_GlobalTheory_Mem_Col2_TypeLev_isPtOf_of_decoRaw
 -- name    : GlobalTheory.Mem.Col2.TypeLev.isPtOf_of_decoRaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:49.602862+00:00
 -- url     : https://prove2.me/theorems/89af6b32-5846-5f68-a6f7-eaaabb9cce53

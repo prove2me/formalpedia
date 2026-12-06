@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HodgeComputer.SymmetricSexticResidual.certificate
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @shivm
 -- created : 2026-11-07T03:58:37.755613+00:00
 -- url     : https://prove2.me/submissions/fa7e682e-90d8-4b7b-b76c-0765cea22f6d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f8.hex_29.Thm_HodgeComputer_SymmetricSexticResidual_normalDerivative_relPrime
 import Theorems.hex_68.hex_e5.Thm_HodgeComputer_SymmetricSexticResidual_normalChart_residue_solvable

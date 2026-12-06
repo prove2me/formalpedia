@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_14.Thm_GlobalTheory_FullLevelAction_actLev_levFull
 -- name    : GlobalTheory.FullLevelAction.actLev_levFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:23:58.75745+00:00
 -- url     : https://prove2.me/theorems/7c141cba-15c6-5da9-a630-bdcb8c4c9210

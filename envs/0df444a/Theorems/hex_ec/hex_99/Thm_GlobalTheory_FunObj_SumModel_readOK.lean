@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_GlobalTheory_FunObj_SumModel_readOK
 -- name    : GlobalTheory.FunObj.SumModel.readOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:28.189199+00:00
 -- url     : https://prove2.me/theorems/ec9961df-d934-5425-8efd-9d338fe564ec

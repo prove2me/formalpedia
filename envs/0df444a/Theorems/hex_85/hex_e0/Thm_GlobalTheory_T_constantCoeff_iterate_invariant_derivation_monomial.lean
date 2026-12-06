@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e0.Thm_GlobalTheory_T_constantCoeff_iterate_invariant_derivation_monomial
 -- name    : GlobalTheory.T.constantCoeff_iterate_invariant_derivation_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:27.73082+00:00
 -- url     : https://prove2.me/theorems/85e002b4-fd27-5b2c-b741-83f132d7cb18

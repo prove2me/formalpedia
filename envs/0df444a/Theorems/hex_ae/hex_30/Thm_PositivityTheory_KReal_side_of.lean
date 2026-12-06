@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_30.Thm_PositivityTheory_KReal_side_of
 -- name    : PositivityTheory.KReal.side_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:33:14.295694+00:00
 -- url     : https://prove2.me/theorems/ae309fbd-9e3f-509b-9a32-0bbf26cd81a4

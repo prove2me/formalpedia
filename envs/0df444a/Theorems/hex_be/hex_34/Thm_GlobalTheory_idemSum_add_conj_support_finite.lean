@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_34.Thm_GlobalTheory_idemSum_add_conj_support_finite
 -- name    : GlobalTheory.idemSum_add_conj_support_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:23.660725+00:00
 -- url     : https://prove2.me/theorems/be341dd4-b6c5-5a10-a313-2e99fab48361

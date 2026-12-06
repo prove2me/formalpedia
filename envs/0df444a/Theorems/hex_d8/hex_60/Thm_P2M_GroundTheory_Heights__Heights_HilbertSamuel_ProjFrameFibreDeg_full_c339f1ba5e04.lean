@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_60.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibreDeg_full_c339f1ba5e04
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibreDeg_full_c339f1ba5e04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:50.022482+00:00
 -- url     : https://prove2.me/theorems/d86055c5-7d96-55b1-b1bc-2a936173fd28

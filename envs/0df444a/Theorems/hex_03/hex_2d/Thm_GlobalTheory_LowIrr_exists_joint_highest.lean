@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_GlobalTheory_LowIrr_exists_joint_highest
 -- name    : GlobalTheory.LowIrr.exists_joint_highest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:18.561484+00:00
 -- url     : https://prove2.me/theorems/032de7d8-78c9-5065-9c6b-7b56cc369671

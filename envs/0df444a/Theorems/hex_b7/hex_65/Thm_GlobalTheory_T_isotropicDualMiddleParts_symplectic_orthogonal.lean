@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_65.Thm_GlobalTheory_T_isotropicDualMiddleParts_symplectic_orthogonal
 -- name    : GlobalTheory.T.isotropicDualMiddleParts_symplectic_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:28:29.036126+00:00
 -- url     : https://prove2.me/theorems/b765a816-91f3-59e9-a4f4-6f6dcfba4415

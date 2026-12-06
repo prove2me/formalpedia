@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e7.Thm_GlobalTheory_PDivGroup_IdemSplit_idempotent_split_of_isLocalRing
 -- name    : GlobalTheory.PDivGroup.IdemSplit.idempotent_split_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:29.800488+00:00
 -- url     : https://prove2.me/theorems/53e76a38-2dba-566d-a07e-c8e421b59720

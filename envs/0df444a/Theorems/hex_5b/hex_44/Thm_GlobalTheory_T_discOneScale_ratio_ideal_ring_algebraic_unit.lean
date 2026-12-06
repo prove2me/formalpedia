@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_44.Thm_GlobalTheory_T_discOneScale_ratio_ideal_ring_algebraic_unit
 -- name    : GlobalTheory.T.discOneScale_ratio_ideal_ring_algebraic_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:17.81507+00:00
 -- url     : https://prove2.me/theorems/5b4400c7-9b5f-55dc-8c92-6a8d3bbe24c8

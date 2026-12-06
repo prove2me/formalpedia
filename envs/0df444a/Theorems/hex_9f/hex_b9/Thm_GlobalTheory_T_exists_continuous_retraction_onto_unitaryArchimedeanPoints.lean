@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b9.Thm_GlobalTheory_T_exists_continuous_retraction_onto_unitaryArchimedeanPoints
 -- name    : GlobalTheory.T.exists_continuous_retraction_onto_unitaryArchimedeanPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:51:24.805277+00:00
 -- url     : https://prove2.me/theorems/9fb9432f-e97f-516a-99b1-9ae1a6e39244

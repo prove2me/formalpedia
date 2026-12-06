@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_66.Thm_GlobalTheory_T_thetaPoint_determines_shape_complex
 -- name    : GlobalTheory.T.thetaPoint_determines_shape_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:54.327259+00:00
 -- url     : https://prove2.me/theorems/e6665028-d22c-5277-a50d-3d5c69f06e4e

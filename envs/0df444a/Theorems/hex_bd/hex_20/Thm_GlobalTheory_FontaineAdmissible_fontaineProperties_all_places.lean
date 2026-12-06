@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_20.Thm_GlobalTheory_FontaineAdmissible_fontaineProperties_all_places
 -- name    : GlobalTheory.FontaineAdmissible.fontaineProperties_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:11:40.633512+00:00
 -- url     : https://prove2.me/theorems/bd200819-8fcd-5ef2-9234-197d70fe67e3

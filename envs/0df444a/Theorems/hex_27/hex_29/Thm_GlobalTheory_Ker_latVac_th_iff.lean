@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_29.Thm_GlobalTheory_Ker_latVac_th_iff
 -- name    : GlobalTheory.Ker.latVac_th_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:22:12.959467+00:00
 -- url     : https://prove2.me/theorems/272957b0-f413-50ed-9f15-491fa2817a25

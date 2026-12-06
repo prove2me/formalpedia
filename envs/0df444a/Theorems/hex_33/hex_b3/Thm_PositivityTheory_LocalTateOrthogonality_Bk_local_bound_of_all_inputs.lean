@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b3.Thm_PositivityTheory_LocalTateOrthogonality_Bk_local_bound_of_all_inputs
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.local_bound_of_all_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:32.623399+00:00
 -- url     : https://prove2.me/theorems/33b36546-c6fa-5aca-87de-c004f799ba8e

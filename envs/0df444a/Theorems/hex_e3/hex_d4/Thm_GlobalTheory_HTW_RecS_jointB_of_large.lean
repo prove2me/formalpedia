@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d4.Thm_GlobalTheory_HTW_RecS_jointB_of_large
 -- name    : GlobalTheory.HTW.RecS.jointB_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:09.081488+00:00
 -- url     : https://prove2.me/theorems/e3d4bdde-3d8a-5db0-a3c2-bf922033a3e7

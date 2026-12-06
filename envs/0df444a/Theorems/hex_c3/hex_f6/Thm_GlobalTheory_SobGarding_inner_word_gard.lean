@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f6.Thm_GlobalTheory_SobGarding_inner_word_gard
 -- name    : GlobalTheory.SobGarding.inner_word_gard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:59:20.639298+00:00
 -- url     : https://prove2.me/theorems/c3f66377-ed98-53f3-9b0a-b1402a6b0e46

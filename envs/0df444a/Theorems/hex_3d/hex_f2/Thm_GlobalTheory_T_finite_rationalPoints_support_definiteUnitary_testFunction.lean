@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f2.Thm_GlobalTheory_T_finite_rationalPoints_support_definiteUnitary_testFunction
 -- name    : GlobalTheory.T.finite_rationalPoints_support_definiteUnitary_testFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:42:49.713896+00:00
 -- url     : https://prove2.me/theorems/3df23438-e6af-539e-b12a-0ed9d2abef4e

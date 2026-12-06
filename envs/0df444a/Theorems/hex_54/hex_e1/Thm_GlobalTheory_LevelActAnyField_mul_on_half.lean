@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e1.Thm_GlobalTheory_LevelActAnyField_mul_on_half
 -- name    : GlobalTheory.LevelActAnyField.mul_on_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:17:22.900308+00:00
 -- url     : https://prove2.me/theorems/54e1bc36-2f77-5e2a-a36e-a46e4a597ada

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_GlobalTheory_LiftDictionary_inert_valid
 -- name    : GlobalTheory.LiftDictionary.inert_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:26:16.553601+00:00
 -- url     : https://prove2.me/theorems/daa35c4a-41d6-52c9-8823-ed6921dfd47d

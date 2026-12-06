@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_17.Thm_GlobalTheory_FockHol_main
 -- name    : GlobalTheory.FockHol.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:48:32.346038+00:00
 -- url     : https://prove2.me/theorems/9b173268-1049-5f9d-ae1d-265c3fa90cc5

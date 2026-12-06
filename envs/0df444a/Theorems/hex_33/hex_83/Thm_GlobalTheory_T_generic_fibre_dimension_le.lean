@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_83.Thm_GlobalTheory_T_generic_fibre_dimension_le
 -- name    : GlobalTheory.T.generic_fibre_dimension_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:19:22.08427+00:00
 -- url     : https://prove2.me/theorems/3383f63c-f9d2-5030-bf27-8bfe208c09a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fb.Thm_GlobalTheory_TypeAsm_StabRat_inN_conj
 -- name    : GlobalTheory.TypeAsm.StabRat.inN_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:42.34904+00:00
 -- url     : https://prove2.me/theorems/dcfbb24e-5637-54b1-aeb4-4f0e4f1a2c6d

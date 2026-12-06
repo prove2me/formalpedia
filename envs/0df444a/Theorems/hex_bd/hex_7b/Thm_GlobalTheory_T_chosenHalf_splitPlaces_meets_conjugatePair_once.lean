@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7b.Thm_GlobalTheory_T_chosenHalf_splitPlaces_meets_conjugatePair_once
 -- name    : GlobalTheory.T.chosenHalf_splitPlaces_meets_conjugatePair_once
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:28:19.528961+00:00
 -- url     : https://prove2.me/theorems/bd7b4366-aa64-548b-899b-27a071d0d905

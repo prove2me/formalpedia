@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e6.Thm_GlobalTheory_EtaAn_etaRule_isSec_pnorm_le
 -- name    : GlobalTheory.EtaAn.etaRule_isSec_pnorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:20.755484+00:00
 -- url     : https://prove2.me/theorems/68e6ee5b-c0eb-5b0d-85d7-5425065656d4

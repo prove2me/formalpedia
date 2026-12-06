@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_47.Thm_GlobalTheory_T_parabolic_archimedean_eigenvector
 -- name    : GlobalTheory.T.parabolic_archimedean_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:00.663514+00:00
 -- url     : https://prove2.me/theorems/99470b90-8090-5a51-8f9a-dfd80d6d960e

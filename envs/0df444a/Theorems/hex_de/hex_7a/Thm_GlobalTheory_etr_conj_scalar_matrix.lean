@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7a.Thm_GlobalTheory_etr_conj_scalar_matrix
 -- name    : GlobalTheory.etr_conj_scalar_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:46.927467+00:00
 -- url     : https://prove2.me/theorems/de7a8d94-cbfd-571a-9a36-fd465127ec01

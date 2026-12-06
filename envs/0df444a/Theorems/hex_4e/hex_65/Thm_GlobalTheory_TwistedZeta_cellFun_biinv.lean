@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_65.Thm_GlobalTheory_TwistedZeta_cellFun_biinv
 -- name    : GlobalTheory.TwistedZeta.cellFun_biinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:14.095829+00:00
 -- url     : https://prove2.me/theorems/4e65234b-c73e-5308-bb97-2c4222fa7b40

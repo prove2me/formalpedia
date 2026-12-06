@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d1.Thm_GlobalTheory_QuotRegular_ae_of_ae_quot
 -- name    : GlobalTheory.QuotRegular.ae_of_ae_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:48.638677+00:00
 -- url     : https://prove2.me/theorems/71d12c98-fd6b-5339-8ad8-350960f178c7

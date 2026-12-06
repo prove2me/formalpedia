@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_79.Thm_GlobalTheory_T_hecke_representatives_split_place_smaller_level
 -- name    : GlobalTheory.T.hecke_representatives_split_place_smaller_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:34.621784+00:00
 -- url     : https://prove2.me/theorems/ba7968c7-a511-5a03-ba29-8968a833398d

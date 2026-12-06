@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6c.Thm_GlobalTheory_Core_Ht2_DatOneS_smallDatum_xiCpl1_sharp
 -- name    : GlobalTheory.Core.Ht2.DatOneS.smallDatum_xiCpl1_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:59.229361+00:00
 -- url     : https://prove2.me/theorems/996c71c4-d7b4-5deb-acbb-ed240d794850

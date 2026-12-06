@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b1.Thm_GlobalTheory_Mem_Col2_Princ_chainIn_ok
 -- name    : GlobalTheory.Mem.Col2.Princ.chainIn_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:42.766909+00:00
 -- url     : https://prove2.me/theorems/39b19f29-54fd-5aad-b1d2-6848f940bc12

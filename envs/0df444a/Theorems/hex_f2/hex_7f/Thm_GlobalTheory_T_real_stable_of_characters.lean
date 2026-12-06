@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7f.Thm_GlobalTheory_T_real_stable_of_characters
 -- name    : GlobalTheory.T.real_stable_of_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:13:17.472841+00:00
 -- url     : https://prove2.me/theorems/f27f9b2d-faa8-514b-9426-3c6051920c64

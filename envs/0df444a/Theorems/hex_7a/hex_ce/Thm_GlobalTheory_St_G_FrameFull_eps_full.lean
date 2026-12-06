@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ce.Thm_GlobalTheory_St_G_FrameFull_eps_full
 -- name    : GlobalTheory.St.G.FrameFull.eps_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:45.544639+00:00
 -- url     : https://prove2.me/theorems/7ace754c-97aa-5d44-adf3-943427826482

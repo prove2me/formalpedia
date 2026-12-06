@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6f.Thm_GlobalTheory_TypeSum_CasBasisFacts_mem_pairs
 -- name    : GlobalTheory.TypeSum.CasBasisFacts.mem_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:08.221548+00:00
 -- url     : https://prove2.me/theorems/eb6fd9ca-83be-5ac6-b187-09605cf36490

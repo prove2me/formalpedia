@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9d.Thm_GlobalTheory_T_tendsto_moderateGrowthSize_differenceQuotient
 -- name    : GlobalTheory.T.tendsto_moderateGrowthSize_differenceQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:18.333653+00:00
 -- url     : https://prove2.me/theorems/b19deb26-6bbb-55eb-b643-57b42352cf3f

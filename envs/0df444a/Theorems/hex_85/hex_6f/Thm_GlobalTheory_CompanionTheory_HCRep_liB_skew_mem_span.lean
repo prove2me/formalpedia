@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6f.Thm_GlobalTheory_CompanionTheory_HCRep_liB_skew_mem_span
 -- name    : GlobalTheory.CompanionTheory.HCRep.liB_skew_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:20.404731+00:00
 -- url     : https://prove2.me/theorems/856fd9ac-a42e-5c11-87d2-c9f5614a084a

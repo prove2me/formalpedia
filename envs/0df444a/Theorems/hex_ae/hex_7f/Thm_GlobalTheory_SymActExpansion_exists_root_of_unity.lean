@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7f.Thm_GlobalTheory_SymActExpansion_exists_root_of_unity
 -- name    : GlobalTheory.SymActExpansion.exists_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:29.530197+00:00
 -- url     : https://prove2.me/theorems/ae7fe24c-c827-58c8-b139-0782caa9af38

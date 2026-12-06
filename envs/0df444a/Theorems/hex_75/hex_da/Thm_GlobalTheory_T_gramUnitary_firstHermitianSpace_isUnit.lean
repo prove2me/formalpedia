@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_da.Thm_GlobalTheory_T_gramUnitary_firstHermitianSpace_isUnit
 -- name    : GlobalTheory.T.gramUnitary_firstHermitianSpace_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:10.378013+00:00
 -- url     : https://prove2.me/theorems/75da70d7-7f96-585d-b880-6e2cf78682e8

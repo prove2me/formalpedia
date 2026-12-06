@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_50.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_omegaG_triv
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.omegaG_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:57:15.591958+00:00
 -- url     : https://prove2.me/theorems/2750241b-b3a1-55ed-8135-15b589375244

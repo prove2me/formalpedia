@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c2.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_massDataY_tt
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.massDataY_tt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:11:53.753525+00:00
 -- url     : https://prove2.me/theorems/a7c20abc-fd26-5aff-abfa-8dab4656f494

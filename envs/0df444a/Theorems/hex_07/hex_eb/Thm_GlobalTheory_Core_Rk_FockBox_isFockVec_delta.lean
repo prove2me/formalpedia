@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_eb.Thm_GlobalTheory_Core_Rk_FockBox_isFockVec_delta
 -- name    : GlobalTheory.Core.Rk.FockBox.isFockVec_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:36:40.838615+00:00
 -- url     : https://prove2.me/theorems/07ebedba-3b7e-5458-9709-32f8078caf73

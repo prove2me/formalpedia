@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_03.Thm_GlobalTheory_T_exists_weightZeroSection_unit_integralTorsionPoint
 -- name    : GlobalTheory.T.exists_weightZeroSection_unit_integralTorsionPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:18.150244+00:00
 -- url     : https://prove2.me/theorems/22032380-afe2-59d5-add4-67750e3dadb3

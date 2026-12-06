@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f4.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_archimedean_multiplicity_one_of
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.archimedean_multiplicity_one_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:13:35.816048+00:00
 -- url     : https://prove2.me/theorems/05f42962-c37c-5b9d-a5d7-f1ddf2b6b258

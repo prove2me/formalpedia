@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a2.Thm_GlobalTheory_VolMaxK_emb_mem
 -- name    : GlobalTheory.VolMaxK.emb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:32.52667+00:00
 -- url     : https://prove2.me/theorems/7ca2b6b6-53c7-5ede-b959-1735e838857e

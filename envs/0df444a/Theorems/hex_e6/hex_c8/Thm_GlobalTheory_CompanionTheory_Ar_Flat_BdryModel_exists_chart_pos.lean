@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryModel_exists_chart_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryModel.exists_chart_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:18:45.629074+00:00
 -- url     : https://prove2.me/theorems/e6c86548-25d1-57b1-ba7c-4afc5682349f

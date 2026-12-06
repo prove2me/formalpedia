@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c1.Thm_GlobalTheory_T_rationalCommonStabiliser_unitriangular_coords
 -- name    : GlobalTheory.T.rationalCommonStabiliser_unitriangular_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:20:47.116146+00:00
 -- url     : https://prove2.me/theorems/08c1a310-0555-51dd-906d-f13dd6c80385

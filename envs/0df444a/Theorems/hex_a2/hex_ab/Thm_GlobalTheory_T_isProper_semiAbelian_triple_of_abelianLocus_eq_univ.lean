@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ab.Thm_GlobalTheory_T_isProper_semiAbelian_triple_of_abelianLocus_eq_univ
 -- name    : GlobalTheory.T.isProper_semiAbelian_triple_of_abelianLocus_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:34.943093+00:00
 -- url     : https://prove2.me/theorems/a2ab12d3-927a-5ced-b1fc-99814c0bc6e2

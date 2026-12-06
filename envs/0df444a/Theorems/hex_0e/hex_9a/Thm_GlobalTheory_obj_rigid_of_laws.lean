@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9a.Thm_GlobalTheory_obj_rigid_of_laws
 -- name    : GlobalTheory.obj_rigid_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:37:40.489244+00:00
 -- url     : https://prove2.me/theorems/0e9af53f-18e0-501d-9e34-b5e9ad6f7770

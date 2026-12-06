@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6c.Thm_GlobalTheory_Mem_ErrTies_not_both_mem
 -- name    : GlobalTheory.Mem.ErrTies.not_both_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:24.504634+00:00
 -- url     : https://prove2.me/theorems/a86c96a4-ee43-5823-9fbe-597d06cbf727

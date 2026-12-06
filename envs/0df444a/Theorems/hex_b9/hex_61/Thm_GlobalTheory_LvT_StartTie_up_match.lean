@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_61.Thm_GlobalTheory_LvT_StartTie_up_match
 -- name    : GlobalTheory.LvT.StartTie.up_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:58:06.028696+00:00
 -- url     : https://prove2.me/theorems/b9618859-2be5-5822-a244-c047c5a10bcc

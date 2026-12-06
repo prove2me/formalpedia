@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_01.Thm_GlobalTheory_T_iterate_eq_id_of_trivial_on_fixed_fibre
 -- name    : GlobalTheory.T.iterate_eq_id_of_trivial_on_fixed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:10.646746+00:00
 -- url     : https://prove2.me/theorems/9e01e51a-2d99-5b9a-85ef-a691cd6bc9be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_26.Thm_GlobalTheory_Dec_stepBoundAt_of_countHyp
 -- name    : GlobalTheory.Dec.stepBoundAt_of_countHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:54:51.931401+00:00
 -- url     : https://prove2.me/theorems/b426eebc-276f-534a-9e8a-2c7b52c4c37c

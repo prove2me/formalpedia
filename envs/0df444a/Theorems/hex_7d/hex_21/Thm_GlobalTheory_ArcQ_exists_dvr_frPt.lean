@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_21.Thm_GlobalTheory_ArcQ_exists_dvr_frPt
 -- name    : GlobalTheory.ArcQ.exists_dvr_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:56:30.851481+00:00
 -- url     : https://prove2.me/theorems/7d214ca6-54af-5395-aadc-ef4f622cfce1

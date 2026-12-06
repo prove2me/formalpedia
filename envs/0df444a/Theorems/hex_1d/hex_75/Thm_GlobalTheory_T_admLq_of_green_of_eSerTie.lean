@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_75.Thm_GlobalTheory_T_admLq_of_green_of_eSerTie
 -- name    : GlobalTheory.T.admLq_of_green_of_eSerTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:28:46.717437+00:00
 -- url     : https://prove2.me/theorems/1d75ed63-3d5a-5826-b9c8-37d48fde9cd0

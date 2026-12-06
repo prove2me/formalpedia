@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a6.Thm_GlobalTheory_T_amplitudeLocalData_momentPieriHypotheses
 -- name    : GlobalTheory.T.amplitudeLocalData_momentPieriHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:49.729184+00:00
 -- url     : https://prove2.me/theorems/75a6a6e8-7080-5d75-bc7e-7a23dcee1d6c

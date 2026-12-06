@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f1.Thm_GroundTheory_PAdicHodge_ACris_exists_phi_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:54:27.229487+00:00
 -- url     : https://prove2.me/theorems/d8f1c49a-7311-5aa4-9819-5c493bc7f7bd

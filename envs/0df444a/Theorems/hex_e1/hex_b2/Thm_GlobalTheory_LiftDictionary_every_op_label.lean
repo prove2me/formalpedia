@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b2.Thm_GlobalTheory_LiftDictionary_every_op_label
 -- name    : GlobalTheory.LiftDictionary.every_op_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:26:30.930714+00:00
 -- url     : https://prove2.me/theorems/e1b2cb44-a0c6-57ee-be69-8beb43335471

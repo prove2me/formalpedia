@@ -1,0 +1,76 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.DivisorReductionProperties.toDivisorReductionStepProperties
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-05T18:46:08.355654+00:00
+-- url     : https://prove2.me/submissions/9c2ddc3c-f4f6-4c0c-a966-bfd33a9b43b3
+
+import Mathlib
+import Definitions.hex_08.hex_c9.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupProperties
+import Definitions.hex_4d.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_ClopenRestriction
+import Definitions.hex_f3.hex_6f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_BlowupSequenceRelations
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_16.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReductionProperties
+import Definitions.hex_40.hex_ed.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_ContainedComponentsIdeal
+import Definitions.hex_dd.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_DivisorReductionSequence
+import Definitions.hex_df.hex_f0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_DivisorReductionStepProperties
+import Definitions.hex_94.hex_d5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_AmbientBlowupSequence
+import Definitions.hex_a2.hex_53.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_LowerBoundaryData
+import Definitions.hex_8d.hex_8c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_UntwistedDivisorRestriction
+import Definitions.hex_58.hex_f1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization
+import Definitions.hex_38.hex_d9.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_AmbientEmbedding
+import Definitions.hex_d8.hex_82.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_BlowupSequenceData
+import Definitions.hex_e5.hex_41.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_ControlledTransform
+import Definitions.hex_cb.hex_02.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence
+import Definitions.hex_c5.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_86.hex_c4.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_DivisorReductionProperties
+import Theorems.hex_83.hex_20.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_isAdmissible_restrictToDivisor
+import Theorems.hex_cc.hex_b6.Thm_FunctorialResolution_EmbeddedResolution_exists_mul_pow_containedComponentsIdeal_eq_ideal
+import Theorems.hex_d3.hex_7e.Thm_FunctorialResolution_EmbeddedResolution_hasStrictNormalCrossingsWith_containedComponentsIdeal
+import Theorems.hex_f1.hex_a4.Thm_FunctorialResolution_EmbeddedResolution_isBlowupAlongIdealSheaf_id_containedComponentsIdeal
+import Theorems.hex_63.hex_ee.Thm_FunctorialResolution_EmbeddedResolution_support_containedComponentsIdeal_subset_orderAtLeastLocus
+import Theorems.hex_97.hex_63.Thm_P2M_FunctorialResolution_EmbeddedResolution_smooth_subscheme__containedComponentsIdeal_comp_94f7a8ef5d4d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+namespace FunctorialResolution.EmbeddedResolution
+namespace DivisorReductionProperties
+theorem _root_.solution {hres : FunctorialResolution.Blowup.StrictTransformIsBlowupOfClosedSubscheme.{u}}
+    {hno : BlowupPreservesNoetherian.{u}} (h : DivisorReductionProperties hres hno) :
+    DivisorReductionStepProperties hres hno :=
+  { exists_ideal_mul_preIdeal_pow := fun T hV _ j hj =>
+      exists_mul_pow_containedComponentsIdeal_eq_ideal T hV j hj
+    isMarked_pushedTop := h.isMarked_pushedTop
+    isMarked_pushedPre := h.isMarked_pushedPre
+    isBlowup_id_preIdeal := fun T hV j hj => isBlowupAlongIdealSheaf_id_containedComponentsIdeal T hV j hj
+    valid_lowerTop := fun T hV hOB hbal j hj hZ =>
+      DivisorReduction.isAdmissible_restrictToDivisor T hV hOB hbal j hj hZ
+    valid_lowerPre := h.valid_lowerPre
+    orderAt_ctrlIdeal_le_top := h.orderAt_ctrlIdeal_le_top
+    orderAt_ctrlIdeal_le_pre := h.orderAt_ctrlIdeal_le_pre
+    coSupport_inter_ker_eq_empty_top := h.coSupport_inter_ker_eq_empty_top
+    coSupport_inter_ker_eq_empty_pre := h.coSupport_inter_ker_eq_empty_pre
+    isPullbackSeq_ambientTower := h.isPullbackSeq_ambientTower
+    isStrictPullbackSeq_ambientTower := h.isStrictPullbackSeq_ambientTower
+    comap_ctrlIdeal_top := h.comap_ctrlIdeal_top
+    comap_ctrlIdeal_pre := h.comap_ctrlIdeal_pre
+    preIdeal_baseChange := h.preIdeal_baseChange
+    preIdeal_pullbackAlong := h.preIdeal_pullbackAlong
+    preIdeal_eq_top_of_imageIdeal := h.preIdeal_eq_top_of_imageIdeal
+    smooth_preIdeal := fun T hV j hj => smooth_subschemeι_containedComponentsIdeal_comp T hV j hj
+    hasSNCWith_preIdeal := fun T hV j hj => hasStrictNormalCrossingsWith_containedComponentsIdeal T hV j hj
+    support_preIdeal_subset := fun T hV j hj => support_containedComponentsIdeal_subset_orderAtLeastLocus T hV j hj }
+end DivisorReductionProperties
+end FunctorialResolution.EmbeddedResolution

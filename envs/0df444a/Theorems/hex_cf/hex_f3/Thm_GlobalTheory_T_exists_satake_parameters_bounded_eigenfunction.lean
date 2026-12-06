@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f3.Thm_GlobalTheory_T_exists_satake_parameters_bounded_eigenfunction
 -- name    : GlobalTheory.T.exists_satake_parameters_bounded_eigenfunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:58:13.632585+00:00
 -- url     : https://prove2.me/theorems/cff34e2e-b7ae-5e45-b9f1-b1be3e82c605

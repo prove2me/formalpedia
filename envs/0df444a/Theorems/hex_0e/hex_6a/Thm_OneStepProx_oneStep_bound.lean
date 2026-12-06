@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6a.Thm_OneStepProx_oneStep_bound
 -- name    : OneStepProx.oneStep_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T04:10:31.719637+00:00
 -- url     : https://prove2.me/theorems/0e6a8697-1cc6-4479-85e9-f1628a9cd420

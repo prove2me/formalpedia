@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_66.Thm_GlobalTheory_T_nonGeneric_generic_terms_closed_under_localUnitary
 -- name    : GlobalTheory.T.nonGeneric_generic_terms_closed_under_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:22:01.866909+00:00
 -- url     : https://prove2.me/theorems/57667e8f-b282-5a61-8688-8a51aaff2e9c

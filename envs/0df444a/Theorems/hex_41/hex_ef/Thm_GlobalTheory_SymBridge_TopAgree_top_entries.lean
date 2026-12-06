@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ef.Thm_GlobalTheory_SymBridge_TopAgree_top_entries
 -- name    : GlobalTheory.SymBridge.TopAgree.top_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:16.295518+00:00
 -- url     : https://prove2.me/theorems/41efeae8-870e-58b1-a30b-7f358149e21d

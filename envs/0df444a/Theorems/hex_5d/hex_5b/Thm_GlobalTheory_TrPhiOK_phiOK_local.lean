@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_GlobalTheory_TrPhiOK_phiOK_local
 -- name    : GlobalTheory.TrPhiOK.phiOK_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:10.671721+00:00
 -- url     : https://prove2.me/theorems/5d5b92da-8a50-5c37-a322-05022ed7d1c0

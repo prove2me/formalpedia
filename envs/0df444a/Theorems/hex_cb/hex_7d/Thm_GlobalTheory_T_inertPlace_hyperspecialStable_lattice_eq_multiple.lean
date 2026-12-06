@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7d.Thm_GlobalTheory_T_inertPlace_hyperspecialStable_lattice_eq_multiple
 -- name    : GlobalTheory.T.inertPlace_hyperspecialStable_lattice_eq_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:24.309921+00:00
 -- url     : https://prove2.me/theorems/cb7d6b5e-db74-53f4-9dcc-52eba3a07ad5

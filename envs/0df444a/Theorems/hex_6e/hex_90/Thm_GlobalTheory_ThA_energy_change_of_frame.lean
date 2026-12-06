@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_90.Thm_GlobalTheory_ThA_energy_change_of_frame
 -- name    : GlobalTheory.ThA.energy_change_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:45.42779+00:00
 -- url     : https://prove2.me/theorems/6e902309-7912-5683-be86-150f0d5dbc90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bf.Thm_GlobalTheory_CompanionTheory_SiegelArch_isCompact_kInf
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.isCompact_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:07.780971+00:00
 -- url     : https://prove2.me/theorems/86bf4fec-7c43-5a0b-9e0b-f3ab331ddd04

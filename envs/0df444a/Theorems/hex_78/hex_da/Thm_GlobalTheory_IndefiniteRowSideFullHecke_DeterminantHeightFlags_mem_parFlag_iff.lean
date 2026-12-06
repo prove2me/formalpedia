@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_da.Thm_GlobalTheory_IndefiniteRowSideFullHecke_DeterminantHeightFlags_mem_parFlag_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.DeterminantHeightFlags.mem_parFlag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:40.249238+00:00
 -- url     : https://prove2.me/theorems/78da939a-bf99-5343-a874-82771a4b9c67

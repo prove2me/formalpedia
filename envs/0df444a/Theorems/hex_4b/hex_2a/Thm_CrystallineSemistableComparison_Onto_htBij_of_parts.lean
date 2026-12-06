@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2a.Thm_CrystallineSemistableComparison_Onto_htBij_of_parts
 -- name    : CrystallineSemistableComparison.Onto.htBij_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:25:04.809085+00:00
 -- url     : https://prove2.me/theorems/4b2a73a0-a90e-5b16-ac0c-e15fcbee48ef

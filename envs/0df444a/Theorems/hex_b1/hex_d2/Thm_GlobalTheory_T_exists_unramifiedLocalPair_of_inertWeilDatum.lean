@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d2.Thm_GlobalTheory_T_exists_unramifiedLocalPair_of_inertWeilDatum
 -- name    : GlobalTheory.T.exists_unramifiedLocalPair_of_inertWeilDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:07.383296+00:00
 -- url     : https://prove2.me/theorems/b1d213f3-0b5c-5bf1-a527-525a275a0197

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b5.Thm_GlobalTheory_WType_range_w0C_type
 -- name    : GlobalTheory.WType.range_w0C_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:14:09.358584+00:00
 -- url     : https://prove2.me/theorems/a1b51f42-2740-54f5-82a0-cc3adb2f4c8a

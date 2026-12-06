@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_98.Thm_GlobalTheory_HWL_BanachModel_exists_banach_model
 -- name    : GlobalTheory.HWL.BanachModel.exists_banach_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:08:32.944563+00:00
 -- url     : https://prove2.me/theorems/60985ee3-ec06-5f52-a09b-1fdb1a241de0

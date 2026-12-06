@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_aa.Thm_GlobalTheory_LevelRange_range_w0C_eq
 -- name    : GlobalTheory.LevelRange.range_w0C_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:47:48.627288+00:00
 -- url     : https://prove2.me/theorems/6baa9002-1caa-5ca5-a0f7-dde533cb9ad2

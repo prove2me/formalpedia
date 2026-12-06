@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_16.Thm_Formalism_L2_SG_Pf_PCount_pSt_interval
 -- name    : Formalism.L2.SG.Pf.PCount.pSt_interval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:35.10679+00:00
 -- url     : https://prove2.me/theorems/5916dff1-357c-5ff8-81fc-ed01f4e8ac51

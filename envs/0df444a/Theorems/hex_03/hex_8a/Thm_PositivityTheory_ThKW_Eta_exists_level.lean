@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_PositivityTheory_ThKW_Eta_exists_level
 -- name    : PositivityTheory.ThKW.Eta.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:55:48.894942+00:00
 -- url     : https://prove2.me/theorems/038aa0ca-1b85-5750-8ae3-dac8318aa715

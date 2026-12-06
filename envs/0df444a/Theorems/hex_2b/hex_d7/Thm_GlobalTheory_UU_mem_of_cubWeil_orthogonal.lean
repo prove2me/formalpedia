@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d7.Thm_GlobalTheory_UU_mem_of_cubWeil_orthogonal
 -- name    : GlobalTheory.UU.mem_of_cubWeil_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:43:11.420773+00:00
 -- url     : https://prove2.me/theorems/2bd7c5df-e0b4-590b-a76b-661493083da5

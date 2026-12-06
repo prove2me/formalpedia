@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0a.Thm_GlobalTheory_WeilProduct_continuous_product
 -- name    : GlobalTheory.WeilProduct.continuous_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:26:43.939482+00:00
 -- url     : https://prove2.me/theorems/200a5340-165e-594a-a7dd-7b469d60e602

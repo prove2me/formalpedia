@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9d.Thm_GlobalTheory_T_thetaChain_eigenPart_has_heckeParameters
 -- name    : GlobalTheory.T.thetaChain_eigenPart_has_heckeParameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:26.666707+00:00
 -- url     : https://prove2.me/theorems/8f9dbc48-bf7a-5ba1-8eeb-1b51fca723df

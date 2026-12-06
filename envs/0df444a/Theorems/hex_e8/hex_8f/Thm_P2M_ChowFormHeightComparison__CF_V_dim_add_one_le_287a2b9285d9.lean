@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8f.Thm_P2M_ChowFormHeightComparison__CF_V_dim_add_one_le_287a2b9285d9
 -- name    : P2M_ChowFormHeightComparison__CF_V_dim_add_one_le_287a2b9285d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:01.541328+00:00
 -- url     : https://prove2.me/theorems/e88fb71e-1876-583e-b918-baf3390897e0

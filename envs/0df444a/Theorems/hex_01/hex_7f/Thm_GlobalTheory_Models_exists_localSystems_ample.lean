@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7f.Thm_GlobalTheory_Models_exists_localSystems_ample
 -- name    : GlobalTheory.Models.exists_localSystems_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:21:16.632655+00:00
 -- url     : https://prove2.me/theorems/017f1a70-33de-58a7-ba1e-7be91f6e68cb

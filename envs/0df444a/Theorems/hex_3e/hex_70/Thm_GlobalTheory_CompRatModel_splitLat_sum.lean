@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_70.Thm_GlobalTheory_CompRatModel_splitLat_sum
 -- name    : GlobalTheory.CompRatModel.splitLat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:47:31.154481+00:00
 -- url     : https://prove2.me/theorems/3e70e7d0-0884-59f6-831e-08f5ea6e0128

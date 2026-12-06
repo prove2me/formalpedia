@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_52.Thm_GlobalTheory_CompanionTheory_GodementH_denom_one
 -- name    : GlobalTheory.CompanionTheory.GodementH.denom_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:24:05.105787+00:00
 -- url     : https://prove2.me/theorems/87520898-771a-514f-bc53-28ad77c04a20

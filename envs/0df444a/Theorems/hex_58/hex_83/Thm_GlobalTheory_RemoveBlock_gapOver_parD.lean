@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_83.Thm_GlobalTheory_RemoveBlock_gapOver_parD
 -- name    : GlobalTheory.RemoveBlock.gapOver_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:46.813667+00:00
 -- url     : https://prove2.me/theorems/5883885a-0f1e-5b3b-a2fe-66249195dd11

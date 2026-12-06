@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_33.Thm_GlobalTheory_TwistEquiRat_integral_mul_left
 -- name    : GlobalTheory.TwistEquiRat.integral_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:48:49.879505+00:00
 -- url     : https://prove2.me/theorems/4b33f7cd-402c-51be-b429-be3d947e0545

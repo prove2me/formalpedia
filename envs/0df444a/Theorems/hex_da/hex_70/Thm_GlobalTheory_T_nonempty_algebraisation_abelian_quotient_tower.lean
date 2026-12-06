@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_70.Thm_GlobalTheory_T_nonempty_algebraisation_abelian_quotient_tower
 -- name    : GlobalTheory.T.nonempty_algebraisation_abelian_quotient_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:08.442995+00:00
 -- url     : https://prove2.me/theorems/da708c60-e5f2-5dd2-bade-d31239c8f06d

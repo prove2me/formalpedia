@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_56.Thm_GlobalTheory_CarHyp_Model_not_isAssoc_cyc
 -- name    : GlobalTheory.CarHyp.Model.not_isAssoc_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:55:58.645498+00:00
 -- url     : https://prove2.me/theorems/8e569ebe-b440-56d2-971e-dbd31fec7183

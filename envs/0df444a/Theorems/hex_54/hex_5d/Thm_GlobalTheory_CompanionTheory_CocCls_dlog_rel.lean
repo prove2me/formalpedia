@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5d.Thm_GlobalTheory_CompanionTheory_CocCls_dlog_rel
 -- name    : GlobalTheory.CompanionTheory.CocCls.dlog_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:31:01.641483+00:00
 -- url     : https://prove2.me/theorems/545d2355-7ac0-57b8-bd60-0edbdca8bec2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fa.Thm_GlobalTheory_T_exists_crystallineLetter_of_hodgeJump
 -- name    : GlobalTheory.T.exists_crystallineLetter_of_hodgeJump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:25.117638+00:00
 -- url     : https://prove2.me/theorems/a2fa8c5e-4653-577b-a6b4-e94546e3fd57

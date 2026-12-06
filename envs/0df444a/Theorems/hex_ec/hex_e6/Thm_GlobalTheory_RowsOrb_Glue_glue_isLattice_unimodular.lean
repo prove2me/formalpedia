@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e6.Thm_GlobalTheory_RowsOrb_Glue_glue_isLattice_unimodular
 -- name    : GlobalTheory.RowsOrb.Glue.glue_isLattice_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:09.640131+00:00
 -- url     : https://prove2.me/theorems/ece6d99e-584a-562f-ab9f-c2b07a933e23

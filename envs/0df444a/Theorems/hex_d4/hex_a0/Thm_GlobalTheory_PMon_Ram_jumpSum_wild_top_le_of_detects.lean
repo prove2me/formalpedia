@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a0.Thm_GlobalTheory_PMon_Ram_jumpSum_wild_top_le_of_detects
 -- name    : GlobalTheory.PMon.Ram.jumpSum_wild_top_le_of_detects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:20.097484+00:00
 -- url     : https://prove2.me/theorems/d4a040e6-ad84-5617-8099-0f546898435f

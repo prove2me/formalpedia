@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8c.Thm_PI_OmVd_omVBadT_of_std_lat_gram
 -- name    : PI.OmVd.omVBadT_of_std_lat_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:59:16.987492+00:00
 -- url     : https://prove2.me/theorems/ea8cdffd-841b-521d-869d-26ac7fcdbc57

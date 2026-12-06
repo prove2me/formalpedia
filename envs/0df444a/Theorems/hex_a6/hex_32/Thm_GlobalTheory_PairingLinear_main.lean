@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_32.Thm_GlobalTheory_PairingLinear_main
 -- name    : GlobalTheory.PairingLinear.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:18.05063+00:00
 -- url     : https://prove2.me/theorems/a632e8e0-7953-5650-a5a5-39c1fedf155b

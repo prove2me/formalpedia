@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_76.Thm_GlobalTheory_IntTerm_RecTerm_Gq_ptOf_ne_zero_iff
 -- name    : GlobalTheory.IntTerm.RecTerm.Gq_ptOf_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:51:27.341938+00:00
 -- url     : https://prove2.me/theorems/017635d9-5832-5aa4-b1e0-0eb49a351e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_19.Thm_GlobalTheory_SplitIndexLocal_coords_surj
 -- name    : GlobalTheory.SplitIndexLocal.coords_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:59.260119+00:00
 -- url     : https://prove2.me/theorems/0e1903c1-66ac-5143-8b92-73a6caa87697

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6c.Thm_GlobalTheory_T_frobenius_congruence_combination_over_integers
 -- name    : GlobalTheory.T.frobenius_congruence_combination_over_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:55.779165+00:00
 -- url     : https://prove2.me/theorems/656c7191-9042-5268-b39b-581b0b90ef0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fc.Thm_GlobalTheory_QuotientMax_main
 -- name    : GlobalTheory.QuotientMax.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:23:13.929586+00:00
 -- url     : https://prove2.me/theorems/6bfcae02-59e3-50a7-b34d-de7d7b4a7d76

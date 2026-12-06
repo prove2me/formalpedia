@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_25.Thm_GlobalTheory_T_transportCoeffMap_bijective_onto_values
 -- name    : GlobalTheory.T.transportCoeffMap_bijective_onto_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:03.736656+00:00
 -- url     : https://prove2.me/theorems/dd25edb5-7d16-591f-a310-40583efdb2f7

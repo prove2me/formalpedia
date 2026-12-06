@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c1.Thm_GlobalTheory_PeriodOnStep_isFormsOf_toH
 -- name    : GlobalTheory.PeriodOnStep.isFormsOf_toH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:18.549829+00:00
 -- url     : https://prove2.me/theorems/a4c1fbe1-11ff-55dd-bb81-1bb7e08d68df

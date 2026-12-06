@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6f.Thm_GlobalTheory_T_exists_adaptedBasis_saturatedIsotropicFlag
 -- name    : GlobalTheory.T.exists_adaptedBasis_saturatedIsotropicFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:28.822138+00:00
 -- url     : https://prove2.me/theorems/9e6f7ff9-573e-5195-9149-5967ee7ab672

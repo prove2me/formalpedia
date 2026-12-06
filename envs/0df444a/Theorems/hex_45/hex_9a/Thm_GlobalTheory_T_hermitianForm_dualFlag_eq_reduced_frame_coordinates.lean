@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9a.Thm_GlobalTheory_T_hermitianForm_dualFlag_eq_reduced_frame_coordinates
 -- name    : GlobalTheory.T.hermitianForm_dualFlag_eq_reduced_frame_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:24.061043+00:00
 -- url     : https://prove2.me/theorems/459ada40-10a5-5600-a5d5-1e5745d8b8a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c5.Thm_GlobalTheory_GdatIota_ngx_adapt
 -- name    : GlobalTheory.GdatIota.ngx_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:16:42.362446+00:00
 -- url     : https://prove2.me/theorems/17c5848b-55cd-50f9-a94b-b5bfa319c90d

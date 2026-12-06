@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3c.Thm_GlobalTheory_SmallFieldPieces_isHilbertCF_qb
 -- name    : GlobalTheory.SmallFieldPieces.isHilbertCF_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:00.084227+00:00
 -- url     : https://prove2.me/theorems/b73c66f3-37ba-5da9-84e2-594a5fdda16b

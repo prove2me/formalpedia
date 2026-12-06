@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_WeilPull_weilIs_iff_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.WeilPull.weilIs_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:46:37.983137+00:00
 -- url     : https://prove2.me/theorems/cae8a180-aaa9-56ea-afe2-cdc2db59bfaa

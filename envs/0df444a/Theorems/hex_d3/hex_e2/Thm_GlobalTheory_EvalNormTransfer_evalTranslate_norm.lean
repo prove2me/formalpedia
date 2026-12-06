@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e2.Thm_GlobalTheory_EvalNormTransfer_evalTranslate_norm
 -- name    : GlobalTheory.EvalNormTransfer.evalTranslate_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:19.956316+00:00
 -- url     : https://prove2.me/theorems/d3e24cd4-cabb-5603-92fe-ba0161c7d5c9

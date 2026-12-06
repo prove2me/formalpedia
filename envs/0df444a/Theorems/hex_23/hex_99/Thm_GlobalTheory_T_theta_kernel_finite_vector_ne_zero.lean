@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_99.Thm_GlobalTheory_T_theta_kernel_finite_vector_ne_zero
 -- name    : GlobalTheory.T.theta_kernel_finite_vector_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:34.206123+00:00
 -- url     : https://prove2.me/theorems/23998019-80d6-556e-8716-6218dfad754d

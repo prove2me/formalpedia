@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8e.Thm_GlobalTheory_QuotRegular_reg_val
 -- name    : GlobalTheory.QuotRegular.reg_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:04.744515+00:00
 -- url     : https://prove2.me/theorems/058e43e6-f09a-5e7a-ad47-16a12efd6bdb

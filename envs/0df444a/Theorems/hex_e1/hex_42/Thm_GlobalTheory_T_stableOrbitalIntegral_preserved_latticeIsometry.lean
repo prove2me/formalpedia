@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_42.Thm_GlobalTheory_T_stableOrbitalIntegral_preserved_latticeIsometry
 -- name    : GlobalTheory.T.stableOrbitalIntegral_preserved_latticeIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:26:26.553772+00:00
 -- url     : https://prove2.me/theorems/e14216a4-a293-5dc8-8a69-b07f5deb548e

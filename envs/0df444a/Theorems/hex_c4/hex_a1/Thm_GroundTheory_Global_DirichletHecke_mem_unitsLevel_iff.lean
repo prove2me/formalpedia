@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a1.Thm_GroundTheory_Global_DirichletHecke_mem_unitsLevel_iff
 -- name    : GroundTheory.Global.DirichletHecke.mem_unitsLevel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:13.764692+00:00
 -- url     : https://prove2.me/theorems/c4a1caea-a0e6-5d2b-968f-938d53afe10e

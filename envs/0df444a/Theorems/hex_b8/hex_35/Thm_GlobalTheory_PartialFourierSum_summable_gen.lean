@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_35.Thm_GlobalTheory_PartialFourierSum_summable_gen
 -- name    : GlobalTheory.PartialFourierSum.summable_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:13.583484+00:00
 -- url     : https://prove2.me/theorems/b835afd5-4656-5423-8885-044f3f1e1926

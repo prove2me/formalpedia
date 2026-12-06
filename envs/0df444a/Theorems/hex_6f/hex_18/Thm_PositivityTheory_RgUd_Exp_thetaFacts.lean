@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_18.Thm_PositivityTheory_RgUd_Exp_thetaFacts
 -- name    : PositivityTheory.RgUd.Exp.thetaFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:55.880016+00:00
 -- url     : https://prove2.me/theorems/6f18c7aa-201c-56f6-bf8a-169063a4cccf

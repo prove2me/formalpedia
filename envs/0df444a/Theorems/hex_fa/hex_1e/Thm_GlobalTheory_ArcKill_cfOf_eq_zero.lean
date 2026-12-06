@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1e.Thm_GlobalTheory_ArcKill_cfOf_eq_zero
 -- name    : GlobalTheory.ArcKill.cfOf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:53:59.959197+00:00
 -- url     : https://prove2.me/theorems/fa1e62ba-0910-5263-a23b-56bb65d347b1

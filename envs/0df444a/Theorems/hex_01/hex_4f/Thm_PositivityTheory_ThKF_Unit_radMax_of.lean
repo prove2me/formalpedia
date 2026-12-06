@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4f.Thm_PositivityTheory_ThKF_Unit_radMax_of
 -- name    : PositivityTheory.ThKF.Unit.radMax_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:13:28.324944+00:00
 -- url     : https://prove2.me/theorems/014f77e0-e85d-5c1e-bbd5-4d6ad6e9dec7

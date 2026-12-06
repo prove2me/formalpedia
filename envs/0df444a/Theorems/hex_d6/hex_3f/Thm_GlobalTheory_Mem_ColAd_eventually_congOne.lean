@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3f.Thm_GlobalTheory_Mem_ColAd_eventually_congOne
 -- name    : GlobalTheory.Mem.ColAd.eventually_congOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:33:52.329711+00:00
 -- url     : https://prove2.me/theorems/d63f3bc6-38ce-5c07-8038-e0f8a8e1760f

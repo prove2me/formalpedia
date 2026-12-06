@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bb.Thm_GlobalTheory_T_doublingHeight_splitPlaceChart_biInvariant_torus_value
 -- name    : GlobalTheory.T.doublingHeight_splitPlaceChart_biInvariant_torus_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:32.05649+00:00
 -- url     : https://prove2.me/theorems/f2bbc7ca-34de-5238-8f9a-a39589ab3f3b

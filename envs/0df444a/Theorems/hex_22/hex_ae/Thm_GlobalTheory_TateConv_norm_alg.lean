@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ae.Thm_GlobalTheory_TateConv_norm_alg
 -- name    : GlobalTheory.TateConv.norm_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:42.121303+00:00
 -- url     : https://prove2.me/theorems/22ae7fc3-a708-5bba-92b6-d7c3373cab13

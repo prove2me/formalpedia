@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_0d.Thm_GlobalTheory_ReadPass_dr_pass_rat
 -- name    : GlobalTheory.ReadPass.dr_pass_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:08.683544+00:00
 -- url     : https://prove2.me/theorems/130d373f-33d5-5167-a685-b44795fba1b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3a.Thm_UpperTheory_finiteDimensional_hodgeCohomology_of_smooth_proj
 -- name    : UpperTheory.finiteDimensional_hodgeCohomology_of_smooth_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:32:08.697122+00:00
 -- url     : https://prove2.me/theorems/ff3a33c3-6b2b-5c81-8eda-5376fa24ec36

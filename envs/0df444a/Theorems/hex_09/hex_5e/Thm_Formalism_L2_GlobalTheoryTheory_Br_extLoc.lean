@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_Br_extLoc
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:05.682946+00:00
 -- url     : https://prove2.me/theorems/095e137e-9081-5eb2-a017-1f4ec44497ac

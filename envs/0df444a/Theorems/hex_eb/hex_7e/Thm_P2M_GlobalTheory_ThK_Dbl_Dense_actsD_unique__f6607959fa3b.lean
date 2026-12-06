@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7e.Thm_P2M_GlobalTheory_ThK_Dbl_Dense_actsD_unique__f6607959fa3b
 -- name    : P2M_GlobalTheory_ThK_Dbl_Dense_actsD_unique__f6607959fa3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:29:17.87064+00:00
 -- url     : https://prove2.me/theorems/eb7ee3dd-062a-571b-833e-84b488fd25b4

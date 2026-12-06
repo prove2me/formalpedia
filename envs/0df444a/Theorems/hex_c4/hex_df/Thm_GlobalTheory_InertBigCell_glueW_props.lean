@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_df.Thm_GlobalTheory_InertBigCell_glueW_props
 -- name    : GlobalTheory.InertBigCell.glueW_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:34.857691+00:00
 -- url     : https://prove2.me/theorems/c4df31fb-bbe8-5e56-ae58-1508b368e858

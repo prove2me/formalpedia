@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_60.Thm_GlobalTheory_Cyc_ExpBound_norm_le_of_log
 -- name    : GlobalTheory.Cyc.ExpBound.norm_le_of_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:32:57.368529+00:00
 -- url     : https://prove2.me/theorems/19604dd8-cd29-543d-8d59-b3cbbcc42694

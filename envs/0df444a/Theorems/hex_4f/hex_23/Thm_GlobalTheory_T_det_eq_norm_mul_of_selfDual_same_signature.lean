@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_23.Thm_GlobalTheory_T_det_eq_norm_mul_of_selfDual_same_signature
 -- name    : GlobalTheory.T.det_eq_norm_mul_of_selfDual_same_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:16.519487+00:00
 -- url     : https://prove2.me/theorems/4f23f9c5-efd1-5d81-8e7a-99e00e74b4bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c1.Thm_GlobalTheory_T_isLatticeVacuum_iff_signedRational_fixed
 -- name    : GlobalTheory.T.isLatticeVacuum_iff_signedRational_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:48:42.49413+00:00
 -- url     : https://prove2.me/theorems/d8c1af1b-95ef-52c7-99e8-a6e6f9dba910

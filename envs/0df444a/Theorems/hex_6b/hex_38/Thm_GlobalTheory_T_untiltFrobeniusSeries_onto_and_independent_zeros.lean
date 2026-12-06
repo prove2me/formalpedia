@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_38.Thm_GlobalTheory_T_untiltFrobeniusSeries_onto_and_independent_zeros
 -- name    : GlobalTheory.T.untiltFrobeniusSeries_onto_and_independent_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:44.431084+00:00
 -- url     : https://prove2.me/theorems/6b38f9cd-cf7b-5ee6-9353-4b208794f4bc

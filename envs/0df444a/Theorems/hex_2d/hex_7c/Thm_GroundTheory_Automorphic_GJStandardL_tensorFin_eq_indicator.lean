@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7c.Thm_GroundTheory_Automorphic_GJStandardL_tensorFin_eq_indicator
 -- name    : GroundTheory.Automorphic.GJStandardL.tensorFin_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:15.080405+00:00
 -- url     : https://prove2.me/theorems/2d7c978b-f6e8-58d9-9e22-310625d4670c

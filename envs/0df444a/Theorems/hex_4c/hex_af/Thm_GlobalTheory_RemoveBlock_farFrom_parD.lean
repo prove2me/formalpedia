@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_af.Thm_GlobalTheory_RemoveBlock_farFrom_parD
 -- name    : GlobalTheory.RemoveBlock.farFrom_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:24:23.966049+00:00
 -- url     : https://prove2.me/theorems/4caf271d-a5e4-5c58-b29b-e79342b287c1

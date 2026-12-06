@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d6.Thm_GlobalTheory_T_veryDense_closedPoint_objects_of_minimalPrimes
 -- name    : GlobalTheory.T.veryDense_closedPoint_objects_of_minimalPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:51.636945+00:00
 -- url     : https://prove2.me/theorems/52d696ad-a8fe-5919-a1ba-e0db45efe5b7

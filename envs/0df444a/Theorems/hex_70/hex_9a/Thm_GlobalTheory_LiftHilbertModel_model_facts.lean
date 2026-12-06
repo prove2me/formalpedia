@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9a.Thm_GlobalTheory_LiftHilbertModel_model_facts
 -- name    : GlobalTheory.LiftHilbertModel.model_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:40.682624+00:00
 -- url     : https://prove2.me/theorems/709a426e-848c-52f9-ba16-e902c53295c5

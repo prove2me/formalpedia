@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cb.Thm_GlobalTheory_CompanionTheory_GE_artinRees_uniform
 -- name    : GlobalTheory.CompanionTheory.GE.artinRees_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:54.77843+00:00
 -- url     : https://prove2.me/theorems/70cb84ee-9215-5114-8df8-0ac9336011ba

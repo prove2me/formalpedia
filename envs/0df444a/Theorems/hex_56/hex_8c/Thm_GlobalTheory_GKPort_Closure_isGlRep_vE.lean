@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8c.Thm_GlobalTheory_GKPort_Closure_isGlRep_vE
 -- name    : GlobalTheory.GKPort.Closure.isGlRep_vE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:52.891468+00:00
 -- url     : https://prove2.me/theorems/568ce607-9380-5a14-b6f0-eb6b543cadf8

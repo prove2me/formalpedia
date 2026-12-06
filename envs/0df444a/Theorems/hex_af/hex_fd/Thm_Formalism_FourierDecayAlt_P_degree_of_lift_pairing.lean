@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fd.Thm_Formalism_FourierDecayAlt_P_degree_of_lift_pairing
 -- name    : Formalism.FourierDecayAlt.P.degree_of_lift_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:56:10.479348+00:00
 -- url     : https://prove2.me/theorems/affd8125-d51e-5f81-8ed0-a780c89d2a38

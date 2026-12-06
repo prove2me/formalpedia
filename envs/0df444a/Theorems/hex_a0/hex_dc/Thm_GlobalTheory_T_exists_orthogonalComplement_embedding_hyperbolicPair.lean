@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_dc.Thm_GlobalTheory_T_exists_orthogonalComplement_embedding_hyperbolicPair
 -- name    : GlobalTheory.T.exists_orthogonalComplement_embedding_hyperbolicPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:32.590993+00:00
 -- url     : https://prove2.me/theorems/a0dc939c-dc38-5574-acc1-2019499e5ade

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d9.Thm_GlobalTheory_MixModel_Check_mixS_quasi
 -- name    : GlobalTheory.MixModel.Check.mixS_quasi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T20:27:48.436139+00:00
 -- url     : https://prove2.me/theorems/6bd9d9c4-a1c4-508d-b3cc-5e1334412adc

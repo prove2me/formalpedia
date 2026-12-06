@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_97.Thm_GlobalTheory_CompHS_mem_vanBd
 -- name    : GlobalTheory.CompHS.mem_vanBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:30.750378+00:00
 -- url     : https://prove2.me/theorems/c097e54b-248c-5c45-ba47-731ef0a85f30

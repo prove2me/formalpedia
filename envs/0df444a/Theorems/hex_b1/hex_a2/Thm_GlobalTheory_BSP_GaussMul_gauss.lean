@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a2.Thm_GlobalTheory_BSP_GaussMul_gauss
 -- name    : GlobalTheory.BSP.GaussMul.gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:57:57.012826+00:00
 -- url     : https://prove2.me/theorems/b1a2757d-c993-5b51-9682-13b9281a4203

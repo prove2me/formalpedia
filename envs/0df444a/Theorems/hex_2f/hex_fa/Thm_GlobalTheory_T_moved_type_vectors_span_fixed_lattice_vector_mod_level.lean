@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fa.Thm_GlobalTheory_T_moved_type_vectors_span_fixed_lattice_vector_mod_level
 -- name    : GlobalTheory.T.moved_type_vectors_span_fixed_lattice_vector_mod_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:47.470335+00:00
 -- url     : https://prove2.me/theorems/2ffa3142-67bb-5e1c-b142-8b61db268a7b

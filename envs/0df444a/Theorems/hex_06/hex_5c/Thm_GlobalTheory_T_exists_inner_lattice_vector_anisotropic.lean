@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5c.Thm_GlobalTheory_T_exists_inner_lattice_vector_anisotropic
 -- name    : GlobalTheory.T.exists_inner_lattice_vector_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:49.292644+00:00
 -- url     : https://prove2.me/theorems/065cace1-18c1-5a14-afc0-24e81666eef1

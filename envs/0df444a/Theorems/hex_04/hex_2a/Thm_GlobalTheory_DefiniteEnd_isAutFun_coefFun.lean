@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2a.Thm_GlobalTheory_DefiniteEnd_isAutFun_coefFun
 -- name    : GlobalTheory.DefiniteEnd.isAutFun_coefFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:52.784076+00:00
 -- url     : https://prove2.me/theorems/042ad717-91cd-5d26-a097-bc972ffcd051

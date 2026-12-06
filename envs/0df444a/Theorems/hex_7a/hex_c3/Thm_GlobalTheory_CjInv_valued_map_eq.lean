@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c3.Thm_GlobalTheory_CjInv_valued_map_eq
 -- name    : GlobalTheory.CjInv.valued_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:59.549159+00:00
 -- url     : https://prove2.me/theorems/7ac360af-d128-56d6-a2fb-6c0dd6120190

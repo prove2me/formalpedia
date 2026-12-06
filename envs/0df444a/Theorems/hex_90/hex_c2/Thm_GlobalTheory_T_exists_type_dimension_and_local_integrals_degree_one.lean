@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c2.Thm_GlobalTheory_T_exists_type_dimension_and_local_integrals_degree_one
 -- name    : GlobalTheory.T.exists_type_dimension_and_local_integrals_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:48.957496+00:00
 -- url     : https://prove2.me/theorems/90c26eb3-909a-5d66-ab5f-7b684b5b646c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_24.Thm_GlobalTheory_BCT_KapMul_exists_norm
 -- name    : GlobalTheory.BCT.KapMul.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:53.984967+00:00
 -- url     : https://prove2.me/theorems/4224fa57-9be9-57f4-8642-a80d4bd0a0e0

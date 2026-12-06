@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8e.Thm_Formalism_FourierDecayAlt_P_CutSE_family_uniform_compact_convergence
 -- name    : Formalism.FourierDecayAlt.P.CutSE.family_uniform_compact_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:57:47.641524+00:00
 -- url     : https://prove2.me/theorems/6d8ea436-477b-519d-8ece-46a67d7dd5aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e8.Thm_GlobalTheory_Ex_AllLevels_exists_full_all
 -- name    : GlobalTheory.Ex.AllLevels.exists_full_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:06:57.321153+00:00
 -- url     : https://prove2.me/theorems/52e89e81-8fa1-5b2e-9b63-f314cd41f460

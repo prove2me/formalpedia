@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ff.Thm_GlobalTheory_T_exists_generic_constituent_harishChandra_cuspidal
 -- name    : GlobalTheory.T.exists_generic_constituent_harishChandra_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:35.487273+00:00
 -- url     : https://prove2.me/theorems/99ff632a-0ae5-5459-a791-f728699950ed

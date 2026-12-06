@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_62.Thm_GlobalTheory_T_cartierDual_tangent_mod_eq_eval_additive
 -- name    : GlobalTheory.T.cartierDual_tangent_mod_eq_eval_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:53.232605+00:00
 -- url     : https://prove2.me/theorems/d4627d30-5279-56e9-87c3-a3abfb25dcb6

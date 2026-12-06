@@ -56706,8 +56706,8 @@
 {"parent": "FairFlows.theorem_5_1", "child": "FairFlows_Section5", "via": ["statement"]}
 {"parent": "FairFlows.theorem_5_3", "child": "FairFlows_DecMin", "via": ["statement"]}
 {"parent": "FairFlows.theorem_5_3", "child": "FairFlows_Section5", "via": ["statement"]}
-{"parent": "FairFlows.tight_edge_reduction", "child": "FairFlows_DecMin", "via": ["statement"]}
-{"parent": "FairFlows.tight_edge_reduction", "child": "FairFlows_Network", "via": ["statement"]}
+{"parent": "FairFlows.tight_edge_reduction", "child": "FairFlows_DecMin", "via": ["solution", "statement"]}
+{"parent": "FairFlows.tight_edge_reduction", "child": "FairFlows_Network", "via": ["solution", "statement"]}
 {"parent": "FairFlows_CoverLP", "child": "BoxTDIMinMax_Separable_Setting", "via": ["statement"]}
 {"parent": "FairFlows_CoverLP", "child": "FairFlows_Covering", "via": ["statement"]}
 {"parent": "FairFlows_Covering", "child": "FairFlows_Network", "via": ["statement"]}
@@ -61784,10 +61784,10 @@
 {"parent": "Farey.pairs_inj", "child": "Farey", "via": ["solution", "statement"]}
 {"parent": "Farey.pairs_inj", "child": "Farey.mem_pairs", "via": ["solution"]}
 {"parent": "FarhiQAOA.Concentration.eq_26", "child": "FarhiQAOA_Concentration_Setting", "via": ["solution", "statement"]}
-{"parent": "FarhiQAOA.Concentration.eq_26_v2", "child": "FarhiQAOA_Concentration_Setting", "via": ["statement"]}
+{"parent": "FarhiQAOA.Concentration.eq_26_v2", "child": "FarhiQAOA_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "FarhiQAOA.Concentration.eq_28", "child": "FarhiQAOA_Concentration_Setting", "via": ["solution", "statement"]}
-{"parent": "FarhiQAOA.Concentration.eq_29", "child": "FarhiQAOA_Concentration_Setting", "via": ["statement"]}
-{"parent": "FarhiQAOA.Concentration.eq_29_v2", "child": "FarhiQAOA_Concentration_Setting", "via": ["statement"]}
+{"parent": "FarhiQAOA.Concentration.eq_29", "child": "FarhiQAOA_Concentration_Setting", "via": ["solution", "statement"]}
+{"parent": "FarhiQAOA.Concentration.eq_29_v2", "child": "FarhiQAOA_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "FarhiQAOA.Concentration.eq_30", "child": "FarhiQAOA_Concentration_Setting", "via": ["statement"]}
 {"parent": "FarhiQAOA.Concentration.summand_abs_le_one", "child": "FarhiQAOA_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "FarhiQAOA.Concentration.summand_zero_of_disjoint", "child": "FarhiQAOA_Concentration_Setting", "via": ["statement"]}
@@ -83754,43 +83754,43 @@
 {"parent": "FockSPR.total_leakage_bound", "child": "LeanPool_PhaseRetrieval_Constant_Internal_BlockDecomposition", "via": ["solution", "statement"]}
 {"parent": "FockSPR.total_leakage_bound", "child": "LeanPool_PhaseRetrieval_Constant_Internal_LaplaceFactorial", "via": ["solution", "statement"]}
 {"parent": "FockSPR.total_leakage_bound", "child": "LeanPool_PhaseRetrieval_Constant_Internal_LeakageEstimate", "via": ["solution", "statement"]}
-{"parent": "FocusSetRB.lemma_1", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_1", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_1", "child": "FocusSetRB_W", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_10", "child": "FocusSetRB_HRPolicy", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_10", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_11", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_11", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_11", "child": "FocusSetRB_W", "via": ["statement"]}
+{"parent": "FocusSetRB.lemma_1", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_1", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_1", "child": "FocusSetRB_W", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_10", "child": "FocusSetRB_HRPolicy", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_10", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_11", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_11", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_11", "child": "FocusSetRB_W", "via": ["solution", "statement"]}
 {"parent": "FocusSetRB.lemma_12", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
 {"parent": "FocusSetRB.lemma_12", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
 {"parent": "FocusSetRB.lemma_12", "child": "FocusSetRB_piBar", "via": ["solution", "statement"]}
-{"parent": "FocusSetRB.lemma_13", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_13", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_13", "child": "FocusSetRB_scaledCount", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_IsSubsetLyapunov", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_scaledCount", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_3", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_3", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_3", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_4", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_4", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_4", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_5", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_5", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["statement"]}
-{"parent": "FocusSetRB.lemma_5", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_1", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_1", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_1", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_1_relaxed", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_1_relaxed", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_1_relaxed", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_IsSubsetLyapunov", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_LPFeasible", "via": ["statement"]}
-{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_focusLaw", "via": ["statement"]}
+{"parent": "FocusSetRB.lemma_13", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_13", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_13", "child": "FocusSetRB_scaledCount", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_IsSubsetLyapunov", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_2", "child": "FocusSetRB_scaledCount", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_3", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_3", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_3", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_4", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_4", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_4", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_5", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_5", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.lemma_5", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_1", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_1", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_1", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_1_relaxed", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_1_relaxed", "child": "FocusSetRB_IsSetExpansionSelector", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_1_relaxed", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_IsAperiodicUnichain", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_IsSubsetLyapunov", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_LPFeasible", "via": ["solution", "statement"]}
+{"parent": "FocusSetRB.theorem_5", "child": "FocusSetRB_focusLaw", "via": ["solution", "statement"]}
 {"parent": "FocusSetRB_HRPolicy", "child": "FocusSetRB_scaledCount", "via": ["statement"]}
 {"parent": "FocusSetRB_IsAperiodicUnichain", "child": "YoungConventions_Perturbed_FiniteChain", "via": ["statement"]}
 {"parent": "FocusSetRB_IsSetExpansionSelector", "child": "FocusSetRB_focusLaw", "via": ["statement"]}

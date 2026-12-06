@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c8.Thm_GlobalTheory_T_localFrame_secondFactor_reversedDualBasis
 -- name    : GlobalTheory.T.localFrame_secondFactor_reversedDualBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:31.979498+00:00
 -- url     : https://prove2.me/theorems/7dc8468a-a351-5f34-80c6-f8161b20938b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_09.Thm_GlobalTheory_T_arcData_descends_from_completeDVR
 -- name    : GlobalTheory.T.arcData_descends_from_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:49:13.657895+00:00
 -- url     : https://prove2.me/theorems/ba095fbc-7e6c-5e23-894e-d9b70acf22c9

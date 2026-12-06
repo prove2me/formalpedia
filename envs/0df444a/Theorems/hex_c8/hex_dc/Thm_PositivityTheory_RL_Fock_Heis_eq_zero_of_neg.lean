@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dc.Thm_PositivityTheory_RL_Fock_Heis_eq_zero_of_neg
 -- name    : PositivityTheory.RL.Fock.Heis.eq_zero_of_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:16.210946+00:00
 -- url     : https://prove2.me/theorems/c8dc94e4-1fdb-537e-b63a-7609cc7ad443

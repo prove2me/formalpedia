@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bc.Thm_GlobalTheory_T_exists_column_highest_weight_polynomial_map
 -- name    : GlobalTheory.T.exists_column_highest_weight_polynomial_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:58.938275+00:00
 -- url     : https://prove2.me/theorems/aebcfac6-3c90-57e1-8850-e8331737fa32

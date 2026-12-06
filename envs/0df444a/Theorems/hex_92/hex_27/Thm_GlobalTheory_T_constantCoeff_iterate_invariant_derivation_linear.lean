@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_27.Thm_GlobalTheory_T_constantCoeff_iterate_invariant_derivation_linear
 -- name    : GlobalTheory.T.constantCoeff_iterate_invariant_derivation_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:55:52.962023+00:00
 -- url     : https://prove2.me/theorems/92278b4a-7696-533f-aaf8-13cf673a5547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9e.Thm_GlobalTheory_CompanionTheory_Ar_Top_moduli_schemes_exist
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.moduli_schemes_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:09.887145+00:00
 -- url     : https://prove2.me/theorems/619eabb8-a63a-5e71-b877-ff5c492b44ae

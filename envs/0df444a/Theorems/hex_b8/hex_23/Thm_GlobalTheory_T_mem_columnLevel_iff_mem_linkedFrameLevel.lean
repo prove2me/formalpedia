@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_23.Thm_GlobalTheory_T_mem_columnLevel_iff_mem_linkedFrameLevel
 -- name    : GlobalTheory.T.mem_columnLevel_iff_mem_linkedFrameLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:04.774435+00:00
 -- url     : https://prove2.me/theorems/b8238ccf-ed5e-51ac-9717-cd0f3b7f11ed

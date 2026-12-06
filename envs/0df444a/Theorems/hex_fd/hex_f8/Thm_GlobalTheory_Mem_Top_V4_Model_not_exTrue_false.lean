@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f8.Thm_GlobalTheory_Mem_Top_V4_Model_not_exTrue_false
 -- name    : GlobalTheory.Mem.Top.V4.Model.not_exTrue_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:14.672414+00:00
 -- url     : https://prove2.me/theorems/fdf8f980-a81e-57c3-9a27-b54c8a81e7e1

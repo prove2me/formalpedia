@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cd.Thm_GlobalTheory_T_mixed_translate_pullback_eq_reached_section
 -- name    : GlobalTheory.T.mixed_translate_pullback_eq_reached_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:38:08.534611+00:00
 -- url     : https://prove2.me/theorems/6acdbae5-6dda-5336-b251-8f55f86a50d1

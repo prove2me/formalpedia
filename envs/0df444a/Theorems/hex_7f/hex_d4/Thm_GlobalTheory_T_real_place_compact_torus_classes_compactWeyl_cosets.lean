@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d4.Thm_GlobalTheory_T_real_place_compact_torus_classes_compactWeyl_cosets
 -- name    : GlobalTheory.T.real_place_compact_torus_classes_compactWeyl_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:22.854626+00:00
 -- url     : https://prove2.me/theorems/7fd47cc6-4bea-5a99-9b8a-17c72dcbb199

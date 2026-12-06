@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f3.Thm_GlobalTheory_RawLift_Graphs_graphs
 -- name    : GlobalTheory.RawLift.Graphs.graphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:02.604486+00:00
 -- url     : https://prove2.me/theorems/66f31608-d76f-522f-9e47-56ec9fe654be

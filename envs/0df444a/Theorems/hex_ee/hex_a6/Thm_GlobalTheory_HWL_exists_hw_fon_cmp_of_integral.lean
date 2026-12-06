@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a6.Thm_GlobalTheory_HWL_exists_hw_fon_cmp_of_integral
 -- name    : GlobalTheory.HWL.exists_hw_fon_cmp_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:19:36.446483+00:00
 -- url     : https://prove2.me/theorems/eea64e18-f056-5a24-aafe-5b84984826c3

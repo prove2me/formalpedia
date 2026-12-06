@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f6.Thm_GlobalTheory_CompanionTheory_WordProd_jhMult_jac_multiProd_ne_zero
 -- name    : GlobalTheory.CompanionTheory.WordProd.jhMult_jac_multiProd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:07:35.701799+00:00
 -- url     : https://prove2.me/theorems/adf613f6-71e5-59f6-a58a-237b936d128c

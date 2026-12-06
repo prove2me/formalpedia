@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_87.Thm_GlobalTheory_LocBaseRel_gv_ne_of
 -- name    : GlobalTheory.LocBaseRel.gv_ne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:54.78748+00:00
 -- url     : https://prove2.me/theorems/e187f689-f990-55bb-977e-c7ae47b7c395

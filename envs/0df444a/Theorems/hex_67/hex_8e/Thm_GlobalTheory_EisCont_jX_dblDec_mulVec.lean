@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8e.Thm_GlobalTheory_EisCont_jX_dblDec_mulVec
 -- name    : GlobalTheory.EisCont.jX_dblDec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:16.550796+00:00
 -- url     : https://prove2.me/theorems/678eb28e-c5f1-50c4-95a8-ee2cb6b0884d

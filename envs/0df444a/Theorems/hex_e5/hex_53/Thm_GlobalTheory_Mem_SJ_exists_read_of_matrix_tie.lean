@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_53.Thm_GlobalTheory_Mem_SJ_exists_read_of_matrix_tie
 -- name    : GlobalTheory.Mem.SJ.exists_read_of_matrix_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:09:43.722839+00:00
 -- url     : https://prove2.me/theorems/e55359c9-0836-5881-858f-c7865454f06e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6a.Thm_GlobalTheory_T_doubled_lagrangian_term_frame_independent
 -- name    : GlobalTheory.T.doubled_lagrangian_term_frame_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:48.960218+00:00
 -- url     : https://prove2.me/theorems/fa6aa7b8-dc23-5d30-938e-058b075097c4

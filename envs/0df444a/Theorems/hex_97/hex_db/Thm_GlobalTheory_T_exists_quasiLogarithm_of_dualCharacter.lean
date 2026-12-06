@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_db.Thm_GlobalTheory_T_exists_quasiLogarithm_of_dualCharacter
 -- name    : GlobalTheory.T.exists_quasiLogarithm_of_dualCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:45.192722+00:00
 -- url     : https://prove2.me/theorems/97db2cfc-8186-5b17-8202-5ec239b0e600

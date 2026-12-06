@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_70.Thm_GlobalTheory_StdUnn_ConjElt_exists_isConj
 -- name    : GlobalTheory.StdUnn.ConjElt.exists_isConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:47.927481+00:00
 -- url     : https://prove2.me/theorems/2b703833-7652-5573-b8e8-cd6696f5a5bc

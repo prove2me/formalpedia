@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_97.Thm_GlobalTheory_diag_unitary_exp_sym
 -- name    : GlobalTheory.diag_unitary_exp_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:33.780905+00:00
 -- url     : https://prove2.me/theorems/f497022c-4059-5780-a652-5b51dc3b4917

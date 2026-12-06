@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2c.Thm_GlobalTheory_T_mem_sameDoubleCoset_of_hasElementaryDivisors_definiteUnitary
 -- name    : GlobalTheory.T.mem_sameDoubleCoset_of_hasElementaryDivisors_definiteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:56:44.459302+00:00
 -- url     : https://prove2.me/theorems/c92c6b18-22bf-582f-9850-3395b8275905

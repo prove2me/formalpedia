@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_CubIso_cubWeil_of_lbIso
 -- name    : GlobalTheory.CompanionTheory.Ar.CubIso.cubWeil_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:21:45.527914+00:00
 -- url     : https://prove2.me/theorems/e2a9a438-1d1b-5a77-bffa-1686686e7d8d

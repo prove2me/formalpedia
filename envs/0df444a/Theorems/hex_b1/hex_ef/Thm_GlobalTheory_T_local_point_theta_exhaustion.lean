@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ef.Thm_GlobalTheory_T_local_point_theta_exhaustion
 -- name    : GlobalTheory.T.local_point_theta_exhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:37.577374+00:00
 -- url     : https://prove2.me/theorems/b1eff163-af2e-550e-87d6-8abb22473a6d

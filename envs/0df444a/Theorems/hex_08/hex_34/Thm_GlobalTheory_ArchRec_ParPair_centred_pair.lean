@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_34.Thm_GlobalTheory_ArchRec_ParPair_centred_pair
 -- name    : GlobalTheory.ArchRec.ParPair.centred_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:11:16.523505+00:00
 -- url     : https://prove2.me/theorems/08344a3a-b3f3-5905-940e-5fc4ef9f97a4

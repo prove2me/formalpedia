@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2c.Thm_GlobalTheory_CongOpenSmall_cong_mem_nhds
 -- name    : GlobalTheory.CongOpenSmall.cong_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:39.179343+00:00
 -- url     : https://prove2.me/theorems/d52c2a24-b6b7-550a-ada7-9343d3a5ca88

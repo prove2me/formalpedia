@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c2.Thm_GlobalTheory_StabCnt_corr_ker
 -- name    : GlobalTheory.StabCnt.corr_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:38.410621+00:00
 -- url     : https://prove2.me/theorems/2bc29d43-4452-5d44-abc8-2f413f8d7031

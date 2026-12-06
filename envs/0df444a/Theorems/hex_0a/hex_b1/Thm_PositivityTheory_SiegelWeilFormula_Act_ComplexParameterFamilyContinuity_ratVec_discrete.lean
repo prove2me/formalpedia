@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b1.Thm_PositivityTheory_SiegelWeilFormula_Act_ComplexParameterFamilyContinuity_ratVec_discrete
 -- name    : PositivityTheory.SiegelWeilFormula.Act.ComplexParameterFamilyContinuity.ratVec_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:08:32.520486+00:00
 -- url     : https://prove2.me/theorems/0ab17283-7eb0-5762-8181-930585df84fa

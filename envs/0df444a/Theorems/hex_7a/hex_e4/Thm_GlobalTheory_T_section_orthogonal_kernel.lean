@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e4.Thm_GlobalTheory_T_section_orthogonal_kernel
 -- name    : GlobalTheory.T.section_orthogonal_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:57.295894+00:00
 -- url     : https://prove2.me/theorems/7ae462a8-56e4-5237-b3b0-6697c49dc998

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_21.Thm_KerrBL_ricciOf_eq_physlib_boyer_lindquist_ricci
 -- name    : KerrBL.ricciOf_eq_physlib_boyer_lindquist_ricci
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-30T02:20:40.063058+00:00
 -- url     : https://prove2.me/theorems/6d21ed0c-c433-581b-91dc-be5ecc8df6ec

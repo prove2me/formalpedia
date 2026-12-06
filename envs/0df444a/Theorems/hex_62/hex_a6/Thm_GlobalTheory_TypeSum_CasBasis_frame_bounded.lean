@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a6.Thm_GlobalTheory_TypeSum_CasBasis_frame_bounded
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:55.076148+00:00
 -- url     : https://prove2.me/theorems/62a64243-8fe0-54b7-97b4-740e6ffe1601

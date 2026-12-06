@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f1.Thm_GlobalTheory_ExportSeries_HarmLattice_span_coefLatFn
 -- name    : GlobalTheory.ExportSeries.HarmLattice.span_coefLatFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:49:58.839052+00:00
 -- url     : https://prove2.me/theorems/f5f1ba53-26cb-59b5-93f5-8e0faea23871

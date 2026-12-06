@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_30.Thm_GlobalTheory_CompanionTheory_CuspTransfer_denseRange_toL2cusp
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.denseRange_toL2cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:19.897492+00:00
 -- url     : https://prove2.me/theorems/df304c9b-3b07-5265-97d8-eb05a1691050

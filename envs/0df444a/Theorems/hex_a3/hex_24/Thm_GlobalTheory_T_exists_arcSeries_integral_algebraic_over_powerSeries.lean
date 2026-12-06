@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_24.Thm_GlobalTheory_T_exists_arcSeries_integral_algebraic_over_powerSeries
 -- name    : GlobalTheory.T.exists_arcSeries_integral_algebraic_over_powerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:35.147166+00:00
 -- url     : https://prove2.me/theorems/a324501b-3df1-5a41-8b5b-8d09f9381db2

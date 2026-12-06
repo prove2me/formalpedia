@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3a.Thm_GlobalTheory_MirrorToda_la_step
 -- name    : GlobalTheory.MirrorToda.la_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:47.787619+00:00
 -- url     : https://prove2.me/theorems/893a54e3-1d54-56ff-afe3-27063f6b0d55

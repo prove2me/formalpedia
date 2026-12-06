@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_30.Thm_GlobalTheory_NL_InvBasis_invariant_basis
 -- name    : GlobalTheory.NL.InvBasis.invariant_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:24.582893+00:00
 -- url     : https://prove2.me/theorems/bf30195d-f1ee-51e6-b1e3-4942a103cf37

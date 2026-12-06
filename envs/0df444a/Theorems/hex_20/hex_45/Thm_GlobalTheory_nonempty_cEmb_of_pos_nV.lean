@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_45.Thm_GlobalTheory_nonempty_cEmb_of_pos_nV
 -- name    : GlobalTheory.nonempty_cEmb_of_pos_nV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:26.850352+00:00
 -- url     : https://prove2.me/theorems/20456e5a-c788-504f-96ef-bc2c85113818

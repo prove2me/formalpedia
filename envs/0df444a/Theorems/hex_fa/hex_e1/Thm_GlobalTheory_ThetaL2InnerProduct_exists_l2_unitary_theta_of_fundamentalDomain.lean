@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e1.Thm_GlobalTheory_ThetaL2InnerProduct_exists_l2_unitary_theta_of_fundamentalDomain
 -- name    : GlobalTheory.ThetaL2InnerProduct.exists_l2_unitary_theta_of_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:07.293529+00:00
 -- url     : https://prove2.me/theorems/fae1b42d-8008-5185-9824-8b82e1282ee9

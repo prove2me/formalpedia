@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_eb.Thm_GlobalTheory_T_classSum_le_frameNorm_sq_good_part
 -- name    : GlobalTheory.T.classSum_le_frameNorm_sq_good_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:23:02.070499+00:00
 -- url     : https://prove2.me/theorems/f2eb9ec6-35fd-50a9-8301-d779125e9f55

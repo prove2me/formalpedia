@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_P2M_PositivityTheory_SiegelWeilFormula_Avac_vac_res__be004d6cf542
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Avac_vac_res__be004d6cf542
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:53:25.78549+00:00
 -- url     : https://prove2.me/theorems/4750881e-c4f6-5345-aa5a-e7eb3825a7a0

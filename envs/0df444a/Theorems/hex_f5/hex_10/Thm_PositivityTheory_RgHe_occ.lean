@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_10.Thm_PositivityTheory_RgHe_occ
 -- name    : PositivityTheory.RgHe.occ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:09.400302+00:00
 -- url     : https://prove2.me/theorems/f510ae98-6f56-57cd-bba2-854a63bd3928

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9a.Thm_GlobalTheory_FlatForm_omegaQ_eq_gauss_mul_flat_transform
 -- name    : GlobalTheory.FlatForm.omegaQ_eq_gauss_mul_flat_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:43.207027+00:00
 -- url     : https://prove2.me/theorems/989ac7db-c8ec-58a5-8680-39f959bcd5f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ba.Thm_GlobalTheory_EtaJoin_Side_zRat_and_etaRat_eq
 -- name    : GlobalTheory.EtaJoin.Side.zRat_and_etaRat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:36:38.769978+00:00
 -- url     : https://prove2.me/theorems/99ba702a-a6d9-578e-acff-bb54f70c0ac3

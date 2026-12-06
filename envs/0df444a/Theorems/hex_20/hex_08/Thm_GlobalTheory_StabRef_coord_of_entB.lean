@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_GlobalTheory_StabRef_coord_of_entB
 -- name    : GlobalTheory.StabRef.coord_of_entB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:29.957263+00:00
 -- url     : https://prove2.me/theorems/20083257-6847-5813-b438-7bbaf393d29b

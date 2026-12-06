@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_GlobalTheory_UnipRadUnit_decomp
 -- name    : GlobalTheory.UnipRadUnit.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:58.846764+00:00
 -- url     : https://prove2.me/theorems/f966b9f3-daaf-5cbb-a052-2c8f40dfd500

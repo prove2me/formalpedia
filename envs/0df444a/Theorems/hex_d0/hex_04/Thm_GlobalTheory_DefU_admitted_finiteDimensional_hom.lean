@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_04.Thm_GlobalTheory_DefU_admitted_finiteDimensional_hom
 -- name    : GlobalTheory.DefU.admitted.finiteDimensional_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:10.396902+00:00
 -- url     : https://prove2.me/theorems/d004a6de-a1a4-50cc-a17d-00884dfc67dd

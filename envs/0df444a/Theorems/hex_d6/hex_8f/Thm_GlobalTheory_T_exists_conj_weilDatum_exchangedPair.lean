@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8f.Thm_GlobalTheory_T_exists_conj_weilDatum_exchangedPair
 -- name    : GlobalTheory.T.exists_conj_weilDatum_exchangedPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:49:15.876447+00:00
 -- url     : https://prove2.me/theorems/d68fc73f-3eb7-597e-a7f7-3a751e700c73

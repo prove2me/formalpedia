@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e3.Thm_GlobalTheory_UnitaryTrick_hasModel_dominant
 -- name    : GlobalTheory.UnitaryTrick.hasModel_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:34.645741+00:00
 -- url     : https://prove2.me/theorems/f4e3665d-7e8b-57b0-a60a-41ae7f3ace07

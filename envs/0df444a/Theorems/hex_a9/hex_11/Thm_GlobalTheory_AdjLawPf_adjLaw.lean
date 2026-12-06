@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_11.Thm_GlobalTheory_AdjLawPf_adjLaw
 -- name    : GlobalTheory.AdjLawPf.adjLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:52:26.345479+00:00
 -- url     : https://prove2.me/theorems/a9116345-8c79-5974-b259-34b225601e90

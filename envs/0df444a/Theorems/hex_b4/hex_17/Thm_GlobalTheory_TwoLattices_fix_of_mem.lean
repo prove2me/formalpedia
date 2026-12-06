@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_17.Thm_GlobalTheory_TwoLattices_fix_of_mem
 -- name    : GlobalTheory.TwoLattices.fix_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:03.055373+00:00
 -- url     : https://prove2.me/theorems/b417113b-591d-54a7-8fe7-dbd094b18e29

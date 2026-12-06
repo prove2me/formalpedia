@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_83.Thm_GlobalTheory_Dict_anFib_ex_eq
 -- name    : GlobalTheory.Dict.anFib_ex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:56.124188+00:00
 -- url     : https://prove2.me/theorems/0d836ad9-e9ce-569a-a7a6-2fd514be8a34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_83.Thm_GlobalTheory_RootExch_PosLinear_exch_finite
 -- name    : GlobalTheory.RootExch.PosLinear.exch_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:20:40.869289+00:00
 -- url     : https://prove2.me/theorems/0183ec88-ac29-519b-942f-aebd0a83a7ea

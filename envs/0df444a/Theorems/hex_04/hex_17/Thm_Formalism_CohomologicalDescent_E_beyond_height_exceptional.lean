@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_17.Thm_Formalism_CohomologicalDescent_E_beyond_height_exceptional
 -- name    : Formalism.CohomologicalDescent.E.beyond_height_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:50.635663+00:00
 -- url     : https://prove2.me/theorems/04176c35-3c84-555c-9d71-d5c0b9889574

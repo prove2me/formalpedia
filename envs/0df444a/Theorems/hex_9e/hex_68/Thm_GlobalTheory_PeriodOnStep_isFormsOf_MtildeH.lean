@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_68.Thm_GlobalTheory_PeriodOnStep_isFormsOf_MtildeH
 -- name    : GlobalTheory.PeriodOnStep.isFormsOf_MtildeH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:19.343848+00:00
 -- url     : https://prove2.me/theorems/9e6804b6-6b73-5607-8d79-ff13c7f3741c

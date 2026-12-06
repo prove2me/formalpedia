@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2f.Thm_GlobalTheory_T_conjStable_inverseDifferent_and_normIdeal
 -- name    : GlobalTheory.T.conjStable_inverseDifferent_and_normIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:39.253135+00:00
 -- url     : https://prove2.me/theorems/452f772f-b407-558e-bb57-070b686bbd34

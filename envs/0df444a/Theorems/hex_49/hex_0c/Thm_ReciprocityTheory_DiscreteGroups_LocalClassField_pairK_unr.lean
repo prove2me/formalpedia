@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0c.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_unr
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:26:46.486506+00:00
 -- url     : https://prove2.me/theorems/490cc8fd-4fbf-4744-b7a7-2b9596d6677a

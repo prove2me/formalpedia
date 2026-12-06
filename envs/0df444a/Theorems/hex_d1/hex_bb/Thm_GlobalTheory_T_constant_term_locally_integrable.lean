@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bb.Thm_GlobalTheory_T_constant_term_locally_integrable
 -- name    : GlobalTheory.T.constant_term_locally_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:49:34.287829+00:00
 -- url     : https://prove2.me/theorems/d1bb67f1-69a4-5767-b36c-92ce40c92ad7

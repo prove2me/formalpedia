@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_be.Thm_GlobalTheory_T_uniform_bound_constant_term
 -- name    : GlobalTheory.T.uniform_bound_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:45.693316+00:00
 -- url     : https://prove2.me/theorems/9fbe35b4-0d37-50e5-9e47-6f12ae7417e3

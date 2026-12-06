@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_90.Thm_GlobalTheory_T_gamma_operator_semisimple_of_conclusions
 -- name    : GlobalTheory.T.gamma_operator_semisimple_of_conclusions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:59.357344+00:00
 -- url     : https://prove2.me/theorems/0c9051ba-03d1-5138-9651-57b281dc0408

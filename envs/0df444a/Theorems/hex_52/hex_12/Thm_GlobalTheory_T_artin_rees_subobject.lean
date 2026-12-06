@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_12.Thm_GlobalTheory_T_artin_rees_subobject
 -- name    : GlobalTheory.T.artin_rees_subobject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:29.322506+00:00
 -- url     : https://prove2.me/theorems/521272e2-aae0-52df-8837-6623538ab1c7

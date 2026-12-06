@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0c.Thm_GlobalTheory_RegSch_StdPos_exists_lattice_std
 -- name    : GlobalTheory.RegSch.StdPos.exists_lattice_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:25.545246+00:00
 -- url     : https://prove2.me/theorems/790c03b1-87c6-5b2d-990f-ec8fbcd33610

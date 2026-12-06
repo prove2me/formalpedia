@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6f.Thm_GlobalTheory_SphTheta_IntTranslate_ordL_diag_eq
 -- name    : GlobalTheory.SphTheta.IntTranslate.ordL_diag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:56.432691+00:00
 -- url     : https://prove2.me/theorems/606fccf5-c0a6-5ecf-84dc-b76c1592b544

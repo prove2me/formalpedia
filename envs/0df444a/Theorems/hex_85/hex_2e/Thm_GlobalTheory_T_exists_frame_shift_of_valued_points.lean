@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2e.Thm_GlobalTheory_T_exists_frame_shift_of_valued_points
 -- name    : GlobalTheory.T.exists_frame_shift_of_valued_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:32.718491+00:00
 -- url     : https://prove2.me/theorems/852e839c-b665-5d63-a365-27e4facd15ad

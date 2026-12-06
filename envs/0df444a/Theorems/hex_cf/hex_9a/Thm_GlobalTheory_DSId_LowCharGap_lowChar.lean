@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9a.Thm_GlobalTheory_DSId_LowCharGap_lowChar
 -- name    : GlobalTheory.DSId.LowCharGap.lowChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:45.747676+00:00
 -- url     : https://prove2.me/theorems/cf9abf08-2d85-5b6d-8a02-b3b9f8af63ea

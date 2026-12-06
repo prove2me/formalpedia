@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_61.Thm_PositivityTheory_Exh_suppP
 -- name    : PositivityTheory.Exh.suppP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:33.531088+00:00
 -- url     : https://prove2.me/theorems/61614d8f-0970-5146-8d72-fb8ffd17ae64

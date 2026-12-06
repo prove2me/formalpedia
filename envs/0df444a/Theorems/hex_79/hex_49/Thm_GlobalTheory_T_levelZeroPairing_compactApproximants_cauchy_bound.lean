@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_49.Thm_GlobalTheory_T_levelZeroPairing_compactApproximants_cauchy_bound
 -- name    : GlobalTheory.T.levelZeroPairing_compactApproximants_cauchy_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:33.318483+00:00
 -- url     : https://prove2.me/theorems/7949f475-acf9-5b8d-a670-a29801ab43ba

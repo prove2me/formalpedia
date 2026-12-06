@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b3.Thm_GlobalTheory_T_quasiLogarithm_devissage_generation_step
 -- name    : GlobalTheory.T.quasiLogarithm_devissage_generation_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:46.029685+00:00
 -- url     : https://prove2.me/theorems/37b3d6f5-00ae-5033-9981-523087385a58

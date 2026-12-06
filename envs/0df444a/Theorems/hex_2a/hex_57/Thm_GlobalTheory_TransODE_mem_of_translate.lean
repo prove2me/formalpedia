@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_57.Thm_GlobalTheory_TransODE_mem_of_translate
 -- name    : GlobalTheory.TransODE.mem_of_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:48.654498+00:00
 -- url     : https://prove2.me/theorems/2a57b8c3-56e3-5ed2-bf38-cba0bb38f899

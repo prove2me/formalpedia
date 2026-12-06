@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ce.Thm_GlobalTheory_LevelHecke_up_move_incidence
 -- name    : GlobalTheory.LevelHecke.up_move_incidence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:35.69948+00:00
 -- url     : https://prove2.me/theorems/39ce17d9-9d22-50f4-bc0e-ec65cbf2ac91

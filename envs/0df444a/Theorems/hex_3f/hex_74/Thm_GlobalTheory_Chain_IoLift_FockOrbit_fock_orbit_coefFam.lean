@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_74.Thm_GlobalTheory_Chain_IoLift_FockOrbit_fock_orbit_coefFam
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.fock_orbit_coefFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:39.975292+00:00
 -- url     : https://prove2.me/theorems/3f74f06b-92d1-55ec-afae-94fc51897259

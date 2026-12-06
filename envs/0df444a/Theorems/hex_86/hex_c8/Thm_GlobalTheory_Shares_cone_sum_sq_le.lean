@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c8.Thm_GlobalTheory_Shares_cone_sum_sq_le
 -- name    : GlobalTheory.Shares.cone_sum_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:06.560408+00:00
 -- url     : https://prove2.me/theorems/86c8f1ec-a6a6-5290-ab3c-fa1552da7b8c

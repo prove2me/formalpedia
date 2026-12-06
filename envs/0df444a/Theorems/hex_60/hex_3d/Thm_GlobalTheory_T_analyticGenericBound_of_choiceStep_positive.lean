@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3d.Thm_GlobalTheory_T_analyticGenericBound_of_choiceStep_positive
 -- name    : GlobalTheory.T.analyticGenericBound_of_choiceStep_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:55.792695+00:00
 -- url     : https://prove2.me/theorems/603d4ab5-02e5-5ae9-8baa-66f69aca8bfb

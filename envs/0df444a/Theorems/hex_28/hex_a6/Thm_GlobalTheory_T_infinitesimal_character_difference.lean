@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a6.Thm_GlobalTheory_T_infinitesimal_character_difference
 -- name    : GlobalTheory.T.infinitesimal_character_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:12.881393+00:00
 -- url     : https://prove2.me/theorems/28a60d66-b473-578b-9ac1-4a57886bffc6

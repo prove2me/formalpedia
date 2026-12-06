@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_23.Thm_GlobalTheory_UnitaryDense_family_surj
 -- name    : GlobalTheory.UnitaryDense.family_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:50.258225+00:00
 -- url     : https://prove2.me/theorems/8f23eaed-3ef6-573d-ba41-c168d5a30f98

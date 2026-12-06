@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_00.Thm_GlobalTheory_T_finite_dim_product_translates
 -- name    : GlobalTheory.T.finite_dim_product_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:54.129024+00:00
 -- url     : https://prove2.me/theorems/be00ac19-06ce-5616-bc78-5dbdb321f457

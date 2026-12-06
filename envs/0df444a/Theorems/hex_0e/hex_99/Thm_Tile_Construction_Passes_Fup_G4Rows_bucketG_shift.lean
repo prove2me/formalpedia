@@ -1,0 +1,110 @@
+-- Prove2me | Theorems.hex_0e.hex_99.Thm_Tile_Construction_Passes_Fup_G4Rows_bucketG_shift
+-- name    : Tile.Construction.Passes.Fup.G4Rows.bucketG_shift
+-- status  : Proved
+-- author  : @FormallyCorrect
+-- created : 2026-11-23T00:29:31.760959+00:00
+-- url     : https://prove2.me/theorems/0e99e6ef-b04d-4a60-bcf1-393869b19e1f
+-- title:
+--   Lemma bucketG_shift (Passes.Fup.G4Rows)
+-- statement:
+--   Auxiliary lemma `Tile.Construction.Passes.Fup.G4Rows.bucketG_shift` of the formal proof of Theorem 1.3 of Meunier, Patitz, Summers, Theyssier, Winslow and Woods, *Intrinsic universality in tile self-assembly requires cooperation* (SODA 2014, arXiv:1304.1679) (module `Tile.Construction.Passes.Fup.G4Rows`). Source docstring: **The bucket of a pass-`0` code `c` shifted `j` passes is the bucket of `c` shifted by `876 j`**, unless a pass-`0` launch face `e` carries `c + 876` (then pass `j - 1`'s launch also carries `c + 876 j`). The formal statement is the source declaration verbatim. It is a node only to keep each proof submission within the platform time limit.
+-- source:
+--   P.-E. Meunier, M. J. Patitz, S. M. Summers, G. Theyssier, A. Winslow, D. Woods, Intrinsic universality in tile self-assembly requires cooperation, SODA 2014, DOI 10.1137/1.9781611973402.56; long edition arXiv:1304.1679v2 (https://arxiv.org/abs/1304.1679v2), proof of Theorem 1.3 (TXT 177-178, p. 4; SODA p. 754) and its proof in Section 4 (TXT 1051-1942, pp. 22-40). Lean: https://github.com/xiangyazi24/tile/blob/d6ffe97ae92271b4bee0373237cfb894f9c05b6a/Tile/Construction/Passes/Fup/G4Rows.lean#L517
+
+import Definitions.hex_9a.hex_fd.Def_Tile_Construction_Passes_Lift_PaintLiftGeom_grp
+import Definitions.hex_1a.hex_f4.Def_Tile_Construction_Passes_Fup_G4Rows
+import Init.Core
+import Init.Data.Array.Basic
+import Init.Data.Array.DecidableEq
+import Init.Data.Bool
+import Init.Data.Cast
+import Init.Data.Char.Basic
+import Init.Data.Fin.Basic
+import Init.Data.Fin.Fold
+import Init.Data.Int.Basic
+import Init.Data.List.Basic
+import Init.Data.List.FinRange
+import Init.Data.List.Lemmas
+import Init.Data.List.OfFn
+import Init.Data.Repr
+import Init.Data.String.Lemmas.Intercalate
+import Init.Data.String.Lemmas.Pattern.Split.Basic
+import Init.Data.String.Lemmas.Pattern.String.ForwardSearcher
+import Init.Data.ToString.Basic
+import Init.Data.Zero
+import Init.GetElem
+import Init.Prelude
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Finsupp.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+import Mathlib.Algebra.Group.Basic
+import Mathlib.Algebra.Group.Hom.Basic
+import Mathlib.Algebra.Group.Int.Defs
+import Mathlib.Algebra.Group.Pi.Basic
+import Mathlib.Algebra.Notation.Pi.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+import Mathlib.Data.Countable.Basic
+import Mathlib.Data.Fin.Tuple.Basic
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Finset.Basic
+import Mathlib.Data.Finset.Image
+import Mathlib.Data.Fintype.Basic
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Fintype.OfMap
+import Mathlib.Data.Fintype.Order
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Data.Int.Lemmas
+import Mathlib.Data.List.Basic
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Option.Basic
+import Mathlib.Data.PNat.Basic
+import Mathlib.Data.Set.Basic
+import Mathlib.Data.Set.Finite.Basic
+import Mathlib.Data.Set.Insert
+import Mathlib.Data.String.Basic
+import Mathlib.Logic.Relation
+import Mathlib.Tactic
+import Mathlib.Tactic.DeriveFintype
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fup.G4Rows
+
+open Tile.Construction.Passes.Lift.Lift1J (Parity)
+
+open Tile.Construction.Passes.Fup.TemplateTables (FLab idS)
+
+open Tile.Construction.Passes.Fup.TypedFamily (FupLab templates0 fupRows passLab nextLab fanRowT)
+
+open Tile.Construction.Passes.Fup.G4Codec (enc enc0 dec0 isLaunch parityBit)
+
+open Tile.Construction.Passes.Fup.G4LabCensus (OccF)
+
+open Tile.Construction.Passes.Fup.G4Length (templates0_length)
+
+open Tile.Construction.Passes.Fup.PieceGenerated (TileRow)
+
+open Tile.Construction.Passes.Lift.Lft1Route (RouteKey)
+
+theorem bucketG_shift (j r i e : ℕ) (hj : j < 9) (hr : r < 876) (hu : c0 r i ≠ 0)
+    (hju : j < 8 ∨ c0 r i ≤ 876) (hexc : ∀ r', r' < 876 → c0 r' e ≠ c0 r i + 876) :
+    bucketG e (c0 r i + 876 * j) = (bucketG e (c0 r i)).map (· + 876 * j) := by sorry
+
+end G4Rows
+
+end Fup
+
+end Passes
+
+end Construction
+
+end Tile

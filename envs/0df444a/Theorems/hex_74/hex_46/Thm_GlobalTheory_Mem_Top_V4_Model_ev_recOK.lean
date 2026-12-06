@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_46.Thm_GlobalTheory_Mem_Top_V4_Model_ev_recOK
 -- name    : GlobalTheory.Mem.Top.V4.Model.ev_recOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:12.808106+00:00
 -- url     : https://prove2.me/theorems/7446b39e-e33e-591b-9867-887fb1602c3d

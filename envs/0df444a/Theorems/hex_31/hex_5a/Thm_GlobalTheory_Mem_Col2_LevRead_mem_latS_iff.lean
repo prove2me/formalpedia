@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5a.Thm_GlobalTheory_Mem_Col2_LevRead_mem_latS_iff
 -- name    : GlobalTheory.Mem.Col2.LevRead.mem_latS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:46.557609+00:00
 -- url     : https://prove2.me/theorems/315ac861-35de-50de-b6b8-779e03bc7c64

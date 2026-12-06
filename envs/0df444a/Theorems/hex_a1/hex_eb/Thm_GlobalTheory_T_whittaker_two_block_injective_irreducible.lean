@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_eb.Thm_GlobalTheory_T_whittaker_two_block_injective_irreducible
 -- name    : GlobalTheory.T.whittaker_two_block_injective_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:10:15.026402+00:00
 -- url     : https://prove2.me/theorems/a1eb9573-9ad9-5032-bf65-86da2b4d45a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_27.Thm_GlobalTheory_T_typePart_le_eigensystemPart_principalLevel
 -- name    : GlobalTheory.T.typePart_le_eigensystemPart_principalLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:41:08.086831+00:00
 -- url     : https://prove2.me/theorems/9d277828-e320-56c2-8b3a-49f4f8b20072

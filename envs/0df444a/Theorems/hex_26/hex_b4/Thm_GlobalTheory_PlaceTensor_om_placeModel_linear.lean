@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b4.Thm_GlobalTheory_PlaceTensor_om_placeModel_linear
 -- name    : GlobalTheory.PlaceTensor.om_placeModel_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:18.000573+00:00
 -- url     : https://prove2.me/theorems/26b4876d-b99e-5158-a9cc-e560faf1e57e

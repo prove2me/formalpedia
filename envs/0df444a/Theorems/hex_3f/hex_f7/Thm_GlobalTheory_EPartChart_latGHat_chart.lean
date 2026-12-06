@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f7.Thm_GlobalTheory_EPartChart_latGHat_chart
 -- name    : GlobalTheory.EPartChart.latGHat_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:20.556433+00:00
 -- url     : https://prove2.me/theorems/3ff73070-5b0c-5e46-99d4-76f9948ef30b

@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.MeanPeriodClosed.meanPeriod
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-05T19:48:18.132492+00:00
+-- url     : https://prove2.me/submissions/3ab9f995-bd27-4186-ac0e-1b10cb84f9ce
+
+import Mathlib
+import Definitions.hex_ae.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement
+import Definitions.hex_d5.hex_72.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_TopPlaceLogTheta
+import Definitions.hex_ef.hex_39.Def_Formalism_LocalToGlobal_GlobalTheory_GL3_CubicFields_PeriodRelations_Period
+import Definitions.hex_e0.hex_07.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_MeanLogPeriodConjugatesEqChowlaSelberg
+import Definitions.hex_d6.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InducedTypeThetaGenusOnePermutes
+import Definitions.hex_ac.hex_72.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ExistsPowPrincipalFractionalIdeal
+import Definitions.hex_b1.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanLogPeriodChowlaSelberg
+import Theorems.hex_de.hex_74.Thm_GlobalTheory_MeanPeriodClosed_meanPeriodAt
+import Theorems.hex_65.hex_de.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_absNorm_inv_mul_different
+import Theorems.hex_58.hex_2f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_b_spec
+import Theorems.hex_f3.hex_1f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_finrank_E
+import Theorems.hex_4b.hex_4f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_finrank_K
+import Theorems.hex_39.hex_21.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_meanLogOm_eq
+import Theorems.hex_ee.hex_6b.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_sqrt_sq
+import Theorems.hex_df.hex_2c.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_discr_K
+import Theorems.hex_80.hex_1e.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_discriminant_mod_four
+import Theorems.hex_66.hex_47.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_natAbs_discr_eq
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.MeanPeriodClosed
+open NumberField Formalism.BasicNotions
+open Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5 (brN br_meanLogOm_eq br_b_spec absNorm_inv_mul_different natAbs_discr_eq
+  discr_K discriminant_mod_four br_sqrt_sq br_finrank_K br_finrank_E)
+namespace GlobalTheory.MeanPeriodClosed
+theorem _root_.solution : GlobalTheory.IndefiniteRowSideFullHecke.MeanPeriodLogarithms.MeanPeriod :=
+  fun D cc δ hcc hδ => meanPeriodAt D cc δ hcc hδ
+end GlobalTheory.MeanPeriodClosed

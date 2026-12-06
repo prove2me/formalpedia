@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_05.Thm_GlobalTheory_T_theta_cocycle_product_of_rational_unipotents
 -- name    : GlobalTheory.T.theta_cocycle_product_of_rational_unipotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:03.791287+00:00
 -- url     : https://prove2.me/theorems/ab050a45-03cb-5145-9bc9-2a9abdc4fe43

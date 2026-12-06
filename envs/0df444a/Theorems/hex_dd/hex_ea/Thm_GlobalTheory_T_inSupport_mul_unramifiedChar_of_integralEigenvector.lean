@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ea.Thm_GlobalTheory_T_inSupport_mul_unramifiedChar_of_integralEigenvector
 -- name    : GlobalTheory.T.inSupport_mul_unramifiedChar_of_integralEigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:45:36.161254+00:00
 -- url     : https://prove2.me/theorems/ddea6d7c-993a-55e4-b79b-e87a738ae29e

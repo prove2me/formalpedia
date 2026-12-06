@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3a.Thm_GlobalTheory_T_mean_primitiveSublattices_genus_definiteLattice
 -- name    : GlobalTheory.T.mean_primitiveSublattices_genus_definiteLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:24.484755+00:00
 -- url     : https://prove2.me/theorems/e53aa50c-2499-53d9-bae7-39c5c843b2ac

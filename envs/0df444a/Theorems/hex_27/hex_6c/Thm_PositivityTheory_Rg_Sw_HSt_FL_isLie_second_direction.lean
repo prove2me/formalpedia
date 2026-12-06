@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6c.Thm_PositivityTheory_Rg_Sw_HSt_FL_isLie_second_direction
 -- name    : PositivityTheory.Rg.Sw.HSt.FL.isLie_second_direction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:58:57.023804+00:00
 -- url     : https://prove2.me/theorems/276c2463-510b-55d8-bc72-37a617f01ac2

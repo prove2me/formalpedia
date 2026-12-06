@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9f.Thm_GlobalTheory_T_stabilizer_transitive_adelic_unit_length_vectors
 -- name    : GlobalTheory.T.stabilizer_transitive_adelic_unit_length_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:58.168211+00:00
 -- url     : https://prove2.me/theorems/939f7c58-7b3c-561b-9e38-5d4cd627e936

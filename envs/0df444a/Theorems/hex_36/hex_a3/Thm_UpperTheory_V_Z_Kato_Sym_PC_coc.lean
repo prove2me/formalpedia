@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_UpperTheory_V_Z_Kato_Sym_PC_coc
 -- name    : UpperTheory.V.Z.Kato.Sym.PC.coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:14:27.807378+00:00
 -- url     : https://prove2.me/theorems/36a334aa-b22e-57a3-9a2f-aa5b61546795

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f1.Thm_GlobalTheory_TwistFactorCompare_twistFactorAt_of_closed
 -- name    : GlobalTheory.TwistFactorCompare.twistFactorAt_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:20:12.80304+00:00
 -- url     : https://prove2.me/theorems/15f1582d-d2e4-5572-a795-598ef3acec3c

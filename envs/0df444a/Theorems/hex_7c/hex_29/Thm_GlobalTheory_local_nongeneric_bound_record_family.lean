@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_29.Thm_GlobalTheory_local_nongeneric_bound_record_family
 -- name    : GlobalTheory.local_nongeneric_bound_record_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:31:07.323909+00:00
 -- url     : https://prove2.me/theorems/7c296b49-56e7-52ba-b460-1825d256adfa

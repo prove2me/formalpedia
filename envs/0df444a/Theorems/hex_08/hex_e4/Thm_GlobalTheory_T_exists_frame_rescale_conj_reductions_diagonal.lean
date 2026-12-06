@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e4.Thm_GlobalTheory_T_exists_frame_rescale_conj_reductions_diagonal
 -- name    : GlobalTheory.T.exists_frame_rescale_conj_reductions_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:02.284814+00:00
 -- url     : https://prove2.me/theorems/08e43f0c-3f8d-569f-8f2b-bb8d08a93ca6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ab.Thm_GlobalTheory_T_totalMass_integralLattices_bounded_det_line
 -- name    : GlobalTheory.T.totalMass_integralLattices_bounded_det_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:30.167747+00:00
 -- url     : https://prove2.me/theorems/f2ab3c32-2d3c-54ee-8bba-a3647fe13469

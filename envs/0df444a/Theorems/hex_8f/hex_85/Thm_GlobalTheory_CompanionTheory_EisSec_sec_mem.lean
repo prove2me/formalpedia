@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_85.Thm_GlobalTheory_CompanionTheory_EisSec_sec_mem
 -- name    : GlobalTheory.CompanionTheory.EisSec.sec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:25:11.021827+00:00
 -- url     : https://prove2.me/theorems/8f85720f-2f9e-5c61-9bf2-db8ae4bf27f7

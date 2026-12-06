@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a0.Thm_GlobalTheory_TopInv_PhiQ_add
 -- name    : GlobalTheory.TopInv.PhiQ_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:28:20.949676+00:00
 -- url     : https://prove2.me/theorems/8aa0c16c-d60e-56bc-987c-663ff93814ad

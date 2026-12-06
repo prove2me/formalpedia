@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_13.Thm_GlobalTheory_RayRootOfUnity_absNorm_modEq_one
 -- name    : GlobalTheory.RayRootOfUnity.absNorm_modEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:33.714416+00:00
 -- url     : https://prove2.me/theorems/2f131435-b625-5db7-9e2c-2630d63854dd

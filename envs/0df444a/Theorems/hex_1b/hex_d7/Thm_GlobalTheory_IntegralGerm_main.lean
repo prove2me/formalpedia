@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d7.Thm_GlobalTheory_IntegralGerm_main
 -- name    : GlobalTheory.IntegralGerm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:13:13.009728+00:00
 -- url     : https://prove2.me/theorems/1bd760e3-b20c-5ab6-9f63-3e311808bd68

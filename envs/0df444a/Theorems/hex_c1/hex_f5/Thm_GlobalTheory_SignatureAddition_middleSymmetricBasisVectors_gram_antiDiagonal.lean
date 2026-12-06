@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f5.Thm_GlobalTheory_SignatureAddition_middleSymmetricBasisVectors_gram_antiDiagonal
 -- name    : GlobalTheory.SignatureAddition.middleSymmetricBasisVectors_gram_antiDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:35.23255+00:00
 -- url     : https://prove2.me/theorems/c1f5ab74-ff8b-5f18-a4b8-19f6dc97e51b

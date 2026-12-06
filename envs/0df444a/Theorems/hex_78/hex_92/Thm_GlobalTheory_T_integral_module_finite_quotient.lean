@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_92.Thm_GlobalTheory_T_integral_module_finite_quotient
 -- name    : GlobalTheory.T.integral_module_finite_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:22.08336+00:00
 -- url     : https://prove2.me/theorems/78929042-cad9-51b4-9345-14ebdb521531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_96.Thm_GlobalTheory_FrameThetaCompare_base_psi_levi_lower_bound
 -- name    : GlobalTheory.FrameThetaCompare.base_psi_levi_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:07:06.992171+00:00
 -- url     : https://prove2.me/theorems/1f961245-4ee7-5a7f-ac79-6de142e66176

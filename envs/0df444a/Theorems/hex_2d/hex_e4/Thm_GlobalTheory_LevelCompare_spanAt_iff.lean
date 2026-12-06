@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e4.Thm_GlobalTheory_LevelCompare_spanAt_iff
 -- name    : GlobalTheory.LevelCompare.spanAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:28.69913+00:00
 -- url     : https://prove2.me/theorems/2de4f6a6-da11-5047-b04f-d1954bc10e44

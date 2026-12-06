@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_28.Thm_GlobalTheory_MtIn_exists_weight_of_coefMap
 -- name    : GlobalTheory.MtIn.exists_weight_of_coefMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:15.874599+00:00
 -- url     : https://prove2.me/theorems/22288b9e-31e1-55f3-87b9-72b447872fd5

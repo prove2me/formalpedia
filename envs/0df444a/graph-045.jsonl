@@ -9249,7 +9249,7 @@
 {"parent": "RTStringIndex.Main.lemma_1", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
 {"parent": "RTStringIndex.Main.lemma_10", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
 {"parent": "RTStringIndex.Main.lemma_2", "child": "RTStringIndex_Main_PST", "via": ["statement"]}
-{"parent": "RTStringIndex.Main.lemma_3", "child": "RTStringIndex_Main_SuffixTree", "via": ["statement"]}
+{"parent": "RTStringIndex.Main.lemma_3", "child": "RTStringIndex_Main_SuffixTree", "via": ["solution", "statement"]}
 {"parent": "RTStringIndex.Main.lemma_4", "child": "RTStringIndex_Main_Leaves", "via": ["statement"]}
 {"parent": "RTStringIndex.Main.lemma_6", "child": "RTStringIndex_Main_Leaves", "via": ["statement"]}
 {"parent": "RTStringIndex.Main.lemma_8", "child": "RTStringIndex_Main_SuffixTree", "via": ["statement"]}
@@ -73715,10 +73715,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.val_constGen", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ConstGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.val_constGen", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_GenMove", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.val_constGen", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_OneCHyp", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_TateTransport", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_OneCHyp", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_TateTransport", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.weil_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.Cchi_nonneg", "child": "ReciprocityTheory.ChartRestriction.G.I2.rd_nonneg", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.Cchi_nonneg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GaussianTailBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.Cchi_nonneg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_HfEqInner", "via": ["solution", "statement"]}

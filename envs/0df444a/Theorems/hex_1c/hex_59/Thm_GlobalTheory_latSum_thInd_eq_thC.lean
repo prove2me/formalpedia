@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_59.Thm_GlobalTheory_latSum_thInd_eq_thC
 -- name    : GlobalTheory.latSum_thInd_eq_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:46:17.717338+00:00
 -- url     : https://prove2.me/theorems/1c59c090-7989-5243-9158-7aab98b8c060

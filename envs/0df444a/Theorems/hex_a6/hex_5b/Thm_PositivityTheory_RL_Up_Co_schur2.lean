@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5b.Thm_PositivityTheory_RL_Up_Co_schur2
 -- name    : PositivityTheory.RL.Up.Co.schur2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:15.049945+00:00
 -- url     : https://prove2.me/theorems/a65bb66a-97ef-5023-94c9-450cf4d799d8

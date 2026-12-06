@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5b.Thm_GlobalTheory_HWL_exists_hw_fon_cmp_ties
 -- name    : GlobalTheory.HWL.exists_hw_fon_cmp_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:13:04.749267+00:00
 -- url     : https://prove2.me/theorems/685bd3d3-8580-5a07-9864-07ac62e859b2

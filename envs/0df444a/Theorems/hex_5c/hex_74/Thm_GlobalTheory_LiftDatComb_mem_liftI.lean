@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_74.Thm_GlobalTheory_LiftDatComb_mem_liftI
 -- name    : GlobalTheory.LiftDatComb.mem_liftI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:11.417912+00:00
 -- url     : https://prove2.me/theorems/5c745a7c-317b-5df1-b895-7f47daac94ea

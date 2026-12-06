@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_36.Thm_GlobalTheory_ImageHeightUnique_isImageHeight_unique
 -- name    : GlobalTheory.ImageHeightUnique.isImageHeight_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:18:02.769938+00:00
 -- url     : https://prove2.me/theorems/9a36224e-9f44-5706-bdd2-ced2554dd94c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6f.Thm_GlobalTheory_St_G_MHat_embA_injective
 -- name    : GlobalTheory.St.G.MHat.embA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:49:13.797511+00:00
 -- url     : https://prove2.me/theorems/f96fcc87-9992-5b20-951a-07b5dc9d42e2

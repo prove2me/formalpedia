@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_74.Thm_GlobalTheory_MeanPeriodClosed_meanPeriodAt
 -- name    : GlobalTheory.MeanPeriodClosed.meanPeriodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:15.809791+00:00
 -- url     : https://prove2.me/theorems/de74208c-cf6f-55f6-810f-1091195ba040

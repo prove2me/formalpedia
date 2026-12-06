@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8d.Thm_Formalism_L2_SG_Closed_volume_determined_of_chart
 -- name    : Formalism.L2.SG.Closed.volume_determined_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:33:52.344047+00:00
 -- url     : https://prove2.me/theorems/648d1651-79a1-58b3-886c-24e16bb46dba

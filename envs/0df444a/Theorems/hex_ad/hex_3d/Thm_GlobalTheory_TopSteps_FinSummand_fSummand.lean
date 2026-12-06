@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3d.Thm_GlobalTheory_TopSteps_FinSummand_fSummand
 -- name    : GlobalTheory.TopSteps.FinSummand.fSummand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:29:56.11485+00:00
 -- url     : https://prove2.me/theorems/ad3dfe21-a531-589f-890c-094222b21e0a

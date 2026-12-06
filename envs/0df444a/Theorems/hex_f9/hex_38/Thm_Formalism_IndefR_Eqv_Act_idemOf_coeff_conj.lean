@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_38.Thm_Formalism_IndefR_Eqv_Act_idemOf_coeff_conj
 -- name    : Formalism.IndefR.Eqv.Act.idemOf_coeff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:14:38.615322+00:00
 -- url     : https://prove2.me/theorems/f938d3c7-a4a8-5c3b-8f23-ba40dd48a6f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_63.Thm_GlobalTheory_PlaceLetters_emb_mem_Kur
 -- name    : GlobalTheory.PlaceLetters.emb_mem_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:51:41.040966+00:00
 -- url     : https://prove2.me/theorems/ca63e042-4bc5-5e2c-ace3-245d03c1f34b

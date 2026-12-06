@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_GlobalTheory_T_twistedConj_iff_mul_norm_invAlg
 -- name    : GlobalTheory.T.twistedConj_iff_mul_norm_invAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:28.105102+00:00
 -- url     : https://prove2.me/theorems/c1dc9a33-7b05-56ee-be8c-ff6bda43c5f9

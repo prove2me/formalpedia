@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d8.Thm_GlobalTheory_T_tensorLattice_inertPlace_selfDual
 -- name    : GlobalTheory.T.tensorLattice_inertPlace_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:53:17.727249+00:00
 -- url     : https://prove2.me/theorems/bed89cc9-0b99-5185-aeb5-fcac6f4b4fd5

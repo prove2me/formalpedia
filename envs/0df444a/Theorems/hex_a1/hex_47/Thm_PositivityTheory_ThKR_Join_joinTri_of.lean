@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_47.Thm_PositivityTheory_ThKR_Join_joinTri_of
 -- name    : PositivityTheory.ThKR.Join.joinTri_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:28:20.015487+00:00
 -- url     : https://prove2.me/theorems/a14736a2-c29e-56dc-b588-ef6ed814ec1d

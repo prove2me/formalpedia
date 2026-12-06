@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f8.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_ramified_lattice_of_slope_and_length
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_slope_and_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:31:30.23923+00:00
 -- url     : https://prove2.me/theorems/7ef8acb3-108d-4965-8470-b5c253cbdf38

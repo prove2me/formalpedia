@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_27.Thm_GlobalTheory_T_levelDatumVector_eq_theta_of_testFunction
 -- name    : GlobalTheory.T.levelDatumVector_eq_theta_of_testFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:29:00.564556+00:00
 -- url     : https://prove2.me/theorems/522743b0-cf48-5777-8f2f-70c3b329b78a

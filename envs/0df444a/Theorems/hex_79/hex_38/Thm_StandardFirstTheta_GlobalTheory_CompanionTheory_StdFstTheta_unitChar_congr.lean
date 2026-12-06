@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_38.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_unitChar_congr
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.unitChar_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:34.785212+00:00
 -- url     : https://prove2.me/theorems/79383926-cade-5070-8927-3526bf8123c9

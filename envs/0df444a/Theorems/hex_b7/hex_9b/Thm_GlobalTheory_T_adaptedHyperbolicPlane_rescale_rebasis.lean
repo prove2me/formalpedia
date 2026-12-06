@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9b.Thm_GlobalTheory_T_adaptedHyperbolicPlane_rescale_rebasis
 -- name    : GlobalTheory.T.adaptedHyperbolicPlane_rescale_rebasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:32.362754+00:00
 -- url     : https://prove2.me/theorems/b79b31ae-61a0-5b5a-9073-ec5e80e153a5

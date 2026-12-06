@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ec.Thm_GlobalTheory_EisCont_exists_isLevel
 -- name    : GlobalTheory.EisCont.exists_isLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:43.482407+00:00
 -- url     : https://prove2.me/theorems/b4ec89bf-2abc-561c-8c6e-dda8b6f15e9f

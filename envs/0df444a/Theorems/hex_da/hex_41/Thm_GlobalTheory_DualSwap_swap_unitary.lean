@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_41.Thm_GlobalTheory_DualSwap_swap_unitary
 -- name    : GlobalTheory.DualSwap.swap_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:34:42.305497+00:00
 -- url     : https://prove2.me/theorems/da41315a-9fa7-5cc7-9325-70127d8b4bc2

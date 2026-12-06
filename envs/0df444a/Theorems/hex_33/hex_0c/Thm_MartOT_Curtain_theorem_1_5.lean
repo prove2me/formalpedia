@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0c.Thm_MartOT_Curtain_theorem_1_5
 -- name    : MartOT.Curtain.theorem_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:20:28.934549+00:00
 -- url     : https://prove2.me/theorems/330cdc4c-305b-4452-a0cd-f545d853ca6f

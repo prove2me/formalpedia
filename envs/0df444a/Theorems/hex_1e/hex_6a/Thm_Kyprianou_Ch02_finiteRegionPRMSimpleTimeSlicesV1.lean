@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6a.Thm_Kyprianou_Ch02_finiteRegionPRMSimpleTimeSlicesV1
 -- name    : Kyprianou.Ch02.finiteRegionPRMSimpleTimeSlicesV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:49:39.162784+00:00
 -- url     : https://prove2.me/theorems/1e6a537c-8273-4b74-be0a-88882a42de7a

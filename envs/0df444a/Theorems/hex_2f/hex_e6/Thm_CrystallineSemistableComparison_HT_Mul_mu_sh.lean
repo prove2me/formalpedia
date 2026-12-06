@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e6.Thm_CrystallineSemistableComparison_HT_Mul_mu_sh
 -- name    : CrystallineSemistableComparison.HT.Mul.mu_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:20.262216+00:00
 -- url     : https://prove2.me/theorems/2fe69d89-9210-56d9-9572-ec549bd74d3c

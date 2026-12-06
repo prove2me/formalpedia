@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_60.Thm_GlobalTheory_ColNorms_MovedDatum_omPhi_locSmall
 -- name    : GlobalTheory.ColNorms.MovedDatum.omPhi_locSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:27:09.947204+00:00
 -- url     : https://prove2.me/theorems/566090ff-d798-562d-8c8b-2fb1b0ca8694

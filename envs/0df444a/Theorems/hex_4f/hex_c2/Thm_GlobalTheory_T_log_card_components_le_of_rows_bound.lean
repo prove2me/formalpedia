@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c2.Thm_GlobalTheory_T_log_card_components_le_of_rows_bound
 -- name    : GlobalTheory.T.log_card_components_le_of_rows_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:27.471279+00:00
 -- url     : https://prove2.me/theorems/4fc246e9-524f-5421-8899-2d56036016f3

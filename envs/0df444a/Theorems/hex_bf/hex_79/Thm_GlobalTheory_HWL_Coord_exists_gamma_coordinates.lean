@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_79.Thm_GlobalTheory_HWL_Coord_exists_gamma_coordinates
 -- name    : GlobalTheory.HWL.Coord.exists_gamma_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:51:50.874081+00:00
 -- url     : https://prove2.me/theorems/bf793336-f0b9-5e64-b409-2ed21f9ea2e6

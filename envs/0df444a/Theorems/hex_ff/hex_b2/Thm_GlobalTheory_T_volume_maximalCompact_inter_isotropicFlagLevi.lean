@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b2.Thm_GlobalTheory_T_volume_maximalCompact_inter_isotropicFlagLevi
 -- name    : GlobalTheory.T.volume_maximalCompact_inter_isotropicFlagLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:23.330531+00:00
 -- url     : https://prove2.me/theorems/ffb22cab-b0a7-55d8-870d-597006d4b6d7

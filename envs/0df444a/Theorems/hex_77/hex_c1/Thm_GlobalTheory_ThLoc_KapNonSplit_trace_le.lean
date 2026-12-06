@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c1.Thm_GlobalTheory_ThLoc_KapNonSplit_trace_le
 -- name    : GlobalTheory.ThLoc.KapNonSplit.trace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:01.248493+00:00
 -- url     : https://prove2.me/theorems/77c1a02f-faf7-549d-8f16-ca3eafbda024

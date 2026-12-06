@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c0.Thm_GlobalTheory_T_principallyPolarizedAbelianVariety_potentialSemiAbelianModel
 -- name    : GlobalTheory.T.principallyPolarizedAbelianVariety_potentialSemiAbelianModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:09.892275+00:00
 -- url     : https://prove2.me/theorems/efc04624-f299-5e15-a799-06b77deb93a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_11.Thm_GlobalTheory_CompanionTheory_SW_IsoCount_mean_isotropic_count_le
 -- name    : GlobalTheory.CompanionTheory.SW.IsoCount.mean_isotropic_count_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:25:31.700175+00:00
 -- url     : https://prove2.me/theorems/2c111175-dd6e-5fd4-8f7c-d09ca4db1637

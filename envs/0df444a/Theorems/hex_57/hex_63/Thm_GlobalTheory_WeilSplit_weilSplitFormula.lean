@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_63.Thm_GlobalTheory_WeilSplit_weilSplitFormula
 -- name    : GlobalTheory.WeilSplit.weilSplitFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:59.79446+00:00
 -- url     : https://prove2.me/theorems/5763b605-d074-5762-b064-e2de285d2a59

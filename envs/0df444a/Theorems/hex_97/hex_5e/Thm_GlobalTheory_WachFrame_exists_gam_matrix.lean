@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5e.Thm_GlobalTheory_WachFrame_exists_gam_matrix
 -- name    : GlobalTheory.WachFrame.exists_gam_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:22.609316+00:00
 -- url     : https://prove2.me/theorems/975efcb5-6221-5352-8d59-ac32fb495785

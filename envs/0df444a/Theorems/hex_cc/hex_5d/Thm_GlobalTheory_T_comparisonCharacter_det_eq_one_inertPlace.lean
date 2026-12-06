@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5d.Thm_GlobalTheory_T_comparisonCharacter_det_eq_one_inertPlace
 -- name    : GlobalTheory.T.comparisonCharacter_det_eq_one_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:30:16.72549+00:00
 -- url     : https://prove2.me/theorems/cc5d00f0-5504-535b-a8dc-684f73dbba2a

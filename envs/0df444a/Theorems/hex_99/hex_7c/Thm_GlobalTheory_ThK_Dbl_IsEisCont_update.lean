@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7c.Thm_GlobalTheory_ThK_Dbl_IsEisCont_update
 -- name    : GlobalTheory.ThK.Dbl.IsEisCont.update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:35:25.389014+00:00
 -- url     : https://prove2.me/theorems/997cf042-2d54-5fb4-8fe7-861304f7e3dd

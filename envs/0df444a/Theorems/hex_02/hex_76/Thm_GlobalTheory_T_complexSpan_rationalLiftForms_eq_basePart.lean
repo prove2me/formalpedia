@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_76.Thm_GlobalTheory_T_complexSpan_rationalLiftForms_eq_basePart
 -- name    : GlobalTheory.T.complexSpan_rationalLiftForms_eq_basePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:46:32.89552+00:00
 -- url     : https://prove2.me/theorems/027680cd-9144-5f0d-bed4-250253323464

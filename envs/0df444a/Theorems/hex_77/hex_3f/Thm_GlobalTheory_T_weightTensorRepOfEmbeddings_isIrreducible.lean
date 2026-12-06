@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3f.Thm_GlobalTheory_T_weightTensorRepOfEmbeddings_isIrreducible
 -- name    : GlobalTheory.T.weightTensorRepOfEmbeddings_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:24.403555+00:00
 -- url     : https://prove2.me/theorems/773f04c8-a202-56ca-9512-d4efddf48158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b7.Thm_GlobalTheory_ThK_PolynomialMatching_polMatchOn_insert
 -- name    : GlobalTheory.ThK.PolynomialMatching.polMatchOn_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:12:56.859149+00:00
 -- url     : https://prove2.me/theorems/ddb75c3d-2afa-559c-aa5b-fb1e6c387986

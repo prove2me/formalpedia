@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_51.Thm_GlobalTheory_VolumeIndep_isoPair_of_isometry
 -- name    : GlobalTheory.VolumeIndep.isoPair_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:36.542913+00:00
 -- url     : https://prove2.me/theorems/cd51918e-9b4c-5709-aa92-f4e71bfcfd45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d3.Thm_Formalism_L2_DIV_colInX_ok
 -- name    : Formalism.L2.DIV.colInX_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:23:56.200312+00:00
 -- url     : https://prove2.me/theorems/b8d33b8a-b868-5652-8f5a-b7657837de20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_21.Thm_GlobalTheory_BCT_Peel_levOp_split
 -- name    : GlobalTheory.BCT.Peel.levOp_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:41:40.975482+00:00
 -- url     : https://prove2.me/theorems/7821bc97-d583-555f-b41b-1e2b1ab9de8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c1.Thm_GlobalTheory_T_equivFramesSameSecondLatticeFiber_proof
 -- name    : GlobalTheory.T.equivFramesSameSecondLatticeFiber_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:44:50.671982+00:00
 -- url     : https://prove2.me/theorems/07c17475-77de-5e33-933c-52d29c52c9bd

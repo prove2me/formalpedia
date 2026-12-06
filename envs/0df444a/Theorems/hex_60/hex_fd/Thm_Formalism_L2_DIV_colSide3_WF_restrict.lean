@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fd.Thm_Formalism_L2_DIV_colSide3_WF_restrict
 -- name    : Formalism.L2.DIV.colSide3_WF_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:04.186708+00:00
 -- url     : https://prove2.me/theorems/60fd505e-d548-575b-b925-b40888aa2e41

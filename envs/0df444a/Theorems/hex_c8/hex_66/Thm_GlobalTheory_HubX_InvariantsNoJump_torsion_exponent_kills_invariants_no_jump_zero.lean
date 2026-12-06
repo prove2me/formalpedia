@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_66.Thm_GlobalTheory_HubX_InvariantsNoJump_torsion_exponent_kills_invariants_no_jump_zero
 -- name    : GlobalTheory.HubX.InvariantsNoJump.torsion_exponent_kills_invariants_no_jump_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:37.888941+00:00
 -- url     : https://prove2.me/theorems/c866ba79-eee6-59d2-b8fa-82f0b5d21ecb

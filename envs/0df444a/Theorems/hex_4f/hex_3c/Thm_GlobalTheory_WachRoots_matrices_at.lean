@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3c.Thm_GlobalTheory_WachRoots_matrices_at
 -- name    : GlobalTheory.WachRoots.matrices_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:46.402478+00:00
 -- url     : https://prove2.me/theorems/4f3c651d-de68-5f75-b9ed-f27b5857cae8

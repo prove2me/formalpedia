@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bf.Thm_CrystallineSemistableComparison_HT_etMapP
 -- name    : CrystallineSemistableComparison.HT.etMapP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:34.132238+00:00
 -- url     : https://prove2.me/theorems/dfbf1823-8a9a-52d8-9901-fd2406d04631

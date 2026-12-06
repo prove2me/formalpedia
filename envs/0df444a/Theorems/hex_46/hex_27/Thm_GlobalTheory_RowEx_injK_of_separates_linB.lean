@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_27.Thm_GlobalTheory_RowEx_injK_of_separates_linB
 -- name    : GlobalTheory.RowEx.injK_of_separates_linB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:18:00.474916+00:00
 -- url     : https://prove2.me/theorems/4627e9cb-050d-5581-8b8f-84057faec95d

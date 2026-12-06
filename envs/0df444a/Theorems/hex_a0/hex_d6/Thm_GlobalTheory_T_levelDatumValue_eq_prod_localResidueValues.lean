@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d6.Thm_GlobalTheory_T_levelDatumValue_eq_prod_localResidueValues
 -- name    : GlobalTheory.T.levelDatumValue_eq_prod_localResidueValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:17.89012+00:00
 -- url     : https://prove2.me/theorems/a0d6d690-4cae-5f52-8eb7-fead3388756f

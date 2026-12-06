@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_trivMod_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.trivMod_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:55.549798+00:00
 -- url     : https://prove2.me/theorems/40b434c5-8e8d-55ba-a42a-1f671167ce5c

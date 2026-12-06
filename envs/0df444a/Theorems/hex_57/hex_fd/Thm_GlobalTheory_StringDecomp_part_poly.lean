@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fd.Thm_GlobalTheory_StringDecomp_part_poly
 -- name    : GlobalTheory.StringDecomp.part_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:08.577611+00:00
 -- url     : https://prove2.me/theorems/57fdf545-59c4-5baa-a4f0-7085d872f1b4

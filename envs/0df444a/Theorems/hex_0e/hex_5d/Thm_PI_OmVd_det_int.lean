@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5d.Thm_PI_OmVd_det_int
 -- name    : PI.OmVd.det_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:32:32.529828+00:00
 -- url     : https://prove2.me/theorems/0e5df51a-0c59-515e-87dc-8e53d09317d6

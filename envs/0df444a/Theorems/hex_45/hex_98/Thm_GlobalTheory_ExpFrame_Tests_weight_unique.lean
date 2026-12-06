@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_98.Thm_GlobalTheory_ExpFrame_Tests_weight_unique
 -- name    : GlobalTheory.ExpFrame.Tests.weight_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:30.979323+00:00
 -- url     : https://prove2.me/theorems/4598fc7c-d21a-5a41-b99a-14c761562319

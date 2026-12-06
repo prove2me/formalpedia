@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fd.Thm_GlobalTheory_VB_dualMap_sum
 -- name    : GlobalTheory.VB.dualMap_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:27.262723+00:00
 -- url     : https://prove2.me/theorems/76fd2601-60d8-5001-b872-21f0c1b44b97

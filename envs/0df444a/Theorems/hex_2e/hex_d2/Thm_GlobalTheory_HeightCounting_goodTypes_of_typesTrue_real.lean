@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d2.Thm_GlobalTheory_HeightCounting_goodTypes_of_typesTrue_real
 -- name    : GlobalTheory.HeightCounting.goodTypes_of_typesTrue_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:41:14.892947+00:00
 -- url     : https://prove2.me/theorems/2ed27588-c699-519b-9b0d-d6d9897821b2

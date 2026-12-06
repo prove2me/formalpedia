@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_00.Thm_Formalism_L2_GlobalTheoryTheory_Br_lamSym_blk
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.lamSym_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:57:55.147185+00:00
 -- url     : https://prove2.me/theorems/8800b56c-1aed-58ce-958a-d4e4565f63ab

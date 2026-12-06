@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_23.Thm_GlobalTheory_ThetaRuleValue_evI_baseChange
 -- name    : GlobalTheory.ThetaRuleValue.evI_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:52.568506+00:00
 -- url     : https://prove2.me/theorems/0623d88b-77f9-50e1-ac2c-c5336c95c248

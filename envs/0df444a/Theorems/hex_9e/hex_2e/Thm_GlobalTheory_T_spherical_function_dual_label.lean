@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2e.Thm_GlobalTheory_T_spherical_function_dual_label
 -- name    : GlobalTheory.T.spherical_function_dual_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:41.014187+00:00
 -- url     : https://prove2.me/theorems/9e2e2143-4ed9-5dd3-ba8a-6363ef64e810

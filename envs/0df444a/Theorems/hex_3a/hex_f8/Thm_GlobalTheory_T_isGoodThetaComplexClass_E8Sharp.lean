@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f8.Thm_GlobalTheory_T_isGoodThetaComplexClass_E8Sharp
 -- name    : GlobalTheory.T.isGoodThetaComplexClass_E8Sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:54:35.354154+00:00
 -- url     : https://prove2.me/theorems/3af8188b-e235-5272-8fbe-5863de6c8278

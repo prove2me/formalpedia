@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_CrystallineSemistableComparison_HT_HomP_genB
 -- name    : CrystallineSemistableComparison.HT.HomP.genB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:21.455173+00:00
 -- url     : https://prove2.me/theorems/7e9fe0ea-f465-504d-bf3a-4166922d98d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fa.Thm_GlobalTheory_SerSys_Bridge_serLoc_of
 -- name    : GlobalTheory.SerSys.Bridge.serLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:10.142824+00:00
 -- url     : https://prove2.me/theorems/42fa1f69-be53-5105-8980-5eee1b40f6a0

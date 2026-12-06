@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ae.Thm_GlobalTheory_T_levi_log_modulus_vector
 -- name    : GlobalTheory.T.levi_log_modulus_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:12:35.234522+00:00
 -- url     : https://prove2.me/theorems/7faefd54-8bb3-59bc-81b7-47de58b184d7

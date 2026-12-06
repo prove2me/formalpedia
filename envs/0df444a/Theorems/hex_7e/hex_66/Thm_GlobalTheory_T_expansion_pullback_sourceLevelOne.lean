@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_66.Thm_GlobalTheory_T_expansion_pullback_sourceLevelOne
 -- name    : GlobalTheory.T.expansion_pullback_sourceLevelOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:44.260013+00:00
 -- url     : https://prove2.me/theorems/7e669aab-5f79-52ef-88cb-b1140eabee0f

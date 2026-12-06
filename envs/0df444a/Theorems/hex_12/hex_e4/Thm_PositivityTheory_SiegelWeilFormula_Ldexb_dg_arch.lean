@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e4.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_dg_arch
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.dg_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:14.048079+00:00
 -- url     : https://prove2.me/theorems/12e438dd-079c-5f62-b7f1-ff6067fd22d9

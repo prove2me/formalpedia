@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8f.Thm_GlobalTheory_BKLim_CrLimit_isCr_of_link
 -- name    : GlobalTheory.BKLim.CrLimit.isCr_of_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:15.133675+00:00
 -- url     : https://prove2.me/theorems/a08f4b68-2ed8-565b-86bb-f8d39a7ee211

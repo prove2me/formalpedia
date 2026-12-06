@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cf.Thm_GlobalTheory_St_G_Proj_T_sub_mem
 -- name    : GlobalTheory.St.G.Proj.T_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:38.917485+00:00
 -- url     : https://prove2.me/theorems/4fcf4132-7663-5297-919f-a2224f76e6c0

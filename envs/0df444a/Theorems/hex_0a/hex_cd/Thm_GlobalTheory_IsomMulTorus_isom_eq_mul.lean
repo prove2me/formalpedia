@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cd.Thm_GlobalTheory_IsomMulTorus_isom_eq_mul
 -- name    : GlobalTheory.IsomMulTorus.isom_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:15.7277+00:00
 -- url     : https://prove2.me/theorems/0acde6eb-89dc-57c3-ab01-cb7ccccf3aa5

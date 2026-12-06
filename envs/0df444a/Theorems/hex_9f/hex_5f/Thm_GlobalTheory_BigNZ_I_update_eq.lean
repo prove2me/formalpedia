@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5f.Thm_GlobalTheory_BigNZ_I_update_eq
 -- name    : GlobalTheory.BigNZ.I_update_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:05:04.995668+00:00
 -- url     : https://prove2.me/theorems/9f5f4a01-ceeb-57b6-9701-34373a4e247a

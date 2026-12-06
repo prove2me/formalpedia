@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d5.Thm_GlobalTheory_T_cyclicDiscriminant_lattices_form_one_genus
 -- name    : GlobalTheory.T.cyclicDiscriminant_lattices_form_one_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:29.502893+00:00
 -- url     : https://prove2.me/theorems/acd5ea8b-a8a2-59b8-babc-8e9130943d00

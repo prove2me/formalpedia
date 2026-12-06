@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e3.Thm_GlobalTheory_LKRes_ResSplit_spread
 -- name    : GlobalTheory.LKRes.ResSplit.spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:31.083696+00:00
 -- url     : https://prove2.me/theorems/96e33f1f-bab6-599b-bc92-5f1d5ee450c8

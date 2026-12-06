@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2e.Thm_GlobalTheory_GoodThetaBound_unif_of_splitModel
 -- name    : GlobalTheory.GoodThetaBound.unif_of_splitModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:41.381946+00:00
 -- url     : https://prove2.me/theorems/3b2ecc2e-a65b-54d6-a6d9-3768dec74fb9

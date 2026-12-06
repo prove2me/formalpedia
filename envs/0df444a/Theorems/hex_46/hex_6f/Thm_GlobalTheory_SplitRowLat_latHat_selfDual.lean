@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6f.Thm_GlobalTheory_SplitRowLat_latHat_selfDual
 -- name    : GlobalTheory.SplitRowLat.latHat_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:08.10275+00:00
 -- url     : https://prove2.me/theorems/466f214c-9f23-5630-b924-d16e424e667e

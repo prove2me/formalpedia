@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_55.Thm_GlobalTheory_TameInertia_integral_mem_and_valuation_lt_one
 -- name    : GlobalTheory.TameInertia.integral_mem_and_valuation_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:42.196482+00:00
 -- url     : https://prove2.me/theorems/fc553383-7b38-5fdb-b1e4-491b948ece47

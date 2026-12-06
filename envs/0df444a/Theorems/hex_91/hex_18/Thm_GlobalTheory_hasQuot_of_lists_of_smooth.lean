@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_18.Thm_GlobalTheory_hasQuot_of_lists_of_smooth
 -- name    : GlobalTheory.hasQuot_of_lists_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:00:34.084486+00:00
 -- url     : https://prove2.me/theorems/9118ffd7-cb9e-5fcf-a486-e2a8004e78ed

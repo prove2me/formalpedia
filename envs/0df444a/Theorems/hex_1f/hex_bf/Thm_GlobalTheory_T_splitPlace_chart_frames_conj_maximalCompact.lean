@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bf.Thm_GlobalTheory_T_splitPlace_chart_frames_conj_maximalCompact
 -- name    : GlobalTheory.T.splitPlace_chart_frames_conj_maximalCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:39.983739+00:00
 -- url     : https://prove2.me/theorems/1fbf4a76-07f4-58e9-b7cf-7fac03494fd8

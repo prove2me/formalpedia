@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3f.Thm_GlobalTheory_FlagZ_exists_det_lowMat_eq
 -- name    : GlobalTheory.FlagZ.exists_det_lowMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:49:10.012487+00:00
 -- url     : https://prove2.me/theorems/f23f0189-adbe-5419-8218-6744f206dba0

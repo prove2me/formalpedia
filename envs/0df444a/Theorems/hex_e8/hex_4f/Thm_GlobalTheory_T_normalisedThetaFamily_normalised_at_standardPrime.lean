@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4f.Thm_GlobalTheory_T_normalisedThetaFamily_normalised_at_standardPrime
 -- name    : GlobalTheory.T.normalisedThetaFamily_normalised_at_standardPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:46.107654+00:00
 -- url     : https://prove2.me/theorems/e84fc75c-1d29-53a5-87de-5f910fbacba0

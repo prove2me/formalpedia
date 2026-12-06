@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3a.Thm_GlobalTheory_ShellSumEqv_integrableOn_shell
 -- name    : GlobalTheory.ShellSumEqv.integrableOn_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:35:59.408524+00:00
 -- url     : https://prove2.me/theorems/2e3a5761-40b8-5c70-984d-0c5140434aa0

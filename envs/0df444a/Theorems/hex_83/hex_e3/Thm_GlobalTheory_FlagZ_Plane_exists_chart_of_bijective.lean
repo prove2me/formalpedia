@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e3.Thm_GlobalTheory_FlagZ_Plane_exists_chart_of_bijective
 -- name    : GlobalTheory.FlagZ.Plane.exists_chart_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:02.672173+00:00
 -- url     : https://prove2.me/theorems/83e30032-d64f-5eb4-a04c-2d5e2b568a0c

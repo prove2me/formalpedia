@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6c.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_kerSC_shortExact
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.kerSC_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:11.924973+00:00
 -- url     : https://prove2.me/theorems/736c2338-fbb4-5e90-b01e-79c5bc25b340

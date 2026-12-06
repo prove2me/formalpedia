@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a5.Thm_GlobalTheory_T_splitHalf_residueReduction_function_eq_frameLocal
 -- name    : GlobalTheory.T.splitHalf_residueReduction_function_eq_frameLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:45.463393+00:00
 -- url     : https://prove2.me/theorems/3da552a8-8019-5794-814b-e47dd70fa3a4

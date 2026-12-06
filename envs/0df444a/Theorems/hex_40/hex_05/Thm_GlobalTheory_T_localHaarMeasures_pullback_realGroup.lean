@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_05.Thm_GlobalTheory_T_localHaarMeasures_pullback_realGroup
 -- name    : GlobalTheory.T.localHaarMeasures_pullback_realGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:30.555655+00:00
 -- url     : https://prove2.me/theorems/4005c81f-48b0-53a7-9db9-7cdf119fdb05

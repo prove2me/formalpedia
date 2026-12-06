@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ce.Thm_GlobalTheory_ArcCM_valLine_conj
 -- name    : GlobalTheory.ArcCM.valLine_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:10:04.910675+00:00
 -- url     : https://prove2.me/theorems/90ce9570-a0c5-5c0a-9f69-84b54b537e9a

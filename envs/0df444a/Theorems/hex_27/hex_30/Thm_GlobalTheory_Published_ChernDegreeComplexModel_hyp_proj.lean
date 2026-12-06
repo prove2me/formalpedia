@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_30.Thm_GlobalTheory_Published_ChernDegreeComplexModel_hyp_proj
 -- name    : GlobalTheory.Published.ChernDegreeComplexModel.hyp_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:28.318576+00:00
 -- url     : https://prove2.me/theorems/273093b0-c374-5581-b726-48a948c45e0f

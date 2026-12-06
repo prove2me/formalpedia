@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_96.Thm_GlobalTheory_SobolevGrowth_pointwise_growth
 -- name    : GlobalTheory.SobolevGrowth.pointwise_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:35:15.652904+00:00
 -- url     : https://prove2.me/theorems/6b96ce04-58a2-591e-a59d-c58a11f50da9

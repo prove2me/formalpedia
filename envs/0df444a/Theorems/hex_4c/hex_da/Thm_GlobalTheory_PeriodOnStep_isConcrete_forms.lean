@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_da.Thm_GlobalTheory_PeriodOnStep_isConcrete_forms
 -- name    : GlobalTheory.PeriodOnStep.isConcrete_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:14:56.924236+00:00
 -- url     : https://prove2.me/theorems/4cdadbed-0dc5-56d5-8f42-751c9ba58762

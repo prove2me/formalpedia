@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_95.Thm_Formalism_FourierDecayAlt_P_CutHL_hasFDerivAt_x0_in_tau
 -- name    : Formalism.FourierDecayAlt.P.CutHL.hasFDerivAt_x0_in_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:29:44.13311+00:00
 -- url     : https://prove2.me/theorems/b29537d2-9f04-5b15-961a-86b726cb7a90

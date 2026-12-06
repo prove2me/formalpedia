@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4a.Thm_GlobalTheory_RealWeilF_CMChart_exists_chartF
 -- name    : GlobalTheory.RealWeilF.CMChart.exists_chartF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:10.264702+00:00
 -- url     : https://prove2.me/theorems/934ae0d1-3e1a-5beb-a7c3-73c3243b618b

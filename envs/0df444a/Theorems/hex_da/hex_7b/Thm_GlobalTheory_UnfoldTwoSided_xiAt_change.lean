@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7b.Thm_GlobalTheory_UnfoldTwoSided_xiAt_change
 -- name    : GlobalTheory.UnfoldTwoSided.xiAt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:28:16.284251+00:00
 -- url     : https://prove2.me/theorems/da7b3fe7-c883-5b24-9bcd-116e3237eadc

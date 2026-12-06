@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f2.Thm_GlobalTheory_T_level_coefficient_compatibility
 -- name    : GlobalTheory.T.level_coefficient_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:32.058526+00:00
 -- url     : https://prove2.me/theorems/13f277cf-f515-56cf-84fc-4f638a394689

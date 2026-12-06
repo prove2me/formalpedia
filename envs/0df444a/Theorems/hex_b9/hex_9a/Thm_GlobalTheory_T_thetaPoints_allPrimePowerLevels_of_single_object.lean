@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9a.Thm_GlobalTheory_T_thetaPoints_allPrimePowerLevels_of_single_object
 -- name    : GlobalTheory.T.thetaPoints_allPrimePowerLevels_of_single_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:52:44.781132+00:00
 -- url     : https://prove2.me/theorems/b99a309f-def8-5337-b97e-1b04ba85884d

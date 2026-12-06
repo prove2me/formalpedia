@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fd.Thm_GlobalTheory_T_split_place_hecke_operator_eigenvalue_conj_spherical
 -- name    : GlobalTheory.T.split_place_hecke_operator_eigenvalue_conj_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:07:55.852067+00:00
 -- url     : https://prove2.me/theorems/d9fdcf86-00fb-5ca3-89b3-fb47322b82b2

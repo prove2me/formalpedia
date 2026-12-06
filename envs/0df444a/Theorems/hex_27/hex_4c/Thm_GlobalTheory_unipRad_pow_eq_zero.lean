@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4c.Thm_GlobalTheory_unipRad_pow_eq_zero
 -- name    : GlobalTheory.unipRad_pow_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:17.148837+00:00
 -- url     : https://prove2.me/theorems/274c1e18-149d-507c-a0e6-39a45a8533b6

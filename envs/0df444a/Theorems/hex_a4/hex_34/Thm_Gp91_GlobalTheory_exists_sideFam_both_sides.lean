@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_34.Thm_Gp91_GlobalTheory_exists_sideFam_both_sides
 -- name    : Gp91.GlobalTheory.exists_sideFam_both_sides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:16.0652+00:00
 -- url     : https://prove2.me/theorems/a4344f02-fa7d-5167-93d0-0d5ed7c5c9e1

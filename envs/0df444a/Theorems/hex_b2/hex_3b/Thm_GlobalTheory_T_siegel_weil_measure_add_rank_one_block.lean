@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3b.Thm_GlobalTheory_T_siegel_weil_measure_add_rank_one_block
 -- name    : GlobalTheory.T.siegel_weil_measure_add_rank_one_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:22:03.320623+00:00
 -- url     : https://prove2.me/theorems/b23bbb3b-9f7b-54d9-988f-cfd54b6073b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_52.Thm_GlobalTheory_St_G_ColChar_hA_pair_cong
 -- name    : GlobalTheory.St.G.ColChar.hA_pair_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:31.234935+00:00
 -- url     : https://prove2.me/theorems/dc523591-4ca8-5ac0-be04-5ec0651dcbb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2a.Thm_GlobalTheory_Ker_SignVac_isLatVac_iff
 -- name    : GlobalTheory.Ker.SignVac.isLatVac_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:34:13.731045+00:00
 -- url     : https://prove2.me/theorems/8a2aa009-068e-55e6-8d1b-71a6c82e17a8

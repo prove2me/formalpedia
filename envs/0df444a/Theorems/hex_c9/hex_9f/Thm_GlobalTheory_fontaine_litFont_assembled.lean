@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9f.Thm_GlobalTheory_fontaine_litFont_assembled
 -- name    : GlobalTheory.fontaine_litFont_assembled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:11:12.152606+00:00
 -- url     : https://prove2.me/theorems/c99f8df8-d25c-509e-aa39-10af10330d97

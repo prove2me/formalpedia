@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ff.Thm_GlobalTheory_T_unipotentLevel_moves_dualVector_upper
 -- name    : GlobalTheory.T.unipotentLevel_moves_dualVector_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:50.13243+00:00
 -- url     : https://prove2.me/theorems/94ffb050-2086-5391-a0b3-6e14e804c035

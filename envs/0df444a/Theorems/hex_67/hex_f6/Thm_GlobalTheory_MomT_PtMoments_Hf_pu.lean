@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f6.Thm_GlobalTheory_MomT_PtMoments_Hf_pu
 -- name    : GlobalTheory.MomT.PtMoments.Hf_pu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:23:48.134217+00:00
 -- url     : https://prove2.me/theorems/67f6cf65-bbde-502d-a904-0279984d3d34

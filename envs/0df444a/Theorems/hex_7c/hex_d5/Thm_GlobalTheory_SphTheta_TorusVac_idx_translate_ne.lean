@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d5.Thm_GlobalTheory_SphTheta_TorusVac_idx_translate_ne
 -- name    : GlobalTheory.SphTheta.TorusVac.idx_translate_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:49.046837+00:00
 -- url     : https://prove2.me/theorems/7cd59144-c846-541e-8586-a0141a958256

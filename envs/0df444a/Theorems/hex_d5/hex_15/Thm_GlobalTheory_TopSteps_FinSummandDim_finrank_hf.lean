@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_15.Thm_GlobalTheory_TopSteps_FinSummandDim_finrank_hf
 -- name    : GlobalTheory.TopSteps.FinSummandDim.finrank_hf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:17.425795+00:00
 -- url     : https://prove2.me/theorems/d51558ff-d0b8-5f10-a297-087ff2f236b5

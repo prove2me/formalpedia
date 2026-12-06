@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3f.Thm_GlobalTheory_EisCont_Smooth_exists_bump
 -- name    : GlobalTheory.EisCont.Smooth.exists_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:48:35.150675+00:00
 -- url     : https://prove2.me/theorems/653f7704-f972-5f42-99c2-4399c0f02a54

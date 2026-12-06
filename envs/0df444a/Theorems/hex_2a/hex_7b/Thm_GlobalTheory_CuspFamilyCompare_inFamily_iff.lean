@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7b.Thm_GlobalTheory_CuspFamilyCompare_inFamily_iff
 -- name    : GlobalTheory.CuspFamilyCompare.inFamily_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:24:26.032855+00:00
 -- url     : https://prove2.me/theorems/2a7b5c27-29b5-5777-a0f3-2e635893d3e5

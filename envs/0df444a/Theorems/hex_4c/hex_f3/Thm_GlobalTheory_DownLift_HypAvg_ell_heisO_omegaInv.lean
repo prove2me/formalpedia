@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f3.Thm_GlobalTheory_DownLift_HypAvg_ell_heisO_omegaInv
 -- name    : GlobalTheory.DownLift.HypAvg.ell_heisO_omegaInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:48.087279+00:00
 -- url     : https://prove2.me/theorems/4cf30e29-4df8-57a9-881e-c46860b51a5a

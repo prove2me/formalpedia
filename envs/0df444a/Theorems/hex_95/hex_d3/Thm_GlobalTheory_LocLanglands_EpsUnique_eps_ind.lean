@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d3.Thm_GlobalTheory_LocLanglands_EpsUnique_eps_ind
 -- name    : GlobalTheory.LocLanglands.EpsUnique.eps_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:30.50943+00:00
 -- url     : https://prove2.me/theorems/95d3de75-0efd-51f4-a604-9032298fb86b

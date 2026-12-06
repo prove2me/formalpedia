@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3e.Thm_GlobalTheory_T_exists_evaluation_convergent_series_Bcris
 -- name    : GlobalTheory.T.exists_evaluation_convergent_series_Bcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:57.177605+00:00
 -- url     : https://prove2.me/theorems/0e3ea910-ade1-5cd3-84f0-09c57b3b6cf9

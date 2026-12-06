@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_34.Thm_GlobalTheory_HSNef_change_pair
 -- name    : GlobalTheory.HSNef.change_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:54.705113+00:00
 -- url     : https://prove2.me/theorems/dd34acb6-59a7-5fea-b5cf-617e6991c4db

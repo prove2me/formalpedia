@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bd.Thm_GlobalTheory_ThetaSumDescent_exists_sec_theta
 -- name    : GlobalTheory.ThetaSumDescent.exists_sec_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:58.846805+00:00
 -- url     : https://prove2.me/theorems/d5bdd3af-1442-51e5-bedb-898ace11d2e4

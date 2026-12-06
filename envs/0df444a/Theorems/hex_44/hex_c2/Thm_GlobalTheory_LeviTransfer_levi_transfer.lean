@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c2.Thm_GlobalTheory_LeviTransfer_levi_transfer
 -- name    : GlobalTheory.LeviTransfer.levi_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:27:02.35893+00:00
 -- url     : https://prove2.me/theorems/44c27cd3-9658-5ac9-b69d-01684b43fffb

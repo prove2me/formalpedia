@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d8.Thm_GlobalTheory_T_admissibility_witnesses_congr_mod_theta_local
 -- name    : GlobalTheory.T.admissibility_witnesses_congr_mod_theta_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:11.394671+00:00
 -- url     : https://prove2.me/theorems/75d8ab5a-8137-50cf-befb-193d82e7e248

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_20.Thm_GlobalTheory_T_reFace_zero_part_conventions_chosen_again
 -- name    : GlobalTheory.T.reFace_zero_part_conventions_chosen_again
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:43.843899+00:00
 -- url     : https://prove2.me/theorems/d12078b2-8b26-53b5-9cff-fa47102fcc6f

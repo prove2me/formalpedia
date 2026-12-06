@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d6.Thm_GlobalTheory_Mem_Col2_PtStab_isPtOf_mul_stab
 -- name    : GlobalTheory.Mem.Col2.PtStab.isPtOf_mul_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:55:07.666479+00:00
 -- url     : https://prove2.me/theorems/40d69f14-966b-5f3b-9505-99f35c0a7d71

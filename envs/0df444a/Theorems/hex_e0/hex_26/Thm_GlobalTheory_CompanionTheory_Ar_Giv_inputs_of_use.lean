@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Giv_inputs_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.inputs_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:15:23.779253+00:00
 -- url     : https://prove2.me/theorems/e0264df7-9412-574e-9d2d-89bcdebd908a

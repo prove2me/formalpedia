@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c7.Thm_GlobalTheory_RowPar_satOf_spec
 -- name    : GlobalTheory.RowPar.satOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:02.613702+00:00
 -- url     : https://prove2.me/theorems/f4c7165c-1d6e-58dc-982b-d305df50da44

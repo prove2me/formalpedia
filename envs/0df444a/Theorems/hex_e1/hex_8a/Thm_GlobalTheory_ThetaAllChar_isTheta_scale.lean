@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8a.Thm_GlobalTheory_ThetaAllChar_isTheta_scale
 -- name    : GlobalTheory.ThetaAllChar.isTheta_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:31.285946+00:00
 -- url     : https://prove2.me/theorems/e18a9837-01bb-5ff0-85cc-f46d1cf1d27f

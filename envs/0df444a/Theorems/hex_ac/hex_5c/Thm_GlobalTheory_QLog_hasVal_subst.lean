@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5c.Thm_GlobalTheory_QLog_hasVal_subst
 -- name    : GlobalTheory.QLog.hasVal_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:27.115473+00:00
 -- url     : https://prove2.me/theorems/ac5c0b33-35dc-54b6-850f-00b1e8770a1a

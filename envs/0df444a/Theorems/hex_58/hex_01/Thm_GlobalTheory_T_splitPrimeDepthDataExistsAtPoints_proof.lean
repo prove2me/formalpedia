@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_01.Thm_GlobalTheory_T_splitPrimeDepthDataExistsAtPoints_proof
 -- name    : GlobalTheory.T.splitPrimeDepthDataExistsAtPoints_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:19:03.779486+00:00
 -- url     : https://prove2.me/theorems/58013acf-4d5f-5d05-b049-8aa3c82c9a60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3a.Thm_GlobalTheory_IsoPull_hasSat_pullSub
 -- name    : GlobalTheory.IsoPull.hasSat_pullSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:50:45.97237+00:00
 -- url     : https://prove2.me/theorems/723a9d24-cdb9-51bc-b17c-327578eb5bdc

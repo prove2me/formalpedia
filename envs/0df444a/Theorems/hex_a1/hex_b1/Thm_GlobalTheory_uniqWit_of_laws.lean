@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b1.Thm_GlobalTheory_uniqWit_of_laws
 -- name    : GlobalTheory.uniqWit_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:18:59.938488+00:00
 -- url     : https://prove2.me/theorems/a1b1696c-1937-5374-9d1e-811982548473

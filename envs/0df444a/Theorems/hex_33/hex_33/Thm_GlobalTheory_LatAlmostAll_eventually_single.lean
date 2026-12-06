@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_33.Thm_GlobalTheory_LatAlmostAll_eventually_single
 -- name    : GlobalTheory.LatAlmostAll.eventually_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:10:01.166946+00:00
 -- url     : https://prove2.me/theorems/33337fc6-6960-54ca-9bba-bc2bb1cd61e7

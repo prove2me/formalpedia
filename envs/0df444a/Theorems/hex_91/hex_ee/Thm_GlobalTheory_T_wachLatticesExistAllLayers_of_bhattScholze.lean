@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ee.Thm_GlobalTheory_T_wachLatticesExistAllLayers_of_bhattScholze
 -- name    : GlobalTheory.T.wachLatticesExistAllLayers_of_bhattScholze
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:04:30.556922+00:00
 -- url     : https://prove2.me/theorems/91ee4954-ca19-5e37-b687-5941232e7416

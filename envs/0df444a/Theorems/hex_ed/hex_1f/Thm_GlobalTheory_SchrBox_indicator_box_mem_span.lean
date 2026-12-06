@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1f.Thm_GlobalTheory_SchrBox_indicator_box_mem_span
 -- name    : GlobalTheory.SchrBox.indicator_box_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:12.408335+00:00
 -- url     : https://prove2.me/theorems/ed1f8ad1-dd7e-5c77-b73a-28b72fd50506

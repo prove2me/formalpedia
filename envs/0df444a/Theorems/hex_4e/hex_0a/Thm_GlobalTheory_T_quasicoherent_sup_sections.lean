@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0a.Thm_GlobalTheory_T_quasicoherent_sup_sections
 -- name    : GlobalTheory.T.quasicoherent_sup_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:47:41.488637+00:00
 -- url     : https://prove2.me/theorems/4e0a24f7-d3b0-5e0b-b238-a35ffa390a7e

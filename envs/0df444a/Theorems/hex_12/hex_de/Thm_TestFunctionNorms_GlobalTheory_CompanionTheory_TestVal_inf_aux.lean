@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_de.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_inf_aux
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.inf_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:54.753116+00:00
 -- url     : https://prove2.me/theorems/12ded7c8-421d-53f4-80c4-aafec72bce44

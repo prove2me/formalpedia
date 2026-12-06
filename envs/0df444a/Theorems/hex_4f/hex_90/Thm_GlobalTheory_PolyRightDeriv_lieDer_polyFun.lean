@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_GlobalTheory_PolyRightDeriv_lieDer_polyFun
 -- name    : GlobalTheory.PolyRightDeriv.lieDer_polyFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:02.547675+00:00
 -- url     : https://prove2.me/theorems/4f908ee7-4aa7-5ca2-a44c-792b926068a1

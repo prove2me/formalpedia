@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_53.Thm_GlobalTheory_T_unitaryThreeRankOne_sphericalVector_cell_value
 -- name    : GlobalTheory.T.unitaryThreeRankOne_sphericalVector_cell_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:03.620587+00:00
 -- url     : https://prove2.me/theorems/86539899-b85d-53a1-bd02-22cd5868a5fa

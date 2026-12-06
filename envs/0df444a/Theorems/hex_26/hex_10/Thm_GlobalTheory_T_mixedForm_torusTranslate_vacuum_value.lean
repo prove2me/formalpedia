@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_10.Thm_GlobalTheory_T_mixedForm_torusTranslate_vacuum_value
 -- name    : GlobalTheory.T.mixedForm_torusTranslate_vacuum_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:24.952192+00:00
 -- url     : https://prove2.me/theorems/26102f92-8a13-5ac4-b9a2-1113004bc2ea

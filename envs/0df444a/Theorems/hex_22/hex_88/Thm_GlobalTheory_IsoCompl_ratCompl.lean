@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_88.Thm_GlobalTheory_IsoCompl_ratCompl
 -- name    : GlobalTheory.IsoCompl.ratCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:04.691928+00:00
 -- url     : https://prove2.me/theorems/22886563-9b28-5ee3-9a33-e9f967193c0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4f.Thm_PositivityTheory_ThKCT_IwaG_iwa_glob
 -- name    : PositivityTheory.ThKCT.IwaG.iwa_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:56:00.260475+00:00
 -- url     : https://prove2.me/theorems/084ff65a-879b-5099-bfb1-66f94ee2dee8

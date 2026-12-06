@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_da.Thm_GlobalTheory_Ex_AllLevels_one_object
 -- name    : GlobalTheory.Ex.AllLevels.one_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:07:32.07223+00:00
 -- url     : https://prove2.me/theorems/88da29f2-e260-5f59-a087-3618601fdbc4

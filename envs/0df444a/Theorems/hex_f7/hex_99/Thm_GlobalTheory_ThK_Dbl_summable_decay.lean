@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_99.Thm_GlobalTheory_ThK_Dbl_summable_decay
 -- name    : GlobalTheory.ThK.Dbl.summable_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:23.122865+00:00
 -- url     : https://prove2.me/theorems/f799e6f4-a3b7-5eae-8b6f-b7c25864690c

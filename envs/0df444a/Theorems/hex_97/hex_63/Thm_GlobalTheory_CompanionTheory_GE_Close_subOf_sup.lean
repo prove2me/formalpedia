@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_63.Thm_GlobalTheory_CompanionTheory_GE_Close_subOf_sup
 -- name    : GlobalTheory.CompanionTheory.GE.Close.subOf_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:56:50.577181+00:00
 -- url     : https://prove2.me/theorems/97630ad8-e7e8-5278-9c47-8734b34de937

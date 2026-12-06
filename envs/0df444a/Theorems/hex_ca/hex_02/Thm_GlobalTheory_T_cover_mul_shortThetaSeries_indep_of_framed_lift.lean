@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_02.Thm_GlobalTheory_T_cover_mul_shortThetaSeries_indep_of_framed_lift
 -- name    : GlobalTheory.T.cover_mul_shortThetaSeries_indep_of_framed_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:43:25.526233+00:00
 -- url     : https://prove2.me/theorems/ca02290d-9aa9-5a78-be01-11ce2986b884

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_50.Thm_GlobalTheory_KapLat_kapSign_eq_eta_gramDet
 -- name    : GlobalTheory.KapLat.kapSign_eq_eta_gramDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:01.737152+00:00
 -- url     : https://prove2.me/theorems/7c508ca0-14b6-52ba-a064-8ccdd0043a00

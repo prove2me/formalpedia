@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_09.Thm_GlobalTheory_T_cmThetaNormBoundHypotheses_satisfied
 -- name    : GlobalTheory.T.cmThetaNormBoundHypotheses_satisfied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:45:14.52392+00:00
 -- url     : https://prove2.me/theorems/37095a3f-ef29-581e-9f58-dc9340ba66b2

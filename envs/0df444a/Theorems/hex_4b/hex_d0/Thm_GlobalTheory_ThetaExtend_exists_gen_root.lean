@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d0.Thm_GlobalTheory_ThetaExtend_exists_gen_root
 -- name    : GlobalTheory.ThetaExtend.exists_gen_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:48.643668+00:00
 -- url     : https://prove2.me/theorems/4bd0b861-f446-58b6-a6d7-66a4ecc6c883

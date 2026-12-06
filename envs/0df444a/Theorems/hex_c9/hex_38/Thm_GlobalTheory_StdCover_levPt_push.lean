@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_38.Thm_GlobalTheory_StdCover_levPt_push
 -- name    : GlobalTheory.StdCover.levPt_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:13.617295+00:00
 -- url     : https://prove2.me/theorems/c93860cf-2d08-53b1-81e6-c3f5fc294600

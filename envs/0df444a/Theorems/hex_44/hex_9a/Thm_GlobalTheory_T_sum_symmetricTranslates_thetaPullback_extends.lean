@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9a.Thm_GlobalTheory_T_sum_symmetricTranslates_thetaPullback_extends
 -- name    : GlobalTheory.T.sum_symmetricTranslates_thetaPullback_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:48:22.367374+00:00
 -- url     : https://prove2.me/theorems/449a2ff3-932f-5111-b1c2-8fb3f558b0b2

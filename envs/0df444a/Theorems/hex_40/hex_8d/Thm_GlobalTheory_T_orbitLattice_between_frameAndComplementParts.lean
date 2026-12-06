@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8d.Thm_GlobalTheory_T_orbitLattice_between_frameAndComplementParts
 -- name    : GlobalTheory.T.orbitLattice_between_frameAndComplementParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:27.751076+00:00
 -- url     : https://prove2.me/theorems/408d6dfe-c1cc-5cda-a621-3147a5db9202

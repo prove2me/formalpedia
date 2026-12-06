@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_41.Thm_GlobalTheory_ArcQ_FrAgree_zeroTerm_move
 -- name    : GlobalTheory.ArcQ.FrAgree.zeroTerm_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:54:13.854802+00:00
 -- url     : https://prove2.me/theorems/904138d9-bb90-571d-8319-1813e1279c4a

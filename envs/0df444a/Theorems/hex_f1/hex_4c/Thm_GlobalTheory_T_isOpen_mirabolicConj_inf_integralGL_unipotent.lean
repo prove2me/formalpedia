@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4c.Thm_GlobalTheory_T_isOpen_mirabolicConj_inf_integralGL_unipotent
 -- name    : GlobalTheory.T.isOpen_mirabolicConj_inf_integralGL_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:02.653878+00:00
 -- url     : https://prove2.me/theorems/f14c254d-5094-5300-8a1e-a761abcb8b17

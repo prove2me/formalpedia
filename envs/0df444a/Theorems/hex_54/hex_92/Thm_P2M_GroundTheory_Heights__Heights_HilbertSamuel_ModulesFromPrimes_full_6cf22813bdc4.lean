@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_92.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ModulesFromPrimes_full_6cf22813bdc4
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ModulesFromPrimes_full_6cf22813bdc4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:17:23.117139+00:00
 -- url     : https://prove2.me/theorems/5492ae15-eb8f-5702-aa55-3cad6c54fe07

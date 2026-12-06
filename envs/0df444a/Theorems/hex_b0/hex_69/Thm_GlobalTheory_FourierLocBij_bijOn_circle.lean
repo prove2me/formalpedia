@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_69.Thm_GlobalTheory_FourierLocBij_bijOn_circle
 -- name    : GlobalTheory.FourierLocBij.bijOn_circle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:52:18.151182+00:00
 -- url     : https://prove2.me/theorems/b069bf74-bd25-5622-b0c4-ebc2f881f8c0

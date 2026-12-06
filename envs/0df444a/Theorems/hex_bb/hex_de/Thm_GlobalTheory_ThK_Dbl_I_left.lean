@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_de.Thm_GlobalTheory_ThK_Dbl_I_left
 -- name    : GlobalTheory.ThK.Dbl.I_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:09.163129+00:00
 -- url     : https://prove2.me/theorems/bbdeb68c-32e2-512e-b25c-2482fa09918c

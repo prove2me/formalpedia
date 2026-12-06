@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_66.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_pure_dom
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.pure_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:55.453301+00:00
 -- url     : https://prove2.me/theorems/a266dc0f-dcd1-5e1f-bada-c74ae218cdd8

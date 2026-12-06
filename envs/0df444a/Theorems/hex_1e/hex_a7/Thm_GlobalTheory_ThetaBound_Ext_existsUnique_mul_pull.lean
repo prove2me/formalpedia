@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a7.Thm_GlobalTheory_ThetaBound_Ext_existsUnique_mul_pull
 -- name    : GlobalTheory.ThetaBound.Ext.existsUnique_mul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:52.59214+00:00
 -- url     : https://prove2.me/theorems/1ea70468-9826-5b50-a35e-74c73a0c38f4

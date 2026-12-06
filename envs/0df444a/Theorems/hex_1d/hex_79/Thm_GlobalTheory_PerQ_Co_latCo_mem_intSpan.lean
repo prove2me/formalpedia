@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_79.Thm_GlobalTheory_PerQ_Co_latCo_mem_intSpan
 -- name    : GlobalTheory.PerQ.Co.latCo_mem_intSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:00:01.003909+00:00
 -- url     : https://prove2.me/theorems/1d798af7-6424-5794-96de-34055810f532

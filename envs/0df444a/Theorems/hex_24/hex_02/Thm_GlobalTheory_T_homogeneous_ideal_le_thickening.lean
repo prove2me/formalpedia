@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_02.Thm_GlobalTheory_T_homogeneous_ideal_le_thickening
 -- name    : GlobalTheory.T.homogeneous_ideal_le_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:45.084834+00:00
 -- url     : https://prove2.me/theorems/2402c868-a89a-5dea-a538-78af4c0dacc8

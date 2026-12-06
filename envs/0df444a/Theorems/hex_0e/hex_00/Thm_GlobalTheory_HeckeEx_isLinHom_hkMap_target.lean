@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_00.Thm_GlobalTheory_HeckeEx_isLinHom_hkMap_target
 -- name    : GlobalTheory.HeckeEx.isLinHom_hkMap_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:15:19.521696+00:00
 -- url     : https://prove2.me/theorems/0e00a448-ab48-5c2e-8005-fd05f797d249

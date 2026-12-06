@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_31.Thm_GlobalTheory_Decompl_fontaine_and_decompletion
 -- name    : GlobalTheory.Decompl.fontaine_and_decompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:14:50.41312+00:00
 -- url     : https://prove2.me/theorems/bd318c2a-8866-5b57-a717-870f2ff32151

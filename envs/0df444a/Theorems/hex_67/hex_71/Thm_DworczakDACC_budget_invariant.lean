@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_71.Thm_DworczakDACC_budget_invariant
 -- name    : DworczakDACC.budget_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:54:54.073213+00:00
 -- url     : https://prove2.me/theorems/67710865-aa45-42a7-9e7c-d981ec614c96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ba.Thm_GlobalTheory_RowLocal_finTyp_exists_isLocS
 -- name    : GlobalTheory.RowLocal.finTyp_exists_isLocS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:47.317489+00:00
 -- url     : https://prove2.me/theorems/b3ba44a3-7b35-5f3f-8567-b800ca74d52d

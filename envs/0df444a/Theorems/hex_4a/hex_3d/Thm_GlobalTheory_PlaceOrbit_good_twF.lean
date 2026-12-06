@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3d.Thm_GlobalTheory_PlaceOrbit_good_twF
 -- name    : GlobalTheory.PlaceOrbit.good_twF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:09:36.006054+00:00
 -- url     : https://prove2.me/theorems/4a3d9aa6-c955-5ad6-9d17-c8b34fc0c7a3

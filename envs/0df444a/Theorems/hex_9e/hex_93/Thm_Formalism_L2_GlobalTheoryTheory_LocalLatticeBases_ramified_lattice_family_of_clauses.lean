@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_93.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_ramified_lattice_family_of_clauses
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_family_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:42.330934+00:00
 -- url     : https://prove2.me/theorems/9e933d21-95dc-5a7a-b440-e35781d266c6

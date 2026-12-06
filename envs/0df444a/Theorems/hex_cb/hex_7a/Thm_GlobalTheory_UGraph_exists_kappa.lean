@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7a.Thm_GlobalTheory_UGraph_exists_kappa
 -- name    : GlobalTheory.UGraph.exists_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:54:01.641697+00:00
 -- url     : https://prove2.me/theorems/cb7a3803-3738-545c-9ba1-0ce3adaff97b

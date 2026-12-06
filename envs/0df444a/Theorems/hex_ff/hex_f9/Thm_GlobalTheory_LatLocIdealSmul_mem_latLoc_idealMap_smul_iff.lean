@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f9.Thm_GlobalTheory_LatLocIdealSmul_mem_latLoc_idealMap_smul_iff
 -- name    : GlobalTheory.LatLocIdealSmul.mem_latLoc_idealMap_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:28.806737+00:00
 -- url     : https://prove2.me/theorems/fff91111-ede6-50bd-9e19-296824d16f3f

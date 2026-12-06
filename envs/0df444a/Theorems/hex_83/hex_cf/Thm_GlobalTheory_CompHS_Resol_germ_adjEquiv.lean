@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_cf.Thm_GlobalTheory_CompHS_Resol_germ_adjEquiv
 -- name    : GlobalTheory.CompHS.Resol.germ_adjEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:49.763689+00:00
 -- url     : https://prove2.me/theorems/83cf5b40-6d92-5fed-8616-87d4d2be3537

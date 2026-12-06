@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ae.Thm_GlobalTheory_LevelTypeProj_exists_levelType_part
 -- name    : GlobalTheory.LevelTypeProj.exists_levelType_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:40:20.059615+00:00
 -- url     : https://prove2.me/theorems/7dae6e37-b425-5790-b3ce-07720a6e82f5

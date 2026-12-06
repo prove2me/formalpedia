@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c2.Thm_GlobalTheory_ExpImage_expStar_levSum
 -- name    : GlobalTheory.ExpImage.expStar_levSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:23.504704+00:00
 -- url     : https://prove2.me/theorems/3dc2ceaf-b65d-51f6-a75a-e2ff75843a02

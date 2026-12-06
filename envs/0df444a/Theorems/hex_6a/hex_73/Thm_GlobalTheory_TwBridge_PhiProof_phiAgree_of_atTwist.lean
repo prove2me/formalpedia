@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_73.Thm_GlobalTheory_TwBridge_PhiProof_phiAgree_of_atTwist
 -- name    : GlobalTheory.TwBridge.PhiProof.phiAgree_of_atTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:53.046068+00:00
 -- url     : https://prove2.me/theorems/6a73a7fc-b34a-5ec0-9a56-028d9dd6c132

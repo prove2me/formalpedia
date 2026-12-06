@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_04.Thm_GlobalTheory_Mem_Col2_LevRead_isPtOf_mul
 -- name    : GlobalTheory.Mem.Col2.LevRead.isPtOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:11.228528+00:00
 -- url     : https://prove2.me/theorems/8604ed55-8af4-53db-9458-5d753d9e46bc

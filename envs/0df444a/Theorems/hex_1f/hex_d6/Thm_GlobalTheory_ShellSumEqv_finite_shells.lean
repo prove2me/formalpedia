@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d6.Thm_GlobalTheory_ShellSumEqv_finite_shells
 -- name    : GlobalTheory.ShellSumEqv.finite_shells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:33:49.659013+00:00
 -- url     : https://prove2.me/theorems/1fd6032f-943f-5141-b5d1-33a72df376c5

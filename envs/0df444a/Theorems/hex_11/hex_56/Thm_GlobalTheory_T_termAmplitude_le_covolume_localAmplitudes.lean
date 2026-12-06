@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_56.Thm_GlobalTheory_T_termAmplitude_le_covolume_localAmplitudes
 -- name    : GlobalTheory.T.termAmplitude_le_covolume_localAmplitudes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:40.413318+00:00
 -- url     : https://prove2.me/theorems/1156c957-b13b-509f-9090-29456d896764

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1f.Thm_GlobalTheory_CompanionTheory_LocHecke_locAlg
 -- name    : GlobalTheory.CompanionTheory.LocHecke.locAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:02:29.459102+00:00
 -- url     : https://prove2.me/theorems/a21f8dd7-3c20-5352-8b23-5ac1a476efcb

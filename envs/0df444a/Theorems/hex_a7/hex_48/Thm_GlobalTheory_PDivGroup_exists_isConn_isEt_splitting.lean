@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_48.Thm_GlobalTheory_PDivGroup_exists_isConn_isEt_splitting
 -- name    : GlobalTheory.PDivGroup.exists_isConn_isEt_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:56:47.894545+00:00
 -- url     : https://prove2.me/theorems/a748cd65-dcea-5c3a-a4cd-4304b3001167

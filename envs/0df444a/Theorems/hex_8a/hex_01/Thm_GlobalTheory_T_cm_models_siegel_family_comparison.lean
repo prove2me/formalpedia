@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_01.Thm_GlobalTheory_T_cm_models_siegel_family_comparison
 -- name    : GlobalTheory.T.cm_models_siegel_family_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:05:55.139455+00:00
 -- url     : https://prove2.me/theorems/8a0122d2-f940-5cf7-8886-8cb432bfda67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d9.Thm_GlobalTheory_ReadPass_exists_read_map
 -- name    : GlobalTheory.ReadPass.exists_read_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:53.370896+00:00
 -- url     : https://prove2.me/theorems/dbd97051-de61-5303-80da-25d09d07ae9e

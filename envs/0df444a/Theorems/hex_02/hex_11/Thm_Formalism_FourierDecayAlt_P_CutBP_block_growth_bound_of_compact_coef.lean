@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_11.Thm_Formalism_FourierDecayAlt_P_CutBP_block_growth_bound_of_compact_coef
 -- name    : Formalism.FourierDecayAlt.P.CutBP.block_growth_bound_of_compact_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:12:23.416729+00:00
 -- url     : https://prove2.me/theorems/0211d42d-7e18-5c48-82b5-ccbf6922dc97

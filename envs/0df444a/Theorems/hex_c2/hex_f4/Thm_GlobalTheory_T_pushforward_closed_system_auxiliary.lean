@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f4.Thm_GlobalTheory_T_pushforward_closed_system_auxiliary
 -- name    : GlobalTheory.T.pushforward_closed_system_auxiliary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:36.669723+00:00
 -- url     : https://prove2.me/theorems/c2f459e2-a831-5dd7-b12f-5629d887fcc6

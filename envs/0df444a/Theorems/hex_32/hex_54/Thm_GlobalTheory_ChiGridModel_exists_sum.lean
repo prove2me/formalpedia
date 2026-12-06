@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_54.Thm_GlobalTheory_ChiGridModel_exists_sum
 -- name    : GlobalTheory.ChiGridModel.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:49:47.326545+00:00
 -- url     : https://prove2.me/theorems/3254758a-3833-5514-a6cd-8d1efede4570

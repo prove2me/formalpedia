@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_36.Thm_GlobalTheory_ThetaAllChar_chi_add
 -- name    : GlobalTheory.ThetaAllChar.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:16.014872+00:00
 -- url     : https://prove2.me/theorems/12367452-c152-5a6d-988f-8a1e27aa4a79

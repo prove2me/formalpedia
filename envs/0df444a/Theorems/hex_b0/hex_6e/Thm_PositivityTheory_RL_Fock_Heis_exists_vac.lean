@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6e.Thm_PositivityTheory_RL_Fock_Heis_exists_vac
 -- name    : PositivityTheory.RL.Fock.Heis.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:45.87434+00:00
 -- url     : https://prove2.me/theorems/b06e17fd-8a6e-52be-a9ad-3402f2d8a5f1

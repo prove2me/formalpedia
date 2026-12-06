@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2b.Thm_GlobalTheory_T_adelic_embedding_basis_lies_in_module
 -- name    : GlobalTheory.T.adelic_embedding_basis_lies_in_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:58.725484+00:00
 -- url     : https://prove2.me/theorems/1a2bb64c-1e7f-5a26-8162-60b6328589a0

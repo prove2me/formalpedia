@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_af.Thm_GlobalTheory_T_power_series_algebraic_closure_compatible
 -- name    : GlobalTheory.T.power_series_algebraic_closure_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:33.470072+00:00
 -- url     : https://prove2.me/theorems/b8af35d8-72ae-5bb5-9773-9b14cb8b1c4b

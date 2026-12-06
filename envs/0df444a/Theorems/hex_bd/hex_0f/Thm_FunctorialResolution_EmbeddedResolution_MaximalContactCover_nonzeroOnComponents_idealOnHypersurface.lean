@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0f.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_nonzeroOnComponents_idealOnHypersurface
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.nonzeroOnComponents_idealOnHypersurface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:45.416881+00:00
 -- url     : https://prove2.me/theorems/bd0fef4f-a1ae-576a-b303-9d0a5d49e2fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_49.Thm_GlobalTheory_EtaleBasis_exists_etBasis
 -- name    : GlobalTheory.EtaleBasis.exists_etBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:52.865611+00:00
 -- url     : https://prove2.me/theorems/8e49eadc-1331-579d-b113-6b5bceee5f86

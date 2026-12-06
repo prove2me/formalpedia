@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4b.Thm_GlobalTheory_ArchVanish_hasQuotInt_weighted_eq_zero
 -- name    : GlobalTheory.ArchVanish.hasQuotInt_weighted_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:18:00.121493+00:00
 -- url     : https://prove2.me/theorems/764be125-66b0-5029-986f-b0edff093db7

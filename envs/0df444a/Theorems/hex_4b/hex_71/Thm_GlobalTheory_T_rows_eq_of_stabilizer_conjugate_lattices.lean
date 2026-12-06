@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_71.Thm_GlobalTheory_T_rows_eq_of_stabilizer_conjugate_lattices
 -- name    : GlobalTheory.T.rows_eq_of_stabilizer_conjugate_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:36.427569+00:00
 -- url     : https://prove2.me/theorems/4b71e9cb-3960-5fed-b0fb-b6826c7b758a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_77.Thm_GlobalTheory_TwistFactorCompare_twistFactor_of_free
 -- name    : GlobalTheory.TwistFactorCompare.twistFactor_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:20:56.911863+00:00
 -- url     : https://prove2.me/theorems/a677e68e-aee0-58f2-81e6-a001d2768326

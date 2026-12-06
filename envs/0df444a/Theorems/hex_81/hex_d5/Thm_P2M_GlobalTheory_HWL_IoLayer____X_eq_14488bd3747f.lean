@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d5.Thm_P2M_GlobalTheory_HWL_IoLayer____X_eq_14488bd3747f
 -- name    : P2M_GlobalTheory_HWL_IoLayer____X_eq_14488bd3747f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:02.775467+00:00
 -- url     : https://prove2.me/theorems/81d5184e-03a5-5092-a945-7595cc46c08d

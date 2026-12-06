@@ -27848,11 +27848,11 @@
 {"parent": "PCLAssort.lemma_12_inactive_half", "child": "PCLAssort_LP9Feasible", "via": ["statement"]}
 {"parent": "PCLAssort.lemma_12_inactive_half", "child": "PCLAssort_dicutF", "via": ["statement"]}
 {"parent": "PCLAssort.lemma_12_inactive_half", "child": "PCLAssort_dicutL", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_PCLInstance", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_cutValue", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_hz", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_pclEdges", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_pclWeight", "via": ["statement"]}
+{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_PCLInstance", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_cutValue", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_hz", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_pclEdges", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_1_hz_eq_cut", "child": "PCLAssort_pclWeight", "via": ["solution", "statement"]}
 {"parent": "PCLAssort.lemma_2_edge_sign", "child": "PCLAssort_PCLInstance", "via": ["solution", "statement"]}
 {"parent": "PCLAssort.lemma_2_edge_sign", "child": "PCLAssort_pclEdges", "via": ["solution", "statement"]}
 {"parent": "PCLAssort.lemma_2_edge_sign", "child": "PCLAssort_pclWeight", "via": ["solution", "statement"]}
@@ -27872,10 +27872,10 @@
 {"parent": "PCLAssort.lemma_6_ip_equivalence", "child": "PCLAssort_ip2Value", "via": ["solution", "statement"]}
 {"parent": "PCLAssort.lemma_6_ip_equivalence", "child": "PCLAssort_pclWeight", "via": ["solution", "statement"]}
 {"parent": "PCLAssort.lemma_6_ip_equivalence", "child": "PCLAssort_tildeEdges", "via": ["solution", "statement"]}
-{"parent": "PCLAssort.lemma_7_zero_on_Nz", "child": "PCLAssort_IsLPzOptimal", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_7_zero_on_Nz", "child": "PCLAssort_PCLInstance", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_8_fixed_point", "child": "PCLAssort_PCLInstance", "via": ["statement"]}
-{"parent": "PCLAssort.lemma_8_fixed_point", "child": "PCLAssort_gValue", "via": ["statement"]}
+{"parent": "PCLAssort.lemma_7_zero_on_Nz", "child": "PCLAssort_IsLPzOptimal", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_7_zero_on_Nz", "child": "PCLAssort_PCLInstance", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_8_fixed_point", "child": "PCLAssort_PCLInstance", "via": ["solution", "statement"]}
+{"parent": "PCLAssort.lemma_8_fixed_point", "child": "PCLAssort_gValue", "via": ["solution", "statement"]}
 {"parent": "PCLAssort.lemma_9_dual_fixed_point", "child": "PCLAssort_DFeasible", "via": ["statement"]}
 {"parent": "PCLAssort.lemma_9_dual_fixed_point", "child": "PCLAssort_DualVars", "via": ["statement"]}
 {"parent": "PCLAssort.lemma_9_dual_fixed_point", "child": "PCLAssort_PCLInstance", "via": ["statement"]}
@@ -92575,7 +92575,7 @@
 {"parent": "PTAlgebra.Structure.proposition_27", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
 {"parent": "PTAlgebra.Structure.proposition_42", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
 {"parent": "PTAlgebra.Structure.proposition_44_eq6", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
-{"parent": "PTAlgebra.Structure.theorem_19_rule4", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
+{"parent": "PTAlgebra.Structure.theorem_19_rule4", "child": "PTAlgebra_Structure_Defs", "via": ["solution", "statement"]}
 {"parent": "PTAlgebra.Structure.theorem_30", "child": "PTAlgebra_Structure_Defs", "via": ["statement"]}
 {"parent": "PTAlgebra_Structure_Defs", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_139", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
@@ -92583,7 +92583,7 @@
 {"parent": "PTCommutant.OperatorBasis.eq_86_E", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_86_V", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
 {"parent": "PTCommutant.OperatorBasis.eq_9", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
-{"parent": "PTCommutant.OperatorBasis.lemma_26", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}
+{"parent": "PTCommutant.OperatorBasis.lemma_26", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.ptLast_invariance", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.ptLast_swapLast", "child": "PTCommutant_OperatorBasis_Model", "via": ["solution", "statement"]}
 {"parent": "PTCommutant.OperatorBasis.theorem_9", "child": "PTCommutant_OperatorBasis_Model", "via": ["statement"]}

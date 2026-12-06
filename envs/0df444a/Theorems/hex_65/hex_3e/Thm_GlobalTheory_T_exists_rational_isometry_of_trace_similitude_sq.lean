@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_GlobalTheory_T_exists_rational_isometry_of_trace_similitude_sq
 -- name    : GlobalTheory.T.exists_rational_isometry_of_trace_similitude_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:30.217152+00:00
 -- url     : https://prove2.me/theorems/653ef1be-ec2d-5e2d-bc15-274d199ddc09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2f.Thm_GlobalTheory_T_twistedLevel_relIndex_eq_prod_parabolicIndices
 -- name    : GlobalTheory.T.twistedLevel_relIndex_eq_prod_parabolicIndices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:08:13.763792+00:00
 -- url     : https://prove2.me/theorems/422f786e-be1d-5c49-bd84-8e0113f78191

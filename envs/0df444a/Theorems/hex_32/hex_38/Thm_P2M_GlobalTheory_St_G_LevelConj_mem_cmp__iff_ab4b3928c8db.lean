@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_38.Thm_P2M_GlobalTheory_St_G_LevelConj_mem_cmp__iff_ab4b3928c8db
 -- name    : P2M_GlobalTheory_St_G_LevelConj_mem_cmp__iff_ab4b3928c8db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:03.523325+00:00
 -- url     : https://prove2.me/theorems/32382e13-4a5c-5595-a924-da3f6e69c4e5

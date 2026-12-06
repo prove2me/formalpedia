@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_87.Thm_GlobalTheory_objMap_unique_of_isDominant
 -- name    : GlobalTheory.objMap_unique_of_isDominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:22:21.909046+00:00
 -- url     : https://prove2.me/theorems/0d875c5b-1953-4c82-aab4-82f62e7b9ef2

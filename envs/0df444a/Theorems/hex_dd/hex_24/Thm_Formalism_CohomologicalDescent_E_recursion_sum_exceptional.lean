@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_24.Thm_Formalism_CohomologicalDescent_E_recursion_sum_exceptional
 -- name    : Formalism.CohomologicalDescent.E.recursion_sum_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:18:55.372425+00:00
 -- url     : https://prove2.me/theorems/dd24760a-8acb-569d-a9ec-d1b6215aa6fb

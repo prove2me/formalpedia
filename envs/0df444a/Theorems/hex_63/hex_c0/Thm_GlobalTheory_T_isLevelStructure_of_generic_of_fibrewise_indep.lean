@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c0.Thm_GlobalTheory_T_isLevelStructure_of_generic_of_fibrewise_indep
 -- name    : GlobalTheory.T.isLevelStructure_of_generic_of_fibrewise_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:41:03.012235+00:00
 -- url     : https://prove2.me/theorems/63c0e9f5-d655-55ac-8e0b-6521c87dcdc2

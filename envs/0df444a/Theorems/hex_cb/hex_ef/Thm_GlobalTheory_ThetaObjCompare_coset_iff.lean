@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ef.Thm_GlobalTheory_ThetaObjCompare_coset_iff
 -- name    : GlobalTheory.ThetaObjCompare.coset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:11.221157+00:00
 -- url     : https://prove2.me/theorems/cbefe315-0f8c-5686-8aa4-009281a8c94d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_34.Thm_GlobalTheory_T_exists_acris_phi_pow_eigenvector_double_series
 -- name    : GlobalTheory.T.exists_acris_phi_pow_eigenvector_double_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:41.466189+00:00
 -- url     : https://prove2.me/theorems/5734d40d-dd56-57af-8b3b-e324b4da08e6

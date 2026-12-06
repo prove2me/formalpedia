@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f3.Thm_GlobalTheory_RowsOrb_Basic_lmap_unimod
 -- name    : GlobalTheory.RowsOrb.Basic.lmap_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:24.24135+00:00
 -- url     : https://prove2.me/theorems/6ff314f2-b6f6-5935-b9c7-26898b425043

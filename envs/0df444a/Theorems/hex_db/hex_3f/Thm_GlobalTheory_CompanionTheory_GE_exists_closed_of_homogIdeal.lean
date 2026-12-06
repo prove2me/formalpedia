@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3f.Thm_GlobalTheory_CompanionTheory_GE_exists_closed_of_homogIdeal
 -- name    : GlobalTheory.CompanionTheory.GE.exists_closed_of_homogIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:00:30.35849+00:00
 -- url     : https://prove2.me/theorems/db3f3cb7-3e21-5a8a-84b2-3c78c873252d

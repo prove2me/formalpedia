@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6b.Thm_GlobalTheory_TopVec_aestronglyMeasurable_tv
 -- name    : GlobalTheory.TopVec.aestronglyMeasurable_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:52:12.338117+00:00
 -- url     : https://prove2.me/theorems/816bbd6b-3522-56ab-b69c-9ae86f470ed8

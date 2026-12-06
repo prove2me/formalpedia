@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3a.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_valuation_uniformizerUnit
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.valuation_uniformizerUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:38.813165+00:00
 -- url     : https://prove2.me/theorems/a23acd83-d467-506e-84dd-9c4bd5b7a210

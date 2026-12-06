@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_51.Thm_GlobalTheory_HatNF_basicLiftAll_zero
 -- name    : GlobalTheory.HatNF.basicLiftAll_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:59:32.56232+00:00
 -- url     : https://prove2.me/theorems/1551ea53-8a3a-59a2-8e3f-536d39699dd0

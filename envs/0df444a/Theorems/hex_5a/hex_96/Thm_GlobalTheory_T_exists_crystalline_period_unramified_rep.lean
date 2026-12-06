@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_96.Thm_GlobalTheory_T_exists_crystalline_period_unramified_rep
 -- name    : GlobalTheory.T.exists_crystalline_period_unramified_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:58.735632+00:00
 -- url     : https://prove2.me/theorems/5a9671a1-d299-552f-9ba8-a2ea5138cd51

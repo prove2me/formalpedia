@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bd.Thm_NonAbelianDMNRG_Recursion_cg_sum_rule
 -- name    : NonAbelianDMNRG.Recursion.cg_sum_rule
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:15.682418+00:00
 -- url     : https://prove2.me/theorems/aebd7b15-6471-4447-b778-f8efa294d387

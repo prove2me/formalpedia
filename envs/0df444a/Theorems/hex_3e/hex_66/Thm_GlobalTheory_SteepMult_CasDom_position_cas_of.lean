@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_66.Thm_GlobalTheory_SteepMult_CasDom_position_cas_of
 -- name    : GlobalTheory.SteepMult.CasDom.position_cas_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:55.390665+00:00
 -- url     : https://prove2.me/theorems/3e66f639-9125-571c-877a-9980efb0f15a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5c.Thm_GroundTheory_PAdicHodge_ACris_exists_theta_approx_of_phi_iterate
 -- name    : GroundTheory.PAdicHodge.ACris.exists_theta_approx_of_phi_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:07.047+00:00
 -- url     : https://prove2.me/theorems/e95cc6b7-63da-5bbb-8391-df82325e3154

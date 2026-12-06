@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_71.Thm_GlobalTheory_ThK_Dbl_Dense_vacSp_map
 -- name    : GlobalTheory.ThK.Dbl.Dense.vacSp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:09.13348+00:00
 -- url     : https://prove2.me/theorems/fd71632d-ddfc-5165-b9be-ccc78c2c5281

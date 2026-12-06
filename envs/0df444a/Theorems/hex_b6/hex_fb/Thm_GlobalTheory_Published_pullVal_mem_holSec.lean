@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fb.Thm_GlobalTheory_Published_pullVal_mem_holSec
 -- name    : GlobalTheory.Published.pullVal_mem_holSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:16.472649+00:00
 -- url     : https://prove2.me/theorems/b6fb2088-c0d6-5f43-803c-75347d76352a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a7.Thm_GlobalTheory_cent_subset_KG_of_regSS
 -- name    : GlobalTheory.cent_subset_KG_of_regSS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:03.79447+00:00
 -- url     : https://prove2.me/theorems/b7a70fe6-68fc-5571-a2b5-4b9345bca363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_25.Thm_PositivityTheory_ThK_PT_locIdele_spec
 -- name    : PositivityTheory.ThK.PT.locIdele_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:00:25.971151+00:00
 -- url     : https://prove2.me/theorems/de25b237-4804-570d-8ef8-30c7e96ebaab

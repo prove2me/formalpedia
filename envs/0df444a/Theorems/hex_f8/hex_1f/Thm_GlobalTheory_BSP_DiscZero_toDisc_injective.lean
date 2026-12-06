@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1f.Thm_GlobalTheory_BSP_DiscZero_toDisc_injective
 -- name    : GlobalTheory.BSP.DiscZero.toDisc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:21:44.747603+00:00
 -- url     : https://prove2.me/theorems/f81ffb02-077f-5453-a641-78c2d7cd98ca

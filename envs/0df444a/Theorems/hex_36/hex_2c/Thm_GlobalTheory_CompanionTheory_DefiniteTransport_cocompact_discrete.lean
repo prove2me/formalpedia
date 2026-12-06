@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2c.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_cocompact_discrete
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.cocompact_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:54:41.287487+00:00
 -- url     : https://prove2.me/theorems/362cf887-77a9-55b8-aa99-a9781e6c379c

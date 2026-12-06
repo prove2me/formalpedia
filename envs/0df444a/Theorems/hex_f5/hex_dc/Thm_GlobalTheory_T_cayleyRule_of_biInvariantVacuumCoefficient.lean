@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dc.Thm_GlobalTheory_T_cayleyRule_of_biInvariantVacuumCoefficient
 -- name    : GlobalTheory.T.cayleyRule_of_biInvariantVacuumCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:40.926364+00:00
 -- url     : https://prove2.me/theorems/f5dcf571-d9bb-558e-8ef4-4041ffc7a720

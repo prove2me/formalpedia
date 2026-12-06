@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_02.Thm_GlobalTheory_SmallRoute_zdeg_mul_liftT
 -- name    : GlobalTheory.SmallRoute.zdeg_mul_liftT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:58.904687+00:00
 -- url     : https://prove2.me/theorems/1002e2e4-e674-5dc6-914b-a8ca83c31fea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b3.Thm_Formalism_L2_SG_Pf_PCount_inOrbZ_holds
 -- name    : Formalism.L2.SG.Pf.PCount.inOrbZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:14.07672+00:00
 -- url     : https://prove2.me/theorems/3bb31814-60c0-5597-9e0f-d7d6e1852fcd

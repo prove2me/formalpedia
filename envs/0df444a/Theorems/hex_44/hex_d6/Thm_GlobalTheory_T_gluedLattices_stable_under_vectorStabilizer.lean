@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d6.Thm_GlobalTheory_T_gluedLattices_stable_under_vectorStabilizer
 -- name    : GlobalTheory.T.gluedLattices_stable_under_vectorStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:56.365702+00:00
 -- url     : https://prove2.me/theorems/44d61955-2832-5311-b245-6237ae6d335f

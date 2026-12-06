@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_49.Thm_GlobalTheory_T_tameChar_eq_of_tameRep_congr
 -- name    : GlobalTheory.T.tameChar_eq_of_tameRep_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:41:46.788489+00:00
 -- url     : https://prove2.me/theorems/68495b33-8d67-5813-9c5c-9afec444aac5

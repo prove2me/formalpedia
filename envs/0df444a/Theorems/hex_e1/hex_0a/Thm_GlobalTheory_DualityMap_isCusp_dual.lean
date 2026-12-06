@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0a.Thm_GlobalTheory_DualityMap_isCusp_dual
 -- name    : GlobalTheory.DualityMap.isCusp_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:23.292044+00:00
 -- url     : https://prove2.me/theorems/e10abd98-0375-550a-95a5-ece5ef65048b

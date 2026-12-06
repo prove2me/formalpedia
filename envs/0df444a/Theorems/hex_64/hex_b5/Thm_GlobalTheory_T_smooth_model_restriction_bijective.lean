@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b5.Thm_GlobalTheory_T_smooth_model_restriction_bijective
 -- name    : GlobalTheory.T.smooth_model_restriction_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:42.838194+00:00
 -- url     : https://prove2.me/theorems/64b51161-96ef-5f90-9921-d1fc324083eb

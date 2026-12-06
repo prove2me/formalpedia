@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_fb.Thm_PositivityTheory_SiegelWeilFormula_Holtb_bmap_local
 -- name    : PositivityTheory.SiegelWeilFormula.Holtb.bmap_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:12:24.319478+00:00
 -- url     : https://prove2.me/theorems/d5fbe422-3f01-52b0-82f2-81692db7e1f4

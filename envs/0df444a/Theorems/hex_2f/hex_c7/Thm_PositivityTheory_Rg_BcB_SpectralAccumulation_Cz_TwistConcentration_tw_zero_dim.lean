@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c7.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_TwistConcentration_tw_zero_dim
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.TwistConcentration.tw_zero_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:18.695818+00:00
 -- url     : https://prove2.me/theorems/2fc797bb-1e2f-5323-b276-80a45940bdab

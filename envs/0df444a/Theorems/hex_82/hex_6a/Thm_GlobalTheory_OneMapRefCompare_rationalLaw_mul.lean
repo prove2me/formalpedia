@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6a.Thm_GlobalTheory_OneMapRefCompare_rationalLaw_mul
 -- name    : GlobalTheory.OneMapRefCompare.rationalLaw_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:44:05.425978+00:00
 -- url     : https://prove2.me/theorems/826addda-6019-500c-a4ec-aa45e436ba14

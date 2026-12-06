@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_53.Thm_GlobalTheory_LoopC_GenericMean_det_index
 -- name    : GlobalTheory.LoopC.GenericMean.det_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:37:24.688242+00:00
 -- url     : https://prove2.me/theorems/ed534529-debe-50f3-a96b-11b3c2462efa

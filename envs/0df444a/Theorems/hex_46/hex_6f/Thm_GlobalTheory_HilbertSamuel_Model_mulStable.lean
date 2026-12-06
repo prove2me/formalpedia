@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6f.Thm_GlobalTheory_HilbertSamuel_Model_mulStable
 -- name    : GlobalTheory.HilbertSamuel.Model.mulStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:03:31.386996+00:00
 -- url     : https://prove2.me/theorems/466f0707-521a-55f0-8afd-f0fdf6124b5b

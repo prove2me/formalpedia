@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a3.Thm_GlobalTheory_TwBridge_ZeroReps_exists_isOrdY_zero
 -- name    : GlobalTheory.TwBridge.ZeroReps.exists_isOrdY_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:43.240615+00:00
 -- url     : https://prove2.me/theorems/f0a3b510-d56c-5039-9288-d540d7adf11d

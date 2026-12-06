@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_40.Thm_GlobalTheory_ThK_UnipDom_RatPt_exists_sol
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.exists_sol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:59.877175+00:00
 -- url     : https://prove2.me/theorems/4e40924c-aaaa-5dcf-893b-fa673043bd74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_2b.Thm_GlobalTheory_T_rationalAutomorphism_local_extension_moves_lattices
 -- name    : GlobalTheory.T.rationalAutomorphism_local_extension_moves_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:49:43.912891+00:00
 -- url     : https://prove2.me/theorems/522ba997-72ec-53e0-8057-9451e1391fd4

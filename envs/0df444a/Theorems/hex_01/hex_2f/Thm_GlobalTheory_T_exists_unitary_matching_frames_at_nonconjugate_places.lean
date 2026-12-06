@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2f.Thm_GlobalTheory_T_exists_unitary_matching_frames_at_nonconjugate_places
 -- name    : GlobalTheory.T.exists_unitary_matching_frames_at_nonconjugate_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:10.471635+00:00
 -- url     : https://prove2.me/theorems/012f769a-9b23-5b3f-94f5-a53aedb5d42b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b6.Thm_GlobalTheory_T_cutoff_compact_approximants_converge_decay_class
 -- name    : GlobalTheory.T.cutoff_compact_approximants_converge_decay_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:34.06306+00:00
 -- url     : https://prove2.me/theorems/05b6cf7b-d64e-5ca9-a3d3-08394be0520c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_da.Thm_GlobalTheory_UnitPerp_unitVectorPerpOver
 -- name    : GlobalTheory.UnitPerp.unitVectorPerpOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:44.765584+00:00
 -- url     : https://prove2.me/theorems/4ada3598-2863-55bd-861f-1292c4470f98

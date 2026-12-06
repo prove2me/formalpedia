@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7c.Thm_GlobalTheory_HWL_Cmp_chi_gam_pow_ne_one
 -- name    : GlobalTheory.HWL.Cmp.chi_gam_pow_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:04:45.510275+00:00
 -- url     : https://prove2.me/theorems/c27cd24c-5ddc-5546-a0f0-a1be61d51c9a

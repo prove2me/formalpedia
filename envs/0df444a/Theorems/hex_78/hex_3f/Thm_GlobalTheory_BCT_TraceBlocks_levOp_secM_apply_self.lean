@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3f.Thm_GlobalTheory_BCT_TraceBlocks_levOp_secM_apply_self
 -- name    : GlobalTheory.BCT.TraceBlocks.levOp_secM_apply_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:42.512258+00:00
 -- url     : https://prove2.me/theorems/783f35c0-6c22-5be6-9e3b-693a182a1df3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b4.Thm_GlobalTheory_TypeAsm_GramPf_norm_dmin
 -- name    : GlobalTheory.TypeAsm.GramPf.norm_dmin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:27.099069+00:00
 -- url     : https://prove2.me/theorems/f1b40059-3214-5a27-9c1f-00ed34328d71

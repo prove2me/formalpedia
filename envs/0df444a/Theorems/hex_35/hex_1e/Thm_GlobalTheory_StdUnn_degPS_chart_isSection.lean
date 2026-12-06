@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1e.Thm_GlobalTheory_StdUnn_degPS_chart_isSection
 -- name    : GlobalTheory.StdUnn.degPS_chart_isSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:50.828329+00:00
 -- url     : https://prove2.me/theorems/351e8101-2004-55cf-92f1-8076604e0d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_97.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_LocalBound_local_bound
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.LocalBound.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:05:14.141452+00:00
 -- url     : https://prove2.me/theorems/b0979405-29fe-58d0-bd78-d4cb5d493b88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c2.Thm_GlobalTheory_SphTheta_IntTranslate_leftSum_mul
 -- name    : GlobalTheory.SphTheta.IntTranslate.leftSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:18.490218+00:00
 -- url     : https://prove2.me/theorems/05c2a634-87a5-51d1-b0be-bb0a0b14e1c5

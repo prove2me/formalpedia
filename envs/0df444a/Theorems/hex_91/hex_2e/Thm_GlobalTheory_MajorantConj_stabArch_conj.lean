@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2e.Thm_GlobalTheory_MajorantConj_stabArch_conj
 -- name    : GlobalTheory.MajorantConj.stabArch_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:42.837378+00:00
 -- url     : https://prove2.me/theorems/912e423b-0143-52d1-b06f-bcc816a75229

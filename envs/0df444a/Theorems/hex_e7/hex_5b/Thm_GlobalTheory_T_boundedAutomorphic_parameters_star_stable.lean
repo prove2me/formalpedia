@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5b.Thm_GlobalTheory_T_boundedAutomorphic_parameters_star_stable
 -- name    : GlobalTheory.T.boundedAutomorphic_parameters_star_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:29:22.23153+00:00
 -- url     : https://prove2.me/theorems/e75bda26-a295-5dca-851d-a4efa50b4980

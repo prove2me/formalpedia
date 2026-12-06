@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_da.Thm_Gp91_CompanionTheory_FamilyDerivativeExpansion_BeL_exists_normalised_bessel_map
 -- name    : Gp91.CompanionTheory.FamilyDerivativeExpansion.BeL.exists_normalised_bessel_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:01:27.491922+00:00
 -- url     : https://prove2.me/theorems/f4da4c85-9abf-555d-9b37-cba8d09870fc

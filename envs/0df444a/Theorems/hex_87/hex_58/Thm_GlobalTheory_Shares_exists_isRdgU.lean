@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_58.Thm_GlobalTheory_Shares_exists_isRdgU
 -- name    : GlobalTheory.Shares.exists_isRdgU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:26:24.46577+00:00
 -- url     : https://prove2.me/theorems/87583dc9-e836-594e-be06-7bf78cd5cfd8

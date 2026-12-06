@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8e.Thm_GlobalTheory_Mem_DatLaws_dat_ok
 -- name    : GlobalTheory.Mem.DatLaws.dat_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:52.722481+00:00
 -- url     : https://prove2.me/theorems/428ecff1-a09f-594f-a0dc-d1bdc61f8cac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c3.Thm_GlobalTheory_ProdLevCompactC_exists_bd
 -- name    : GlobalTheory.ProdLevCompactC.exists_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:38.996215+00:00
 -- url     : https://prove2.me/theorems/4fc3b403-e6f0-5ab2-a6f5-b48dd37bae0d

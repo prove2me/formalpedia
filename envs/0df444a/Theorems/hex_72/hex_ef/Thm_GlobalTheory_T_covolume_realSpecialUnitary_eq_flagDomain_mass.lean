@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ef.Thm_GlobalTheory_T_covolume_realSpecialUnitary_eq_flagDomain_mass
 -- name    : GlobalTheory.T.covolume_realSpecialUnitary_eq_flagDomain_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T13:37:06.835704+00:00
 -- url     : https://prove2.me/theorems/72ef4136-fe85-5dff-a0cf-cd23d8e80542

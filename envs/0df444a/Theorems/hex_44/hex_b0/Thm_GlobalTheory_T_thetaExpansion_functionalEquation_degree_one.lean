@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b0.Thm_GlobalTheory_T_thetaExpansion_functionalEquation_degree_one
 -- name    : GlobalTheory.T.thetaExpansion_functionalEquation_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:58.996391+00:00
 -- url     : https://prove2.me/theorems/44b07c85-c6a2-530d-8837-25409bb0759d

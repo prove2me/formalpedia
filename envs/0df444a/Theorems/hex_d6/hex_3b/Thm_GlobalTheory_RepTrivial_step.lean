@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3b.Thm_GlobalTheory_RepTrivial_step
 -- name    : GlobalTheory.RepTrivial.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:08.054264+00:00
 -- url     : https://prove2.me/theorems/d63b966a-a463-5c9b-a542-fe34822f8e26

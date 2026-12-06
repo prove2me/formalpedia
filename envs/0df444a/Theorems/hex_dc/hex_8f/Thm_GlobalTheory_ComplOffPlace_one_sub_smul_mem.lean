@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8f.Thm_GlobalTheory_ComplOffPlace_one_sub_smul_mem
 -- name    : GlobalTheory.ComplOffPlace.one_sub_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:57.521993+00:00
 -- url     : https://prove2.me/theorems/dc8fa5f9-9542-5a72-9155-7e5b72849717

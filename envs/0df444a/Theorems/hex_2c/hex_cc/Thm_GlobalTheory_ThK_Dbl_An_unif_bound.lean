@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cc.Thm_GlobalTheory_ThK_Dbl_An_unif_bound
 -- name    : GlobalTheory.ThK.Dbl.An.unif_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:13.250073+00:00
 -- url     : https://prove2.me/theorems/2ccc6ca9-80be-5368-a649-27e78172f0ce

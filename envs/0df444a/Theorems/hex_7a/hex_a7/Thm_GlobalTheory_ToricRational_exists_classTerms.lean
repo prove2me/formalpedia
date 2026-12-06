@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a7.Thm_GlobalTheory_ToricRational_exists_classTerms
 -- name    : GlobalTheory.ToricRational.exists_classTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:01.676892+00:00
 -- url     : https://prove2.me/theorems/7aa70d53-0d60-5fec-bda1-5170e90d7744

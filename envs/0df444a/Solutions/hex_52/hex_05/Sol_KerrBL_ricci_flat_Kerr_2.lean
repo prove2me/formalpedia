@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for KerrBL.ricci_flat_Kerr
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-30T02:21:29.2964+00:00
 -- url     : https://prove2.me/submissions/6a7db1e5-993a-4e42-8f19-bcaa32a3cde0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_6d.hex_21.Thm_KerrBL_ricciOf_eq_physlib_boyer_lindquist_ricci
 import Theorems.hex_e1.hex_b2.Thm_GeneralRelativity_Kerr_KerrSpacetime_ricciTensor_eq_zero

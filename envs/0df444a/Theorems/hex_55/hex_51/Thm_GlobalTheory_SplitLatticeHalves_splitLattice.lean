@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_51.Thm_GlobalTheory_SplitLatticeHalves_splitLattice
 -- name    : GlobalTheory.SplitLatticeHalves.splitLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:22.107692+00:00
 -- url     : https://prove2.me/theorems/55515114-cfbf-5168-b6a1-ce81abd0e7e9

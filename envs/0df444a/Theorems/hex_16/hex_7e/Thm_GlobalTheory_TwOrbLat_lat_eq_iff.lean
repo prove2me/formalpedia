@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7e.Thm_GlobalTheory_TwOrbLat_lat_eq_iff
 -- name    : GlobalTheory.TwOrbLat.lat_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:45.295285+00:00
 -- url     : https://prove2.me/theorems/167ec402-963b-5d12-a60a-d0e8b94dc652

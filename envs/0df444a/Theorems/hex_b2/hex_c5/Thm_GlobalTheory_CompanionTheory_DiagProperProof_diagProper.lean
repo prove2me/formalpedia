@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c5.Thm_GlobalTheory_CompanionTheory_DiagProperProof_diagProper
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.diagProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:36:37.707704+00:00
 -- url     : https://prove2.me/theorems/b2c5c2f4-ed45-5842-b144-0561cd528456

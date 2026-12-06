@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ff.Thm_GlobalTheory_Mem_Col2_BasePoint_exists_base
 -- name    : GlobalTheory.Mem.Col2.BasePoint.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:53:55.538246+00:00
 -- url     : https://prove2.me/theorems/73ff1a1f-360a-5ad5-ba59-f8d218987b0c

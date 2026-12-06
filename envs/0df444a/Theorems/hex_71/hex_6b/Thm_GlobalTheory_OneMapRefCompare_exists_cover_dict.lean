@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6b.Thm_GlobalTheory_OneMapRefCompare_exists_cover_dict
 -- name    : GlobalTheory.OneMapRefCompare.exists_cover_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:44.274475+00:00
 -- url     : https://prove2.me/theorems/716b5f3d-9009-5f6e-8d5a-84a66d980b41

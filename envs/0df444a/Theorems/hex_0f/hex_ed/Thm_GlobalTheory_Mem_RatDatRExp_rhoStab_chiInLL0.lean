@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ed.Thm_GlobalTheory_Mem_RatDatRExp_rhoStab_chiInLL0
 -- name    : GlobalTheory.Mem.RatDatRExp.rhoStab_chiInLL0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:19:00.246347+00:00
 -- url     : https://prove2.me/theorems/0fedc1f5-0353-5d7a-ba65-4a138ab46239

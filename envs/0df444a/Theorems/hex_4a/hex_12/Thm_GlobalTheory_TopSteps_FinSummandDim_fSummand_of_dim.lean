@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_12.Thm_GlobalTheory_TopSteps_FinSummandDim_fSummand_of_dim
 -- name    : GlobalTheory.TopSteps.FinSummandDim.fSummand_of_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:01.042055+00:00
 -- url     : https://prove2.me/theorems/4a125996-0231-56a3-b82e-bb98c0640674

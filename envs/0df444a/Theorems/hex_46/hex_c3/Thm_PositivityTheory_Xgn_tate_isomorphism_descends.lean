@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c3.Thm_PositivityTheory_Xgn_tate_isomorphism_descends
 -- name    : PositivityTheory.Xgn.tate_isomorphism_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:27:51.776531+00:00
 -- url     : https://prove2.me/theorems/46c3d88c-1800-5e0f-a89b-1f002c63b8a1

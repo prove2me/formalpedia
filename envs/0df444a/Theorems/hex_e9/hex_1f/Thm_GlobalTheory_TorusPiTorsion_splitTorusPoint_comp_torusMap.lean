@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1f.Thm_GlobalTheory_TorusPiTorsion_splitTorusPoint_comp_torusMap
 -- name    : GlobalTheory.TorusPiTorsion.splitTorusPoint_comp_torusMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:13.86432+00:00
 -- url     : https://prove2.me/theorems/e91f6ac0-e65c-5eb2-af6f-88d26cca77b3

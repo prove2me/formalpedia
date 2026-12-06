@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1c.Thm_GlobalTheory_CompRat_ConjIsometry_conj_pairing
 -- name    : GlobalTheory.CompRat.ConjIsometry.conj_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:08:26.357035+00:00
 -- url     : https://prove2.me/theorems/d91c71b4-3a73-52d5-959b-c646eb4541bc

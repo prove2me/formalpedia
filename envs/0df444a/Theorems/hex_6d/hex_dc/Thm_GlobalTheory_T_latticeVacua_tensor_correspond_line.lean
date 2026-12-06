@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dc.Thm_GlobalTheory_T_latticeVacua_tensor_correspond_line
 -- name    : GlobalTheory.T.latticeVacua_tensor_correspond_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:26:11.394178+00:00
 -- url     : https://prove2.me/theorems/6ddcd4a7-f757-57a2-bb4c-9bda57667344

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_44.Thm_GlobalTheory_T_exists_component_of_modelCharts
 -- name    : GlobalTheory.T.exists_component_of_modelCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:24:10.737826+00:00
 -- url     : https://prove2.me/theorems/7044c430-cd6b-5092-b01e-86e6a37c8d94

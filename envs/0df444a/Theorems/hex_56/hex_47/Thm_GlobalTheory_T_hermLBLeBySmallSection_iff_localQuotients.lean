@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_47.Thm_GlobalTheory_T_hermLBLeBySmallSection_iff_localQuotients
 -- name    : GlobalTheory.T.hermLBLeBySmallSection_iff_localQuotients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:14:31.564141+00:00
 -- url     : https://prove2.me/theorems/56472028-3919-511a-b24c-8d9bd3457f37

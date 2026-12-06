@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_GlobalTheory_HatNF_RadBound_span_bd
 -- name    : GlobalTheory.HatNF.RadBound.span_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:18:09.249881+00:00
 -- url     : https://prove2.me/theorems/7154f332-e02e-5be2-9162-52d59609c24a

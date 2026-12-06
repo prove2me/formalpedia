@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_56.Thm_GlobalTheory_T_count_terms_gramClass_over_sublattice
 -- name    : GlobalTheory.T.count_terms_gramClass_over_sublattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:39:09.789178+00:00
 -- url     : https://prove2.me/theorems/4c56158b-283b-5efb-bc6e-bfdc11997c1c

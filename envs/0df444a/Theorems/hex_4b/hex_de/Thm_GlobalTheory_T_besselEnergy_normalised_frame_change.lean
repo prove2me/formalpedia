@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_de.Thm_GlobalTheory_T_besselEnergy_normalised_frame_change
 -- name    : GlobalTheory.T.besselEnergy_normalised_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:52.287966+00:00
 -- url     : https://prove2.me/theorems/4bded055-2cfb-5015-be41-23d7787bdf6a

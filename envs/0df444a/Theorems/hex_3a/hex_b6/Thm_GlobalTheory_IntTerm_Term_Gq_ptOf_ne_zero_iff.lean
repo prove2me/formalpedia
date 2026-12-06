@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b6.Thm_GlobalTheory_IntTerm_Term_Gq_ptOf_ne_zero_iff
 -- name    : GlobalTheory.IntTerm.Term.Gq_ptOf_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:48:40.152426+00:00
 -- url     : https://prove2.me/theorems/3ab64ffa-befa-5ae7-9636-7e544befce3e

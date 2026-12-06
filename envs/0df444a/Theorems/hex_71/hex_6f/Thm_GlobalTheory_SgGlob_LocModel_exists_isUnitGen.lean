@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6f.Thm_GlobalTheory_SgGlob_LocModel_exists_isUnitGen
 -- name    : GlobalTheory.SgGlob.LocModel.exists_isUnitGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:27.349646+00:00
 -- url     : https://prove2.me/theorems/716f2f5a-405c-5e0a-8e07-1d0acf007ab5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_56.Thm_GlobalTheory_HeckeEx_exists_isRigIso_baseChange
 -- name    : GlobalTheory.HeckeEx.exists_isRigIso_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:24:11.440938+00:00
 -- url     : https://prove2.me/theorems/c0562661-b650-5228-a838-5ea13f998e9c

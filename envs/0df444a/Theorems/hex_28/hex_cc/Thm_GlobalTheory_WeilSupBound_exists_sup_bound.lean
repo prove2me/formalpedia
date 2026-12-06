@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cc.Thm_GlobalTheory_WeilSupBound_exists_sup_bound
 -- name    : GlobalTheory.WeilSupBound.exists_sup_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:58:04.35455+00:00
 -- url     : https://prove2.me/theorems/28cc4027-8b87-5dbb-ada2-6a46621c54f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f5.Thm_GlobalTheory_Hk3_IntWitt_hensel_step
 -- name    : GlobalTheory.Hk3.IntWitt.hensel_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:18:43.222485+00:00
 -- url     : https://prove2.me/theorems/11f5b7d1-508a-574e-af8d-61d4f011c898

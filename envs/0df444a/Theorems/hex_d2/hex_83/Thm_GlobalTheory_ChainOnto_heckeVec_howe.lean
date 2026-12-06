@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_83.Thm_GlobalTheory_ChainOnto_heckeVec_howe
 -- name    : GlobalTheory.ChainOnto.heckeVec_howe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:15:03.156657+00:00
 -- url     : https://prove2.me/theorems/d283bea9-00bb-5956-a8cc-836092b069d3

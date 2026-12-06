@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f5.Thm_GlobalTheory_LFun_charAt_eq_locChar_of_isInertAt
 -- name    : GlobalTheory.LFun.charAt_eq_locChar_of_isInertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:56:34.286707+00:00
 -- url     : https://prove2.me/theorems/23f5ff55-183a-5b72-99c0-a6a1b1243f7d

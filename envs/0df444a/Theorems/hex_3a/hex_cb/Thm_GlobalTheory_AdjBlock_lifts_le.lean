@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cb.Thm_GlobalTheory_AdjBlock_lifts_le
 -- name    : GlobalTheory.AdjBlock.lifts_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:43.100329+00:00
 -- url     : https://prove2.me/theorems/3acb8fca-2765-5252-adcb-ca575c8bcf07

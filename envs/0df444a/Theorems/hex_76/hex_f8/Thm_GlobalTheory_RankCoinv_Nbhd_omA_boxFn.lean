@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f8.Thm_GlobalTheory_RankCoinv_Nbhd_omA_boxFn
 -- name    : GlobalTheory.RankCoinv.Nbhd.omA_boxFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:07.88622+00:00
 -- url     : https://prove2.me/theorems/76f8e075-667d-5521-a140-48cdb44f488c

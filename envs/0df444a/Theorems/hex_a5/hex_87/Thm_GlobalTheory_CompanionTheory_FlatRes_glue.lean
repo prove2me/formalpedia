@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_87.Thm_GlobalTheory_CompanionTheory_FlatRes_glue
 -- name    : GlobalTheory.CompanionTheory.FlatRes.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:55.749266+00:00
 -- url     : https://prove2.me/theorems/a587dff6-4805-58a8-8f91-bb5eb243be6d

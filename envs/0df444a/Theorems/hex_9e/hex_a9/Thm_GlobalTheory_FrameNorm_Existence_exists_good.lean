@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a9.Thm_GlobalTheory_FrameNorm_Existence_exists_good
 -- name    : GlobalTheory.FrameNorm.Existence.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:51.068926+00:00
 -- url     : https://prove2.me/theorems/9ea9f432-47fd-5c57-b7e6-90018f4307db

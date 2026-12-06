@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_19.Thm_GlobalTheory_TypeAsm_exists_emb
 -- name    : GlobalTheory.TypeAsm.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:50.321059+00:00
 -- url     : https://prove2.me/theorems/1819d4b7-ec43-5bc7-87ea-8f015c2cece5

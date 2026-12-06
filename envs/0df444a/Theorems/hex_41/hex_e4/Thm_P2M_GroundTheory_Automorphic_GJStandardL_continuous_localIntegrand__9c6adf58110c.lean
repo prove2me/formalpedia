@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e4.Thm_P2M_GroundTheory_Automorphic_GJStandardL_continuous_localIntegrand__9c6adf58110c
 -- name    : P2M_GroundTheory_Automorphic_GJStandardL_continuous_localIntegrand__9c6adf58110c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:39.907789+00:00
 -- url     : https://prove2.me/theorems/41e401a4-24e1-5b23-bf4c-44cd9a24f35c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bd.Thm_GlobalTheory_T_exists_semiAbelianModel_of_geometricHalf
 -- name    : GlobalTheory.T.exists_semiAbelianModel_of_geometricHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:57.47294+00:00
 -- url     : https://prove2.me/theorems/02bd22c2-701f-5621-bea8-4aa09ebb0bfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_77.Thm_PositivityTheory_Xgn_HodgeFreeStalk_at_point
 -- name    : PositivityTheory.Xgn.HodgeFreeStalk.at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:17:10.438408+00:00
 -- url     : https://prove2.me/theorems/26775590-5a55-5765-b36d-21e1fdb0e651

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6b.Thm_GlobalTheory_MomT_ThShape_expS_cases
 -- name    : GlobalTheory.MomT.ThShape.expS_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:32.735354+00:00
 -- url     : https://prove2.me/theorems/9c6b786b-5f1b-5511-a566-e5a3afa0d26b

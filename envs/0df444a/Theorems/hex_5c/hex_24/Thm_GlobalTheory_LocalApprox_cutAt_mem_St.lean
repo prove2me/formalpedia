@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_24.Thm_GlobalTheory_LocalApprox_cutAt_mem_St
 -- name    : GlobalTheory.LocalApprox.cutAt_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:32.757196+00:00
 -- url     : https://prove2.me/theorems/5c24ba11-c8ce-5f9c-a7a1-6984b0529639

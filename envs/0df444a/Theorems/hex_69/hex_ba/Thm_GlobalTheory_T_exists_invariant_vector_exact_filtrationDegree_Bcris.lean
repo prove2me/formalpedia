@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ba.Thm_GlobalTheory_T_exists_invariant_vector_exact_filtrationDegree_Bcris
 -- name    : GlobalTheory.T.exists_invariant_vector_exact_filtrationDegree_Bcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:03.21121+00:00
 -- url     : https://prove2.me/theorems/69baba7a-8a8e-5a87-a323-16ac46212e78

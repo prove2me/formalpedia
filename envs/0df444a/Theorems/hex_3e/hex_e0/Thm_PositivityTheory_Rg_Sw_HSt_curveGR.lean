@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e0.Thm_PositivityTheory_Rg_Sw_HSt_curveGR
 -- name    : PositivityTheory.Rg.Sw.HSt.curveGR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:09.198133+00:00
 -- url     : https://prove2.me/theorems/3ee0fcbd-ae72-5252-9cdb-529aadd0828d

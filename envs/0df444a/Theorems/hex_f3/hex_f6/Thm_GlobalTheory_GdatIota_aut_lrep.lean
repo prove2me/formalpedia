@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f6.Thm_GlobalTheory_GdatIota_aut_lrep
 -- name    : GlobalTheory.GdatIota.aut_lrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:45:31.680243+00:00
 -- url     : https://prove2.me/theorems/f3f649fc-81d4-54df-a104-8ba44e8bb7ae

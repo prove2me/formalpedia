@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_93.Thm_P2M_CrystallineSemistableComparison_HT_Rees_inj__b43fd1c12c2d
 -- name    : P2M_CrystallineSemistableComparison_HT_Rees_inj__b43fd1c12c2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:13.034151+00:00
 -- url     : https://prove2.me/theorems/61931ea9-f909-5f77-8da9-60a627f9a2f3

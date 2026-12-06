@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c3.Thm_GlobalTheory_SigmaAdd_add_entire
 -- name    : GlobalTheory.SigmaAdd.add_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:03.391528+00:00
 -- url     : https://prove2.me/theorems/f4c3b9d1-a157-5f56-adb3-744b04d5120c

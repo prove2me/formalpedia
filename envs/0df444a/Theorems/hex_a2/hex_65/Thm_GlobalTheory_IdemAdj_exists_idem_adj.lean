@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_65.Thm_GlobalTheory_IdemAdj_exists_idem_adj
 -- name    : GlobalTheory.IdemAdj.exists_idem_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:57.188005+00:00
 -- url     : https://prove2.me/theorems/a265268a-28c8-53a4-86c6-6c435fb4d50c

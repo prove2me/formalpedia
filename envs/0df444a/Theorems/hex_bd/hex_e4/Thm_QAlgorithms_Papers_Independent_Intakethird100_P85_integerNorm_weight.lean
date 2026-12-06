@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e4.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_integerNorm_weight
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.integerNorm_weight
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:08:41.518675+00:00
 -- url     : https://prove2.me/theorems/bde45e00-d3b5-4421-849e-f15ae2287d0c

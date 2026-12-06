@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e6.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BRat_key_X
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BRat.key_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:32:27.68928+00:00
 -- url     : https://prove2.me/theorems/9ae6b6a5-1ee8-5b7d-8e55-46c85eea9af3

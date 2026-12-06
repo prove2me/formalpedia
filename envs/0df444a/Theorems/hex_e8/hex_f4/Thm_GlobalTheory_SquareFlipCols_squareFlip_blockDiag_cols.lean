@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f4.Thm_GlobalTheory_SquareFlipCols_squareFlip_blockDiag_cols
 -- name    : GlobalTheory.SquareFlipCols.squareFlip_blockDiag_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:50:56.936486+00:00
 -- url     : https://prove2.me/theorems/e8f40579-9d8b-5f12-af85-4dac91fa656a

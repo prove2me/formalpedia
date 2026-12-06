@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_39.Thm_PositivityTheory_RgBcC_RealD_injective_decomposition_action_holds
 -- name    : PositivityTheory.RgBcC.RealD.injective_decomposition_action_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:10:21.644946+00:00
 -- url     : https://prove2.me/theorems/3739d950-a5f8-593f-91d6-f0e481ad5248

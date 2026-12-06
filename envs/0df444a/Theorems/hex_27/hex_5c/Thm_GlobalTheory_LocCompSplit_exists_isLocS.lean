@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5c.Thm_GlobalTheory_LocCompSplit_exists_isLocS
 -- name    : GlobalTheory.LocCompSplit.exists_isLocS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:50:45.614483+00:00
 -- url     : https://prove2.me/theorems/275c522c-3b37-528f-aaef-9246e6f968ba

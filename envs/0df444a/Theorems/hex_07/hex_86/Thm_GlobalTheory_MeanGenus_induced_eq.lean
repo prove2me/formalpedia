@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_86.Thm_GlobalTheory_MeanGenus_induced_eq
 -- name    : GlobalTheory.MeanGenus.induced_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:58.527704+00:00
 -- url     : https://prove2.me/theorems/0786f4ac-1c49-5abf-833a-c23f3376e9cf

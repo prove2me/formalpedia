@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f1.Thm_GlobalTheory_T_iInf_theta_generators_le_local_depth_prime_to_level
 -- name    : GlobalTheory.T.iInf_theta_generators_le_local_depth_prime_to_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:51.365987+00:00
 -- url     : https://prove2.me/theorems/d6f17ce7-0176-5d07-9ba1-2624d824218e

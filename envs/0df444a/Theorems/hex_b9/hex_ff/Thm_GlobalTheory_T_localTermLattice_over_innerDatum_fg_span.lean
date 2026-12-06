@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ff.Thm_GlobalTheory_T_localTermLattice_over_innerDatum_fg_span
 -- name    : GlobalTheory.T.localTermLattice_over_innerDatum_fg_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:57.932377+00:00
 -- url     : https://prove2.me/theorems/b9ff3b0a-1c2d-51db-88bd-4ee26dd01b8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_22.Thm_GlobalTheory_StarIntegralityLemmas_main
 -- name    : GlobalTheory.StarIntegralityLemmas.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:27:42.26853+00:00
 -- url     : https://prove2.me/theorems/8f22e380-5b70-586a-9bf1-26b21c53f0cf

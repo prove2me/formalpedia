@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_66.Thm_GlobalTheory_SplitTopStep_opOf_sum_single
 -- name    : GlobalTheory.SplitTopStep.opOf_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:16:00.426195+00:00
 -- url     : https://prove2.me/theorems/a4669396-6d19-59cd-9fde-d678604bf596

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ce.Thm_GlobalTheory_CompanionTheory_EisJMir_jmir
 -- name    : GlobalTheory.CompanionTheory.EisJMir.jmir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:46.670993+00:00
 -- url     : https://prove2.me/theorems/b3ce94bc-e8b6-5579-9dbd-81baeebe4b48

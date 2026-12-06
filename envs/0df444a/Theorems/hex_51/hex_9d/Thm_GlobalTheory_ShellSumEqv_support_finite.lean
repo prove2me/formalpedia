@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9d.Thm_GlobalTheory_ShellSumEqv_support_finite
 -- name    : GlobalTheory.ShellSumEqv.support_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:33:18.140135+00:00
 -- url     : https://prove2.me/theorems/519d59ba-cbc5-5bdc-9f64-02f1714f8279

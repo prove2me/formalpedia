@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5a.Thm_GlobalTheory_ExpImage_Values_exists_cycVal_eq
 -- name    : GlobalTheory.ExpImage.Values.exists_cycVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:43:57.538631+00:00
 -- url     : https://prove2.me/theorems/755a509c-a919-5b9c-964d-dbb8d323fd2c

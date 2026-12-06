@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_44.Thm_GlobalTheory_KFourier_conj_mem_low
 -- name    : GlobalTheory.KFourier.conj_mem_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:59:53.649554+00:00
 -- url     : https://prove2.me/theorems/0044ba62-52e2-5d8d-804b-be6a6176976e

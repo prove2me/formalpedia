@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1c.Thm_GlobalTheory_LvT_Built_Model_exists_above_ne
 -- name    : GlobalTheory.LvT.Built.Model.exists_above_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:15:42.422782+00:00
 -- url     : https://prove2.me/theorems/9a1c4df3-38e0-5575-8dac-ee9a4c10fe09

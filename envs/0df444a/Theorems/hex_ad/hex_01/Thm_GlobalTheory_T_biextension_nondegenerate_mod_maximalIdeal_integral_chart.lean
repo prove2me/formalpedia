@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_01.Thm_GlobalTheory_T_biextension_nondegenerate_mod_maximalIdeal_integral_chart
 -- name    : GlobalTheory.T.biextension_nondegenerate_mod_maximalIdeal_integral_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:49.901461+00:00
 -- url     : https://prove2.me/theorems/ad0157ef-27f3-5ddc-a323-e896cb14da94

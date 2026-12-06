@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_83.Thm_GlobalTheory_BCT_SplitLevels_levels_split
 -- name    : GlobalTheory.BCT.SplitLevels.levels_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:51.015318+00:00
 -- url     : https://prove2.me/theorems/25832b7d-f7e7-597b-9e5c-04eb21348687

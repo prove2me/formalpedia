@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ea.Thm_GlobalTheory_T_omegaField_degree_rootDiscr_bounded_by_ringPolynomial
 -- name    : GlobalTheory.T.omegaField_degree_rootDiscr_bounded_by_ringPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:17:45.481482+00:00
 -- url     : https://prove2.me/theorems/c2eab028-39e8-5f87-be94-f821607c73f3

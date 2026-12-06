@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_GlobalTheory_T_sobolev_valueAtOne_fixedCompact_diagSignUnitary
 -- name    : GlobalTheory.T.sobolev_valueAtOne_fixedCompact_diagSignUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:41.124749+00:00
 -- url     : https://prove2.me/theorems/75c115f5-47ed-5647-82aa-55d194f58e53

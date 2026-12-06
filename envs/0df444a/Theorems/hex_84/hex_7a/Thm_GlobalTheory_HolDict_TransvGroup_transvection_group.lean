@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7a.Thm_GlobalTheory_HolDict_TransvGroup_transvection_group
 -- name    : GlobalTheory.HolDict.TransvGroup.transvection_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:03:33.139555+00:00
 -- url     : https://prove2.me/theorems/847aa6ef-69a3-51e5-a317-c3b626bf9ff7

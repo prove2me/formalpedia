@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e3.Thm_GlobalTheory_T_globalLattices_count_eq_prod_localCounts_badPlaces
 -- name    : GlobalTheory.T.globalLattices_count_eq_prod_localCounts_badPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:39.65992+00:00
 -- url     : https://prove2.me/theorems/36e3b341-8ede-5316-8f91-71bbbed9c204

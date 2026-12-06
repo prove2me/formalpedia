@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ba.Thm_GlobalTheory_T_exists_equivariant_unitary_coefficientMap_onto
 -- name    : GlobalTheory.T.exists_equivariant_unitary_coefficientMap_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:43.009311+00:00
 -- url     : https://prove2.me/theorems/b3baa264-3f13-5e33-a799-796357a1897a

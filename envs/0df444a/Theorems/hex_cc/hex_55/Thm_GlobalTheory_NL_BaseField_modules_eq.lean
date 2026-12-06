@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_55.Thm_GlobalTheory_NL_BaseField_modules_eq
 -- name    : GlobalTheory.NL.BaseField.modules_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:03:02.33823+00:00
 -- url     : https://prove2.me/theorems/cc555b62-9ed3-5be6-9254-f703b7b34369

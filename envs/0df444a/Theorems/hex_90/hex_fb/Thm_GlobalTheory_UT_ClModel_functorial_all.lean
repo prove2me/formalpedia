@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fb.Thm_GlobalTheory_UT_ClModel_functorial_all
 -- name    : GlobalTheory.UT.ClModel.functorial_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:41.65597+00:00
 -- url     : https://prove2.me/theorems/90fbf154-d3ff-5b44-b9b1-22be0f76f789

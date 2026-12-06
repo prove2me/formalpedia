@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_44.Thm_GlobalTheory_ThK_Dbl_Prs_polMatch_big
 -- name    : GlobalTheory.ThK.Dbl.Prs.polMatch_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:29:15.910798+00:00
 -- url     : https://prove2.me/theorems/a74429af-876d-5399-bca6-ab0396997970

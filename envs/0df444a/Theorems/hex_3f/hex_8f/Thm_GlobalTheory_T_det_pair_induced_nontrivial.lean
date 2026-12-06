@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8f.Thm_GlobalTheory_T_det_pair_induced_nontrivial
 -- name    : GlobalTheory.T.det_pair_induced_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:49.599489+00:00
 -- url     : https://prove2.me/theorems/3f8f886d-0217-5367-9ede-8a65ba282a3d

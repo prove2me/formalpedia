@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_26.Thm_GlobalTheory_T_grothendieck_existence_closed_proj
 -- name    : GlobalTheory.T.grothendieck_existence_closed_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:12.396266+00:00
 -- url     : https://prove2.me/theorems/49268290-cc84-5f57-bc04-99f2037c82b7

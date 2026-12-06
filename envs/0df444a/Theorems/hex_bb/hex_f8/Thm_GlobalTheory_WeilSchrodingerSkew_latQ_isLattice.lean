@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f8.Thm_GlobalTheory_WeilSchrodingerSkew_latQ_isLattice
 -- name    : GlobalTheory.WeilSchrodingerSkew.latQ_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:53.39376+00:00
 -- url     : https://prove2.me/theorems/bbf89c9e-5365-59e2-b024-475b7e384505

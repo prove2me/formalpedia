@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4c.Thm_GlobalTheory_HSNef_le_shift_of_isFS_sub
 -- name    : GlobalTheory.HSNef.le_shift_of_isFS_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:57.276831+00:00
 -- url     : https://prove2.me/theorems/b24c4205-0435-5a0e-9af6-c71c324f4cb9

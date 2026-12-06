@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9d.Thm_GlobalTheory_TrEll_RealTorus_trace_eq_sum
 -- name    : GlobalTheory.TrEll.RealTorus.trace_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:34.25794+00:00
 -- url     : https://prove2.me/theorems/e39d8ce0-a45b-5095-9fd6-4fbc97774906

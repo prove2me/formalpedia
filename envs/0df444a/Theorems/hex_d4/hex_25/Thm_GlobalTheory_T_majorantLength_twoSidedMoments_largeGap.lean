@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_25.Thm_GlobalTheory_T_majorantLength_twoSidedMoments_largeGap
 -- name    : GlobalTheory.T.majorantLength_twoSidedMoments_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:38:39.731808+00:00
 -- url     : https://prove2.me/theorems/d425ccd2-6964-5f40-af0e-42ab89910a05

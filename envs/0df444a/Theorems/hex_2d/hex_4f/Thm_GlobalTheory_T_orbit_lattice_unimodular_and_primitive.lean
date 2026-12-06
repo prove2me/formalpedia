@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4f.Thm_GlobalTheory_T_orbit_lattice_unimodular_and_primitive
 -- name    : GlobalTheory.T.orbit_lattice_unimodular_and_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:05.684462+00:00
 -- url     : https://prove2.me/theorems/2d4f043a-85c7-5020-98ca-f590af8fdc89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_55.Thm_GlobalTheory_T_affine_cover_cohomology_finite
 -- name    : GlobalTheory.T.affine_cover_cohomology_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:53:28.799948+00:00
 -- url     : https://prove2.me/theorems/cc5595c7-ff3b-585e-8566-1a46cc2bda91

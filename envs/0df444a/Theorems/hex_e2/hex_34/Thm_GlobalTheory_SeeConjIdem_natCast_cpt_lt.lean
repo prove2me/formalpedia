@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_34.Thm_GlobalTheory_SeeConjIdem_natCast_cpt_lt
 -- name    : GlobalTheory.SeeConjIdem.natCast_cpt_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:08.675315+00:00
 -- url     : https://prove2.me/theorems/e2343e16-64c5-5dd0-bcb4-66a138d46e61

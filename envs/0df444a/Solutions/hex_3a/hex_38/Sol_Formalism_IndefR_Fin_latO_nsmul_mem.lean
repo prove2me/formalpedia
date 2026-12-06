@@ -1,0 +1,70 @@
+-- Prove2me | solution 1 for Formalism.IndefR.Fin.latO_nsmul_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T21:40:55.686157+00:00
+-- url     : https://prove2.me/submissions/c963c51b-a085-4ca2-b75e-fc7978598141
+
+import Definitions.hex_f8.hex_7e.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_LatMod
+import Definitions.hex_13.hex_a0.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_VacExApp
+import Definitions.hex_70.hex_13.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_IdemElt
+import Definitions.hex_82.hex_db.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_VacExA
+import Definitions.hex_1d.hex_ca.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_FactPrincipalDatum
+import Definitions.hex_f4.hex_39.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_PlaceDualB
+import Definitions.hex_5a.hex_bf.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_LatticeVariant
+import Definitions.hex_9e.hex_ad.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_LatSDa
+import Theorems.hex_d2.hex_2a.Thm_Formalism_IndefR_Fin_intAf_mul
+import Theorems.hex_f9.hex_7d.Thm_Formalism_IndefR_Fin_lsdE_nsmul
+import Theorems.hex_a6.hex_48.Thm_Formalism_IndefR_Fin_lsd_alg_int
+import Theorems.hex_79.hex_45.Thm_Formalism_IndefR_Fin_lsd_decomp
+import Theorems.hex_17.hex_6e.Thm_Formalism_IndefR_Fin_lsd_int_coord
+import Theorems.hex_91.hex_62.Thm_Formalism_IndefR_Fin_lsd_mem
+import Theorems.hex_fa.hex_69.Thm_Formalism_IndefR_Fin_lsd_snd
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum IsDedekindDomain NumberField Matrix
+open scoped TensorProduct
+set_option synthInstance.maxHeartbeats 160000
+open Formalism Formalism.IndefR Formalism.IndefR.Fin
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+variable (S T : HSp D) (ΛS : Submodule (𝓞 D.host.E) (Fin S.rank → D.host.E))
+  (ΛT : Submodule (𝓞 D.host.E) (Fin T.rank → D.host.E))
+set_option maxHeartbeats 1600000
+open Formalism.IndefR.PHeisFC
+theorem solution (hΛS : IsSelfDualC S ΛS) (hΛT : IsSelfDualC T ΛT) :
+    ∃ N : ℕ, 0 < N ∧ ∀ Y : WO S T, (∀ i j, finPart D (Y i j) ∈ intAE D) → (∀ i j, infPart D (Y i j) = 0) →
+      N • Y ∈ latO S T (ΛS : Set (Fin S.rank → D.host.E)) (ΛT : Set (Fin T.rank → D.host.E)) (fun _ => True) := by
+  obtain ⟨R, hR, hmem⟩ := lsd_mem S T ΛS ΛT hΛS hΛT
+  obtain ⟨r, hr, hint⟩ := lsd_int_coord (D := D)
+  set x : 𝓞 D.host.F := R * r
+  have hx : x ≠ 0 := mul_ne_zero hR hr
+  set N : ℕ := Ideal.absNorm (Ideal.span {x})
+  have hN : 0 < N := Nat.pos_of_ne_zero fun h => hx (by
+    rw [Ideal.absNorm_eq_zero_iff, Ideal.span_singleton_eq_bot] at h; exact h)
+  obtain ⟨q, hq⟩ := Ideal.mem_span_singleton'.1 (Ideal.absNorm_mem (Ideal.span {x}))
+  refine ⟨N, hN, fun Y hfin hinf => ?_⟩
+  rw [lsd_decomp S T Y hinf, Finset.smul_sum]
+  refine AddSubgroup.sum_mem _ fun i _ => ?_
+  rw [Finset.smul_sum]
+  refine AddSubgroup.sum_mem _ fun j _ => ?_
+  rw [Finset.smul_sum]
+  refine AddSubgroup.sum_mem _ fun k _ => ?_
+  rw [lsdE_nsmul]
+  have hNF : (N : D.host.F) = (R : D.host.F) * ((q : D.host.F) * (r : D.host.F)) := by
+    have := congrArg (fun z : 𝓞 D.host.F => (z : D.host.F)) hq
+    simp only [x] at this
+    rw [show ((N : 𝓞 D.host.F) : D.host.F) = (N : D.host.F) from by norm_cast] at this
+    rw [← this]
+    push_cast
+    ring
+  rw [hNF, map_mul, map_mul, mul_assoc, mul_assoc]
+  refine hmem i j k _ (intAf_mul (lsd_alg_int q) ?_)
+  rw [lsd_snd]
+  exact hint _ (hfin i j) k

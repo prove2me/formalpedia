@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_11.Thm_GlobalTheory_St_G_Proj_T_pc_Lf
 -- name    : GlobalTheory.St.G.Proj.T_pc_Lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:06:05.062639+00:00
 -- url     : https://prove2.me/theorems/a9116b84-0714-5fb9-ad95-6302296e4b8c

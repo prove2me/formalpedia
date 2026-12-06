@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b6.Thm_GlobalTheory_ConjVecLow_lowKSub_le_sm_of_unique
 -- name    : GlobalTheory.ConjVecLow.lowKSub_le_sm_of_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:23:39.442415+00:00
 -- url     : https://prove2.me/theorems/46b6047f-f2bf-53d6-9bda-995d9c31cbf1

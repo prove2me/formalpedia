@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_dd.Thm_GlobalTheory_GeoTie_ReadExt_isReading_ext
 -- name    : GlobalTheory.GeoTie.ReadExt.isReading_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:34.018325+00:00
 -- url     : https://prove2.me/theorems/95ddf659-0909-59d8-a620-cb6c734c9e94

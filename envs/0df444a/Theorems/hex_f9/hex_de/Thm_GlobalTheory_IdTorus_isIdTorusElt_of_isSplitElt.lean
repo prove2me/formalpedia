@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_de.Thm_GlobalTheory_IdTorus_isIdTorusElt_of_isSplitElt
 -- name    : GlobalTheory.IdTorus.isIdTorusElt_of_isSplitElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:48.902052+00:00
 -- url     : https://prove2.me/theorems/f9de68ba-d8e4-5d1a-b0d8-0109ea0cc315

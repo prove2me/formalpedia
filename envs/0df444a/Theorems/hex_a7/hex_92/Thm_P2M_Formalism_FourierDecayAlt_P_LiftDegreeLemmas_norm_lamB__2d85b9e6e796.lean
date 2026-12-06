@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_92.Thm_P2M_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_norm_lamB__2d85b9e6e796
 -- name    : P2M_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_norm_lamB__2d85b9e6e796
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:31.319518+00:00
 -- url     : https://prove2.me/theorems/a7927448-e268-5eeb-98d6-e045df3fd507

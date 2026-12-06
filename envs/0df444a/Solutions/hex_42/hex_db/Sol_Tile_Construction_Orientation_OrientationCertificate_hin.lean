@@ -1,0 +1,8663 @@
+-- Prove2me | solution 1 for Tile.Construction.Orientation.OrientationCertificate.hin
+-- status  : ACCEPTED   (prove)
+-- author  : @FormallyCorrect
+-- created : 2026-11-27T20:03:30.081238+00:00
+-- url     : https://prove2.me/submissions/b807f8fd-1d20-442a-8377-d2ed7220592f
+
+import Theorems.hex_95.hex_84.Thm_Tile_Construction_Passes_Delay_StationRoute_wholeStation_route
+import Theorems.hex_a2.hex_c8.Thm_Tile_Construction_Family_GateClosed_owning_cbp_fibre
+import Definitions.hex_b0.hex_76.Def_Tile_Construction_Native_SelectClassifierInverse
+import Theorems.hex_32.hex_d8.Thm_Tile_Construction_Prefix_EvenSourceLabels_probeSpell_shaped
+import Definitions.hex_7f.hex_3e.Def_Tile_Construction_Orientation_OrientationCertificate
+import Theorems.hex_91.hex_65.Thm_Tile_Construction_Orientation_OddCore_hin
+import Theorems.hex_02.hex_a6.Thm_Tile_Construction_Orientation_Origin_hin
+import Definitions.hex_63.hex_82.Def_Tile_Construction_Passes_Delay_SerialClassifier
+import Theorems.hex_f7.hex_61.Thm_Tile_Construction_Passes_Delay_DepositRepairFibres_continuing_tail_fibre
+import Theorems.hex_4c.hex_f7.Thm_Tile_Construction_Passes_Tdn_StructJ_allShapesN
+import Theorems.hex_65.hex_7c.Thm_Tile_Construction_Prefix_EvenSourceLabels_resetSpell_shaped
+import Mathlib.Tactic
+import Init.Data.String.Lemmas.Intercalate
+import Init.Data.String.Lemmas.Pattern.Split.Basic
+import Init.Data.String.Lemmas.Pattern.String.ForwardSearcher
+import Mathlib.Data.String.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+import Mathlib.Algebra.Group.Basic
+import Mathlib.Algebra.Group.Int.Defs
+import Mathlib.Algebra.Group.Pi.Basic
+import Mathlib.Algebra.Notation.Pi.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Data.Finset.Basic
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.OfMap
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Option.Basic
+import Mathlib.Data.Set.Basic
+import Mathlib.Data.Set.Finite.Basic
+import Mathlib.Data.Set.Insert
+import Mathlib.Logic.Relation
+import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+import Mathlib.Data.Countable.Basic
+import Mathlib.Data.Fintype.Card
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Finsupp.Basic
+import Mathlib.Algebra.Group.Hom.Basic
+import Mathlib.Data.Fin.Tuple.Basic
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Finset.Image
+import Mathlib.Data.Fintype.Basic
+import Mathlib.Data.Fintype.Order
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.Int.Lemmas
+import Mathlib.Data.PNat.Basic
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Data.List.Basic
+import Mathlib.Tactic.DeriveFintype
+import Init.Data.Repr
+import Init.Data.String.Bootstrap
+import Init.Data.String.Defs
+import Init.Prelude
+import Init.Core
+import Init.Data.ByteArray.Basic
+import Init.Data.ByteArray.Bootstrap
+import Init.Data.Cast
+import Init.Data.Char.Basic
+import Init.Data.Fin.Basic
+import Init.Data.Fin.Fold
+import Init.Data.Fin.Lemmas
+import Init.Data.Function
+import Init.Data.Int.Basic
+import Init.Data.List.Attach
+import Init.Data.List.Basic
+import Init.Data.List.FinRange
+import Init.Data.List.OfFn
+import Init.Data.List.Perm
+import Init.Data.Nat.Basic
+import Init.Data.Nat.Bitwise.Basic
+import Init.Data.Option.Basic
+import Init.Data.Ord.Basic
+import Init.Data.String.Basic
+import Init.Data.String.Decode
+import Init.Data.String.Extra
+import Init.Data.String.FindPos
+import Init.Data.String.Hashable
+import Init.Data.String.Iter.Basic
+import Init.Data.String.Iter.Intercalate
+import Init.Data.String.Iterate
+import Init.Data.String.Iterator
+import Init.Data.String.Legacy
+import Init.Data.String.Length
+import Init.Data.String.Modify
+import Init.Data.String.OrderInstances
+import Init.Data.String.Pattern.Basic
+import Init.Data.String.Pattern.Char
+import Init.Data.String.Pattern.Pred
+import Init.Data.String.Pattern.String
+import Init.Data.String.PosRaw
+import Init.Data.String.Search
+import Init.Data.String.Slice
+import Init.Data.String.Stream
+import Init.Data.String.Subslice
+import Init.Data.String.Substring
+import Init.Data.String.TakeDrop
+import Init.Data.String.Termination
+import Init.Data.String.ToSlice
+import Init.Data.ToString.Basic
+import Init.Data.Zero
+import Init.Omega.Coeffs
+import Init.Omega.Constraint
+import Init.Omega.IntList
+import Init.Omega.LinearCombo
+import Init.PropLemmas
+import Init.SizeOf
+import Init.WF
+import Mathlib.Algebra.BigOperators.Group.Multiset.Defs
+import Mathlib.Algebra.Group.Defs
+import Mathlib.Algebra.Group.Fin.Basic
+import Mathlib.Algebra.Group.Nat.Defs
+import Mathlib.Algebra.GroupWithZero.Defs
+import Mathlib.Algebra.GroupWithZero.Nat
+import Mathlib.Algebra.Order.Group.Multiset
+import Mathlib.Algebra.Ring.Defs
+import Mathlib.Algebra.Ring.Nat
+import Mathlib.Data.Finset.Dedup
+import Mathlib.Data.Finset.Defs
+import Mathlib.Data.Finset.Insert
+import Mathlib.Data.Finset.Prod
+import Mathlib.Data.Finset.Range
+import Mathlib.Data.Finset.Sigma
+import Mathlib.Data.Finset.Sum
+import Mathlib.Data.Finset.Union
+import Mathlib.Data.Fintype.Defs
+import Mathlib.Data.Fintype.Sigma
+import Mathlib.Data.Fintype.Sum
+import Mathlib.Data.FunLike.Basic
+import Mathlib.Data.FunLike.Equiv
+import Mathlib.Data.List.Defs
+import Mathlib.Data.Multiset.AddSub
+import Mathlib.Data.Multiset.Bind
+import Mathlib.Data.Multiset.Dedup
+import Mathlib.Data.Multiset.Defs
+import Mathlib.Data.Multiset.FinsetOps
+import Mathlib.Data.Multiset.MapFold
+import Mathlib.Data.Multiset.Range
+import Mathlib.Data.Multiset.Sum
+import Mathlib.Data.Multiset.ZeroCons
+import Mathlib.Data.Nat.Cast.Defs
+import Mathlib.Data.SProd
+import Mathlib.Data.Set.Defs
+import Mathlib.Data.SetLike.Basic
+import Mathlib.Data.ZMod.Defs
+import Mathlib.Logic.Embedding.Basic
+import Mathlib.Logic.Equiv.Defs
+import Mathlib.Logic.Function.Defs
+import Mathlib.Order.Defs.LinearOrder
+import Aesop.Tree.UnsafeQueue
+import Batteries.Data.MLList.Basic
+import Init.Data.String.Lemmas.Splits
+import Init.System.IO
+import Lean.Elab.DocString.Builtin
+import Mathlib.Combinatorics.SimpleGraph.Regularity.Chunk
+import Mathlib.Computability.ContextFreeGrammar
+import Std.Http.Protocol.H1
+import Std.Http.Test.Helpers
+import Mathlib.Computability.Primrec.List
+import Std.Data.String.ToNat
+import Init.Data.List.Sublist
+import Init.GetElem
+import Mathlib.Data.Finset.Attach
+import Mathlib.Data.Finset.Lattice.Basic
+import Mathlib.Data.Fintype.Sets
+import Init.Control.Id
+import Init.Data.Array.Basic
+import Init.Data.BitVec.Basic
+import Init.Data.Bool
+import Init.Data.List.BasicAux
+import Init.Data.Nat.Lemmas
+import Init.Data.Sum.Basic
+import Init.Data.UInt.Basic
+import Init.Data.UInt.BasicAux
+import Init.Util
+import Mathlib.Data.Finset.Filter
+import Mathlib.Data.List.Monad
+import Mathlib.Data.Multiset.Filter
+import Lean
+import Lean.Elab.Tactic
+import Mathlib.Data.List.Infix
+import Init.Data.Nat.Internal.Linear
+import Mathlib.Data.Finset.Empty
+import Init.Data.List.Lemmas
+import Init.Data.List.Zip
+import Mathlib.Data.List.Chain
+import Mathlib.Data.List.GetD
+import Mathlib.Data.Nat.Bits
+import Mathlib.Data.Nat.Size
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Aesop.Search.Queue
+import Init.Classical
+import Init.Control.Basic
+import Init.Data.Array.DecidableEq
+import Init.Data.Int.DivMod.Basic
+import Init.Data.Iterators.Basic
+import Init.Data.Iterators.Consumers.Loop
+import Init.Data.Iterators.Consumers.Monadic.Loop
+import Init.Data.String.Lemmas.StringOrder
+import Init.Data.Vector.Basic
+import Init.WFExtrinsicFix
+import Lean.Elab.Tactic.Omega
+import Mathlib
+import Mathlib.Algebra.Notation.Pi.Defs
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
+import Mathlib.Algebra.Order.Ring.Nat
+import Mathlib.Algebra.Ring.Int.Defs
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.Finset.Option
+import Mathlib.Data.Finset.SDiff
+import Mathlib.Data.Fintype.Option
+import Mathlib.Data.Int.Cast.Defs
+import Mathlib.Data.PNat.Xgcd
+import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Logic.Function.Basic
+import Mathlib.Order.Basic
+import Mathlib.Order.Defs.PartialOrder
+import Mathlib.Order.Defs.Prop
+import Mathlib.Order.Hom.Basic
+import Mathlib.Order.Lattice
+import Mathlib.Order.PropInstances
+import Mathlib.Order.RelIso.Basic
+import Mathlib.Tactic.NormNum.Result
+import Mathlib.Topology.MetricSpace.Antilipschitz
+import Batteries.Data.Fin.Lemmas
+import Init.Data.Iterators.Consumers.Collect
+import Init.Data.Iterators.Consumers.Monadic.Collect
+import Init.Data.Iterators.Lemmas.Consumers.Loop
+import Init.Data.List.Sort.Basic
+import Init.Data.Nat.Coprime
+import Init.Data.Nat.Div.Basic
+import Init.Data.Nat.Gcd
+import Init.Data.Nat.Log2
+import Init.Data.Ord.String
+import Init.Data.Order.Factories
+import Init.Data.Order.PackageFactories
+import Init.Data.Rat.Basic
+import Init.Data.String.Lemmas.Pattern.Basic
+import Init.Data.String.Lemmas.Pattern.String.Basic
+import Init.Ext
+import Init.Tactics
+import Lean.Meta.Tactic.Simp.BuiltinSimprocs.Fin
+import Lean.Meta.Tactic.Simp.BuiltinSimprocs.Int
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.Field.Defs
+import Mathlib.Algebra.Field.Rat
+import Mathlib.Algebra.Group.Hom.Defs
+import Mathlib.Algebra.Group.Prod
+import Mathlib.Algebra.Notation.Prod
+import Mathlib.Algebra.Order.CauSeq.Basic
+import Mathlib.Algebra.Order.CauSeq.Completion
+import Mathlib.Algebra.Order.Group.Unbundled.Abs
+import Mathlib.Algebra.Order.Ring.Unbundled.Rat
+import Mathlib.Algebra.Ring.Rat
+import Mathlib.Algebra.Star.Basic
+import Mathlib.Analysis.Normed.Group.Defs
+import Mathlib.Analysis.Normed.Group.Int
+import Mathlib.Analysis.Normed.Group.Real
+import Mathlib.Analysis.Normed.Ring.Basic
+import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Computability.Partrec
+import Mathlib.Data.ENNReal.Basic
+import Mathlib.Data.Finite.Defs
+import Mathlib.Data.Finset.Pi
+import Mathlib.Data.Finset.Sort
+import Mathlib.Data.Fintype.EquivFin
+import Mathlib.Data.Fintype.Inv
+import Mathlib.Data.Int.ConditionallyCompleteOrder
+import Mathlib.Data.Int.Init
+import Mathlib.Data.Int.LeastGreatest
+import Mathlib.Data.Int.Order.Basic
+import Mathlib.Data.Int.SuccPred
+import Mathlib.Data.List.Nodup
+import Mathlib.Data.List.OfFn
+import Mathlib.Data.List.Sort
+import Mathlib.Data.Multiset.Basic
+import Mathlib.Data.Multiset.Pi
+import Mathlib.Data.Multiset.Sort
+import Mathlib.Data.NNReal.Defs
+import Mathlib.Data.Nat.BinaryRec
+import Mathlib.Data.Nat.Find
+import Mathlib.Data.Nat.SuccPred
+import Mathlib.Data.Option.NAry
+import Mathlib.Data.PNat.Notation
+import Mathlib.Data.Quot
+import Mathlib.Data.Rat.Defs
+import Mathlib.Data.Rat.Init
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Rel
+import Mathlib.Data.Set.BooleanAlgebra
+import Mathlib.Data.Set.CoeSort
+import Mathlib.Data.Set.Operations
+import Mathlib.Logic.Basic
+import Mathlib.Logic.ExistsUnique
+import Mathlib.Logic.Function.Iterate
+import Mathlib.Order.BooleanAlgebra.Defs
+import Mathlib.Order.BooleanAlgebra.Set
+import Mathlib.Order.BoundedOrder.Basic
+import Mathlib.Order.Bounds.Defs
+import Mathlib.Order.CompleteBooleanAlgebra
+import Mathlib.Order.CompleteLattice.Defs
+import Mathlib.Order.ConditionallyCompleteLattice.Basic
+import Mathlib.Order.ConditionallyCompleteLattice.Defs
+import Mathlib.Order.ConditionallyCompletePartialOrder.Defs
+import Mathlib.Order.Directed
+import Mathlib.Order.Filter.Defs
+import Mathlib.Order.Fin.Basic
+import Mathlib.Order.GaloisConnection.Basic
+import Mathlib.Order.GaloisConnection.Defs
+import Mathlib.Order.Lex
+import Mathlib.Order.Notation
+import Mathlib.Order.OrderDual
+import Mathlib.Order.PiLex
+import Mathlib.Order.RelClasses
+import Mathlib.Order.SetNotation
+import Mathlib.Order.SuccPred.Basic
+import Mathlib.Order.TypeTags
+import Mathlib.Order.WithBot
+import Mathlib.Tactic.Abel
+import Mathlib.Topology.Bornology.Basic
+import Mathlib.Topology.Bornology.Constructions
+import Mathlib.Topology.Defs.Basic
+import Mathlib.Topology.Defs.Induced
+import Mathlib.Topology.EMetricSpace.Defs
+import Mathlib.Topology.Instances.Int
+import Mathlib.Topology.MetricSpace.Basic
+import Mathlib.Topology.MetricSpace.Defs
+import Mathlib.Topology.MetricSpace.Pseudo.Constructions
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Order
+import Mathlib.Topology.UniformSpace.Basic
+import Mathlib.Topology.UniformSpace.Defs
+import Mathlib.Topology.UniformSpace.OfFun
+import Mathlib.Algebra.Divisibility.Basic
+import Mathlib.Algebra.EuclideanDomain.Defs
+import Mathlib.Algebra.EuclideanDomain.Int
+import Mathlib.Order.BooleanAlgebra.Basic
+import Mathlib.Order.BourbakiWitt
+import Mathlib.Order.Disjoint
+import Mathlib.Order.Heyting.Basic
+import Init.Data.Nat.ToString
+import Init.Data.Option.Lemmas
+import Mathlib.Data.Finset.Fold
+import Mathlib.Data.Finset.Lattice.Fold
+import Mathlib.Data.Multiset.Fold
+import Mathlib.Logic.Nonempty
+import Mathlib.Order.Lattice.Nat
+import Mathlib.Order.Nat
+import Lean.Meta.Tactic.Simp.BuiltinSimprocs.Nat
+import Mathlib.Algebra.CharZero.Defs
+import Mathlib.Tactic.Tauto
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Data.Nat.Nth
+import Init.Data.String.Lemmas.Pattern.TakeDrop.String
+import Init.Coe
+import Init.Control.Reader
+import Init.Control.StateRef
+import Init.Data.BitVec.BasicAux
+import Init.Data.Format.Basic
+import Init.Data.Format.Instances
+import Init.Data.Hashable
+import Init.Data.Iterators.Combinators.FilterMap
+import Init.Data.Iterators.Combinators.Monadic.FilterMap
+import Init.Data.Iterators.PostconditionMonad
+import Init.Data.Nat.Power2.Basic
+import Init.Data.Option.BasicAux
+import Init.Data.Ord.UInt
+import Init.Data.ToString.Name
+import Init.Dynamic
+import Init.Meta.Defs
+import Init.SimpLemmas
+import Init.System.IOError
+import Init.System.ST
+import Std.Data.DHashMap.Basic
+import Std.Data.DHashMap.Internal.Defs
+import Std.Data.DHashMap.Raw
+import Std.Data.DHashMap.RawDef
+import Std.Data.DTreeMap.Basic
+import Std.Data.DTreeMap.Internal.Def
+import Std.Data.DTreeMap.Internal.Operations
+import Std.Data.DTreeMap.Internal.Queries
+import Std.Data.HashMap.Basic
+import Std.Data.TreeMap.Basic
+import Batteries.Tactic.OpenPrivate
+set_option linter.constructorNameAsVariable false
+
+open private IsValidSearchFrom.splitFromSteps_eq_extend_split from Init.Data.String.Lemmas.Pattern.Split.Basic
+
+open private splitFromSteps from Init.Data.String.Lemmas.Pattern.Split.Basic
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+
+-- source: Tile.Geometry.Segments
+section
+
+set_option autoImplicit false
+
+namespace Tile.Geometry.Segments
+
+theorem signedStep_injective (a d : Int) :
+    Function.Injective
+      (fun i : Nat => a + (if 0 < d then 1 else -1) * ((i + 1 : Nat) : Int)) := by
+  intro i j h
+  by_cases hd : 0 < d <;> simp [hd] at h
+  all_goals omega
+
+/-- Every half-open source segment is injective as a list of cells. This is an
+affine-coordinate argument and does not enumerate either endpoints or cells. -/
+theorem axisSegment_nodup (a b : Pt) : (axisSegment a b).Nodup := by
+  dsimp only [axisSegment]
+  by_cases hx : (b.1 - a.1 != 0) = true
+  · simp only [hx, ite_true, ite_false]
+    refine List.Nodup.map ?_ List.nodup_range
+    intro i j h
+    exact signedStep_injective a.1 (b.1 - a.1) (congrArg Prod.fst h)
+  · simp only [hx, ite_false]
+    by_cases hy : (b.2.1 - a.2.1 != 0) = true
+    · simp only [hy, ite_true, ite_false]
+      refine List.Nodup.map ?_ List.nodup_range
+      intro i j h
+      exact signedStep_injective a.2.1 (b.2.1 - a.2.1)
+        (congrArg (fun q : Pt => q.2.1) h)
+    · simp only [hy, ite_true, ite_false]
+      refine List.Nodup.map ?_ List.nodup_range
+      intro i j h
+      exact signedStep_injective a.2.2 (b.2.2 - a.2.2)
+        (congrArg (fun q : Pt => q.2.2) h)
+
+/-- A separation of segment boxes excludes every shared source cell. -/
+theorem axisSegment_disjoint (ab cd : Pt × Pt) (h : SegmentApart ab cd) :
+    List.Disjoint (axisSegment ab.1 ab.2) (axisSegment cd.1 cd.2) := by
+  apply List.disjoint_left.mpr
+  intro q hq hr
+  have hq := axisSegment_inHalfBox ab.1 ab.2 q hq
+  have hr := axisSegment_inHalfBox cd.1 cd.2 q hr
+  unfold InBox at hq hr
+  unfold SegmentApart BoxesApart at h
+  rcases h with h | h | h | h | h | h <;> omega
+
+/-- Pairwise source-segment separation plus each segment's affine injectivity
+proves that the full interpolated path has no repeated cell. -/
+theorem pairSegments_nodup (segments : List (Pt × Pt))
+    (h : segments.Pairwise SegmentApart) :
+    (segments.flatMap (fun ab => axisSegment ab.1 ab.2)).Nodup := by
+  rw [List.nodup_flatMap]
+  exact ⟨fun ab _ => axisSegment_nodup ab.1 ab.2,
+    h.imp (fun {ab cd} hab => axisSegment_disjoint ab cd hab)⟩
+
+end Tile.Geometry.Segments
+
+
+
+end
+
+-- source: Tile.Construction.Labels.StringReplaceCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.StringReplaceCertificate
+
+open String String.Slice String.Slice.Pattern String.Slice.Pattern.Model
+
+theorem slice_concat {s : Slice} (p q r : s.Pos) (hpq : p ≤ q) (hqr : q ≤ r) :
+    (s.slice p q hpq).copy ++ (s.slice q r hqr).copy =
+      (s.slice p r (Std.le_trans hpq hqr)).copy := by
+  apply String.toByteArray_inj.mp
+  simp only [String.toByteArray_append, Slice.toByteArray_copy_slice]
+  exact (ByteArray.extract_eq_extract_append_extract q.offset.byteIdx hpq hqr).symm
+
+theorem split_ne_nil {s : Slice} (p : s.Pos) (steps : List (SearchStep s)) :
+    splitFromSteps p steps ≠ [] := by
+  induction steps generalizing p with
+  | nil => simp [splitFromSteps]
+  | cons step steps ih => cases step <;> simp [splitFromSteps, ih]
+
+/-- The rendered split list agrees with the certificate output, with an
+initial unchanged interval retained explicitly. -/
+theorem intercalate_split {s : Slice} {pattern : String} {p : s.Pos}
+    {steps : List (SearchStep s)} (valid : IsValidSearchFrom pattern p steps)
+    (replacement : String) (first : s.Pos) (hle : first ≤ p) :
+    String.intercalate replacement ((splitFromSteps first steps).map (fun x => x.toSlice.copy)) =
+      (s.slice first p hle).copy ++ output replacement steps := by
+  induction valid generalizing first with
+  | endPos => simp [splitFromSteps, output]
+  | @matched steps p q hm hv ih =>
+    simp only [splitFromSteps, List.map_cons]
+    rw [String.intercalate_cons_of_ne_nil (by simpa using split_ne_nil q steps)]
+    rw [ih q (Std.le_refl _)]
+    simp [output, chunk, String.append_assoc, Slice.subslice!_eq_subslice hle]
+  | @mismatched steps p q hpq hn hv ih =>
+    rw [show splitFromSteps first (.rejected p q :: steps) = splitFromSteps first steps from rfl]
+    rw [ih first (Std.le_trans hle (Std.le_of_lt hpq))]
+    simp only [output, List.map_cons, List.foldr_cons, chunk]
+    rw [← Slice.slice_eq_slice! (h := Std.le_of_lt hpq), ← String.append_assoc,
+      slice_concat first p q hle (Std.le_of_lt hpq)]
+
+theorem fold_chunks {s : Slice} (replacement acc : String) (steps : List (SearchStep s)) :
+    steps.foldl (fun a step => a ++ chunk replacement step) acc = acc ++
+        output replacement steps := by
+  induction steps generalizing acc with
+  | nil => simp [output]
+  | cons step steps ih => simp [List.foldl_cons, ih, output, String.append_assoc]
+
+/-- Any valid grouped-interval search certificate computes the actual library
+replacement. This uses the searcher's semantic contract, not its implementation. -/
+theorem replace_of_certificate (s pattern replacement : String) (hp : pattern ≠ "")
+    (steps : List (SearchStep s.toSlice))
+    (valid : IsValidSearchFrom pattern s.toSlice.startPos steps) :
+    s.replace pattern replacement = output replacement steps := by
+  letI := ForwardStringSearcher.lawfulToForwardSearcherModel hp
+  letI := ForwardStringSearcher.strictPatternModel hp
+  have actual : IsValidSearchFrom pattern s.toSlice.startPos
+      (ToForwardSearcher.toSearcher pattern s.toSlice).toList :=
+    LawfulToForwardSearcherModel.isValidSearchFrom_toList s.toSlice
+  have same : splitFromSteps s.toSlice.startPos
+      (ToForwardSearcher.toSearcher pattern s.toSlice).toList =
+      splitFromSteps s.toSlice.startPos steps := by
+    rw [IsValidSearchFrom.splitFromSteps_eq_extend_split pattern _ _ _ (Std.le_refl _)
+        (by intro p h h'; exact False.elim ((Std.not_lt_of_ge h) h')) actual,
+      IsValidSearchFrom.splitFromSteps_eq_extend_split pattern _ _ _ (Std.le_refl _)
+        (by intro p h h'; exact False.elim ((Std.not_lt_of_ge h) h')) valid]
+  have houtput := congrArg
+    (fun xs => String.intercalate replacement (xs.map (fun x => x.toSlice.copy))) same
+  rw [intercalate_split actual replacement _ (Std.le_refl _),
+    intercalate_split valid replacement _ (Std.le_refl _)] at houtput
+  simp only [Slice.copy_slice_self, String.empty_append] at houtput
+  unfold String.replace String.Slice.replace
+  rw [← Std.Iter.foldl_toList]
+  change _ = output replacement steps
+  trans (ToForwardSearcher.toSearcher pattern s.toSlice).toList.foldl
+    (fun a step => a ++ chunk replacement step) ""
+  · congr 1
+    funext a step
+    cases step <;> simp [chunk, String.ToSlice.toSlice]
+  · rw [fold_chunks, String.empty_append, houtput]
+
+end Tile.Construction.Labels.StringReplaceCertificate
+
+
+
+end
+
+-- source: Tile.Construction.Travel.TrvControl
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Travel.TrvControl
+
+open Tile.Construction.Travel.TrvKey
+
+@[simp] theorem stateName_initial_D : stateName (initial .D) = .header .D := by decide
+
+@[simp] theorem stateName_initial_T : stateName (initial .T) = .header .T := by decide
+
+end Tile.Construction.Travel.TrvControl
+
+
+
+end
+
+-- source: Tile.ATAM.Advance
+section
+
+namespace Tile
+
+namespace ATAM
+
+variable {d : ℕ} {PortState : Type*}
+
+/-- Stepping back along the opposite direction returns to where you were. -/
+@[simp]
+theorem nbr_nbr_opposite (q : Geometry.Position d) (e : Geometry.Direction d) :
+    nbr (nbr q e) e.opposite = q := by
+  simp only [nbr, Geometry.Position.translate, Geometry.Direction.step_opposite]
+  ext i
+  simp
+
+variable {Label : Type*} [DecidableEq Label]
+
+end ATAM
+
+end Tile
+
+
+
+end
+
+-- source: Tile.ATAM.Frontier
+section
+
+namespace Tile
+
+namespace ATAM
+
+variable {d : ℕ} {Label : Type*} [DecidableEq Label]
+
+variable [DecidableEq (Geometry.Position d)]
+
+omit [DecidableEq (Geometry.Position d)] in
+theorem mem_incomingTiles {S : System d Label} {u t : TileType d (GluePort Label)}
+    {e : Geometry.Direction d} :
+    t ∈ incomingTiles S u e ↔
+      t ∈ S.tileSet ∧ 0 < S.glue.interactionLaw.strength (t e.opposite) (u e) := by
+  simp [incomingTiles]
+
+variable [DecidableEq (TileType d (GluePort Label))]
+
+end ATAM
+
+end Tile
+
+
+
+end
+
+-- source: Tile.Checker.FiniteSingletonTraceCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Checker.FiniteSingletonTrace
+
+open Tile.ATAM
+
+open Tile.Checker.FiniteSeed
+
+variable {d : ℕ} {Label : Type*} [DecidableEq Label]
+
+namespace PortIndex
+
+variable (index : PortIndex d Label)
+
+@[simp]
+theorem mem_expectedPortEntries_iff
+    (tileSet : Finset (PhysicalTile (d := d) (Label := Label)))
+    (direction : Geometry.Direction d) (port : GluePort Label)
+    (tile : PhysicalTile (d := d) (Label := Label)) :
+    ((direction, port), tile) ∈ expectedPortEntries tileSet ↔
+      tile ∈ tileSet ∧ tile direction = port := by
+  simp [expectedPortEntries, and_comm]
+
+/-- A checked lookup is exactly the physical inventory fibre at that face
+direction and port value. -/
+theorem mem_lookup_iff
+    (tileSet : Finset (PhysicalTile (d := d) (Label := Label)))
+    (hcheck : index.checkB tileSet = true)
+    (key : PortKey (d := d) (Label := Label))
+    (tile : PhysicalTile (d := d) (Label := Label)) :
+    tile ∈ index.lookup key ↔
+      tile ∈ tileSet ∧ tile key.1 = key.2 := by
+  have htable : index.proposedEntries = expectedPortEntries tileSet :=
+    of_decide_eq_true hcheck
+  constructor
+  · intro htile
+    by_cases hkey : key ∈ index.keys
+    · have hfiber : tile ∈ index.fiber key := by
+        simpa [lookup, hkey] using htile
+      have hentry : (key, tile) ∈ index.proposedEntries := by
+        apply Finset.mem_biUnion.mpr
+        refine ⟨key, hkey, ?_⟩
+        exact Finset.mem_image.mpr ⟨tile, hfiber, rfl⟩
+      rw [htable] at hentry
+      exact (mem_expectedPortEntries_iff tileSet key.1 key.2 tile).mp hentry
+    · simp [lookup, hkey] at htile
+  · intro hphysical
+    have hentry : (key, tile) ∈ expectedPortEntries tileSet :=
+      (mem_expectedPortEntries_iff tileSet key.1 key.2 tile).mpr hphysical
+    rw [← htable] at hentry
+    rcases Finset.mem_biUnion.mp hentry with ⟨key', hkey', himage⟩
+    rcases Finset.mem_image.mp himage with ⟨tile', htile', heq⟩
+    have hkeyEq : key' = key := congrArg Prod.fst heq
+    have htileEq : tile' = tile := congrArg Prod.snd heq
+    subst key'
+    subst tile'
+    simpa [lookup, hkey'] using htile'
+
+end PortIndex
+
+/-- The one-time port-index check identifies the fast receiver query with the
+repository's full-inventory `incomingTiles` semantics. -/
+theorem indexedIncoming_eq_incomingTiles
+    (S : System d Label) (index : PortIndex d Label)
+    (hindex : index.checkB S.tileSet = true)
+    (producer : PhysicalTile (d := d) (Label := Label))
+    (out : Geometry.Direction d) :
+    indexedIncoming S index producer out = incomingTiles S producer out := by
+  ext candidate
+  simp only [mem_incomingTiles]
+  cases hport : producer out with
+  | none =>
+      simp [indexedIncoming, hport, GluePhysics.interactionLaw,
+        GluePhysics.bond]
+  | some label =>
+      by_cases hpositive : 0 < S.glue.strength label
+      · simp [indexedIncoming, hport, hpositive,
+          PortIndex.mem_lookup_iff index S.tileSet hindex,
+          GluePhysics.interactionLaw, GluePhysics.bond_pos_iff]
+      · simp [indexedIncoming, hport, hpositive,
+          GluePhysics.interactionLaw, GluePhysics.bond_pos_iff]
+
+namespace ExactSupport
+
+variable {S : System d Label} {st : S.State}
+
+variable {occupied : Finset (Geometry.Position d)}
+
+end ExactSupport
+
+namespace KernelSnapshot
+
+@[simp] theorem replay_nil (snapshot : KernelSnapshot d Label) :
+    replay snapshot [] = snapshot := rfl
+
+@[simp] theorem replay_cons (snapshot : KernelSnapshot d Label)
+    (row : SingletonRow d Label) (rest : List (SingletonRow d Label)) :
+    replay snapshot (row :: rest) = replay (advance snapshot row) rest := rfl
+
+end KernelSnapshot
+
+@[simp]
+theorem mem_directions (direction : Geometry.Direction d) :
+    direction ∈ directions d := by
+  rcases direction with ⟨axis, sign⟩
+  cases sign <;> simp [directions]
+
+namespace Move
+
+end Move
+
+namespace CertifiedTrace
+
+variable {S : System d Label} {start : S.State}
+
+variable {snapshot : KernelSnapshot d Label}
+
+variable {rows : List (SingletonRow d Label)}
+
+end CertifiedTrace
+
+end Tile.Checker.FiniteSingletonTrace
+
+
+
+end
+
+-- source: Tile.Checker.RouteTransport
+section
+
+set_option autoImplicit false
+
+namespace Tile.Checker.FiniteSingletonTrace
+
+open Tile.ATAM Tile.Geometry
+
+variable {d : ℕ} {Label : Type*} [DecidableEq Label]
+
+/-- The canonical index passes the inventory check of its own stock. -/
+theorem canonicalIndex_checkB (T : Finset (PhysicalTile d Label)) :
+    (canonicalIndex T).checkB T = true := by
+  unfold PortIndex.checkB
+  apply decide_eq_true
+  ext ⟨k, t⟩
+  simp only [PortIndex.proposedEntries, canonicalIndex, Finset.mem_biUnion, Finset.mem_image,
+    Finset.mem_filter, Prod.mk.injEq]
+  constructor
+  · rintro ⟨k', -, t', ⟨⟨k'', t''⟩, ⟨hmem, rfl⟩, rfl⟩, rfl, rfl⟩
+    exact hmem
+  · intro hmem
+    exact ⟨k, ⟨(k, t), hmem, rfl⟩, t, ⟨(k, t), ⟨hmem, rfl⟩, rfl⟩, rfl, rfl⟩
+
+variable {Label' : Type*} [DecidableEq Label']
+
+end Tile.Checker.FiniteSingletonTrace
+
+
+
+end
+
+-- source: Tile.Construction.Family.Inventory
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Simulation
+
+attribute [instance] Tile.Construction.Family.Family.fintype
+
+namespace Family
+
+variable {Label : Type} [DecidableEq Label]
+
+theorem mem_fibre {F : Family Label} {e : Direction 3} {p : GluePort Label}
+    {t : PhysicalTile 3 Label} :
+    t ∈ F.fibre e p ↔ t ∈ F.stock ∧ t e = p :=
+  Finset.mem_filter
+
+end Family
+
+attribute [instance] Tile.Construction.Family.Inventory.fintype
+
+end Tile.Construction.Family
+
+namespace Tile.Construction.Family.Inventory
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Simulation
+
+variable {Label : Type} [DecidableEq Label]
+
+theorem mem_fibre {I : Tile.Construction.Family.Inventory Label} {e : Direction 3}
+    {p : GluePort Label}
+    {t : PhysicalTile 3 Label} :
+    t ∈ I.fibre e p ↔ t ∈ I.stock ∧ t e = p :=
+  Finset.mem_filter
+
+end Tile.Construction.Family.Inventory
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Fan.Station
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.StructuralReader
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core
+
+end Tile.Construction.Passes.Fan.StructuralReader
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.StructuralGuide
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core
+
+end Tile.Construction.Passes.Fan.StructuralGuide
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.StructuralExcursion
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core
+
+open Tile.Construction.Passes.Fan.StructuralGuide
+
+open Tile.Construction.Passes.Fan.StructuralMachine
+
+end Tile.Construction.Passes.Fan.StructuralExcursion
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.StructuralStore
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core
+
+open Tile.Construction.Passes.Fan.StructuralMachine
+
+end Tile.Construction.Passes.Fan.StructuralStore
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.StructuralReturn
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core
+
+open Tile.Construction.Passes.Fan.StructuralMachine
+
+open Tile.Construction.Passes.Fan.StructuralStore
+
+open Tile.Construction.Passes.Fan.StructuralGuide
+
+end Tile.Construction.Passes.Fan.StructuralReturn
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.Station
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core
+
+open Tile.Construction.Passes.Fan.StructuralMachine
+
+open Tile.Construction.Passes.Fan.StructuralGuide
+
+open Tile.Construction.Passes.Fan.StructuralExcursion
+
+open Tile.Construction.Passes.Fan.StructuralStore
+
+open Tile.Construction.Passes.Fan.StructuralReturn
+
+open Tile.Construction.Passes.Fan.StructuralReader
+
+/-- A station stock tile is exactly the image of one source path role. This
+keeps deliberate duplicate types as one physical stock member. -/
+theorem mem_stationFamily_stock_iff (t : PhysicalTile 3 Label) :
+    t ∈ stationFamily.stock ↔
+      ∃ (p : Parity) (s : State) (b : Bool) (q : Position 3),
+        (q, t) ∈ stationPiece p s b := by
+  constructor
+  · intro ht
+    obtain ⟨⟨⟨p, s, b⟩, i⟩, hi⟩ := Tile.Construction.Family.Family.mem_stock.mp ht
+    change ((stationPiece p s b)[i.val]'i.isLt).2 = t at hi
+    refine ⟨p, s, b, ((stationPiece p s b)[i.val]'i.isLt).1, ?_⟩
+    have hmem : (stationPiece p s b)[i.val]'i.isLt ∈ stationPiece p s b :=
+      List.getElem_mem i.isLt
+    have hpair : (stationPiece p s b)[i.val]'i.isLt =
+        (((stationPiece p s b)[i.val]'i.isLt).1, t) := Prod.ext rfl hi
+    rw [← hpair]
+    exact hmem
+  · rintro ⟨p, s, b, q, hmem⟩
+    obtain ⟨j, hj, hget⟩ := List.getElem_of_mem hmem
+    apply Tile.Construction.Family.Family.mem_stock.mpr
+    refine ⟨⟨(p, s, b), ⟨j, hj⟩⟩, ?_⟩
+    change ((stationPiece p s b)[j]'hj).2 = t
+    exact congrArg Prod.snd hget
+
+end Tile.Construction.Passes.Fan.Station
+
+
+
+end
+
+-- source: Tile.Construction.Family.OwnedFrameTurn
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.OwnedFrame
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Frames.Frozen
+
+theorem tile_face (j : Fin 4) (t : PhysicalTile 3 String) (e : Direction 3) :
+    tile j t (turnJ j e) = (t e).map (label j) := by
+  change (t ((turnJ j).symm ((turnJ j) e))).map (label j) = _
+  rw [Equiv.symm_apply_apply]
+
+end Tile.Construction.Family.OwnedFrame
+
+
+
+end
+
+-- source: Tile.Construction.Frames.FrozenBgate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Frames.FrozenBgate
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (yp zp)
+
+theorem sourceKey_input (j : Fin 4) :
+    sourceKey j yp = some "c43-r1-RET:ret[D,gate]" := by
+  rfl
+
+theorem frameKey_input (j : Fin 4) :
+    frameKey j ((Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow j.val)) yp) =
+      some (Tile.Construction.Frames.Frozen.label j "c43-r1-RET:ret[D,gate]") := by
+  simp [frameKey, Tile.Construction.Frames.Frozen.tile, sourceKey_input]
+
+end Tile.Construction.Frames.FrozenBgate
+
+
+
+end
+
+-- source: Tile.Construction.Race.Race55SourcePorts
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Race.Race55Source
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+theorem a_distinct (k : Fin 55) : aIn k ≠ aOut k := by
+  unfold aIn aOut
+  split <;> split <;> simp_all [xm, xp, ym, yp]
+  all_goals split <;> simp_all [xm, xp, ym, yp]
+
+theorem s_distinct (k : Fin 92) : sIn k ≠ sOut k := by
+  unfold sIn sOut
+  split <;> split <;> simp_all [xm, xp, ym, yp, zm, zp]
+  all_goals split <;> simp_all [xm, xp, ym, yp, zm, zp]
+  all_goals split <;> simp_all [xm, xp, ym, yp, zm, zp]
+
+theorem a_distinct_rev (k : Fin 55) : aOut k ≠ aIn k := Ne.symm (a_distinct k)
+
+theorem s_distinct_rev (k : Fin 92) : sOut k ≠ sIn k := Ne.symm (s_distinct k)
+
+theorem serial_some (di do_ : Direction 3) (li lo g : BaseLabel)
+    (d : Direction 3) (h : di ≠ do_) :
+    serial di do_ li lo d = some g ↔ (d = di ∧ g = li) ∨ (d = do_ ∧ g = lo) := by
+  by_cases hi : d = di
+  · subst d; simp [serial, h, eq_comm]
+  · simp [serial, hi, eq_comm]
+
+/-- Exact equivalence, including absence of invented exposed ports. The proof
+splits geometric bends rather than enumerating route positions. -/
+theorem nativeTile_some_iff (r : Role) (d : Direction 3) (g : BaseLabel) :
+    nativeTile r d = some g ↔ Port r d g := by
+  constructor
+  · intro h
+    cases r with
+    | fork p =>
+      simp only [nativeTile] at h
+      split at h
+      · obtain rfl := Option.some.inj h; subst d; exact .forkGuide p
+      · split at h
+        · obtain rfl := Option.some.inj h; subst d; exact .forkReset p
+        · split at h
+          · obtain rfl := Option.some.inj h; subst d; exact .forkLaunch p
+          · contradiction
+    | apex p k =>
+      rcases (serial_some _ _ _ _ _ _ (a_distinct k)).mp h with ⟨rfl,rfl⟩ | ⟨rfl,rfl⟩
+      · exact .apexIn p k
+      · exact .apexOut p k
+    | start k =>
+      rcases (serial_some _ _ _ _ _ _ (s_distinct k)).mp h with ⟨rfl,rfl⟩ | ⟨rfl,rfl⟩
+      · exact .startIn k
+      · exact .startOut k
+    | claim =>
+      rcases (serial_some _ _ _ _ _ _ (by simp [ym,zp])).mp h with ⟨rfl,rfl⟩ | ⟨rfl,rfl⟩
+      · exact .claimIn
+      · exact .claimOut
+    | ain0 =>
+      rcases (serial_some _ _ _ _ _ _ (by simp [xp,xm])).mp h with ⟨rfl,rfl⟩ | ⟨rfl,rfl⟩
+      · exact .ainIn
+      · exact .ainOut
+  · intro h
+    cases h <;> simp [nativeTile, serial, a_distinct_rev, s_distinct_rev, xm, xp, ym, yp, zp]
+
+end Tile.Construction.Race.Race55Source
+
+
+
+end
+
+-- source: Tile.Construction.Frames.FrozenBgateSides
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Frames.FrozenBgateSides
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (yp zp)
+
+theorem key_input (side outer : Fin 4) :
+    key side outer (inputDir side outer) = some (inputLabel side outer) := by
+  simp [key]
+
+end Tile.Construction.Frames.FrozenBgateSides
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+theorem newFork_off_output (j s : Fin 4) (p : Bool) (d : Direction 3)
+    (h : d ≠ outputDir j) : newFork j s p d = oldFork j p d := by
+  simp only [newFork, if_neg h]
+
+end Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+
+
+
+end
+
+-- source: Tile.Construction.Select.StoreSpelling
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.StoreSpelling
+
+open String String.Slice String.Slice.Pattern String.Slice.Pattern.Model
+
+open Tile.Construction.Labels.StringReplaceCertificate
+
+section Replace
+
+theorem NoByte.append {b : UInt8} {x y : String} (hx : NoByte b x) (hy : NoByte b y) :
+    NoByte b (x ++ y) := by
+  intro i hi
+  simp only [String.toByteArray_append] at hi ⊢
+  by_cases h : i < x.toByteArray.size
+  · rw [ByteArray.getElem_append_left h]
+    exact hx i h
+  · rw [ByteArray.getElem_append_right (by omega)]
+    exact hy _ (by rw [ByteArray.size_append] at hi; omega)
+
+end Replace
+
+end Tile.Construction.Select.StoreSpelling
+
+
+
+end
+
+-- source: Tile.Construction.Labels.ReplaceChunks
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.ReplaceChunks
+
+open String String.Slice String.Slice.Pattern String.Slice.Pattern.Model
+
+open Tile.Construction.Labels.StringReplaceCertificate
+
+open Tile.Construction.Select.StoreSpelling (NoStartIn)
+
+theorem concat_cons (c : String) (cs : List String) : concat (c :: cs) = c ++ concat cs := rfl
+
+theorem slice_concat (s : Slice) (a b c : s.Pos) (hab : a ≤ b) (hbc : b ≤ c) :
+    (s.slice a b hab).copy ++ (s.slice b c hbc).copy =
+      (s.slice a c (Std.le_trans hab hbc)).copy := by
+  apply String.toByteArray_inj.mp
+  simp only [String.toByteArray_append, Slice.toByteArray_copy_slice]
+  exact (ByteArray.extract_eq_extract_append_extract b.offset.byteIdx hab hbc).symm
+
+/-- No match of `pat` starts in `[lo, lo + |p|)` of `s` when those bytes are `p`. -/
+theorem noMatch_of_noStartIn (pat : String) (hpat : pat ≠ "") (s : Slice)
+    (p : String) (lo : Nat) (hn : NoStartIn p pat)
+    (hbytes : ∀ i, i < p.toByteArray.size → s.copy.toByteArray[lo + i]? = p.toByteArray[i]?)
+    (q : s.Pos) (hlo : lo ≤ q.offset.byteIdx) (hhi : q.offset.byteIdx < lo + p.toByteArray.size) :
+    ¬ MatchesAt pat q := by
+  intro hm
+  obtain ⟨hlen, hb⟩ := (ForwardStringSearcher.matchesAt_iff_getElem hpat).mp hm
+  obtain ⟨k, hk, hqk, hne⟩ := hn (q.offset.byteIdx - lo) (by omega)
+  have hz := hb k hk
+  apply hne
+  have h1 := hbytes (q.offset.byteIdx - lo + k) hqk
+  have he : lo + (q.offset.byteIdx - lo + k) = q.offset.byteIdx + k := by omega
+  rw [he] at h1
+  rw [← h1, getElem?_pos pat.toByteArray _ hk, hz]
+  exact getElem?_pos s.copy.toByteArray _ (by omega)
+
+/-- The bytes between two adjacent split points are the middle chunk. -/
+theorem middle_copy (s : Slice) {A c T : String} (h : s.copy = A ++ (c ++ T))
+    (h' : s.copy = (A ++ c) ++ T) (hle : Slice.Pos.ofEqAppend h ≤ Slice.Pos.ofEqAppend h') :
+    (s.slice (Slice.Pos.ofEqAppend h) (Slice.Pos.ofEqAppend h') hle).copy = c := by
+  have hh := slice_concat s s.startPos (Slice.Pos.ofEqAppend h) (Slice.Pos.ofEqAppend h')
+    (Slice.Pos.startPos_le _) hle
+  rw [Slice.slice_startPos, Slice.slice_startPos,
+    (Slice.Pos.splits_ofEqAppend h').copy_sliceTo_eq,
+    (Slice.Pos.splits_ofEqAppend h).copy_sliceTo_eq] at hh
+  exact (String.append_right_inj A).mp hh
+
+/-- The search certificate from the split point after `A`. -/
+theorem steps_exist (pat r : String) (hpat : pat ≠ "") (s : Slice) :
+    ∀ (cs : List String) (A : String) (h : s.copy = A ++ concat cs), (∀ c ∈ cs, Chunk pat c) →
+      ∃ steps, IsValidSearchFrom pat (Slice.Pos.ofEqAppend h) steps ∧
+        output r steps = render pat r cs
+  | [], A, h, _ => by
+      have he : Slice.Pos.ofEqAppend h = s.endPos :=
+        (Slice.Pos.splits_ofEqAppend h).eq_endPos_iff.mpr rfl
+      refine ⟨[], ?_, rfl⟩
+      rw [he]
+      exact .endPos
+  | c :: cs, A, h, hc => by
+      have h' : s.copy = (A ++ c) ++ concat cs := by
+        rw [h, concat_cons, String.append_assoc]
+      obtain ⟨steps, hv, ho⟩ := steps_exist pat r hpat s cs (A ++ c) h'
+        (fun x hx => hc x (List.mem_cons_of_mem _ hx))
+      have hle : Slice.Pos.ofEqAppend h ≤ Slice.Pos.ofEqAppend h' := by
+        change A.utf8ByteSize ≤ (A ++ c).utf8ByteSize
+        simp
+      have hmid := middle_copy s h h' hle
+      by_cases hcp : c = pat
+      · refine ⟨.matched (Slice.Pos.ofEqAppend h) (Slice.Pos.ofEqAppend h') :: steps,
+          .matched ?_ hv, ?_⟩
+        · apply ForwardStringSearcher.isLongestMatchAt_iff_splits.mpr
+          refine ⟨A, concat cs, ?_, ?_⟩
+          · rw [← hcp]; exact Slice.Pos.splits_ofEqAppend h
+          · rw [← hcp]; exact Slice.Pos.splits_ofEqAppend h'
+        · simp only [output, List.map_cons, List.foldr_cons, chunk] at ho ⊢
+          rw [ho]
+          simp only [render, List.map_cons, concat_cons, if_pos hcp]
+      · have hc' : 0 < c.utf8ByteSize ∧ NoStartIn c pat :=
+          (hc c (List.mem_cons_self ..)).resolve_left hcp
+        have hlt : Slice.Pos.ofEqAppend h < Slice.Pos.ofEqAppend h' := by
+          change A.utf8ByteSize < (A ++ c).utf8ByteSize
+          simp only [String.utf8ByteSize_append]
+          omega
+        have key : s.copy.toByteArray = A.toByteArray ++ (c.toByteArray ++
+            (concat cs).toByteArray) := by
+          rw [h, concat_cons, String.toByteArray_append, String.toByteArray_append]
+        refine ⟨.rejected (Slice.Pos.ofEqAppend h) (Slice.Pos.ofEqAppend h') :: steps,
+          .mismatched hlt ?_ hv, ?_⟩
+        · intro q hq hq'
+          have hq1 : A.toByteArray.size ≤ q.offset.byteIdx := hq
+          have hq2 : q.offset.byteIdx < A.toByteArray.size + c.toByteArray.size := by
+            have : q.offset.byteIdx < (A ++ c).utf8ByteSize := hq'
+            simp only [String.utf8ByteSize_append, String.size_toByteArray] at this ⊢
+            omega
+          apply noMatch_of_noStartIn pat hpat s c _ hc'.2 _ q hq1 hq2
+          intro i hi
+          rw [key, getElem?_pos (A.toByteArray ++ (c.toByteArray ++ (concat cs).toByteArray)) _
+              (by simp only [ByteArray.size_append]; omega),
+            getElem?_pos c.toByteArray i hi,
+            ByteArray.getElem_append_right (by omega),
+            ByteArray.getElem_append_left (by omega)]
+          congr 2
+          omega
+        · have hs : (s.slice! (Slice.Pos.ofEqAppend h) (Slice.Pos.ofEqAppend h')).copy = c := by
+            rw [← Slice.slice_eq_slice! (h := hle)]
+            exact hmid
+          simp only [output, List.map_cons, List.foldr_cons, chunk] at ho ⊢
+          rw [ho, hs]
+          simp only [render, List.map_cons, concat_cons, if_neg hcp]
+
+/-- **Chunkwise replacement.** -/
+theorem replace_chunks (pat r : String) (hpat : pat ≠ "") (cs : List String)
+    (hcs : ∀ c ∈ cs, Chunk pat c) :
+    (concat cs).replace pat r = render pat r cs := by
+  let s := (concat cs).toSlice
+  have h0 : s.copy = "" ++ concat cs := by
+    rw [String.empty_append]
+    exact String.copy_toSlice
+  obtain ⟨steps, hv, ho⟩ := steps_exist pat r hpat s cs "" h0 hcs
+  have hst : Slice.Pos.ofEqAppend h0 = s.startPos :=
+    (Slice.Pos.splits_ofEqAppend h0).eq_startPos_iff.mpr rfl
+  rw [hst] at hv
+  rw [replace_of_certificate (concat cs) pat r hpat steps hv, ho]
+
+/-- A pattern chunk. -/
+theorem chunk_pat (pat : String) : Chunk pat pat := Or.inl rfl
+
+end Tile.Construction.Labels.ReplaceChunks
+
+
+
+end
+
+-- source: Tile.Construction.Return.LabelShape
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Return.LabelShape
+
+open Tile.Construction.Return.Source
+
+open Tile.Construction.Return.BodyGrammar (Body Digit digitsText)
+
+open Tile.Construction.Select.StoreSpelling (NoStartIn NoByte)
+
+/-- `NoStartIn` is closed under concatenation: each mismatch witness stays inside its part. -/
+theorem noStart_append {p q pat : String} (hp : NoStartIn p pat)
+    (hq : NoStartIn q pat) : NoStartIn (p ++ q) pat := by
+  intro i hi
+  simp only [String.toByteArray_append, ByteArray.size_append] at hi ⊢
+  by_cases h : i < p.toByteArray.size
+  · obtain ⟨k, hk, hik, hne⟩ := hp i h
+    refine ⟨k, hk, by omega, ?_⟩
+    rw [getElem?_pos (p.toByteArray ++ q.toByteArray) _ (by rw [ByteArray.size_append]; omega),
+      ByteArray.getElem_append_left hik]
+    rwa [getElem?_pos p.toByteArray _ hik] at hne
+  · obtain ⟨k, hk, hik, hne⟩ := hq (i - p.toByteArray.size) (by omega)
+    refine ⟨k, hk, by omega, ?_⟩
+    rw [getElem?_pos (p.toByteArray ++ q.toByteArray) _ (by rw [ByteArray.size_append]; omega),
+      ByteArray.getElem_append_right (by omega)]
+    rw [getElem?_pos q.toByteArray _ hik] at hne
+    have he : i + k - p.toByteArray.size = i - p.toByteArray.size + k := by omega
+    simpa only [he] using hne
+
+theorem RetPiece.append {p q : String} (hp : RetPiece p) (hq : RetPiece q) :
+    RetPiece (p ++ q) := by
+  refine ⟨noStart_append hp.1 hq.1, NoByte.append hp.2.1 hq.2.1, ?_⟩
+  rw [String.toList_append, List.mem_append, not_or]
+  exact ⟨hp.2.2, hq.2.2⟩
+
+theorem retPiece_empty : RetPiece "" := by
+  refine ⟨fun q hq => ?_, fun i hi => ?_, by simp⟩
+  · simp at hq
+  · simp at hi
+
+theorem retPiece_digits : ∀ ds : List Digit, RetPiece (digitsText ds)
+  | [] => retPiece_empty
+  | d :: ds => by
+    refine RetPiece.append ?_ (retPiece_digits ds)
+    unfold RetPiece
+    cases d <;> decide +kernel
+
+theorem retPiece_body (b : Body) : RetPiece b.spell := by
+  cases b with
+  | chain family digits =>
+    refine RetPiece.append ?_ (RetPiece.append ?_ (retPiece_digits digits))
+    · unfold RetPiece
+      cases family <;> decide +kernel
+    · unfold RetPiece; decide +kernel
+  | port name =>
+    unfold RetPiece
+    cases name <;> decide +kernel
+
+theorem retStem_size {p : String} (hp : RetStem p) : 0 < p.utf8ByteSize := by
+  rcases hp with rfl | rfl | rfl <;> decide +kernel
+
+theorem retStem_piece {p : String} (hp : RetStem p) : RetPiece p := by
+  unfold RetPiece
+  rcases hp with rfl | rfl | rfl <;> decide +kernel
+
+/-- **The shape of every return label**, from `Tile.Construction.Return.RoleData.decode`'s
+grammar. -/
+theorem labelName_shape (k : Fin 290) :
+    (k.val = 0 ∧ Tile.Construction.Return.RoleData.labelName k = "c43-r1-PRB:win-climb[in]") ∨
+      (k.val ≠ 0 ∧ ∃ p rest, Tile.Construction.Return.RoleData.labelName k = "c43-r1-RET:" ++
+          (p ++ rest) ∧
+        RetStem p ∧ RetPiece rest) := by
+  have hclose : RetPiece "]" := by unfold RetPiece; decide +kernel
+  unfold Tile.Construction.Return.RoleData.labelName Tile.Construction.Return.RoleData.decode
+      Tile.Construction.Return.Source.decodeWith
+  by_cases hc : k = Tile.Construction.Return.RoleData.centreIndex
+  · rw [if_pos hc]
+    have hk1 : k.val = 1 := by rw [hc]; rfl
+    exact Or.inr ⟨by omega, "R5-centre-port[", "]", by decide +kernel,
+      Or.inr (Or.inr rfl), hclose⟩
+  · rw [if_neg hc]
+    have hk1 : k.val ≠ 1 := fun h => hc (Fin.ext (by rw [h]; rfl))
+    unfold Tile.Construction.Return.RoleData.decodeNonCentre
+    by_cases h2 : k.val < 2
+    · rw [if_pos h2]
+      exact Or.inl ⟨by omega, rfl⟩
+    · rw [if_neg h2]
+      by_cases h289 : k.val < 289
+      · rw [if_pos h289]
+        exact Or.inr ⟨by omega, "ret[", (Tile.Construction.Return.BodyGrammar.bodyAt k.val).spell ++
+            "]", rfl,
+          Or.inl rfl, RetPiece.append (retPiece_body _) hclose⟩
+      · rw [if_neg h289]
+        exact Or.inr ⟨by omega, "seed-link", "", by decide +kernel, Or.inr (Or.inl rfl),
+          retPiece_empty⟩
+
+theorem ret_take8 (tail : String) :
+    ("c43-r1-RET:" ++ tail).toList.take 8 = ("c43-r1-RET:" : String).toList.take 8 := by
+  rw [String.toList_append, List.take_append,
+    show 8 - ("c43-r1-RET:" : String).toList.length = 0 by decide +kernel,
+    List.take_zero, List.append_nil]
+
+theorem ret_ne_prb (tail : String) : "c43-r1-RET:" ++ tail ≠ "c43-r1-PRB:win-climb[in]" := by
+  intro he
+  have hh := congrArg (fun s : String => s.toList.take 8) he
+  simp only [ret_take8] at hh
+  exact (by decide +kernel : ("c43-r1-RET:" : String).toList.take 8 ≠
+    ("c43-r1-PRB:win-climb[in]" : String).toList.take 8) hh
+
+/-- `stripDriver` on a tagged label: the one leading tag becomes `c43-r1-`, and the text after
+it is kept, since no further tag can start in it
+(`Tile.Construction.Labels.ReplaceChunks.replace_chunks`). -/
+theorem stripDriver_ret (t : String) (ht : NoStartIn t "c43-r1-RET:") (ht0 : 0 < t.utf8ByteSize) :
+    Tile.Construction.Return.SourceDecomposition.stripDriver ("c43-r1-RET:" ++ t) = "c43-r1-" ++
+        t := by
+  unfold Tile.Construction.Return.SourceDecomposition.stripDriver
+  rw [if_neg (ret_ne_prb t)]
+  have hpat : ("c43-r1-RET:" : String) ≠ "" := by decide +kernel
+  have htne : t ≠ "c43-r1-RET:" := by
+    rintro rfl
+    obtain ⟨k, hk, -, hne⟩ := ht 0 (by decide +kernel)
+    exact hne (by rw [Nat.zero_add])
+  have hcat : "c43-r1-RET:" ++ t =
+      Tile.Construction.Labels.ReplaceChunks.concat ["c43-r1-RET:", t] := by
+    simp [Tile.Construction.Labels.ReplaceChunks.concat]
+  rw [hcat, Tile.Construction.Labels.ReplaceChunks.replace_chunks _ _ hpat]
+  · simp [Tile.Construction.Labels.ReplaceChunks.render,
+      Tile.Construction.Labels.ReplaceChunks.concat, htne]
+  · intro c hc
+    simp only [List.mem_cons, List.not_mem_nil, or_false] at hc
+    rcases hc with rfl | rfl
+    · exact Tile.Construction.Labels.ReplaceChunks.chunk_pat _
+    · exact Or.inr ⟨ht0, ht⟩
+
+/-- `stripDriver (labelName k)` in closed, `.replace`-free form: the PRB literal, or `"c43-r1-"`
+followed by the text after the 11-character tag. -/
+theorem stripDriver_eq (k : Fin 290) :
+    Tile.Construction.Return.SourceDecomposition.stripDriver
+        (Tile.Construction.Return.RoleData.labelName k) =
+      if k.val = 0 then "c43-r1-win-climb[in]"
+      else "c43-r1-" ++ String.ofList ((Tile.Construction.Return.RoleData.labelName k).toList.drop
+              11) := by
+  rcases labelName_shape k with ⟨h0, hl⟩ | ⟨h0, p, rest, hl, hs, hr⟩
+  · rw [if_pos h0, hl]
+    simp [Tile.Construction.Return.SourceDecomposition.stripDriver]
+  · rw [if_neg h0, hl, stripDriver_ret _ (noStart_append (retStem_piece hs).1 hr.1)
+      (by rw [String.utf8ByteSize_append]; have := retStem_size hs; omega),
+      String.toList_append,
+      List.drop_left' (by decide +kernel : ("c43-r1-RET:" : String).toList.length = 11),
+      String.ofList_toList]
+
+/-- A wire label (`2 ≤ k < 289`) spelled from its body. -/
+theorem labelName_wire (k : Fin 290) (h2 : 2 ≤ k.val) (h289 : k.val < 289) :
+    Tile.Construction.Return.RoleData.labelName k =
+      "c43-r1-RET:" ++ ("ret[" ++ ((Tile.Construction.Return.BodyGrammar.bodyAt k.val).spell ++
+          "]")) := by
+  have hc : k ≠ Tile.Construction.Return.RoleData.centreIndex := by
+    intro h
+    have h1 : k.val = 1 := by rw [h]; rfl
+    omega
+  unfold Tile.Construction.Return.RoleData.labelName Tile.Construction.Return.RoleData.decode
+      Tile.Construction.Return.Source.decodeWith
+  rw [if_neg hc]
+  unfold Tile.Construction.Return.RoleData.decodeNonCentre
+  rw [if_neg (by omega), if_pos h289]
+  rfl
+
+/-- A stripped wire label lies in the `c43-r1-ret[` namespace. -/
+theorem stripDriver_wire (k : Fin 290) (h2 : 2 ≤ k.val) (h289 : k.val < 289) :
+    Tile.Construction.Return.SourceDecomposition.stripDriver
+        (Tile.Construction.Return.RoleData.labelName k) =
+      "c43-r1-ret[" ++ ((Tile.Construction.Return.BodyGrammar.bodyAt k.val).spell ++ "]") := by
+  have hclose : RetPiece "]" := by unfold RetPiece; decide +kernel
+  have hstem : RetStem "ret[" := Or.inl rfl
+  have ht := RetPiece.append (retStem_piece hstem)
+    (RetPiece.append (retPiece_body (Tile.Construction.Return.BodyGrammar.bodyAt k.val)) hclose)
+  rw [labelName_wire k h2 h289, stripDriver_ret _ ht.1
+    (by rw [String.utf8ByteSize_append]; have := retStem_size hstem; omega),
+    ← String.append_assoc,
+    show ("c43-r1-" : String) ++ "ret[" = "c43-r1-ret[" by decide +kernel]
+
+section Injective
+
+open Tile.Construction.Return.BodyGrammar
+
+open Tile.Construction.Labels.SourceSpell (ChainFamily)
+
+end Injective
+
+end Tile.Construction.Return.LabelShape
+
+
+
+end
+
+-- source: Tile.Construction.Select.Transfer
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.TraceTable
+
+open Tile.Construction.Select.Select
+
+end Tile.Construction.Select.TraceTable
+
+namespace Tile.Construction.Select.Select
+
+open Tile.Construction.Passes.Out.CarriedWord
+
+namespace Data
+
+section WithTable
+
+variable (D : Data) (kt : List ℕ) (ot : List (List (Bool × ℕ)))
+
+theorem withTable_slots : (D.withTable kt ot).slots = D.slots := rfl
+
+end WithTable
+
+namespace TablesAgree
+
+variable {R : List ℕ} {D E : Data}
+
+section Scan
+
+variable {σ : Type} [DecidableEq σ]
+
+end Scan
+
+end TablesAgree
+
+end Data
+
+end Tile.Construction.Select.Select
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Fan.Orientation
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Fan.Orientation
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Fan.Core Tile.Construction.Passes.Fan.StructuralMachine
+
+open Tile.Construction.Passes.Fan.StructuralGuide (Pt toward guidePoints sourcePoint)
+
+open Tile.Construction.Passes.Fan.StructuralStore (tile2)
+
+theorem tile2_oriented (d₁ : Direction 3) (g₁ : Label) (d₂ : Direction 3) (g₂ : Label)
+    (h₁ : recv g₁ = d₁) (h₂ : d₂ = (recv g₂).opposite) : Oriented (tile2 d₁ g₁ d₂ g₂) d₁ := by
+  refine ⟨⟨g₁, by simp [tile2], h₁⟩, ?_⟩
+  intro d g hd h
+  unfold tile2 at h
+  rw [if_neg hd] at h
+  split_ifs at h with h2
+  · cases h; exact h2.trans h₂
+
+theorem tile3_oriented (d₁ : Direction 3) (g₁ : Label) (d₂ : Direction 3) (g₂ : Label)
+    (d₃ : Direction 3) (g₃ : Label) (h₁ : recv g₁ = d₁) (h₂ : d₂ = (recv g₂).opposite)
+    (h₃ : d₃ = (recv g₃).opposite) : Oriented (tile3 d₁ g₁ d₂ g₂ d₃ g₃) d₁ := by
+  refine ⟨⟨g₁, by simp [tile3], h₁⟩, ?_⟩
+  intro d g hd h
+  unfold tile3 at h
+  rw [if_neg hd] at h
+  split_ifs at h with h2 h3
+  · cases h; exact h2.trans h₂
+  · cases h; exact h3.trans h₃
+
+/-- A patch that keeps the receiving face receiving and only adds sending faces. -/
+theorem patch_oriented {t t' : PhysicalTile 3 Label} {d0 : Direction 3} (ht : Oriented t d0)
+    (h0 : ∃ g, t' d0 = some g ∧ recv g = d0)
+    (h : ∀ d g, d ≠ d0 → t' d = some g → t' d = t d ∨ d = (recv g).opposite) :
+    Oriented t' d0 := by
+  refine ⟨h0, fun d g hd hg => ?_⟩
+  rcases h d g hd hg with he | he
+  · exact ht.2 d g hd (he ▸ hg)
+  · exact he
+
+theorem anti_of {xs : List Pt} (h : antiB xs = true) (i : Nat) (hi : i + 1 < xs.length) :
+    toward (ptD xs i) (ptD xs (i + 1)) = (edgeRecv xs i).opposite := by
+  unfold antiB at h
+  have := List.all_eq_true.mp h i (List.mem_range.mpr (by omega))
+  exact of_decide_eq_true this
+
+theorem ptD_eq (xs : List Pt) (i : Nat) (hi : i < xs.length) : ptD xs i = xs[i] := by
+  unfold ptD
+  rw [List.getD_eq_getElem]
+
+open Tile.Construction.Passes.Fan.Route (serialTile point prior tailPoints lowerPoints headPoints headTile forkBay tailForkTile middleForkTile)
+
+theorem point_eq (xs : List Pt) (i : Fin xs.length) : point xs i = ptD xs i.val :=
+  (ptD_eq xs i.val i.isLt).symm
+
+/-- **Every serial row is oriented at the face toward its predecessor.** -/
+theorem serial_oriented (xs : List Pt) (producer : Pt) (incoming : Label)
+    (edge : Nat → Label) (finalPort : Option (Direction 3 × Label)) (i : Fin xs.length)
+    (hanti : antiB xs = true)
+    (hin0 : recv incoming = toward (ptD xs 0) producer)
+    (hedge : ∀ k, recv (edge k) = edgeRecv xs k)
+    (hfin : ∀ d g, finalPort = some (d, g) → d = (recv g).opposite) :
+    Oriented (serialTile xs producer incoming edge finalPort i)
+      (toward (point xs i) (prior xs producer i)) := by
+  constructor
+  · refine ⟨if i.val = 0 then incoming else edge (i.val - 1), by simp [serialTile], ?_⟩
+    by_cases h0 : i.val = 0
+    · rw [if_pos h0, hin0, point_eq, h0]
+      simp [prior, h0]
+    · rw [if_neg h0, hedge, point_eq]
+      have hp : prior xs producer i = ptD xs (i.val - 1) := by
+        simp only [prior, if_neg h0]
+        exact point_eq xs _
+      rw [hp, edgeRecv, Nat.sub_add_cancel (by omega)]
+  · intro d g hd h
+    simp only [serialTile] at h
+    rw [if_neg hd] at h
+    split at h
+    · rename_i hout
+      split at hout
+      · rename_i hlt
+        cases hout
+        split_ifs at h with hd2
+        cases h
+        rw [hd2, hedge, point_eq, point_eq]
+        exact anti_of hanti i.val hlt
+      · split_ifs at h with hd2
+        cases h
+        exact hd2.trans (hfin _ _ hout)
+    · simp at h
+
+theorem antiB_tail : antiB (tailPoints 31) = true := by decide +kernel
+
+theorem antiB_lower (first : Bool) : antiB (lowerPoints first 31) = true := by
+  cases first <;> decide +kernel
+
+theorem antiB_head : antiB (headPoints (-1)) = true := by decide +kernel
+
+theorem tail_in0 : toward (ptD (tailPoints 31) 0) (31, 1, 0) = ym := by decide +kernel
+
+theorem lower_in0 (first : Bool) : toward (ptD (lowerPoints first 31) 0) (31, 8, 5) = zp := by
+  cases first <;> decide +kernel
+
+theorem head_in0 : toward (ptD (headPoints (-1)) 0) (-1, 8, 5) = zm := by decide +kernel
+
+theorem headBayB_true : headBayB = true := by decide +kernel
+
+open Tile.Construction.Passes.Fan.StructuralRouteRoles (Role roleTile)
+
+theorem head_oriented (p : Parity) (i : Fin (headPoints (-1)).length) :
+    Oriented (headTile p (-1) i)
+      (toward (point (headPoints (-1)) i) (prior (headPoints (-1)) (-1, 8, 5) i)) := by
+  have hb := serial_oriented (headPoints (-1)) (-1, 8, 5) (.route p .upperStart)
+    (fun k => .route p (.headEdge k)) none i antiB_head (by rw [head_in0]; rfl)
+    (fun _ => rfl) (by intro d g h; cases h)
+  have hbay : ∀ k, forkBay (-1) (point (headPoints (-1)) i) = some k →
+      toward (point (headPoints (-1)) i) (prior (headPoints (-1)) (-1, 8, 5) i) ≠ zp := by
+    intro k hk
+    have h := List.all_eq_true.mp headBayB_true i.val (List.mem_range.mpr i.isLt)
+    rw [point_eq] at hk ⊢
+    rw [hk] at h
+    have hp : prior (headPoints (-1)) (-1, 8, 5) i =
+        (if i.val = 0 then (-1, 8, 5) else ptD (headPoints (-1)) (i.val - 1)) := by
+      unfold prior
+      split_ifs
+      · rfl
+      · exact point_eq _ _
+    rw [hp]
+    exact of_decide_eq_true h
+  apply patch_oriented hb
+  · obtain ⟨g, hg, hr⟩ := hb.1
+    refine ⟨g, ?_, hr⟩
+    simp only [headTile]
+    split_ifs with hz
+    · split
+      · rename_i k hk
+        exact absurd hz (hbay k hk)
+      · exact hg
+    · exact hg
+  · intro d g _ h
+    simp only [headTile] at h ⊢
+    split_ifs at h ⊢ with hz
+    · split at h
+      · cases h; right; rw [hz]; rfl
+      · left; rfl
+    · left; rfl
+
+/-- **Every release-route role is oriented.** -/
+theorem role_oriented (p : Parity) (r : Role) : ∃ d0, Oriented (roleTile p r) d0 := by
+  cases r with
+  | tail i =>
+      exact ⟨_, serial_oriented (tailPoints 31) (31, 1, 0) (.resetStart p .live)
+        (fun k => .route p (.tailEdge k)) (some (xm, .route p .tailFork)) i antiB_tail
+        (by rw [tail_in0]; rfl) (fun _ => rfl)
+        (by intro d g h; cases h; rfl)⟩
+  | tailFork =>
+      refine ⟨xp, ?_⟩
+      have : roleTile p .tailFork = tile3 xp (.route p .tailFork) zm (.route p (.lowerStart true))
+          zp (.route p .upperStart) := rfl
+      rw [this]
+      exact tile3_oriented _ _ _ _ _ _ rfl rfl rfl
+  | lowerFirst i =>
+      exact ⟨_, serial_oriented (lowerPoints true 31) (31, 8, 5) (.route p (.lowerStart true))
+        (fun k => .route p (.lowerEdge true k)) (some (xm, .west p .entrance)) i (antiB_lower true)
+        (by rw [lower_in0]; rfl) (fun _ => rfl)
+        (by intro d g h; cases h; rfl)⟩
+  | lowerMiddle i =>
+      exact ⟨_, serial_oriented (lowerPoints false 31) (31, 8, 5) (.route p (.lowerStart false))
+        (fun k => .route p (.lowerEdge false k)) (some (xm, .west p .entrance)) i
+        (antiB_lower false) (by rw [lower_in0]; rfl) (fun _ => rfl)
+        (by intro d g h; cases h; rfl)⟩
+  | west i =>
+      refine ⟨xp, ?_⟩
+      have : roleTile p (.west i) = tile2 xp (.west p (westIncoming i)) xm
+          (.west p (westOutgoing i)) := rfl
+      rw [this]
+      exact tile2_oriented _ _ _ _ rfl rfl
+  | middleFork =>
+      refine ⟨xp, ?_⟩
+      have : roleTile p .middleFork = tile3 xp (.west p .arrive) zm (.route p (.lowerStart false))
+          zp (.route p .upperStart) := rfl
+      rw [this]
+      exact tile3_oriented _ _ _ _ _ _ rfl rfl rfl
+  | head i => exact ⟨_, head_oriented p i⟩
+  | gate bay =>
+      refine ⟨zm, ?_⟩
+      have : roleTile p (.gate bay) = tile2 zm (.gateWire p bay) zp (.bfLaunch (!p)) := rfl
+      rw [this]
+      exact tile2_oriented _ _ _ _ rfl rfl
+
+section Station
+
+open Tile.Construction.Passes.Fan.StructuralReader (readerTile readerPiece)
+
+open Tile.Construction.Passes.Fan.StructuralGuide (guideTile guidePiece thisPoint prevPoint nextPoint)
+
+open Tile.Construction.Passes.Fan.Station
+
+theorem reader_oriented (p : Parity) (s : State) (b : Bool)
+    (r : Tile.Construction.Passes.Fan.StructuralReader.Role) : ∃ d0,
+        Oriented (readerTile p s b r) d0 := by
+  cases r with
+  | lu => exact ⟨zm, tile2_oriented zm (.north (.lo p s 3)) xp (.north (.ln p s 0)) rfl rfl⟩
+  | ln => exact ⟨xm, tile2_oriented xm (.north (.ln p s 0)) xp (.north (.ln p s 1)) rfl rfl⟩
+  | pb => exact ⟨xm, tile2_oriented xm (.north (.ln p s 1)) zm (.north (.bi p s)) rfl rfl⟩
+  | bl => exact ⟨zp, tile2_oriented zp (.north (.bi p s)) xp (.north (.cp p s)) rfl rfl⟩
+  | en => exact ⟨xm, tile3_oriented xm (.north (.cp p s)) ym (.north (.branch p s false))
+      yp (.north (.branch p s true)) rfl rfl rfl⟩
+  | branch =>
+      cases b
+      · exact ⟨yp, tile2_oriented yp (.north (.branch p s false)) xm (.north (.q p s false))
+          rfl rfl⟩
+      · exact ⟨ym, tile2_oriented ym (.north (.branch p s true)) xm (.north (.q p s true))
+          rfl rfl⟩
+  | branchBack =>
+      cases b
+      · exact ⟨xp, tile2_oriented xp (.north (.q p s false)) ym (.north (.d p s false)) rfl rfl⟩
+      · exact ⟨xp, tile2_oriented xp (.north (.q p s true)) yp (.north (.d p s true)) rfl rfl⟩
+  | branchLow =>
+      cases b
+      · exact ⟨yp, tile2_oriented yp (.north (.d p s false)) xm (.north (.sa p s false)) rfl rfl⟩
+      · exact ⟨ym, tile2_oriented ym (.north (.d p s true)) xm (.north (.sa p s true)) rfl rfl⟩
+
+theorem readerPiece_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ readerPiece p s b, ∃ d0, Oriented x.2 d0 := by
+  intro x hx
+  obtain ⟨r, -, rfl⟩ := List.mem_map.mp hx
+  exact reader_oriented p s b r
+
+theorem guideB_true : guideB = true := by decide +kernel
+
+theorem recv_guide (p : Parity) (q : State) (g : GuidePort) :
+    recv (.guide p q g) = recv (.guide false .dead g) := by
+  cases g <;> rfl
+
+theorem guide_oriented (p : Parity) (q : State) (i : Fin 63) :
+    Oriented (guideTile p q i) (toward (thisPoint i) (prevPoint i)) := by
+  have h := List.all_eq_true.mp guideB_true i (List.mem_finRange i)
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at h
+  have ht : guideTile p q i = tile2 (toward (thisPoint i) (prevPoint i))
+      (.guide p q (Tile.Construction.Passes.Fan.StructuralGuide.incoming i))
+          (toward (thisPoint i) (nextPoint i))
+      (.guide p q (Tile.Construction.Passes.Fan.StructuralGuide.outgoing i)) := rfl
+  rw [ht]
+  exact tile2_oriented _ _ _ _ (by rw [recv_guide]; exact h.1.symm) (by rw [recv_guide]; exact h.2)
+
+theorem guidePiece_oriented (p : Parity) (q : State) :
+    ∀ x ∈ guidePiece p q, ∃ d0, Oriented x.2 d0 := by
+  intro x hx
+  obtain ⟨i, -, rfl⟩ := List.mem_map.mp hx
+  exact ⟨_, guide_oriented p q i⟩
+
+theorem recv_exc (p : Parity) (s : State) (b : Bool) (g : ExcursionPort) :
+    recv (.excursion p s b g) = recvExc (output s b) g := by
+  cases g <;> rfl
+
+theorem excB_true : ∀ w, excB w = true := by decide +kernel
+
+theorem exc_oriented (p : Parity) (s : State) (b : Bool)
+    (i : Fin (Tile.Construction.Passes.Fan.StructuralExcursion.excursionPoints
+        (output s b)).length) :
+    ∃ d0, Oriented (Tile.Construction.Passes.Fan.StructuralExcursion.excursionTile p s b i) d0 := by
+  have h := List.all_eq_true.mp (excB_true (output s b)) i (List.mem_finRange i)
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at h
+  refine ⟨toward (Tile.Construction.Passes.Fan.StructuralExcursion.excursionPoint (output s b) i)
+    (Tile.Construction.Passes.Fan.StructuralExcursion.predecessor (output s b) i), ?_⟩
+  have ht : Tile.Construction.Passes.Fan.StructuralExcursion.excursionTile p s b i =
+      tile2 (toward (Tile.Construction.Passes.Fan.StructuralExcursion.excursionPoint (output s b) i)
+          (Tile.Construction.Passes.Fan.StructuralExcursion.predecessor (output s b) i))
+        (.excursion p s b (Tile.Construction.Passes.Fan.StructuralExcursion.incoming i))
+        (toward (Tile.Construction.Passes.Fan.StructuralExcursion.excursionPoint (output s b) i)
+          (Tile.Construction.Passes.Fan.StructuralExcursion.successor (output s b) i))
+        (.excursion p s b (Tile.Construction.Passes.Fan.StructuralExcursion.outgoing (output s b)
+            i)) := rfl
+  rw [ht]
+  exact tile2_oriented _ _ _ _ (by rw [recv_exc]; exact h.1.symm) (by rw [recv_exc]; exact h.2)
+
+theorem excPiece_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ Tile.Construction.Passes.Fan.StructuralExcursion.excursionPiece p s b, ∃ d0,
+        Oriented x.2 d0 := by
+  intro x hx
+  obtain ⟨i, -, rfl⟩ := List.mem_map.mp hx
+  exact exc_oriented p s b i
+
+theorem pos_inj {a b c a' b' c' : ℤ} (h : pos a b c = pos a' b' c') :
+    a = a' ∧ b = b' ∧ c = c' := by
+  refine ⟨?_, ?_, ?_⟩
+  · simpa [pos] using congrFun h 0
+  · simpa [pos] using congrFun h 1
+  · simpa [pos] using congrFun h 2
+
+open Tile.Construction.Passes.Fan.StructuralStore (storeX sourceStoreY sourceStartY northRunCount rawStorePiece startTile startSecondTile bridgeStartTile northCornerTile northRunTile evenTerminal oddTerminal transitionOf)
+
+/-- The four patches of a changed store cell. -/
+theorem changedStore_cases (p : Parity) (s : State) (b : Bool) (q : Position 3)
+    (t : PhysicalTile 3 Label) (e : Direction 3) :
+    (¬ (q = pos (storeX p) (sourceStoreY (output s b).1 - 1) 2 ∧ e = yp) ∧
+      ¬ (q = pos (storeX p) (sourceStoreY (output s b).1) 2 ∧ e = ym) ∧
+      ¬ (q = pos 2 (sourceStoreY (output s b).1) 0 ∧ e = xp) ∧
+      ¬ (q = pos 2 (sourceStoreY (output s b).1) 0 ∧ e = zm) ∧
+      changedStoreTile p s b q t e = t e) ∨
+    (q = pos (storeX p) (sourceStoreY (output s b).1 - 1) 2 ∧ e = yp ∧
+      changedStoreTile p s b q t e = some (.north (.bridge (transition p s b) 0 false))) ∨
+    (q = pos (storeX p) (sourceStoreY (output s b).1) 2 ∧ e = ym ∧
+      changedStoreTile p s b q t e = some (.north (.bridge (transition p s b) 0 true))) ∨
+    (q = pos 2 (sourceStoreY (output s b).1) 0 ∧ changedStoreTile p s b q t e = none) ∨
+    (q = pos 2 (sourceStoreY (output s b).1) 0 ∧ e = zm ∧
+      changedStoreTile p s b q t e = some (.excursion p s b .entrance)) := by
+  unfold changedStoreTile
+  split_ifs with c1 c2 c3 c4
+  · exact Or.inr (Or.inl ⟨c1.1, c1.2, rfl⟩)
+  · exact Or.inr (Or.inr (Or.inl ⟨c2.1, c2.2, rfl⟩))
+  · exact Or.inr (Or.inr (Or.inr (Or.inl ⟨c3.1, rfl⟩)))
+  · exact Or.inr (Or.inr (Or.inr (Or.inr ⟨c4.1, c4.2, rfl⟩)))
+  · exact Or.inl ⟨c1, c2, c3, c4, rfl⟩
+
+/-- The changed store tile at a raw store cell other than the excursion cell. -/
+theorem changed_store_oriented (p : Parity) (s : State) (b : Bool) (q : Position 3)
+    (t : PhysicalTile 3 Label) (d0 : Direction 3) (ht : Oriented t d0)
+    (h1 : q = pos (storeX p) (sourceStoreY (output s b).1 - 1) 2 → d0 ≠ yp)
+    (h2 : q = pos (storeX p) (sourceStoreY (output s b).1) 2 → d0 = ym)
+    (h3 : q ≠ pos 2 (sourceStoreY (output s b).1) 0) :
+    Oriented (changedStoreTile p s b q t) d0 := by
+  apply patch_oriented ht
+  · rcases changedStore_cases p s b q t d0 with ⟨-, -, -, -, h⟩ | ⟨hq, he, -⟩ | ⟨-, he, h⟩ |
+      ⟨hq, -⟩ | ⟨hq, -, -⟩
+    · rw [h]; exact ht.1
+    · exact absurd he (h1 hq)
+    · exact ⟨_, h, by rw [he]; rfl⟩
+    · exact absurd hq h3
+    · exact absurd hq h3
+  · intro d g hd hg
+    rcases changedStore_cases p s b q t d with ⟨-, -, -, -, h⟩ | ⟨-, he, h⟩ | ⟨hq, he, -⟩ |
+      ⟨hq, -⟩ | ⟨hq, -, -⟩
+    · exact Or.inl h
+    · rw [h] at hg; cases hg; right; rw [he]; rfl
+    · exact absurd (he.trans (h2 hq).symm) hd
+    · exact absurd hq h3
+    · exact absurd hq h3
+
+/-- The changed excursion-entry cell of the store. -/
+theorem store_last_oriented (p : Parity) (s : State) (b : Bool) (g₁ gx : Label)
+    (hg₁ : recv g₁ = zp) :
+    Oriented (changedStoreTile p s b (pos 2 (sourceStoreY (output s b).1) 0)
+      (tile2 zp g₁ xp gx)) zp := by
+  have hz1 : ¬ pos 2 (sourceStoreY (output s b).1) 0 =
+      pos (storeX p) (sourceStoreY (output s b).1 - 1) 2 := fun h => by
+    have := (pos_inj h).2.2; omega
+  have hz2 : ¬ pos 2 (sourceStoreY (output s b).1) 0 =
+      pos (storeX p) (sourceStoreY (output s b).1) 2 := fun h => by
+    have := (pos_inj h).2.2; omega
+  have hzx : (zp : Direction 3) ≠ xp := by decide
+  have hzz : (zp : Direction 3) ≠ zm := by decide
+  refine ⟨⟨g₁, ?_, hg₁⟩, ?_⟩
+  · simp [changedStoreTile, hz1, hz2, hzx, hzz, tile2]
+  · intro d g hd hg
+    rcases changedStore_cases p s b (pos 2 (sourceStoreY (output s b).1) 0) (tile2 zp g₁ xp gx) d
+      with ⟨-, -, c3, -, h⟩ | ⟨hq, -, -⟩ | ⟨hq, -, -⟩ | ⟨-, h⟩ | ⟨-, he, h⟩
+    · rw [h] at hg
+      have hx : d ≠ xp := fun hx => c3 ⟨rfl, hx⟩
+      simp only [tile2, if_neg hd, if_neg hx] at hg
+      cases hg
+    · exact absurd hq hz1
+    · exact absurd hq hz2
+    · rw [h] at hg; cases hg
+    · rw [h] at hg; cases hg; rw [he]; rfl
+
+theorem storeY_cases (w : Bool) : sourceStoreY w = 16 ∨ sourceStoreY w = 18 := by
+  cases w <;> simp [sourceStoreY]
+
+theorem startY_cases (b : Bool) : sourceStartY b = 3 ∨ sourceStartY b = -1 := by
+  cases b <;> simp [sourceStartY]
+
+theorem runCount_eq (b w : Bool) :
+    (northRunCount b w : ℤ) = sourceStoreY w - sourceStartY b - 1 := by
+  cases b <;> cases w <;> rfl
+
+/-- **Every changed raw store cell is oriented** (except the excursion cell, separately). -/
+theorem rawStore_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ rawStorePiece p s b, ∃ d0, Oriented (changedStoreTile p s b x.1 x.2) d0 := by
+  have hy := storeY_cases (output s b).1
+  have hys := startY_cases b
+  have hc := runCount_eq b (output s b).1
+  intro x hx
+  cases p
+  · simp only [rawStorePiece, Bool.false_eq_true, ↓reduceIte, List.append_nil, evenTerminal,
+      List.mem_append,
+      List.mem_cons, List.mem_map, List.mem_finRange, true_and, List.not_mem_nil, or_false,
+      or_assoc] at hx
+    rcases hx with rfl | rfl | rfl | ⟨i, rfl⟩ | rfl | rfl | rfl | rfl | rfl
+    · refine ⟨xp, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xp _ zp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).1; omega
+    · refine ⟨zm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented zm _ zp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨zm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented zm _ yp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.1; (try simp only [storeX] at this); omega
+      · intro h; have := (pos_inj h).2.1; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨ym, changed_store_oriented _ _ _ _ _ _ (tile2_oriented ym _ yp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro _; decide
+      · intro h; have := (pos_inj h).2.1; have := i.isLt; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨ym, changed_store_oriented _ _ _ _ _ _ (tile2_oriented ym _ xp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.1; omega
+      · intro _; rfl
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨xm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xm _ xp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).1; (try simp only [storeX] at this); omega
+      · intro h; have := (pos_inj h).1; (try simp only [storeX] at this); omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨xm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xm _ zm _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).1; (try simp only [storeX] at this); omega
+      · intro h; have := (pos_inj h).1; (try simp only [storeX] at this); omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨zp, changed_store_oriented _ _ _ _ _ _ (tile2_oriented zp _ zm _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · exact ⟨zp, store_last_oriented _ _ _ _ _ rfl⟩
+  · simp only [rawStorePiece, if_true, oddTerminal, List.mem_append,
+      List.mem_cons, List.mem_map, List.mem_finRange, true_and, List.not_mem_nil, or_false,
+      or_assoc] at hx
+    rcases hx with rfl | rfl | rfl | rfl | ⟨i, rfl⟩ | rfl | rfl | rfl | rfl | rfl | rfl
+    · refine ⟨xp, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xp _ xm _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).1; omega
+    · refine ⟨xp, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xp _ zp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).1; omega
+    · refine ⟨zm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented zm _ zp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨zm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented zm _ yp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.1; omega
+      · intro h; have := (pos_inj h).2.1; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨ym, changed_store_oriented _ _ _ _ _ _ (tile2_oriented ym _ yp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro _; decide
+      · intro h; have := (pos_inj h).2.1; have := i.isLt; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨ym, changed_store_oriented _ _ _ _ _ _ (tile2_oriented ym _ zm _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.1; omega
+      · intro _; rfl
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨zp, changed_store_oriented _ _ _ _ _ _ (tile2_oriented zp _ xp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨xm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xm _ xp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨xm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xm _ xp _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · refine ⟨xm, changed_store_oriented _ _ _ _ _ _ (tile2_oriented xm _ zm _ rfl rfl) ?_ ?_ ?_⟩
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+      · intro h; have := (pos_inj h).2.2; omega
+    · exact ⟨zp, store_last_oriented _ _ _ _ _ rfl⟩
+
+theorem nativeStore_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ nativeStorePiece p s b, ∃ d0, Oriented x.2 d0 := by
+  intro x hx
+  simp only [nativeStorePiece, List.mem_flatMap] at hx
+  obtain ⟨y, hy, hx⟩ := hx
+  have hc := rawStore_oriented p s b y hy
+  split_ifs at hx
+  · simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
+    rcases hx with rfl | rfl
+    · exact ⟨ym, tile2_oriented ym _ yp _ rfl rfl⟩
+    · exact hc
+  · simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
+    subst hx
+    exact hc
+
+open Tile.Construction.Passes.Fan.StructuralReturn (returnPoints returnPoint returnTile)
+
+theorem retB_true : ∀ p w, retB p w = true := by decide +kernel
+
+/-- The four patches of a changed return cell. -/
+theorem changedReturn_cases (p : Parity) (s : State) (b : Bool)
+    (i : Fin (returnPoints p (output s b).1).length) (e : Direction 3) :
+    (¬ (i.val = 0 ∧ e = xm) ∧ ¬ (i.val = 0 ∧ e = zm) ∧
+      ¬ (crossesDown p (output s b).1 i = true ∧ e = ym) ∧
+      ¬ (crossesIn p (output s b).1 i = true ∧ e = yp) ∧
+      changedReturnTile p s b i e = returnTile p s b i e) ∨
+    (i.val = 0 ∧ e = xm ∧ changedReturnTile p s b i e = none) ∨
+    (i.val = 0 ∧ e = zm ∧ changedReturnTile p s b i e = some (.excursion p s b .exit)) ∨
+    (crossesDown p (output s b).1 i = true ∧ e = ym ∧
+      changedReturnTile p s b i e = some (.north (.bridge (transition p s b) 1 false))) ∨
+    (crossesIn p (output s b).1 i = true ∧ e = yp ∧
+      changedReturnTile p s b i e = some (.north (.bridge (transition p s b) 1 true))) := by
+  unfold changedReturnTile
+  split_ifs with c1 c2 c3 c4
+  · exact Or.inr (Or.inl ⟨c1.1, c1.2, rfl⟩)
+  · exact Or.inr (Or.inr (Or.inl ⟨c2.1, c2.2, rfl⟩))
+  · exact Or.inr (Or.inr (Or.inr (Or.inl ⟨c3.1, c3.2, rfl⟩)))
+  · exact Or.inr (Or.inr (Or.inr (Or.inr ⟨c4.1, c4.2, rfl⟩)))
+  · exact Or.inl ⟨c1, c2, c3, c4, rfl⟩
+
+theorem return_oriented (p : Parity) (s : State) (b : Bool)
+    (i : Fin (returnPoints p (output s b).1).length) :
+    ∃ d0, Oriented (changedReturnTile p s b i) d0 := by
+  have h := List.all_eq_true.mp (retB_true p (output s b).1) i (List.mem_finRange i)
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at h
+  obtain ⟨⟨⟨⟨hA, hA0⟩, hB⟩, hD⟩, hI⟩ := h
+  have hout : ∀ d g, d ≠ toward (returnPoint p (output s b).1 i)
+      (Tile.Construction.Passes.Fan.StructuralReturn.predecessor p (output s b).1 i) →
+          returnTile p s b i d = some g →
+      d = (recv g).opposite := by
+    intro d g hd hg
+    simp only [returnTile, if_neg hd] at hg
+    split_ifs at hg with hd2
+    all_goals first
+      | (cases hg; done)
+      | (cases hg; rw [hd2, hB]; congr 1; split_ifs <;> first | rfl | (exfalso; simp_all))
+  by_cases h0 : i.val = 0
+  · refine ⟨zm, ⟨.excursion p s b .exit, ?_, rfl⟩, ?_⟩
+    · rcases changedReturn_cases p s b i zm with ⟨-, c2, -, -, -⟩ | ⟨-, he, -⟩ | ⟨-, -, h⟩ |
+        ⟨-, he, -⟩ | ⟨-, he, -⟩
+      · exact absurd ⟨h0, rfl⟩ c2
+      · exact absurd he (by decide)
+      · exact h
+      · exact absurd he (by decide)
+      · exact absurd he (by decide)
+    · intro d g hd hg
+      rcases changedReturn_cases p s b i d with ⟨c1, -, -, -, h⟩ | ⟨-, -, h⟩ | ⟨-, he, -⟩ |
+        ⟨-, he, h⟩ | ⟨hc, -, -⟩
+      · rw [h] at hg
+        exact hout d g (by rw [hA0 h0]; exact fun hx => c1 ⟨h0, hx⟩) hg
+      · rw [h] at hg; cases hg
+      · exact absurd he hd
+      · rw [h] at hg; cases hg; rw [he]; rfl
+      · exact absurd h0 (hI hc).1
+  · refine ⟨toward (returnPoint p (output s b).1 i)
+      (Tile.Construction.Passes.Fan.StructuralReturn.predecessor p (output s b).1 i), ?_⟩
+    have hbase : Oriented (returnTile p s b i) (toward (returnPoint p (output s b).1 i)
+        (Tile.Construction.Passes.Fan.StructuralReturn.predecessor p (output s b).1 i)) :=
+      ⟨⟨.north (.returnPath (transition p s b) i.val), by simp [returnTile], by
+        exact (hA h0).symm⟩, hout⟩
+    apply patch_oriented hbase
+    · rcases changedReturn_cases p s b i (toward (returnPoint p (output s b).1 i)
+          (Tile.Construction.Passes.Fan.StructuralReturn.predecessor p (output s b).1 i)) with
+        ⟨-, -, -, -, h⟩ | ⟨hz, -, -⟩ | ⟨hz, -, -⟩ | ⟨hc, he, -⟩ | ⟨-, he, h⟩
+      · rw [h]; exact hbase.1
+      · exact absurd hz h0
+      · exact absurd hz h0
+      · exact absurd he (hD hc)
+      · exact ⟨_, h, by rw [he]; rfl⟩
+    · intro d g hd hg
+      rcases changedReturn_cases p s b i d with ⟨-, -, -, -, h⟩ | ⟨hz, -, -⟩ | ⟨hz, -, -⟩ |
+        ⟨-, he, h⟩ | ⟨hc, he, -⟩
+      · exact Or.inl h
+      · exact absurd hz h0
+      · exact absurd hz h0
+      · rw [h] at hg; cases hg; right; rw [he]; rfl
+      · exact absurd (he.trans (hI hc).2.symm) hd
+
+theorem nativeReturnPath_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ nativeReturnPath p s b, ∃ d0, Oriented x.2 d0 := by
+  intro x hx
+  simp only [nativeReturnPath, List.mem_flatMap] at hx
+  obtain ⟨i, -, hx⟩ := hx
+  split_ifs at hx
+  · simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
+    rcases hx with rfl | rfl
+    · exact return_oriented p s b i
+    · exact ⟨yp, tile2_oriented yp _ ym _ rfl rfl⟩
+  · simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
+    subst hx
+    exact return_oriented p s b i
+
+theorem lo_changed_oriented (p : Parity) (s : State) (b : Bool) (g : Label) (hg : recv g = xm)
+    (gz : Label) :
+    Oriented (changedLoTile p s b (pos 7 1 0) (tile2 xm g zp gz)) xm := by
+  have hc : changedLoTile p s b (pos 7 1 0) (tile2 xm g zp gz) =
+      tile2 xm g xp (.guide p (nextState s b) .entrance) := by
+    funext e
+    unfold changedLoTile tile2
+    have d1 : (zp : Direction 3) ≠ xm := by decide
+    have d2 : (zp : Direction 3) ≠ xp := by decide
+    have d3 : (xp : Direction 3) ≠ xm := by decide
+    have d4 : (xp : Direction 3) ≠ zp := by decide
+    by_cases h1 : e = zp
+    · subst h1; simp [d1, d2]
+    · by_cases h2 : e = xp
+      · subst h2; simp [d3, d4]
+      · simp [h1, h2]
+  rw [hc]
+  exact tile2_oriented _ _ _ _ hg rfl
+
+theorem nativeReturnPiece_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ nativeReturnPiece p s b, ∃ d0, Oriented x.2 d0 := by
+  intro x hx
+  simp only [nativeReturnPiece, List.mem_append] at hx
+  rcases hx with hx | hx
+  · exact nativeReturnPath_oriented p s b x hx
+  · obtain ⟨y, hy, rfl⟩ := List.mem_map.mp hx
+    cases p
+    · simp only
+        [Bool.false_eq_true, ↓reduceIte, Tile.Construction.Passes.Fan.StructuralReturn.evenLoTail,
+        List.mem_cons, List.not_mem_nil,
+        or_false] at hy
+      rcases hy with rfl | rfl | rfl
+      · have he : changedLoTile false s b (pos 5 1 0)
+            (tile2 xm (.north (.lo false (nextState s b) 0)) xp
+              (.north (.lo false (nextState s b) 1))) =
+            tile2 xm (.north (.lo false (nextState s b) 0)) xp
+              (.north (.lo false (nextState s b) 1)) := by
+          funext e
+          simp [changedLoTile, show pos 5 1 0 ≠ pos 7 1 0 by decide]
+        exact ⟨xm, by rw [he]; exact tile2_oriented _ _ _ _ rfl rfl⟩
+      · have he : changedLoTile false s b (pos 6 1 0)
+            (tile2 xm (.north (.lo false (nextState s b) 1)) xp
+              (.north (.lo false (nextState s b) 2))) =
+            tile2 xm (.north (.lo false (nextState s b) 1)) xp
+              (.north (.lo false (nextState s b) 2)) := by
+          funext e
+          simp [changedLoTile, show pos 6 1 0 ≠ pos 7 1 0 by decide]
+        exact ⟨xm, by rw [he]; exact tile2_oriented _ _ _ _ rfl rfl⟩
+      · exact ⟨xm, lo_changed_oriented _ _ _ _ rfl _⟩
+    · simp only [↓reduceIte, Tile.Construction.Passes.Fan.StructuralReturn.oddLoTail, List.mem_cons,
+        List.not_mem_nil,
+        or_false] at hy
+      subst hy
+      exact ⟨xm, lo_changed_oriented _ _ _ _ rfl _⟩
+
+theorem fork_oriented (p : Parity) (s : State) (b : Bool) :
+    Oriented (forkTile p s b) xm := by
+  have : forkTile p s b = tile3 xm (.guide p (nextState s b) .fork) zp
+      (.north (.lo p (nextState s b) 3)) yp (.resetStart p (resetKey (nextState s b))) := rfl
+  rw [this]
+  exact tile3_oriented _ _ _ _ _ _ rfl rfl rfl
+
+/-- **Every station row is oriented.** -/
+theorem stationPiece_oriented (p : Parity) (s : State) (b : Bool) :
+    ∀ x ∈ stationPiece p s b, ∃ d0, Oriented x.2 d0 := by
+  intro x hx
+  simp only [stationPiece, nativeStationPiece, List.mem_append, List.mem_singleton,
+    or_assoc] at hx
+  rcases hx with h | h | h | h | h | rfl
+  · exact readerPiece_oriented p s b x h
+  · exact nativeStore_oriented p s b x h
+  · exact excPiece_oriented p s b x h
+  · exact nativeReturnPiece_oriented p s b x h
+  · exact guidePiece_oriented p _ x h
+  · exact ⟨xm, fork_oriented p s b⟩
+
+end Station
+
+/-- **Every tile of the FAN-owned source family is oriented.** -/
+theorem own_oriented (t : PhysicalTile 3 Label) (ht : t ∈
+    Tile.Construction.Passes.Fan.String.ownFamily.stock) :
+    ∃ d0, Oriented t d0 := by
+  rw [Tile.Construction.Passes.Fan.String.ownFamily, Tile.Construction.Family.Family.stock_union,
+      Finset.mem_union] at ht
+  rcases ht with ht | ht
+  · obtain ⟨p, s, b, q, hq⟩ := (Tile.Construction.Passes.Fan.Station.mem_stationFamily_stock_iff
+      t).mp ht
+    exact stationPiece_oriented p s b _ hq
+  · obtain ⟨⟨p, r⟩, rfl⟩ := Tile.Construction.Family.Family.mem_stock.mp ht
+    exact role_oriented p r
+
+theorem input_spec (t : PhysicalTile 3 Label) (ht : t ∈
+    Tile.Construction.Passes.Fan.String.ownFamily.stock) :
+    Oriented t (input t) := by
+  classical
+  have h := own_oriented t ht
+  unfold input
+  rw [dif_pos h]
+  exact Classical.choose_spec h
+
+end Tile.Construction.Passes.Fan.Orientation
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.ProbeFamily
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.ProbeFamily
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeState
+
+open Tile.Construction.Prefix.ProbeReader
+
+open Tile.Construction.Prefix.ProbeStation
+
+/-- The typed station stock is exactly the image of source station roles. -/
+theorem mem_stationFamily_stock_iff (t : PhysicalTile 3 Label) :
+    t ∈ stationFamily.stock ↔
+      ∃ (p : Parity) (s : State) (b : Bool) (q : Position 3),
+        (q, t) ∈ stationPiece p s b := by
+  constructor
+  · intro ht
+    obtain ⟨⟨⟨p, s, b⟩, i⟩, hi⟩ := Tile.Construction.Family.Family.mem_stock.mp ht
+    change ((stationPiece p s b)[i.val]'i.isLt).2 = t at hi
+    refine ⟨p, s, b, ((stationPiece p s b)[i.val]'i.isLt).1, ?_⟩
+    have hmem : (stationPiece p s b)[i.val]'i.isLt ∈ stationPiece p s b :=
+      List.getElem_mem i.isLt
+    have hpair : (stationPiece p s b)[i.val]'i.isLt =
+        (((stationPiece p s b)[i.val]'i.isLt).1, t) := Prod.ext rfl hi
+    rw [← hpair]
+    exact hmem
+  · rintro ⟨p, s, b, q, hmem⟩
+    obtain ⟨j, hj, hget⟩ := List.getElem_of_mem hmem
+    apply Tile.Construction.Family.Family.mem_stock.mpr
+    refine ⟨⟨(p, s, b), ⟨j, hj⟩⟩, ?_⟩
+    change ((stationPiece p s b)[j]'hj).2 = t
+    exact congrArg Prod.snd hget
+
+end Tile.Construction.Prefix.ProbeFamily
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.PathGeometry
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.PathGeometry
+
+open Tile.Construction.Prefix.NativeReturn (Pt)
+
+open Tile.Construction.Prefix.Guide (axisSegment polyline)
+
+/-- Pairwise source-segment separation plus each segment's affine injectivity
+proves that the full interpolated path has no repeated cell. -/
+theorem pairSegments_nodup (segments : List (Pt × Pt))
+    (h : segments.Pairwise SegmentApart) :
+    (segments.flatMap (fun ab => axisSegment ab.1 ab.2)).Nodup :=
+  Tile.Geometry.Segments.pairSegments_nodup segments h
+
+end Tile.Construction.Prefix.PathGeometry
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.PolylineAdjacency
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.PolylineAdjacency
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.NativeReturn (Pt toward)
+
+open Tile.Construction.Prefix.Guide (axisSegment)
+
+/-- A unit grid step reverses its `toward` face at the receiver. -/
+theorem toward_reverse_of_nbr (a b : Pt) (e : Direction 3)
+    (h : nbr (ptPos a) e = ptPos b) : toward b a = e.opposite := by
+  have hx := congrFun h 0
+  have hy := congrFun h 1
+  have hz := congrFun h 2
+  rcases e with ⟨axis,sign⟩
+  fin_cases axis <;> cases sign <;>
+    simp [nbr,ptPos,pos,toward,Direction.opposite,Direction.step,
+      Position.translate,AxisSign.coefficient,xp,xm,yp,ym,zp,zm] at hx hy hz ⊢ <;>
+    split_ifs <;> simp_all [Direction.opposite,AxisSign.opposite] <;> omega
+
+theorem toward_of_nbr (a b : Pt) (e : Direction 3)
+    (h : nbr (ptPos a) e = ptPos b) : toward a b = e := by
+  have hrev : nbr (ptPos b) e.opposite = ptPos a := by
+    rw [← h]
+    exact nbr_nbr_opposite _ _
+  have hr := toward_reverse_of_nbr b a e.opposite hrev
+  simpa only [Direction.opposite_opposite] using hr
+
+/-- Consecutive interpolated cells in an x-directed source segment form one
+grid edge, independent of its length. -/
+theorem axisSegment_x_step (a b : Pt) (hx : b.1 ≠ a.1)
+    (j : Nat) (hj : j + 1 < (axisSegment a b).length) :
+    nbr (ptPos ((axisSegment a b)[j]'(by omega)))
+      (if 0 < b.1 - a.1 then xp else xm) =
+      ptPos ((axisSegment a b)[j+1]'hj) := by
+  have hdx : b.1 - a.1 ≠ 0 := sub_ne_zero.mpr hx
+  have hplus : Matrix.vecHead (Pi.single (0 : Fin 3) (1 : Int)) =
+      (1 : Int) := by decide
+  have hminus : Matrix.vecHead (Pi.single (0 : Fin 3) (-1 : Int)) =
+      (-1 : Int) := by decide
+  have hplusY : Matrix.vecHead (Matrix.vecTail
+      (Pi.single (0 : Fin 3) (1 : Int))) = (0 : Int) := by decide
+  have hminusY : Matrix.vecHead (Matrix.vecTail
+      (Pi.single (0 : Fin 3) (-1 : Int))) = (0 : Int) := by decide
+  have hplusZ : Matrix.vecHead (Matrix.vecTail (Matrix.vecTail
+      (Pi.single (0 : Fin 3) (1 : Int)))) = (0 : Int) := by decide
+  have hminusZ : Matrix.vecHead (Matrix.vecTail (Matrix.vecTail
+      (Pi.single (0 : Fin 3) (-1 : Int)))) = (0 : Int) := by decide
+  simp [axisSegment,hdx,List.getElem_map,List.getElem_range,ptPos,pos,nbr,
+    Position.translate,Direction.step,AxisSign.coefficient,xp,xm] at hj ⊢
+  split_ifs <;> simp_all [hplus,hminus,hplusY,hminusY,hplusZ,hminusZ] <;> omega
+
+/-- The analogous uniform step for a y-directed source segment. -/
+theorem axisSegment_y_step (a b : Pt) (hx : b.1 = a.1)
+    (hy : b.2.1 ≠ a.2.1) (j : Nat)
+    (hj : j + 1 < (axisSegment a b).length) :
+    nbr (ptPos ((axisSegment a b)[j]'(by omega)))
+      (if 0 < b.2.1 - a.2.1 then yp else ym) =
+      ptPos ((axisSegment a b)[j+1]'hj) := by
+  have hdy : b.2.1 - a.2.1 ≠ 0 := sub_ne_zero.mpr hy
+  have hplusX : Matrix.vecHead (Pi.single (1 : Fin 3) (1 : Int)) =
+      (0 : Int) := by decide
+  have hminusX : Matrix.vecHead (Pi.single (1 : Fin 3) (-1 : Int)) =
+      (0 : Int) := by decide
+  have hplusY : Matrix.vecHead (Matrix.vecTail
+      (Pi.single (1 : Fin 3) (1 : Int))) = (1 : Int) := by decide
+  have hminusY : Matrix.vecHead (Matrix.vecTail
+      (Pi.single (1 : Fin 3) (-1 : Int))) = (-1 : Int) := by decide
+  have hplusZ : Matrix.vecHead (Matrix.vecTail (Matrix.vecTail
+      (Pi.single (1 : Fin 3) (1 : Int)))) = (0 : Int) := by decide
+  have hminusZ : Matrix.vecHead (Matrix.vecTail (Matrix.vecTail
+      (Pi.single (1 : Fin 3) (-1 : Int)))) = (0 : Int) := by decide
+  simp [axisSegment,hx,hdy,List.getElem_map,List.getElem_range,ptPos,pos,nbr,
+    Position.translate,Direction.step,AxisSign.coefficient,yp,ym] at hj ⊢
+  split_ifs <;>
+    simp_all [hplusX,hminusX,hplusY,hminusY,hplusZ,hminusZ] <;> omega
+
+/-- The final interpolation branch moves along z, including a zero-length
+segment where the successor bound makes this statement vacuous. -/
+theorem axisSegment_z_step (a b : Pt) (hx : b.1 = a.1)
+    (hy : b.2.1 = a.2.1) (j : Nat)
+    (hj : j + 1 < (axisSegment a b).length) :
+    nbr (ptPos ((axisSegment a b)[j]'(by omega)))
+      (if 0 < b.2.2 - a.2.2 then zp else zm) =
+      ptPos ((axisSegment a b)[j+1]'hj) := by
+  have hplusX : Matrix.vecHead (Pi.single (2 : Fin 3) (1 : Int)) =
+      (0 : Int) := by decide
+  have hminusX : Matrix.vecHead (Pi.single (2 : Fin 3) (-1 : Int)) =
+      (0 : Int) := by decide
+  have hplusY : Matrix.vecHead (Matrix.vecTail
+      (Pi.single (2 : Fin 3) (1 : Int))) = (0 : Int) := by decide
+  have hminusY : Matrix.vecHead (Matrix.vecTail
+      (Pi.single (2 : Fin 3) (-1 : Int))) = (0 : Int) := by decide
+  have hplusZ : Matrix.vecHead (Matrix.vecTail (Matrix.vecTail
+      (Pi.single (2 : Fin 3) (1 : Int)))) = (1 : Int) := by decide
+  have hminusZ : Matrix.vecHead (Matrix.vecTail (Matrix.vecTail
+      (Pi.single (2 : Fin 3) (-1 : Int)))) = (-1 : Int) := by decide
+  simp [axisSegment,hx,hy,List.getElem_map,List.getElem_range,ptPos,pos,nbr,
+    Position.translate,Direction.step,AxisSign.coefficient,zp,zm] at hj ⊢
+  split_ifs <;>
+    simp_all [hplusX,hminusX,hplusY,hminusY,hplusZ,hminusZ] <;> omega
+
+/-- Every consecutive pair inside a source interpolated segment is a lattice
+edge, and the receiving `toward` face is its reverse. -/
+theorem axisSegment_indexed_step (a b : Pt) (j : Nat)
+    (hj : j + 1 < (axisSegment a b).length) :
+    let q := (axisSegment a b)[j]'(by omega)
+    let r := (axisSegment a b)[j+1]'hj
+    nbr (ptPos q) (toward q r) = ptPos r ∧
+      toward r q = (toward q r).opposite := by
+  dsimp
+  have hstep : ∃ e : Direction 3,
+      nbr (ptPos ((axisSegment a b)[j]'(by omega))) e =
+        ptPos ((axisSegment a b)[j+1]'hj) := by
+    by_cases hx : b.1 = a.1
+    · by_cases hy : b.2.1 = a.2.1
+      · exact ⟨if 0 < b.2.2 - a.2.2 then zp else zm,
+          axisSegment_z_step a b hx hy j hj⟩
+      · exact ⟨if 0 < b.2.1 - a.2.1 then yp else ym,
+          axisSegment_y_step a b hx hy j hj⟩
+    · exact ⟨if 0 < b.1 - a.1 then xp else xm,
+        axisSegment_x_step a b hx j hj⟩
+  obtain ⟨e,he⟩ := hstep
+  rw [toward_of_nbr _ _ e he]
+  exact ⟨he,toward_reverse_of_nbr _ _ e he⟩
+
+theorem Link.geometry {q r : Pt} (h : Link q r) :
+    nbr (ptPos q) (toward q r) = ptPos r := by
+  funext k
+  fin_cases k
+  · exact h.1
+  · exact h.2.1
+  · exact h.2.2.1
+
+/-- An indexed edge equation gives the source list's recursive chain proof. -/
+theorem chain_of_indexed (xs : List Pt)
+    (h : ∀ j (hj : j + 1 < xs.length),
+      Link (xs[j]'(by omega)) (xs[j+1]'hj)) : Chain xs := by
+  induction xs with
+  | nil => trivial
+  | cons a xs ih =>
+    cases xs with
+    | nil => trivial
+    | cons b rest =>
+      constructor
+      · simpa [Link] using h 0 (by simp)
+      · apply ih
+        intro j hj
+        have hh := h (j+1) (by simp at hj ⊢; omega)
+        simpa using hh
+
+theorem chain_indexed (xs : List Pt) (h : Chain xs)
+    (j : Nat) (hj : j + 1 < xs.length) :
+    Link (xs[j]'(by omega)) (xs[j+1]'hj) := by
+  induction xs generalizing j with
+  | nil => simp at hj
+  | cons a xs ih =>
+    cases xs with
+    | nil => simp at hj
+    | cons b rest =>
+      cases j with
+      | zero => simpa using h.1
+      | succ k =>
+        have hk : k + 1 < (b :: rest).length := by
+          simp only [List.length_cons] at hj ⊢
+          omega
+        simpa using ih h.2 k hk
+
+theorem axisSegment_chain (a b : Pt) : Chain (axisSegment a b) := by
+  apply chain_of_indexed
+  intro j hj
+  obtain ⟨hg,hf⟩ := axisSegment_indexed_step a b j hj
+  exact ⟨congrFun hg 0,congrFun hg 1,congrFun hg 2,hf⟩
+
+/-- Concatenating adjacent source chains preserves every internal edge. -/
+theorem chain_append (xs ys : List Pt) (hx : Chain xs) (hy : Chain ys)
+    (hb : ∀ q r, xs.getLast? = some q → ys.head? = some r → Link q r) :
+    Chain (xs ++ ys) := by
+  induction xs with
+  | nil => simpa using hy
+  | cons a xs ih =>
+    cases xs with
+    | nil =>
+      cases ys with
+      | nil => trivial
+      | cons b rest =>
+        exact ⟨hb a b rfl rfl,hy⟩
+    | cons b rest =>
+      have hab : Link a b := hx.1
+      have htail : Chain (b :: rest) := hx.2
+      have hb' : ∀ q r, (b :: rest).getLast? = some q →
+          ys.head? = some r → Link q r := by
+        intro q r hq hr
+        exact hb q r hq hr
+      exact ⟨hab, ih htail hb'⟩
+
+open Tile.Construction.Prefix.PathGeometry (firstStep)
+
+theorem goodSegments_head {ab : Pt × Pt} {tail : List (Pt × Pt)}
+    (h : GoodSegments (ab :: tail)) : GoodSegment ab := by
+  cases tail with
+  | nil => exact h
+  | cons _ _ => exact h.1
+
+/-- A waypoint list whose consecutive source segments meet at their corners
+expands to a chain. This theorem is independent of the concrete Q6 paths. -/
+theorem flatMap_axisSegment_chain (segs : List (Pt × Pt))
+    (h : GoodSegments segs) :
+    Chain (segs.flatMap (fun ab => axisSegment ab.1 ab.2)) := by
+  induction segs with
+  | nil => trivial
+  | cons ab tail ih =>
+    cases tail with
+    | nil => simpa using axisSegment_chain ab.1 ab.2
+    | cons cd rest =>
+      have hab : GoodSegment ab := h.1
+      have hjoin : ab.2 = cd.1 := h.2.1
+      have htail : GoodSegments (cd :: rest) := h.2.2
+      have hcd : GoodSegment cd := goodSegments_head htail
+      change Chain (axisSegment ab.1 ab.2 ++
+        (cd :: rest).flatMap (fun x => axisSegment x.1 x.2))
+      apply chain_append _ _ (axisSegment_chain _ _) (ih htail)
+      intro q r hq hr
+      have hq' : q = ab.2 := by
+        rw [hab.2.2] at hq
+        cases hq
+        rfl
+      have hr' : r = firstStep cd.1 cd.2 := by
+        simp only [List.flatMap_cons] at hr
+        simp [hcd.1] at hr
+        cases hr
+        rfl
+      subst q
+      subst r
+      rw [hjoin]
+      exact hcd.2.1
+
+end Tile.Construction.Prefix.PolylineAdjacency
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.SerialClassifier
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.SerialClassifier
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Delay.Core Tile.Construction.Passes.Delay.StructuralRoutePrefix
+
+open Tile.Construction.Passes.Fan.StructuralGuide (toward)
+
+/-- The incoming face is always the source incoming label at zero, and
+otherwise the immediately preceding indexed edge. -/
+theorem serialTile_incoming_face (xs : List Pt) (producer : Pt)
+    (incoming : Label) (edge : Nat → Label)
+    (finalPort : Option (Direction 3 × Label)) (i : Fin xs.length) :
+    serialTile xs producer incoming edge finalPort i
+      (toward (point xs i) (prior xs producer i)) =
+      some (if i.val = 0 then incoming else edge (i.val-1)) := by
+  simp [serialTile]
+
+end Tile.Construction.Passes.Delay.SerialClassifier
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.Decrement
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.Decrement
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.PrefixStructuralReader Tile.Construction.Prefix.Spelling
+
+/-- The direct-even repair and odd reader both retain the raw HEAD interfaces. -/
+theorem reader_eq_raw (p b : Bool) : reader p b = rawTile p .head b .lu := by
+  funext e
+  cases p <;> simp [reader, Tile.Construction.Prefix.EvenStation.reader, readerTile,
+    Tile.Construction.Prefix.Transition.hasTail]
+
+end Tile.Construction.Prefix.Decrement
+
+
+
+end
+
+-- source: Tile.Construction.Select.BF1eCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select.BF1e
+
+open Tile.Geometry Tile.Construction.Select.Select Tile.Construction.Select.Select.Data
+
+/-- **The BF1e data is the `BF` stock with the BF1e machine tables.** -/
+theorem data_eq : data = BF.data.withTable BF1e.keyTable BF1e.optTable := id rfl
+
+end Tile.Construction.Select.Select.BF1e
+
+
+
+end
+
+-- source: Tile.Construction.Select.BF2eCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select.BF2e
+
+open Tile.Geometry Tile.Construction.Select.Select Tile.Construction.Select.Select.Data
+
+/-- **The BF2e data is the `BF` stock with the BF2e machine tables.** -/
+theorem data_eq : data = BF.data.withTable BF2e.keyTable BF2e.optTable := id rfl
+
+end Tile.Construction.Select.Select.BF2e
+
+
+
+end
+
+-- source: Tile.Construction.Select.BF3eCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select.BF3e
+
+open Tile.Geometry Tile.Construction.Select.Select Tile.Construction.Select.Select.Data
+
+/-- **The BF3e data is the `BF` stock with the BF3e machine tables.** -/
+theorem data_eq : data = BF.data.withTable BF3e.keyTable BF3e.optTable := id rfl
+
+end Tile.Construction.Select.Select.BF3e
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Out.BtermLiftJCell
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Out.BtermLiftJ
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Family.SelectKeyedRoute (xp xm yp ym zp zm)
+
+theorem mem_dirs (d : Direction 3) : d ∈ dirs := by
+  obtain ⟨a, s⟩ := d
+  fin_cases a <;> cases s <;> simp [dirs, xp, xm, yp, ym, zp, zm]
+
+end Tile.Construction.Passes.Out.BtermLiftJ
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Lift.Lift1JBase
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Lift.Lift1J
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lft1Control
+
+open Tile.Construction.Passes.Lift.Lft1Spelling (StoreEdge GuidePort northPortSpell guidePortSpell paritySpell resetStartSpell transitionOf)
+
+section Mirror
+
+open Tile.Construction.Passes.Lift.Lft1Reader (Role readerPos)
+
+end Mirror
+
+section Store
+
+open Tile.Construction.Passes.Lift.Lft1Store (storeX sourceStartY sourceStoreY northRunCount)
+
+end Store
+
+section Station
+
+open Tile.Construction.Passes.Lift.Lft1Store (storeX sourceStartY sourceStoreY northRunCount)
+
+open Tile.Construction.Passes.Lift.Lft1Return (returnPoints returnPoint predecessor successor)
+
+open Tile.Construction.Passes.Lift.Lft1Station (northShift crossesDown crossesIn)
+
+open Tile.Construction.Passes.Fan.StructuralGuide (toward thisPoint prevPoint nextPoint)
+
+end Station
+
+section Shear
+
+variable (base : LL → String)
+
+end Shear
+
+open Tile.Construction.Passes.Out.BtermLiftJ (dirs mem_dirs mv dv P)
+
+open Tile.Construction.Passes.Fan.StructuralGuide (toward thisPoint prevPoint)
+
+theorem faceF_mono {L L' : List Ent} (h : ∀ x ∈ L, x ∈ L') {en : Ent} {e : Direction 3}
+    (hf : FaceF L en e) : FaceF L' en e := by
+  rcases hf with h1 | h1 | ⟨l, hl, (⟨hp, n, hn, he⟩ | h2)⟩
+  · exact Or.inl h1
+  · exact Or.inr (Or.inl h1)
+  · exact Or.inr (Or.inr ⟨l, hl, Or.inl ⟨hp, n, h n hn, he⟩⟩)
+  · exact Or.inr (Or.inr ⟨l, hl, Or.inr h2⟩)
+
+theorem faceOK_sound {en : Ent} {next : Option Ent} {e : Direction 3} {L : List Ent}
+    (hn : ∀ n, next = some n → n ∈ L) (h : faceOK en next e = true) : FaceF L en e := by
+  unfold faceOK at h
+  cases ht : en.t e with
+  | none => exact Or.inl ht
+  | some l =>
+    rw [ht] at h
+    simp only [Bool.or_eq_true, beq_iff_eq] at h
+    rcases h with h | h
+    · exact Or.inr (Or.inl h)
+    · right; right
+      refine ⟨l, ht, ?_⟩
+      cases hp : isPriv l
+      · rw [hp] at h
+        simp only [Bool.false_eq_true, if_false, beq_iff_eq] at h
+        exact Or.inr ⟨rfl, h⟩
+      · rw [hp] at h
+        simp only [if_true] at h
+        cases next with
+        | none => simp at h
+        | some n =>
+          simp only [Bool.and_eq_true, beq_iff_eq] at h
+          exact Or.inl ⟨rfl, n, hn n rfl, h.1, h.2⟩
+
+/-- Every entry of a checked station has an admissible receiving label and
+the face grammar. -/
+theorem stationCk_ents {p : Parity} {b final : Bool} :
+    ∀ (pred : Pt) (L : List Ent), stationCk p b final pred L = true →
+      ∀ en ∈ L, inOK p b en = true ∧ ∀ e, FaceF L en e
+  | _, [], _ => by simp
+  | pred, [en], h => by
+    intro x hx
+    simp only [List.mem_singleton] at hx
+    subst hx
+    simp only [stationCk, Bool.and_eq_true, List.all_eq_true] at h
+    exact ⟨h.1.1, fun e => faceOK_sound (by simp) (h.1.2 e (mem_dirs e))⟩
+  | pred, en :: en' :: rest, h => by
+    simp only [stationCk, Bool.and_eq_true, List.all_eq_true] at h
+    obtain ⟨⟨⟨h1, h2⟩, -⟩, h4⟩ := h
+    intro x hx
+    rcases List.mem_cons.mp hx with rfl | hx
+    · exact ⟨h1, fun e => faceOK_sound (by simp) (h2 e (mem_dirs e))⟩
+    · obtain ⟨a, b'⟩ := stationCk_ents en.c (en' :: rest) h4 x hx
+      exact ⟨a, fun e => faceF_mono (fun y hy => List.mem_cons_of_mem _ hy) (b' e)⟩
+
+attribute [local irreducible] stockG
+
+theorem inFace_some {p : Parity} {b : Bool} {en : Ent} (h : inOK p b en = true) :
+    en.t en.ind = some (inLab en) := by
+  simp only [inOK, Bool.and_eq_true] at h
+  have hs := h.1
+  unfold inLab
+  cases ht : en.t en.ind with
+  | none => rw [ht] at hs; exact absurd hs (by simp)
+  | some l => rfl
+
+end Tile.Construction.Passes.Lift.Lift1J
+
+
+
+end
+
+-- source: Tile.Construction.Family.SelectStock
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select
+
+theorem BF1e.slots_eq : BF1e.data.slots = BF.data.slots :=
+  (congrArg Data.slots BF1e.data_eq).trans (Data.withTable_slots _ _ _)
+
+theorem BF2e.slots_eq : BF2e.data.slots = BF.data.slots :=
+  (congrArg Data.slots BF2e.data_eq).trans (Data.withTable_slots _ _ _)
+
+theorem BF3e.slots_eq : BF3e.data.slots = BF.data.slots :=
+  (congrArg Data.slots BF3e.data_eq).trans (Data.withTable_slots _ _ _)
+
+end Tile.Construction.Select.Select
+
+namespace Tile.Construction.Family.Select
+
+open Tile.Construction.Select.Select
+
+theorem evenData_slots : ∀ i : Fin 4, (evenData i).slots = BF.data.slots
+  | 0 => rfl
+  | 1 => BF1e.slots_eq
+  | 2 => BF2e.slots_eq
+  | 3 => BF3e.slots_eq
+
+end Tile.Construction.Family.Select
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.ProbeTailSealGeometry
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.ProbeTailSealGeometry
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.NativeReturn (Pt toward)
+
+open Tile.Construction.Prefix.Guide (polyline axisSegment)
+
+open Tile.Construction.Prefix.PathGeometry
+
+open Tile.Construction.Prefix.PolylineAdjacency
+
+open Tile.Construction.Prefix.ProbeTailRoutePt (cp)
+
+open Tile.Construction.Prefix.SealLN (Phase points producer)
+
+/-- The coordinate embedding retains every component of the source point. -/
+theorem cp_injective : Function.Injective cp := by
+  intro a b h
+  have hx := congrFun h 0
+  have hy := congrFun h 1
+  have hz := congrFun h 2
+  simp only [cp, pos] at hx hy hz
+  exact Prod.ext hx (Prod.ext hy hz)
+
+/-- At three consecutive distinct cells of a unit grid chain, the middle
+cell's backward and forward directions differ. No finite index check is used. -/
+theorem chain_no_backtrack (xs : List Pt) (hn : xs.Nodup) (hc : Chain xs)
+    (j : Nat) (hj : j + 2 < xs.length) :
+    toward (xs[j+1]'(by omega)) (xs[j]'(by omega)) ≠
+      toward (xs[j+1]'(by omega)) (xs[j+2]'hj) := by
+  intro he
+  have hleft := chain_indexed xs hc j (by omega)
+  have hright := chain_indexed xs hc (j+1) (by omega)
+  have hforward : nbr (cp (xs[j]'(by omega)))
+      (toward (xs[j]'(by omega)) (xs[j+1]'(by omega))) = cp (xs[j+1]'(by omega)) :=
+    hleft.geometry
+  have hback : nbr (cp (xs[j+1]'(by omega)))
+      (toward (xs[j+1]'(by omega)) (xs[j]'(by omega))) = cp (xs[j]'(by omega)) := by
+    rw [hleft.2.2.2, ← hforward]
+    exact nbr_nbr_opposite _ _
+  have hnext : nbr (cp (xs[j+1]'(by omega)))
+      (toward (xs[j+1]'(by omega)) (xs[j+2]'hj)) = cp (xs[j+2]'hj) :=
+    hright.geometry
+  rw [he] at hback
+  have hp : (xs[j]'(by omega)) = xs[j+2]'hj :=
+    cp_injective (hback.symm.trans hnext)
+  have hi : j = j + 2 := hn.getElem_inj_iff.mp hp
+  omega
+
+/-- The half-open expansion is exactly the original source path with its two neighbours. -/
+theorem source_segments (p : Phase) :
+    producer p :: (points p ++ [exitPoint p]) =
+      ((corners p).zip (corners p).tail).flatMap (fun ab => axisSegment ab.1 ab.2) := by
+  rw [← polyline_drop_one_eq_pairSegments]
+  cases p <;>
+    simp only [corners, points, producer, exitPoint, polyline,
+      List.drop_succ_cons, List.drop_zero, List.nil_append, List.cons_append,
+      List.append_nil, List.append_assoc] <;> rfl
+
+/-- Only the fourteen, eleven, or seven waypoint boxes are compared here. -/
+theorem segments_apart (p : Phase) :
+    ((corners p).zip (corners p).tail).Pairwise SegmentApart := by
+  cases p <;> decide
+
+/-- The existing segment endpoint API checks joins at source corners. -/
+theorem segments_good (p : Phase) :
+    GoodSegments ((corners p).zip (corners p).tail) := by
+  cases p <;> decide
+
+/-- The augmented source path has no repeated cell, by affine segment injectivity. -/
+theorem extended_nodup (p : Phase) : (producer p :: (points p ++ [exitPoint p])).Nodup := by
+  rw [source_segments]
+  exact pairSegments_nodup _ (segments_apart p)
+
+/-- The augmented source path is a unit grid chain, by symbolic segment adjacency. -/
+theorem extended_chain (p : Phase) : Chain (producer p :: (points p ++ [exitPoint p])) := by
+  rw [source_segments]
+  exact flatMap_axisSegment_chain _ (segments_good p)
+
+end Tile.Construction.Prefix.ProbeTailSealGeometry
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.ProbeTailSealGeometryDirections
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.ProbeTailSealGeometryDirections
+
+open Tile.Geometry Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.NativeReturn (Pt toward)
+
+open Tile.Construction.Prefix.SealLN (Phase points producer)
+
+open Tile.Construction.Prefix.ProbeTailSealGeometry
+
+theorem middle_get (xs : List Pt) (a z : Pt) (i : Fin xs.length) :
+    (a :: (xs ++ [z]))[i.val+1]'(by simp <;> omega) = xs[i.val] := by
+  simp only [List.getElem_cons_succ, List.getElem_append_left i.isLt]
+
+theorem previous_get (xs : List Pt) (a z : Pt) (i : Fin xs.length) :
+    (a :: (xs ++ [z]))[i.val]'(by simp <;> omega) =
+      if h : i.val = 0 then a else xs[i.val-1]'(by omega) := by
+  rcases i with ⟨i, hi⟩
+  cases i with
+  | zero => rfl
+  | succ j =>
+    simp only [Fin.val_mk, dif_neg (Nat.succ_ne_zero j), Nat.add_one_sub_one,
+      List.getElem_cons_succ, List.getElem_append_left (show j < xs.length by omega)]
+
+theorem next_get (xs : List Pt) (a z : Pt) (i : Fin xs.length)
+    (hi : i.val+1 < xs.length) :
+    (a :: (xs ++ [z]))[i.val+2]'(by simp <;> omega) = xs[i.val+1]'hi := by
+  simp only [List.getElem_cons_succ, List.getElem_append_left hi]
+
+theorem final_get (xs : List Pt) (a z : Pt) (i : Fin xs.length)
+    (hi : ¬ i.val+1 < xs.length) :
+    (a :: (xs ++ [z]))[i.val+2]'(by simp <;> omega) = z := by
+  simp only [List.getElem_cons_succ]
+  rw [List.getElem_append_right (by omega)]
+  have he : i.val + 1 - xs.length = 0 := by omega
+  simp only [he, List.getElem_cons_zero]
+
+theorem points_length_pos (p : Phase) : 0 < (points p).length := by
+  cases p <;> exact Nat.succ_pos _
+
+/-- Three final source corners each lead one step upward to the appended neighbour. -/
+theorem final_toward (p : Phase) :
+    toward ((points p)[(points p).length-1]'(by have := points_length_pos p; omega))
+      (exitPoint p) = zp := by
+  cases p <;> rfl
+
+/-- Every original seal serial tile has distinct input and output directions.
+The statement includes all cap indices, hence in particular the retained suffix;
+its endpoint convention is exactly the source serialTile's final `zp` face. -/
+theorem input_ne_output (p : Phase) (i : Fin (points p).length) :
+    toward ((points p)[i.val])
+        (if h : i.val = 0 then producer p else (points p)[i.val-1]'(by omega)) ≠
+      (if h : i.val+1 < (points p).length then
+        toward ((points p)[i.val]) ((points p)[i.val+1]'h) else zp) := by
+  have hc := chain_no_backtrack (producer p :: (points p ++ [exitPoint p]))
+    (extended_nodup p) (extended_chain p) i.val (by simp <;> omega)
+  rw [middle_get, previous_get] at hc
+  by_cases hi : i.val+1 < (points p).length
+  · rw [dif_pos hi]
+    rwa [next_get _ _ _ i hi] at hc
+  · rw [dif_neg hi]
+    rw [final_get _ _ _ i hi] at hc
+    have hj : i.val = (points p).length-1 := by omega
+    have hout : toward ((points p)[i.val]) (exitPoint p) = zp := by
+      simpa only [hj] using final_toward p
+    rwa [hout] at hc
+
+end Tile.Construction.Prefix.ProbeTailSealGeometryDirections
+
+
+
+end
+
+-- source: Tile.Construction.Probe.TailRouteReset
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Probe.TailRouteReset
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.ProbeTailRoutePt
+
+open Tile.Construction.Prefix.NativeReturn (Pt toward)
+
+open Tile.Construction.Prefix.ProbeResetLN (Phase Port points producer firstPort finalPort finalDirection serialTile forkTile Role typedFaces)
+
+/-- **Normal form of a serial tile**: output first, then input, nothing else. -/
+theorem serial_eq (q : Bool) (ph : Phase) (i : Fin (points ph).length) :
+    serialTile q ph i = fun e =>
+      if e = outFace ph i then some (outPort q ph i)
+      else if e = inFace ph i then some (inPort q ph i) else none := by
+  funext e
+  unfold serialTile outFace outPort inFace inPort prevPt
+  by_cases h : i.val + 1 < (points ph).length <;> simp [h]
+
+/-- A face differs from its opposite. -/
+theorem ne_opposite (e : Direction 3) : e ≠ e.opposite := by
+  intro h
+  have := congrArg Direction.sign h
+  cases hs : e.sign <;> simp [Direction.opposite, hs, AxisSign.opposite] at this
+
+/-- No serial tile has its input and output on one face (closed check per phase). -/
+theorem in_ne_out (ph : Phase) : ∀ i, inFace ph i ≠ outFace ph i := by
+  cases ph <;> decide
+
+/-- A serial tile carries its input port on its input face. -/
+theorem serial_in (q : Bool) (ph : Phase) (i : Fin (points ph).length) :
+    serialTile q ph i (inFace ph i) = some (inPort q ph i) := by
+  rw [serial_eq]
+  simp [in_ne_out ph i]
+
+variable (S : System 3 Port) (hstock : S.tileSet = stockT) (hstr : ∀ l, 0 < S.glue.strength l)
+
+include hstock hstr
+
+end Tile.Construction.Probe.TailRouteReset
+
+
+
+end
+
+-- source: Tile.Construction.FrameZero.ProbeSemantics
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.ProbeSemantics
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.ProbeState Tile.Construction.Prefix.ProbeReader
+
+open Tile.Construction.Prefix.ProbeStation
+
+open Tile.Construction.FrameZero.Probe
+
+/-- Reading a literal prefix never evaluates the symbolic suffix. -/
+theorem prefix_char (k : Nat) (pre tail : String)
+    (hk : k < pre.toList.length) :
+    (pre ++ tail).toList[k]? = pre.toList[k]? := by
+  rw [String.toList_append, List.getElem?_append_left hk]
+
+/-- A fixed character mismatch refutes `startsWith` without reducing either
+suffix. -/
+theorem startsWith_false_of_char_mismatch
+    (text pat : String) (k : Nat) (a b : Char)
+    (hpat : pat.toList[k]? = some a)
+    (htext : text.toList[k]? = some b)
+    (hne : a ≠ b) :
+    text.startsWith pat = false := by
+  cases h : text.startsWith pat with
+  | false => rfl
+  | true =>
+      have hp : pat.toList <+: text.toList :=
+        String.startsWith_string_iff.mp h
+      obtain ⟨tail, htail⟩ := hp
+      have hk : k < pat.toList.length :=
+        (List.getElem?_eq_some_iff.mp hpat).1
+      have hget : text.toList[k]? = pat.toList[k]? := by
+        rw [← htail, List.getElem?_append_left hk]
+      have hab : some b = some a :=
+        htext.symm.trans (hget.trans hpat)
+      exact (hne (Option.some.inj hab).symm).elim
+
+/-- A literal head is a prefix of itself followed by an opaque suffix. -/
+theorem startsWith_append_self (pre tail : String) :
+    (pre ++ tail).startsWith pre = true := by
+  apply String.startsWith_string_iff.mpr
+  rw [String.toList_append]
+  exact List.prefix_append _ _
+
+theorem northBase_char7 (raw : String) :
+    (northBase raw).toList[7]? = some 'n' := by
+  change
+    (("c43-r1-north[north17[base," ++ raw) ++ "]]").toList[7]? =
+      some 'n'
+  rw [String.append_assoc,
+    prefix_char 7 "c43-r1-north[north17[base," _ (by decide)]
+  decide
+
+theorem northBridge_char7
+    (tr : Tile.Construction.Prefix.ProbeReader.Transition)
+    (number : Fin 2) (outgoing : Bool) :
+    (northPortSpell (.bridge tr number outgoing)).toList[7]? = some 'n' := by
+  change
+    ("c43-r1-north[north17[bridge," ++ transitionSpell tr ++ "," ++
+      toString number.val ++ "," ++ (if outgoing then "out" else "in") ++
+      "]]").toList[7]? = some 'n'
+  simp only [String.append_assoc]
+  rw [prefix_char 7 "c43-r1-north[north17[bridge," _ (by decide)]
+  decide
+
+theorem northPortSpell_char7 :
+    ∀ n : NorthPort, (northPortSpell n).toList[7]? = some 'n'
+  | .lo p s level => northBase_char7 _
+  | .ln p s edge => northBase_char7 _
+  | .bi p s => northBase_char7 _
+  | .cp p s => northBase_char7 _
+  | .branch p s b => northBase_char7 _
+  | .q p s b => northBase_char7 _
+  | .d p s b => northBase_char7 _
+  | .sa p s b => northBase_char7 _
+  | .store tr edge => northBase_char7 _
+  | .northPath tr edge => northBase_char7 _
+  | .evenJog tr edge => northBase_char7 _
+  | .evenDrop tr edge => northBase_char7 _
+  | .oddRepair tr edge => northBase_char7 _
+  | .returnPath tr edge => northBase_char7 _
+  | .bridge tr number outgoing => northBridge_char7 tr number outgoing
+
+theorem guideEntrance_char13 (p : Parity) (s : State) :
+    (guidePortSpell p s .entrance).toList[13]? = some 'i' := by
+  change
+    ("c43-r1-guide-in[" ++ paritySpell p ++ "," ++ sourceName s ++ "]").toList[13]? = some 'i'
+  simp only [String.append_assoc]
+  rw [prefix_char 13 "c43-r1-guide-in[" _ (by decide)]
+  decide
+
+theorem guideEntrance_char7 (p : Parity) (s : State) :
+    (guidePortSpell p s .entrance).toList[7]? = some 'g' := by
+  change
+    ("c43-r1-guide-in[" ++ paritySpell p ++ "," ++ sourceName s ++ "]").toList[7]? = some 'g'
+  simp only [String.append_assoc]
+  rw [prefix_char 7 "c43-r1-guide-in[" _ (by decide)]
+  decide
+
+theorem guideEdge_char7
+    (p : Parity) (s : State) (i : Fin 62) :
+    (guidePortSpell p s (.edge i)).toList[7]? = some 'e' := by
+  change
+    ("c43-r1-edge[guide," ++ paritySpell p ++ "," ++ sourceName s ++ "," ++
+      toString i.val ++ "]").toList[7]? = some 'e'
+  simp only [String.append_assoc]
+  rw [prefix_char 7 "c43-r1-edge[guide," _ (by decide)]
+  decide
+
+theorem guideFork_char7 (p : Parity) (s : State) :
+    (guidePortSpell p s .fork).toList[7]? = some 'g' := by
+  change
+    ("c43-r1-guide-fork[" ++ paritySpell p ++ "," ++ sourceName s ++ "]").toList[7]? = some 'g'
+  simp only [String.append_assoc]
+  rw [prefix_char 7 "c43-r1-guide-fork[" _ (by decide)]
+  decide
+
+theorem northPortSpell_not_fork (n : NorthPort) :
+    (northPortSpell n).startsWith "c43-r1-guide-fork[" = false :=
+  startsWith_false_of_char_mismatch
+    (northPortSpell n) "c43-r1-guide-fork[" 7 'g' 'n'
+    (by decide) (northPortSpell_char7 n) (by decide)
+
+theorem northPortSpell_not_reset (n : NorthPort) :
+    (northPortSpell n).startsWith "c43-r1-reset-start[" = false :=
+  startsWith_false_of_char_mismatch
+    (northPortSpell n) "c43-r1-reset-start[" 7 'r' 'n'
+    (by decide) (northPortSpell_char7 n) (by decide)
+
+theorem guideEntrance_not_fork (p : Parity) (s : State) :
+    (guidePortSpell p s .entrance).startsWith
+      "c43-r1-guide-fork[" = false :=
+  startsWith_false_of_char_mismatch
+    (guidePortSpell p s .entrance) "c43-r1-guide-fork[" 13 'f' 'i'
+    (by decide) (guideEntrance_char13 p s) (by decide)
+
+theorem guideEdge_not_fork
+    (p : Parity) (s : State) (i : Fin 62) :
+    (guidePortSpell p s (.edge i)).startsWith
+      "c43-r1-guide-fork[" = false :=
+  startsWith_false_of_char_mismatch
+    (guidePortSpell p s (.edge i)) "c43-r1-guide-fork[" 7 'g' 'e'
+    (by decide) (guideEdge_char7 p s i) (by decide)
+
+theorem guideFork_startsWith (p : Parity) (s : State) :
+    (guidePortSpell p s .fork).startsWith
+      "c43-r1-guide-fork[" = true := by
+  change
+    ("c43-r1-guide-fork[" ++ paritySpell p ++ "," ++ sourceName s ++ "]").startsWith
+        "c43-r1-guide-fork[" = true
+  simp only [String.append_assoc]
+  exact startsWith_append_self _ _
+
+theorem guidePortSpell_not_reset
+    (p : Parity) (s : State) (g : GuidePort) :
+    (guidePortSpell p s g).startsWith "c43-r1-reset-start[" = false := by
+  cases g with
+  | entrance =>
+      exact startsWith_false_of_char_mismatch
+        (guidePortSpell p s .entrance) "c43-r1-reset-start[" 7 'r' 'g'
+        (by decide) (guideEntrance_char7 p s) (by decide)
+  | edge i =>
+      exact startsWith_false_of_char_mismatch
+        (guidePortSpell p s (.edge i)) "c43-r1-reset-start[" 7 'r' 'e'
+        (by decide) (guideEdge_char7 p s i) (by decide)
+  | fork =>
+      exact startsWith_false_of_char_mismatch
+        (guidePortSpell p s .fork) "c43-r1-reset-start[" 7 'r' 'g'
+        (by decide) (guideFork_char7 p s) (by decide)
+
+theorem resetStart_char7 (p : Parity) (k : ResetKey) :
+    (labelSpell (.resetStart p k)).toList[7]? = some 'r' := by
+  change
+    ("c43-r1-reset-start[" ++ paritySpell p ++ "," ++ resetKeySpell k ++ "]").toList[7]? =
+      some 'r'
+  simp only [String.append_assoc]
+  rw [prefix_char 7 "c43-r1-reset-start[" _ (by decide)]
+  decide
+
+theorem resetStart_not_fork (p : Parity) (k : ResetKey) :
+    forkPrefix (some (.resetStart p k)) = false := by
+  change (labelSpell (.resetStart p k)).startsWith "c43-r1-guide-fork[" = false
+  exact startsWith_false_of_char_mismatch
+    (labelSpell (.resetStart p k)) "c43-r1-guide-fork[" 7 'g' 'r'
+    (by decide) (resetStart_char7 p k) (by decide)
+
+theorem forkPrefix_iff (o : Option Label) :
+    forkPrefix o = true ↔ ∃ p s, o = some (.guide p s .fork) := by
+  cases o with
+  | none => simp [forkPrefix]
+  | some l =>
+    cases l with
+    | north n =>
+      have hfalse : forkPrefix (some (.north n)) = false := by
+        change
+          (northPortSpell n).startsWith "c43-r1-guide-fork[" = false
+        exact northPortSpell_not_fork n
+      rw [hfalse]
+      constructor
+      · intro h
+        cases h
+      · rintro ⟨p, s, h⟩
+        have h' : (.north n : Label) = .guide p s .fork :=
+          Option.some.inj h
+        cases h'
+    | guide p s g =>
+      cases g with
+      | entrance =>
+          have hfalse :
+              forkPrefix (some (.guide p s .entrance)) = false := by
+            change
+              (guidePortSpell p s .entrance).startsWith
+                "c43-r1-guide-fork[" = false
+            exact guideEntrance_not_fork p s
+          rw [hfalse]
+          constructor
+          · intro h
+            cases h
+          · rintro ⟨p', s', h⟩
+            have h' : (.guide p s .entrance : Label) =
+                .guide p' s' .fork := Option.some.inj h
+            injection h' with hp hs hg
+            cases hg
+      | edge i =>
+          have hfalse :
+              forkPrefix (some (.guide p s (.edge i))) = false := by
+            change
+              (guidePortSpell p s (.edge i)).startsWith
+                "c43-r1-guide-fork[" = false
+            exact guideEdge_not_fork p s i
+          rw [hfalse]
+          constructor
+          · intro h
+            cases h
+          · rintro ⟨p', s', h⟩
+            have h' : (.guide p s (.edge i) : Label) =
+                .guide p' s' .fork := Option.some.inj h
+            injection h' with hp hs hg
+            cases hg
+      | fork =>
+          constructor
+          · intro _
+            exact ⟨p, s, rfl⟩
+          · intro _
+            change
+              (guidePortSpell p s .fork).startsWith
+                "c43-r1-guide-fork[" = true
+            exact guideFork_startsWith p s
+    | resetStart p k =>
+      rw [resetStart_not_fork p k]
+      constructor
+      · intro h
+        cases h
+      · rintro ⟨p', s', h⟩
+        have h' : (.resetStart p k : Label) = .guide p' s' .fork :=
+          Option.some.inj h
+        cases h'
+
+theorem bitsCode_no_l (w : List Bool) :
+    'l' ∉ (Tile.Construction.Prefix.State.bitsCode w).toList := by
+  induction w with
+  | nil => simp [Tile.Construction.Prefix.State.bitsCode]
+  | cons b w ih => cases b <;> simp [Tile.Construction.Prefix.State.bitsCode, String.toList_append,
+      ih]
+
+theorem sourceName_no_l (s : State) : 'l' ∉ (sourceName s).toList := by
+  have append_no_l (a b : String) (ha : 'l' ∉ a.toList) (hb : 'l' ∉ b.toList) :
+      'l' ∉ (a ++ b).toList := by
+    intro h
+    have h' : 'l' ∈ a.toList ++ b.toList := by
+      simpa only [String.toList_append] using h
+    rcases List.mem_append.mp h' with h' | h'
+    · exact ha h'
+    · exact hb h'
+  cases s with
+  | head => decide
+  | bad => decide
+  | start p =>
+      exact append_no_l "PROBE6.S.b1.seen0.p" (Tile.Construction.Prefix.State.bitsCode p.1)
+        (by decide) (bitsCode_no_l p.1)
+  | digits0 p =>
+      exact append_no_l "PROBE6.P.b1.seen0.p" (Tile.Construction.Prefix.State.bitsCode p.1)
+        (by decide) (bitsCode_no_l p.1)
+  | digits1 borrow p =>
+      cases borrow <;>
+        exact append_no_l _ (Tile.Construction.Prefix.State.bitsCode p.1)
+          (by decide) (bitsCode_no_l p.1)
+  | ending borrow p =>
+      cases borrow <;>
+        exact append_no_l _ (Tile.Construction.Prefix.State.bitsCode p.1)
+          (by decide) (bitsCode_no_l p.1)
+  | done borrow => cases borrow <;> decide
+
+theorem string_endsWith_iff (s q : String) :
+    s.endsWith q = true ↔ q.toList <:+ s.toList := by
+  rw [String.endsWith_eq_endsWith_toSlice, String.Slice.endsWith_string_iff]
+  simp
+
+theorem endsWith_append_self (pre tail : String) :
+    (pre ++ tail).endsWith tail = true := by
+  apply (string_endsWith_iff _ _).mpr
+  rw [String.toList_append]
+  exact List.suffix_append _ _
+
+theorem endsWith_false_of_no_l (text : String)
+    (hn : 'l' ∉ text.toList) :
+    text.endsWith ",terminal]" = false := by
+  cases h : text.endsWith ",terminal]" with
+  | false => rfl
+  | true =>
+      have hs := (string_endsWith_iff text ",terminal]").mp h
+      have hm : 'l' ∈ ",terminal]".toList := by decide
+      exact (hn (hs.subset hm)).elim
+
+theorem resetStart_continue_no_l (p : Parity) :
+    'l' ∉ (labelSpell (.resetStart p .continueKey)).toList := by
+  change 'l' ∉
+    ("c43-r1-reset-start[" ++ paritySpell p ++ "," ++ "continue" ++ "]").toList
+  simp only [String.toList_append, List.mem_append, not_or]
+  refine ⟨⟨⟨⟨(by decide), ?_⟩, (by decide)⟩, (by decide)⟩, (by decide)⟩
+  cases p <;> decide
+
+theorem resetStart_terminal_true (p : Parity) :
+    terminalPort (some (.resetStart p .terminalKey)) = true := by
+  have hpre :
+      (labelSpell (.resetStart p .terminalKey)).startsWith
+        "c43-r1-reset-start[" = true := by
+    change
+      ("c43-r1-reset-start[" ++ paritySpell p ++ "," ++ "terminal" ++ "]").startsWith
+        "c43-r1-reset-start[" = true
+    simp only [String.append_assoc]
+    exact startsWith_append_self _ _
+  have hsuff :
+      (labelSpell (.resetStart p .terminalKey)).endsWith ",terminal]" = true := by
+    change
+      ("c43-r1-reset-start[" ++ paritySpell p ++ "," ++ "terminal" ++ "]").endsWith
+        ",terminal]" = true
+    have hlit : "," ++ ("terminal" ++ "]") = ",terminal]" := by decide
+    calc
+      _ = (("c43-r1-reset-start[" ++ paritySpell p) ++ ",terminal]").endsWith
+          ",terminal]" := by
+        simp only [String.append_assoc, hlit]
+      _ = true := endsWith_append_self _ _
+  change
+    ((labelSpell (.resetStart p .terminalKey)).startsWith
+        "c43-r1-reset-start[" &&
+      (labelSpell (.resetStart p .terminalKey)).endsWith ",terminal]") = true
+  rw [hpre, hsuff]
+  rfl
+
+theorem resetStart_continue_false (p : Parity) :
+    terminalPort (some (.resetStart p .continueKey)) = false := by
+  change
+    ((labelSpell (.resetStart p .continueKey)).startsWith
+        "c43-r1-reset-start[" &&
+      (labelSpell (.resetStart p .continueKey)).endsWith ",terminal]") = false
+  rw [endsWith_false_of_no_l _ (resetStart_continue_no_l p)]
+  exact Bool.and_false _
+
+theorem append_no_l (a b : String)
+    (ha : 'l' ∉ a.toList) (hb : 'l' ∉ b.toList) :
+    'l' ∉ (a ++ b).toList := by
+  intro h
+  have h' : 'l' ∈ a.toList ++ b.toList := by
+    simpa only [String.toList_append] using h
+  rcases List.mem_append.mp h' with h' | h'
+  · exact ha h'
+  · exact hb h'
+
+theorem resetStart_dormant_no_l (p : Parity) (s : State) :
+    'l' ∉ (labelSpell (.resetStart p (.dormant s))).toList := by
+  have hp : 'l' ∉ (paritySpell p).toList := by
+    cases p <;> decide
+  have hhead : 'l' ∉ ("c43-r1-reset-start[" ++ paritySpell p).toList :=
+    append_no_l _ _ (by decide) hp
+  have hcomma : 'l' ∉
+      (("c43-r1-reset-start[" ++ paritySpell p) ++ ",").toList :=
+    append_no_l _ _ hhead (by decide)
+  have hkey : 'l' ∉ ("dormant-" ++ sourceName s).toList :=
+    append_no_l _ _ (by decide) (sourceName_no_l s)
+  change 'l' ∉
+    (((("c43-r1-reset-start[" ++ paritySpell p) ++ ",") ++
+      ("dormant-" ++ sourceName s)) ++ "]").toList
+  exact append_no_l _ _ (append_no_l _ _ hcomma hkey) (by decide)
+
+theorem resetStart_dormant_false (p : Parity) (s : State) :
+    terminalPort (some (.resetStart p (.dormant s))) = false := by
+  change
+    ((labelSpell (.resetStart p (.dormant s))).startsWith
+        "c43-r1-reset-start[" &&
+      (labelSpell (.resetStart p (.dormant s))).endsWith ",terminal]") = false
+  rw [endsWith_false_of_no_l _ (resetStart_dormant_no_l p s)]
+  exact Bool.and_false _
+
+theorem terminalPort_iff (o : Option Label) :
+    terminalPort o = true ↔ ∃ p, o = some (.resetStart p .terminalKey) := by
+  cases o with
+  | none => simp [terminalPort]
+  | some l =>
+    cases l with
+    | north n =>
+      have hfalse : terminalPort (some (.north n)) = false := by
+        change
+          ((northPortSpell n).startsWith "c43-r1-reset-start[" &&
+            (northPortSpell n).endsWith ",terminal]") = false
+        rw [northPortSpell_not_reset n]
+        rfl
+      rw [hfalse]
+      constructor
+      · intro h
+        cases h
+      · rintro ⟨p, h⟩
+        have h' : (.north n : Label) =
+            .resetStart p .terminalKey := Option.some.inj h
+        cases h'
+    | guide p s g =>
+      have hfalse : terminalPort (some (.guide p s g)) = false := by
+        change
+          ((guidePortSpell p s g).startsWith "c43-r1-reset-start[" &&
+            (guidePortSpell p s g).endsWith ",terminal]") = false
+        rw [guidePortSpell_not_reset p s g]
+        rfl
+      rw [hfalse]
+      constructor
+      · intro h
+        cases h
+      · rintro ⟨p', h⟩
+        have h' : (.guide p s g : Label) =
+            .resetStart p' .terminalKey := Option.some.inj h
+        cases h'
+    | resetStart p k =>
+      cases k with
+      | terminalKey =>
+        rw [resetStart_terminal_true p]
+        constructor
+        · intro _
+          exact ⟨p, rfl⟩
+        · intro _
+          rfl
+      | continueKey =>
+        rw [resetStart_continue_false p]
+        constructor
+        · intro h
+          cases h
+        · rintro ⟨p', h⟩
+          have h' : (.resetStart p .continueKey : Label) =
+              .resetStart p' .terminalKey := Option.some.inj h
+          cases h'
+      | dormant s =>
+        rw [resetStart_dormant_false p s]
+        constructor
+        · intro h
+          cases h
+        · rintro ⟨p', h⟩
+          have h' : (.resetStart p (.dormant s) : Label) =
+              .resetStart p' .terminalKey := Option.some.inj h
+          cases h'
+
+/-- On typed PROBE labels the String detector recognizes exactly guide-fork and
+terminal-reset faces. This is a label grammar theorem, with no stock enumeration. -/
+theorem terminalFork_physicalSpell_iff (t : PhysicalTile 3 Label) :
+    Tile.Construction.Prefix.InventoryRepair.terminalFork (physicalSpell t) = true ↔
+      (∃ p s, t xm = some (.guide p s .fork)) ∧
+      (∃ p, t yp = some (.resetStart p .terminalKey)) := by
+  have heq : Tile.Construction.Prefix.InventoryRepair.terminalFork (physicalSpell t) =
+      (forkPrefix (t xm) && terminalPort (t yp)) := by
+    cases hx : t xm <;> cases hy : t yp <;>
+      simp only [Tile.Construction.Prefix.InventoryRepair.terminalFork, physicalSpell, hx, hy,
+          Option.map_none,
+        Option.map_some, forkPrefix, terminalPort] <;> rfl
+  rw [heq, Bool.and_eq_true, forkPrefix_iff, terminalPort_iff]
+
+open Tile.Construction.Prefix.ProbeStore Tile.Construction.Prefix.ProbeNativeReturn
+
+open Tile.Construction.Prefix.ProbeStationShift
+
+end Tile.Construction.FrameZero.ProbeSemantics
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.ProbeTailRouteProbeGeom
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.ProbeTailRouteProbeGeom
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.ProbeTailRoutePt Tile.Construction.Probe.TailRouteReset
+
+open Tile.Construction.Prefix.ProbeNativeReturn (Pt toward returnPoints returnPoint predecessor successor)
+
+open Tile.Construction.Prefix.ProbeStore (sourceStoreY)
+
+open Tile.Construction.Prefix.ProbeStationShift (northShift crossesDown crossesIn)
+
+open Tile.Construction.Prefix.ProbeGuide (guidePoints thisPoint prevPoint nextPoint sourcePoint)
+
+/-- **The next return tile receives on the opposite face.** -/
+theorem ret_in_succ' (p w : Bool) :
+    ∀ i, i < rlen p w - 1 → rin p w (i + 1) = (rout p w i).opposite := by
+  cases p <;> cases w <;> decide
+
+theorem ret_in_succ (p w : Bool) (i : ℕ) (h : i + 1 < rlen p w) :
+    rin p w (i + 1) = (rout p w i).opposite :=
+  ret_in_succ' p w i (by omega)
+
+theorem rin_zero (p w : Bool) : rin p w 0 = xm := by
+  cases p <;> cases w <;> decide
+
+theorem rout_last (p w : Bool) : rout p w (rlen p w - 1) = xp := by
+  cases p <;> cases w <;> decide
+
+theorem guide_in_ne_out : ∀ i : Fin 63, gin i ≠ gout i := by decide
+
+theorem guide_in_succ : ∀ i : Fin 63, ∀ h : i.val + 1 < 63,
+    gin ⟨i.val + 1, h⟩ = (gout i).opposite := by decide
+
+theorem gin_zero : gin 0 = xm := by decide
+
+theorem gout_last : gout 62 = xp := by decide
+
+end Tile.Construction.Prefix.ProbeTailRouteProbeGeom
+
+
+
+end
+
+-- source: Tile.Construction.Probe.ResetFaces
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Probe.ResetFaces
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Probe.TailRouteReset (outFace outPort inFace inPort serial_eq in_ne_out ne_opposite)
+
+open Tile.Construction.Prefix.NativeReturn (toward)
+
+open Tile.Construction.Prefix.ProbeResetLN (Phase Port points producer firstPort finalPort finalDirection serialTile forkTile Role typedFaces)
+
+/-- The blank guard is the only role without faces. -/
+theorem in_face (r : Role) (hg : r ≠ .guard) : ∃ l, typedFaces r (rIn r) = some l := by
+  cases r with
+  | serial q ph i =>
+      refine ⟨inPort q ph i, ?_⟩
+      change serialTile q ph i (inFace ph i) = _
+      exact Tile.Construction.Probe.TailRouteReset.serial_in q ph i
+  | fork q first =>
+      refine ⟨if first then .tailFork q else .arrive q, ?_⟩
+      change forkTile q first xp = _
+      simp [forkTile]
+  | guard => exact absurd rfl hg
+
+end Tile.Construction.Probe.ResetFaces
+
+
+
+end
+
+-- source: Tile.Construction.Probe.TailRouteProbeDecoder
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Probe.TailRouteProbeDecoder
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.ProbeTailRouteProbeGeom
+
+open Tile.Construction.Probe.TailRouteReset (ne_opposite)
+
+open Tile.Construction.Prefix.ProbeState (State step)
+
+open Tile.Construction.Prefix.ProbeReader (Parity Label NorthPort GuidePort Transition transition rawTile readerPiece readerPos)
+
+open Tile.Construction.Prefix.ProbeStore (tile2 startTile startSecondTile bridgeStartTile northCornerTile northRunTile northRunCount sourceStartY sourceStoreY storeX evenTerminal oddTerminal rawStorePiece)
+
+open Tile.Construction.Prefix.ProbeNativeReturn (returnPoints returnTile evenLoTail oddLoTail)
+
+open Tile.Construction.Prefix.ProbeStationShift (northShift storeBridge shiftedStoreTile shiftedStorePiece returnBridge crossesDown crossesIn shiftedReturnTile shiftedReturnPiece shiftedLoTail)
+
+open Tile.Construction.Prefix.ProbeGuide (guideTile guidePiece incoming outgoing)
+
+open Tile.Construction.Prefix.ProbeStation (nativeLoTile resetKey forkTile stationPiece nativePiece)
+
+section Reader
+
+variable (p : Parity) (s : State) (b : Bool)
+
+end Reader
+
+section Store
+
+variable (p : Parity) (s : State) (b : Bool)
+
+end Store
+
+section Return
+
+variable (p : Parity) (s : State) (b : Bool)
+
+theorem rface_ret (tr : Transition) (j : ℕ) :
+    rface (.north (.returnPath tr j)) = rin tr.parity (wOf tr) j := rfl
+
+theorem rface_bridge1 (tr : Transition) (o : Bool) : rface (.north (.bridge tr 1 o)) = yp := rfl
+
+theorem rface_lo0 (p : Parity) (q : State) : rface (.north (.lo p q 0)) = xm := rfl
+
+theorem rcv_ret (tr : Transition) (j : ℕ) (h : j < rlen tr.parity (wOf tr)) :
+    rcv (.north (.returnPath tr j)) = some (retNF tr j) := by
+  simp [rcv, h]
+
+end Return
+
+theorem guide_eq (p : Parity) (n : State) (i : Fin 63) :
+    guideTile p n i = tile2 (gin i) (.guide p n (incoming i)) (gout i) (.guide p n (outgoing i)) :=
+  rfl
+
+section Station
+
+variable (p : Parity) (s : State) (b : Bool)
+
+end Station
+
+end Tile.Construction.Probe.TailRouteProbeDecoder
+
+
+
+end
+
+-- source: Tile.Construction.Probe.StationFaces
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Probe.StationFaces
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.ProbeTailRouteProbeGeom
+
+open Tile.Construction.Probe.TailRouteProbeDecoder
+
+open Tile.Construction.Probe.TailRouteReset (ne_opposite)
+
+open Tile.Construction.Prefix.ProbeState (State step)
+
+open Tile.Construction.Prefix.ProbeReader (Parity Label NorthPort GuidePort Transition transition rawTile readerPiece readerPos)
+
+open Tile.Construction.Prefix.ProbeStore (tile2 startTile startSecondTile bridgeStartTile northCornerTile northRunTile northRunCount sourceStartY sourceStoreY storeX evenTerminal oddTerminal rawStorePiece)
+
+open Tile.Construction.Prefix.ProbeNativeReturn (returnPoints returnTile evenLoTail oddLoTail)
+
+open Tile.Construction.Prefix.ProbeStationShift (northShift storeBridge shiftedStoreTile shiftedStorePiece returnBridge crossesDown crossesIn shiftedReturnTile shiftedReturnPiece shiftedLoTail)
+
+open Tile.Construction.Prefix.ProbeGuide (guideTile guidePiece incoming outgoing)
+
+open Tile.Construction.Prefix.ProbeStation (nativeLoTile resetKey forkTile stationPiece nativePiece)
+
+theorem D_some {f : Direction 3} {l : Label} {x : T3} (h : D f l = some x) :
+    rface l = f ∧ rcv l = some x := by
+  unfold D at h
+  split_ifs at h with hf
+  · exact ⟨hf.symm, h⟩
+
+theorem rs_not_decoded {f : Direction 3} {l : Label} {x : T3} (hr : IsRS l)
+    (h : D f l = some x) : False := by
+  cases l with
+  | resetStart p k => simp [D, rcv] at h
+  | north _ => exact hr
+  | guide _ _ _ => exact hr
+
+theorem spec2_tile2 {d₁ d₂ : Direction 3} {g₁ g₂ : Label} (hne : d₁ ≠ d₂)
+    (hin : rcv g₁ = some (tile2 d₁ g₁ d₂ g₂)) (hf : rface g₁ = d₁)
+    (hout : Out d₂ g₂) : Spec2 (tile2 d₁ g₁ d₂ g₂) := by
+  refine ⟨d₁, ⟨g₁, by simp [tile2], by simp [D, hf, hin]⟩, ?_⟩
+  intro f l h h1
+  simp only [tile2, h1, ↓reduceIte] at h
+  by_cases h2 : f = d₂
+  · subst h2
+    simp only [↓reduceIte, Option.some.injEq] at h
+    subst h
+    exact hout
+  · simp [h2] at h
+
+theorem spec2_tile3 {d₁ d₂ d₃ : Direction 3} {g₁ g₂ g₃ : Label} (h12 : d₁ ≠ d₂)
+    (h13 : d₁ ≠ d₃)
+    (hin : rcv g₁ = some (tile3 d₁ g₁ d₂ g₂ d₃ g₃)) (hf : rface g₁ = d₁)
+    (hout2 : Out d₂ g₂) (hout3 : Out d₃ g₃) : Spec2 (tile3 d₁ g₁ d₂ g₂ d₃ g₃) := by
+  refine ⟨d₁, ⟨g₁, by simp [tile3], by simp [D, hf, hin]⟩, ?_⟩
+  intro f l h h1
+  simp only [tile3, h1, ↓reduceIte] at h
+  by_cases h2 : f = d₂
+  · subst h2
+    simp only [↓reduceIte, Option.some.injEq] at h
+    subst h
+    exact hout2
+  · by_cases h3 : f = d₃
+    · subst h3
+      simp only [h2, ↓reduceIte, Option.some.injEq] at h
+      subst h
+      exact hout3
+    · simp [h2, h3] at h
+
+section Reader
+
+variable (p : Parity) (s : State) (b : Bool)
+
+theorem spec2_lu : Spec2 (rawTile p s b .lu) := by
+  show Spec2 (tile2 zm _ xp _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_ln : Spec2 (rawTile p s b .ln) := by
+  show Spec2 (tile2 xm _ xp _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_pb : Spec2 (rawTile p s b .pb) := by
+  show Spec2 (tile2 xm _ zm _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_bl : Spec2 (rawTile p s b .bl) := by
+  show Spec2 (tile2 zp _ xp _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_en : Spec2 (rawTile p s b .en) := by
+  show Spec2 (tile3 xm _ ym _ yp _)
+  exact spec2_tile3 (by decide) (by decide) rfl rfl (Or.inl ⟨id, rfl⟩) (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_branch : Spec2 (rawTile p s b .branch) := by
+  show Spec2 (tile2 (if b then ym else yp) _ xm _)
+  exact spec2_tile2 (by cases b <;> decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_branchBack : Spec2 (rawTile p s b .branchBack) := by
+  show Spec2 (tile2 xp _ (if b then yp else ym) _)
+  exact spec2_tile2 (by cases b <;> decide) rfl rfl (Or.inl ⟨id, by cases b <;> rfl⟩)
+
+theorem spec2_branchLow : Spec2 (rawTile p s b .branchLow) := by
+  show Spec2 (tile2 (if b then ym else yp) _ xm _)
+  exact spec2_tile2 (by cases b <;> decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_reader (q : Position 3) (x : T3) (h : (q, x) ∈ readerPiece p s b) : Spec2 x := by
+  simp only [readerPiece, List.map_cons, List.map_nil, List.mem_cons, Prod.mk.injEq,
+    List.not_mem_nil, or_false] at h
+  rcases h with ⟨-, rfl⟩ | ⟨-, rfl⟩ | ⟨-, rfl⟩ | ⟨-, rfl⟩ | ⟨-, rfl⟩ | ⟨-, rfl⟩ | ⟨-, rfl⟩ |
+    ⟨-, rfl⟩
+  · exact spec2_lu p s b
+  · exact spec2_ln p s b
+  · exact spec2_pb p s b
+  · exact spec2_bl p s b
+  · exact spec2_en p s b
+  · exact spec2_branch p s b
+  · exact spec2_branchBack p s b
+  · exact spec2_branchLow p s b
+
+end Reader
+
+section Store
+
+variable (p : Parity) (s : State) (b : Bool)
+
+theorem spec2_start : Spec2 (startTile p s b) := by
+  cases p
+  · show Spec2 (tile2 xp _ zp _)
+    exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+  · show Spec2 (tile2 xp _ xm _)
+    exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_startSecond : Spec2 (startSecondTile p s b) := by
+  show Spec2 (tile2 xp _ zp _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_bridgeStart : Spec2 (bridgeStartTile p s b) := by
+  show Spec2 (tile2 zm _ zp _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_corner : Spec2 (northCornerTile p s b) := by
+  show Spec2 (tile2 zm _ yp _)
+  exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_run (i : ℕ) (hi : i < kOf (transition p s b)) :
+    Spec2 (runNF (transition p s b) i) := by
+  unfold runNF
+  refine spec2_tile2 (by decide) ?_ rfl ?_
+  · simp only [rcv, hi, ↓reduceIte]
+    rfl
+  · split_ifs
+    · exact Or.inl ⟨id, rfl⟩
+    · exact Or.inl ⟨id, rfl⟩
+
+theorem spec2_bridge0 : Spec2 (bridge0NF (transition p s b)) :=
+  spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+theorem spec2_term : Spec2 (termNF (transition p s b)) := by
+  unfold termNF
+  cases p
+  · exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+  · exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+end Store
+
+section Return
+
+variable (p : Parity) (s : State) (b : Bool)
+
+theorem spec2_ret (i : ℕ) (hi : i < rlen p (step s b).1)
+    (hcin : i ≠ cDown p (step s b).1 + 1) : Spec2 (retNF (transition p s b) i) := by
+  have hio := ret_in_ne_out p (step s b).1 i hi
+  rw [retNF_tr]
+  simp only [hcin, ↓reduceIte]
+  refine spec2_tile2 hio ?_ rfl ?_
+  · rw [rcv_ret _ _ hi, retNF_tr]
+    simp only [hcin, ↓reduceIte]
+  · split_ifs with h1 h2
+    · refine Or.inl ⟨id, ?_⟩
+      rw [rface_bridge1, h1, rout_cDown]
+      rfl
+    · refine Or.inl ⟨id, ?_⟩
+      rw [rface_ret]
+      exact ret_in_succ p _ i h2
+    · refine Or.inl ⟨id, ?_⟩
+      rw [rface_lo0]
+      have : i = rlen p (step s b).1 - 1 := by omega
+      rw [this, rout_last]
+      rfl
+
+theorem spec2_ret_in (hcin : cDown p (step s b).1 + 1 < rlen p (step s b).1) :
+    Spec2 (retNF (transition p s b) (cDown p (step s b).1 + 1)) := by
+  have hio := ret_in_ne_out p (step s b).1 _ hcin
+  have hc : ¬ (cDown p (step s b).1 + 1 = cDown p (step s b).1) := by omega
+  rw [retNF_tr]
+  simp only [hc, ↓reduceIte]
+  refine spec2_tile2 hio ?_ ?_ ?_
+  · show some (retNF (transition p s b) (cDown p (step s b).1 + 1)) = _
+    rw [retNF_tr]
+    simp only [hc, ↓reduceIte]
+  · rw [rface_bridge1, rin_cIn]
+  · split_ifs with h2
+    · refine Or.inl ⟨id, ?_⟩
+      rw [rface_ret]
+      exact ret_in_succ p _ _ h2
+    · exfalso
+      have := cDown_lt p (step s b).1
+      omega
+
+theorem spec2_bridge1 : Spec2 (bridge1NF (transition p s b)) :=
+  spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+
+end Return
+
+theorem spec2_lo (p : Parity) (q : State) (k : ℕ) (hk : k < 3) : Spec2 (loNF p q k) := by
+  unfold loNF
+  refine spec2_tile2 (by decide) ?_ ?_ ?_
+  · simp [rcv, hk, loNF]
+  · simp only [rface]
+    have : k ≠ 3 := by omega
+    simp [this]
+  · split_ifs with h
+    · exact Or.inl ⟨id, rfl⟩
+    · refine Or.inl ⟨id, ?_⟩
+      simp only [rface]
+      have h3 : ¬ (k + 1 = 3) := fun h3 => h (Or.inl (by omega))
+      rw [if_neg h3]
+      rfl
+
+theorem spec2_guide (p : Parity) (n : State) (i : Fin 63) : Spec2 (guideTile p n i) := by
+  rw [guide_eq]
+  refine spec2_tile2 (guide_in_ne_out i) ?_ ?_ ?_
+  · by_cases h0 : i.val = 0
+    · have : i = 0 := Fin.ext h0
+      subst this
+      rfl
+    · have hi : (⟨i.val - 1 + 1, by omega⟩ : Fin 63) = i :=
+        Fin.ext (Nat.sub_add_cancel (Nat.pos_of_ne_zero h0))
+      have hinc : incoming i = .edge ⟨i.val - 1, by omega⟩ := by simp [incoming, h0]
+      rw [hinc]
+      show some (guideTile p n ⟨i.val - 1 + 1, _⟩) = _
+      rw [hi, guide_eq, hinc]
+  · by_cases h0 : i.val = 0
+    · have : i = 0 := Fin.ext h0
+      subst this
+      exact gin_zero.symm
+    · have hi : (⟨i.val - 1 + 1, by omega⟩ : Fin 63) = i :=
+        Fin.ext (Nat.sub_add_cancel (Nat.pos_of_ne_zero h0))
+      simp only [incoming, h0, ↓reduceIte]
+      show gin ⟨i.val - 1 + 1, _⟩ = gin i
+      rw [hi]
+  · refine Or.inl ⟨?_, ?_⟩
+    · unfold outgoing
+      split_ifs <;> exact id
+    · by_cases hl : i.val + 1 < 63
+      · simp only [outgoing, hl, ↓reduceDIte, rface]
+        exact guide_in_succ i hl
+      · have : i = 62 := Fin.ext (by have := i.isLt; omega)
+        subst this
+        show xm = (gout 62).opposite
+        rw [gout_last]
+        rfl
+
+theorem spec2_fork (p : Parity) (n : State) : Spec2 (forkT p n) :=
+  spec2_tile3 (by decide) (by decide) rfl rfl (Or.inl ⟨id, rfl⟩) (Or.inr ⟨trivial, rfl⟩)
+
+section Station
+
+variable (p : Parity) (s : State) (b : Bool)
+
+theorem spec2_raw_store (q0 : Position 3) (t : T3) (hm : (q0, t) ∈ rawStorePiece p s b) :
+    Spec2 (shiftedStoreTile p s b q0 t) := by
+  have hlt := start_lt b (step s b).1
+  cases p
+  · simp only [rawStorePiece, evenTerminal, Bool.false_eq_true, ↓reduceIte, List.append_nil,
+      List.cons_append, List.nil_append, List.mem_cons, List.mem_append, List.mem_map,
+      List.mem_finRange, true_and, Prod.mk.injEq, List.not_mem_nil, or_false] at hm
+    rcases hm with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | (⟨i, rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ |
+      ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff]) (by simp [pos_eq_iff])]
+      exact spec2_start false s b
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff]) (by simp [pos_eq_iff])]
+      exact spec2_bridgeStart false s b
+    · rw [shifted_eq_self _ _ _ _ _ (by rw [Ne, pos_eq_iff]; omega)
+        (by rw [Ne, pos_eq_iff]; omega)]
+      exact spec2_corner false s b
+    · rw [run_eq]
+      exact spec2_run false s b i i.isLt
+    · rw [term_first_eq false s b _ _ 0 rfl]
+      exact spec2_term false s b
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl
+        (Or.inl ⟨id, by rw [rface_ret, rin_zero]; rfl⟩)
+  · simp only [rawStorePiece, oddTerminal, ↓reduceIte,
+      List.cons_append, List.nil_append, List.mem_cons, List.mem_append, List.mem_map,
+      List.mem_finRange, true_and, Prod.mk.injEq, List.not_mem_nil, or_false] at hm
+    rcases hm with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | (⟨i, rfl, rfl⟩ |
+      ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff]) (by simp [pos_eq_iff])]
+      exact spec2_start true s b
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff]) (by simp [pos_eq_iff])]
+      exact spec2_startSecond true s b
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff]) (by simp [pos_eq_iff])]
+      exact spec2_bridgeStart true s b
+    · rw [shifted_eq_self _ _ _ _ _ (by rw [Ne, pos_eq_iff]; omega)
+        (by rw [Ne, pos_eq_iff]; omega)]
+      exact spec2_corner true s b
+    · rw [run_eq]
+      exact spec2_run true s b i i.isLt
+    · rw [term_first_eq true s b _ _ (-1) rfl]
+      exact spec2_term true s b
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl (Or.inl ⟨id, rfl⟩)
+    · rw [shifted_eq_self _ _ _ _ _ (by simp [pos_eq_iff, storeX]) (by simp [pos_eq_iff, storeX])]
+      exact spec2_tile2 (by decide) rfl rfl
+        (Or.inl ⟨id, by rw [rface_ret, rin_zero]; rfl⟩)
+
+theorem spec2_store (q : Position 3) (x : T3) (h : (q, x) ∈ shiftedStorePiece p s b) :
+    Spec2 x := by
+  simp only [shiftedStorePiece, List.mem_flatMap] at h
+  obtain ⟨⟨q0, t⟩, hm, hx⟩ := h
+  have hx' : x = (storeBridge p s b).2 ∨ x = shiftedStoreTile p s b q0 t := by
+    split_ifs at hx
+    · simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
+      rcases hx with hx | hx
+      · exact Or.inl (congrArg Prod.snd hx)
+      · exact Or.inr (congrArg Prod.snd hx)
+    · simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
+      exact Or.inr (congrArg Prod.snd hx)
+  rcases hx' with rfl | rfl
+  · exact spec2_bridge0 p s b
+  · exact spec2_raw_store p s b q0 t hm
+
+theorem spec2_return (q : Position 3) (x : T3) (h : (q, x) ∈ shiftedReturnPiece p s b) :
+    Spec2 x := by
+  simp only [shiftedReturnPiece, List.mem_flatMap, List.mem_finRange, true_and] at h
+  obtain ⟨i, hx⟩ := h
+  have hlt : i.val < rlen p (step s b).1 := i.isLt
+  by_cases hc : crossesDown p (step s b).1 i = true
+  · simp only [hc, ↓reduceIte, List.mem_cons, List.not_mem_nil, or_false] at hx
+    have hci : i.val = cDown p (step s b).1 := by
+      rw [crossesDown_iff] at hc; simpa using hc
+    rcases hx with hx | hx
+    · rw [Prod.mk.injEq] at hx
+      rw [hx.2, ret_eq]
+      exact spec2_ret p s b i.val hlt (by omega)
+    · rw [Prod.mk.injEq] at hx
+      rw [hx.2]
+      exact spec2_bridge1 p s b
+  · simp only [hc, Bool.false_eq_true, ↓reduceIte, List.mem_cons, List.not_mem_nil,
+      or_false] at hx
+    rw [Prod.mk.injEq] at hx
+    rw [hx.2, ret_eq]
+    by_cases hci : i.val = cDown p (step s b).1 + 1
+    · rw [hci]
+      exact spec2_ret_in p s b (by omega)
+    · exact spec2_ret p s b i.val hlt hci
+
+theorem spec2_lotail (q : Position 3) (x : T3)
+    (h : (q, x) ∈ (shiftedLoTail p s b).map fun (q, t) => (q, nativeLoTile p s b q t)) :
+    Spec2 x := by
+  have hy := store_y_gt (step s b).1
+  cases p
+  · simp only [shiftedLoTail, evenLoTail, Bool.false_eq_true, ↓reduceIte, List.map_cons,
+      List.map_nil, List.mem_cons, Prod.mk.injEq, List.not_mem_nil, or_false] at h
+    rcases h with ⟨-, rfl⟩ | ⟨-, rfl⟩ | ⟨-, rfl⟩
+    · rw [northShift_low _ _ _ _ (by omega)]
+      have : nativeLoTile false s b (pos 5 1 0)
+          (tile2 xm (.north (.lo false (step s b).2 0)) xp (.north (.lo false (step s b).2 1))) =
+          loNF false (step s b).2 0 := by
+        funext e
+        simp [nativeLoTile, loNF, pos_eq_iff]
+      rw [this]
+      exact spec2_lo false _ 0 (by decide)
+    · rw [northShift_low _ _ _ _ (by omega)]
+      have : nativeLoTile false s b (pos 6 1 0)
+          (tile2 xm (.north (.lo false (step s b).2 1)) xp (.north (.lo false (step s b).2 2))) =
+          loNF false (step s b).2 1 := by
+        funext e
+        simp [nativeLoTile, loNF, pos_eq_iff]
+      rw [this]
+      exact spec2_lo false _ 1 (by decide)
+    · rw [northShift_low _ _ _ _ (by omega)]
+      have : nativeLoTile false s b (pos 7 1 0)
+          (tile2 xm (.north (.lo false (step s b).2 2)) zp (.north (.lo false (step s b).2 3))) =
+          loNF false (step s b).2 2 := by
+        funext e
+        by_cases h1 : e = xm
+        · subst h1; simp [nativeLoTile, loNF, tile2]; decide
+        · by_cases h2 : e = xp
+          · subst h2; simp [nativeLoTile, loNF, tile2, show (xp : Direction 3) ≠ zp by decide,
+              show (xp : Direction 3) ≠ xm by decide]
+          · by_cases h3 : e = zp
+            · subst h3; simp [nativeLoTile, loNF, tile2, show (zp : Direction 3) ≠ xp by decide,
+                show (zp : Direction 3) ≠ xm by decide]
+            · simp [nativeLoTile, loNF, tile2, h1, h2, h3]
+      rw [this]
+      exact spec2_lo false _ 2 (by decide)
+  · simp only [shiftedLoTail, oddLoTail, ↓reduceIte, List.map_cons,
+      List.map_nil, List.mem_cons, Prod.mk.injEq, List.not_mem_nil, or_false] at h
+    obtain ⟨-, rfl⟩ := h
+    rw [northShift_low _ _ _ _ (by omega)]
+    have : nativeLoTile true s b (pos 7 1 0)
+        (tile2 xm (.north (.lo true (step s b).2 0)) zp (.north (.lo true (step s b).2 3))) =
+        loNF true (step s b).2 0 := by
+      funext e
+      by_cases h1 : e = xm
+      · subst h1; simp [nativeLoTile, loNF, tile2]; decide
+      · by_cases h2 : e = xp
+        · subst h2; simp [nativeLoTile, loNF, tile2, show (xp : Direction 3) ≠ zp by decide,
+            show (xp : Direction 3) ≠ xm by decide]
+        · by_cases h3 : e = zp
+          · subst h3; simp [nativeLoTile, loNF, tile2, show (zp : Direction 3) ≠ xp by decide,
+              show (zp : Direction 3) ≠ xm by decide]
+          · simp [nativeLoTile, loNF, tile2, h1, h2, h3]
+    rw [this]
+    exact spec2_lo true _ 0 (by decide)
+
+/-- **Every tile of a typed PROBE station has one decoded input and outputs elsewhere.** -/
+theorem spec2_station (q : Position 3) (x : T3) (h : (q, x) ∈ stationPiece p s b) : Spec2 x := by
+  simp only [stationPiece, nativePiece, List.mem_append, List.mem_singleton] at h
+  rcases h with ((((h | h) | h) | h) | h) | h
+  · exact spec2_reader p s b q x h
+  · exact spec2_store p s b q x h
+  · exact spec2_return p s b q x h
+  · exact spec2_lotail p s b q x h
+  · simp only [guidePiece, List.mem_map, List.mem_finRange, true_and, Prod.mk.injEq] at h
+    obtain ⟨i, -, rfl⟩ := h
+    exact spec2_guide p _ i
+  · rw [Prod.mk.injEq] at h
+    rw [h.2]
+    exact spec2_fork p (step s b).2
+
+end Station
+
+theorem spec2 (x : T3) (hx : x ∈ TS) : Spec2 x := by
+  obtain ⟨p, s, b, q, hm⟩ := (Tile.Construction.Prefix.ProbeFamily.mem_stationFamily_stock_iff x).mp
+      hx
+  exact spec2_station p s b q x hm
+
+/-- Inside `Spec2`, the decoder returns the tile only on the designated face. -/
+theorem spec2_decoded {x : T3} {fin : Direction 3}
+    (hout : ∀ f l, x f = some l → f ≠ fin → Out f l)
+    {f : Direction 3} {l : Label} (hf : x f = some l) (hd : D f l = some x) : f = fin := by
+  by_contra hne
+  rcases hout f l hf hne with ⟨_, hr⟩ | ⟨hrs, _⟩
+  · exact ne_opposite f ((D_some hd).1.symm.trans hr)
+  · exact rs_not_decoded hrs hd
+
+theorem inF_eq {x : T3} (hx : x ∈ TS) {fin : Direction 3}
+    (hout : ∀ f l, x f = some l → f ≠ fin → Out f l)
+    (hin : ∃ l, x fin = some l ∧ D fin l = some x) : inF x = fin := by
+  have hex : ∃ f, ∃ l, x f = some l ∧ D f l = some x := ⟨fin, hin⟩
+  unfold inF
+  rw [dif_pos hex]
+  obtain ⟨l, hl, hd⟩ := Classical.choose_spec hex
+  exact spec2_decoded hout hl hd
+
+/-- **The input face carries a label, decoded to the tile.** -/
+theorem in_face {x : T3} (hx : x ∈ TS) : ∃ l, x (inF x) = some l ∧ D (inF x) l = some x := by
+  obtain ⟨fin, hin, hout⟩ := spec2 x hx
+  rw [inF_eq hx hout hin]
+  exact hin
+
+end Tile.Construction.Probe.StationFaces
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.StoreRun
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.StoreRun
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock
+
+open Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.Store
+
+open Tile.Construction.Passes.Delay.Station
+
+open Tile.Construction.Passes.Delay.Inventory
+
+theorem runY_lt (b w : Bool)
+    (i : Fin (northRunCount b w)) :
+    sourceStartY b + 1 + (i.val : Int) < sourceStoreY w := by
+  have hi := i.isLt
+  cases b <;> cases w <;>
+    simp [northRunCount, sourceStartY, sourceStoreY] at hi ⊢ <;> omega
+
+theorem runRaw_ne_terminal (p : Parity) (b w : Bool)
+    (i : Fin (northRunCount b w)) :
+    pos (storeX p) (sourceStartY b + 1 + (i.val : Int)) 2 ≠
+      pos (storeX p) (sourceStoreY w) 2 := by
+  intro h
+  have hy := congrArg (fun q : Position 3 => q 1) h
+  have hlt := runY_lt b w i
+  simp [pos] at hy
+  omega
+
+end Tile.Construction.Passes.Delay.StoreRun
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.PassRouteRun
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.PassRouteRun
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock
+
+open Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.Store
+
+open Tile.Construction.Passes.Delay.Station
+
+open Tile.Construction.Passes.Delay.StoreRun
+
+open Tile.Construction.Passes.Delay.StoreBridge0
+
+open Tile.Construction.Passes.Delay.StoreRunRoute
+
+open Tile.Construction.Passes.Delay.Reader
+
+open Tile.Construction.Passes.Delay.Return
+
+open Tile.Construction.Passes.Delay.Guide
+
+open Tile.Construction.Passes.Delay.StoreNorth
+
+open Tile.Construction.Passes.Delay.StoreCorner
+
+open Tile.Construction.Passes.Delay.PassRouteNorth
+
+open Tile.Construction.Passes.Delay.StoreBridge
+
+open Tile.Construction.Passes.Delay.StorePrefix
+
+open Tile.Construction.Passes.Delay.ReaderRoute
+
+open Tile.Construction.Passes.Delay.Inventory
+
+theorem expand_start (μ : Mode) (p : Parity) (s : DState) (b : Bool) :
+    (startMoves μ p s b).flatMap (expandMove μ p s b) =
+      startMoves μ p s b := by
+  cases hw : (delta s b).1 <;> cases p <;> cases b <;>
+    simp [startMoves,expandMove,patchMove,northShift,changedStoreTile,
+      storeX,sourceStartY,sourceStoreY,pos,hw]
+
+theorem expand_run (μ : Mode) (p : Parity) (s : DState) (b : Bool)
+    (i : Fin (northRunCount b (delta s b).1)) :
+    expandMove μ p s b
+      (pos (storeX p) (sourceStartY b + 1 + (i.val : Int)) 2,
+        northRunTile μ p s b i) = [runMove μ p s b i] := by
+  have hb := runRaw_ne_terminal p b (delta s b).1 i
+  simp [expandMove,patchMove,runMove,hb]
+
+theorem expand_terminal (μ : Mode) (p : Parity)
+    (s : DState) (b : Bool) :
+    (if p == .odd then oddTerminal μ p s b else evenTerminal μ p s b).flatMap
+      (expandMove μ p s b) =
+        storeBridge μ p s b :: terminalMoves μ p s b := by
+  cases p <;>
+    simp [terminalMoves,evenTerminal,oddTerminal,expandMove,
+      storeX,pos]
+
+theorem nativeStore_decomposition (μ : Mode) (p : Parity)
+    (s : DState) (b : Bool) :
+    nativeStorePiece μ p s b = startMoves μ p s b ++
+      ((List.finRange (northRunCount b (delta s b).1)).map
+        (runMove μ p s b)) ++
+      storeBridge μ p s b :: terminalMoves μ p s b := by
+  change ((startMoves μ p s b ++
+      (List.finRange (northRunCount b (delta s b).1)).map
+        (fun i => (pos (storeX p)
+            (sourceStartY b + 1 + (i.val : Int)) 2,
+          northRunTile μ p s b i))) ++
+      (if p == .odd then oddTerminal μ p s b else evenTerminal μ p s b)).flatMap
+      (expandMove μ p s b) = _
+  rw [List.flatMap_append,List.flatMap_append,expand_start,expand_terminal]
+  congr 1
+  apply congrArg (List.append (startMoves μ p s b))
+  simp only [List.flatMap_map]
+  simp_rw [expand_run]
+  generalize (List.finRange (northRunCount b (delta s b).1)) = xs
+  induction xs with
+  | nil => rfl
+  | cons a xs ih => simp [List.flatMap_cons,ih]
+
+/-- Exact source-order expansion of the typed driver's actual template.
+The store run and inserted bridge are the same moves checked by RouteOK. -/
+theorem driver_template_decomposition (μ : Mode) (p : Parity)
+    (s : DState) (b : Bool) :
+    (Tile.Construction.Passes.Delay.Driver.driver μ p).template s b =
+      readerPiece μ p s b ++ startMoves μ p s b ++
+      ((List.finRange (northRunCount b (delta s b).1)).map
+        (runMove μ p s b)) ++
+      storeBridge μ p s b :: terminalMoves μ p s b ++
+      nativeReturnPiece μ p s b ++
+      guidePiece μ p (delta s b).2 ++
+      [(pos 31 1 0,forkTile μ p s b)] := by
+  simp only [Tile.Construction.Passes.Delay.Driver.driver,
+      Tile.Construction.Passes.Delay.Driver.localMoves,
+    stationPiece,nativeStationPiece,nativeStore_decomposition]
+  simp only [List.append_assoc]
+
+/-- The common reader/store prefix is exactly the source reader and start list. -/
+theorem start_eq_cornerPrefix (μ : Mode) (p : Parity) (s : DState) (b : Bool) :
+    readerPiece μ p s b ++ startMoves μ p s b = readerCornerPrefix μ p s b := by
+  cases p <;>
+    simp [readerCornerPrefix,readerBridgePrefix,readerRisePrefix,startMoves,
+      oddReaderStorePrefix,readerStoreRoute,readerPiece,storeX,List.append_assoc]
+
+end Tile.Construction.Passes.Delay.PassRouteRun
+
+
+
+end
+
+-- source: Tile.Construction.FrameZero.ApexSeamRepair
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.ApexSeamRepair
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+
+theorem seamFork_off_output (j : Fin 4) (p : Bool) (d : Direction 3)
+    (h : d ≠ outputDir j) : seamFork j p d = oldFork j p d :=
+  newFork_off_output j (j + 2) p d h
+
+end Tile.Construction.FrameZero.ApexSeamRepair
+
+
+
+end
+
+-- source: Tile.Construction.Family.ProbeTailOwnStrings
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.ProbeTailOwnStrings
+
+open Tile.Construction.Frames.Frozen (label suffix)
+
+open Tile.Construction.Prefix.EvenSourceLabels (Closed)
+
+theorem lastChar_append (a : String) {b : String} (hb : b.toList ≠ []) :
+    lastChar (a ++ b) = lastChar b := by
+  unfold lastChar
+  rw [String.toList_append, List.getLast?_append_of_ne_nil _ hb]
+
+theorem lastChar_label {j : Fin 4} (hj : j ≠ 0) (ℓ : String) :
+    lastChar (label j ℓ) = some (digit j) := by
+  unfold label
+  fin_cases j
+  · exact absurd rfl hj
+  all_goals (rw [lastChar_append _ (by decide)]; rfl)
+
+theorem digit_ne_rbracket {j : Fin 4} (hj : j ≠ 0) : digit j ≠ ']' := by
+  fin_cases j
+  · exact absurd rfl hj
+  all_goals decide
+
+theorem digit_ne_zero {j : Fin 4} (hj : j ≠ 0) : digit j ≠ '0' := by
+  fin_cases j
+  · exact absurd rfl hj
+  all_goals decide
+
+theorem digit_injective {j j' : Fin 4} (hj : j ≠ 0) (hj' : j' ≠ 0) (h : digit j = digit j') :
+    j = j' := by
+  fin_cases j <;> fin_cases j'
+  all_goals first | rfl | exact absurd rfl hj | exact absurd rfl hj' | exact absurd h (by decide)
+
+/-- **A closed source label framed in any frame never equals a non-closed source label framed
+in a nonzero frame.** -/
+theorem label_ne_of_closed {j j' : Fin 4} (hj' : j' ≠ 0) {ℓ ℓ' : String} (hℓ : Closed ℓ)
+    (hℓ' : lastChar ℓ' ≠ some ']') : label j ℓ ≠ label j' ℓ' := by
+  intro h
+  have hℓ0 : lastChar ℓ = some ']' := hℓ
+  by_cases hj : j = 0
+  · subst hj
+    rw [Tile.Construction.Frames.Frozen.label_zero] at h
+    have h1 : lastChar ℓ = some (digit j') := by rw [h, lastChar_label hj']
+    exact digit_ne_rbracket hj' (Option.some.inj (h1.symm.trans hℓ0))
+  · have h1 : some (digit j) = some (digit j') := by
+      rw [← lastChar_label hj, ← lastChar_label hj', h]
+    have hjj := digit_injective hj hj' (Option.some.inj h1)
+    subst hjj
+    have hℓℓ := Tile.Construction.Frames.Frozen.label_injective j h
+    subst hℓℓ
+    exact hℓ' hℓ0
+
+/-- A closed source label framed in any frame never equals a `0`-terminated source label framed
+in any frame. -/
+theorem label_ne_of_closed_zero {j j' : Fin 4} {ℓ ℓ' : String} (hℓ : Closed ℓ)
+    (hℓ' : lastChar ℓ' = some '0') : label j ℓ ≠ label j' ℓ' := by
+  have hℓ0 : lastChar ℓ = some ']' := hℓ
+  by_cases hj' : j' = 0
+  · subst hj'
+    rw [Tile.Construction.Frames.Frozen.label_zero]
+    intro h
+    by_cases hj : j = 0
+    · subst hj
+      rw [Tile.Construction.Frames.Frozen.label_zero] at h
+      subst h
+      exact absurd (hℓ0.symm.trans hℓ') (by decide)
+    · have h1 : lastChar (label j ℓ) = some '0' := by rw [h, hℓ']
+      rw [lastChar_label hj] at h1
+      exact digit_ne_zero hj (Option.some.inj h1)
+  · exact label_ne_of_closed hj' hℓ (by rw [hℓ']; decide)
+
+end Tile.Construction.Family.ProbeTailOwnStrings
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.LoRoute
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.LoRoute
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.Reader
+
+open Tile.Construction.Passes.Delay.Guide
+
+open Tile.Construction.Passes.Delay.Store
+
+open Tile.Construction.Passes.Delay.Return
+
+open Tile.Construction.Passes.Delay.Station
+
+open Tile.Construction.Passes.Delay.Inventory
+
+open Tile.Construction.Passes.Delay.StructuralRouteGeometry
+
+open Tile.Construction.Passes.Delay.StructuralRoutePrefix
+
+open Tile.Construction.Passes.Delay.StructuralRouteContinuation
+
+open Tile.Construction.Passes.Delay.StructuralRouteRoles
+
+open Tile.Construction.Passes.Delay.StructuralSerialReceivers
+
+open Tile.Construction.Passes.Delay.ReturnIndexed
+
+open Tile.Construction.Passes.Delay.ReturnRoute
+
+theorem oddLoTail_normalized (μ : Mode) (s : DState) (b : Bool) :
+    (oddLoTail μ .odd s b).map (fun (q,t) =>
+      (q,changedLoTile μ .odd s b q t)) =
+      [oddLoMove μ (delta s b).2] := by
+  simp only [oddLoTail,List.map_cons,List.map_nil]
+  congr 2
+  funext e
+  simp [changedLoTile,oddLoMove,tile2]
+  split_ifs <;> simp_all [xm,xp,zp]
+
+/-- The complete patched source LO list, in source order. -/
+theorem loTail_normalized (μ : Mode) (p : Parity) (s : DState) (b : Bool) :
+    ((if p == .odd then oddLoTail μ p s b else evenLoTail μ p s b).map
+      (fun (q,t) => (q,changedLoTile μ p s b q t))) =
+    (List.finRange (loCount p)).map (loMove μ p (delta s b).2) := by
+  set_option backward.isDefEq.respectTransparency false in
+    cases p <;> simp [loCount,evenLoTail,oddLoTail,List.finRange_succ,List.map_cons,List.map_nil,
+        loMove]
+    all_goals repeat' apply And.intro
+    all_goals funext e <;>
+      simp [changedLoTile,tile2,pos] <;> split_ifs <;> simp_all [xm,xp,zp]
+
+open Tile.Construction.Passes.Delay.PassRouteRun
+
+open Tile.Construction.Passes.Delay.ReaderRoute
+
+open Tile.Construction.Passes.Delay.StorePrefix
+
+open Tile.Construction.Passes.Delay.StoreBridge
+
+open Tile.Construction.Passes.Delay.StoreCorner
+
+end Tile.Construction.Passes.Delay.LoRoute
+
+
+
+end
+
+-- source: Tile.Construction.FrameZero.ProbeTailOwnFibre
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.ProbeTailOwnFibre
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailForkReplacementDesign (oldFork seamLabel outputDir Delete6)
+
+open Tile.Construction.FrameZero.ApexSeamRepair (seamFork seamRepairAll)
+
+open Tile.Construction.Frames.Frozen (label suffix tile)
+
+open Tile.Construction.Prefix.EvenSourceLabels (Closed)
+
+open Tile.Construction.Family.ProbeTailOwnStrings
+
+theorem tile_turn (j : Fin 4) (t : PhysicalTile 3 String) (e : Direction 3) :
+    tile j t (turn j e) = (t e).map (label j) := by
+  change (t ((turn j).symm (turn j e))).map (label j) = _
+  rw [Equiv.symm_apply_apply]
+
+/-- The output face of an old fork carries the framed side-zero reset-terminal label. -/
+theorem oldFork_output (j : Fin 4) (p : Bool) :
+    oldFork j p (outputDir j) = some (label j (sideZeroLabel p)) := by
+  unfold oldFork outputDir
+  rw [tile_turn]
+  rfl
+
+theorem lastChar_sideZero (p : Bool) : lastChar (sideZeroLabel p) = some '0' := by
+  rw [lastChar_append _ (by decide)]
+  rfl
+
+/-- **The installed tile presents the framed label on the turned face** (a closed label is never
+on the replaced output face of an old fork). -/
+theorem inst_face (j : Fin 4) (u : PhysicalTile 3 String) (e0 : Direction 3) (ℓ : String)
+    (hℓ : Closed ℓ) (hu : u e0 = some ℓ) :
+    seamRepairAll (tile j u) (turn j e0) = some (label j ℓ) := by
+  by_cases hdel : Delete6 (tile j u)
+  · obtain ⟨j'', p, -, hold⟩ := (Tile.Construction.FrameZero.ApexSeamRepair.delete6_iff _).mp hdel
+    rw [hold, Tile.Construction.FrameZero.ApexSeamRepair.seamRepairAll_oldFork]
+    by_cases hout : turn j e0 = outputDir j''
+    · exfalso
+      have h1 : tile j u (turn j e0) = some (label j ℓ) := by
+        rw [tile_turn, hu]
+        rfl
+      rw [hout, hold, oldFork_output] at h1
+      exact label_ne_of_closed_zero hℓ (lastChar_sideZero p) (Option.some.inj h1).symm
+    · rw [Tile.Construction.FrameZero.ApexSeamRepair.seamFork_off_output _ _ _ hout, ← hold,
+        tile_turn, hu]
+      rfl
+  · rw [Tile.Construction.FrameZero.ApexSeamRepair.seamRepairAll_of_not_delete6 _ hdel, tile_turn,
+      hu]
+    rfl
+
+end Tile.Construction.FrameZero.ProbeTailOwnFibre
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.StationRoute
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.StationRoute
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Delay.Control Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.Reader Tile.Construction.Passes.Delay.ReaderRoute
+
+open Tile.Construction.Passes.Delay.Store Tile.Construction.Passes.Delay.StorePrefix
+
+open Tile.Construction.Passes.Delay.StoreBridge Tile.Construction.Passes.Delay.StoreCorner
+
+open Tile.Construction.Passes.Delay.StoreRun Tile.Construction.Passes.Delay.StoreBridge0
+
+open Tile.Construction.Passes.Delay.PassRouteRun
+
+open Tile.Construction.Passes.Delay.Return Tile.Construction.Passes.Delay.ReturnIndexed
+
+open Tile.Construction.Passes.Delay.ReturnReceivers Tile.Construction.Passes.Delay.ReturnRoute
+
+open Tile.Construction.Passes.Delay.LoRoute Tile.Construction.Passes.Delay.GuideEntrance
+
+open Tile.Construction.Passes.Delay.GuideFork Tile.Construction.Passes.Delay.Guide
+
+open Tile.Construction.Passes.Delay.Station Tile.Construction.Passes.Delay.Inventory
+
+open Tile.Construction.Passes.Delay.Driver (driver readGuard exitGuard)
+
+/-- The composed source phases are exactly the actual driver template. -/
+theorem wholeStation_template (μ : Mode) (p : Parity) (s : DState) (b : Bool) :
+    wholeStation μ p s b = (driver μ p).template s b := by
+  rw [driver_template_decomposition,start_eq_cornerPrefix]
+  simp only [wholeStation,throughGuide,throughLo,throughReturn,throughTerminal,
+    beforeTerminal,nativeReturnPiece]
+  rw [loTail_normalized]
+  simp [loPiece,forkMove,List.append_assoc]
+
+end Tile.Construction.Passes.Delay.StationRoute
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.StageJ
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.Stage.J
+
+open Tile.ATAM Tile.Geometry Tile.Checker.TreeStock Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Driver Tile.Construction.Probe.CrossBlock
+
+open Tile.Construction.Passes.Delay.Delay Tile.Construction.Passes.Delay.RouteForcing
+
+open Tile.Construction.Passes.Delay.Delay
+
+open Tile.Construction.Passes.Delay.Control Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.StageGeometry Tile.Construction.Passes.Delay.SegmentGeometry
+
+open Tile.Construction.Passes.Delay.StructuralRouteContinuation
+
+open Tile.Construction.Passes.Delay.StructuralRoutePrefix
+
+open Tile.Construction.Passes.Delay.Word (run passStart stageRow passKey)
+
+open Tile.Construction.Passes.Delay.Inventory (delayFamily)
+
+open Tile.Construction.Travel.TdnJ (oneTileSystem)
+
+noncomputable section
+
+theorem refDly_tileSet : refDly.tileSet = delayFamily.stock := rfl
+
+theorem refDly_pos : ∀ g, 0 < refDly.glue.strength g := fun _ => Nat.one_pos
+
+variable {L' : Type} [DecidableEq L']
+
+variable {f : PhysicalTile 3 Label → PhysicalTile 3 L'} {U : System 3 L'}
+  {X : PhysicalTile 3 Label → Direction 3 → Prop}
+
+variable (f U) (μ : Mode) (p0 : Parity) (w : List Bool)
+
+variable {f U μ p0 w}
+
+variable (hw : w.head? = some true) (hL : 2 ≤ w.length)
+
+include hw hL
+
+end
+
+end Tile.Construction.Passes.Delay.Stage.J
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control
+
+attribute [local irreducible] Tile.Construction.Labels.Inventory.r5Inventory
+    Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem frozen_eq_frame (s : String) (j : Fin 4) :
+    Tile.Construction.Frames.Frozen.label j s = Tile.Construction.Labels.SourceSpell.frame s j :=
+        rfl
+
+end Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+
+
+
+end
+
+-- source: Tile.Construction.Seed.ForeignLabelCensus
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Seed.RootedNative
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Return.Source
+
+open Tile.Construction.Return.BodyGrammar (Body Digit digitsText)
+
+open Tile.Construction.Select.StoreSpelling (NoStartIn NoByte)
+
+/-- `stripDriver (labelName k)` in closed, `.replace`-free form: the one PRB literal, or
+`"c43-r1-"` followed by the text after the 11-character tag. -/
+theorem stripDriver_structural (k : Fin 290) :
+    Tile.Construction.Return.SourceDecomposition.stripDriver
+        (Tile.Construction.Return.RoleData.labelName k) =
+      if k.val = 0 then "c43-r1-win-climb[in]"
+      else "c43-r1-" ++ String.ofList ((Tile.Construction.Return.RoleData.labelName k).toList.drop
+              11) :=
+  Tile.Construction.Return.LabelShape.stripDriver_eq k
+
+end Tile.Construction.Seed.RootedNative
+
+
+
+end
+
+-- source: Tile.Construction.Family.FamNativeCentre
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.FamNativeCentre
+
+open Tile.ATAM Tile.Geometry Tile.Simulation
+
+open Tile.Checker.FiniteSingletonTrace
+
+open Tile.ATAM.R5Service (Side Macro Cell Tile3 PassService Family)
+
+open Tile.Construction.Model.Witness (R5CodeData)
+
+open Tile.Construction.Native.CommonRaceSourceDecoder (framedClaim)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Labels.Inventory.r5Inventory
+
+noncomputable section
+
+/-- Faces of a source-family generator (the general form of `Race55Source.claim_face`). -/
+theorem stringFamily_face (i : Tile.Construction.Race.Race55Source.Index) (d : Direction 3) :
+    Tile.Construction.Race.Race55Source.stringFamily.gen i d =
+      (Tile.Construction.Race.Race55Source.nativeTile i.2
+          ((Tile.Construction.Race.Race55Source.rot i.1).symm d)).map
+        (fun g => Tile.Construction.Race.Race55Source.spell (i.1, g)) := by
+  simp [Tile.Construction.Race.Race55Source.stringFamily, Tile.Construction.Family.Family.lift,
+      Tile.Construction.Family.Family.map, GlueLift.liftTile_apply,
+    Tile.Construction.Race.Race55Source.typedFamily, Tile.Construction.Race.Race55Source.typedTile,
+        Option.map_map, Function.comp_def]
+
+section Native
+
+variable {code : CanonicalTargetCode 2} {hcode : code.Valid}
+
+variable (D : R5CodeData Tile.Construction.Platform.TileNumbering.platform
+    Tile.Construction.Platform.TileNumbering.tileIndex code hcode) (frame : Fin 4)
+
+end Native
+
+end
+
+end Tile.Construction.Family.FamNativeCentre
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdn.StructJ
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdn.StructJ
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Tdm.North (sourceStartY sourceStoreY storeX northRunCount returnPoints toward northShift point)
+
+open Tile.Construction.Passes.Tdn.Station (northBefore northAfter returnBefore returnAfter returnX outerShift)
+
+open Tile.Construction.Passes.Lift.Lift1J (LL relabel relabelMove tile2L setFaceL MoveL readerTileL startTileL guideTileL forkTileL guidePieceL)
+
+section Mirror
+
+end Mirror
+
+section Source
+
+open Tile.Construction.Passes.Tdn.Station (localLab transitionLab bridgeLab)
+
+end Source
+
+open Tile.Construction.Passes.Out.BtermLiftJ (dirs mem_dirs mv dv P)
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent P3 dirTo annotate parentC inLab isPriv isCur isNxt guideInDir dirF loTileL recvF tileEqB allLab inOK faceOK readGuardC exitGuardC exitCell exitDir exitLab stepOK stationCk privLabs FaceF faceF_mono faceOK_sound stationCk_ents inFace_some guardSet)
+
+open Tile.Construction.Passes.Out.BtermLiftJ (GoodStep GoodRoute)
+
+theorem ShapeFacts.ent {p b : Bool} (hF : ShapeFacts p b) :
+    ∀ en ∈ entsN p b, inOK (par p) b en = true ∧ ∀ e, FaceF (entsN p b) en e :=
+  stationCk_ents parentC _ (hF.ck false)
+
+section Joint
+
+variable {L' : Type} [DecidableEq L']
+
+end Joint
+
+section Driver
+
+open Tile.Construction.Passes.Driver (Driver)
+
+variable {L' : Type} [DecidableEq L']
+
+end Driver
+
+open Tile.Construction.Native.KeyParams (keySourceCell)
+
+end Tile.Construction.Passes.Tdn.StructJ
+
+
+
+end
+
+-- source: Tile.Construction.Return.RetNativeJ
+section
+
+set_option autoImplicit false
+
+set_option linter.unusedSectionVars false
+
+namespace Tile.Construction.Return.RetNativeJ
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Choice (Entry)
+
+section Source
+
+open Tile.Construction.Return.Generated
+
+open Tile.Construction.Return.WinnerReturnForced
+
+end Source
+
+section JForm
+
+open Tile.Construction.Return.Generated
+
+open Tile.Construction.Return.WinnerReturnForced
+
+open Tile.Construction.Family.FamNativeIntake (AffineFrame)
+
+open Tile.Construction.Passes.Choice (mapMoveR)
+
+variable {L' : Type} [DecidableEq L']
+
+end JForm
+
+section Frame
+
+open Tile.Construction.Return.Generated
+
+open Tile.Construction.Return.WinnerReturnForced
+
+open Tile.Construction.Family.FamNativeIntake (AffineFrame)
+
+open Tile.Construction.Native.QT (rhoPow)
+
+open Tile.Construction.Race (Race55Source.zp)
+
+theorem rotateDirection_rhoPow_zero (e : Direction 3) : (rhoPow 0).rotateDirection e = e := by
+  rcases e with ⟨axis, sign⟩
+  fin_cases axis <;> cases sign <;> rfl
+
+/-- **`rotD` is the direction map of the native spelling**: the face `rotD frame s e` of
+`fN frame s t` is the face `e` of `t`, renamed. -/
+theorem fN_face (frame s : Fin 4) (t : PhysicalTile) (e : Direction 3) :
+    fN frame s t (rotD frame s e) =
+      (t e).map (fun g => Tile.Construction.Frames.Frozen.label frame
+        (sideName s (Tile.Construction.Return.SourceDecomposition.repairName g))) := by
+  by_cases hs : s = 0
+  · subst hs
+    simp only [fN, sideImg, sideName, if_true, Tile.Construction.Frames.Frozen.tile,
+      GlueLift.liftTile, rotD]
+    change Option.map _ (Option.map _ (t ((rhoPow frame.val).inverse.rotateDirection
+      ((rhoPow frame.val).rotateDirection ((rhoPow 0).rotateDirection e))))) = _
+    rw [QuarterTurn.rotateDirection_inverse, rotateDirection_rhoPow_zero]
+    cases t e <;> rfl
+  · simp only [fN, sideImg, sideName, hs, if_false, Tile.Construction.Frames.Frozen.tile,
+      Tile.Construction.Return.Side.sideTile, GlueLift.liftTile, rotD]
+    change (((t ((rhoPow s.val).inverse.rotateDirection ((rhoPow frame.val).inverse.rotateDirection
+        ((rhoPow frame.val).rotateDirection ((rhoPow s.val).rotateDirection e))))).map _).map _).map
+            _ = _
+    rw [QuarterTurn.rotateDirection_inverse, QuarterTurn.rotateDirection_inverse]
+    cases t e <;> rfl
+
+end Frame
+
+end Tile.Construction.Return.RetNativeJ
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdn.RouteJ
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdn.RouteJ
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Lift.Lift1J (Pt relabel relabelMove)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR serialTileR serialPieceR tailPieceR tailForkTileR lowerPieceR westTileR westPieceR middleForkTileR headPieceR MoveR setFaceR)
+
+section Shear
+
+end Shear
+
+section LocalCheck
+
+open Tile.Construction.Passes.Out.BtermLiftJ (dirs mem_dirs mv dv P)
+
+open Tile.Construction.Passes.Lift.Lift1J (P3 dirTo)
+
+/-- The face grammar, kernel-checked on the five fixed blocks. -/
+theorem facesOK_true : facesOK = true := by decide +kernel
+
+end LocalCheck
+
+section RouteRef
+
+open Tile.Construction.Passes.Out.BtermLiftJ (dirs mem_dirs)
+
+open Tile.Construction.Passes.Lift.Lift1J (tileEqB)
+
+theorem headE_mem {L : List EntR} (h : ∀ x ∈ L, x ∈ allE) : headE L ∈ allE := by
+  cases L with
+  | nil => exact luE_mem
+  | cons x L => exact h x (by simp)
+
+theorem faceOKR_sound {en : EntR} {nx : List EntR} (hnx : ∀ n ∈ nx, n ∈ allE) {e : Direction 3}
+    (h : faceOKR en nx e = true) : FaceR en e := by
+  unfold faceOKR at h
+  cases ht : en.t e with
+  | none => exact Or.inl ht
+  | some l =>
+    rw [ht] at h
+    simp only [Bool.or_eq_true, beq_iff_eq, List.any_eq_true, Bool.and_eq_true] at h
+    rcases h with h | ⟨n, hn, h1, h2⟩
+    · exact Or.inr (Or.inl h)
+    · exact Or.inr (Or.inr ⟨n, hnx n hn, h1, by rw [ht, h2]⟩)
+
+theorem facesCk_sound {last : List EntR} (hl : ∀ n ∈ last, n ∈ allE) :
+    ∀ L : List EntR, (∀ x ∈ L, x ∈ allE) → facesCk last L = true →
+      ∀ en ∈ L, (en.t en.ind).isSome ∧ ∀ e, FaceR en e
+  | [], _, _ => by simp
+  | [en], _, h => by
+    intro x hx
+    simp only [List.mem_singleton] at hx
+    subst hx
+    simp only [facesCk, Bool.and_eq_true, List.all_eq_true] at h
+    exact ⟨h.1, fun e => faceOKR_sound hl (h.2 e (mem_dirs e))⟩
+  | en :: en' :: rest, hsub, h => by
+    simp only [facesCk, Bool.and_eq_true, List.all_eq_true] at h
+    intro x hx
+    rcases List.mem_cons.mp hx with rfl | hx
+    · exact ⟨h.1.1, fun e => faceOKR_sound (by simpa using hsub en' (by simp))
+        (h.1.2 e (mem_dirs e))⟩
+    · exact facesCk_sound hl (en' :: rest) (fun y hy => hsub y (List.mem_cons_of_mem _ hy))
+        h.2 x hx
+
+theorem sub_allE : (∀ x ∈ eT, x ∈ allE) ∧ (∀ x ∈ eLo true, x ∈ allE) ∧
+    (∀ x ∈ eLo false, x ∈ allE) ∧ (∀ x ∈ eW, x ∈ allE) ∧ (∀ x ∈ eH, x ∈ allE) := by
+  simp only [allE, List.mem_append, List.mem_singleton]
+  exact ⟨fun x h => by simp [h], fun x h => by simp [h], fun x h => by simp [h],
+    fun x h => by simp [h], fun x h => by simp [h]⟩
+
+/-- **The route face grammar**: every entry has a non-blank receiving face and
+every face is blank, receiving, or producing towards a receiving face. -/
+theorem faces_all : ∀ en ∈ allE, (en.t en.ind).isSome ∧ ∀ e, FaceR en e := by
+  have h := facesOK_true
+  simp only [facesOK, Bool.and_eq_true] at h
+  obtain ⟨⟨⟨⟨⟨⟨h1, h2⟩, h3⟩, h4⟩, h5⟩, h6⟩, -⟩ := h
+  obtain ⟨sT, sLt, sLf, sW, sH⟩ := sub_allE
+  intro en hen
+  simp only [allE, List.mem_append, List.mem_singleton] at hen
+  rcases hen with ((((hen | hen) | hen) | hen) | hen) | rfl
+  · exact facesCk_sound (by simp [headE_mem sLt, headE_mem sH]) eT sT h1 en hen
+  · exact facesCk_sound (by simp [headE_mem sW]) _ sLt h2 en hen
+  · exact facesCk_sound (by simp [headE_mem sW]) _ sLf h3 en hen
+  · exact facesCk_sound (by simp [headE_mem sLf, headE_mem sH]) eW sW h4 en hen
+  · exact facesCk_sound (by simp [luE_mem]) eH sH h5 en hen
+  · exact facesCk_sound (by simp) [luE] (by simp [luE_mem]) h6 luE (by simp)
+
+end RouteRef
+
+section BlockGood
+
+open Tile.Construction.Passes.Out.BtermLiftJ (dirs mem_dirs mv P blk GoodRoute GoodStep)
+
+variable {L' : Type} [DecidableEq L']
+
+end BlockGood
+
+section Assemble
+
+attribute [local irreducible] eT eLo eW eH luE TR LoR WR HR
+
+open Tile.Construction.Passes.Out.BtermLiftJ (P blk GoodRoute)
+
+variable {L' : Type} [DecidableEq L']
+
+section Generic
+
+variable (S : System 3 L') (M : PhysicalTile 3 LR → PhysicalTile 3 L')
+  (lo : Bool → List EntR) (w h : List EntR) (lu : EntR) (n : ℕ)
+  (hLo : ∀ f s, GoodRoute S (BR n) (P ((31, 8, 5) + s))
+    ((lo f).map (mvS M s) ++ [mvS M s (headE w)]))
+  (hWc : ∀ m : ℕ, 1 ≤ m → m < n → GoodRoute S (BR n) (P ((30, 8, 5) + sh32 (m : ℤ)))
+    (w.map (mvS M (sh32 (m : ℤ))) ++ [mvS M (sh32 ((m : ℤ) - 1)) (headE (lo false))]))
+  (hWl : GoodRoute S (BR n) (P ((30, 8, 5) + sh32 0))
+      (w.map (mvS M (sh32 0)) ++ [mvS M (sh32 0) (headE h)]))
+  (hH : GoodRoute S (BR n) (P ((-1, 8, 5) + sh32 0))
+      (h.map (mvS M (sh32 0)) ++ [mvS M (sh32 0) lu]))
+  (eLo : ∀ f, (lo f).getLast?.map EntR.c = some (30, 8, 5))
+  (eWl : w.getLast?.map EntR.c = some (-1, 8, 5))
+  (nW : w ≠ []) (nH : h ≠ []) (nLo : ∀ f, lo f ≠ [])
+
+include hLo hWc hWl hH eLo eWl nW nH nLo
+
+end Generic
+
+end Assemble
+
+section Geometry
+
+open Tile.Construction.Passes.Out.BtermLiftJ (P)
+
+attribute [local irreducible] cT cS cH
+
+end Geometry
+
+section RouteJ
+
+open Tile.Construction.Passes.Out.BtermLiftJ (P)
+
+variable {L' : Type} [DecidableEq L']
+
+end RouteJ
+
+section Roles
+
+open Tile.Construction.Passes.Delay.StructuralRouteGeometry (tailPoints lowerPoints headPoints)
+
+open Tile.Construction.Passes.Tdm.RouteOrder (tailRoles lowerFirstRoles lowerMiddleRoles westRoles headRoles firstBlock middleBlock routeRoleOrder expandRole shearedRoleOrder)
+
+open Tile.Construction.Passes.Tdm.RouteFamily (Role)
+
+open Tile.Construction.Passes.Tdm.RouteShear (ShearedRole Crossing)
+
+open Tile.Construction.Passes.Out.BtermLiftJ (dirs mem_dirs)
+
+end Roles
+
+section HeadCells
+
+open Tile.Construction.Native.KeyParams (markerIdx)
+
+open Tile.Construction.Native.KeyData (gateIdx)
+
+end HeadCells
+
+section RouteRoles
+
+open Tile.Construction.Passes.Tdm.RouteOrder (shearedRoleOrder)
+
+variable {L' : Type} [DecidableEq L']
+
+end RouteRoles
+
+section Frame
+
+open Tile.Construction.Family.FamNativeIntake (AffineFrame)
+
+open Tile.Construction.Passes.Tdn.StructJ (GLab tag entsN tdnDriverS allShapesN globSys t0Tile exitTile)
+
+open Tile.Construction.Passes.Out.BtermLiftJ (P)
+
+open Tile.Construction.Passes.Driver (Driver)
+
+open Tile.Construction.Passes.Choice (mapMoveR)
+
+variable {L' : Type} [DecidableEq L'] {U : System 3 L'}
+
+end Frame
+
+end Tile.Construction.Passes.Tdn.RouteJ
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.DepositTravelBoundary
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.DepositTravelBoundary
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+
+attribute [local irreducible] Tile.Construction.Travel.TrvControl.row
+    Tile.Construction.Travel.TrvControl.stateName
+  Tile.Construction.Travel.TrvControl.sourceStateName Tile.Construction.Travel.TrvControl.written
+      Tile.Construction.Travel.TrvControl.step
+  Tile.Construction.Travel.TrvSpelling.sourceStateName
+      Tile.Construction.Travel.TrvSpelling.transitionTuple
+
+theorem lo3_formula (p : Tile.Construction.Passes.Delay.Control.Parity)
+    (s : Tile.Construction.Travel.TrvControl.State) :
+    Tile.Construction.Travel.TrvSpelling.northPortSpell (.lo p s 3) =
+      "c43-r1-north[north17[base,lo[" ++ loPayload p s ++ ",3]]]" := by
+  dsimp only [Tile.Construction.Travel.TrvSpelling.northPortSpell,
+      Tile.Construction.Travel.TrvSpelling.northBase,loPayload]
+  rw [show "c43-r1-north[north17[base,lo[" =
+    "c43-r1-north[north17[base," ++ "lo[" by decide]
+  rw [show ",3]]]" = "," ++ "3" ++ "]" ++ "]]" by decide]
+  rw [show toString (3 : Nat) = "3" by decide]
+  simp only [String.append_assoc]
+
+theorem initial_lo3 (μ : Mode) (p : Tile.Construction.Passes.Delay.Control.Parity) :
+    Tile.Construction.Travel.TrvSpelling.northPortSpell
+      (.lo p (Tile.Construction.Travel.TrvControl.initial (travelMode μ)) 3) =
+      Tile.Construction.Family.F0DelayTagged.gateBase μ p := by
+  have hc : Tile.Construction.Travel.TrvControl.sourceStateName
+      (Tile.Construction.Travel.TrvControl.initial (travelMode μ)) =
+      "TRV.H" ++ Tile.Construction.Passes.Delay.WestSpelling.modeSpell μ := by
+    cases μ with
+    | D =>
+      rw [travelMode,Tile.Construction.Travel.TrvControl.sourceStateName,
+        Tile.Construction.Travel.TrvControl.stateName_initial_D,
+            Tile.Construction.Travel.TrvControl.renderStateName]
+      rfl
+    | T =>
+      rw [travelMode,Tile.Construction.Travel.TrvControl.sourceStateName,
+        Tile.Construction.Travel.TrvControl.stateName_initial_T,
+            Tile.Construction.Travel.TrvControl.renderStateName]
+      rfl
+  have hp : Tile.Construction.Travel.TrvSpelling.paritySpell p =
+      Tile.Construction.Passes.Delay.WestSpelling.paritySpell p := by
+    cases p <;> rfl
+  rw [lo3_formula]
+  unfold loPayload Tile.Construction.Travel.TrvSpelling.sourceStateName
+      Tile.Construction.Family.F0DelayTagged.gateBase
+  rw [hc,hp]
+  rw [show ":kTRV.H" = ":k" ++ "TRV.H" by decide]
+  simp only [String.append_assoc]
+
+theorem initialLU_face (μ : Mode) (p : Tile.Construction.Passes.Delay.Control.Parity) :
+    initialLU μ p zm = some (Tile.Construction.Family.F0DelayTagged.gateBase μ p) := by
+  simpa only [initialLU,Tile.Construction.Travel.TrvReader.readerTile,ite_true] using congrArg some
+      (initial_lo3 μ p)
+
+theorem renderedLU_face (r : Fin 4) (μ : Mode) (p : Tile.Construction.Passes.Delay.Control.Parity) :
+    renderedLU r μ p zm =
+      some (Tile.Construction.Family.F0DelayTagged.render
+          (Tile.Construction.Family.F0DelayTagged.gateBase μ p,r)) := by
+  change (initialLU μ p _).map (Tile.Construction.Frames.Frozen.label r) = _
+  have hz : (Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow r.val)).symm zm = zm := by
+    fin_cases r <;> rfl
+  rw [hz,initialLU_face]
+  simp only [Option.map_some]
+  congr 1
+  rw [frozen_eq_frame,render_eq_frame]
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvReader
+
+open Tile.Construction.Travel.TrvStore
+
+open Tile.Construction.Travel.TrvReturn Tile.Construction.Travel.TrvGuide
+
+open Tile.Construction.Travel.TrvStation
+
+open Tile.Construction.Passes.Delay.DepositPrefixForeign
+
+open Tile.Construction.Travel.TrvRoute
+
+end Tile.Construction.Passes.Delay.DepositTravelBoundary
+
+
+
+end
+
+-- source: Tile.Construction.Native.RotatedRef
+section
+
+set_option autoImplicit false
+
+set_option linter.unusedSectionVars false
+
+namespace Tile.Construction.Native.RotatedRef
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+noncomputable section
+
+section Generic
+
+variable {La Lb : Type} [DecidableEq La] [DecidableEq Lb]
+
+/-- Positive bond under all-positive strengths: equal, non-blank faces. -/
+theorem pos_bond_iff {L : Type} [DecidableEq L] (G : GluePhysics L)
+    (hG : ∀ l, 0 < G.strength l) (a b : GluePort L) :
+    0 < G.bond a b ↔ a = b ∧ b.isSome := by
+  rw [GluePhysics.bond_pos_iff]
+  constructor
+  · rintro ⟨l, rfl, rfl, -⟩
+    simp
+  · rintro ⟨rfl, h⟩
+    obtain ⟨l, rfl⟩ := Option.isSome_iff_exists.mp h
+    exact ⟨l, rfl, rfl, hG l⟩
+
+end Generic
+
+section Native
+
+open Tile.Construction.Native.KeyParams (frameTile)
+
+open Tile.Construction.Native.QT (rhoPow)
+
+end Native
+
+end
+
+end Tile.Construction.Native.RotatedRef
+
+
+
+end
+
+-- source: Tile.Construction.Labels.SelExhaustion
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.BFNamespaceCensus
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Seed.RootedNative (NoStartIn)
+
+set_option linter.unusedSimpArgs false
+
+namespace FLCTrv
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+section TRV
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRV
+
+section TRVStation
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvControl
+
+open Tile.Construction.Travel.TrvReader Tile.Construction.Travel.TrvStore Tile.Construction.Travel.TrvReturn Tile.Construction.Travel.TrvGuide Tile.Construction.Travel.TrvStation
+
+end TRVStation
+
+section TRVRoute
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRVRoute
+
+section DLY
+
+open Tile.Construction.Passes.Delay.Core
+
+end DLY
+
+end FLCTrv
+
+namespace FLCLft
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lft1Control
+
+open Tile.Construction.Passes.Lift.Lft1Spelling
+
+open Tile.Construction.Passes.Lift.Lft1Reader
+
+open Tile.Construction.Passes.Lift.Lft1Store
+
+open Tile.Construction.Passes.Lift.Lft1Return
+
+open Tile.Construction.Passes.Lift.Lft1Guide
+
+open Tile.Construction.Passes.Lift.Lft1Station
+
+open Tile.Construction.Passes.Lift.Lft1Route
+
+open Tile.Construction.Passes.Lift.Lft1Shear
+
+section Generic
+
+variable {P : String → Prop}
+
+variable (hsh : ∀ g k, P (shearLabel g k))
+
+include hsh
+
+end Generic
+
+end FLCLft
+
+namespace FLCTdm
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdm.Core
+
+namespace TdmHard
+
+end TdmHard
+
+end FLCTdm
+
+namespace FLCTdn
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core
+
+namespace TdnStem
+
+end TdnStem
+
+end FLCTdn
+
+namespace Z10BT
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+section Drop
+
+open Tile.Construction.Prefix.DropSource
+
+end Drop
+
+end Z10BT
+
+section F
+
+open Tile.Construction.Family.F0TaggedCore
+
+end F
+
+section Seed
+
+end Seed
+
+section DRP
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+end DRP
+
+section GateDir
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+end GateDir
+
+section Fan
+
+open Tile.Construction.Passes.Fan.Core Tile.Construction.Passes.Fan.Spelling
+
+end Fan
+
+end Tile.Construction.Labels.BFNamespaceCensus
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.SelExhaustion
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Choice
+
+open Tile.Construction.Select.Select
+
+open Tile.Construction.Select.CertNative
+
+open Tile.Construction.Seed.RootedNative (CBPCodebookNamespaced CBPNative cbpLft NoStartIn)
+
+section CBPGrammar
+
+open Tile.Construction.Family.SelectSpelling
+
+end CBPGrammar
+
+section Assembly
+
+open Tile.Construction.Family.SelectSpelling
+
+open Tile.Construction.Native.SelectClassifier (renderSelect)
+
+variable (T : BFSelectTable) (k : Fin 4)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+
+theorem render_face (s : PTile) (d : Direction 3) :
+    renderSelect k false s (σk k d) =
+      (s d).map (fun l => Tile.Construction.Frames.Frozen.label
+          (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k) (spell k (false, l))) := by
+  unfold renderSelect
+  rw [Tile.Construction.Frames.Frozen.tile_apply, σk_symm]
+  simp [GlueLift.liftTile, Option.map_map, Function.comp_def]
+
+end Assembly
+
+section Tables
+
+open Tile.Construction.Family.SelectSpelling
+
+open Tile.Construction.Native.SelectClassifier (renderSelect)
+
+end Tables
+
+end Tile.Construction.Labels.SelExhaustion
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.SelectOccurrence
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.SelectOccurrence
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Select.Select Tile.Construction.Passes.Choice
+
+open Tile.Construction.Native.SelectClassifier Tile.Construction.Labels.SelExhaustion
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock Data.stock Data.rows
+
+namespace Occurrence
+
+variable {D : Data}
+
+/-- The predecessor accessor has no default at a noninitial occurrence. -/
+theorem previous_at (o : Occurrence D) (h : o.index ≠ 0) :
+    (D.slots o.row.b o.row.bp)[o.index - 1]? = some o.previous := by
+  have hi : o.index - 1 < (D.slots o.row.b o.row.bp).length := by
+    have := o.index_lt
+    omega
+  simp only [previous, List.getD_eq_getElem?_getD,
+    List.getElem?_eq_getElem hi, Option.getD_some]
+
+theorem sourcePred_zero (o : Occurrence D) (h : o.index = 0) :
+    o.sourcePred = zm := by
+  simp only [sourcePred, h, if_pos]
+
+end Occurrence
+
+namespace EvenOccurrence
+
+variable {k : Fin 4}
+
+/-- The predecessor face is mapped by the installed frame and spelling. -/
+theorem input_face (o : EvenOccurrence k) :
+    o.tile o.pred = (o.sourceTile o.sourcePred).map
+      (fun l =>
+          Tile.Construction.Frames.Frozen.label (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k)
+        (Tile.Construction.Family.SelectSpelling.spell k (false, l))) :=
+  render_face k o.sourceTile o.sourcePred
+
+/-- Once the actual source input is established, its installed label is exact. -/
+theorem input_of_source (o : EvenOccurrence k) (l : Label)
+    (hl : o.sourceTile o.sourcePred = some l) :
+    o.tile o.pred = some (Tile.Construction.Frames.Frozen.label
+        (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k)
+      (Tile.Construction.Family.SelectSpelling.spell k (false, l))) := by
+  rw [o.input_face, hl] <;> rfl
+
+end EvenOccurrence
+
+end Tile.Construction.Orientation.SelectOccurrence
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Delay.DepositFBoundary
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Delay.DepositFBoundary
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+
+open Tile.Construction.Passes.Delay.DepositCatalogSources
+
+open Tile.Construction.Passes.Delay.DepositPrefixForeign
+
+theorem dlyRenderedTile_face (j : Fin 4) (t : PhysicalTile 3
+    Tile.Construction.Passes.Delay.Core.Label)
+    (e : Direction 3) :
+    dlyRenderedTile j t e =
+      (t (((Tile.Construction.Family.FrameAction.standard String).rotDir j).symm e)).map
+        (fun g => Tile.Construction.Passes.Delay.DepositRepairLabels.boundaryRendered g j) := by
+  simp only [dlyRenderedTile,Tile.Construction.Passes.Delay.DepositRepairStock.renderTile,
+      GlueLift.liftTile_apply,
+    Tile.Construction.Family.FrameAction.rotateTile_apply,Option.map_map]
+  rfl
+
+end Tile.Construction.Passes.Delay.DepositFBoundary
+
+
+
+end
+
+-- source: Tile.Construction.Select.BondGraph
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.BondGraph
+
+open Tile.ATAM Tile.Geometry Tile.Simulation
+
+open Tile.Construction.Select.Select (Row Label Kind Slot Sel pos xm xp ym yp zm zp)
+
+open Tile.Construction.Native.SelectClassifier (installedData)
+
+/-- The installed even leaf of every side has the station shapes of side `0`. -/
+theorem installed_slots (i : Fin 4) :
+    (installedData i false).slots = Tile.Construction.Select.Select.BF.data.slots :=
+  Tile.Construction.Family.Select.evenData_slots i
+
+/-- Every direction is one of the six. -/
+theorem dir_mem_dirs (f : Direction 3) : f ∈ dirs := by
+  obtain ⟨a, s⟩ := f
+  fin_cases a <;> cases s <;> decide
+
+theorem pathOK_cons (x y : Slot) (rest : List Slot) :
+    PathOK (x :: y :: rest) = ((dirs.any fun e => bonded x y e) && PathOK (y :: rest)) := rfl
+
+/-- Two slots meeting on face `o` with one symbolic face are bonded. -/
+theorem bonded_of_faces {x y : Slot} {o : Direction 3} {F : ℕ × List Sel}
+    (hpos : Tile.ATAM.nbr x.1 o = y.1) (hx : x.2.1.face o = some F)
+    (hy : y.2.1.face o.opposite = some F) :
+    (dirs.any fun e => bonded x y e) = true :=
+  List.any_eq_true.mpr ⟨o, dir_mem_dirs o, by simp [bonded, hpos, hx, hy]⟩
+
+theorem face_of_uniqueB (D : Tile.Construction.Select.Select.Data) {o : Direction 3}
+    {κ κ' : Kind}
+    (h : D.uniqueB o κ κ' = true) :
+    ∃ F, κ.face o = some F ∧ κ'.face o.opposite = some F := by
+  unfold Tile.Construction.Select.Select.Data.uniqueB at h
+  cases hf : κ.face o with
+  | none => simp [hf] at h
+  | some F =>
+    obtain ⟨c, A⟩ := F
+    simp only [hf, Bool.and_eq_true] at h
+    exact ⟨(c, A), rfl, of_decide_eq_true h.1.1.1.2⟩
+
+theorem face_of_uniqueRowB (D : Tile.Construction.Select.Select.Data) {b bp : Bool}
+    {o : Direction 3}
+    {κ κ' : Kind} (h : D.uniqueRowB b bp o κ κ' = true) :
+    ∃ F, κ.face o = some F ∧ κ'.face o.opposite = some F := by
+  unfold Tile.Construction.Select.Select.Data.uniqueRowB at h
+  cases hf : κ.face o with
+  | none => simp [hf] at h
+  | some F =>
+    obtain ⟨c, A⟩ := F
+    simp only [hf, Bool.and_eq_true] at h
+    exact ⟨(c, A), rfl, of_decide_eq_true h.1.1.1.2⟩
+
+theorem face_of_choiceB (D : Tile.Construction.Select.Select.Data) {b : Bool}
+    {o : Direction 3} {κ : Kind}
+    (h : D.choiceB b o κ = true) (bp : Bool) :
+    ∃ F, κ.face o = some F ∧ (D.choiceKind b bp).face o.opposite = some F := by
+  unfold Tile.Construction.Select.Select.Data.choiceB at h
+  cases hf : κ.face o with
+  | none => simp [hf] at h
+  | some F =>
+    obtain ⟨c, A⟩ := F
+    simp only [hf, Bool.and_eq_true] at h
+    have hA : A = [Sel.s] := of_decide_eq_true h.1.1.1.1.1.1
+    subst hA
+    cases bp
+    · exact ⟨(c, [Sel.s]), rfl, of_decide_eq_true h.1.2⟩
+    · exact ⟨(c, [Sel.s]), rfl, of_decide_eq_true h.2⟩
+
+/-- **A checked route is a bonded path**: each step of `Data.routeB` meets the next slot on
+the route direction with one symbolic face (`uniqueB`, `uniqueRowB`, or `choiceB` with the
+choice slots carrying the choice kind). -/
+theorem pathOK_of_routeB (D : Tile.Construction.Select.Select.Data) (b bp final : Bool) :
+    ∀ (l : List Slot) (occ : List (Position 3)),
+      (∀ x ∈ l, x.2.2 = Tile.Construction.Select.Select.Mode.choice → x.2.1 = D.choiceKind b bp) →
+      D.routeB b bp final occ l = true → PathOK l = true
+  | [], _, _, _ => rfl
+  | [_], _, _, _ => rfl
+  | x :: y :: rest, occ, hch, h => by
+    simp only [Tile.Construction.Select.Select.Data.routeB, Bool.and_eq_true, decide_eq_true_eq]
+        at h
+    obtain ⟨⟨⟨⟨hpos, -⟩, hrecv⟩, -⟩, hrest⟩ := h
+    rw [pathOK_cons, Bool.and_eq_true]
+    refine ⟨?_, pathOK_of_routeB D b bp final (y :: rest) (x.1 :: occ)
+      (fun z hz => hch z (List.mem_cons_of_mem _ hz)) hrest⟩
+    cases hm : y.2.2 with
+    | plain =>
+      rw [hm, Bool.or_eq_true] at hrecv
+      rcases hrecv with hrecv | hrecv
+      · obtain ⟨F, hx, hy⟩ := face_of_uniqueB D hrecv
+        exact bonded_of_faces hpos hx hy
+      · obtain ⟨F, hx, hy⟩ := face_of_uniqueRowB D hrecv
+        exact bonded_of_faces hpos hx hy
+    | choice =>
+      rw [hm] at hrecv
+      obtain ⟨F, hx, hy⟩ := face_of_choiceB D hrecv bp
+      rw [← hch y (by simp) hm] at hy
+      exact bonded_of_faces hpos hx hy
+
+/-- The choice slots of well-formed data carry the choice kind (`Data.WF.choice`). -/
+theorem choice_kind_of_wf {D : Tile.Construction.Select.Select.Data} (hW : D.WF) (b bp : Bool) :
+    ∀ x ∈ D.slots b bp, x.2.2 = Tile.Construction.Select.Select.Mode.choice → x.2.1 =
+        D.choiceKind b bp := by
+  intro x hx hm
+  have := List.all_eq_true.mp (hW.choice b bp) x hx
+  simpa [hm] using this
+
+/-- The station shapes are bonded paths, by the route certificate of the BF data
+(`BF.data_wf`, field `routes`). -/
+theorem shape_path (i : Fin 4) (b bp : Bool) :
+    PathOK ((installedData i false).slots b bp) = true := by
+  rw [installed_slots i]
+  exact pathOK_of_routeB _ b bp false _ _
+    (choice_kind_of_wf Tile.Construction.Select.Select.BF.data_wf b bp)
+    (Tile.Construction.Select.Select.BF.data_wf.routes b bp false)
+
+/-- The launch slot: `(-1,1,1)`, class `5` with value `s` on `-z`. -/
+theorem first_launch (i : Fin 4) (b bp : Bool) :
+    (((installedData i false).slots b bp)[0]?).map (fun x => (x.1, x.2.1.fzm)) =
+      some (pos (-1) 1 1, some (5, [Sel.s])) := by
+  rw [installed_slots i]
+  cases b <;> cases bp <;> decide +kernel
+
+end Tile.Construction.Select.BondGraph
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.SelectInput
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.SelectInput
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Select.Select Tile.Construction.Native.SelectClassifier
+
+open Tile.Construction.Labels.SelExhaustion
+
+open Tile.Construction.Select.BondGraph Tile.Construction.Orientation.SelectOccurrence
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock Data.stock Data.rows
+
+/-- A generic list search finds its unique satisfying member. No concrete
+list or decision table is evaluated. -/
+theorem find_unique {α : Type*} (p : α → Bool) (e : α) :
+    ∀ l : List α, e ∈ l → p e = true →
+      (∀ a, p a = true → a = e) → l.find? p = some e := by
+  intro l
+  induction l with
+  | nil => intro hm _ _; cases hm
+  | cons a l ih =>
+      intro hm hp hu
+      cases hpa : p a with
+      | false =>
+          have hm' : e ∈ l := by
+            rcases List.mem_cons.mp hm with he | he
+            · subst a
+              rw [hpa] at hp
+              cases hp
+            · exact he
+          simpa [List.find?_cons, hpa] using ih hm' hp hu
+      | true =>
+          have he : a = e := hu a hpa
+          subst a
+          simp only [List.find?_cons, hp]
+
+/-- The existing routeDirection search returns the actual unit direction.
+Injectivity is a coordinate argument, not a finite shape computation. -/
+theorem routeDirection_nbr (p : Position 3) (e : Direction 3) :
+    routeDirection p (nbr p e) = e := by
+  have hu : ∀ d : Direction 3, decide (nbr p d = nbr p e) = true → d = e := by
+    intro d hd
+    have heq : nbr p d = nbr p e := of_decide_eq_true hd
+    apply Direction.step_injective
+    funext axis
+    have h := congrFun heq axis
+    simp only [nbr, Position.translate_apply] at h
+    omega
+  have hf := find_unique (fun d : Direction 3 => decide (nbr p d = nbr p e)) e
+    (directions 3) (mem_directions e) (by simp) hu
+  unfold routeDirection
+  rw [hf] <;> rfl
+
+/-- The source route direction is characterized by any proved unit step. -/
+theorem routeDirection_eq_of_nbr (p q : Position 3) (e : Direction 3)
+    (h : nbr p e = q) : routeDirection p q = e := by
+  rw [← h]
+  exact routeDirection_nbr p e
+
+/-- Extract a consecutive pair from the pre-existing symbolic path fact. -/
+theorem path_pair : ∀ l : List Slot, PathOK l = true →
+    ∀ (j : Nat) (x y : Slot), l[j]? = some x → l[j + 1]? = some y →
+      ∃ e : Direction 3, bonded x y e = true := by
+  intro l
+  induction l with
+  | nil => intro _ j x y hx _; cases hx
+  | cons a rest ih =>
+      intro hp j x y hx hy
+      cases rest with
+      | nil =>
+          cases j with
+          | zero => simp at hy
+          | succ j => simp at hx
+      | cons b rest =>
+          change ((dirs.any fun e => bonded a b e) && PathOK (b :: rest)) = true at hp
+          simp only [Bool.and_eq_true] at hp
+          cases j with
+          | zero =>
+              have hax : a = x := Option.some.inj hx
+              have hby : b = y := Option.some.inj hy
+              subst a
+              subst b
+              obtain ⟨e, _, he⟩ := List.any_eq_true.mp hp.1
+              exact ⟨e, he⟩
+          | succ j =>
+              exact ih hp.2 j x y
+                (by simpa using hx) (by simpa using hy)
+
+/-- A bonded consecutive receiver has a nonblank face in the exact reverse
+routeDirection, including aliases between symbolic source classes. -/
+theorem bonded_receiver_input (x y : Slot) (e : Direction 3)
+    (hb : bonded x y e = true) :
+    y.2.1.face (routeDirection x.1 y.1).opposite ≠ none := by
+  simp only [bonded, Bool.and_eq_true, decide_eq_true_eq] at hb
+  obtain ⟨⟨hpos, hx⟩, hclass⟩ := hb
+  have hd : routeDirection x.1 y.1 = e := by
+    rw [hpos]
+    exact routeDirection_nbr x.1 e
+  rw [hd]
+  intro hy
+  cases hface : x.2.1.face e with
+  | none => simp [hface] at hx
+  | some ca => simp [hface, hy] at hclass
+
+/-- Four data constructors, without reducing any option list or source stock. -/
+theorem tab_installed (k : Fin 4) :
+    (tab k).base.data = installedData k false := by
+  fin_cases k <;> rfl
+
+/-- Every actual first occurrence receives the source launch label. -/
+theorem source_input_zero {k : Fin 4} (o : EvenOccurrence k) (hj : o.index = 0) :
+    o.sourceTile o.sourcePred = some (5, [o.row.s]) := by
+  have h0 : ((tab k).base.data.slots o.row.b o.row.bp)[0]? = some o.slot := by
+    simpa only [hj] using o.slot_at
+  have hh := first_launch k o.row.b o.row.bp
+  rw [← tab_installed k, h0] at hh
+  have hface : o.slot.2.1.fzm = some (5, [Sel.s]) :=
+    congrArg Prod.snd (Option.some.inj hh)
+  rw [o.sourcePred_zero hj]
+  change o.slot.2.1.fzm.map (fun f =>
+    (f.1, f.2.map (evalSel (tab k).base.data.keyOf o.row))) = some (5, [o.row.s])
+  rw [hface] <;> rfl
+
+/-- Every positive-index actual occurrence has its preceding shape bond. -/
+theorem preceding_bond {k : Fin 4} (o : EvenOccurrence k) (hj : o.index ≠ 0) :
+    ∃ e : Direction 3, bonded o.previous o.slot e = true := by
+  have hp := shape_path k o.row.b o.row.bp
+  rw [← tab_installed k] at hp
+  have hnext : ((tab k).base.data.slots o.row.b o.row.bp)[o.index - 1 + 1]? =
+      some o.slot := by
+    have hi : o.index - 1 + 1 = o.index := by omega
+    simpa only [hi] using o.slot_at
+  exact path_pair _ hp (o.index - 1) o.previous o.slot (o.previous_at hj) hnext
+
+/-- Every actual station occurrence has a nonblank designated native input.
+The actual source row is arbitrary; only its indexed shape is used. -/
+theorem source_input_nonblank {k : Fin 4} (o : EvenOccurrence k) :
+    o.sourceTile o.sourcePred ≠ none := by
+  by_cases hj : o.index = 0
+  · rw [source_input_zero o hj]
+    intro h
+    cases h
+  · obtain ⟨e, he⟩ := preceding_bond o hj
+    have hkind := bonded_receiver_input o.previous o.slot e he
+    have hpred : o.sourcePred = (routeDirection o.previous.1 o.slot.1).opposite := by
+      simp only [Occurrence.sourcePred, if_neg hj]
+    rw [← hpred] at hkind
+    obtain ⟨ca, hca⟩ := Option.ne_none_iff_exists'.mp hkind
+    change (o.slot.2.1.face o.sourcePred).map _ ≠ none
+    rw [hca]
+    intro h
+    cases h
+
+theorem source_input_exists {k : Fin 4} (o : EvenOccurrence k) :
+    ∃ l : Label, o.sourceTile o.sourcePred = some l :=
+  Option.ne_none_iff_exists'.mp (source_input_nonblank o)
+
+/-- Installed physical native input, with the existing renderer's exact label. -/
+theorem input_exists {k : Fin 4} (o : EvenOccurrence k) :
+    ∃ l : String, o.tile o.pred = some l := by
+  obtain ⟨l, hl⟩ := source_input_exists o
+  exact ⟨_, o.input_of_source l hl⟩
+
+end Tile.Construction.Orientation.SelectInput
+
+
+
+end
+
+-- source: Tile.Construction.Race.Labels
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Race.Labels
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Race.Race55Source (Role BaseLabel nativeTile)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock
+
+open Tile.Construction.Passes.Delay.DepositRepairInternal
+
+attribute [local irreducible] Tile.Construction.Labels.Inventory.r5Inventory
+    Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStrings
+      Tile.Construction.Passes.Delay.DepositRepairLabels.oldLengths
+      Tile.Construction.Passes.Delay.DepositRepairLabels.M
+
+attribute [local irreducible] E N starInventory
+
+/-- **The face law.** -/
+theorem raceTile_theta (j s : Fin 4) (r : Role) (d : Direction 3) :
+    raceTile j s r (theta j s d) = (nativeTile r d).map (raceLabel j s) := by
+  unfold raceTile theta raceLabel
+  rw [Tile.Construction.Frames.Frozen.tile_apply,
+      Tile.Construction.Family.FamNativeCentre.stringFamily_face]
+  simp only [Race55Source.rot, Equiv.symm_apply_apply, Option.map_map]
+  rfl
+
+end Tile.Construction.Race.Labels
+
+
+
+end
+
+-- source: Tile.Construction.Return.RetLabels
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Return.RetLabels
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Return.Generated (Label)
+
+open Tile.Construction.Return.RoleData (labelName)
+
+open Tile.Construction.Return.SourceDecomposition (stripDriver sourceName repairName)
+
+open Tile.Construction.Return.RetNativeJ (sideName)
+
+theorem stripDriver_eq_stripped (k : Label) : stripDriver (sourceName k) = stripped k :=
+  Tile.Construction.Seed.RootedNative.stripDriver_structural k
+
+theorem RetNs.append {ℓ : String} (h : RetNs ℓ) (x : String) : RetNs (ℓ ++ x) := by
+  unfold RetNs at *
+  rw [String.toList_append]
+  exact h.trans (List.prefix_append _ _)
+
+/-- Every stripped label other than the PRB climb (`0`), the centre (`1`) and the seed
+link (`289`) begins with `c43-r1-ret[`. -/
+theorem stripped_ret : ∀ k : Label, k.val ≠ 0 → k.val ≠ 1 → k.val ≠ 289 → RetNs (stripped k) := by
+  intro k n0 n1 n289
+  have hk := k.isLt
+  rw [← stripDriver_eq_stripped]
+  show RetNs (stripDriver (labelName k))
+  rw [Tile.Construction.Return.LabelShape.stripDriver_wire k (by omega) (by omega)]
+  exact RetNs.append (by decide +kernel) _
+
+section TextCertificates
+
+open String String.Slice String.Slice.Pattern String.Slice.Pattern.Model
+
+open Tile.Construction.Labels.StringReplaceCertificate
+
+end TextCertificates
+
+end Tile.Construction.Return.RetLabels
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdn.StationOrient
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdn.StationOrient
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Tdn.Station (northAfter returnAfter)
+
+open Tile.Construction.Passes.Tdn.StructJ (GLab spellG spellN tag entsN dirG allShapesN stationN orderedStationN nativeStationN outerBaseMoveN bridgeTileN northBridgeMovesN returnBridgeMovesN)
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent relabel relabelMove inLab inFace_some LL guidePieceL forkTileL MoveL)
+
+open Tile.Construction.Family.FOrientCore (OrientedBy Functional)
+
+theorem in_some (j : Pass) (p b : Bool) (en : Ent) (hen : en ∈ entsN p b) :
+    (strTile j p b en en.ind).isSome = true := by
+  have h := inFace_some ((allShapesN p b).ent en hen).1
+  simp only [strTile, relabel, h, Option.map_some, Option.isSome_some]
+
+end Tile.Construction.Passes.Tdn.StationOrient
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdn.RouteOrient
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdn.RouteOrient
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Lift.Lift1J (relabel)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR allE inLabR faces_all spellT roleTileL)
+
+open Tile.Construction.Passes.Tdm.RouteShear (ShearedRole)
+
+open Tile.Construction.Family.FOrientCore (OrientedBy Functional)
+
+theorem in_some (j : Pass) (p : Bool) (en : EntR) (hen : en ∈ allE) :
+    (rTile j p en en.ind).isSome = true := by
+  change ((en.t en.ind).map (spellT j p)).isSome = true
+  rw [Option.isSome_map]
+  exact (faces_all en hen).1
+
+end Tile.Construction.Passes.Tdn.RouteOrient
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdm.RouteRef
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdm.RouteRef
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdm.Core (Pass Mode)
+
+open Tile.Construction.Passes.Lift.Lift1J (relabel)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR tailForkTileR westTileR middleForkTileR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR allE inLabR faces_all roleTileU roleTileL baseTileL bridgeRoleL tailTileL lowerTileL headTileL clearAndSetL tile2R crossedL)
+
+open Tile.Construction.Passes.Tdm.RouteFamily (Role)
+
+open Tile.Construction.Passes.Tdm.RouteShear (ShearedRole Crossing)
+
+open Tile.Construction.Family.FOrientCore (OrientedBy)
+
+theorem in_some (j : Pass) (μ : Mode) (p : Bool) (en : EntR) (hen : en ∈ allE) :
+    (rTileM j μ p en en.ind).isSome = true := by
+  change ((en.t en.ind).map (spellTM j μ p)).isSome = true
+  rw [Option.isSome_map]
+  exact (faces_all en hen).1
+
+end Tile.Construction.Passes.Tdm.RouteRef
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdm.LabelDir
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdm.LabelDir
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdm.Core (Pass Mode)
+
+open Tile.Construction.Passes.Lift.Lift1J (LL Ent relabel inLab inFace_some)
+
+open Tile.Construction.Passes.Tdn.StructJ (GLab spellG spellN dirG tag entsN allShapesN)
+
+open Tile.Construction.Passes.Tdm.StationRef (spellM strTileM)
+
+open Tile.Construction.Passes.Tdm.SpellInj (phi castP modeStr NS)
+
+open Tile.Construction.Probe.SpellFaithful3 (CanonN NSN tagsN)
+
+open Tile.Construction.Family.FOrientCore (OrientedBy Functional)
+
+theorem in_some (jm : Pass) (μ : Mode) (p b : Bool) (en : Ent) (hen : en ∈ entsN p b) :
+    (strTileM jm μ p b en en.ind).isSome = true := by
+  have h := inFace_some ((allShapesN p b).ent en hen).1
+  simp only [strTileM, relabel, h, Option.map_some, Option.isSome_some]
+
+end Tile.Construction.Passes.Tdm.LabelDir
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.ProbeTailRouteChainTyped
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.ProbeTailRouteChainTyped
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailRouteChainWire
+
+open Tile.Construction.Prefix.NativeReturn (Pt toward)
+
+open Tile.Construction.Prefix.Stitch (ResetPhase points)
+
+open Tile.Construction.Prefix.Return (xm xp ym yp zm zp)
+
+theorem ioT_in (a : Direction 3) (wa : W) (outs : List (Direction 3 × W)) :
+    ioT a wa outs a = some wa := by simp [ioT]
+
+/-- The typed return tiles agree with their symbolic input/output normal forms. -/
+theorem ret_tile2_eq (a b : Direction 3) (wa wb : Tile.Construction.Prefix.Return.Port)
+    (hab : a ≠ b) (e : Direction 3) :
+    (Tile.Construction.Prefix.Return.tile2 a wa b wb e).map retW =
+      ioT a (retW wa) [(b, retW wb)] e := by
+  simp only [Tile.Construction.Prefix.Return.tile2, ioT, ioOut]
+  split_ifs <;> simp_all
+
+theorem ret_terminal_low (i : Fin 36) (e : Direction 3) (hi : i.val < 22) :
+    (Tile.Construction.Prefix.Return.typedFaces (.terminal i) e).map retW =
+      ioT (retInF (.terminal i)) (retInW (.terminal i))
+        (retOuts (.terminal i)) e := by
+  have hcases : i.val = 0 ∨ i.val = 1 ∨ i.val = 2 ∨ i.val = 3 ∨
+      i.val = 4 ∨ 5 ≤ i.val := by omega
+  rcases hcases with h | h | h | h | h | h
+  · have hi0 : i = ⟨0, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have hi1 : i = ⟨1, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have hi2 : i = ⟨2, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have hi3 : i = ⟨3, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have hi4 : i = ⟨4, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have h0 : i.val ≠ 0 := by omega
+    have h1 : i.val ≠ 1 := by omega
+    have h2 : i.val ≠ 2 := by omega
+    have h3 : i.val ≠ 3 := by omega
+    have h4 : i.val ≠ 4 := by omega
+    have h22 : i.val ≠ 22 := by omega
+    have h35 : i.val ≠ 35 := by omega
+    have h23 : ¬ 23 ≤ i.val := by omega
+    have hle4 : ¬ i.val ≤ 4 := by omega
+    have hle3 : ¬ i.val ≤ 3 := by omega
+    have hle21 : i.val ≤ 21 := by omega
+    simpa [Tile.Construction.Prefix.Return.typedFaces, Tile.Construction.Prefix.Return.terminalTile,
+      retInF, retInW, retOuts, retW, h0, h1, h2, h3, h4, h22, h35,
+      h23, hle4, hle3, hle21, hi, h] using
+      (ret_tile2_eq yp ym (.terminal i.val) (.terminal (i.val + 1))
+        (by decide) e)
+
+theorem ret_terminal_high (i : Fin 36) (e : Direction 3) (hi : 22 ≤ i.val) :
+    (Tile.Construction.Prefix.Return.typedFaces (.terminal i) e).map retW =
+      ioT (retInF (.terminal i)) (retInW (.terminal i))
+        (retOuts (.terminal i)) e := by
+  have hcases : i.val = 22 ∨ (23 ≤ i.val ∧ i.val < 34) ∨
+      i.val = 34 ∨ i.val = 35 := by
+    have := i.isLt
+    omega
+  rcases hcases with h | h | h | h
+  · have hi22 : i = ⟨22, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have h0 : i.val ≠ 0 := by omega
+    have h1 : i.val ≠ 1 := by omega
+    have h2 : i.val ≠ 2 := by omega
+    have h3 : i.val ≠ 3 := by omega
+    have h4 : i.val ≠ 4 := by omega
+    have h22 : i.val ≠ 22 := by omega
+    have h34 : i.val ≠ 34 := by omega
+    have h35 : i.val ≠ 35 := by omega
+    have hlt22 : ¬ i.val < 22 := by omega
+    have hle4 : ¬ i.val ≤ 4 := by omega
+    have hle3 : ¬ i.val ≤ 3 := by omega
+    have hle21 : ¬ i.val ≤ 21 := by omega
+    have hle33 : i.val ≤ 33 := by omega
+    have h23 : 23 ≤ i.val := h.1
+    simpa [Tile.Construction.Prefix.Return.typedFaces, Tile.Construction.Prefix.Return.terminalTile,
+      retInF, retInW, retOuts, retW, h0, h1, h2, h3, h4, h22, h34, h35,
+      hlt22, hle4, hle3, hle21, hle33, h23] using
+      (ret_tile2_eq zp zm (.terminal i.val) (.terminal (i.val + 1))
+        (by decide) e)
+  · have hi34 : i = ⟨34, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+  · have hi35 : i = ⟨35, by decide⟩ := Fin.ext h
+    subst i
+    revert e
+    decide +kernel
+
+theorem ret_typed_eq : ∀ (r : Tile.Construction.Prefix.Return.Role) (e : Direction 3),
+    (Tile.Construction.Prefix.Return.typedFaces r e).map retW =
+        ioT (retInF r) (retInW r) (retOuts r) e := by
+  intro r e
+  cases r with
+  | entrance i =>
+      simp only [Tile.Construction.Prefix.Return.typedFaces,
+          Tile.Construction.Prefix.Return.entranceTile,
+        Tile.Construction.Prefix.Return.tile2, retInF, retInW, retOuts, ioT, ioOut]
+      split_ifs <;> simp_all [Tile.Construction.Prefix.Return.tile2, retW]
+  | middle i =>
+      simp only [Tile.Construction.Prefix.Return.typedFaces,
+          Tile.Construction.Prefix.Return.middleTile,
+        Tile.Construction.Prefix.Return.tile2, retInF, retInW, retOuts, ioT, ioOut]
+      split_ifs <;> simp_all [Tile.Construction.Prefix.Return.tile2, retW]
+  | terminal i =>
+      by_cases hi : i.val < 22
+      · exact ret_terminal_low i e hi
+      · exact ret_terminal_high i e (by omega)
+  | fork =>
+      simp only [Tile.Construction.Prefix.Return.typedFaces,
+          Tile.Construction.Prefix.Return.forkTile,
+        retInF, retInW, retOuts, ioT, ioOut]
+      split_ifs <;> simp_all [retW]
+
+theorem seal_io_swap (a b : Direction 3) (wa wb : W)
+    (hab : a ≠ b) (e : Direction 3) :
+    (if e = b then some wb else if e = a then some wa else none) =
+      ioT a wa [(b, wb)] e := by
+  by_cases ha : e = a
+  · subst e
+    simp [ioT, ioOut, hab]
+  · by_cases hb : e = b
+    · subst e
+      simp [ioT, ioOut, Ne.symm hab]
+    · simp [ioT, ioOut, ha, hb]
+
+theorem seal_serial_typed_eq (p : Tile.Construction.Prefix.SealLN.Phase)
+    (i : Fin (Tile.Construction.Prefix.SealLN.points p).length) (e : Direction 3) :
+    (Tile.Construction.Prefix.SealLN.serialTile p i e).map sealW =
+      ioT (sInF p i) (sInW p i) [(sOutF p i, sOutW p i)] e := by
+  have hne : sInF p i ≠ sOutF p i := by
+    simpa only [sInF, sOutF, sPrev] using
+      Tile.Construction.Prefix.ProbeTailSealGeometryDirections.input_ne_output p i
+  have hnormal :
+      (Tile.Construction.Prefix.SealLN.serialTile p i e).map sealW =
+        (if e = sOutF p i then some (sOutW p i)
+         else if e = sInF p i then some (sInW p i) else none) := by
+    by_cases hnext : i.val + 1 < (Tile.Construction.Prefix.SealLN.points p).length
+    · simp only [Tile.Construction.Prefix.SealLN.serialTile, hnext, dif_pos,
+        sOutF, sOutW, sInF, sInW, sPrev]
+      split_ifs <;> rfl
+    · simp only [Tile.Construction.Prefix.SealLN.serialTile, hnext, dif_neg,
+        sOutF, sOutW, sInF, sInW, sPrev]
+      split_ifs <;> rfl
+  rw [hnormal]
+  exact seal_io_swap _ _ _ _ hne e
+
+/-- The retained seal tiles agree with their symbolic input/output normal forms. -/
+theorem seal_typed_eq : ∀ (r : Tile.Construction.Prefix.SealLN.Role) (e : Direction 3),
+    (Tile.Construction.Prefix.SealLN.typedFaces r e).map sealW =
+        ioT (sealInF r) (sealInW r) (sealOuts r) e := by
+  intro r e
+  cases r with
+  | cap i =>
+      by_cases hi : i.val = 0
+      · have hi0 : i = ⟨0, by decide⟩ := Fin.ext hi
+        subst i
+        revert e
+        decide +kernel
+      · simpa only [Tile.Construction.Prefix.SealLN.typedFaces,
+          Tile.Construction.Prefix.SealLN.capTile,
+          sealInF, sealInW, sealOuts, hi, false_and, ↓reduceIte] using
+          seal_serial_typed_eq .cap (Tile.Construction.Prefix.SealLN.capIndex i) e
+  | west i =>
+      exact seal_serial_typed_eq .west i e
+  | head i =>
+      exact seal_serial_typed_eq .head i e
+  | fork =>
+      revert e
+      decide +kernel
+
+end Tile.Construction.Prefix.ProbeTailRouteChainTyped
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.DelayIdleTerminal
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.DelayIdleTerminal
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.StructuralRouteGeometry
+
+open Tile.Construction.Passes.Delay.StructuralRoutePrefix
+
+open Tile.Construction.Passes.Delay.PrefixReceivers
+
+open Tile.Construction.Passes.Delay.DepositFBoundary
+
+open Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+
+open Tile.Construction.Passes.Delay.DepositRepairStock
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Passes.Delay.DepositRepairStock.N
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+
+theorem raw_input (μ : Mode) (p : Parity) (a : IdleState) :
+    raw μ p a (rawPred a) =
+      some (if (lastIndex a).val = 0 then .resetStart μ p (.live (keyOf a.val))
+        else prefixEdge μ p (keyOf a.val) ((lastIndex a).val-1)) :=
+  Tile.Construction.Passes.Delay.SerialClassifier.serialTile_incoming_face _ _ _ _ _ _
+
+theorem pred_nonblank (μ : Mode) (p : Parity) (a : IdleState) (j : Fin 4) :
+    source μ p a j (pred a j) ≠ none := by
+  simp only [source,pred,dlyRenderedTile_face,Equiv.symm_apply_apply,raw_input,
+    Option.map_some,ne_eq,Option.some_ne_none,not_false_eq_true]
+
+end Tile.Construction.Orientation.DelayIdleTerminal
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Gates
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Gates
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock
+
+open Tile.Construction.Orientation.Projection
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Platform.Construction.simulator
+
+theorem input_face (turn : Fin 4) :
+    Tile.Construction.Frames.FrozenBgate.frameKey turn (input turn) =
+      some (Tile.Construction.Frames.Frozen.label turn "c43-r1-RET:ret[D,gate]") :=
+  Tile.Construction.Frames.FrozenBgate.frameKey_input turn
+
+end Tile.Construction.Orientation.Gates
+
+
+
+end
+
+-- source: Tile.Construction.Return.RetContact
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Return.RetContact
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Return.Generated (Label inventoryTileAt)
+
+open Tile.Construction.Return.RetNativeJ (rotD fN)
+
+open Tile.Construction.Return.RetLabels
+
+open Tile.Construction.Return.RetRows
+
+open Tile.Construction.Race.Race55Source (BaseLabel Role nativeTile)
+
+open Tile.Construction.Race.Labels
+
+open Tile.Construction.Race.Spell
+
+open Tile.Construction.Passes.Delay.DepositRepairStock
+
+open Tile.Construction.Passes.Delay.DepositRepairInternal
+
+attribute [local irreducible] Tile.Construction.Labels.Inventory.r5Inventory
+    Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStrings
+      Tile.Construction.Passes.Delay.DepositRepairLabels.oldLengths
+      Tile.Construction.Passes.Delay.DepositRepairLabels.M
+
+attribute [local irreducible] E N starInventory
+
+theorem assign_inv (p : PState) (k e : ℕ) (h : Inv p.1) : Inv (assign p k e).1 := by
+  unfold assign
+  split
+  · rename_i hg
+    simp only [Bool.and_eq_true] at hg
+    intro j hj
+    by_cases hjk : j = k
+    · subst hjk; simpa using hg.2
+    · simp only [hjk, ↓reduceIte] at hj ⊢
+      exact h j hj
+  · exact h
+
+theorem foldl_assign_inv (i d : ℕ) : ∀ (l : List ℕ) (p : PState), Inv p.1 →
+    Inv (l.foldl (fun p k => if k = i then p else assign p k d) p).1
+  | [], _, h => h
+  | k :: l, p, h => by
+    rw [List.foldl_cons]
+    apply foldl_assign_inv i d l
+    split
+    · exact h
+    · exact assign_inv p k d h
+
+theorem visit_inv (p : PState) (i : ℕ) (h : Inv p.1) : Inv (visit p i).1 := by
+  unfold visit
+  generalize List.range 6 = ds
+  induction ds generalizing p with
+  | nil => exact h
+  | cons d ds ih =>
+    rw [List.foldl_cons]
+    apply ih
+    split
+    · exact h
+    · split
+      · exact h
+      · split
+        · exact h
+        · exact foldl_assign_inv i _ _ p h
+
+theorem propagate_inv : ∀ (n : ℕ) (p : PState), Inv p.1 → Inv (propagate n p)
+  | 0, p, h => h
+  | n + 1, (f, []), h => h
+  | n + 1, (f, i :: q), h => propagate_inv n _ (visit_inv (f, q) i h)
+
+theorem start_inv : Inv start.1 := by
+  intro j hj
+  by_cases h : j = 150
+  · subst h; decide +kernel
+  · simp [start, h] at hj
+
+theorem predList_face (k : ℕ) (h : predList.getD k 6 ≠ 6) : faceOn k (predList.getD k 6) =
+    true := by
+  have hk : k < 305 := by
+    by_contra hk
+    exact h (List.getD_eq_default _ _ (by
+      simp only [predList, List.length_map, List.length_range]
+      omega))
+  have he : predList.getD k 6 = propagate 400 start k := by
+    simp [predList, List.getD_eq_getElem?_getD, hk]
+  rw [he] at h ⊢
+  exact propagate_inv 400 start start_inv k h
+
+/-- **An assigned input face is nonblank** (by the propagation's own guard, no row walk). -/
+theorem predOf_face {i : ℕ} {p : Direction 3} (h : predOf i = some p) :
+    (inventoryTileAt i p).isSome = true := by
+  have hne : predList.getD i 6 ≠ 6 := by
+    intro h6
+    rw [predOf, h6] at h
+    cases h
+  have hf := predList_face i hne
+  unfold predOf at h
+  unfold faceOn at hf
+  rw [h] at hf
+  exact hf
+
+end Tile.Construction.Return.RetContact
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.EvenWire
+section
+
+set_option autoImplicit false
+
+set_option linter.constructorNameAsVariable false
+
+namespace Tile.Construction.Prefix.EvenWire
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailRouteChainWire (W spellW Tag tag num ofTag Incomparable preT)
+
+open Tile.Construction.Prefix.ProbeTailRouteChainTyped (ioT ioOut TW inF inW outs firstW finalW rInF rInW rOutF rOutW rPrev retW retInF retInW retOuts)
+
+open Tile.Construction.Prefix.ProbeTailRouteChainReceiver (Node recv nodeInF)
+
+open Tile.Construction.Prefix.Stitch (ResetPhase points)
+
+theorem spellE_firstW (p : ResetPhase) :
+    spellE (firstW p) = Tile.Construction.Prefix.Stitch.firstLabel p := by cases p <;> rfl
+
+theorem spellE_finalW (p : ResetPhase) :
+    spellE (finalW p) = Tile.Construction.Prefix.Stitch.finalLabel p := by cases p <;> rfl
+
+theorem spellE_rEdge (p : ResetPhase) (k : ℕ) :
+    spellE (.rEdge p k) = Tile.Construction.Prefix.Stitch.edge p k := rfl
+
+theorem spellE_retW (p : Tile.Construction.Prefix.Return.Port) :
+    spellE (retW p) = Tile.Construction.Prefix.Return.spellEven p := by cases p <;> rfl
+
+theorem producer_eq (p : ResetPhase) :
+    Tile.Construction.Prefix.Stitch.producer p = Tile.Construction.Prefix.WorkingReset.producer
+        p := by cases p <;> rfl
+
+theorem finalDirection_eq (p : ResetPhase) :
+    Tile.Construction.Prefix.Stitch.finalDirection p =
+        Tile.Construction.Prefix.WorkingReset.finalDirection p := by
+  cases p <;> rfl
+
+theorem reset_eq (p : ResetPhase) (i : Fin (points p).length) :
+    Tile.Construction.Prefix.Stitch.resetTile p i = spellTileE (TW (.inl (.inl ⟨p, i⟩))) := by
+  funext d
+  simp only [Tile.Construction.Prefix.Stitch.resetTile, spellTileE, TW, inF, inW, outs, ioT, ioOut,
+    rInF, rInW, rOutF, rOutW, rPrev, producer_eq, finalDirection_eq]
+  by_cases h : i.val + 1 < (points p).length
+  · simp only [h, ↓reduceDIte, ↓reduceIte]
+    split_ifs <;> simp_all [spellE_firstW, spellE_rEdge]
+  · simp only [h, ↓reduceDIte, ↓reduceIte]
+    split_ifs <;> simp_all [spellE_firstW, spellE_finalW, spellE_rEdge]
+
+theorem fork_eq (b : Bool) :
+    Tile.Construction.Prefix.Stitch.resetFork b = spellTileE (TW (.inl (.inr b))) := by
+  funext d
+  cases b <;>
+    simp only [Tile.Construction.Prefix.Stitch.resetFork, spellTileE, TW, inF, inW, outs, ioT,
+        ioOut,
+      Bool.false_eq_true, ↓reduceIte] <;> split_ifs <;> simp_all <;> rfl
+
+theorem ret_eq (r : Tile.Construction.Prefix.Return.Role) :
+    Tile.Construction.Prefix.Return.evenFaces r = spellTileE (TW (.inr (.inl r))) := by
+  funext e
+  show (Tile.Construction.Prefix.Return.typedFaces r e).map
+      Tile.Construction.Prefix.Return.spellEven = _
+  simp only
+      [spellTileE, TW, inF, inW,
+      outs, ← Tile.Construction.Prefix.ProbeTailRouteChainTyped.ret_typed_eq,
+    Option.map_map]
+  congr 1
+  funext p
+  exact (spellE_retW p).symm
+
+theorem faces_eq (r : Tile.Construction.Prefix.Stitch.StitchRole)
+    (c : Tile.Construction.Passes.Lift.ChainStock.Role)
+    (h : toChain r = some c) : Tile.Construction.Prefix.Stitch.faces r = spellTileE (TW c) := by
+  cases r with
+  | workingReset p i => cases h; exact reset_eq p i
+  | resetFork b => cases h; exact fork_eq b
+  | periodicReturn r => cases h; exact ret_eq r
+  | capReentry => cases h
+
+end Tile.Construction.Prefix.EvenWire
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Retention
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Retention
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock
+
+open Tile.Construction.Orientation.Projection
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+
+theorem source_input (source : Source) :
+    ∃ label : String, sourcePhysical source (sourcePred source) = some label := by
+  cases source with
+  | gate turn => exact ⟨_,Tile.Construction.Orientation.Gates.input_face turn⟩
+  | side side turn => exact ⟨_,Tile.Construction.Frames.FrozenBgateSides.key_input side turn⟩
+
+end Tile.Construction.Orientation.Retention
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.DelayRetained
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.DelayRetained
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.DepositProbeTailBoundary
+
+open Tile.Construction.Passes.Delay.DepositFBoundary
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock nonblank)
+
+open Tile.Construction.Orientation.DelayIdleTerminal (IdleState)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem tileRaw_idle (μ : Mode) (p : Parity) (a : IdleState) (j : Fin 4) :
+    tileRaw (.idle μ p a j) = Tile.Construction.Orientation.DelayIdleTerminal.source μ p a j := rfl
+
+theorem tileRaw_tailFork (μ : Mode) (p : Parity) (s : DState)
+    (hs : Tile.Construction.Passes.Delay.West.continuing (keyOf s) = true) (j : Fin 4) :
+    tileRaw (.tailFork μ p s hs j) =
+      dlyRenderedTile j (Tile.Construction.Passes.Delay.StructuralRouteContinuation.tailForkTile μ p
+          (keyOf s)) := rfl
+
+theorem tileRaw_travelLU (r : Fin 4) (μ : Mode) (p : Parity) :
+    tileRaw (.travelLU r μ p) = Tile.Construction.Passes.Delay.DepositTravelBoundary.renderedLU r μ
+        p := rfl
+
+theorem input_idle (μ : Mode) (p : Parity) (a : IdleState) (j : Fin 4) :
+    input (.idle μ p a j) = Tile.Construction.Orientation.DelayIdleTerminal.pred a j := rfl
+
+theorem input_tailFork (μ : Mode) (p : Parity) (s : DState)
+    (hs : Tile.Construction.Passes.Delay.West.continuing (keyOf s) = true) (j : Fin 4) :
+    input (.tailFork μ p s hs j) = (Tile.Construction.Family.FrameAction.standard String).rotDir j
+        xp := rfl
+
+theorem input_travelLU (r : Fin 4) (μ : Mode) (p : Parity) : input (.travelLU r μ p) = zm := rfl
+
+theorem tailFork_mem_fibre (μ : Mode) (p : Parity) (s : DState)
+    (hs : Tile.Construction.Passes.Delay.West.continuing (keyOf s) = true) (j : Fin 4) :
+    dlyRenderedTile j (Tile.Construction.Passes.Delay.StructuralRouteContinuation.tailForkTile μ p
+        (keyOf s)) ∈
+      starInventory.fibre ((Tile.Construction.Family.FrameAction.standard String).rotDir j xp)
+        (some (framedQuery (.tail μ p (keyOf s)) j)) := by
+  rw [Tile.Construction.Passes.Delay.DepositRepairFibres.continuing_tail_fibre j μ p s hs]
+  exact Finset.mem_singleton_self _
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .idle μ p a j => by
+      rw [tileRaw_idle, input_idle]
+      exact Option.isSome_iff_ne_none.mpr
+        (Tile.Construction.Orientation.DelayIdleTerminal.pred_nonblank μ p a j)
+  | .tailFork μ p s hs j => by
+      rw [tileRaw_tailFork, input_tailFork, (Tile.Construction.Family.Inventory.mem_fibre.mp
+          (tailFork_mem_fibre μ p s hs j)).2]
+      rfl
+  | .travelLU r μ p => by
+      rw [tileRaw_travelLU, input_travelLU,
+          Tile.Construction.Passes.Delay.DepositTravelBoundary.renderedLU_face r μ p]
+      rfl
+
+end Tile.Construction.Orientation.DelayRetained
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.GateContacts
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.GateContacts
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control
+
+open Tile.Construction.Passes.Delay.DepositRepairStock
+
+open Tile.Construction.Passes.Delay.DepositRepairInternal
+
+open Tile.Construction.Orientation.Projection
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Passes.Delay.DepositRepairStock.N
+      Tile.Construction.Platform.Construction.simulator
+
+theorem totalFrame_eq_add (side outer : Fin 4) :
+    Tile.Construction.Frames.FrozenBgateSides.totalFrame side outer = side + outer := rfl
+
+/-- Parameterized change of origin for the existing four-side theorem. -/
+theorem shifted_frame (turn : Fin 4) :
+    Tile.Construction.Frames.FrozenBgateSides.totalFrame (turn + 2) 2 = turn := by
+  have htwo : (2 : Fin 4) + 2 = 0 := rfl
+  rw [totalFrame_eq_add, add_assoc, htwo, add_zero]
+
+theorem shifted_turn (turn : Fin 4) : (2 : Fin 4) + (turn + 2) = turn := by
+  calc
+    (2 : Fin 4) + (turn + 2) = turn + ((2 : Fin 4) + 2) := by ac_rfl
+    _ = turn := by
+      rw [show (2 : Fin 4) + 2 = 0 from rfl, add_zero]
+
+/-- Closed owning-source theorem; no global stock computation is introduced. -/
+theorem owning_fibre (turn : Fin 4) :
+    (Tile.Construction.Family.Select.physicalFamily (Tile.Construction.Seed.MacroSeedLane.sideIdx
+        turn)).fibre zm
+      (some (launchLabel turn)) = {header turn} := by
+  have h := Tile.Construction.Family.GateClosed.owning_cbp_fibre (turn + 2)
+  -- Keep the complete dependent header projection behind a single function.
+  change (Tile.Construction.Family.Select.physicalFamily
+      (Tile.Construction.Seed.MacroSeedLane.sideIdx ((2 : Fin 4) + (turn + 2)))).fibre zm
+    (some (launchLabel (Tile.Construction.Frames.FrozenBgateSides.totalFrame (turn + 2) 2))) =
+      {header ((2 : Fin 4) + (turn + 2))} at h
+  rw [shifted_frame turn, shifted_turn turn] at h
+  exact h
+
+theorem header_input (turn : Fin 4) :
+    header turn zm = some (launchLabel turn) := by
+  have hm : header turn ∈
+      (Tile.Construction.Family.Select.physicalFamily (Tile.Construction.Seed.MacroSeedLane.sideIdx
+          turn)).fibre zm
+        (some (launchLabel turn)) := by
+    rw [owning_fibre]
+    exact Finset.mem_singleton_self _
+  exact (Tile.Construction.Family.Family.mem_fibre.mp hm).2
+
+end Tile.Construction.Orientation.GateContacts
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Heads
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Heads
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic
+
+open Tile.Construction.Prefix.PrefixStructuralReader Tile.Construction.Prefix.Spelling
+
+open Tile.Construction.Orientation.Projection
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Platform.Construction.simulator
+
+theorem base_input (parity : Bool) :
+    base parity zm = some (inputLabel parity) := by
+  change ((Tile.Construction.Prefix.Decrement.reader parity false) zm).map labelSpell = _
+  rw [Tile.Construction.Prefix.Decrement.reader_eq_raw] <;> rfl
+
+theorem rotation_zm (turn : Fin 4) :
+    (Tile.Construction.Family.FrameAction.dirPerm (Tile.Construction.Native.QT.rhoPow turn.val))
+        zm = zm := by
+  generalize Tile.Construction.Native.QT.rhoPow turn.val = q
+  cases q <;> rfl
+
+theorem inverse_rotation_zm (turn : Fin 4) :
+    (Tile.Construction.Family.FrameAction.dirPerm (Tile.Construction.Native.QT.rhoPow
+        turn.val)).symm zm = zm := by
+  apply (Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow turn.val)).injective
+  simpa only [Equiv.apply_symm_apply] using (rotation_zm turn).symm
+
+theorem input_face (parity : Bool) (turn : Fin 4) :
+    ordinaryHead parity turn zm =
+      some (Tile.Construction.Frames.Frozen.label turn (inputLabel parity)) := by
+  change (base parity ((Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow turn.val)).symm zm)).map
+    (Tile.Construction.Frames.Frozen.label turn) = _
+  rw [inverse_rotation_zm, base_input] <;> rfl
+
+end Tile.Construction.Orientation.Heads
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.RaceRet
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.RaceRet
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Race.Race55Source (Role nativeTile aIn sIn)
+
+open Tile.Construction.Return.Generated (inventoryTileAt)
+
+open Tile.Construction.Return.RetNativeJ (rotD fN)
+
+open Tile.Construction.Race.Labels (raceTile theta)
+
+open Tile.Construction.Return.RetContact (predOf)
+
+open Tile.Construction.Return.RetLabels (stripped tag)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock nonblank)
+
+/-- A label in the RET namespace `c43-r1-ret[` has byte `7` = `r`. -/
+theorem byte7_retNs {x : String} (h : Tile.Construction.Return.RetLabels.RetNs x) : byte7OK x =
+    true := by
+  obtain ⟨t, ht⟩ := h
+  have hl : ("c43-r1-ret[" : String).toList = ['c', '4', '3', '-', 'r', '1', '-', 'r', 'e', 't',
+      '['] := by
+    decide +kernel
+  unfold byte7OK
+  rw [← ht, hl]
+  rfl
+
+/-- **Every stripped RET label passes `byte7OK`**: the RET namespace by the label grammar
+(`Tile.Construction.Return.RetLabels.stripped_ret`), and three closed checks for the PRB climb
+(`0`), the centre (`1`) and the seed link (`289`). -/
+theorem byte7_stripped (c : Tile.Construction.Return.Generated.Label) : byte7OK (stripped c) =
+    true := by
+  by_cases h0 : c.val = 0
+  · have hc : c = (⟨0, by decide⟩ : Tile.Construction.Return.Generated.Label) := Fin.ext h0
+    rw [hc]
+    decide +kernel
+  by_cases h1 : c.val = 1
+  · have hc : c = (⟨1, by decide⟩ : Tile.Construction.Return.Generated.Label) := Fin.ext h1
+    rw [hc]
+    decide +kernel
+  by_cases h289 : c.val = 289
+  · have hc : c = (⟨289, by decide⟩ : Tile.Construction.Return.Generated.Label) := Fin.ext h289
+    rw [hc]
+    decide +kernel
+  exact byte7_retNs (Tile.Construction.Return.RetLabels.stripped_ret c h0 h1 h289)
+
+theorem in_row {i : ℕ} {p : Direction 3} (hp : predOf i = some p) :
+    ∃ c, inventoryTileAt i p = some c ∧ byte7OK (stripped c) = true := by
+  have hi := Tile.Construction.Return.RetContact.predOf_face hp
+  cases hc : inventoryTileAt i p with
+  | none => rw [hc] at hi; cases hi
+  | some c => exact ⟨c, rfl, byte7_stripped c⟩
+
+attribute [local irreducible] Tile.Construction.Labels.Inventory.r5Inventory
+    Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStrings
+      Tile.Construction.Passes.Delay.DepositRepairLabels.oldLengths
+      Tile.Construction.Passes.Delay.DepositRepairLabels.M
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairStock.E
+    Tile.Construction.Passes.Delay.DepositRepairStock.N starInventory
+
+attribute [local irreducible] Tile.Construction.Return.RetContact.retCheck
+
+theorem tileRaw_race (j s : Fin 4) (r : Role) (hr : Serial r)
+    (hmem : raceTile j s r ∈ starInventory.stock) : tileRaw (.race j s r hr hmem) =
+        raceTile j s r :=
+  rfl
+
+theorem tileRaw_ret (j s : Fin 4) (i : ℕ) (p : Direction 3) (hp : predOf i = some p)
+    (hmem : fN j s (inventoryTileAt i) ∈ starInventory.stock) :
+    tileRaw (.ret j s i p hp hmem) = fN j s (inventoryTileAt i) := rfl
+
+theorem input_race (j s : Fin 4) (r : Role) (hr : Serial r)
+    (hmem : raceTile j s r ∈ starInventory.stock) :
+    input (.race j s r hr hmem) = theta j s (din r) := rfl
+
+theorem input_ret (j s : Fin 4) (i : ℕ) (p : Direction 3) (hp : predOf i = some p)
+    (hmem : fN j s (inventoryTileAt i) ∈ starInventory.stock) :
+    input (.ret j s i p hp hmem) = rotD j s p := rfl
+
+/-- The input port of a serial role. -/
+theorem din_port (r : Role) (hr : Serial r) : ∃ b, nativeTile r (din r) = some b := by
+  cases r with
+  | fork p => exact absurd rfl (hr p)
+  | apex p k => exact ⟨_, (Tile.Construction.Race.Race55Source.nativeTile_some_iff _ _ _).mpr
+      (.apexIn p k)⟩
+  | claim => exact ⟨_, (Tile.Construction.Race.Race55Source.nativeTile_some_iff _ _ _).mpr .claimIn⟩
+  | start k => exact ⟨_, (Tile.Construction.Race.Race55Source.nativeTile_some_iff _ _ _).mpr
+      (.startIn k)⟩
+  | ain0 => exact ⟨_, (Tile.Construction.Race.Race55Source.nativeTile_some_iff _ _ _).mpr .ainIn⟩
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .race j s r hr hm => by
+      rw [tileRaw_race j s r hr hm, input_race j s r hr hm, Tile.Construction.Race.Labels.raceTile_theta]
+      obtain ⟨b, hb⟩ := din_port r hr
+      rw [hb]; rfl
+  | .ret j s i p hp hm => by
+      rw [tileRaw_ret j s i p hp hm, input_ret j s i p hp hm, Tile.Construction.Return.RetNativeJ.fN_face]
+      obtain ⟨c, hc, -⟩ := in_row hp
+      rw [hc]; rfl
+
+end Tile.Construction.Orientation.RaceRet
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Fup
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Fup
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Passes.Fup.Contact (fupTile R)
+
+open Tile.Construction.Passes.Fup.Check (predOf)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock nonblank)
+
+attribute [local irreducible] Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairStock.E
+    Tile.Construction.Passes.Delay.DepositRepairStock.N starInventory
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .fup _ _ _ _ _ _ h => h
+
+end Tile.Construction.Orientation.Fup
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Fan
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Fan
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Passes.Fan.Core
+
+open Tile.Construction.Family.OwnedCore (HeadIn)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock nonblank)
+
+open Tile.Construction.Family.OwnedFrame (turnJ tile_face)
+
+open Tile.Construction.Passes.Fan.SpellWord (fanTok bfTok)
+
+attribute [local irreducible] Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairStock.E
+    Tile.Construction.Passes.Delay.DepositRepairStock.N starInventory
+
+theorem fanTile_face (s : Fin 4) (t : PhysicalTile 3 Label) (d : Direction 3) :
+    fanTile s t (turnJ (Tile.Construction.Passes.Fan.String.outerFrame s) d) =
+      (t d).map fun g => Tile.Construction.Frames.Frozen.label
+          (Tile.Construction.Passes.Fan.String.outerFrame s)
+          (Tile.Construction.Passes.Fan.String.labelName s g) := by
+  unfold fanTile
+  rw [tile_face]
+  change ((t d).map (Tile.Construction.Passes.Fan.String.labelName s)).map _ = _
+  rw [Option.map_map]
+  rfl
+
+theorem input_label (s : Fin 4) (t : PhysicalTile 3 Label)
+    (ht : t ∈ Tile.Construction.Passes.Fan.String.ownFamily.stock) :
+    ∃ g, t (Tile.Construction.Passes.Fan.Orientation.input t) = some g :=
+  let ⟨g, hg, _⟩ := (Tile.Construction.Passes.Fan.Orientation.input_spec t ht).1
+  ⟨g, hg⟩
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .fan s t ht hm => by
+      obtain ⟨g, hg⟩ := input_label s t ht
+      have h1 : tileRaw (.fan s t ht hm) = fanTile s t := rfl
+      have h2 : input (.fan s t ht hm) = turnJ (Tile.Construction.Passes.Fan.String.outerFrame s)
+          (Tile.Construction.Passes.Fan.Orientation.input t) := rfl
+      rw [h1, h2]
+      simp only [fanTile_face, hg, Option.map_some, Option.isSome_some]
+
+end Tile.Construction.Orientation.Fan
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.SelectExtras
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.SelectExtras
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Select.Select Tile.Construction.Labels.SelExhaustion
+
+open Tile.Construction.Native.SelectClassifier
+
+open Tile.Construction.Orientation.Projection Tile.Construction.Orientation.SelectHeader
+
+open Tile.Construction.Passes.Delay.DepositRepairStock
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock Data.stock Data.rows
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Platform.Construction.simulator
+
+theorem source_input (key : Key) : sourceHead key ym = some (37, [keyCode key]) := rfl
+
+theorem input_face (k : Fin 4) (key : Key) :
+    tile k key (pred k) = some (inputLabel k key) := by
+  rw [tile, pred, render_face, source_input] <;> rfl
+
+end Tile.Construction.Orientation.SelectExtras
+
+
+
+end
+
+-- source: Tile.Construction.Prefix.EvenSealContact
+section
+
+set_option autoImplicit false
+
+set_option linter.constructorNameAsVariable false
+
+namespace Tile.Construction.Prefix.EvenSealContact
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Family.OwnedCore
+
+open Tile.Construction.Family.OwnedFamHeads
+
+open Tile.Construction.Family.OwnedFamGroupA
+
+open Tile.Construction.Family.OwnedFamGroupB
+
+open Tile.Construction.Family.OwnedFamRet
+
+open Tile.Construction.Family.OwnedFamCbp
+
+open Tile.Construction.Family.ProbeTailOwnForeign (drpStems q6dStems)
+
+open Tile.Construction.Family.OwnedFrame (turnJ tile_face)
+
+open Tile.Construction.Labels.SourceLabelGrammar (Closed)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+
+theorem typed_eq (r : SRole) :
+    Tile.Construction.Prefix.Lo3PrefixEven.sealTypedFaces r =
+        Tile.Construction.Prefix.SealLN.typedFaces (emb r) := by
+  cases r with
+  | cap i =>
+    funext e
+    have hidx : (⟨i.val + 15, by have := i.isLt; omega⟩ :
+        Fin (Tile.Construction.Prefix.SealLN.points .cap).length) =
+        Tile.Construction.Prefix.SealLN.capIndex ⟨i.val + 1, by have := i.isLt; omega⟩ :=
+      Fin.ext (by simp only [Tile.Construction.Prefix.SealLN.capIndex] <;> omega)
+    change Tile.Construction.Prefix.SealLN.serialTile .cap _ e =
+        Tile.Construction.Prefix.SealLN.capTile _ e
+    unfold Tile.Construction.Prefix.SealLN.capTile
+    rw [if_neg (by simp), if_neg (by simp), hidx]
+  | west i => rfl
+  | head i => rfl
+  | fork => rfl
+
+theorem sealTile_apply (r : SRole) (d : Direction 3) :
+    sealTile r d = (Tile.Construction.Prefix.SealLN.typedFaces (emb r) d).map
+        Tile.Construction.Prefix.Lo3PrefixEven.sealSpell := by
+  change (Tile.Construction.Prefix.Lo3PrefixEven.sealTypedFaces r d).map _ = _
+  rw [typed_eq]
+
+theorem tw_eq (r : SRole) (d : Direction 3) :
+    (Tile.Construction.Prefix.SealLN.typedFaces (emb r) d).map
+        Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealW =
+      Tile.Construction.Prefix.ProbeTailRouteChainTyped.TW (cr r) d :=
+  Tile.Construction.Prefix.ProbeTailRouteChainTyped.seal_typed_eq (emb r) d
+
+theorem in_sealW (r : SRole) : IsSealW (Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealInW
+    (emb r)) := by
+  cases r with
+  | cap i =>
+    simp only [emb, Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealInW,
+        Tile.Construction.Prefix.ProbeTailRouteChainTyped.sInW,
+      Tile.Construction.Prefix.SealLN.capIndex]
+    (try split_ifs) <;> trivial
+  | west i =>
+    simp only [emb, Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealInW,
+        Tile.Construction.Prefix.ProbeTailRouteChainTyped.sInW]
+    split_ifs <;> trivial
+  | head i =>
+    simp only [emb, Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealInW,
+        Tile.Construction.Prefix.ProbeTailRouteChainTyped.sInW]
+    split_ifs <;> trivial
+  | fork => trivial
+
+/-- A typed face of a retained role carrying a seal wire carries a seal port. -/
+theorem port_of_wire {r : SRole} {d : Direction 3}
+    {w : Tile.Construction.Prefix.ProbeTailRouteChainWire.W}
+    (hw : Tile.Construction.Prefix.ProbeTailRouteChainTyped.TW (cr r) d = some w) (hs : IsSealW w) :
+    ∃ p, Tile.Construction.Prefix.SealLN.typedFaces (emb r) d = some p ∧
+      Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealW p = w ∧ SealPort p := by
+  rw [← tw_eq] at hw
+  obtain ⟨p, hp, rfl⟩ := Option.map_eq_some_iff.mp hw
+  exact ⟨p, hp, rfl, hs⟩
+
+/-- The input face carries an interior seal port. -/
+theorem input_port (r : SRole) :
+    ∃ p, Tile.Construction.Prefix.SealLN.typedFaces (emb r) (sealIn r) = some p ∧ SealPort p := by
+  have hw : Tile.Construction.Prefix.ProbeTailRouteChainTyped.TW (cr r) (sealIn r) =
+      some (Tile.Construction.Prefix.ProbeTailRouteChainTyped.sealInW (emb r)) :=
+    Tile.Construction.Prefix.ProbeTailRouteChainTyped.ioT_in _ _ _
+  obtain ⟨p, hp, _, hs⟩ := port_of_wire hw (in_sealW r)
+  exact ⟨p, hp, hs⟩
+
+theorem input_face (r : SRole) : (sealTile r (sealIn r)).isSome = true := by
+  obtain ⟨p, hp, _⟩ := input_port r
+  rw [sealTile_apply, hp]; rfl
+
+end Tile.Construction.Prefix.EvenSealContact
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.EvenSplice
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.EvenSplice
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Family.OwnedFrame (turnJ tile_face)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock nonblank)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem tileRaw_stitch (turn : Fin 4) (r : Tile.Construction.Prefix.Stitch.StitchRole) :
+    tileRaw (.stitch turn r) = Tile.Construction.Prefix.EvenStitchRoles.frameRole turn r := rfl
+
+theorem tileRaw_eseal (turn : Fin 4) (r : Tile.Construction.Prefix.Lo3PrefixEven.SealRole) :
+    tileRaw (.eseal turn r) = Tile.Construction.Prefix.EvenSealContact.frameSeal turn r := rfl
+
+theorem input_stitch (turn : Fin 4) (r : Tile.Construction.Prefix.Stitch.StitchRole) :
+    input (.stitch turn r) = turnJ turn (Tile.Construction.Prefix.EvenStitchContact.roleIn r) := rfl
+
+theorem input_eseal (turn : Fin 4) (r : Tile.Construction.Prefix.Lo3PrefixEven.SealRole) :
+    input (.eseal turn r) = turnJ turn (Tile.Construction.Prefix.EvenSealContact.sealIn r) := rfl
+
+theorem stitch_in (r : Tile.Construction.Prefix.Stitch.StitchRole) :
+    (Tile.Construction.Prefix.Stitch.faces r (Tile.Construction.Prefix.EvenStitchContact.roleIn
+        r)).isSome = true := by
+  cases hc : Tile.Construction.Prefix.EvenWire.toChain r with
+  | some c =>
+    rw [Tile.Construction.Prefix.EvenWire.faces_eq r c hc]
+    change ((Tile.Construction.Prefix.ProbeTailRouteChainTyped.TW c
+        (Tile.Construction.Prefix.EvenStitchContact.roleIn r)).map
+      Tile.Construction.Prefix.EvenWire.spellE).isSome = true
+    have hin : Tile.Construction.Prefix.EvenStitchContact.roleIn r =
+        Tile.Construction.Prefix.ProbeTailRouteChainTyped.inF c := by
+      simp only [Tile.Construction.Prefix.EvenStitchContact.roleIn, hc]
+    rw [hin, show Tile.Construction.Prefix.ProbeTailRouteChainTyped.TW c
+        (Tile.Construction.Prefix.ProbeTailRouteChainTyped.inF c) =
+      some (Tile.Construction.Prefix.ProbeTailRouteChainTyped.inW c) from
+          Tile.Construction.Prefix.ProbeTailRouteChainTyped.ioT_in _ _ _]
+    rfl
+  | none =>
+    cases r with
+    | capReentry => decide +kernel
+    | _ => cases hc
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .stitch turn r => by
+      rw [tileRaw_stitch, input_stitch, Tile.Construction.Prefix.EvenStitchRoles.frameRole,
+          tile_face]
+      obtain ⟨l, hl⟩ := Option.isSome_iff_exists.mp (stitch_in r)
+      rw [hl]; rfl
+  | .eseal turn r => by
+      rw [tileRaw_eseal, input_eseal, Tile.Construction.Prefix.EvenSealContact.frameSeal, tile_face]
+      obtain ⟨l, hl⟩ :=
+          Option.isSome_iff_exists.mp (Tile.Construction.Prefix.EvenSealContact.input_face r)
+      rw [hl]; rfl
+
+end Tile.Construction.Orientation.EvenSplice
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Keyed
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Keyed
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Family.SelectKeyedRoute (Key Port Role Index sourceFaces)
+
+open Tile.Construction.Orientation.SelectKeyedFibre (renderKeyed)
+
+open Tile.Construction.Orientation.SelectKeyedRoles (inputPort pred)
+
+open Tile.Construction.Labels.SelExhaustion (σk)
+
+open Tile.Construction.Passes.Out.BtermLiftJ (inDir)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Select.Select.Data.stock Tile.Construction.Select.Select.Data.rows
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .keyed k idx => by
+      change (renderKeyed k idx (pred k idx)).isSome = true
+      rw [Tile.Construction.Orientation.SelectKeyedRoles.input_face]
+      rfl
+
+end Tile.Construction.Orientation.Keyed
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.GateSelect
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.GateSelect
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (pos)
+
+open Tile.Construction.Select.Select (Slot Label)
+
+open Tile.Construction.Labels.SelExhaustion (tab σk σk_symm)
+
+open Tile.Construction.Family.SelectKeyedRoute (Index Role Port Key sourceFaces incoming outgoing xp xm yp ym zp zm)
+
+open Tile.Construction.Orientation.SelectOccurrence (EvenOccurrence Occurrence)
+
+open Tile.Construction.Orientation.SelectKeyedFibre (renderKeyed)
+
+open Tile.Construction.Orientation.SelectKeyedRoles (inputPort)
+
+open Tile.Construction.Return.KeyedFibre (keyedLabel)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock)
+
+noncomputable section
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Select.Select.Data.stock Tile.Construction.Select.Select.Data.rows
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Passes.Delay.DepositRepairStock.N
+
+theorem input_exists : ∀ s : Src, ∃ l, tileRaw s (input s) = some l
+  | .gate s => Tile.Construction.Orientation.Retention.source_input s
+  | .header turn => ⟨_, Tile.Construction.Orientation.GateContacts.header_input turn⟩
+  | .station _ o => Tile.Construction.Orientation.SelectInput.input_exists o
+  | .extra k key => ⟨_, Tile.Construction.Orientation.SelectExtras.input_face k key⟩
+  | .keyed k key r => ⟨_, Tile.Construction.Orientation.SelectKeyedRoles.input_face k
+      ⟨false, key, r⟩⟩
+
+theorem hin (s : Src) : (tileRaw s (input s)).isSome = true := by
+  obtain ⟨l, hl⟩ := input_exists s
+  rw [hl]
+  rfl
+
+end
+
+end Tile.Construction.Orientation.GateSelect
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Head
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Head
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock ordinaryHead)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem hin (s : Src) : (tileRaw s (input s)).isSome = true := by
+  change (ordinaryHead s.1 s.2 zm).isSome = true
+  rw [Tile.Construction.Orientation.Heads.input_face]; rfl
+
+end Tile.Construction.Orientation.Head
+
+
+
+end
+
+-- source: Tile.Construction.Probe.ForwardChain
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Probe.ForwardChain
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.Source
+
+open Tile.Construction.Prefix.ProbeReader (Label physicalSpell labelSpell)
+
+open Tile.Construction.Probe.StationChain (FLink NonTerm)
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Prefix.ProbeTailRoutePt (cp)
+
+open Tile.Construction.Prefix.ProbeTailRouteProbeGeom
+
+open Tile.Construction.Probe.TailRouteProbeDecoder
+
+open Tile.Construction.FrameZero.ProbeTailRouteProbeChain
+
+open Tile.Construction.Probe.StationChain
+
+open Tile.Construction.Prefix.ProbeState (State step)
+
+open Tile.Construction.Prefix.ProbeReader (Parity Label transition rawTile readerPiece readerPos)
+
+open Tile.Construction.Prefix.ProbeStore (tile2 startTile startSecondTile bridgeStartTile northCornerTile northRunCount sourceStartY sourceStoreY storeX)
+
+open Tile.Construction.Prefix.ProbeStationShift (storeBridge returnBridge)
+
+open Tile.Construction.Prefix.ProbeNativeReturn (returnPoints evenReturnPoints oddReturnPoints)
+
+open Tile.Construction.Prefix.ProbeGuide (guideTile guidePiece thisPoint incoming outgoing)
+
+open Tile.Construction.Prefix.ProbeStation (forkTile stationPiece)
+
+noncomputable section
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+
+attribute [local irreducible] Tile.Construction.Platform.Construction.simulator
+    Tile.Construction.Platform.Construction.codeData
+
+variable {code : CanonicalTargetCode 2} {hcode : code.Valid} {hseed : code.seed.length = 1}
+
+/-- The source repair preserves every typed shared face other than its terminal reset port. -/
+theorem repaired_nonterm_face (t : PhysicalTile 3 Label) (e : Direction 3) (l : Label)
+    (hl : t e = some l) (hnt : NonTerm l) :
+    Tile.Construction.FrameZero.Probe.repair (physicalSpell t) e = some (labelSpell l) := by
+  have hs : physicalSpell t e = some (labelSpell l) := by
+    simp only [physicalSpell, hl, Option.map_some]
+  by_cases he : e = Tile.Checker.TreeStock.yp
+  · subst e
+    have hf : Tile.Construction.Prefix.InventoryRepair.terminalFork (physicalSpell t) = false := by
+      apply Bool.eq_false_iff.mpr
+      intro h
+      obtain ⟨-, p, hp⟩ :=
+        Tile.Construction.FrameZero.ProbeSemantics.terminalFork_physicalSpell_iff t |>.mp h
+      exact hnt p (Option.some.inj (hl.symm.trans hp))
+    simpa only [Tile.Construction.FrameZero.Probe.repair, hf, Bool.false_eq_true, ↓reduceIte] using
+        hs
+  · unfold Tile.Construction.FrameZero.Probe.repair
+    split_ifs
+    · simpa only [Tile.Construction.Prefix.InventoryRepair.sideZeroFork, if_neg he] using hs
+    · exact hs
+
+end
+
+end Tile.Construction.Probe.ForwardChain
+
+
+
+end
+
+-- source: Tile.Construction.Probe.Receivers
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Probe.Receivers
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+open Tile.Construction.Prefix.EvenSourceLabels (Closed)
+
+open Tile.Construction.Probe.TailOwnPlatform (Inv InstInv inst Absent Owner)
+
+open Tile.Construction.FrameZero.ProbeTailOwnFibre (turn Recv)
+
+open Tile.Construction.FrameZero.ProbeTailOwnClass (P5Cls)
+
+open Tile.Construction.FrameZero.ProbeTailOwnBase (oddLaunch evenLaunch)
+
+open Tile.Construction.Prefix.ProbeReader (Label labelSpell physicalSpell)
+
+open Tile.Construction.Probe.StationFaces (TS)
+
+open Tile.Construction.Probe.StationChain (NonTerm)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+      Tile.Construction.Passes.Delay.DepositRepairLabels.oldStrings
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldLengths
+      Tile.Construction.Passes.Delay.DepositRepairLabels.M
+
+/-- Every typed PROBE spelling is closed. -/
+theorem probe_closed (l : Label) : Closed (labelSpell l) :=
+  (Tile.Construction.Prefix.EvenSourceLabels.probeSpell_shaped l).2
+
+/-- A typed station face other than the terminal reset port keeps its framed closed spelling. -/
+theorem stile_face (j : Fin 4) (a : PhysicalTile 3 Label) (d : Direction 3) (l : Label)
+    (h : a d = some l) (hnt : NonTerm l) :
+    stile j a (turn j d) = some (Tile.Construction.Frames.Frozen.label j (labelSpell l)) :=
+  Tile.Construction.FrameZero.ProbeTailOwnFibre.inst_face j _ d _ (probe_closed l)
+    (Tile.Construction.Probe.ForwardChain.repaired_nonterm_face a d l h hnt)
+
+theorem reset_closed (g : Tile.Construction.Prefix.ProbeResetLN.Port) :
+    Closed (Tile.Construction.Prefix.ProbeResetLN.spell g) :=
+  (Tile.Construction.Prefix.EvenSourceLabels.resetSpell_shaped g).2
+
+/-- A typed reset face keeps its framed closed spelling. -/
+theorem rtile_face (j : Fin 4) (r : Tile.Construction.Prefix.ProbeResetLN.Role) (d : Direction 3)
+    (g : Tile.Construction.Prefix.ProbeResetLN.Port) (h :
+        Tile.Construction.Prefix.ProbeResetLN.typedFaces r d = some g) :
+    rtile j r (turn j d) = some (Tile.Construction.Frames.Frozen.label j
+        (Tile.Construction.Prefix.ProbeResetLN.spell g)) :=
+  Tile.Construction.FrameZero.ProbeTailOwnFibre.inst_face j _ d _ (reset_closed g)
+    (by simp only [Tile.Construction.Prefix.ProbeResetLN.faces, h, Option.map_some])
+
+end Tile.Construction.Probe.Receivers
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Probe
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Probe
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.FrameZero.ProbeTailOwnFibre (turn)
+
+open Tile.Construction.Prefix.ProbeReader (Label labelSpell)
+
+open Tile.Construction.Probe.StationFaces (TS inF)
+
+open Tile.Construction.Probe.ResetFaces (rIn)
+
+open Tile.Construction.Probe.Receivers (stile rtile)
+
+open Tile.Construction.Probe.Contact (StationChild ResetChild TerminalPort)
+
+open Tile.Construction.Prefix.ProbeResetLN (Role)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+/-- A decoded input label is never the terminal reset port. -/
+theorem nonterm_of_decoded {f : Direction 3} {l : Label} {x : PhysicalTile 3 Label}
+    (hd : Tile.Construction.Probe.TailRouteProbeDecoder.D f l = some x) :
+    Tile.Construction.Probe.StationChain.NonTerm l := by
+  intro q h
+  subst h
+  exact Tile.Construction.Probe.StationFaces.rs_not_decoded (l := .resetStart q .terminalKey)
+      trivial hd
+
+theorem input_label : ∀ s : Src, ∃ L, tileRaw s (input s) = some L
+  | .station j a ha => by
+      obtain ⟨l, hl, hd⟩ := Tile.Construction.Probe.StationFaces.in_face ha
+      exact ⟨_, Tile.Construction.Probe.Receivers.stile_face j a _ l hl (nonterm_of_decoded hd)⟩
+  | .reset j r _ hg => by
+      obtain ⟨g, hg'⟩ := Tile.Construction.Probe.ResetFaces.in_face r hg
+      exact ⟨_, Tile.Construction.Probe.Receivers.rtile_face j r _ g hg'⟩
+
+theorem hin (s : Src) : (tileRaw s (input s)).isSome = true := by
+  obtain ⟨L, hL⟩ := input_label s
+  rw [hL]; rfl
+
+end Tile.Construction.Orientation.Probe
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdm.RouteRegistration
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (yp ym)
+
+open Tile.Construction.Passes.Tdm.Core (Pass Mode)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdm.RouteRef (spellTM)
+
+open Tile.Construction.Passes.Tdm.SpellInj (phi castP modeStr)
+
+open Tile.Construction.Passes.Lift.SpellFaithful (NotShear Shallow)
+
+namespace ActualInput
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (MoveR setFaceR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (shiftedT crossedGlueT bridgeTileT bridgeMovesT beforeBridgeT afterBridgeT shearGoT shearMovesT)
+
+open Tile.Construction.Passes.Lift.LftCopyGrammar.RouteDomain (GoodLabel TileGood YNoLaunch AllGood RawGood)
+
+end ActualInput
+
+open Tile.Construction.Passes.Out.OutgoingSource
+
+open Tile.Simulation
+
+open Tile.Construction.Tower.History Tile.Construction.Prefix.Source
+
+open Tile.Construction.Passes.Out.OutgoingPassWriters
+
+variable {code : CanonicalTargetCode 2} {hcode : code.Valid} {hseed : code.seed.length=1}
+  {finish : (simulator code hcode hseed).State}
+  {history : SourceHistory code hcode hseed finish}
+
+attribute [local irreducible] SourcePiece.moves
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+      Tile.Construction.Passes.Delay.DepositRepairLabels.M
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Lift.Lift1J (Pt)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR serialTileR tailForkTileR westTileR middleForkTileR setFaceR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR eT eLo eW eH allE inLabR roleTileL roleTileU baseTileL bridgeRoleL crossedL tailTileL lowerTileL headTileL clearAndSetL tile2R)
+
+open Tile.Construction.Passes.Tdm.RouteFamily (Role)
+
+open Tile.Construction.Passes.Tdm.RouteShear (ShearedRole Crossing)
+
+open Tile.Construction.Passes.Out.OutgoingSource (WordVersion SourcePiece StringMove Occurrence plainTile)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+theorem actual_all (en : EntR) (hen : en ∈ actualE) : en∈allE :=
+  List.mem_append_left [Tile.Construction.Passes.Tdn.RouteJ.luE] hen
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR inLabR)
+
+open Tile.Construction.Passes.Tdm.RouteRef (spellTM rTileM)
+
+open Tile.Construction.Passes.Lift.SpellFaithful (NotShear Shallow)
+
+open Tile.Construction.Family.OwnedCore (StemIn HeadIn Sep)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent inLab inFace_some)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.StructJ (tag entsN allShapesN)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR inLabR)
+
+open Tile.Construction.Passes.Tdm.RouteRef (spellTM rTileM)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR inLabR)
+
+open Tile.Construction.Passes.Tdm.RouteRef (spellTM)
+
+open Tile.Construction.Passes.Lift.SpellFaithful (NotShear Shallow)
+
+open Tile.Construction.Family.OwnedCore Tile.Construction.Family.OwnedFamHeads
+
+open Tile.Construction.Family.OwnedFamGroupA Tile.Construction.Family.OwnedFamGroupB
+
+open Tile.Construction.Family.OwnedFamRet Tile.Construction.Family.OwnedFamCbp
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR inLabR)
+
+open Tile.Construction.Passes.Tdm.RouteRef (spellTM rTileM)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+      Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+namespace Tile.Construction.Passes.Tdm.RouteRegistration
+
+open Tile.ATAM Tile.Geometry Tile.Simulation
+
+open Tile.Construction.Passes.Tdm.Core (Pass)
+
+open Tile.Construction.Passes.Out.OutgoingSource Tile.Construction.Tower.History
+
+open Tile.Construction.Prefix.Source
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+      Tile.Construction.Passes.Delay.DepositRepairLabels.M
+
+variable {code : CanonicalTargetCode 2} {hcode : code.Valid} {hseed : code.seed.length=1}
+  {finish : (simulator code hcode hseed).State}
+  {history : SourceHistory code hcode hseed finish}
+
+end Tile.Construction.Passes.Tdm.RouteRegistration
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Tdn.RouteReceiving
+section
+
+set_option autoImplicit false
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+  Tile.Construction.Passes.Delay.DepositRepairStock.N
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent LL inLab inFace_some relabel)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR eT eLo eW eH allE inLabR roleTileL spellT)
+
+open Tile.Construction.Passes.Tdn.StructJ (tag entsN allShapesN spellN spellG)
+
+open Tile.Construction.Passes.Tdn.RouteOrient (rTile)
+
+theorem actual_all (en : EntR) (hen : en ∈ actualE) : en ∈ allE :=
+  Tile.Construction.Passes.Tdm.RouteRegistration.actual_all en hen
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (zm xp)
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Lift.Lift1J (LL Ent relabel inLab inFace_some readerTileL)
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.StructJ (GLab tag entsN allShapesN spellG)
+
+open Tile.Construction.Passes.Tdn.StationOrient (strTile)
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent LL inLab relabel)
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR inLabR spellT)
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Family.OwnedCore Tile.Construction.Family.OwnedFamHeads
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Lift.SpellFaithful (NotShear)
+
+open Tile.Construction.Family.OwnedCore
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Checker.TreeStock (zm)
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving.CatalogueComplement
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lift1RouteJ (LR)
+
+open Tile.Construction.Passes.Tdn.RouteJ (EntR inLabR spellT)
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Lift.SpellFaithful (NotShear Shallow)
+
+open Tile.Construction.Family.OwnedCore Tile.Construction.Family.OwnedFamHeads
+
+open Tile.Construction.Family.OwnedFamGroupA Tile.Construction.Family.OwnedFamGroupB
+
+open Tile.Construction.Family.OwnedFamRet Tile.Construction.Family.OwnedFamCbp
+
+end Tile.Construction.Passes.Tdn.RouteReceiving.CatalogueComplement
+
+namespace Tile.Construction.Passes.Tdn.RouteReceiving
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+end Tile.Construction.Passes.Tdn.RouteReceiving
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Tdm
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Tdm
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem frozen_face (f : Fin 4) (T : PhysicalTile 3 String) (d : Direction 3) :
+    Tile.Construction.Frames.Frozen.tile f T (Tile.Construction.Travel.TrvStationOrient.rot f d) =
+      (T d).map (Tile.Construction.Frames.Frozen.label f) := by
+  change Tile.Construction.Frames.Frozen.tile f T (Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow f.val) d) = _
+  rw [Tile.Construction.Frames.Frozen.tile_apply, Equiv.symm_apply_apply]
+
+theorem frozen_isSome (f : Fin 4) (T : PhysicalTile 3 String) (d : Direction 3) :
+    (Tile.Construction.Frames.Frozen.tile f T (Tile.Construction.Travel.TrvStationOrient.rot f
+        d)).isSome = (T d).isSome := by
+  rw [frozen_face, Option.isSome_map]
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .station f j mu p b en hen _ => by
+      change
+          (Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdm.StationRef.strTileM
+          j mu p b en)
+        (Tile.Construction.Travel.TrvStationOrient.rot f en.ind)).isSome = true
+      rw [frozen_isSome]
+      exact Tile.Construction.Passes.Tdm.LabelDir.in_some j mu p b en hen
+  | .route f j mu p en hen _ => by
+      change (Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdm.RouteRef.rTileM j
+          mu p en)
+        (Tile.Construction.Travel.TrvStationOrient.rot f en.ind)).isSome = true
+      rw [frozen_isSome]
+      exact Tile.Construction.Passes.Tdm.RouteRef.in_some j mu p en
+        (Tile.Construction.Passes.Tdm.RouteRegistration.actual_all en hen)
+
+namespace StationOwner
+
+open Tile.Construction.Family.OwnedCore
+
+open Tile.Construction.Passes.Lift.Lift1J (LL Ent relabel inLab inFace_some)
+
+open Tile.Construction.Passes.Tdn.StructJ (GLab tag entsN allShapesN)
+
+open Tile.Construction.Passes.Tdm.LabelDir (spellGM setP)
+
+open Tile.Construction.Passes.Tdm.StationRef (strTileM)
+
+open Tile.Construction.Probe.SpellFaithful3 (CanonN NSN)
+
+open Tile.Construction.Passes.Tdm.SpellInj (castP)
+
+attribute [local irreducible] Tile.Construction.Passes.Delay.DepositRepairLabels.oldStock
+
+end StationOwner
+
+end Tile.Construction.Orientation.Tdm
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Tdn
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Tdn
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core (Pass)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock nonblank)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem tileRaw_station (f : Fin 4) (j : Pass) (p b : Bool)
+    (en : Tile.Construction.Passes.Lift.Lift1J.Ent)
+    (hen : en ∈ Tile.Construction.Passes.Tdn.StructJ.entsN p b)
+    (hmem :
+        Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdn.StationOrient.strTile j
+        p b en) ∈ starInventory.stock) :
+    tileRaw (.station f j p b en hen hmem) =
+      Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdn.StationOrient.strTile j p
+          b en) := rfl
+
+theorem tileRaw_route (f : Fin 4) (j : Pass) (p : Bool)
+    (en : Tile.Construction.Passes.Tdn.RouteJ.EntR)
+    (hen : en ∈ Tile.Construction.Passes.Tdn.RouteReceiving.actualE)
+    (hmem : Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdn.RouteOrient.rTile j
+        p en) ∈ starInventory.stock) :
+    tileRaw (.route f j p en hen hmem) =
+      Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdn.RouteOrient.rTile j p
+          en) := rfl
+
+theorem input_station (f : Fin 4) (j : Pass) (p b : Bool)
+    (en : Tile.Construction.Passes.Lift.Lift1J.Ent)
+    (hen : en ∈ Tile.Construction.Passes.Tdn.StructJ.entsN p b)
+    (hmem :
+        Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdn.StationOrient.strTile j
+        p b en) ∈ starInventory.stock) :
+    input (.station f j p b en hen hmem) = Tile.Construction.Travel.TrvStationOrient.rot f en.ind :=
+        rfl
+
+theorem input_route (f : Fin 4) (j : Pass) (p : Bool)
+    (en : Tile.Construction.Passes.Tdn.RouteJ.EntR)
+    (hen : en ∈ Tile.Construction.Passes.Tdn.RouteReceiving.actualE)
+    (hmem : Tile.Construction.Frames.Frozen.tile f (Tile.Construction.Passes.Tdn.RouteOrient.rTile j
+        p en) ∈ starInventory.stock) :
+    input (.route f j p en hen hmem) = Tile.Construction.Travel.TrvStationOrient.rot f en.ind := rfl
+
+/-- A frame sends the source face `d` to the framed face `rot f d`, with the framed label. -/
+theorem frozen_face (f : Fin 4) (T : PhysicalTile 3 String) (d : Direction 3) :
+    Tile.Construction.Frames.Frozen.tile f T (Tile.Construction.Travel.TrvStationOrient.rot f d) =
+      (T d).map (Tile.Construction.Frames.Frozen.label f) := by
+  change Tile.Construction.Frames.Frozen.tile f T (Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow f.val) d) = _
+  rw [Tile.Construction.Frames.Frozen.tile_apply, Equiv.symm_apply_apply]
+
+/-- Framing preserves nonblankness of a face. -/
+theorem frozen_isSome (f : Fin 4) (T : PhysicalTile 3 String) (d : Direction 3) :
+    (Tile.Construction.Frames.Frozen.tile f T (Tile.Construction.Travel.TrvStationOrient.rot f
+        d)).isSome = (T d).isSome := by
+  rw [frozen_face, Option.isSome_map]
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .station f j p b en hen hm => by
+      rw [tileRaw_station f j p b en hen hm, input_station f j p b en hen hm, frozen_isSome]
+      exact Tile.Construction.Passes.Tdn.StationOrient.in_some j p b en hen
+  | .route f j p en hen hm => by
+      rw [tileRaw_route f j p en hen hm, input_route f j p en hen hm, frozen_isSome]
+      exact Tile.Construction.Passes.Tdn.RouteOrient.in_some j p en
+          (Tile.Construction.Passes.Tdn.RouteReceiving.actual_all en hen)
+
+section LaunchReceiver
+
+open Tile.Construction.Prefix.State Tile.Construction.Prefix.Transition
+
+open Tile.Construction.Prefix.PrefixStructuralReader
+
+open Tile.Construction.Prefix.Store Tile.Construction.Prefix.NativeReturn
+
+open Tile.Construction.Prefix.StationShift
+
+open Tile.Construction.Prefix.Station Tile.Construction.Prefix.Tail Tile.Construction.Prefix.Guide
+
+open Tile.Construction.Prefix.Spelling
+
+open Tile.Construction.Prefix.EvenStation
+
+end LaunchReceiver
+
+section LaunchExtras
+
+open Tile.Construction.Prefix.State Tile.Construction.Prefix.Transition
+
+open Tile.Construction.Prefix.PrefixStructuralReader
+
+open Tile.Construction.Prefix.Store Tile.Construction.Prefix.NativeReturn
+
+open Tile.Construction.Prefix.StationShift
+
+open Tile.Construction.Prefix.Station Tile.Construction.Prefix.Tail Tile.Construction.Prefix.Guide
+
+open Tile.Construction.Prefix.Spelling
+
+open Tile.Construction.Prefix.EvenStation
+
+end LaunchExtras
+
+section LaunchInstalled
+
+open Tile.Construction.Prefix.Spelling
+
+open Tile.Construction.Prefix.PrefixStructuralReader Tile.Construction.Prefix.State
+
+open Tile.Construction.Labels.Inventory (Fam)
+
+end LaunchInstalled
+
+namespace NP
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Seed.RootedNative (NoStartIn)
+
+section Lo
+
+end Lo
+
+set_option linter.unusedSimpArgs false
+
+namespace FLCTrv
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+section TRV
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRV
+
+section TRVStation
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvControl
+
+open Tile.Construction.Travel.TrvReader Tile.Construction.Travel.TrvStore Tile.Construction.Travel.TrvReturn Tile.Construction.Travel.TrvGuide Tile.Construction.Travel.TrvStation
+
+end TRVStation
+
+section TRVRoute
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRVRoute
+
+section DLY
+
+open Tile.Construction.Passes.Delay.Core
+
+end DLY
+
+end FLCTrv
+
+namespace FLCTdm
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdm.Core
+
+namespace TdmHard
+
+end TdmHard
+
+end FLCTdm
+
+namespace FLCTdn
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core
+
+namespace TdnStem
+
+end TdnStem
+
+end FLCTdn
+
+end NP
+
+namespace LftWalk
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Family.OwnedCore
+
+open Tile.Construction.Passes.Lift.Lft1Control
+
+open Tile.Construction.Passes.Lift.Lft1Spelling
+
+open Tile.Construction.Passes.Lift.Lft1Reader
+
+open Tile.Construction.Passes.Lift.Lft1Store
+
+open Tile.Construction.Passes.Lift.Lft1Return
+
+open Tile.Construction.Passes.Lift.Lft1Guide
+
+open Tile.Construction.Passes.Lift.Lft1Station
+
+open Tile.Construction.Passes.Lift.Lft1Route
+
+open Tile.Construction.Passes.Lift.Lft1Shear
+
+section Generic
+
+variable {P : String → Prop}
+
+variable (hsh : ∀ g k, P (shearLabel g k))
+
+include hsh
+
+end Generic
+
+end LftWalk
+
+namespace Z10BWalk
+
+open Tile.ATAM Tile.Geometry Tile.Simulation
+
+open Tile.Construction.Labels.Inventory (r5Inventory)
+
+open Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Seed.RootedNative (seedClosure seedLabel drpLabel XLabel)
+
+open Tile.Construction.Seed.ClosureZLabels (ZLabel)
+
+namespace Z10BT
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+section Drop
+
+open Tile.Construction.Prefix.DropSource
+
+end Drop
+
+end Z10BT
+
+end Z10BWalk
+
+section LaunchAway
+
+open Tile.Construction.Family.OwnedCore
+
+open Tile.Construction.Family.ProbeTailFSourceExclusion
+
+open Tile.Construction.Family.ProbeTailFSourceTransport
+
+open Tile.Construction.Family.F0TaggedCore
+
+end LaunchAway
+
+section LaunchReceiverFinal
+
+open Tile.Construction.Family.OwnedCore
+
+open Tile.Construction.Family.OwnedFamGroupA
+
+open Tile.Construction.Family.OwnedFamGroupB
+
+open Tile.Construction.Family.OwnedFamRet
+
+open Tile.Construction.Family.OwnedFamCbp
+
+end LaunchReceiverFinal
+
+open Tile.Construction.Passes.Fan.StructuralGuide (thisPoint prevPoint nextPoint toward)
+
+end Tile.Construction.Orientation.Tdn
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Lft
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Lft
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock)
+
+open Tile.Construction.Family.FOrientCore (OrientedBy)
+
+open Tile.Construction.Passes.Lift.LftCopyGrammar (RecvLft)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+
+theorem input_spec (s : Src) :
+    OrientedBy RecvLft s.2.val (input0 s) ∧ (s.2.val (input0 s)).isSome = true :=
+  Classical.choose_spec (Tile.Construction.Passes.Lift.LftCopyGrammar.lftFamily_oriented s.2.val
+      s.2.property)
+
+theorem hin (s : Src) : (tileRaw s (input s)).isSome = true := by
+  simp only [tileRaw,input,Tile.Construction.Frames.Frozen.tile_apply,rot,
+      Tile.Construction.Travel.TrvStationOrient.rot,
+    Equiv.symm_apply_apply,Option.isSome_map]
+  exact (input_spec s).2
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent ents relabel inLab tag spellG spellG2)
+
+open Tile.Construction.Passes.Lift.CopyFamily (Pass Mode identityState)
+
+open Tile.Construction.Passes.Lift.LftCopyGrammar (copyStationTile copyRouteTile)
+
+namespace Boundary
+
+end Boundary
+
+namespace Dead
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Family.OwnedCore Tile.Construction.Family.OwnedFamHeads
+
+open Tile.Construction.Family.OwnedFamGroupA Tile.Construction.Family.OwnedFamGroupB
+
+open Tile.Construction.Family.OwnedFamRet Tile.Construction.Family.OwnedFamCbp
+
+end Dead
+
+end Tile.Construction.Orientation.Lft
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.Delay
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.Delay
+
+noncomputable section
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.Control Tile.Construction.Passes.Delay.Core
+
+open Tile.Construction.Passes.Delay.StructuralRouteGeometry
+
+open Tile.Construction.Passes.Delay.StructuralRoutePrefix
+
+open Tile.Construction.Passes.Delay.StructuralRouteContinuation
+
+open Tile.Construction.Passes.Delay.StructuralRouteRoles
+
+open Tile.Construction.Passes.Delay.PrefixReceivers Tile.Construction.Passes.Delay.SegmentGeometry
+
+open Tile.Construction.Passes.Delay.HeadGeometry
+
+open Tile.Construction.Passes.Delay.Stage.J (refDly refDly_tileSet refDly_pos)
+
+open Tile.Construction.Passes.Delay.DepositFBoundary (dlyRenderedTile dlyRenderedTile_face)
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+
+theorem station_input_of_geometry (μ : Mode) (p : Parity) (s : DState) (b : Bool)
+    (i : Fin (stationList μ p s b).length) (d : Direction 3)
+    (h : nbr ((stationList μ p s b)[i.val]'i.isLt).1 d =
+      stationPrior μ p s b i) : stationInput μ p s b i = d :=
+  Tile.Construction.Orientation.SelectInput.routeDirection_eq_of_nbr _ _ _ h
+
+theorem station_route (μ : Mode) (p : Parity) (s : DState) (b : Bool) :
+    RouteOK refDly (canonicalIndex refDly.tileSet)
+      (Tile.Construction.Passes.Delay.StationRoute.stationInitial μ p s b false)
+      (stationList μ p s b) := by
+  have h := Tile.Construction.Passes.Delay.StationRoute.wholeStation_route
+    refDly refDly_tileSet refDly_pos μ p s b false
+  rw [Tile.Construction.Passes.Delay.StationRoute.wholeStation_template] at h
+  exact h
+
+theorem route_step_at {L : Type} [DecidableEq L]
+    (S : System 3 L) (index : PortIndex 3 L) (i : Nat) :
+    ∀ (A : Finset (Position 3)) (xs : List (PhysicalMove 3 L)),
+      RouteOK S index A xs → ∀ hi : i + 1 < xs.length,
+      ∃ d, LocalStepOK S index
+        (Tile.Construction.Passes.Delay.IndexedRoute.occupiedAfter A (xs.take i))
+        ⟨xs[i]'(by omega), d, xs[i + 1]'hi⟩ := by
+  induction i with
+  | zero =>
+      intro A xs route bound
+      cases xs with
+      | nil => simp at bound
+      | cons a xs =>
+          cases xs with
+          | nil => simp at bound
+          | cons b rest =>
+              simpa only [List.take_zero, Tile.Construction.Passes.Delay.IndexedRoute.occupiedAfter,
+                List.foldl_nil, Nat.zero_add, List.getElem_cons_succ,
+                List.getElem_cons_zero] using route.1
+  | succ i ih =>
+      intro A xs route bound
+      cases xs with
+      | nil => simp at bound
+      | cons a xs =>
+          cases xs with
+          | nil => simp at bound
+          | cons b rest =>
+              have hbound : i + 1 < (b :: rest).length := by
+                simp only [List.length_cons] at bound ⊢
+                omega
+              obtain ⟨d, step⟩ := ih (insert a.1 A) (b :: rest) route.2 hbound
+              refine ⟨d, ?_⟩
+              simpa only
+                  [List.take_succ_cons, Tile.Construction.Passes.Delay.IndexedRoute.occupiedAfter,
+                List.foldl_cons, List.getElem_cons_succ] using step
+
+theorem station_step (μ : Mode) (p : Parity) (s : DState) (b : Bool)
+    (i : Nat) (hi : i + 1 < (stationList μ p s b).length) :
+    ∃ d, LocalStepOK refDly (canonicalIndex refDly.tileSet)
+      (Tile.Construction.Passes.Delay.IndexedRoute.occupiedAfter
+        (Tile.Construction.Passes.Delay.StationRoute.stationInitial μ p s b false)
+        ((stationList μ p s b).take i))
+      ⟨(stationList μ p s b)[i]'(by omega), d,
+        (stationList μ p s b)[i + 1]'hi⟩ :=
+  route_step_at refDly (canonicalIndex refDly.tileSet) i _ _
+    (station_route μ p s b) hi
+
+theorem station_input_zero (μ : Mode) (p : Parity) (s : DState) (b : Bool)
+    (h : 0 < (stationList μ p s b).length) :
+    stationInput μ p s b ⟨0,h⟩ = zm := by
+  apply station_input_of_geometry
+  funext axis
+  fin_cases axis <;> rfl
+
+theorem station_input_of_step (μ : Mode) (p : Parity) (s : DState) (b : Bool)
+    (i : Nat) (hi : i + 1 < (stationList μ p s b).length)
+    (d : Direction 3) (A : Finset (Position 3))
+    (step : LocalStepOK refDly (canonicalIndex refDly.tileSet) A
+      ⟨(stationList μ p s b)[i]'(by omega), d,
+        (stationList μ p s b)[i + 1]'hi⟩) :
+    stationInput μ p s b ⟨i + 1,hi⟩ = d.opposite := by
+  apply station_input_of_geometry
+  have hn : i + 1 ≠ 0 := by omega
+  simp only [stationPrior, hn, dite_false, Nat.add_sub_cancel]
+  rw [← step.1, nbr_nbr_opposite]
+
+theorem station_hin (μ : Mode) (p : Parity) (s : DState) (b : Bool)
+    (i : Fin (stationList μ p s b).length) :
+    (((stationList μ p s b)[i.val]'i.isLt).2
+      (stationInput μ p s b i)).isSome = true := by
+  by_cases hz : i.val = 0
+  · have h0 : 0 < (stationList μ p s b).length := by have := i.isLt; omega
+    have he : i = ⟨0,h0⟩ := Fin.ext hz
+    subst i
+    rw [station_input_zero]
+    rfl
+  · have hi : i.val - 1 + 1 < (stationList μ p s b).length := by
+      have := i.isLt
+      omega
+    obtain ⟨d, step⟩ := station_step μ p s b (i.val - 1) hi
+    have hidx : i.val - 1 + 1 = i.val := by omega
+    have hin : stationInput μ p s b i = d.opposite := by
+      have h := station_input_of_step μ p s b (i.val - 1) hi d _ step
+      simpa only [hidx] using h
+    rw [hin]
+    have hm : ((stationList μ p s b)[i.val - 1 + 1]'hi).2 ∈
+        incomingTiles refDly ((stationList μ p s b)[i.val - 1]'(by omega)).2 d := by
+      rw [← indexedIncoming_eq_incomingTiles refDly
+        (canonicalIndex refDly.tileSet) (canonicalIndex_checkB refDly.tileSet)]
+      rw [step.2.2.1]
+      exact Finset.mem_singleton_self _
+    have he := (Tile.Construction.Native.RotatedRef.pos_bond_iff refDly.glue refDly_pos _ _).mp
+      (mem_incomingTiles.mp hm).2
+    have hsome : ((((stationList μ p s b)[i.val - 1 + 1]'hi).2)
+        d.opposite).isSome = true := by
+      rw [he.1]
+      exact he.2
+    simpa only [hidx] using hsome
+
+/-- The incoming face of a source serial tile is present, without naming its label. -/
+theorem serialTile_incoming_isSome (xs : List
+    Tile.Construction.Passes.Delay.SerialClassifier.Pt)
+    (producer : Tile.Construction.Passes.Delay.SerialClassifier.Pt) (incoming : Label)
+    (edge : Nat → Label) (finalPort : Option (Direction 3 × Label))
+    (i : Fin xs.length) :
+    (serialTile xs producer incoming edge finalPort i
+      (Tile.Construction.Passes.Fan.StructuralGuide.toward (point xs i)
+          (prior xs producer i))).isSome = true := by
+  rw [Tile.Construction.Passes.Delay.SerialClassifier.serialTile_incoming_face]
+  rfl
+
+theorem route_hin (μ : Mode) (p : Parity) (k : DKey) (r : Role k) :
+    (roleTile μ p k r (routeInput k r)).isSome = true := by
+  cases r with
+  | «prefix» i =>
+      exact serialTile_incoming_isSome (prefixPoints 31 0 k) (31,1,0)
+        (.resetStart μ p (.live k)) (prefixEdge μ p k) (prefixFinal μ p k) i
+  | tailFork h =>
+      simp only [roleTile, routeInput, tailForkTile]
+      simp
+  | lowerFirst h i =>
+      exact serialTile_incoming_isSome (lowerPoints 31 0 true) (31,8,5)
+        (.route μ p k (.lowerStart true)) (fun n => .route μ p k (.lowerEdge true n))
+        (some (xm, .west ⟨μ,p,k,.entrance⟩)) i
+  | lowerMiddle h i =>
+      exact serialTile_incoming_isSome (lowerPoints 31 0 false) (31,8,5)
+        (.route μ p k (.lowerStart false)) (fun n => .route μ p k (.lowerEdge false n))
+        (some (xm, .west ⟨μ,p,k,.entrance⟩)) i
+  | west h i =>
+      simp only
+          [roleTile, routeInput,
+          Tile.Construction.Passes.Delay.StructuralRouteContinuation.westTile,
+        Tile.Construction.Passes.Delay.West.westTile]
+      simp
+  | middleFork h =>
+      simp only [roleTile, routeInput, middleForkTile]
+      simp
+  | head h i =>
+      exact serialTile_incoming_isSome (headPoints (-1) 0) (-1,8,5)
+        (.route μ p k .upperStart) (fun n => .route μ p k (.headEdge n))
+        (some (zp, nextLaunch μ p k)) i
+
+theorem native_hin (s : NativeSrc) :
+    (nativeTile s (nativeInput s)).isSome = true := by
+  cases s with
+  | inl i => exact station_hin i.1.1 i.1.2.1 i.1.2.2.1 i.1.2.2.2 i.2
+  | inr i => exact route_hin i.1.1 i.1.2.1 (keyOf i.1.2.2.val) i.2
+
+namespace StationSupport
+
+open Tile.Construction.Passes.Delay.Reader Tile.Construction.Passes.Delay.Store
+
+open Tile.Construction.Passes.Delay.Return Tile.Construction.Passes.Delay.Station
+
+open Tile.Construction.Passes.Delay.Guide Tile.Construction.Passes.Delay.PassRouteRun
+
+open Tile.Construction.Passes.Delay.StoreRun
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (PortCover)
+
+end StationSupport
+
+namespace StationSupport
+
+open Tile.Construction.Passes.Delay.Reader Tile.Construction.Passes.Delay.Station
+
+end StationSupport
+
+namespace DecisionFork
+
+open Tile.Construction.Passes.Delay.DepositRepairStock
+
+open Tile.Construction.Passes.Delay.DepositRepairInternal
+
+open Tile.Construction.Passes.Delay.DepositFBoundary
+
+end DecisionFork
+
+namespace Travel
+
+open Tile.Construction.Passes.Delay.DepositTravelBoundary
+
+open Tile.Construction.Travel.TrvStationOrient (strTile)
+
+open Tile.Construction.Passes.Lift.Lift1J (Ent readerTileL)
+
+open Tile.Construction.Travel.J (entsT)
+
+open Tile.Construction.Travel.TrvControl (written)
+
+end Travel
+
+theorem hin : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .native j p => by
+      obtain ⟨g,hg⟩ := Option.isSome_iff_exists.mp (native_hin p.1)
+      change (dlyRenderedTile j (nativeTile p.1) (rot j (nativeInput p.1))).isSome = true
+      rw [dlyRenderedTile_face]
+      simp only [Equiv.symm_apply_apply, hg, Option.map_some, Option.isSome_some]
+  | .travelLU j μ p =>
+      Tile.Construction.Orientation.DelayRetained.hin (.travelLU j μ p)
+
+end
+
+end Tile.Construction.Orientation.Delay
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.OrientationCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.OrientationCertificate
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory)
+
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock ordinaryHead)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+      Tile.Construction.Passes.Delay.DepositRepairStock.N
+  Tile.Construction.Platform.Construction.simulator
+      Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam
+
+theorem hin_proof : ∀ s : Src, (tileRaw s (input s)).isSome = true
+  | .odd s => Tile.Construction.Orientation.OddCore.hin s
+  | .raceRet s => Tile.Construction.Orientation.RaceRet.hin s
+  | .fup s => Tile.Construction.Orientation.Fup.hin s
+  | .head s => Tile.Construction.Orientation.Head.hin s
+  | .even s => Tile.Construction.Orientation.EvenSplice.hin s
+  | .delay s => Tile.Construction.Orientation.DelayRetained.hin s
+  | .origin s => Tile.Construction.Orientation.Origin.hin s
+  | .probe s => Tile.Construction.Orientation.Probe.hin s
+  | .gateSelect s => Tile.Construction.Orientation.GateSelect.hin s
+  | .fan s => Tile.Construction.Orientation.Fan.hin s
+  | .keyed s => Tile.Construction.Orientation.Keyed.hin s
+  | .tdn s => Tile.Construction.Orientation.Tdn.hin s
+  | .tdm s => Tile.Construction.Orientation.Tdm.hin s
+  | .delayFull s => Tile.Construction.Orientation.Delay.hin s
+  | .lft s => Tile.Construction.Orientation.Lft.hin s
+
+end Tile.Construction.Orientation.OrientationCertificate
+
+
+
+end
+
+section
+open Tile in
+open Tile.Construction in
+open Tile.Construction.Orientation in
+open Tile.Construction.Orientation.OrientationCertificate in
+open Tile.ATAM in
+open Tile.Geometry in
+open Tile.Checker.FiniteSingletonTrace in
+open Tile.Checker.TreeStock in
+open Tile.Construction.Passes.Delay.DepositRepairStock (starInventory) in
+open Tile.Construction.Passes.Out.OutgoingSource.PaperStatic (nonblankStock ordinaryHead) in
+theorem solution :
+    ∀ s : Src, (tileRaw s (input s)).isSome = true :=
+  @Tile.Construction.Orientation.OrientationCertificate.hin_proof
+end

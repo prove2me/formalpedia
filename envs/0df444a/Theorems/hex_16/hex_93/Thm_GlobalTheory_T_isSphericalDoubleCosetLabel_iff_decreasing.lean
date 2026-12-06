@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_93.Thm_GlobalTheory_T_isSphericalDoubleCosetLabel_iff_decreasing
 -- name    : GlobalTheory.T.isSphericalDoubleCosetLabel_iff_decreasing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:40:54.160738+00:00
 -- url     : https://prove2.me/theorems/16935913-2a6f-59e6-b295-79a6a0ef4b45

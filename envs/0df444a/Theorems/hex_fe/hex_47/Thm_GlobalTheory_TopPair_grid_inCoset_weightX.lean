@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_47.Thm_GlobalTheory_TopPair_grid_inCoset_weightX
 -- name    : GlobalTheory.TopPair.grid_inCoset_weightX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:48.255513+00:00
 -- url     : https://prove2.me/theorems/fe47032e-d525-5fc8-b0ff-5e8169b7dbdd

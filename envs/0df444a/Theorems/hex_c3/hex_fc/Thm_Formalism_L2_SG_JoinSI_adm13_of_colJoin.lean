@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fc.Thm_Formalism_L2_SG_JoinSI_adm13_of_colJoin
 -- name    : Formalism.L2.SG.JoinSI.adm13_of_colJoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:51:32.364733+00:00
 -- url     : https://prove2.me/theorems/c3fc8187-701d-54a6-b30a-3fe077ad613d

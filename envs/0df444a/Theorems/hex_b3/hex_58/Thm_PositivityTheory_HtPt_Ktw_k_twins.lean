@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_58.Thm_PositivityTheory_HtPt_Ktw_k_twins
 -- name    : PositivityTheory.HtPt.Ktw.k_twins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:15:48.892149+00:00
 -- url     : https://prove2.me/theorems/b35829b7-3f82-57b1-981b-f867546dc897

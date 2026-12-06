@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ec.Thm_GlobalTheory_Mem_GroupLoc_Coords_cols_iff
 -- name    : GlobalTheory.Mem.GroupLoc.Coords.cols_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:19.569093+00:00
 -- url     : https://prove2.me/theorems/29ec8798-b836-5cbf-b0d1-e5d30db52020

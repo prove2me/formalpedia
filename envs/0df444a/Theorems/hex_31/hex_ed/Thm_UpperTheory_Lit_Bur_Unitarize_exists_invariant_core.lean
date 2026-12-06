@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ed.Thm_UpperTheory_Lit_Bur_Unitarize_exists_invariant_core
 -- name    : UpperTheory.Lit.Bur.Unitarize.exists_invariant_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:59.448206+00:00
 -- url     : https://prove2.me/theorems/31edd5df-5bc0-5d62-b372-0aad73346103

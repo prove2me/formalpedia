@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_31.Thm_GlobalTheory_SqCls_finite_cls_of_normed
 -- name    : GlobalTheory.SqCls.finite_cls_of_normed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:46.753477+00:00
 -- url     : https://prove2.me/theorems/0931dc97-a4b5-5515-a9ce-db59adc2cf4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_81.Thm_GlobalTheory_pointInputAwayFromTypePrimes
 -- name    : GlobalTheory.pointInputAwayFromTypePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:29.538308+00:00
 -- url     : https://prove2.me/theorems/bf81c9fa-2d7c-5384-b268-2532dc8e01c6

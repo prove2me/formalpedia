@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b6.Thm_GlobalTheory_T_rational_isometry_extends_local_isometry
 -- name    : GlobalTheory.T.rational_isometry_extends_local_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:30:43.141297+00:00
 -- url     : https://prove2.me/theorems/a0b63f0f-b151-5527-b5f3-b231ef0fff0b

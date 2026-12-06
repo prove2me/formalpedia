@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bb.Thm_GlobalTheory_HeisLineTheta_hasDerivAt_thetaSum_line
 -- name    : GlobalTheory.HeisLineTheta.hasDerivAt_thetaSum_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:42:37.294513+00:00
 -- url     : https://prove2.me/theorems/65bb68c3-35a3-5f3a-a8a4-9cb4467d8330

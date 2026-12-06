@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fe.Thm_GlobalTheory_GalLift_BaseDatum_deltaConj_base
 -- name    : GlobalTheory.GalLift.BaseDatum.deltaConj_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:28.817489+00:00
 -- url     : https://prove2.me/theorems/86fe7bad-007d-55e0-b3c5-71854f7a9e23

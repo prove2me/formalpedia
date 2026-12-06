@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_44.Thm_GlobalTheory_T_doubledUnitary_rational_eq_diagonalFixers_product
 -- name    : GlobalTheory.T.doubledUnitary_rational_eq_diagonalFixers_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:43.164421+00:00
 -- url     : https://prove2.me/theorems/ac44b1f9-db25-5ff5-b537-cd5233c1bae7

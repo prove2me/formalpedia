@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b8.Thm_GlobalTheory_FlagMod_LowRank_exists_eCh
 -- name    : GlobalTheory.FlagMod.LowRank.exists_eCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:53.243996+00:00
 -- url     : https://prove2.me/theorems/d8b867fc-5c3e-5d23-bd79-d99414d0199f

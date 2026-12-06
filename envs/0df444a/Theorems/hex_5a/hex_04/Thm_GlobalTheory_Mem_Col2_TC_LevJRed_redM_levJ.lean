@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_04.Thm_GlobalTheory_Mem_Col2_TC_LevJRed_redM_levJ
 -- name    : GlobalTheory.Mem.Col2.TC.LevJRed.redM_levJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:21.804413+00:00
 -- url     : https://prove2.me/theorems/5a04c88d-6b8d-5e59-9cd2-2f657c126cf7

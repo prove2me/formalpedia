@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_P2M_GlobalTheory_NL_SatPhiSpan_Qpow_mem__span_satM_8f8bbcc40559
 -- name    : P2M_GlobalTheory_NL_SatPhiSpan_Qpow_mem__span_satM_8f8bbcc40559
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:57.929868+00:00
 -- url     : https://prove2.me/theorems/0a2c488b-bc89-52d9-8afb-77d0732994f5

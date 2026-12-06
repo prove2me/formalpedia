@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_90.Thm_GlobalTheory_ThK_Dbl_det_ne_zero_of_sig
 -- name    : GlobalTheory.ThK.Dbl.det_ne_zero_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:17.99315+00:00
 -- url     : https://prove2.me/theorems/c2903145-8989-5c0d-8c2a-5f900ef9c7cb

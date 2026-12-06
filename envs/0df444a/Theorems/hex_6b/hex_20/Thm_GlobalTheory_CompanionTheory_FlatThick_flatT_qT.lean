@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_20.Thm_GlobalTheory_CompanionTheory_FlatThick_flatT_qT
 -- name    : GlobalTheory.CompanionTheory.FlatThick.flatT_qT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:03.709159+00:00
 -- url     : https://prove2.me/theorems/6b20826b-0284-566f-963a-4ad8116f7815

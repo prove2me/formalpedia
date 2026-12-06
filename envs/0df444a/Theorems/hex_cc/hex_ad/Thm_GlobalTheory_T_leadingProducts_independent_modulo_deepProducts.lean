@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ad.Thm_GlobalTheory_T_leadingProducts_independent_modulo_deepProducts
 -- name    : GlobalTheory.T.leadingProducts_independent_modulo_deepProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:51.494029+00:00
 -- url     : https://prove2.me/theorems/ccadd62a-f9a7-5b65-9b6e-92895ada422c

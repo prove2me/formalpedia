@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3d.Thm_Formalism_L2_FormalSeriesBounds_hypsSelf_main
 -- name    : Formalism.L2.FormalSeriesBounds.hypsSelf_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:15:12.917815+00:00
 -- url     : https://prove2.me/theorems/c23da504-3ea6-5cd1-aacf-92648002e4f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d9.Thm_GlobalTheory_T_riemannianHaarGauge_volume_unitaryGroup_eq
 -- name    : GlobalTheory.T.riemannianHaarGauge_volume_unitaryGroup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:39:41.27102+00:00
 -- url     : https://prove2.me/theorems/0cd904bc-4a3a-5504-8ac9-2f8ccc51f4ce

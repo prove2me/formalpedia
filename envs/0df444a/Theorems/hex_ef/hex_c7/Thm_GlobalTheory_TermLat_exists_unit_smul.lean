@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c7.Thm_GlobalTheory_TermLat_exists_unit_smul
 -- name    : GlobalTheory.TermLat.exists_unit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:09.456305+00:00
 -- url     : https://prove2.me/theorems/efc70ceb-bb20-5531-8f4d-db403235a01a

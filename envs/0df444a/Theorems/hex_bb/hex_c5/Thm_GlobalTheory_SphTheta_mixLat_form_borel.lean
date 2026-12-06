@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c5.Thm_GlobalTheory_SphTheta_mixLat_form_borel
 -- name    : GlobalTheory.SphTheta.mixLat_form_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:37.121877+00:00
 -- url     : https://prove2.me/theorems/bbc5b59f-e9e8-513a-aa17-46ca3d5307c6

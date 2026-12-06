@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3f.Thm_GlobalTheory_WildSetSQ_r_wild_diag
 -- name    : GlobalTheory.WildSetSQ.r_wild_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:29.084578+00:00
 -- url     : https://prove2.me/theorems/b23f0e9a-8b08-5099-820a-787d8ef9bbb0

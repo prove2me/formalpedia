@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_88.Thm_GlobalTheory_WeilLevel_eventually_invariant
 -- name    : GlobalTheory.WeilLevel.eventually_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:14.819085+00:00
 -- url     : https://prove2.me/theorems/a888ce3f-c323-5f78-9a3c-d7ce1e14ccfc

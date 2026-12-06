@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e5.Thm_GlobalTheory_h1f_generators_of_record
 -- name    : GlobalTheory.h1f_generators_of_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:15.343352+00:00
 -- url     : https://prove2.me/theorems/20e54fea-b1ac-5874-98db-29effd7097f1

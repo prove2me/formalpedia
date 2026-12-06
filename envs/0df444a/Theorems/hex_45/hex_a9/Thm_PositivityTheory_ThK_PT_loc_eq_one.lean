@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a9.Thm_PositivityTheory_ThK_PT_loc_eq_one
 -- name    : PositivityTheory.ThK.PT.loc_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:29.392762+00:00
 -- url     : https://prove2.me/theorems/45a974f0-b282-569f-b09a-ac2f1663eb16

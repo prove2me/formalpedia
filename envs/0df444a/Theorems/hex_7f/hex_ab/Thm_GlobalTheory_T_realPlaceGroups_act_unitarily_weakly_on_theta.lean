@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ab.Thm_GlobalTheory_T_realPlaceGroups_act_unitarily_weakly_on_theta
 -- name    : GlobalTheory.T.realPlaceGroups_act_unitarily_weakly_on_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:45:06.627828+00:00
 -- url     : https://prove2.me/theorems/7fab71c2-29c1-56c1-bf57-c632c17bc245

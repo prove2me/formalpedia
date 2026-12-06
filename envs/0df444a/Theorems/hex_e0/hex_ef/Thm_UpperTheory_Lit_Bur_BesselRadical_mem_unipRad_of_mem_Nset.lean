@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ef.Thm_UpperTheory_Lit_Bur_BesselRadical_mem_unipRad_of_mem_Nset
 -- name    : UpperTheory.Lit.Bur.BesselRadical.mem_unipRad_of_mem_Nset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:35.286937+00:00
 -- url     : https://prove2.me/theorems/e0ef1f94-baa9-5601-96a9-b8af98ac8744

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_GlobalTheory_InvTranspose_hasDiv_theta
 -- name    : GlobalTheory.InvTranspose.hasDiv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:30.935852+00:00
 -- url     : https://prove2.me/theorems/72537922-24c8-5871-9e45-62bec42ff869

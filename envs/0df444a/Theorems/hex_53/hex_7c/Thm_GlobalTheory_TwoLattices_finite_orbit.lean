@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7c.Thm_GlobalTheory_TwoLattices_finite_orbit
 -- name    : GlobalTheory.TwoLattices.finite_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:44.516172+00:00
 -- url     : https://prove2.me/theorems/537cf60e-7c3f-57cb-b96c-f04579c0206d

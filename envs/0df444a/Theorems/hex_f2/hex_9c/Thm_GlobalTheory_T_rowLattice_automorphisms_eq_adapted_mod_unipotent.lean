@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9c.Thm_GlobalTheory_T_rowLattice_automorphisms_eq_adapted_mod_unipotent
 -- name    : GlobalTheory.T.rowLattice_automorphisms_eq_adapted_mod_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:43.872427+00:00
 -- url     : https://prove2.me/theorems/f29cec2c-797f-556e-9d7b-27a55e31c59e

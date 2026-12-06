@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5c.Thm_Formalism_L2_Col_MfL_ne_bot
 -- name    : Formalism.L2.Col.MfL_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:52:51.766155+00:00
 -- url     : https://prove2.me/theorems/ce5c7a4a-ea49-5c3d-98d4-8affeda0dd23

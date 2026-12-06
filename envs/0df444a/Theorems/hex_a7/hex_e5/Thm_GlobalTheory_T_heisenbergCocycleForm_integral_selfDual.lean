@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e5.Thm_GlobalTheory_T_heisenbergCocycleForm_integral_selfDual
 -- name    : GlobalTheory.T.heisenbergCocycleForm_integral_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:23.132244+00:00
 -- url     : https://prove2.me/theorems/a7e5627f-7a79-578d-8cb3-480a4b9a064d

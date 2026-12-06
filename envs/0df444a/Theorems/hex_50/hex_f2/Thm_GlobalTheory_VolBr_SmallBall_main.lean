@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f2.Thm_GlobalTheory_VolBr_SmallBall_main
 -- name    : GlobalTheory.VolBr.SmallBall.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:59.70264+00:00
 -- url     : https://prove2.me/theorems/50f2e22d-34b6-5208-87c0-8a639480515c

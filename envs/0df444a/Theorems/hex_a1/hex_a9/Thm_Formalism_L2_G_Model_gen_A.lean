@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a9.Thm_Formalism_L2_G_Model_gen_A
 -- name    : Formalism.L2.G.Model.gen_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:07:21.504045+00:00
 -- url     : https://prove2.me/theorems/a1a9e6b1-4e29-5f2e-bbfa-79327293303d

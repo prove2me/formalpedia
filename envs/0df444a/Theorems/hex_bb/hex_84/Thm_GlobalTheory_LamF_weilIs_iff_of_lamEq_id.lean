@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_84.Thm_GlobalTheory_LamF_weilIs_iff_of_lamEq_id
 -- name    : GlobalTheory.LamF.weilIs_iff_of_lamEq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:53.024988+00:00
 -- url     : https://prove2.me/theorems/bb84d448-c138-533e-a6da-d4f8d296ceff

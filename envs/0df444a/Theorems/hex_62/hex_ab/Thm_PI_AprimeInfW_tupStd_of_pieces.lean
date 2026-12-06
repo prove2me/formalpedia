@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ab.Thm_PI_AprimeInfW_tupStd_of_pieces
 -- name    : PI.AprimeInfW.tupStd_of_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:22:22.159638+00:00
 -- url     : https://prove2.me/theorems/62ab9f86-8bc0-5d19-b5d0-94b3993f7aed

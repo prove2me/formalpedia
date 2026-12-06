@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_88.Thm_GlobalTheory_T_exists_unitary_piece_bounded_weights_of_quadratic
 -- name    : GlobalTheory.T.exists_unitary_piece_bounded_weights_of_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:49.016544+00:00
 -- url     : https://prove2.me/theorems/bd886072-c3e8-573a-af29-4edcc907d891

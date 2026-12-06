@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ad.Thm_PositivityTheory_ThK_PT_loc_algebraMap
 -- name    : PositivityTheory.ThK.PT.loc_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:16.820998+00:00
 -- url     : https://prove2.me/theorems/6ead9227-4f2e-5f4a-9666-7baf15d2cb79

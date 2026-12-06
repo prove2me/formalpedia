@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_75.Thm_GlobalTheory_PeriodSpaceCount_card_isometric_le
 -- name    : GlobalTheory.PeriodSpaceCount.card_isometric_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:34:16.548631+00:00
 -- url     : https://prove2.me/theorems/af75c676-7564-593a-8509-fa90bd614609

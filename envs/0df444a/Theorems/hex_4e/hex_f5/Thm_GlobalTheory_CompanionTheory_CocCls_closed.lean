@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f5.Thm_GlobalTheory_CompanionTheory_CocCls_closed
 -- name    : GlobalTheory.CompanionTheory.CocCls.closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:30:54.879639+00:00
 -- url     : https://prove2.me/theorems/4ef5a39b-283b-5b93-b834-e5698497a2b1

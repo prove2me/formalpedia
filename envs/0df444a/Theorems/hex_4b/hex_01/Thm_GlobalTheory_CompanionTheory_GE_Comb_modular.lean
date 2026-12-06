@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_01.Thm_GlobalTheory_CompanionTheory_GE_Comb_modular
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.modular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:03:18.11997+00:00
 -- url     : https://prove2.me/theorems/4b013a89-69d3-5082-91c6-bca8f11cb440

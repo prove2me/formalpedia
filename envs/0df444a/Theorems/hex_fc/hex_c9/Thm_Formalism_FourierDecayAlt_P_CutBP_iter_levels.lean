@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c9.Thm_Formalism_FourierDecayAlt_P_CutBP_iter_levels
 -- name    : Formalism.FourierDecayAlt.P.CutBP.iter_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:21:07.898957+00:00
 -- url     : https://prove2.me/theorems/fcc95399-a077-5a2d-91b7-a13798057d06

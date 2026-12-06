@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_40.Thm_GlobalTheory_CapFrame_qdet_frame_mem_invAlg
 -- name    : GlobalTheory.CapFrame.qdet_frame_mem_invAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:45.493853+00:00
 -- url     : https://prove2.me/theorems/0440e188-9b62-5ab3-95da-924a5bd77c5f

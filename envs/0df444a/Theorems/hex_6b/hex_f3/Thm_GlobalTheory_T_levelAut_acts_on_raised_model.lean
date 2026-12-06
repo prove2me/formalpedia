@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f3.Thm_GlobalTheory_T_levelAut_acts_on_raised_model
 -- name    : GlobalTheory.T.levelAut_acts_on_raised_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:07:58.467969+00:00
 -- url     : https://prove2.me/theorems/6bf35e0c-4858-55b4-801a-c7e916b295d4

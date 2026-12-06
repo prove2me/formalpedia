@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fb.Thm_PositivityTheory_Rg_BcB_F_U_UU_uWordOfU
 -- name    : PositivityTheory.Rg.BcB.F.U.UU.uWordOfU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:45.848588+00:00
 -- url     : https://prove2.me/theorems/e1fb958d-7fec-565e-a1e9-6fd39d21338c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_96.Thm_GlobalTheory_PsiOp_psi_exists
 -- name    : GlobalTheory.PsiOp.psi_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:06.762497+00:00
 -- url     : https://prove2.me/theorems/ba962799-a802-5c01-9b78-e84ad89cdba5

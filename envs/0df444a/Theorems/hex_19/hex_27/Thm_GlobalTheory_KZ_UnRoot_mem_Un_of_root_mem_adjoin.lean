@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_27.Thm_GlobalTheory_KZ_UnRoot_mem_Un_of_root_mem_adjoin
 -- name    : GlobalTheory.KZ.UnRoot.mem_Un_of_root_mem_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:38:02.553823+00:00
 -- url     : https://prove2.me/theorems/1927ee6c-9730-59f8-b0ad-a463a3c32ac4

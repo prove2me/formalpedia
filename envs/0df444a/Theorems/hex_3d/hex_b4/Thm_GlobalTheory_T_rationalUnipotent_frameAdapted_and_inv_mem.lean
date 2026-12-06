@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b4.Thm_GlobalTheory_T_rationalUnipotent_frameAdapted_and_inv_mem
 -- name    : GlobalTheory.T.rationalUnipotent_frameAdapted_and_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:34:44.124092+00:00
 -- url     : https://prove2.me/theorems/3db489a0-85f3-5531-8c49-11a20bae952e

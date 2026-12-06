@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9b.Thm_GlobalTheory_HL_GenericTerm_generic_terms
 -- name    : GlobalTheory.HL.GenericTerm.generic_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:42.446288+00:00
 -- url     : https://prove2.me/theorems/159bb022-0567-52b1-9a6f-c7230ee00a42

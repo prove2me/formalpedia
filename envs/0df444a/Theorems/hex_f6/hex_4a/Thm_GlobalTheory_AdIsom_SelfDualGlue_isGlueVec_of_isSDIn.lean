@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4a.Thm_GlobalTheory_AdIsom_SelfDualGlue_isGlueVec_of_isSDIn
 -- name    : GlobalTheory.AdIsom.SelfDualGlue.isGlueVec_of_isSDIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:00:00.049873+00:00
 -- url     : https://prove2.me/theorems/f64a9e8c-e446-508a-8d14-839480c5a040

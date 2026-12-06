@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fe.Thm_GlobalTheory_SmVec_sobCont_eq_zero_of_orbit
 -- name    : GlobalTheory.SmVec.sobCont_eq_zero_of_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:22.706027+00:00
 -- url     : https://prove2.me/theorems/04fe131a-9e1f-574d-bed4-3d0db6382d98

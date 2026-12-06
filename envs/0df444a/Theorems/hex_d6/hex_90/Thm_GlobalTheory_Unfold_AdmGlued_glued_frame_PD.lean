@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_90.Thm_GlobalTheory_Unfold_AdmGlued_glued_frame_PD
 -- name    : GlobalTheory.Unfold.AdmGlued.glued_frame_PD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:11.827041+00:00
 -- url     : https://prove2.me/theorems/d6903f97-c138-5d1d-85b6-19ab281fa262

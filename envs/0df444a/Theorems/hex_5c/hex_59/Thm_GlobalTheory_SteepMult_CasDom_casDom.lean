@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_59.Thm_GlobalTheory_SteepMult_CasDom_casDom
 -- name    : GlobalTheory.SteepMult.CasDom.casDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:28.839097+00:00
 -- url     : https://prove2.me/theorems/5c59d24f-f16f-5c88-93fe-75ad48b31e37

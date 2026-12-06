@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_52.Thm_PositivityTheory_Pf1_MbRank_ShiftVolumeBound_of_ais
 -- name    : PositivityTheory.Pf1.MbRank.ShiftVolumeBound.of_ais
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:19.606236+00:00
 -- url     : https://prove2.me/theorems/fa5227e8-da10-5e6d-915f-afa3be386466

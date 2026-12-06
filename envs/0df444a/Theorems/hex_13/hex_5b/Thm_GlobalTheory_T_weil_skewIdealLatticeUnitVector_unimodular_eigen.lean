@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5b.Thm_GlobalTheory_T_weil_skewIdealLatticeUnitVector_unimodular_eigen
 -- name    : GlobalTheory.T.weil_skewIdealLatticeUnitVector_unimodular_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:05.145399+00:00
 -- url     : https://prove2.me/theorems/135b2e9c-8931-5525-8a2c-b9f4539d1117

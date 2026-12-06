@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_28.Thm_GlobalTheory_DefU_admitted_exists_fin_mul_inf
 -- name    : GlobalTheory.DefU.admitted.exists_fin_mul_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:21:20.772566+00:00
 -- url     : https://prove2.me/theorems/4d283176-2342-552c-bcf0-2a84a28cf107

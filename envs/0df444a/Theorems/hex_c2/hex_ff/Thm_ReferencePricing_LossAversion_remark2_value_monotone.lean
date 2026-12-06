@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ff.Thm_ReferencePricing_LossAversion_remark2_value_monotone
 -- name    : ReferencePricing.LossAversion.remark2_value_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T08:34:01.796312+00:00
 -- url     : https://prove2.me/theorems/c2ff7813-c1cb-44ee-8f3e-055d71568e3d

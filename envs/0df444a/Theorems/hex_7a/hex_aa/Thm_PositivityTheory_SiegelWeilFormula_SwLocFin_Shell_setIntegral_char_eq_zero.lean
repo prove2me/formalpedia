@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_aa.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_setIntegral_char_eq_zero
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.setIntegral_char_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:03.357628+00:00
 -- url     : https://prove2.me/theorems/7aaa20ee-d5f3-53d4-ae32-77442cc0d660

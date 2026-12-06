@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3d.Thm_UpperTheory_WildA_cmbIop
 -- name    : UpperTheory.WildA.cmbIop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:22.685455+00:00
 -- url     : https://prove2.me/theorems/7f3d62b5-9945-56e2-8df9-8849c97447b2

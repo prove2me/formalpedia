@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_97.Thm_GlobalTheory_NegModel_exists_negModel_transfer
 -- name    : GlobalTheory.NegModel.exists_negModel_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:19:37.384628+00:00
 -- url     : https://prove2.me/theorems/75973903-009a-5f34-9c29-61fd271338e4

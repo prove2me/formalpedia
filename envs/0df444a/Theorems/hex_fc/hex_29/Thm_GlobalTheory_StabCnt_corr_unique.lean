@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_29.Thm_GlobalTheory_StabCnt_corr_unique
 -- name    : GlobalTheory.StabCnt.corr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:18:52.692962+00:00
 -- url     : https://prove2.me/theorems/fc29dc05-5c12-5fd4-9b31-fe7f8dc25f9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b1.Thm_GroundTheory_PAdicHodge_ACris_exists_theta_eq_sum_of_phi_iterate
 -- name    : GroundTheory.PAdicHodge.ACris.exists_theta_eq_sum_of_phi_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:32.351262+00:00
 -- url     : https://prove2.me/theorems/e7b15eb4-69ee-52d9-92d8-715986c178dc

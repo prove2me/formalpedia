@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ff.Thm_GlobalTheory_BSP_PairW_pow_sub_pow_mem_succ
 -- name    : GlobalTheory.BSP.PairW.pow_sub_pow_mem_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:48.738128+00:00
 -- url     : https://prove2.me/theorems/39ffaa3e-2f48-5048-bfbe-c4f07cdb5480

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e7.Thm_GlobalTheory_VB_IsProjCurve_bddAbove_subDegs_of_jointly_mono
 -- name    : GlobalTheory.VB.IsProjCurve.bddAbove_subDegs_of_jointly_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:51.866909+00:00
 -- url     : https://prove2.me/theorems/61e7d9d2-5c67-5930-92bc-e27af51ebbe2

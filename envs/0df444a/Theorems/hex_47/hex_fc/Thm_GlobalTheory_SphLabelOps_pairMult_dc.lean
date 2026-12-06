@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fc.Thm_GlobalTheory_SphLabelOps_pairMult_dc
 -- name    : GlobalTheory.SphLabelOps.pairMult_dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:29.320952+00:00
 -- url     : https://prove2.me/theorems/47fcc0d1-89c8-5a15-b757-af4e9d2bee72

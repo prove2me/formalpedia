@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cb.Thm_GlobalTheory_LogGrowth_logShift_lse
 -- name    : GlobalTheory.LogGrowth.logShift_lse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:38.214615+00:00
 -- url     : https://prove2.me/theorems/09cb94b1-c7be-56db-af28-d6fb25145be4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fb.Thm_GlobalTheory_NL_BaseField_N_eq
 -- name    : GlobalTheory.NL.BaseField.N_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:43.553481+00:00
 -- url     : https://prove2.me/theorems/2dfb4e7a-0b10-57f8-a9e1-2c2e5b9defe7

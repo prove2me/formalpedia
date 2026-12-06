@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e3.Thm_GlobalTheory_T_subquotient_principal_series_bound
 -- name    : GlobalTheory.T.subquotient_principal_series_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:00.711943+00:00
 -- url     : https://prove2.me/theorems/efe31a92-68c4-579a-9e28-e871370a7b58

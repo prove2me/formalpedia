@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a9.Thm_GlobalTheory_BSP_disc_zero_one
 -- name    : GlobalTheory.BSP.disc_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:32.413597+00:00
 -- url     : https://prove2.me/theorems/e6a94a1f-fd7c-51e4-adac-50db2d2b917a

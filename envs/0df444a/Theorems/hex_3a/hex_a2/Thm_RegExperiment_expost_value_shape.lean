@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a2.Thm_RegExperiment_expost_value_shape
 -- name    : RegExperiment.expost_value_shape
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:44:53.904455+00:00
 -- url     : https://prove2.me/theorems/3aa202ee-1fbe-4d2c-ae83-b967475f2b66

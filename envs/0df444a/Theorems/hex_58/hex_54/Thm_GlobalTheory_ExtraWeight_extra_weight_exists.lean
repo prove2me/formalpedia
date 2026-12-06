@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_54.Thm_GlobalTheory_ExtraWeight_extra_weight_exists
 -- name    : GlobalTheory.ExtraWeight.extra_weight_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:50:38.451371+00:00
 -- url     : https://prove2.me/theorems/58542581-1360-528e-905c-fbbd22ade319

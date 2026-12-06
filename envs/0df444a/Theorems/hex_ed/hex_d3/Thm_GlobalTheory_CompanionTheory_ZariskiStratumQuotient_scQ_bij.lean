@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d3.Thm_GlobalTheory_CompanionTheory_ZariskiStratumQuotient_scQ_bij
 -- name    : GlobalTheory.CompanionTheory.ZariskiStratumQuotient.scQ_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:51.836932+00:00
 -- url     : https://prove2.me/theorems/edd36574-fb15-5277-9785-4a5b905a3253

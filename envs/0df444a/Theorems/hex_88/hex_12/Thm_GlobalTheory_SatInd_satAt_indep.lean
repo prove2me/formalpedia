@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_12.Thm_GlobalTheory_SatInd_satAt_indep
 -- name    : GlobalTheory.SatInd.satAt_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:49:55.801584+00:00
 -- url     : https://prove2.me/theorems/8812c722-2cee-5f32-8ba4-dd9e3a66947d

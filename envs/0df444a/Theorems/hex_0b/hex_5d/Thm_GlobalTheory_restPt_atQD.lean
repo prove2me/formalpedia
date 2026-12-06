@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5d.Thm_GlobalTheory_restPt_atQD
 -- name    : GlobalTheory.restPt_atQD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:19.257585+00:00
 -- url     : https://prove2.me/theorems/0b5d3209-688e-5cde-84aa-a1e02c509e20

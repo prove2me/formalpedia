@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_84.Thm_GlobalTheory_T_singleBlock_doublingIntegral_value
 -- name    : GlobalTheory.T.singleBlock_doublingIntegral_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:25.888236+00:00
 -- url     : https://prove2.me/theorems/b1843077-feeb-5adb-8e61-6de903aaf9c6

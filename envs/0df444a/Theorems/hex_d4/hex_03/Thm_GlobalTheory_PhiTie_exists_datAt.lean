@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_03.Thm_GlobalTheory_PhiTie_exists_datAt
 -- name    : GlobalTheory.PhiTie.exists_datAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:14.891497+00:00
 -- url     : https://prove2.me/theorems/d403f54e-3e63-55df-abc0-945c8c93ea35

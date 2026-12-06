@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_00.Thm_GlobalTheory_ArchRec_PairTensor_exists_finiteDimensional_kill
 -- name    : GlobalTheory.ArchRec.PairTensor.exists_finiteDimensional_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:23.849136+00:00
 -- url     : https://prove2.me/theorems/1200fe8d-db27-5d76-a2f2-987b2708a539

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f2.Thm_GlobalTheory_ThK_Dbl_TC_exists_form
 -- name    : GlobalTheory.ThK.Dbl.TC.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:25.278914+00:00
 -- url     : https://prove2.me/theorems/a1f2f08a-1ab2-5b41-bcf7-93559de6cc65

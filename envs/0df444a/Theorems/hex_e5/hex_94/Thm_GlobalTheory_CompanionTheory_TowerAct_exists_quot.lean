@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_94.Thm_GlobalTheory_CompanionTheory_TowerAct_exists_quot
 -- name    : GlobalTheory.CompanionTheory.TowerAct.exists_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:59.492776+00:00
 -- url     : https://prove2.me/theorems/e5944e79-e9f4-56cf-847f-3f947868f09a

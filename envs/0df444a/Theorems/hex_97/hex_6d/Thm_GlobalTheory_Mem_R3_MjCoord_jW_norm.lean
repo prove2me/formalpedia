@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6d.Thm_GlobalTheory_Mem_R3_MjCoord_jW_norm
 -- name    : GlobalTheory.Mem.R3.MjCoord.jW_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:04.980481+00:00
 -- url     : https://prove2.me/theorems/976d19d1-b88b-5125-86a9-160e314fa290

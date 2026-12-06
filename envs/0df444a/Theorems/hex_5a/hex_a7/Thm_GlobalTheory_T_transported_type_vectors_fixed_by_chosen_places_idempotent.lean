@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a7.Thm_GlobalTheory_T_transported_type_vectors_fixed_by_chosen_places_idempotent
 -- name    : GlobalTheory.T.transported_type_vectors_fixed_by_chosen_places_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:49.960479+00:00
 -- url     : https://prove2.me/theorems/5aa77957-7d48-5ff3-81cb-a18c91ff5dd0

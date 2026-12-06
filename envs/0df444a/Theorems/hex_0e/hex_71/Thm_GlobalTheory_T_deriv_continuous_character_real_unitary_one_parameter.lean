@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_71.Thm_GlobalTheory_T_deriv_continuous_character_real_unitary_one_parameter
 -- name    : GlobalTheory.T.deriv_continuous_character_real_unitary_one_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:26.597009+00:00
 -- url     : https://prove2.me/theorems/0e71818f-afc9-5dd6-a0d9-130e5d348af7

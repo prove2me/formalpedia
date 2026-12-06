@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_69.Thm_GlobalTheory_ConjAtPlace_conjSrc_eq_of_cont
 -- name    : GlobalTheory.ConjAtPlace.conjSrc_eq_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:35.542514+00:00
 -- url     : https://prove2.me/theorems/2e690163-d8ce-536a-bdee-b2df638f4048

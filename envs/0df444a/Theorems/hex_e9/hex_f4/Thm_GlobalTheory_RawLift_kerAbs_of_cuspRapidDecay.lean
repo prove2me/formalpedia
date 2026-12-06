@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f4.Thm_GlobalTheory_RawLift_kerAbs_of_cuspRapidDecay
 -- name    : GlobalTheory.RawLift.kerAbs_of_cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:46:35.735959+00:00
 -- url     : https://prove2.me/theorems/e9f45c3f-3e30-54d4-92ab-94bfa56b1d0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fe.Thm_GlobalTheory_InertNbr_exists_supp_globLat
 -- name    : GlobalTheory.InertNbr.exists_supp_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:35:01.967466+00:00
 -- url     : https://prove2.me/theorems/e0fecae7-dfae-5b2d-ae97-19fec4d2369e

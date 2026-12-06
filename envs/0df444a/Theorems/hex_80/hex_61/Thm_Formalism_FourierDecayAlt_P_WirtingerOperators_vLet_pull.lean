@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_61.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_vLet_pull
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.vLet_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:17:13.981057+00:00
 -- url     : https://prove2.me/theorems/80619c59-765e-5e35-ac6e-280120e5f6cb

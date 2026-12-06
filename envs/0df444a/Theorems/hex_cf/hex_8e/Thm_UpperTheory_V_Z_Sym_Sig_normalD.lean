@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8e.Thm_UpperTheory_V_Z_Sym_Sig_normalD
 -- name    : UpperTheory.V.Z.Sym.Sig.normalD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:55.948925+00:00
 -- url     : https://prove2.me/theorems/cf8ee30e-fc46-59de-800b-73c1a6f3b55c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_66.Thm_GlobalTheory_T_exists_norm_torsionSum_shortestVector_eq
 -- name    : GlobalTheory.T.exists_norm_torsionSum_shortestVector_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:58:19.134013+00:00
 -- url     : https://prove2.me/theorems/656658d9-140a-59ed-b391-90979370d275

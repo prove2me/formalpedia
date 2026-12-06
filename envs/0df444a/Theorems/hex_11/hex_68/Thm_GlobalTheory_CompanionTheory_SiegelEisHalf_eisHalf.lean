@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_68.Thm_GlobalTheory_CompanionTheory_SiegelEisHalf_eisHalf
 -- name    : GlobalTheory.CompanionTheory.SiegelEisHalf.eisHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:39.834488+00:00
 -- url     : https://prove2.me/theorems/116800d6-7ff9-5332-bf18-8db6e37ebf22

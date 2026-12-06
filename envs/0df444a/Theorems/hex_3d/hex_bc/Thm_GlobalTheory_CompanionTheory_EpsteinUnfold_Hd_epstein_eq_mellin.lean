@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bc.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_epstein_eq_mellin
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.epstein_eq_mellin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:53:20.397809+00:00
 -- url     : https://prove2.me/theorems/3dbc8ec1-1a2c-5c9c-9470-c0317d226c9a

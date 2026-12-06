@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MartOT.Curtain.theorem_1_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-05T05:06:48.857079+00:00
 -- url     : https://prove2.me/submissions/544741ee-763d-474a-90a2-90bf88564318
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e0.hex_ac.Def_MartOT_Var_Setting

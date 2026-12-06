@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d0.Thm_GlobalTheory_HerrExtUnit_over_Ks
 -- name    : GlobalTheory.HerrExtUnit.over_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:00.470048+00:00
 -- url     : https://prove2.me/theorems/f0d0afbb-70c8-5dbc-a277-de34d95af8cd

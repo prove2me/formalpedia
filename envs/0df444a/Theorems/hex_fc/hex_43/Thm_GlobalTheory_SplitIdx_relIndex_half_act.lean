@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_43.Thm_GlobalTheory_SplitIdx_relIndex_half_act
 -- name    : GlobalTheory.SplitIdx.relIndex_half_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:47.628324+00:00
 -- url     : https://prove2.me/theorems/fc437ca4-e0b3-5635-871b-acc8f03a8f15

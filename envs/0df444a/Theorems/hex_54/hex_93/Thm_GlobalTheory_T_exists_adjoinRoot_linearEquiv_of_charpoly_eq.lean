@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_93.Thm_GlobalTheory_T_exists_adjoinRoot_linearEquiv_of_charpoly_eq
 -- name    : GlobalTheory.T.exists_adjoinRoot_linearEquiv_of_charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:50.006875+00:00
 -- url     : https://prove2.me/theorems/54938420-8072-56d3-baf4-95208d2052a5

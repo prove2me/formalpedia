@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_GlobalTheory_TopSteps_FinSummandJumps_finsum_multV_neg
 -- name    : GlobalTheory.TopSteps.FinSummandJumps.finsum_multV_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:55.547492+00:00
 -- url     : https://prove2.me/theorems/72531224-8de8-5626-86d2-3dbf69ed1df8

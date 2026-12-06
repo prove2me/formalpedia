@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_18.Thm_GlobalTheory_ThKill_th_kills_Fplus_discrete
 -- name    : GlobalTheory.ThKill.th_kills_Fplus_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:48:06.562293+00:00
 -- url     : https://prove2.me/theorems/4a181a00-8938-5994-8715-a64ef6e32f92

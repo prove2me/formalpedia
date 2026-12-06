@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6e.Thm_GlobalTheory_NL_BaseField_rings_mem
 -- name    : GlobalTheory.NL.BaseField.rings_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:02:20.931302+00:00
 -- url     : https://prove2.me/theorems/7a6e14a8-1631-5a3f-bd1f-4331543c2873

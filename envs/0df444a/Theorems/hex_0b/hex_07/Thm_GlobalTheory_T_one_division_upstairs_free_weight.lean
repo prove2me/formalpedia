@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_07.Thm_GlobalTheory_T_one_division_upstairs_free_weight
 -- name    : GlobalTheory.T.one_division_upstairs_free_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:12.849125+00:00
 -- url     : https://prove2.me/theorems/0b07e693-56f2-5afd-8cfd-bde88525e3cb

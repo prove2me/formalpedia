@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_99.Thm_GlobalTheory_Mem_Col2_TC_FvChart_fvTie_of_car
 -- name    : GlobalTheory.Mem.Col2.TC.FvChart.fvTie_of_car
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:24:29.175258+00:00
 -- url     : https://prove2.me/theorems/4199b0fe-9e8e-5260-8fb1-2a9d54a0e30e

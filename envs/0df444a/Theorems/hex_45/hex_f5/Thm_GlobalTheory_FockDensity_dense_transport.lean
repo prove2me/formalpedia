@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f5.Thm_GlobalTheory_FockDensity_dense_transport
 -- name    : GlobalTheory.FockDensity.dense_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:55.282348+00:00
 -- url     : https://prove2.me/theorems/45f5cf7c-c5b4-5a85-940f-7f20e6afea47

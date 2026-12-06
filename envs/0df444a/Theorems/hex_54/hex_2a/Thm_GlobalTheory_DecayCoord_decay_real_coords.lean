@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2a.Thm_GlobalTheory_DecayCoord_decay_real_coords
 -- name    : GlobalTheory.DecayCoord.decay_real_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:49.870667+00:00
 -- url     : https://prove2.me/theorems/542a334f-eb1d-527e-ab28-9861993b75b6

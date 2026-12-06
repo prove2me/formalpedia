@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_29.Thm_GlobalTheory_MatchRigid_map_eq
 -- name    : GlobalTheory.MatchRigid.map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:45:37.635152+00:00
 -- url     : https://prove2.me/theorems/e22955f0-cf7f-52c3-a9ce-7d0c5ba0f091

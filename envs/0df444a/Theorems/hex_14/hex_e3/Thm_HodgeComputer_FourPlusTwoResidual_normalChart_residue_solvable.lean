@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e3.Thm_HodgeComputer_FourPlusTwoResidual_normalChart_residue_solvable
 -- name    : HodgeComputer.FourPlusTwoResidual.normalChart_residue_solvable
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-11-07T03:51:40.29667+00:00
 -- url     : https://prove2.me/theorems/14e31792-5e53-4d39-89a0-9b2d0ef8c54e

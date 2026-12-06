@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ce.Thm_PositivityTheory_ThK_PT_actsW
 -- name    : PositivityTheory.ThK.PT.actsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:44.503755+00:00
 -- url     : https://prove2.me/theorems/cdce8215-0831-54f1-9c1a-14de1c78d87d

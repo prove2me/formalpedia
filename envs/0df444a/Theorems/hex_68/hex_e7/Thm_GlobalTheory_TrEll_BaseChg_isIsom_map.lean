@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e7.Thm_GlobalTheory_TrEll_BaseChg_isIsom_map
 -- name    : GlobalTheory.TrEll.BaseChg.isIsom_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:03.680259+00:00
 -- url     : https://prove2.me/theorems/68e768b3-b943-59ad-8cde-5a0c9291a49b

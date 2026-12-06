@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b2.Thm_GlobalTheory_T_moduli_finite_surjective_over_generic_family
 -- name    : GlobalTheory.T.moduli_finite_surjective_over_generic_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:43.341154+00:00
 -- url     : https://prove2.me/theorems/a2b2dc5a-5ab0-5265-892a-c667ac9c6481

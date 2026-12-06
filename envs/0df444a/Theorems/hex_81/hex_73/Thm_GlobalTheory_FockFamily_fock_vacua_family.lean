@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_73.Thm_GlobalTheory_FockFamily_fock_vacua_family
 -- name    : GlobalTheory.FockFamily.fock_vacua_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:16.672636+00:00
 -- url     : https://prove2.me/theorems/81730a00-c821-5669-b218-84660685bf79

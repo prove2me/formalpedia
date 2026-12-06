@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_32.Thm_CrystallineSemistableComparison_HT_HomP_b_sq
 -- name    : CrystallineSemistableComparison.HT.HomP.b_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:24:51.555538+00:00
 -- url     : https://prove2.me/theorems/013208f2-2456-542a-abb6-40a6d2e6d142

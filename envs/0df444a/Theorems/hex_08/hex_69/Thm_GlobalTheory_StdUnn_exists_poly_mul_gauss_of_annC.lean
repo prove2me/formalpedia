@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_69.Thm_GlobalTheory_StdUnn_exists_poly_mul_gauss_of_annC
 -- name    : GlobalTheory.StdUnn.exists_poly_mul_gauss_of_annC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:08:56.819057+00:00
 -- url     : https://prove2.me/theorems/0869440a-5f97-5ee0-b066-a7a02545c29c

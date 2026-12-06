@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2c.Thm_GlobalTheory_FormalPic_fpull_smallPull
 -- name    : GlobalTheory.FormalPic.fpull_smallPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:38.52324+00:00
 -- url     : https://prove2.me/theorems/9d2c3df2-e8f3-57ec-abca-bf9eed205deb

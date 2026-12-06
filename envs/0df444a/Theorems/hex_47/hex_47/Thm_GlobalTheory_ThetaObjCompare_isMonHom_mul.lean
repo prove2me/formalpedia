@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_47.Thm_GlobalTheory_ThetaObjCompare_isMonHom_mul
 -- name    : GlobalTheory.ThetaObjCompare.isMonHom_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:45.781371+00:00
 -- url     : https://prove2.me/theorems/47474de8-ffff-57a9-b105-e8303d022ff4

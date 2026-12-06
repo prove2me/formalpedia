@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a3.Thm_GlobalTheory_ThetaLevelMove_actLev_mem_th
 -- name    : GlobalTheory.ThetaLevelMove.actLev_mem_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:41.620486+00:00
 -- url     : https://prove2.me/theorems/b7a3dcce-6bce-4985-855e-41604c39df4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b1.Thm_GlobalTheory_CharPair_formEx
 -- name    : GlobalTheory.CharPair.formEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:33.852003+00:00
 -- url     : https://prove2.me/theorems/6db1fab3-caf0-570e-967f-6f6cb6702a1b

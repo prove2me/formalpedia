@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a6.Thm_GlobalTheory_T_expansion_commutes_pullback_cmEndo_four_le
 -- name    : GlobalTheory.T.expansion_commutes_pullback_cmEndo_four_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:45:48.13515+00:00
 -- url     : https://prove2.me/theorems/05a6e087-c046-5ef3-bd0b-760c5dae8640

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_GlobalTheory_UnitCut_map_eq_one_of_one_at_ramified
 -- name    : GlobalTheory.UnitCut.map_eq_one_of_one_at_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:08.067354+00:00
 -- url     : https://prove2.me/theorems/ec99c2cf-55bc-54d1-b666-83da7cae6c4b

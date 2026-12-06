@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d5.Thm_GlobalTheory_TypeAsm_CovTrans_inUJ_conj
 -- name    : GlobalTheory.TypeAsm.CovTrans.inUJ_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:44.938103+00:00
 -- url     : https://prove2.me/theorems/acd58a08-b34c-56e7-a01c-2eeff674d9e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_df.Thm_GlobalTheory_T_adaptedBasis_rows_have_class_weight
 -- name    : GlobalTheory.T.adaptedBasis_rows_have_class_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:16.736092+00:00
 -- url     : https://prove2.me/theorems/cbdf48ab-395b-5a20-9ae8-4900193c0192

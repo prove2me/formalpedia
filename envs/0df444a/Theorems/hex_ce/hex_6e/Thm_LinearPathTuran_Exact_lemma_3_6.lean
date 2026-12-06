@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6e.Thm_LinearPathTuran_Exact_lemma_3_6
 -- name    : LinearPathTuran.Exact.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:23:36.994597+00:00
 -- url     : https://prove2.me/theorems/ce6e5dec-a3ac-4633-9b48-4460a24e7c96

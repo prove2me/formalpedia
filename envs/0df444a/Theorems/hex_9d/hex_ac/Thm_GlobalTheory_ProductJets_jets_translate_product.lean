@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ac.Thm_GlobalTheory_ProductJets_jets_translate_product
 -- name    : GlobalTheory.ProductJets.jets_translate_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:28.951365+00:00
 -- url     : https://prove2.me/theorems/9dac3878-b15f-5fd8-9b79-6d25108d9686

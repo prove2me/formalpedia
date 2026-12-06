@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8f.Thm_GlobalTheory_Mem_SRe_ConvStep_R_star_fibre
 -- name    : GlobalTheory.Mem.SRe.ConvStep.R_star_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:50.105528+00:00
 -- url     : https://prove2.me/theorems/398f7e59-6bb8-5b1b-8ff8-e32356c1bd22

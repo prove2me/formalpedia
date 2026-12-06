@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_85.Thm_GlobalTheory_T_exists_invertibleFamily_eval_span
 -- name    : GlobalTheory.T.exists_invertibleFamily_eval_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:33:08.293917+00:00
 -- url     : https://prove2.me/theorems/e785edbb-6be1-52c2-91d6-402d3f938d17

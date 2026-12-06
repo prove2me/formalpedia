@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ac.Thm_GlobalTheory_T_heckeKernelScheme_geometric_points_eq_kernels
 -- name    : GlobalTheory.T.heckeKernelScheme_geometric_points_eq_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:09.866593+00:00
 -- url     : https://prove2.me/theorems/3eac6a81-0f2a-54a7-a0b4-d0c3a3451cd3

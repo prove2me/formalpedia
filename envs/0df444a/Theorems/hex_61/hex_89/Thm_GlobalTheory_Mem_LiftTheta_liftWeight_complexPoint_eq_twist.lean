@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_89.Thm_GlobalTheory_Mem_LiftTheta_liftWeight_complexPoint_eq_twist
 -- name    : GlobalTheory.Mem.LiftTheta.liftWeight_complexPoint_eq_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:21:27.018145+00:00
 -- url     : https://prove2.me/theorems/61896363-79fe-5d0b-90ab-e493fa8c3840

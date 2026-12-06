@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5b.Thm_GlobalTheory_T_splitPlace_fixed_vector_sum_spherical_images
 -- name    : GlobalTheory.T.splitPlace_fixed_vector_sum_spherical_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:57.537831+00:00
 -- url     : https://prove2.me/theorems/5a5b5a6f-af55-5f0e-8f45-28ed851a99aa

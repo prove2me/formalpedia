@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_12.Thm_GlobalTheory_SelmerSameChar_sTLoc_eq
 -- name    : GlobalTheory.SelmerSameChar.sTLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:59.839254+00:00
 -- url     : https://prove2.me/theorems/a0121d04-d17e-51f3-b204-6efb93ca4d7a

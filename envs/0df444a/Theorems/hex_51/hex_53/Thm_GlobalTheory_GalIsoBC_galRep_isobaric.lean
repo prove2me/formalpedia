@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_53.Thm_GlobalTheory_GalIsoBC_galRep_isobaric
 -- name    : GlobalTheory.GalIsoBC.galRep_isobaric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:29.179365+00:00
 -- url     : https://prove2.me/theorems/51530ad4-4ae7-5ccc-bcc3-34b4648bfadc

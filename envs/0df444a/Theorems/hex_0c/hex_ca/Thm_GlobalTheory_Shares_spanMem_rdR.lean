@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ca.Thm_GlobalTheory_Shares_spanMem_rdR
 -- name    : GlobalTheory.Shares.spanMem_rdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:14:22.924312+00:00
 -- url     : https://prove2.me/theorems/0ccab7ee-17a9-5ec6-8ac4-0b4c8cc47b7f

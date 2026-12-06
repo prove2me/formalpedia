@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_90.Thm_Formalism_L2_Col_ramified_slope_clauses
 -- name    : Formalism.L2.Col.ramified_slope_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:57:52.95499+00:00
 -- url     : https://prove2.me/theorems/fd90f72f-b689-5c62-9a43-b128833c68e8

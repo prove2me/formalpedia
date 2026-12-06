@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b7.Thm_GlobalTheory_TwistPlaces_finite_Qprime
 -- name    : GlobalTheory.TwistPlaces.finite_Qprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:51.177965+00:00
 -- url     : https://prove2.me/theorems/c6b778b2-a71e-5b4b-83fd-848b8f70597a

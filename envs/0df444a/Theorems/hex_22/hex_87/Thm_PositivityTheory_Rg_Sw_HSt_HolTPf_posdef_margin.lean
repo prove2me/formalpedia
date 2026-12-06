@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_87.Thm_PositivityTheory_Rg_Sw_HSt_HolTPf_posdef_margin
 -- name    : PositivityTheory.Rg.Sw.HSt.HolTPf.posdef_margin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:34.324171+00:00
 -- url     : https://prove2.me/theorems/22879dff-404c-5f46-a146-771399c1066c

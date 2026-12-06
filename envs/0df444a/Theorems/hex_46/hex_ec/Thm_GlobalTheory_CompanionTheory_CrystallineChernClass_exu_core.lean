@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ec.Thm_GlobalTheory_CompanionTheory_CrystallineChernClass_exu_core
 -- name    : GlobalTheory.CompanionTheory.CrystallineChernClass.exu_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:54:33.383283+00:00
 -- url     : https://prove2.me/theorems/46ec5607-e98e-5541-93f0-aece60088313

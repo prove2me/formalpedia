@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_02.Thm_GlobalTheory_T_adjugateSubstLinearEquiv_symm_mem_nabla
 -- name    : GlobalTheory.T.adjugateSubstLinearEquiv_symm_mem_nabla
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:47:18.82164+00:00
 -- url     : https://prove2.me/theorems/0f0257c5-f580-50d6-888d-e160d001c523

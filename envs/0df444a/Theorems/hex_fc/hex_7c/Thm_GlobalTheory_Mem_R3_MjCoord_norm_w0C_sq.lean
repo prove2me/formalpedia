@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7c.Thm_GlobalTheory_Mem_R3_MjCoord_norm_w0C_sq
 -- name    : GlobalTheory.Mem.R3.MjCoord.norm_w0C_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:14.608702+00:00
 -- url     : https://prove2.me/theorems/fc7c1d99-50fe-52ba-8fc4-77a191473656

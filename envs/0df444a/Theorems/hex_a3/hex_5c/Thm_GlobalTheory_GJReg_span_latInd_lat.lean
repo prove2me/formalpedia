@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5c.Thm_GlobalTheory_GJReg_span_latInd_lat
 -- name    : GlobalTheory.GJReg.span_latInd_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:27:01.081506+00:00
 -- url     : https://prove2.me/theorems/a35ca295-a5ad-5d75-b33d-0d8598a38ffd

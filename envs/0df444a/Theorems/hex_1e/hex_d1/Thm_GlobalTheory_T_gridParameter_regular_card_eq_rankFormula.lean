@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d1.Thm_GlobalTheory_T_gridParameter_regular_card_eq_rankFormula
 -- name    : GlobalTheory.T.gridParameter_regular_card_eq_rankFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:42.331178+00:00
 -- url     : https://prove2.me/theorems/1ed1d0fd-9e53-52fd-93ed-33fa338abc76

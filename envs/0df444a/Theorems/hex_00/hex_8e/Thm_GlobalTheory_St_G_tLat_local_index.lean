@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8e.Thm_GlobalTheory_St_G_tLat_local_index
 -- name    : GlobalTheory.St.G.tLat_local_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:11.722438+00:00
 -- url     : https://prove2.me/theorems/008e028b-aa50-501a-ac55-9adc9a2450c5

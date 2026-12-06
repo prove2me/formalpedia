@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a9.Thm_GlobalTheory_RowsOrb_Basic_lmap_isLattice
 -- name    : GlobalTheory.RowsOrb.Basic.lmap_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:30.711087+00:00
 -- url     : https://prove2.me/theorems/68a9dce9-e095-508a-886c-12e762a65c06

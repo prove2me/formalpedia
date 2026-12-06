@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_da.Thm_GlobalTheory_CompanionTheory_SiegelArch_map_adMat
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.map_adMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:03.37674+00:00
 -- url     : https://prove2.me/theorems/c1da2b67-a071-57b8-b8da-31798defd99c

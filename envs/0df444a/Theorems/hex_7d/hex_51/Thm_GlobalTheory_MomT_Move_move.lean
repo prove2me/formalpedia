@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_51.Thm_GlobalTheory_MomT_Move_move
 -- name    : GlobalTheory.MomT.Move.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:06:04.657171+00:00
 -- url     : https://prove2.me/theorems/7d51c57a-0fbf-56bf-803f-fda9230c5377

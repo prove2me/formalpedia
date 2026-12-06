@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_26.Thm_GlobalTheory_CoefDuty_ExtBuilt_extOf_built
 -- name    : GlobalTheory.CoefDuty.ExtBuilt.extOf_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:31:16.297815+00:00
 -- url     : https://prove2.me/theorems/b326b8ff-a28e-5710-98ea-9db4a578a314

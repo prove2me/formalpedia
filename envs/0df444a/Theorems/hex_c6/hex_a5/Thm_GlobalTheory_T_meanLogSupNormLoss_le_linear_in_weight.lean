@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a5.Thm_GlobalTheory_T_meanLogSupNormLoss_le_linear_in_weight
 -- name    : GlobalTheory.T.meanLogSupNormLoss_le_linear_in_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:01:49.579856+00:00
 -- url     : https://prove2.me/theorems/c6a5ddf6-0861-5827-9e29-f0a0ce48d987

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_22.Thm_GlobalTheory_MomT_Riemann_riemann_sums
 -- name    : GlobalTheory.MomT.Riemann.riemann_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:40.465491+00:00
 -- url     : https://prove2.me/theorems/7d220a7a-5325-5542-805a-6f6b7c87c3a5

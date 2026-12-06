@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d6.Thm_PositivityTheory_Rg_Sw_HSt_fzDer
 -- name    : PositivityTheory.Rg.Sw.HSt.fzDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:27.822432+00:00
 -- url     : https://prove2.me/theorems/55d65828-179d-5169-93d5-df6a62ecbcb0

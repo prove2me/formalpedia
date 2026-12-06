@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_67.Thm_GlobalTheory_T_exists_algIndependent_coeffs_flatDatum
 -- name    : GlobalTheory.T.exists_algIndependent_coeffs_flatDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:09.75236+00:00
 -- url     : https://prove2.me/theorems/9d67cd2d-c95b-5f81-a8e2-d151708c6c52

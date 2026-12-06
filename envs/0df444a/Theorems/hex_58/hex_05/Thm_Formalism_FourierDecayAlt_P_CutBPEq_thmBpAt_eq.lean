@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_05.Thm_Formalism_FourierDecayAlt_P_CutBPEq_thmBpAt_eq
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.thmBpAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:19.251666+00:00
 -- url     : https://prove2.me/theorems/5805b81f-9072-507e-993f-aac9c6415254

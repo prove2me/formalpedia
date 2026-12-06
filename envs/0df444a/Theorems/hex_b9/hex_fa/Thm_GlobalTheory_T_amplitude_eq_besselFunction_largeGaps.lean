@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fa.Thm_GlobalTheory_T_amplitude_eq_besselFunction_largeGaps
 -- name    : GlobalTheory.T.amplitude_eq_besselFunction_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:14:29.23448+00:00
 -- url     : https://prove2.me/theorems/b9fadf99-3f90-5c6a-b46f-a8986d4ac83c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9e.Thm_GlobalTheory_T_splitKernel_formalGroup_of_rational_torsion
 -- name    : GlobalTheory.T.splitKernel_formalGroup_of_rational_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:32.878837+00:00
 -- url     : https://prove2.me/theorems/a39efa81-3896-5b96-9bc2-9bea4e2a7dc8

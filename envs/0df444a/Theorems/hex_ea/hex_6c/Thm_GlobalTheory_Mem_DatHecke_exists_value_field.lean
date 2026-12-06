@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6c.Thm_GlobalTheory_Mem_DatHecke_exists_value_field
 -- name    : GlobalTheory.Mem.DatHecke.exists_value_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:34.916337+00:00
 -- url     : https://prove2.me/theorems/ea6ceeef-2433-57ad-a6d5-1fcd2968f9be

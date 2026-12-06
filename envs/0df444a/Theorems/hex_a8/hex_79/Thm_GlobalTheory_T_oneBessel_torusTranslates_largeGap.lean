@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_79.Thm_GlobalTheory_T_oneBessel_torusTranslates_largeGap
 -- name    : GlobalTheory.T.oneBessel_torusTranslates_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:44:52.931122+00:00
 -- url     : https://prove2.me/theorems/a8793611-8631-5ea2-84dd-497881b19572

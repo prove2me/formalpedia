@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_05.Thm_GlobalTheory_AdSpan_BddForms_pnorm_le_of_bdd
 -- name    : GlobalTheory.AdSpan.BddForms.pnorm_le_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:33.335643+00:00
 -- url     : https://prove2.me/theorems/d105c132-25f4-5bd1-aaef-f453947b5898

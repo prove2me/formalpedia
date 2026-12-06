@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d9.Thm_GlobalTheory_St_G_SecondFactor_reversed_unitriangular
 -- name    : GlobalTheory.St.G.SecondFactor.reversed_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:17:00.729296+00:00
 -- url     : https://prove2.me/theorems/e0d9696e-5099-5774-b134-76cf3b33cc87

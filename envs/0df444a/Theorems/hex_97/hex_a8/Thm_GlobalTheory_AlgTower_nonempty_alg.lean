@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a8.Thm_GlobalTheory_AlgTower_nonempty_alg
 -- name    : GlobalTheory.AlgTower.nonempty_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:32:47.531166+00:00
 -- url     : https://prove2.me/theorems/97a8b0a8-6c8b-5180-a53f-bdc04ef3b9cc

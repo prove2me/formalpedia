@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c8.Thm_GlobalTheory_WtInterlaceC_good_U
 -- name    : GlobalTheory.WtInterlaceC.good_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:36.091342+00:00
 -- url     : https://prove2.me/theorems/e9c8afb3-0b73-5eb1-8d88-2c8f172f4ba8

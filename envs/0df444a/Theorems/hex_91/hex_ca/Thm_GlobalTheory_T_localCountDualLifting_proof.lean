@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ca.Thm_GlobalTheory_T_localCountDualLifting_proof
 -- name    : GlobalTheory.T.localCountDualLifting_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:52:07.634225+00:00
 -- url     : https://prove2.me/theorems/91cacdda-614d-5645-a1c5-a222059904b8

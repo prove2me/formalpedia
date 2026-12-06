@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e0.Thm_GlobalTheory_LawDer_constantCoeff_iterate_invDer_sub_linear
 -- name    : GlobalTheory.LawDer.constantCoeff_iterate_invDer_sub_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:13.866482+00:00
 -- url     : https://prove2.me/theorems/b7e0c79b-9aa3-5e0a-a49d-a80665fc4a2f

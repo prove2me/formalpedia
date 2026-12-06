@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b7.Thm_GlobalTheory_AdIsom_BaseVec_exists_isGlueVec
 -- name    : GlobalTheory.AdIsom.BaseVec.exists_isGlueVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:25.287965+00:00
 -- url     : https://prove2.me/theorems/fdb7e5cd-c6ed-5e11-a5b9-9b5f32a5942e

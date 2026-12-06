@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5d.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_span_image_good
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.span_image_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:59.629645+00:00
 -- url     : https://prove2.me/theorems/115dea54-9767-5397-b1d6-fe8b5583816b

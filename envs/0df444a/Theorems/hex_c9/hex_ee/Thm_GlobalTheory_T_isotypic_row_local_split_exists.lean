@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ee.Thm_GlobalTheory_T_isotypic_row_local_split_exists
 -- name    : GlobalTheory.T.isotypic_row_local_split_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:42.236425+00:00
 -- url     : https://prove2.me/theorems/c9eeb66c-e925-5e51-86e3-934bc4d65687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c7.Thm_Formalism_L2_Col_max_slope_twisted_general
 -- name    : Formalism.L2.Col.max_slope_twisted_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:37.994757+00:00
 -- url     : https://prove2.me/theorems/5ec7b4b8-a01d-5319-bdb5-7af2a153dfd6

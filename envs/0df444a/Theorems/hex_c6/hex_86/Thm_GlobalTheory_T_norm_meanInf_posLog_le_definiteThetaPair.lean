@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_86.Thm_GlobalTheory_T_norm_meanInf_posLog_le_definiteThetaPair
 -- name    : GlobalTheory.T.norm_meanInf_posLog_le_definiteThetaPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:42.32963+00:00
 -- url     : https://prove2.me/theorems/c686edbb-d78f-555e-9a02-95d6ecc5776e

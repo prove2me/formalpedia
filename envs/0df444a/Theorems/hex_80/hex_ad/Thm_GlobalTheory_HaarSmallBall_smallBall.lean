@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ad.Thm_GlobalTheory_HaarSmallBall_smallBall
 -- name    : GlobalTheory.HaarSmallBall.smallBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:56:11.410757+00:00
 -- url     : https://prove2.me/theorems/80adb204-d9ea-5b86-a416-d833ee268ac7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9b.Thm_GlobalTheory_Mem_ErrTies_exists_errX
 -- name    : GlobalTheory.Mem.ErrTies.exists_errX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:55:55.676129+00:00
 -- url     : https://prove2.me/theorems/409b2931-cfe2-5179-acca-ad73363d3408

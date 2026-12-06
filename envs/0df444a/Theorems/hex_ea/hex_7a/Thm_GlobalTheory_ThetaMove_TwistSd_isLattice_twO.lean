@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_GlobalTheory_ThetaMove_TwistSd_isLattice_twO
 -- name    : GlobalTheory.ThetaMove.TwistSd.isLattice_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:04.890237+00:00
 -- url     : https://prove2.me/theorems/ea7a8582-f0eb-53ca-916e-49ecc45a7b4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4e.Thm_GlobalTheory_T_rowPoint_of_conditions
 -- name    : GlobalTheory.T.rowPoint_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:26.649253+00:00
 -- url     : https://prove2.me/theorems/104eb35d-0aef-597f-be18-bac8cd6f9176

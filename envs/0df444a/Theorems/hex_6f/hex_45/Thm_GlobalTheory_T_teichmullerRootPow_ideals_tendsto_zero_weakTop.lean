@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_45.Thm_GlobalTheory_T_teichmullerRootPow_ideals_tendsto_zero_weakTop
 -- name    : GlobalTheory.T.teichmullerRootPow_ideals_tendsto_zero_weakTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:34:39.247061+00:00
 -- url     : https://prove2.me/theorems/6f45aaf7-bc64-52e7-bab6-329f0335be68

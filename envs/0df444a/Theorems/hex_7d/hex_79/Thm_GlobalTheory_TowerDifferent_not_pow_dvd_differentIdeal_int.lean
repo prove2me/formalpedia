@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_79.Thm_GlobalTheory_TowerDifferent_not_pow_dvd_differentIdeal_int
 -- name    : GlobalTheory.TowerDifferent.not_pow_dvd_differentIdeal_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:33.081271+00:00
 -- url     : https://prove2.me/theorems/7d7932c9-fd09-5301-b1f3-e147d6cedad7

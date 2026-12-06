@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_67.Thm_GlobalTheory_OneMapTuples_unitC_of_cXiAt
 -- name    : GlobalTheory.OneMapTuples.unitC_of_cXiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:03.268489+00:00
 -- url     : https://prove2.me/theorems/0367b27d-c589-5f0a-91ef-4f6b9d8d114f

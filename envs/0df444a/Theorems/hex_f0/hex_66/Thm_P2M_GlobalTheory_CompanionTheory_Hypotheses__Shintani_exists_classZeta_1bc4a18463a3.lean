@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_66.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_exists_classZeta_1bc4a18463a3
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_exists_classZeta_1bc4a18463a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:25:36.939477+00:00
 -- url     : https://prove2.me/theorems/f066fbdf-75d5-5c9c-98b3-f3d36e118dfa

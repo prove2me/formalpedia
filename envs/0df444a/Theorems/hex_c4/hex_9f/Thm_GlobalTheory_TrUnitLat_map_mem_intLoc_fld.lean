@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9f.Thm_GlobalTheory_TrUnitLat_map_mem_intLoc_fld
 -- name    : GlobalTheory.TrUnitLat.map_mem_intLoc_fld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:32.628982+00:00
 -- url     : https://prove2.me/theorems/c49f6377-264a-58eb-9700-5a661780258f

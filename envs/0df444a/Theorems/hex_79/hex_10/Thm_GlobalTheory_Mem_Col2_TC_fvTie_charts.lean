@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_10.Thm_GlobalTheory_Mem_Col2_TC_fvTie_charts
 -- name    : GlobalTheory.Mem.Col2.TC.fvTie_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:48.033246+00:00
 -- url     : https://prove2.me/theorems/79109aed-2630-5e35-a676-ab1ec8ced0c8

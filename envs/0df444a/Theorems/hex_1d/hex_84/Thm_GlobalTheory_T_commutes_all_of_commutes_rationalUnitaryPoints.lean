@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_84.Thm_GlobalTheory_T_commutes_all_of_commutes_rationalUnitaryPoints
 -- name    : GlobalTheory.T.commutes_all_of_commutes_rationalUnitaryPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:32.869187+00:00
 -- url     : https://prove2.me/theorems/1d842a45-0d8c-58e2-a341-2cb65e038477

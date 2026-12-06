@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6e.Thm_GlobalTheory_StdReps_exists_sep
 -- name    : GlobalTheory.StdReps.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:52.041008+00:00
 -- url     : https://prove2.me/theorems/796ed283-cb3e-5533-a10c-35b189ceabd0

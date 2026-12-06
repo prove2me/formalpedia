@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f6.Thm_P2M_ChowFormHeightComparison__CF_P_mem_iff_5ed921903b85
 -- name    : P2M_ChowFormHeightComparison__CF_P_mem_iff_5ed921903b85
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:14:52.92197+00:00
 -- url     : https://prove2.me/theorems/c1f67587-13e7-5ee5-a226-b47004c4a71e

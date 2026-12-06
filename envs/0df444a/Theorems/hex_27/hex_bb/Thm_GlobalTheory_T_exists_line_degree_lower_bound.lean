@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bb.Thm_GlobalTheory_T_exists_line_degree_lower_bound
 -- name    : GlobalTheory.T.exists_line_degree_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:25.681973+00:00
 -- url     : https://prove2.me/theorems/27bbe88c-2488-5936-8574-1be0e71fbd54

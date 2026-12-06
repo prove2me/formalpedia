@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ac.Thm_GlobalTheory_BigNZ_Fam_acts
 -- name    : GlobalTheory.BigNZ.Fam.acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:05:19.331507+00:00
 -- url     : https://prove2.me/theorems/d6ac8037-47bd-572c-a405-ee0bd62f5d7d

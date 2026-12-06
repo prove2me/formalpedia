@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d5.Thm_GlobalTheory_T_exists_real_discreteSeries_data_theta_properties
 -- name    : GlobalTheory.T.exists_real_discreteSeries_data_theta_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:15:22.90093+00:00
 -- url     : https://prove2.me/theorems/e8d55573-e102-5506-9333-e21b9c297433

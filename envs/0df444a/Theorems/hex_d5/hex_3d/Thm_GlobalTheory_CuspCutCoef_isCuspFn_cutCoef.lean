@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3d.Thm_GlobalTheory_CuspCutCoef_isCuspFn_cutCoef
 -- name    : GlobalTheory.CuspCutCoef.isCuspFn_cutCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:24:37.932766+00:00
 -- url     : https://prove2.me/theorems/d53d8c6b-9433-5a98-9f10-a3d03bf45334

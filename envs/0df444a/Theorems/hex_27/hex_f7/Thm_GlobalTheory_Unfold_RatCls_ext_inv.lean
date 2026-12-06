@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f7.Thm_GlobalTheory_Unfold_RatCls_ext_inv
 -- name    : GlobalTheory.Unfold.RatCls.ext_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:47.343987+00:00
 -- url     : https://prove2.me/theorems/27f76efc-2308-5e6f-8a59-6c465895499b

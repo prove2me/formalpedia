@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_29.Thm_PositivityTheory_ThKF_Cart_exists_conj
 -- name    : PositivityTheory.ThKF.Cart.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:24.206308+00:00
 -- url     : https://prove2.me/theorems/da29fae3-d87e-5259-be5a-16a03e500ae6

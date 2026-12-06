@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5c.Thm_GlobalTheory_RunNum_polyDom_of_pageOK
 -- name    : GlobalTheory.RunNum.polyDom_of_pageOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:14.337883+00:00
 -- url     : https://prove2.me/theorems/425c2029-20c1-5aa2-a03e-a332acbb34ae

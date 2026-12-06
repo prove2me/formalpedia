@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_94.Thm_GlobalTheory_Chain_IoLift_UImg_unitaryImage
 -- name    : GlobalTheory.Chain.IoLift.UImg.unitaryImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:26.791998+00:00
 -- url     : https://prove2.me/theorems/0894ee0a-2deb-599d-be31-92c63910292e

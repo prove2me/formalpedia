@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_18.Thm_GlobalTheory_T_subMeanValue_flagChart_invariantMeasure
 -- name    : GlobalTheory.T.subMeanValue_flagChart_invariantMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:41.201509+00:00
 -- url     : https://prove2.me/theorems/5b18c9fa-a9e9-5b03-921e-b5715bf13b37

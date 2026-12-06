@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b3.Thm_GlobalTheory_LocM_Per_nonempty_reading
 -- name    : GlobalTheory.LocM.Per.nonempty_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:10:35.497031+00:00
 -- url     : https://prove2.me/theorems/c2b3b301-4d77-5d5a-a933-8fd446b92dc7

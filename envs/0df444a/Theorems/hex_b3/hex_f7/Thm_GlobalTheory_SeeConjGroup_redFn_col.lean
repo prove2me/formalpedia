@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f7.Thm_GlobalTheory_SeeConjGroup_redFn_col
 -- name    : GlobalTheory.SeeConjGroup.redFn_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:40:38.559617+00:00
 -- url     : https://prove2.me/theorems/b3f7d174-de21-582e-9236-b1ce63e557e9

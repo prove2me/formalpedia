@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fe.Thm_GlobalTheory_T_unitary_inverse_reduction
 -- name    : GlobalTheory.T.unitary_inverse_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:55.160245+00:00
 -- url     : https://prove2.me/theorems/0afe9414-8edf-553c-a779-2f7254bf4213

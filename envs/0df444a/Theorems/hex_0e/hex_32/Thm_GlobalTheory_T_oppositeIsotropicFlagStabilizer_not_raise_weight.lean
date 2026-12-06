@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_32.Thm_GlobalTheory_T_oppositeIsotropicFlagStabilizer_not_raise_weight
 -- name    : GlobalTheory.T.oppositeIsotropicFlagStabilizer_not_raise_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:17:00.675844+00:00
 -- url     : https://prove2.me/theorems/0e32561d-45bd-5ef4-9f90-20bd2507714b

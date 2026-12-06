@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1a.Thm_GlobalTheory_T_localisedBaseFrames_relevantPair
 -- name    : GlobalTheory.T.localisedBaseFrames_relevantPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:49:02.578601+00:00
 -- url     : https://prove2.me/theorems/821af586-c13f-52da-8e9e-d1e13b9c3475

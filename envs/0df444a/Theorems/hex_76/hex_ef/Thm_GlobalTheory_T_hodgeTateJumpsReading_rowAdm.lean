@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ef.Thm_GlobalTheory_T_hodgeTateJumpsReading_rowAdm
 -- name    : GlobalTheory.T.hodgeTateJumpsReading_rowAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:38:42.0787+00:00
 -- url     : https://prove2.me/theorems/76ef227c-9c58-5d00-8986-80af56607373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c7.Thm_GlobalTheory_FunObj_SumModel_covOf_funOf
 -- name    : GlobalTheory.FunObj.SumModel.covOf_funOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:19:23.791597+00:00
 -- url     : https://prove2.me/theorems/a2c7689d-5e10-59ec-9c33-053c6503ec8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_59.Thm_GlobalTheory_TorsionAnyChar_famEq_any
 -- name    : GlobalTheory.TorsionAnyChar.famEq_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:06.67707+00:00
 -- url     : https://prove2.me/theorems/fb590510-6d57-5c0e-bb22-5b7edc6fee74

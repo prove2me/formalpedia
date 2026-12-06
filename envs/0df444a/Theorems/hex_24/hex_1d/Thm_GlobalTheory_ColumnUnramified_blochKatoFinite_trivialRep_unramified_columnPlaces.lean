@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1d.Thm_GlobalTheory_ColumnUnramified_blochKatoFinite_trivialRep_unramified_columnPlaces
 -- name    : GlobalTheory.ColumnUnramified.blochKatoFinite_trivialRep_unramified_columnPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:30:48.18252+00:00
 -- url     : https://prove2.me/theorems/241daca6-cae5-50d6-9baf-0a32c92e56db

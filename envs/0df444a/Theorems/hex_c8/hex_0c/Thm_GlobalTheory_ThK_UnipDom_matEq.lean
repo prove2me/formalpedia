@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0c.Thm_GlobalTheory_ThK_UnipDom_matEq
 -- name    : GlobalTheory.ThK.UnipDom.matEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:42.170284+00:00
 -- url     : https://prove2.me/theorems/c80c5d03-3cd2-5bba-9fcb-973beb2006ab

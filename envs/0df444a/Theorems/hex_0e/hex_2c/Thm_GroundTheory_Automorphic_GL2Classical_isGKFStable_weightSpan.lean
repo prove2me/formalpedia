@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2c.Thm_GroundTheory_Automorphic_GL2Classical_isGKFStable_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.isGKFStable_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:14:26.064028+00:00
 -- url     : https://prove2.me/theorems/0e2c5686-e346-59e4-a4cf-199639ab59f2

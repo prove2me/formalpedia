@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_80.Thm_GlobalTheory_HTW_Rec_wordBase_of_jumpIn
 -- name    : GlobalTheory.HTW.Rec.wordBase_of_jumpIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:29:26.539582+00:00
 -- url     : https://prove2.me/theorems/32804a6e-f1b5-584f-adaa-6b7c36bebb43

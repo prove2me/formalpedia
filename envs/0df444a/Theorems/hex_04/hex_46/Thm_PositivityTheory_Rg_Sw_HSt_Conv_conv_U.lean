@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_46.Thm_PositivityTheory_Rg_Sw_HSt_Conv_conv_U
 -- name    : PositivityTheory.Rg.Sw.HSt.Conv.conv_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:24.460903+00:00
 -- url     : https://prove2.me/theorems/044679bf-2c09-56ee-a59e-ea44ea778a21

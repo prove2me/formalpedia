@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_85.Thm_GlobalTheory_SymFrameClause_symFrame_clause
 -- name    : GlobalTheory.SymFrameClause.symFrame_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:09.204378+00:00
 -- url     : https://prove2.me/theorems/be854c38-3548-55a5-b8e0-e9b43d79a9d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_68.Thm_GlobalTheory_T_doubledUnitary_character_trivial_of_siegel
 -- name    : GlobalTheory.T.doubledUnitary_character_trivial_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:39:40.147636+00:00
 -- url     : https://prove2.me/theorems/bc6811fa-8380-55f1-b7ff-eba5d45c2abe

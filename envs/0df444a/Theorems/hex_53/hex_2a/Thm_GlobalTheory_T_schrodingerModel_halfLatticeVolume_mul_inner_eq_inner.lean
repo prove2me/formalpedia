@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2a.Thm_GlobalTheory_T_schrodingerModel_halfLatticeVolume_mul_inner_eq_inner
 -- name    : GlobalTheory.T.schrodingerModel_halfLatticeVolume_mul_inner_eq_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:12:52.10159+00:00
 -- url     : https://prove2.me/theorems/532afed4-67e5-58bf-b61f-d4fc20cd0226

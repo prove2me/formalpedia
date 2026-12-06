@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e0.Thm_GlobalTheory_ShellSumEqv_integral_eq_shellSum
 -- name    : GlobalTheory.ShellSumEqv.integral_eq_shellSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:06.61851+00:00
 -- url     : https://prove2.me/theorems/aee05634-cad7-5fa5-b9a9-0cbac5702896

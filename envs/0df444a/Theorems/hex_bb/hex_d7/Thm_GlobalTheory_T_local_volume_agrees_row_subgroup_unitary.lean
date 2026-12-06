@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d7.Thm_GlobalTheory_T_local_volume_agrees_row_subgroup_unitary
 -- name    : GlobalTheory.T.local_volume_agrees_row_subgroup_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:24.082936+00:00
 -- url     : https://prove2.me/theorems/bbd79874-e112-5dbc-b6e5-f0a0a7793fb0

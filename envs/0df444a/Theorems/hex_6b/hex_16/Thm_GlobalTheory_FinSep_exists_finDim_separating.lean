@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_16.Thm_GlobalTheory_FinSep_exists_finDim_separating
 -- name    : GlobalTheory.FinSep.exists_finDim_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:15.395977+00:00
 -- url     : https://prove2.me/theorems/6b161eaf-1fe0-5d56-a745-45d643396caa

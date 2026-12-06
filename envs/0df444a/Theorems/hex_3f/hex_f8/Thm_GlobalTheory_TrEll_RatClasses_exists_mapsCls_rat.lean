@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f8.Thm_GlobalTheory_TrEll_RatClasses_exists_mapsCls_rat
 -- name    : GlobalTheory.TrEll.RatClasses.exists_mapsCls_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:50.301067+00:00
 -- url     : https://prove2.me/theorems/3ff8dd78-9979-5427-9c9e-a882d0226d39

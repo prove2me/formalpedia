@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ac.Thm_GlobalTheory_CompanionTheory_SecInf_secInf
 -- name    : GlobalTheory.CompanionTheory.SecInf.secInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:02.452682+00:00
 -- url     : https://prove2.me/theorems/6bac9533-6087-52df-a170-584169dd0890

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_54.Thm_GlobalTheory_T_isProper_of_theta_unit_in_every_coset
 -- name    : GlobalTheory.T.isProper_of_theta_unit_in_every_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:51.107362+00:00
 -- url     : https://prove2.me/theorems/275446b1-7d30-54b9-92fd-e94df9dd1331

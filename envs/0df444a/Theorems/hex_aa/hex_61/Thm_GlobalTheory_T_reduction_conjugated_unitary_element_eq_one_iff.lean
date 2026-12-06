@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_61.Thm_GlobalTheory_T_reduction_conjugated_unitary_element_eq_one_iff
 -- name    : GlobalTheory.T.reduction_conjugated_unitary_element_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:03.753585+00:00
 -- url     : https://prove2.me/theorems/aa614707-2e94-57b7-b628-d7f1ce202a33

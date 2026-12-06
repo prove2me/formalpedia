@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cf.Thm_GlobalTheory_Moduli_moduli_scheme_exists
 -- name    : GlobalTheory.Moduli.moduli_scheme_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:19:04.386902+00:00
 -- url     : https://prove2.me/theorems/d4cfe89b-758e-53d7-9bd4-854905bc58e0

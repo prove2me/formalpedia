@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_99.Thm_GlobalTheory_T_exists_arc_family_point_with_frames_of_laws
 -- name    : GlobalTheory.T.exists_arc_family_point_with_frames_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:28:45.265396+00:00
 -- url     : https://prove2.me/theorems/bb99e753-52ca-5b3c-b174-753e49690c12

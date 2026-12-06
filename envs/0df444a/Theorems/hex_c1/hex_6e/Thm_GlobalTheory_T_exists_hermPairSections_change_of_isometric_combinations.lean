@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6e.Thm_GlobalTheory_T_exists_hermPairSections_change_of_isometric_combinations
 -- name    : GlobalTheory.T.exists_hermPairSections_change_of_isometric_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:45.381837+00:00
 -- url     : https://prove2.me/theorems/c16eb777-8638-570e-869d-30d2ed27f9dc

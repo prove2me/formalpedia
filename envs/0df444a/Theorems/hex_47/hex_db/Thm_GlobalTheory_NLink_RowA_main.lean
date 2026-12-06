@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_db.Thm_GlobalTheory_NLink_RowA_main
 -- name    : GlobalTheory.NLink.RowA.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:54:30.039491+00:00
 -- url     : https://prove2.me/theorems/47dbd099-2746-526a-9d2b-f2a2af570c32

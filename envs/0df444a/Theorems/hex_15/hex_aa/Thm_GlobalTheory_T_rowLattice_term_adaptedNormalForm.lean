@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_aa.Thm_GlobalTheory_T_rowLattice_term_adaptedNormalForm
 -- name    : GlobalTheory.T.rowLattice_term_adaptedNormalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:56:11.600842+00:00
 -- url     : https://prove2.me/theorems/15aa7f03-f7fe-5451-86f3-ff0ed6e296a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6c.Thm_GroundTheory_Automorphic_GJStandardL_matrixTensor_coe
 -- name    : GroundTheory.Automorphic.GJStandardL.matrixTensor_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:31.128915+00:00
 -- url     : https://prove2.me/theorems/646c5b7f-def0-572f-b2c7-e86257c927a8

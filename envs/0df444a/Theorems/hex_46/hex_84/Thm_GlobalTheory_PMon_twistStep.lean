@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_84.Thm_GlobalTheory_PMon_twistStep
 -- name    : GlobalTheory.PMon.twistStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:09.61364+00:00
 -- url     : https://prove2.me/theorems/46845b74-aa0b-5f0c-ac52-6ed9a0cec801

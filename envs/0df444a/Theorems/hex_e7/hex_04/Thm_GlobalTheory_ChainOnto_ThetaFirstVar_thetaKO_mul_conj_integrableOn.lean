@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_04.Thm_GlobalTheory_ChainOnto_ThetaFirstVar_thetaKO_mul_conj_integrableOn
 -- name    : GlobalTheory.ChainOnto.ThetaFirstVar.thetaKO_mul_conj_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:12:22.572599+00:00
 -- url     : https://prove2.me/theorems/e7044c7a-29d0-5764-8dfb-8a9d739d01eb

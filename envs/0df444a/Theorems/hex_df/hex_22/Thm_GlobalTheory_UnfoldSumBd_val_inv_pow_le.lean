@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_22.Thm_GlobalTheory_UnfoldSumBd_val_inv_pow_le
 -- name    : GlobalTheory.UnfoldSumBd.val_inv_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:52:59.43365+00:00
 -- url     : https://prove2.me/theorems/df22f762-38b8-5c92-8fbb-f07fcb75fecc

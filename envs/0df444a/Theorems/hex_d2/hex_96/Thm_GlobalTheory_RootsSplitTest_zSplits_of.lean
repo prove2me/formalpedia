@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_96.Thm_GlobalTheory_RootsSplitTest_zSplits_of
 -- name    : GlobalTheory.RootsSplitTest.zSplits_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:43.532679+00:00
 -- url     : https://prove2.me/theorems/d2964f0f-05b1-5910-a685-3707a649f9d4

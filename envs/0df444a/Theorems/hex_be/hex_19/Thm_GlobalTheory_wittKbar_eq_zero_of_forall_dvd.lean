@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_19.Thm_GlobalTheory_wittKbar_eq_zero_of_forall_dvd
 -- name    : GlobalTheory.wittKbar_eq_zero_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:53.164075+00:00
 -- url     : https://prove2.me/theorems/be19229d-0693-5e95-843c-e69b7d5f9c34

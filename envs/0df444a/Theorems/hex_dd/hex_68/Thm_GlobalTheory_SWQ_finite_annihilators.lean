@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_68.Thm_GlobalTheory_SWQ_finite_annihilators
 -- name    : GlobalTheory.SWQ.finite_annihilators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:28.301802+00:00
 -- url     : https://prove2.me/theorems/dd68cf8e-5e33-5cbe-914d-487fef3065b4

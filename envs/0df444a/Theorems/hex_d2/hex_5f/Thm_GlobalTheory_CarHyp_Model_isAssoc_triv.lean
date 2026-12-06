@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5f.Thm_GlobalTheory_CarHyp_Model_isAssoc_triv
 -- name    : GlobalTheory.CarHyp.Model.isAssoc_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:28.793946+00:00
 -- url     : https://prove2.me/theorems/d25f37b9-67fe-5c51-99b8-adaaa2373793

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ce.Thm_GlobalTheory_CompanionTheory_RgEisSo_JIwaAd_jiwa
 -- name    : GlobalTheory.CompanionTheory.RgEisSo.JIwaAd.jiwa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:10.626107+00:00
 -- url     : https://prove2.me/theorems/93ce5fc1-94c4-5677-8e60-5ea90bf5fb32

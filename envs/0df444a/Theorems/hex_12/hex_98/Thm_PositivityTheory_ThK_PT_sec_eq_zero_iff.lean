@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_98.Thm_PositivityTheory_ThK_PT_sec_eq_zero_iff
 -- name    : PositivityTheory.ThK.PT.sec_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:20.836815+00:00
 -- url     : https://prove2.me/theorems/1298eb30-b5e6-53de-91a9-e4b2a87e8ced

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a9.Thm_GlobalTheory_ThmBFromScal_pThmB
 -- name    : GlobalTheory.ThmBFromScal.pThmB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:26.824383+00:00
 -- url     : https://prove2.me/theorems/3aa92191-312a-5329-9d8e-0c5df0e0d3fa

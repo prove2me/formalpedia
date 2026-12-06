@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_50.Thm_GlobalTheory_T_productMoment_firstLengths_lowestVector
 -- name    : GlobalTheory.T.productMoment_firstLengths_lowestVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:32.456601+00:00
 -- url     : https://prove2.me/theorems/2150415e-81f1-5e7a-a8c2-3270816cfda0

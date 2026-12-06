@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_51.Thm_GlobalTheory_T_halfAdelicHom_decompose_isotropic_middle_complement
 -- name    : GlobalTheory.T.halfAdelicHom_decompose_isotropic_middle_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:04:18.075401+00:00
 -- url     : https://prove2.me/theorems/6551d807-2f9c-555a-9958-ab80bc61490d

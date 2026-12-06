@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_74.Thm_GlobalTheory_T_relIndex_level_selfDual_stabilizer_eq_prod_local
 -- name    : GlobalTheory.T.relIndex_level_selfDual_stabilizer_eq_prod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:17.806025+00:00
 -- url     : https://prove2.me/theorems/ac74532b-4444-5a27-bc6a-7cf94af88eda

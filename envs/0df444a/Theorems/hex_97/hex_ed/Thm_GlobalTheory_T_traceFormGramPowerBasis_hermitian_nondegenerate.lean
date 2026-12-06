@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ed.Thm_GlobalTheory_T_traceFormGramPowerBasis_hermitian_nondegenerate
 -- name    : GlobalTheory.T.traceFormGramPowerBasis_hermitian_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:43.428753+00:00
 -- url     : https://prove2.me/theorems/97ed7734-18a3-5ce1-8402-b4f8b99b288d

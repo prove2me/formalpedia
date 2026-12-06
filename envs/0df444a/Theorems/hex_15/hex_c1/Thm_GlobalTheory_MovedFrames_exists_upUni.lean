@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c1.Thm_GlobalTheory_MovedFrames_exists_upUni
 -- name    : GlobalTheory.MovedFrames.exists_upUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:10.752582+00:00
 -- url     : https://prove2.me/theorems/15c1fa1f-7d4c-5eaa-a968-79a56e31b09b

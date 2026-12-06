@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7b.Thm_GlobalTheory_ThetaLevelMove_isVtOver_move
 -- name    : GlobalTheory.ThetaLevelMove.isVtOver_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:53.651481+00:00
 -- url     : https://prove2.me/theorems/667bea89-b817-5e7e-a383-c824fbf30290

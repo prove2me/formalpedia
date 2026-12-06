@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_86.Thm_GlobalTheory_MemN_exists_nTw_empty
 -- name    : GlobalTheory.MemN.exists_nTw_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:22.468692+00:00
 -- url     : https://prove2.me/theorems/ee866260-c608-5aca-9567-0d3ced8f71db

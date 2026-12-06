@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e2.Thm_GlobalTheory_T_latticeSpannedByGLColumns_eq_iff
 -- name    : GlobalTheory.T.latticeSpannedByGLColumns_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:19.653498+00:00
 -- url     : https://prove2.me/theorems/73e2a018-89a9-5b37-a5df-74aca96e6f4f

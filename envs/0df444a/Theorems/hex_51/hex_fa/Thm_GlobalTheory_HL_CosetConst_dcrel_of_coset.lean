@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fa.Thm_GlobalTheory_HL_CosetConst_dcrel_of_coset
 -- name    : GlobalTheory.HL.CosetConst.dcrel_of_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:02:29.498979+00:00
 -- url     : https://prove2.me/theorems/51fa2c45-ee8a-52cd-b933-f4cecfd69c7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_86.Thm_GlobalTheory_TypeAct_exists_rep
 -- name    : GlobalTheory.TypeAct.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:06:35.229478+00:00
 -- url     : https://prove2.me/theorems/46866bfd-3d03-5260-98fe-3f278e634704

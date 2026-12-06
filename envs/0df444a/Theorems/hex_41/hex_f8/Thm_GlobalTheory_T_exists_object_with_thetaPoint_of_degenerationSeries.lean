@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f8.Thm_GlobalTheory_T_exists_object_with_thetaPoint_of_degenerationSeries
 -- name    : GlobalTheory.T.exists_object_with_thetaPoint_of_degenerationSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:29:38.052511+00:00
 -- url     : https://prove2.me/theorems/41f80e15-f4d4-588f-b7b9-5eddb7072074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_PositivityTheory_RL_Up_exists_iota
 -- name    : PositivityTheory.RL.Up.exists_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:00.163153+00:00
 -- url     : https://prove2.me/theorems/386a5ed8-3dc3-5065-abc7-4893bf1b635b

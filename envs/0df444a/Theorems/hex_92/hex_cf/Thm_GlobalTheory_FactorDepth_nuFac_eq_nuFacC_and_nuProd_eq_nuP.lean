@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cf.Thm_GlobalTheory_FactorDepth_nuFac_eq_nuFacC_and_nuProd_eq_nuP
 -- name    : GlobalTheory.FactorDepth.nuFac_eq_nuFacC_and_nuProd_eq_nuP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:50:52.448607+00:00
 -- url     : https://prove2.me/theorems/92cf070a-2489-5b7a-bc40-5d922396fa3b

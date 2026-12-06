@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_42.Thm_GlobalTheory_GoodTypeNoChi_seriesKillsAvg
 -- name    : GlobalTheory.GoodTypeNoChi.seriesKillsAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:33.802945+00:00
 -- url     : https://prove2.me/theorems/1142f316-629f-5b47-be3e-c91109efc62a

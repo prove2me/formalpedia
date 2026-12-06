@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ec.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_eq_integral
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:34.463541+00:00
 -- url     : https://prove2.me/theorems/16ec8f42-8682-571b-a111-dc636ac1694b

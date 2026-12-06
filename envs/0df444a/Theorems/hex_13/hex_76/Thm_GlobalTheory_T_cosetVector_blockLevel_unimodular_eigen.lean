@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_76.Thm_GlobalTheory_T_cosetVector_blockLevel_unimodular_eigen
 -- name    : GlobalTheory.T.cosetVector_blockLevel_unimodular_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:54:04.182336+00:00
 -- url     : https://prove2.me/theorems/13761c23-2d28-5da9-90e5-af919d118a04

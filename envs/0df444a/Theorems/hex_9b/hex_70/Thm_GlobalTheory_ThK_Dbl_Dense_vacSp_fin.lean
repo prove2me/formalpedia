@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_70.Thm_GlobalTheory_ThK_Dbl_Dense_vacSp_fin
 -- name    : GlobalTheory.ThK.Dbl.Dense.vacSp_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:59.627124+00:00
 -- url     : https://prove2.me/theorems/9b70dab0-51f7-56e5-bf20-fae0b98e2fc1

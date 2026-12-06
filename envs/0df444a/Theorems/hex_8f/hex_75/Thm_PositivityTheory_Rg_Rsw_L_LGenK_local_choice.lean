@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_75.Thm_PositivityTheory_Rg_Rsw_L_LGenK_local_choice
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.local_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:31.05475+00:00
 -- url     : https://prove2.me/theorems/8f759a16-15a1-5561-ac4d-10d83d63c2c9

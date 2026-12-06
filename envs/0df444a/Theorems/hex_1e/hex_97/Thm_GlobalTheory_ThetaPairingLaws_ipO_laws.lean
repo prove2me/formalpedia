@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_97.Thm_GlobalTheory_ThetaPairingLaws_ipO_laws
 -- name    : GlobalTheory.ThetaPairingLaws.ipO_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:02:30.570254+00:00
 -- url     : https://prove2.me/theorems/1e978dd2-c2fb-56e5-b7bc-d445498abff3

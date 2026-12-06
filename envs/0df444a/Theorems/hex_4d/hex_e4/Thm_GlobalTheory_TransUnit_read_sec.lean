@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e4.Thm_GlobalTheory_TransUnit_read_sec
 -- name    : GlobalTheory.TransUnit.read_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:09.804826+00:00
 -- url     : https://prove2.me/theorems/4de4d1ea-ab51-511c-9a83-8751bb503b71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_30.Thm_GlobalTheory_GalPhi_gal_ainf
 -- name    : GlobalTheory.GalPhi.gal_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:01.323511+00:00
 -- url     : https://prove2.me/theorems/1d3010c3-c211-5d19-b5a5-0067df5ed1a5

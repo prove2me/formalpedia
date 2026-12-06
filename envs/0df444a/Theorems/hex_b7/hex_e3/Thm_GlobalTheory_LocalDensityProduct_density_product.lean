@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e3.Thm_GlobalTheory_LocalDensityProduct_density_product
 -- name    : GlobalTheory.LocalDensityProduct.density_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:41:51.495206+00:00
 -- url     : https://prove2.me/theorems/b7e3363e-bc33-59af-ac1c-60e584631738

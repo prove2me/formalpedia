@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e4.Thm_GlobalTheory_T_normalisedFamily_latticeHyp_and_smooth
 -- name    : GlobalTheory.T.normalisedFamily_latticeHyp_and_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:36.471888+00:00
 -- url     : https://prove2.me/theorems/33e42399-c3c2-53a0-9436-a627f479c6aa

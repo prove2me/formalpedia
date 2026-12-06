@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_51.Thm_GlobalTheory_ThK_Dbl_Euler_step
 -- name    : GlobalTheory.ThK.Dbl.Euler.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:47:58.067262+00:00
 -- url     : https://prove2.me/theorems/2c5145d2-ae8a-5ec9-9a5c-ed339241e969

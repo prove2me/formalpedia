@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9a.Thm_Formalism_L2_SG_Pf_PCount_modPt_full
 -- name    : Formalism.L2.SG.Pf.PCount.modPt_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:21.123173+00:00
 -- url     : https://prove2.me/theorems/e59af43d-cd5b-517c-a6ff-ee0c8e79acd1

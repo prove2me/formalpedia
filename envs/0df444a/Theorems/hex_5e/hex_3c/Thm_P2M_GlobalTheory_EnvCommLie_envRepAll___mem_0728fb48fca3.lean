@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3c.Thm_P2M_GlobalTheory_EnvCommLie_envRepAll___mem_0728fb48fca3
 -- name    : P2M_GlobalTheory_EnvCommLie_envRepAll___mem_0728fb48fca3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:18:27.820905+00:00
 -- url     : https://prove2.me/theorems/5e3c4eb6-3509-568d-87de-1d38ed519857

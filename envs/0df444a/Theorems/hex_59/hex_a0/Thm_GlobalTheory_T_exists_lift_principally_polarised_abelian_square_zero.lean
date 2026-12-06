@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a0.Thm_GlobalTheory_T_exists_lift_principally_polarised_abelian_square_zero
 -- name    : GlobalTheory.T.exists_lift_principally_polarised_abelian_square_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:14:24.415428+00:00
 -- url     : https://prove2.me/theorems/59a01dd7-3b22-5b97-9b63-1154737d9570

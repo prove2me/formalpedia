@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_12.Thm_GlobalTheory_TopInv_PhiGS_add
 -- name    : GlobalTheory.TopInv.PhiGS_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:12.886386+00:00
 -- url     : https://prove2.me/theorems/ed12f252-6bbd-5eec-baac-8f4406677615

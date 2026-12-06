@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0c.Thm_GlobalTheory_InertGramSkew_gram_skew_unimodular
 -- name    : GlobalTheory.InertGramSkew.gram_skew_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:52:53.626039+00:00
 -- url     : https://prove2.me/theorems/e50c30f7-b73a-52a4-a92b-57af44cb442c

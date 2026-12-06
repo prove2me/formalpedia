@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_97.Thm_Formalism_L2_SG_Pf_LocOrbCut_val
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:27.262334+00:00
 -- url     : https://prove2.me/theorems/2c973bf0-9e00-579d-b0e0-0977ae955a9f

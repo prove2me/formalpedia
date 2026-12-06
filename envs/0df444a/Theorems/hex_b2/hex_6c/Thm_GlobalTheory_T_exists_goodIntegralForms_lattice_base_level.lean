@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6c.Thm_GlobalTheory_T_exists_goodIntegralForms_lattice_base_level
 -- name    : GlobalTheory.T.exists_goodIntegralForms_lattice_base_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:51.06936+00:00
 -- url     : https://prove2.me/theorems/b26cf6d3-c8a3-5c6e-9933-d2cc07185570

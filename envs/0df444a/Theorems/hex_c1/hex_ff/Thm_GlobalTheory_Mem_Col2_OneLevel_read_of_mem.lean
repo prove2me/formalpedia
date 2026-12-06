@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ff.Thm_GlobalTheory_Mem_Col2_OneLevel_read_of_mem
 -- name    : GlobalTheory.Mem.Col2.OneLevel.read_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:43:35.103305+00:00
 -- url     : https://prove2.me/theorems/c1ffd8ff-ca97-5195-8635-6830ccca1c51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_88.Thm_GlobalTheory_KerT_jetsAll_of_colIn
 -- name    : GlobalTheory.KerT.jetsAll_of_colIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:46.986965+00:00
 -- url     : https://prove2.me/theorems/a588b3c1-c1e6-5164-82eb-787c3317aafa

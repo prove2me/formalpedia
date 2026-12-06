@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5c.Thm_GlobalTheory_T_mem_cuspForms_of_multiple_rational_isometry_move
 -- name    : GlobalTheory.T.mem_cuspForms_of_multiple_rational_isometry_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:33.373873+00:00
 -- url     : https://prove2.me/theorems/905cdfd2-c617-51ba-abca-9ab26ecfc63e

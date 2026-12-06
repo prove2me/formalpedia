@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_50.Thm_GlobalTheory_T_level_subgroup_restricted_product_of_laws
 -- name    : GlobalTheory.T.level_subgroup_restricted_product_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:29.328509+00:00
 -- url     : https://prove2.me/theorems/c450162c-9a20-5d58-992e-ee4b21cf3277

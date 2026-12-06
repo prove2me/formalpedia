@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e0.Thm_GlobalTheory_HilbertSamuel_Geo_sqInt_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Geo.sqInt_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:47:16.188358+00:00
 -- url     : https://prove2.me/theorems/53e0159e-4e84-566c-a61d-2966c16b51d1

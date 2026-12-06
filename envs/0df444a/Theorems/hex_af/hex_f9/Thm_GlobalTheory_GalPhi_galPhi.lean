@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f9.Thm_GlobalTheory_GalPhi_galPhi
 -- name    : GlobalTheory.GalPhi.galPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:21.43008+00:00
 -- url     : https://prove2.me/theorems/aff9ef8b-834d-53e1-a10f-8296b5eb19ec

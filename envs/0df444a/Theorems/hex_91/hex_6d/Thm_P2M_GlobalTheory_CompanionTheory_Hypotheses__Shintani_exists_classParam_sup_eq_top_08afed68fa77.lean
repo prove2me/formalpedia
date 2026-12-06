@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_exists_classParam_sup_eq_top_08afed68fa77
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_exists_classParam_sup_eq_top_08afed68fa77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:12.939261+00:00
 -- url     : https://prove2.me/theorems/916d5d72-680e-59ad-b09e-952e0ee2e480

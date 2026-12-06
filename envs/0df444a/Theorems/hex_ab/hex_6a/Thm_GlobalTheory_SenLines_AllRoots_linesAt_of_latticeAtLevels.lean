@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6a.Thm_GlobalTheory_SenLines_AllRoots_linesAt_of_latticeAtLevels
 -- name    : GlobalTheory.SenLines.AllRoots.linesAt_of_latticeAtLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:34.297254+00:00
 -- url     : https://prove2.me/theorems/ab6a0e51-dfee-5cb7-a898-e71f04868ccb

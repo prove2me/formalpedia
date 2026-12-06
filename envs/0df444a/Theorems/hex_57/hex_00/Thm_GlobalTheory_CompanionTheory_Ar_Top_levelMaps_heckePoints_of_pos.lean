@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_00.Thm_GlobalTheory_CompanionTheory_Ar_Top_levelMaps_heckePoints_of_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.levelMaps_heckePoints_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:36.937389+00:00
 -- url     : https://prove2.me/theorems/5700194f-7ccc-51b7-b3e1-254dc3c38b27

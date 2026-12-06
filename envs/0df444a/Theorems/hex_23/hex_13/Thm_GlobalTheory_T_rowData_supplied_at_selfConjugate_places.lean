@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_13.Thm_GlobalTheory_T_rowData_supplied_at_selfConjugate_places
 -- name    : GlobalTheory.T.rowData_supplied_at_selfConjugate_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:00:02.360837+00:00
 -- url     : https://prove2.me/theorems/23135659-02f9-5427-8ea2-801a7171e47b

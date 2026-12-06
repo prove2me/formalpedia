@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5a.Thm_GlobalTheory_T_intersection_system_weight_right
 -- name    : GlobalTheory.T.intersection_system_weight_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:59.764343+00:00
 -- url     : https://prove2.me/theorems/7c5a864a-e2df-5b5f-ab7a-ce25c5a1e4d3

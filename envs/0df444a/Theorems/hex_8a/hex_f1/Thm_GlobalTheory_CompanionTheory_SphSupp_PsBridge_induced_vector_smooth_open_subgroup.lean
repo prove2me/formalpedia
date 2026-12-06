@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f1.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_induced_vector_smooth_open_subgroup
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.induced_vector_smooth_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:40.301949+00:00
 -- url     : https://prove2.me/theorems/8af149ea-6279-5745-bc23-1f1b2395b59e

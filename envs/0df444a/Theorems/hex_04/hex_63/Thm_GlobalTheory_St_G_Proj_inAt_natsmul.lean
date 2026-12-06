@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_63.Thm_GlobalTheory_St_G_Proj_inAt_natsmul
 -- name    : GlobalTheory.St.G.Proj.inAt_natsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:46.359679+00:00
 -- url     : https://prove2.me/theorems/04632e23-97b3-5d25-a226-87078d69a326

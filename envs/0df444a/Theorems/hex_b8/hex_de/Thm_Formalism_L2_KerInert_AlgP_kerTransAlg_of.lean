@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_de.Thm_Formalism_L2_KerInert_AlgP_kerTransAlg_of
 -- name    : Formalism.L2.KerInert.AlgP.kerTransAlg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:10.076791+00:00
 -- url     : https://prove2.me/theorems/b8de13c2-25a1-52b1-bb36-183f85826d99

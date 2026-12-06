@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_07.Thm_MWMSLagrange_ub_cost_eq_lagrangian
 -- name    : MWMSLagrange.ub_cost_eq_lagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:07:06.822997+00:00
 -- url     : https://prove2.me/theorems/cd0789f5-b47e-4cb6-aaeb-bd1fe9a0e03c

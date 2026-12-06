@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_79.Thm_GlobalTheory_shortThetaValue_linear
 -- name    : GlobalTheory.shortThetaValue_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:47.643685+00:00
 -- url     : https://prove2.me/theorems/7b79d3c3-4189-584c-9090-b3d582090fc2

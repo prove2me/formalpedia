@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ea.Thm_GlobalTheory_Chain_RealLineKFin_kfin
 -- name    : GlobalTheory.Chain.RealLineKFin.kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:25.231239+00:00
 -- url     : https://prove2.me/theorems/5dea084e-d209-50a9-8562-4e097b41644a

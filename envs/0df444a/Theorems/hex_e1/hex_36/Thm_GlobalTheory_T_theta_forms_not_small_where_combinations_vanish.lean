@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_36.Thm_GlobalTheory_T_theta_forms_not_small_where_combinations_vanish
 -- name    : GlobalTheory.T.theta_forms_not_small_where_combinations_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:57.307107+00:00
 -- url     : https://prove2.me/theorems/e136d074-94ab-52af-b0fd-5babc826271d

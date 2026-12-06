@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2f.Thm_GlobalTheory_AntiCycRead_exists_rat
 -- name    : GlobalTheory.AntiCycRead.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:12:28.582132+00:00
 -- url     : https://prove2.me/theorems/8c2f8e36-5e48-5b21-81eb-86db2bc31c6d

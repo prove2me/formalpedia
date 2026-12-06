@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1b.Thm_GlobalTheory_UAut_mem_leviFlag_of_keeps_weights
 -- name    : GlobalTheory.UAut.mem_leviFlag_of_keeps_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:39.343893+00:00
 -- url     : https://prove2.me/theorems/361bbcec-e120-5b11-bf5f-032f01b4bd8a

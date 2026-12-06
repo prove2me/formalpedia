@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_31.Thm_Formalism_L2_KerInert_MMOnb_oprj_mp
 -- name    : Formalism.L2.KerInert.MMOnb.oprj_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:54.242491+00:00
 -- url     : https://prove2.me/theorems/0031a789-96b5-55c4-94c6-9868df75586b

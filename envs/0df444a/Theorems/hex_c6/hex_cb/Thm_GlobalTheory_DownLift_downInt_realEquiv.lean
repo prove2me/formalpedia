@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_cb.Thm_GlobalTheory_DownLift_downInt_realEquiv
 -- name    : GlobalTheory.DownLift.downInt_realEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:25:40.358635+00:00
 -- url     : https://prove2.me/theorems/c6cbfc9e-64a6-56df-969d-1b5b4f5f17fe

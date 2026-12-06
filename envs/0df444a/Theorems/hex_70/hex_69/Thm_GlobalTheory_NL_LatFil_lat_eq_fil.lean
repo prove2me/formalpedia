@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_69.Thm_GlobalTheory_NL_LatFil_lat_eq_fil
 -- name    : GlobalTheory.NL.LatFil.lat_eq_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:06:46.853554+00:00
 -- url     : https://prove2.me/theorems/7069b9c0-617e-53c4-8450-8ecbd5c1846d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e2.Thm_HlawkaSchatten_DiagonalCutoff21_certified_nonneg26_chunk02
 -- name    : HlawkaSchatten.DiagonalCutoff21.certified_nonneg26_chunk02
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-10-17T12:50:37.179377+00:00
 -- url     : https://prove2.me/theorems/92e29488-97e5-4830-9027-f08b9a2b956b

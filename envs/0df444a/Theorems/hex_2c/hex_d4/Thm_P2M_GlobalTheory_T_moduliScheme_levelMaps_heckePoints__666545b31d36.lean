@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d4.Thm_P2M_GlobalTheory_T_moduliScheme_levelMaps_heckePoints__666545b31d36
 -- name    : P2M_GlobalTheory_T_moduliScheme_levelMaps_heckePoints__666545b31d36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:44:04.851253+00:00
 -- url     : https://prove2.me/theorems/2cd4afb5-7c1d-5556-9626-a686d4ab1cd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9e.Thm_GlobalTheory_CompanionTheory_HCRep_ConvLap_rightDeriv_eq_integral_convDeriv_of_conv
 -- name    : GlobalTheory.CompanionTheory.HCRep.ConvLap.rightDeriv_eq_integral_convDeriv_of_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:02.459055+00:00
 -- url     : https://prove2.me/theorems/139ecd18-c7b2-5625-96dd-c8ca038ef8ff

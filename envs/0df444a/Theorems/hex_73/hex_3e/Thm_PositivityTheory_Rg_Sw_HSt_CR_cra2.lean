@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3e.Thm_PositivityTheory_Rg_Sw_HSt_CR_cra2
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.cra2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:01:51.427985+00:00
 -- url     : https://prove2.me/theorems/733eca87-bf3e-5d09-a46a-e88280a01955

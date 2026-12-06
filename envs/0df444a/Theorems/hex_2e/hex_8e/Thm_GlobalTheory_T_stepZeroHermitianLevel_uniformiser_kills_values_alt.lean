@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8e.Thm_GlobalTheory_T_stepZeroHermitianLevel_uniformiser_kills_values_alt
 -- name    : GlobalTheory.T.stepZeroHermitianLevel_uniformiser_kills_values_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:54.058211+00:00
 -- url     : https://prove2.me/theorems/2e8e9b54-42e0-52d2-b253-a774d786e800

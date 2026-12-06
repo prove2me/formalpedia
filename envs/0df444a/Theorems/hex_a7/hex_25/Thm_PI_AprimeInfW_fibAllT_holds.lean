@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_25.Thm_PI_AprimeInfW_fibAllT_holds
 -- name    : PI.AprimeInfW.fibAllT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:12.592613+00:00
 -- url     : https://prove2.me/theorems/a7251420-5e43-5593-bd7c-064d532a70ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1e.Thm_GlobalTheory_CMEndo_endo_all
 -- name    : GlobalTheory.CMEndo.endo_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:08:28.414225+00:00
 -- url     : https://prove2.me/theorems/971e04f7-82d5-5ec6-bd57-4debbe07bf46

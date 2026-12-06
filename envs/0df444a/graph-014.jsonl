@@ -10797,14 +10797,14 @@
 {"parent": "GlobalTheory.ObjMaps.id_comp_cancel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ObjMaps.id_comp_cancel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ObjMaps.id_comp_cancel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_EqOfDominantGeometricPointsOfUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_WeilIsGrpPullbackIff", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushInvertible", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabMapCubical", "via": ["statement"]}
-{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_AlphaPair", "via": ["statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_EqOfDominantGeometricPointsOfUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_WeilIsGrpPullbackIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushInvertible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabMapCubical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ObjRigid.aut_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_AlphaPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ObjRigid.exists_eq_nsmul", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ObjRigid.exists_eq_nsmul", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_EqOfDominantGeometricPointsOfUnramified", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ObjRigid.exists_eq_nsmul", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["solution", "statement"]}
@@ -42602,7 +42602,7 @@
 {"parent": "GlobalTheory.RationalIntegralCoordinates.conj_eq_neg", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IntOfPrimeMulSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RationalIntegralCoordinates.exists_coords", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IntOfPrimeMulSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RationalIntegralCoordinates.int_of_prime_mul_sq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IntOfPrimeMulSq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RationalIntegralCoordinates.main", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IntOfPrimeMulSq", "via": ["statement"]}
+{"parent": "GlobalTheory.RationalIntegralCoordinates.main", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IntOfPrimeMulSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RationalIntegralCoordinates.rat_int", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IntOfPrimeMulSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RationalPoint.continuousInv", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FiniteOfIsClosedTorusZariskiOfPowEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RationalPoint.continuousInv", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIsClosedImageOfIsClosedSubgroup", "via": ["solution", "statement"]}
@@ -75246,12 +75246,12 @@
 {"parent": "GlobalTheory.SatFin.muF_lt_top_of_isCompact", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatFin.muF_lt_top_of_isCompact", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatFin.muF_lt_top_of_isCompact", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasurableSetBorSat", "via": ["statement"]}
-{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MuFLtTopOfIsCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["statement"]}
-{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["statement"]}
-{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasurableSetBorSat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MuFLtTopOfIsCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SatFin.muF_sat_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatMinor.exists_minor_norm_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitMinorOfIntegralMatrix", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatMinor.exists_minor_norm_one", "child": "GlobalTheory.SatMinor.isUnit_int_iff", "via": ["solution"]}
 {"parent": "GlobalTheory.SatMinor.exists_minor_norm_one", "child": "GlobalTheory.SatMinor.mem_int_iff", "via": ["solution"]}

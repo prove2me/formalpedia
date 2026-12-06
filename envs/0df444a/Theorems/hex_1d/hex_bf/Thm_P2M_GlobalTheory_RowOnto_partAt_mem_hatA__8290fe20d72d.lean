@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bf.Thm_P2M_GlobalTheory_RowOnto_partAt_mem_hatA__8290fe20d72d
 -- name    : P2M_GlobalTheory_RowOnto_partAt_mem_hatA__8290fe20d72d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:18.833479+00:00
 -- url     : https://prove2.me/theorems/1dbf46f3-7034-562c-bdb0-164d533d0c77

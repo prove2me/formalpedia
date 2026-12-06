@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0a.Thm_GlobalTheory_TraceFrames_hO_eq_trace_mul
 -- name    : GlobalTheory.TraceFrames.hO_eq_trace_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:58.47449+00:00
 -- url     : https://prove2.me/theorems/290a42e0-afe3-599f-9757-c612b1f828dc

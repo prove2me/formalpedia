@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8e.Thm_Formalism_L2_FormalSeriesBounds_SelfLinear_onType
 -- name    : Formalism.L2.FormalSeriesBounds.SelfLinear.onType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:11:38.128141+00:00
 -- url     : https://prove2.me/theorems/0d8e02e3-81a2-5d30-8392-1778bf0b06fc

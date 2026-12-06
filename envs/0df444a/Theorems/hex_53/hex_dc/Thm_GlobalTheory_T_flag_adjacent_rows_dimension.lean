@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dc.Thm_GlobalTheory_T_flag_adjacent_rows_dimension
 -- name    : GlobalTheory.T.flag_adjacent_rows_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:16.435998+00:00
 -- url     : https://prove2.me/theorems/53dcca71-bf77-53ea-bed7-a0db3b76b1a1

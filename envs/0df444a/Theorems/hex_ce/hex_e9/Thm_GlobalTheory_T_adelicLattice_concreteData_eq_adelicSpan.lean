@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e9.Thm_GlobalTheory_T_adelicLattice_concreteData_eq_adelicSpan
 -- name    : GlobalTheory.T.adelicLattice_concreteData_eq_adelicSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:48.068502+00:00
 -- url     : https://prove2.me/theorems/cee9646d-3aaf-5418-8829-b9e9357f8f1e

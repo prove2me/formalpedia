@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_57.Thm_GlobalTheory_NL_PerS_image
 -- name    : GlobalTheory.NL.PerS.image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:17:31.385564+00:00
 -- url     : https://prove2.me/theorems/0f57765a-661d-5a3b-bdca-7df2cb797361

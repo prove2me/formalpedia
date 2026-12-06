@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a4.Thm_GlobalTheory_T_unitaryTorus_equiv_centralizer_with_measure
 -- name    : GlobalTheory.T.unitaryTorus_equiv_centralizer_with_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:07.062743+00:00
 -- url     : https://prove2.me/theorems/66a41d3a-f6e6-5cfc-baba-02fe1d77faa7

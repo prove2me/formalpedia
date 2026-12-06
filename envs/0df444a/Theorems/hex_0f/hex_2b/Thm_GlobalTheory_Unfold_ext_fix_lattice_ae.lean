@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2b.Thm_GlobalTheory_Unfold_ext_fix_lattice_ae
 -- name    : GlobalTheory.Unfold.ext_fix_lattice_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:57:33.971285+00:00
 -- url     : https://prove2.me/theorems/0f2b5a8a-4b1b-57f6-abd9-df64d8aef343

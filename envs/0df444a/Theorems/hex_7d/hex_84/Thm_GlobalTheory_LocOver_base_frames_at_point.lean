@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_84.Thm_GlobalTheory_LocOver_base_frames_at_point
 -- name    : GlobalTheory.LocOver.base_frames_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:48:45.882355+00:00
 -- url     : https://prove2.me/theorems/7d84d8c2-454b-5e32-8523-b4d6f10d1e5d

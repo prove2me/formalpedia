@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8a.Thm_GlobalTheory_RealAverage_isAutFunSm_average
 -- name    : GlobalTheory.RealAverage.isAutFunSm_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:41.186007+00:00
 -- url     : https://prove2.me/theorems/048a7bc3-1a63-5104-8f1f-06706a5b30e1

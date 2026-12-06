@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a3.Thm_GlobalTheory_T_hecke_l_function_euler_product_convergent
 -- name    : GlobalTheory.T.hecke_l_function_euler_product_convergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:58.332652+00:00
 -- url     : https://prove2.me/theorems/cca3ce8e-9df8-5ae2-a509-b57496c83718

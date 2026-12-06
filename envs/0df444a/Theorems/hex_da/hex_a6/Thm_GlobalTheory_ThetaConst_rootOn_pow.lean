@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a6.Thm_GlobalTheory_ThetaConst_rootOn_pow
 -- name    : GlobalTheory.ThetaConst.rootOn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:30.373378+00:00
 -- url     : https://prove2.me/theorems/daa66965-ab35-5dc2-9223-16e28d5be268

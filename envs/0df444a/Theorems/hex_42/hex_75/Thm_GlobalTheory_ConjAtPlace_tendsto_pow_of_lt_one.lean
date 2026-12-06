@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_75.Thm_GlobalTheory_ConjAtPlace_tendsto_pow_of_lt_one
 -- name    : GlobalTheory.ConjAtPlace.tendsto_pow_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:08.942518+00:00
 -- url     : https://prove2.me/theorems/42751d48-dd57-5251-aada-30b7e611f95a

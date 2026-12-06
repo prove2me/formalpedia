@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_dd.Thm_GlobalTheory_T_good_operator_spectrum
 -- name    : GlobalTheory.T.good_operator_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:13.999935+00:00
 -- url     : https://prove2.me/theorems/5cdd03cb-a018-5113-aa36-e345c57667ab

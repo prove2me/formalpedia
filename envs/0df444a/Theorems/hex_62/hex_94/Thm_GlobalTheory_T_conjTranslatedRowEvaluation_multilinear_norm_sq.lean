@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_94.Thm_GlobalTheory_T_conjTranslatedRowEvaluation_multilinear_norm_sq
 -- name    : GlobalTheory.T.conjTranslatedRowEvaluation_multilinear_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:39.37579+00:00
 -- url     : https://prove2.me/theorems/6294ef01-574b-50c9-a839-1d670989a532

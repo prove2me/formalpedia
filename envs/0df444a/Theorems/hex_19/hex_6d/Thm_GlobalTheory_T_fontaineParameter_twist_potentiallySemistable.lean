@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6d.Thm_GlobalTheory_T_fontaineParameter_twist_potentiallySemistable
 -- name    : GlobalTheory.T.fontaineParameter_twist_potentiallySemistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:27:43.897338+00:00
 -- url     : https://prove2.me/theorems/196d692d-fa65-5254-8001-729b98779af6

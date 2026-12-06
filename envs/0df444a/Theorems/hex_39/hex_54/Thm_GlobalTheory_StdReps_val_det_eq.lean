@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_54.Thm_GlobalTheory_StdReps_val_det_eq
 -- name    : GlobalTheory.StdReps.val_det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:01.715205+00:00
 -- url     : https://prove2.me/theorems/395459f8-2893-53b3-9e5e-a6618f161080

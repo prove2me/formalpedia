@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3d.Thm_GlobalTheory_EisCont_Smooth_IsBump_weight
 -- name    : GlobalTheory.EisCont.Smooth.IsBump.weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:38.973522+00:00
 -- url     : https://prove2.me/theorems/6a3d13b7-109f-5a30-b97a-8d0033c4a9f3

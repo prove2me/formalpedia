@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ba.Thm_GlobalTheory_T_lattice_isometry_sign_third
 -- name    : GlobalTheory.T.lattice_isometry_sign_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:52:29.535902+00:00
 -- url     : https://prove2.me/theorems/a6bab657-bcef-5ae1-8f9a-2c30fea70e73

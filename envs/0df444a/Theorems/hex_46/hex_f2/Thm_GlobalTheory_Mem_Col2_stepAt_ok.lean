@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f2.Thm_GlobalTheory_Mem_Col2_stepAt_ok
 -- name    : GlobalTheory.Mem.Col2.stepAt_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:16:11.724402+00:00
 -- url     : https://prove2.me/theorems/46f22b26-d2fc-5e25-ab83-6d3b30a41a7b

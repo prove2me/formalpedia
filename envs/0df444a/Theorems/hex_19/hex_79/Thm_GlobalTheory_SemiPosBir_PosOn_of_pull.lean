@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_79.Thm_GlobalTheory_SemiPosBir_PosOn_of_pull
 -- name    : GlobalTheory.SemiPosBir.PosOn.of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:14.210519+00:00
 -- url     : https://prove2.me/theorems/1979169d-adc8-5a74-a394-e43828efa550

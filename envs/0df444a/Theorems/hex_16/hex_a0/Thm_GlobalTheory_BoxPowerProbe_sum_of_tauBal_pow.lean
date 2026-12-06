@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a0.Thm_GlobalTheory_BoxPowerProbe_sum_of_tauBal_pow
 -- name    : GlobalTheory.BoxPowerProbe.sum_of_tauBal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:58.653945+00:00
 -- url     : https://prove2.me/theorems/16a087ab-efbc-51d1-8f79-a0d455560108

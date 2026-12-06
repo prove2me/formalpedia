@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_24.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_leastExponent_irreducible
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.leastExponent_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:10:45.184577+00:00
 -- url     : https://prove2.me/theorems/2c249329-92c2-4a76-ba08-46068ebee6c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_86.Thm_GlobalTheory_QuotRegular_measure_symmDiff_le
 -- name    : GlobalTheory.QuotRegular.measure_symmDiff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:18.542489+00:00
 -- url     : https://prove2.me/theorems/10866b13-4177-52fd-b0fb-a8e5eba973ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5c.Thm_GlobalTheory_LatticeGerm_np_integral
 -- name    : GlobalTheory.LatticeGerm.np_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:00:30.447491+00:00
 -- url     : https://prove2.me/theorems/365c5a47-3982-5f32-902b-6e65b7dc8a3d

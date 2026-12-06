@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ce.Thm_GlobalTheory_Mem_Col2_LevFun_hasRes_rho
 -- name    : GlobalTheory.Mem.Col2.LevFun.hasRes_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:12.247634+00:00
 -- url     : https://prove2.me/theorems/78ce918f-5df3-5be0-889f-91d53de05d95

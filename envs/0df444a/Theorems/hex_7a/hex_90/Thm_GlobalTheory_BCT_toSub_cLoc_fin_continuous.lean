@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_90.Thm_GlobalTheory_BCT_toSub_cLoc_fin_continuous
 -- name    : GlobalTheory.BCT.toSub_cLoc_fin_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:30.932824+00:00
 -- url     : https://prove2.me/theorems/7a900ece-3455-5d22-aba7-f1053d09ea73

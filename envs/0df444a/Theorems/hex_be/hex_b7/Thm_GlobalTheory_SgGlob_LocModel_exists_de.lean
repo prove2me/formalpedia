@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b7.Thm_GlobalTheory_SgGlob_LocModel_exists_de
 -- name    : GlobalTheory.SgGlob.LocModel.exists_de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:18.932221+00:00
 -- url     : https://prove2.me/theorems/beb7eb0a-5119-577f-9646-e50b2429609a

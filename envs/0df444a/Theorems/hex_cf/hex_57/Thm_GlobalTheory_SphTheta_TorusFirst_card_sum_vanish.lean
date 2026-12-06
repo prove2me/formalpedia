@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_57.Thm_GlobalTheory_SphTheta_TorusFirst_card_sum_vanish
 -- name    : GlobalTheory.SphTheta.TorusFirst.card_sum_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:36.632383+00:00
 -- url     : https://prove2.me/theorems/cf57955a-021a-54c9-806b-4cb21c037d78

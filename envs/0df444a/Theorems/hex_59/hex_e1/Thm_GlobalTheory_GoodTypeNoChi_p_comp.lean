@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e1.Thm_GlobalTheory_GoodTypeNoChi_p_comp
 -- name    : GlobalTheory.GoodTypeNoChi.p_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:21.053578+00:00
 -- url     : https://prove2.me/theorems/59e12126-7249-5f81-b4ed-e05a064995ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fb.Thm_PositivityTheory_RL_Up_Co_vec_add
 -- name    : PositivityTheory.RL.Up.Co.vec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:48.274963+00:00
 -- url     : https://prove2.me/theorems/03fb2e52-8632-5535-b2a2-635c6b8cd127

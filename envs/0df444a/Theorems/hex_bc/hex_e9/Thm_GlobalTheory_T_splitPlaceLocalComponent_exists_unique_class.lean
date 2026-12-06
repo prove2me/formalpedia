@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e9.Thm_GlobalTheory_T_splitPlaceLocalComponent_exists_unique_class
 -- name    : GlobalTheory.T.splitPlaceLocalComponent_exists_unique_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:10:54.051985+00:00
 -- url     : https://prove2.me/theorems/bce9df3e-dc9a-51cb-b658-a4b0510cc1e9

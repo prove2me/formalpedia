@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0c.Thm_ParallelLotteries_exists_pos_measure_affordable
 -- name    : ParallelLotteries.exists_pos_measure_affordable
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:37:01.151064+00:00
 -- url     : https://prove2.me/theorems/440cd65e-757b-4e65-a616-f73ebe0ba0ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d3.Thm_GlobalTheory_T_squareFlip_equivariant_blockDiagonal_columnSubstitution
 -- name    : GlobalTheory.T.squareFlip_equivariant_blockDiagonal_columnSubstitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:15:07.452046+00:00
 -- url     : https://prove2.me/theorems/ead30d72-4936-5a24-a1b4-1d16e896fb62

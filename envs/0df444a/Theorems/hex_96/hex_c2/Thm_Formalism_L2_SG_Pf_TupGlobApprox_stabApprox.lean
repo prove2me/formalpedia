@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c2.Thm_Formalism_L2_SG_Pf_TupGlobApprox_stabApprox
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.stabApprox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:45:55.69796+00:00
 -- url     : https://prove2.me/theorems/96c270ab-5ea1-5bf4-98d8-1ae7707d5dec

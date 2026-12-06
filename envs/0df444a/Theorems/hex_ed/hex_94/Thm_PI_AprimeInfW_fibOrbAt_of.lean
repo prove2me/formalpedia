@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_94.Thm_PI_AprimeInfW_fibOrbAt_of
 -- name    : PI.AprimeInfW.fibOrbAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:44:47.411504+00:00
 -- url     : https://prove2.me/theorems/ed94c427-2aa0-5c22-95e9-5207fc6a8d52

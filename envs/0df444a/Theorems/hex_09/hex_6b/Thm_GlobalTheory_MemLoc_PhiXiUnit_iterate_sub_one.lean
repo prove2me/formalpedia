@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6b.Thm_GlobalTheory_MemLoc_PhiXiUnit_iterate_sub_one
 -- name    : GlobalTheory.MemLoc.PhiXiUnit.iterate_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:15.769831+00:00
 -- url     : https://prove2.me/theorems/096be992-a8a6-58b4-8cbc-e8bd84a1ebdf

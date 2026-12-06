@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e8.Thm_GlobalTheory_T_cokernel_section_ideal_power
 -- name    : GlobalTheory.T.cokernel_section_ideal_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:05.394961+00:00
 -- url     : https://prove2.me/theorems/31e8c4ef-a754-579b-8b4b-1d6da7152512

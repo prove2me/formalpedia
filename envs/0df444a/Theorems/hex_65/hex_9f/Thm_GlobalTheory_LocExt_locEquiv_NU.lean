@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9f.Thm_GlobalTheory_LocExt_locEquiv_NU
 -- name    : GlobalTheory.LocExt.locEquiv_NU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:44.362701+00:00
 -- url     : https://prove2.me/theorems/659f6a41-5987-5a31-a13e-07355bfc1f9a

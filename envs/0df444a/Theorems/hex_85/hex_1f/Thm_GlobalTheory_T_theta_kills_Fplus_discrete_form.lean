@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1f.Thm_GlobalTheory_T_theta_kills_Fplus_discrete_form
 -- name    : GlobalTheory.T.theta_kills_Fplus_discrete_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:48:21.95809+00:00
 -- url     : https://prove2.me/theorems/851f93b1-ec92-5e45-80df-f78b8b16ca13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_3a.Thm_GlobalTheory_PMon_FrameEquiv_frameEx
 -- name    : GlobalTheory.PMon.FrameEquiv.frameEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:55.630675+00:00
 -- url     : https://prove2.me/theorems/743a1497-15b7-5350-b786-bb1628ab0c25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c3.Thm_GlobalTheory_T_localDatum_of_term_in_movedLattice_orbit
 -- name    : GlobalTheory.T.localDatum_of_term_in_movedLattice_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:03.684025+00:00
 -- url     : https://prove2.me/theorems/54c3075b-5580-52d2-85d0-d210a7c0ee45

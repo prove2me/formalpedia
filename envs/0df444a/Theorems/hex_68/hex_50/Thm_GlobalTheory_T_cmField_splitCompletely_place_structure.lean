@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_50.Thm_GlobalTheory_T_cmField_splitCompletely_place_structure
 -- name    : GlobalTheory.T.cmField_splitCompletely_place_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:51.140658+00:00
 -- url     : https://prove2.me/theorems/6850620e-4c6d-598a-9430-25f0499607e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_87.Thm_Formalism_L2_Col_MramH_mu
 -- name    : Formalism.L2.Col.MramH_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:54:26.502195+00:00
 -- url     : https://prove2.me/theorems/70876d03-1c34-573a-aa90-0f3231c8cc7c

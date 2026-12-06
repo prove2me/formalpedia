@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_60.Thm_GlobalTheory_SplitRowLat_conj_mem_latHat_iff
 -- name    : GlobalTheory.SplitRowLat.conj_mem_latHat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:12.547122+00:00
 -- url     : https://prove2.me/theorems/d260b99a-536b-560c-adc5-f1178a924179

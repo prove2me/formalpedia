@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b0.Thm_GlobalTheory_LFCompare_pins_of_ioLF
 -- name    : GlobalTheory.LFCompare.pins_of_ioLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:29.270706+00:00
 -- url     : https://prove2.me/theorems/6db01ee5-41eb-5ec2-be85-eae4df024af3

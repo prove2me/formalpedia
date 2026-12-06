@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ab.Thm_GlobalTheory_Mem_Isom_IsoMat_Rder_tr
 -- name    : GlobalTheory.Mem.Isom.IsoMat.Rder_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:34.852485+00:00
 -- url     : https://prove2.me/theorems/f9ab6f9e-9121-5f2a-a138-7818d97434f8

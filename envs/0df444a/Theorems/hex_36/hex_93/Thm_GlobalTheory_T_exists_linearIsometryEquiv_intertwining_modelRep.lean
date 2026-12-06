@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_93.Thm_GlobalTheory_T_exists_linearIsometryEquiv_intertwining_modelRep
 -- name    : GlobalTheory.T.exists_linearIsometryEquiv_intertwining_modelRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:55.207795+00:00
 -- url     : https://prove2.me/theorems/36934e16-41e8-52c1-8f93-5e54fcedad95

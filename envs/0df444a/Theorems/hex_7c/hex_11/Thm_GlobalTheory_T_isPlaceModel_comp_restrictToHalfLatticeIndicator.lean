@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_11.Thm_GlobalTheory_T_isPlaceModel_comp_restrictToHalfLatticeIndicator
 -- name    : GlobalTheory.T.isPlaceModel_comp_restrictToHalfLatticeIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:12:44.7949+00:00
 -- url     : https://prove2.me/theorems/7c11ce41-f745-5d63-b812-06f1f3d13b99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e1.Thm_GlobalTheory_EulerTw_thU_continuous_invol
 -- name    : GlobalTheory.EulerTw.thU_continuous_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:02.539481+00:00
 -- url     : https://prove2.me/theorems/15e1e327-6e87-5fcf-88c4-ed18596475e0

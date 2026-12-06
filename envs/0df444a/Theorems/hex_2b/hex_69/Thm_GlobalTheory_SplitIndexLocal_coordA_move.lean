@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_69.Thm_GlobalTheory_SplitIndexLocal_coordA_move
 -- name    : GlobalTheory.SplitIndexLocal.coordA_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:08.758488+00:00
 -- url     : https://prove2.me/theorems/2b690639-61e9-5fb8-b290-216e527fb42b

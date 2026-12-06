@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_aa.Thm_GlobalTheory_InertUnitOrb_LatStable_mem_KGL_of_unitary
 -- name    : GlobalTheory.InertUnitOrb.LatStable.mem_KGL_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:43:03.752425+00:00
 -- url     : https://prove2.me/theorems/47aa166b-b83c-5006-b1e3-b3bbc0982edf

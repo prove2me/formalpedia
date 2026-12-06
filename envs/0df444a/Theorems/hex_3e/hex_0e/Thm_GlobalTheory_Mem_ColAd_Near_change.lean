@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_0e.Thm_GlobalTheory_Mem_ColAd_Near_change
 -- name    : GlobalTheory.Mem.ColAd.Near.change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:30:33.112116+00:00
 -- url     : https://prove2.me/theorems/3e0e8b76-01de-52f5-9c06-fa8469f4488a

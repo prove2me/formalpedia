@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ea.Thm_P2M_ChowFormHeightComparison__CF_V_ptIdeal_eq_coneIdeal_64b17d4374eb
 -- name    : P2M_ChowFormHeightComparison__CF_V_ptIdeal_eq_coneIdeal_64b17d4374eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:25.082678+00:00
 -- url     : https://prove2.me/theorems/91ea0333-1179-5d67-9893-9ccc6b9ff05e

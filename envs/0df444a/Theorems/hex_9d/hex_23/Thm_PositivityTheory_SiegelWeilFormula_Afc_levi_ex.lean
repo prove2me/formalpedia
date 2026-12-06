@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_23.Thm_PositivityTheory_SiegelWeilFormula_Afc_levi_ex
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.levi_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:35:22.738867+00:00
 -- url     : https://prove2.me/theorems/9d2343ef-b854-5b49-a980-a89e8f81d0a9

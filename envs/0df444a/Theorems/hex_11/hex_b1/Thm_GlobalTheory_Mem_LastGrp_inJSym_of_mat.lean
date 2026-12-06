@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b1.Thm_GlobalTheory_Mem_LastGrp_inJSym_of_mat
 -- name    : GlobalTheory.Mem.LastGrp.inJSym_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:33.906462+00:00
 -- url     : https://prove2.me/theorems/11b183b5-f79a-524f-a5d0-187edc7f5474

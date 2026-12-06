@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_Link_hodgeIndex_of_intersection
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.hodgeIndex_of_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:44:53.3322+00:00
 -- url     : https://prove2.me/theorems/29e27b88-c312-5beb-a711-22ce7e4ba866

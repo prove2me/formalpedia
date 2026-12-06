@@ -1,0 +1,79 @@
+-- Prove2me | solution 1 for GroundTheory.Automorphic.GJStandardL.continuous_finIntegrand
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T22:15:12.772307+00:00
+-- url     : https://prove2.me/submissions/6a09568e-5083-47b4-89e1-242dc94ccd6f
+
+import Mathlib
+import Definitions.hex_dc.hex_c7.Def_GroundTheory_AutomorphicForms_GL2_GJStandardLDefs
+import Definitions.hex_b6.hex_82.Def_GroundTheory_AutomorphicForms_GL2_GJStandardLTensor
+import Definitions.hex_38.hex_b6.Def_GroundTheory_AutomorphicForms_GL2_GJStandardLBump
+import Definitions.hex_fd.hex_a4.Def_GroundTheory_AutomorphicForms_GL2_GJStandardLEuler
+import Definitions.hex_8a.hex_d7.Def_GroundTheory_AutomorphicForms_GLnLocal
+import Theorems.hex_dd.hex_92.Thm_GroundTheory_Automorphic_GJStandardL_localIntegrand_eq_one
+import Theorems.hex_20.hex_40.Thm_GroundTheory_Automorphic_RestrictedHaar_finprod_eq_prod_of_mem_box
+import Theorems.hex_84.hex_93.Thm_GroundTheory_Automorphic_RestrictedHaar_isOpen_box
+import Theorems.hex_41.hex_e4.Thm_P2M_GroundTheory_Automorphic_GJStandardL_continuous_localIntegrand__9c6adf58110c
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Set Topology IsDedekindDomain NumberField NumberField.mixedEmbedding
+open scoped NumberField.AdeleRing RestrictedProduct SchwartzMap Classical ENNReal NNReal
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.GJStandardL
+open GodementJacquet GLnLocal
+variable {K : Type*} [Field K] [NumberField K] {n : ℕ}
+  {V : HeightOneSpectrum (𝓞 K) → Type*} [∀ v, AddCommGroup (V v)] [∀ v, Module ℂ (V v)]
+variable {S : Finset (HeightOneSpectrum (𝓞 K))}
+  {Φ : ∀ v : HeightOneSpectrum (𝓞 K), Matrix (Fin n) (Fin n) (v.adicCompletion K) → ℂ}
+  {π : ∀ v, Representation ℂ (GL (Fin n) (v.adicCompletion K)) (V v)} {ξ : ∀ v, V v}
+  {ℓ : ∀ v, Module.Dual ℂ (V v)}
+theorem solution (hSB : ∀ v ∈ S, IsSchwartzBruhat (Φ v))
+    (hS0 : ∀ v ∉ S, Φ v = integralIndicator (v.adicCompletion K) n)
+    (hsph : ∀ v ∉ S, ξ v ∈ fixedVectors (π v) (integralGL (v.adicCompletion K) n) ∧ ℓ v (ξ v) = 1)
+    (hξ : ∀ v, ξ v ∈ smoothVectors (π v)) (s : ℂ) :
+    Continuous (finIntegrand Φ π ξ ℓ s) := by
+  refine continuous_iff_continuousAt.2 fun y ↦ ?_
+  set e := AdelicGLn.finiteRestrictedEquiv K n
+  have hfin : {v : HeightOneSpectrum (𝓞 K) | e y v ∉ integralGL (v.adicCompletion K) n}.Finite :=
+    Filter.eventually_cofinite.1 (e y).2
+  set T := S ∪ hfin.toFinset with hT
+  have hopen : IsOpen (e ⁻¹' (RestrictedHaar.box (fun v ↦ integralGL (v.adicCompletion K) n) T :
+      Set (Πʳ v : HeightOneSpectrum (𝓞 K), [GL (Fin n) (v.adicCompletion K),
+        (integralGL (v.adicCompletion K) n : Set (GL (Fin n) (v.adicCompletion K)))]))) :=
+    (RestrictedHaar.isOpen_box _ (fun v ↦ isOpen_integralGL _ n) T).preimage e.continuous
+  have hy : y ∈ e ⁻¹' (RestrictedHaar.box (fun v ↦ integralGL (v.adicCompletion K) n) T :
+      Set (Πʳ v : HeightOneSpectrum (𝓞 K), [GL (Fin n) (v.adicCompletion K),
+        (integralGL (v.adicCompletion K) n : Set (GL (Fin n) (v.adicCompletion K)))])) := by
+    intro v hv
+    by_contra h
+    exact hv (Finset.mem_union_right _ (hfin.mem_toFinset.2 h))
+  have heq : ∀ z ∈ e ⁻¹' (RestrictedHaar.box (fun v ↦ integralGL (v.adicCompletion K) n) T :
+      Set (Πʳ v : HeightOneSpectrum (𝓞 K), [GL (Fin n) (v.adicCompletion K),
+        (integralGL (v.adicCompletion K) n : Set (GL (Fin n) (v.adicCompletion K)))])),
+      finIntegrand Φ π ξ ℓ s z = ∏ v ∈ T, localIntegrand Φ π ξ ℓ s v (e z v) := by
+    intro z hz
+    refine RestrictedHaar.finprod_eq_prod_of_mem_box
+      (G := fun v : HeightOneSpectrum (𝓞 K) ↦ GL (Fin n) (v.adicCompletion K))
+      (fun v ↦ integralGL (v.adicCompletion K) n) (F := fun v ↦ localIntegrand Φ π ξ ℓ s v)
+      (fun v hv k hk ↦ ?_) hz
+    exact localIntegrand_eq_one hS0 hsph s (fun h ↦ hv (Finset.mem_union_left _ h)) hk
+  have hc : Continuous fun z : AdelicGLn.FiniteAdelicGL K n ↦ ∏ v ∈ T, localIntegrand Φ π ξ ℓ s v (e z v) :=
+    continuous_finsetProd _ fun v _ ↦ (continuous_localIntegrand' hSB hS0 hξ s v).comp
+      ((RestrictedProduct.continuous_eval v).comp e.continuous)
+  refine hc.continuousAt.congr ?_
+  filter_upwards [hopen.mem_nhds hy] with z hz
+  exact (heq z hz).symm

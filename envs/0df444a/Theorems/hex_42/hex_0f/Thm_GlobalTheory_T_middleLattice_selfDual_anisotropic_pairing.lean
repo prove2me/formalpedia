@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0f.Thm_GlobalTheory_T_middleLattice_selfDual_anisotropic_pairing
 -- name    : GlobalTheory.T.middleLattice_selfDual_anisotropic_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:07.479698+00:00
 -- url     : https://prove2.me/theorems/420f61d6-f92d-5485-bb14-b6587b1c17bb

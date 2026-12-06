@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ae.Thm_GlobalTheory_T_blochKatoAnnihilator_all_of_tateDuality_eulerChar
 -- name    : GlobalTheory.T.blochKatoAnnihilator_all_of_tateDuality_eulerChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:42:43.596604+00:00
 -- url     : https://prove2.me/theorems/fdaef5e5-1f5e-57d0-9e8c-2247985c6c5d

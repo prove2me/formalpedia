@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cb.Thm_GlobalTheory_T_integral_jets_realPlace_local_bases
 -- name    : GlobalTheory.T.integral_jets_realPlace_local_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:48.06498+00:00
 -- url     : https://prove2.me/theorems/e1cb9f26-7b9d-523d-bd3c-f2273000caff

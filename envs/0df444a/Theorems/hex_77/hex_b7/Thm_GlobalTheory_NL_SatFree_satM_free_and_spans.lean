@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b7.Thm_GlobalTheory_NL_SatFree_satM_free_and_spans
 -- name    : GlobalTheory.NL.SatFree.satM_free_and_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:20.44249+00:00
 -- url     : https://prove2.me/theorems/77b79642-7351-589a-a67f-dc58e37de530

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7d.Thm_GlobalTheory_LoopC_FrEx_cntCl_ExSet_le
 -- name    : GlobalTheory.LoopC.FrEx.cntCl_ExSet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:37:03.173133+00:00
 -- url     : https://prove2.me/theorems/a47da98e-77ff-5704-a85a-b2452a0fec43

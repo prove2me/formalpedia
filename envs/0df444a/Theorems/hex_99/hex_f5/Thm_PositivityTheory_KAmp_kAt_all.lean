@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f5.Thm_PositivityTheory_KAmp_kAt_all
 -- name    : PositivityTheory.KAmp.kAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:00:51.414976+00:00
 -- url     : https://prove2.me/theorems/99f5f00e-a31b-5feb-b5d2-b662bc5bbf99

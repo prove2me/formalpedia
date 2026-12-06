@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cb.Thm_GlobalTheory_Core_target_Mt_of_ambTie
 -- name    : GlobalTheory.Core.target_Mt_of_ambTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:35.711239+00:00
 -- url     : https://prove2.me/theorems/82cba909-cf86-59ad-981b-321756c4cdba

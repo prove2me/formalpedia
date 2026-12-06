@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_78.Thm_GlobalTheory_StdFrameModel_exists_normOne
 -- name    : GlobalTheory.StdFrameModel.exists_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:36.878147+00:00
 -- url     : https://prove2.me/theorems/74786e97-782c-50cd-b160-0e6ec088d484

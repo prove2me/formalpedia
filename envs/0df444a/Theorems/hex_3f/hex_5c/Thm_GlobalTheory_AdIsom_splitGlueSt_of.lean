@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5c.Thm_GlobalTheory_AdIsom_splitGlueSt_of
 -- name    : GlobalTheory.AdIsom.splitGlueSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:31.868102+00:00
 -- url     : https://prove2.me/theorems/3f5c1e97-36b5-5ac3-9e9d-a0ad9fba784a

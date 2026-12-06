@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_16.Thm_GlobalTheory_T_nearTerms_moderate_points_one_type_bound
 -- name    : GlobalTheory.T.nearTerms_moderate_points_one_type_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:44:23.56314+00:00
 -- url     : https://prove2.me/theorems/37169c95-136b-569a-8a87-fde7f57bb830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_05.Thm_Formalism_L2_SG_Pf_NcReal_JX_pre_box
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.pre_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:41:43.402705+00:00
 -- url     : https://prove2.me/theorems/1c0559c1-fd00-55c1-a44b-f5f4925af61d

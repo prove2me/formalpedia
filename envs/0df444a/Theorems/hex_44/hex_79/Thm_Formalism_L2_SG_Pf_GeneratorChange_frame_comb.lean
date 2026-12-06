@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_79.Thm_Formalism_L2_SG_Pf_GeneratorChange_frame_comb
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.frame_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:44.584075+00:00
 -- url     : https://prove2.me/theorems/4479d406-56f9-5652-a22c-fbfb2857686d

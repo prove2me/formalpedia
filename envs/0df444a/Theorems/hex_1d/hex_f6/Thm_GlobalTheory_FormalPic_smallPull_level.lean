@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f6.Thm_GlobalTheory_FormalPic_smallPull_level
 -- name    : GlobalTheory.FormalPic.smallPull_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:01.385525+00:00
 -- url     : https://prove2.me/theorems/1df6bc50-cc36-5ca7-9809-7ed35411d81c

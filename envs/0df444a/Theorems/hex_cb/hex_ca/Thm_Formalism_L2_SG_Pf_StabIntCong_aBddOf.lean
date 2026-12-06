@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ca.Thm_Formalism_L2_SG_Pf_StabIntCong_aBddOf
 -- name    : Formalism.L2.SG.Pf.StabIntCong.aBddOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:39:08.455013+00:00
 -- url     : https://prove2.me/theorems/cbca5a4d-9143-5aef-8c5e-70a22298811b

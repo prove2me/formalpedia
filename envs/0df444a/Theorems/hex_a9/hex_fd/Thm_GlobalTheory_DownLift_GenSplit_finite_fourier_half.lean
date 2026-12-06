@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fd.Thm_GlobalTheory_DownLift_GenSplit_finite_fourier_half
 -- name    : GlobalTheory.DownLift.GenSplit.finite_fourier_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:11.194738+00:00
 -- url     : https://prove2.me/theorems/a9fd30a8-6402-53e4-adea-ca3b7d0ed90d

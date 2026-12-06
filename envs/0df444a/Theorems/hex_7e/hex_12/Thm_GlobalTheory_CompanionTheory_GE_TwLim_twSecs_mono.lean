@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_12.Thm_GlobalTheory_CompanionTheory_GE_TwLim_twSecs_mono
 -- name    : GlobalTheory.CompanionTheory.GE.TwLim.twSecs_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:19.041336+00:00
 -- url     : https://prove2.me/theorems/7e121ef4-d656-5cb0-b058-9a966374d776

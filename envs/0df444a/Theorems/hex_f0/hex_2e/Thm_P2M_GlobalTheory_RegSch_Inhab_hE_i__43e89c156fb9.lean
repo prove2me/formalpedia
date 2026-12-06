@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2e.Thm_P2M_GlobalTheory_RegSch_Inhab_hE_i__43e89c156fb9
 -- name    : P2M_GlobalTheory_RegSch_Inhab_hE_i__43e89c156fb9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:04.158009+00:00
 -- url     : https://prove2.me/theorems/f02eba70-c3e3-51b1-9224-efbf89676af9

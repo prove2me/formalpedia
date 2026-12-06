@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ba.Thm_GlobalTheory_T_exists_injective_map_integers_Cl_to_wittQuotient
 -- name    : GlobalTheory.T.exists_injective_map_integers_Cl_to_wittQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:57:15.748817+00:00
 -- url     : https://prove2.me/theorems/9bba7429-c362-5184-a7eb-1aa565c59ead

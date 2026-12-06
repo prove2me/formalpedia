@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_17.Thm_GlobalTheory_DegCnt_PairMean_discN_res_ne_zero
 -- name    : GlobalTheory.DegCnt.PairMean.discN_res_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:48:39.81029+00:00
 -- url     : https://prove2.me/theorems/4a17886e-f850-5949-a5ca-c7107273917f

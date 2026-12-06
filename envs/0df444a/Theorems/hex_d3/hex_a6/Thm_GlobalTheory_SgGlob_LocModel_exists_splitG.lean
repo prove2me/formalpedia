@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a6.Thm_GlobalTheory_SgGlob_LocModel_exists_splitG
 -- name    : GlobalTheory.SgGlob.LocModel.exists_splitG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:30.967374+00:00
 -- url     : https://prove2.me/theorems/d3a6017b-269f-5f83-b765-59d07e15ab57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_97.Thm_GlobalTheory_St_CFrame_gram_blocks
 -- name    : GlobalTheory.St.CFrame.gram_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:53.635895+00:00
 -- url     : https://prove2.me/theorems/cc97300e-2820-5045-afef-76396c22bdad

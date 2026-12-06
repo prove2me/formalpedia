@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e9.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_FD_levi
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.FD.levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:28.734477+00:00
 -- url     : https://prove2.me/theorems/f6e9fe24-ab7f-4284-bd6a-f0c8f6f17d6e

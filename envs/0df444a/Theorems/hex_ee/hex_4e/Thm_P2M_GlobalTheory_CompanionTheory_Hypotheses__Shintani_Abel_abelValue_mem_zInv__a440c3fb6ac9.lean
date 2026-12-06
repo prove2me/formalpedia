@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4e.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_abelValue_mem_zInv__a440c3fb6ac9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_abelValue_mem_zInv__a440c3fb6ac9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:57:55.787948+00:00
 -- url     : https://prove2.me/theorems/ee4e5e01-76b1-56c5-91b6-bd2cd38d6d4b

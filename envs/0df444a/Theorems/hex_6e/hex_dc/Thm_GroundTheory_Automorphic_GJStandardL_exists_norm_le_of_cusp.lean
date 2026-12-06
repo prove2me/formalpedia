@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_dc.Thm_GroundTheory_Automorphic_GJStandardL_exists_norm_le_of_cusp
 -- name    : GroundTheory.Automorphic.GJStandardL.exists_norm_le_of_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:05.53105+00:00
 -- url     : https://prove2.me/theorems/6edcc1f3-31e6-514c-a887-5a4a9a39135d

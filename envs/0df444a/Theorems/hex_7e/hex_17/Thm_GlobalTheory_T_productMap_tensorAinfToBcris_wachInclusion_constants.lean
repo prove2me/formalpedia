@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_17.Thm_GlobalTheory_T_productMap_tensorAinfToBcris_wachInclusion_constants
 -- name    : GlobalTheory.T.productMap_tensorAinfToBcris_wachInclusion_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:44.211309+00:00
 -- url     : https://prove2.me/theorems/7e17ab54-9cc5-5203-a263-789fd3bbbe78

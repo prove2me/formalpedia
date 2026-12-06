@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d2.Thm_GlobalTheory_T_exists_pointKernel_realised_models
 -- name    : GlobalTheory.T.exists_pointKernel_realised_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:27.686541+00:00
 -- url     : https://prove2.me/theorems/3ed20065-4bca-5901-8246-786a42f2747f

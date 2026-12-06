@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_97.Thm_Formalism_L2_KerInert_admissible_second_of_facts
 -- name    : Formalism.L2.KerInert.admissible_second_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:30:18.064486+00:00
 -- url     : https://prove2.me/theorems/9d97468c-efae-5376-85b3-b30316a096fa

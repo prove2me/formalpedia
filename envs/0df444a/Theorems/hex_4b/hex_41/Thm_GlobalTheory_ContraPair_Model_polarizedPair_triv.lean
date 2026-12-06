@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_41.Thm_GlobalTheory_ContraPair_Model_polarizedPair_triv
 -- name    : GlobalTheory.ContraPair.Model.polarizedPair_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:19.682575+00:00
 -- url     : https://prove2.me/theorems/4b4178e2-3271-52e7-b847-8d036668da54

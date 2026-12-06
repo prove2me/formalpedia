@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4f.Thm_PositivityTheory_SiegelWeilFormula_KW_kernel
 -- name    : PositivityTheory.SiegelWeilFormula.KW.kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:56:29.524866+00:00
 -- url     : https://prove2.me/theorems/224ff9bc-b8f2-5c38-8e2a-48cbd7b8dbac

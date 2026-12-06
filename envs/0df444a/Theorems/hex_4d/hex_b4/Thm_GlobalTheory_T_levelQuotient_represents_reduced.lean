@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b4.Thm_GlobalTheory_T_levelQuotient_represents_reduced
 -- name    : GlobalTheory.T.levelQuotient_represents_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:03.051524+00:00
 -- url     : https://prove2.me/theorems/4db43441-5f7f-572c-8aa1-95e99517262b

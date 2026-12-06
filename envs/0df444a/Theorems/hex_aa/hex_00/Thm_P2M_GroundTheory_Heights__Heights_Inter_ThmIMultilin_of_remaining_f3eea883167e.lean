@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_00.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmIMultilin_of_remaining_f3eea883167e
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmIMultilin_of_remaining_f3eea883167e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:36:41.094053+00:00
 -- url     : https://prove2.me/theorems/aa0023a7-dfbd-56da-8bfa-ffe4d4537a0e

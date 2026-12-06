@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b0.Thm_GlobalTheory_T_exists_model_triple_ampleFrames_component
 -- name    : GlobalTheory.T.exists_model_triple_ampleFrames_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:06.560111+00:00
 -- url     : https://prove2.me/theorems/0cb01f14-83b1-5f72-bc0b-7b90620bf0b3

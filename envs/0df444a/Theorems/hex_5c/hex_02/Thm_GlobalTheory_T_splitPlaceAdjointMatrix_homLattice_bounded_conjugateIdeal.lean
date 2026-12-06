@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_02.Thm_GlobalTheory_T_splitPlaceAdjointMatrix_homLattice_bounded_conjugateIdeal
 -- name    : GlobalTheory.T.splitPlaceAdjointMatrix_homLattice_bounded_conjugateIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:16.779396+00:00
 -- url     : https://prove2.me/theorems/5c0221de-29e7-5b34-89a9-e48ff6c98183

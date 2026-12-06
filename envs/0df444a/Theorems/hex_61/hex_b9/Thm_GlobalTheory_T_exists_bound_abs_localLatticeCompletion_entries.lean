@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b9.Thm_GlobalTheory_T_exists_bound_abs_localLatticeCompletion_entries
 -- name    : GlobalTheory.T.exists_bound_abs_localLatticeCompletion_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:20.280687+00:00
 -- url     : https://prove2.me/theorems/61b9df12-7edd-549c-8545-dad5d8c662b1

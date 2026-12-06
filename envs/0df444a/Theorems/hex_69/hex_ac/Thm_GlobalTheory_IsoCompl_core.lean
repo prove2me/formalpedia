@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ac.Thm_GlobalTheory_IsoCompl_core
 -- name    : GlobalTheory.IsoCompl.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:30.400296+00:00
 -- url     : https://prove2.me/theorems/69ac47d0-b6b1-502b-9c01-955544f00e52

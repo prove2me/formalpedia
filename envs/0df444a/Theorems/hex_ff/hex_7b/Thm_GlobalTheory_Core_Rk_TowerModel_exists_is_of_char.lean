@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7b.Thm_GlobalTheory_Core_Rk_TowerModel_exists_is_of_char
 -- name    : GlobalTheory.Core.Rk.TowerModel.exists_is_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:57:27.986266+00:00
 -- url     : https://prove2.me/theorems/ff7b9ac2-30d4-5ae9-8d54-bfacbf0e42cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_eb.Thm_GlobalTheory_Mem_Top_V4_Model_ev_ramD_mem
 -- name    : GlobalTheory.Mem.Top.V4.Model.ev_ramD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:09.215169+00:00
 -- url     : https://prove2.me/theorems/73eb3a52-d768-5db2-bf07-9660f8663c7a

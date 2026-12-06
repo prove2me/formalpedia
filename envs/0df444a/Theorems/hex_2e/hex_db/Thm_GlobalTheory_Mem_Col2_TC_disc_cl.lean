@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_db.Thm_GlobalTheory_Mem_Col2_TC_disc_cl
 -- name    : GlobalTheory.Mem.Col2.TC.disc_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:55:45.539013+00:00
 -- url     : https://prove2.me/theorems/2edbc453-5922-5ca9-a414-43e473af9937

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_GlobalTheory_BSP_stable_comp
 -- name    : GlobalTheory.BSP.stable_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:57:49.656861+00:00
 -- url     : https://prove2.me/theorems/b89f6c60-2196-565d-9fbf-e524ad65d8bf

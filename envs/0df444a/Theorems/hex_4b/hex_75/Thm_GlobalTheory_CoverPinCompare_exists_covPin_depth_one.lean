@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_75.Thm_GlobalTheory_CoverPinCompare_exists_covPin_depth_one
 -- name    : GlobalTheory.CoverPinCompare.exists_covPin_depth_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:26:39.735586+00:00
 -- url     : https://prove2.me/theorems/4b757ace-7c60-5ee7-9a20-058e1a24a59a

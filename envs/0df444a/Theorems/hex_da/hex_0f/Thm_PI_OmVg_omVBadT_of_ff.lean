@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0f.Thm_PI_OmVg_omVBadT_of_ff
 -- name    : PI.OmVg.omVBadT_of_ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:21.046628+00:00
 -- url     : https://prove2.me/theorems/da0fb86a-83b4-52dc-89c6-fa5cf2147b5b

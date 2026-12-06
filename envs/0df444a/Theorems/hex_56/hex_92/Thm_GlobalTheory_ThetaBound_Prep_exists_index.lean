@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_92.Thm_GlobalTheory_ThetaBound_Prep_exists_index
 -- name    : GlobalTheory.ThetaBound.Prep.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:44.519928+00:00
 -- url     : https://prove2.me/theorems/5692c236-93fe-5b0e-810c-1448312bb505

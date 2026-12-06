@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e6.Thm_GlobalTheory_Mem_Col2_Princ_perIn_ok
 -- name    : GlobalTheory.Mem.Col2.Princ.perIn_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:42:40.319146+00:00
 -- url     : https://prove2.me/theorems/b0e66bce-9916-5ccf-9f00-1a30f05a7476

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c3.Thm_GlobalTheory_T_principalLevelForm_mem_span_adelicRationalForms
 -- name    : GlobalTheory.T.principalLevelForm_mem_span_adelicRationalForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:19.032384+00:00
 -- url     : https://prove2.me/theorems/85c36a5d-3e87-57f5-a92b-2ff841bf9379

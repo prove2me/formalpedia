@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_71.Thm_PositivityTheory_ThK_PT_isLagr_loc
 -- name    : PositivityTheory.ThK.PT.isLagr_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:20.44725+00:00
 -- url     : https://prove2.me/theorems/c071badb-23de-56ed-a617-ca47fb812eb8

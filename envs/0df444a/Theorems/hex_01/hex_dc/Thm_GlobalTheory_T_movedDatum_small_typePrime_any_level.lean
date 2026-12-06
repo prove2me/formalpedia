@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_dc.Thm_GlobalTheory_T_movedDatum_small_typePrime_any_level
 -- name    : GlobalTheory.T.movedDatum_small_typePrime_any_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:40:20.603906+00:00
 -- url     : https://prove2.me/theorems/01dcbd84-7f5f-500e-b00e-fe92e44107f3

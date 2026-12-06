@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_56.Thm_GlobalTheory_LamLoc_LetterInt_comb_match
 -- name    : GlobalTheory.LamLoc.LetterInt.comb_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:29.156546+00:00
 -- url     : https://prove2.me/theorems/d656d41a-c6db-5d50-bc25-eecaa138aa89

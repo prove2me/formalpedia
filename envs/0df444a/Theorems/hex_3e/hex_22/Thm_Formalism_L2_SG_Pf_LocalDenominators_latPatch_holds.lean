@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_22.Thm_Formalism_L2_SG_Pf_LocalDenominators_latPatch_holds
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.latPatch_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:44.904542+00:00
 -- url     : https://prove2.me/theorems/3e224d9e-1b88-58f8-8710-f5db41434772

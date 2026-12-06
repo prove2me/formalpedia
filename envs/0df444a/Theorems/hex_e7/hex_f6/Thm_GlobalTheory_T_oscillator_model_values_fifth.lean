@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f6.Thm_GlobalTheory_T_oscillator_model_values_fifth
 -- name    : GlobalTheory.T.oscillator_model_values_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:01:39.444024+00:00
 -- url     : https://prove2.me/theorems/e7f658a4-cf28-5f50-8a68-adadafb6c279

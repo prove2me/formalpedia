@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fd.Thm_Formalism_L2_DIV_colFam3_ok
 -- name    : Formalism.L2.DIV.colFam3_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:37:13.679758+00:00
 -- url     : https://prove2.me/theorems/47fd6f58-ce09-57f6-b399-76c54bb5ff6a

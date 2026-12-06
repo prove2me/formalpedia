@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ca.Thm_GlobalTheory_LKCx_PeriodicClassFixedPoints_finite_fixed
 -- name    : GlobalTheory.LKCx.PeriodicClassFixedPoints.finite_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:11.345827+00:00
 -- url     : https://prove2.me/theorems/feca62d4-433d-53f3-8f02-57859c95a85c

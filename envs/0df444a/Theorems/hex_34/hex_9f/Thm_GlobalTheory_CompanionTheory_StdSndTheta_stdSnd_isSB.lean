@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9f.Thm_GlobalTheory_CompanionTheory_StdSndTheta_stdSnd_isSB
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.stdSnd_isSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:20.615331+00:00
 -- url     : https://prove2.me/theorems/349fe54f-a957-5060-8d2c-52296bd8c95b

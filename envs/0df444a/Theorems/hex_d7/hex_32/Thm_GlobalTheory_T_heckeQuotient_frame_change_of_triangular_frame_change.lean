@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_32.Thm_GlobalTheory_T_heckeQuotient_frame_change_of_triangular_frame_change
 -- name    : GlobalTheory.T.heckeQuotient_frame_change_of_triangular_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:16.824383+00:00
 -- url     : https://prove2.me/theorems/d732f25c-62fa-531e-a1c0-414831973248

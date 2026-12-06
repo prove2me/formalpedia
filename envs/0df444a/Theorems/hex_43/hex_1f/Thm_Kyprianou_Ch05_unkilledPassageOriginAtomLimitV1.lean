@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1f.Thm_Kyprianou_Ch05_unkilledPassageOriginAtomLimitV1
 -- name    : Kyprianou.Ch05.unkilledPassageOriginAtomLimitV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T11:57:38.02178+00:00
 -- url     : https://prove2.me/theorems/431f08d8-4ccb-5df9-89e7-613ea285a0ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_61.Thm_Formalism_IndefR_Eqv_Act_actYt_zero
 -- name    : Formalism.IndefR.Eqv.Act.actYt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:13:53.147453+00:00
 -- url     : https://prove2.me/theorems/4d6137eb-0b33-54b2-a91a-d17660a53daa

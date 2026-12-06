@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6e.Thm_GlobalTheory_ThetaTraceBC_isRigIso_pull
 -- name    : GlobalTheory.ThetaTraceBC.isRigIso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:58.194553+00:00
 -- url     : https://prove2.me/theorems/b26ed15b-781d-5fbd-9dda-fc01d2d43ea6

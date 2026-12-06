@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ab.Thm_GlobalTheory_InertLagChar_lagInt_linForm
 -- name    : GlobalTheory.InertLagChar.lagInt_linForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:03:03.317323+00:00
 -- url     : https://prove2.me/theorems/2aab67f3-a91f-5293-9c7f-e784a03f660a

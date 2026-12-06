@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f1.Thm_GlobalTheory_T_lattice_embedding_trace_form
 -- name    : GlobalTheory.T.lattice_embedding_trace_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:59.962488+00:00
 -- url     : https://prove2.me/theorems/f6f1838f-a71b-501b-81d5-43c5b0882135

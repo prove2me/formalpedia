@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7d.Thm_GlobalTheory_T_sum_localCongruenceLength_eq_rationalLength
 -- name    : GlobalTheory.T.sum_localCongruenceLength_eq_rationalLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:58.000106+00:00
 -- url     : https://prove2.me/theorems/9a7d74db-605f-55ae-8e3d-95ac056a6242

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_91.Thm_GlobalTheory_DefiniteMult_range_top
 -- name    : GlobalTheory.DefiniteMult.range_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:31:28.032047+00:00
 -- url     : https://prove2.me/theorems/769152f6-ab32-5f05-ab17-790b5dbf7a47

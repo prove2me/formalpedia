@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d3.Thm_GlobalTheory_T_integrable_det_pow_indicator_integer_gl
 -- name    : GlobalTheory.T.integrable_det_pow_indicator_integer_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:56:11.916942+00:00
 -- url     : https://prove2.me/theorems/57d3677a-fda5-5c99-bc78-4b9b1fe2d0a0

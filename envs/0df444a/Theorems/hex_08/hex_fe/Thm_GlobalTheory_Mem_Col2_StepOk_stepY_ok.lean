@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fe.Thm_GlobalTheory_Mem_Col2_StepOk_stepY_ok
 -- name    : GlobalTheory.Mem.Col2.StepOk.stepY_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:33.553485+00:00
 -- url     : https://prove2.me/theorems/08fe4afc-2e62-58a4-a7d8-7bb72a9ec86d

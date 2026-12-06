@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_41.Thm_GlobalTheory_SplitInterDet_nnnorm_det_eq_one
 -- name    : GlobalTheory.SplitInterDet.nnnorm_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:16.911518+00:00
 -- url     : https://prove2.me/theorems/47411502-151c-5e5c-9838-3ea7e712817a

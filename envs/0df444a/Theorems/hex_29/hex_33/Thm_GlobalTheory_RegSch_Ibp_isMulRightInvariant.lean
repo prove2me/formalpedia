@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_33.Thm_GlobalTheory_RegSch_Ibp_isMulRightInvariant
 -- name    : GlobalTheory.RegSch.Ibp.isMulRightInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:05:07.639256+00:00
 -- url     : https://prove2.me/theorems/2933cd07-1a00-5327-a9fb-4df1e2026736

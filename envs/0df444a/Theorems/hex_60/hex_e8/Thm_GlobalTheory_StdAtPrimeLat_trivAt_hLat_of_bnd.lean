@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e8.Thm_GlobalTheory_StdAtPrimeLat_trivAt_hLat_of_bnd
 -- name    : GlobalTheory.StdAtPrimeLat.trivAt_hLat_of_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:59.592816+00:00
 -- url     : https://prove2.me/theorems/60e83b6d-ec63-5fcb-ac0d-e64ed8724e1e

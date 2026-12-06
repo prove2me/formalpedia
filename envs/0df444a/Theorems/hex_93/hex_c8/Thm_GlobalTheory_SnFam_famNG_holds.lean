@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c8.Thm_GlobalTheory_SnFam_famNG_holds
 -- name    : GlobalTheory.SnFam.famNG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:59:26.84613+00:00
 -- url     : https://prove2.me/theorems/93c8f329-c2da-5716-829c-cb7ffdc27afe

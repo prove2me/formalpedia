@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d4.Thm_GlobalTheory_T_sum_seriesIdempotentCoeff_rightTranslation
 -- name    : GlobalTheory.T.sum_seriesIdempotentCoeff_rightTranslation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:28.029277+00:00
 -- url     : https://prove2.me/theorems/d1d4975b-cbf7-5251-b468-f1bfd3b7cf81

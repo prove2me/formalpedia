@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e0.Thm_GlobalTheory_T_exists_depth_splitThetaBig_eq_small_blockTranslate
 -- name    : GlobalTheory.T.exists_depth_splitThetaBig_eq_small_blockTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:38:47.440486+00:00
 -- url     : https://prove2.me/theorems/d6e06312-f442-5ec3-ab10-eb775cd26600

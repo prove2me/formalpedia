@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d2.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_muFld_le_qb
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.muFld_le_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:35.952076+00:00
 -- url     : https://prove2.me/theorems/69d27854-9dc3-5b69-97c7-1e36fc7d41f7

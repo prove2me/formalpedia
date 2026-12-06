@@ -75816,11 +75816,11 @@
 {"parent": "OneStepProx.corollary_2_2", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
 {"parent": "OneStepProx.corollary_2_2", "child": "OneStepProx_scaledProx", "via": ["statement"]}
 {"parent": "OneStepProx.corollary_2_2", "child": "ResidualsDRO_Unified_IsBigOp", "via": ["statement"]}
-{"parent": "OneStepProx.minimizer_mem_scaledProx", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
-{"parent": "OneStepProx.minimizer_mem_scaledProx", "child": "OneStepProx_scaledProx", "via": ["statement"]}
-{"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
-{"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_eigenRatioSqrt", "via": ["statement"]}
-{"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_scaledProx", "via": ["statement"]}
+{"parent": "OneStepProx.minimizer_mem_scaledProx", "child": "OneStepProx_IsProperConvex", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.minimizer_mem_scaledProx", "child": "OneStepProx_scaledProx", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_IsProperConvex", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_eigenRatioSqrt", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_scaledProx", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_IsProperConvex", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledProx", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledSqNorm", "via": ["solution", "statement"]}
@@ -85222,12 +85222,12 @@
 {"parent": "OtterAMM.TwoSided.eqs_21_22", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.eqs_21_22", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.eqs_21_22", "child": "OtterAMM_TwoSided_VCG", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_25", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_25", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_25", "child": "OtterAMM_TwoSided_Properties", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Properties", "via": ["statement"]}
+{"parent": "OtterAMM.TwoSided.fact_25", "child": "OtterAMM_TwoSided_Curve", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_25", "child": "OtterAMM_TwoSided_Model", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_25", "child": "OtterAMM_TwoSided_Properties", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Curve", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Model", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Properties", "via": ["solution", "statement"]}
 {"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}

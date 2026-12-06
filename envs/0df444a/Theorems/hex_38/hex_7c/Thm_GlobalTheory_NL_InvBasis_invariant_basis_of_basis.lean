@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7c.Thm_GlobalTheory_NL_InvBasis_invariant_basis_of_basis
 -- name    : GlobalTheory.NL.InvBasis.invariant_basis_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:42.051769+00:00
 -- url     : https://prove2.me/theorems/387c05b7-f61f-5bc3-834c-d7b7b320d4d6

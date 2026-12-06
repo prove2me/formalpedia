@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_76.Thm_GlobalTheory_BigRec_bigAt_record
 -- name    : GlobalTheory.BigRec.bigAt_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:27:44.552965+00:00
 -- url     : https://prove2.me/theorems/9276b74f-0bd3-5ac1-9950-7e34484954e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_41.Thm_GlobalTheory_LKRes_ResSplit_Qr_eq_adjoin
 -- name    : GlobalTheory.LKRes.ResSplit.Qr_eq_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:47:18.436682+00:00
 -- url     : https://prove2.me/theorems/8741f636-23ca-5fa7-957e-c0091019b00c

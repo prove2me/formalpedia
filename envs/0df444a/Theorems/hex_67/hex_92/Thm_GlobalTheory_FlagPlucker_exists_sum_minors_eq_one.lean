@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_92.Thm_GlobalTheory_FlagPlucker_exists_sum_minors_eq_one
 -- name    : GlobalTheory.FlagPlucker.exists_sum_minors_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:06.673383+00:00
 -- url     : https://prove2.me/theorems/67922ec2-daf3-5d87-b6d0-b15668e64bd8

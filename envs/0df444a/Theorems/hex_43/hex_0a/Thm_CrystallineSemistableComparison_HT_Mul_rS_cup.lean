@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0a.Thm_CrystallineSemistableComparison_HT_Mul_rS_cup
 -- name    : CrystallineSemistableComparison.HT.Mul.rS_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:30.919695+00:00
 -- url     : https://prove2.me/theorems/430a820b-aea5-5eca-9258-f278658825f4

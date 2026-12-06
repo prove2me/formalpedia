@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_98.Thm_HlawkaSchatten_DiagonalCutoff21_certified_piece21_03
 -- name    : HlawkaSchatten.DiagonalCutoff21.certified_piece21_03
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-10-17T13:07:17.609751+00:00
 -- url     : https://prove2.me/theorems/4898f818-71e7-4a6d-88d2-77e9df2cd28e

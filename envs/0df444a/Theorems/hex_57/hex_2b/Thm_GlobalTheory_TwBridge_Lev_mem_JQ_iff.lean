@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2b.Thm_GlobalTheory_TwBridge_Lev_mem_JQ_iff
 -- name    : GlobalTheory.TwBridge.Lev.mem_JQ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:30.841195+00:00
 -- url     : https://prove2.me/theorems/572b1b1e-17b1-5b25-9840-c13755c7388b

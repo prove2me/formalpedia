@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_51.Thm_GlobalTheory_T_addChar_halfTrace_tensorLattice_heisenbergCocycle
 -- name    : GlobalTheory.T.addChar_halfTrace_tensorLattice_heisenbergCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:04:03.436507+00:00
 -- url     : https://prove2.me/theorems/c551c7d6-33c8-57a9-a0de-3f817dc4fba5

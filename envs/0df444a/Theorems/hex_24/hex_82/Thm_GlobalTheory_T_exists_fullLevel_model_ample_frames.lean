@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_82.Thm_GlobalTheory_T_exists_fullLevel_model_ample_frames
 -- name    : GlobalTheory.T.exists_fullLevel_model_ample_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:37.109486+00:00
 -- url     : https://prove2.me/theorems/248236a1-5141-5d02-811f-0d232536b9d1

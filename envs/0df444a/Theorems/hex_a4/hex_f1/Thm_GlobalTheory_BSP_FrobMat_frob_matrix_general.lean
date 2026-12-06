@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f1.Thm_GlobalTheory_BSP_FrobMat_frob_matrix_general
 -- name    : GlobalTheory.BSP.FrobMat.frob_matrix_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:13.564695+00:00
 -- url     : https://prove2.me/theorems/a4f1a6f6-f983-57b9-bbc1-d3cb825c3ee7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_30.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_tri_add_60a04093e15e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_tri_add_60a04093e15e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:02:57.133527+00:00
 -- url     : https://prove2.me/theorems/903027b5-c720-5908-8ea3-7262627d01aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fc.Thm_GlobalTheory_T_semiabelian_lie_metric_height
 -- name    : GlobalTheory.T.semiabelian_lie_metric_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:50.314885+00:00
 -- url     : https://prove2.me/theorems/64fcd941-4a65-545e-96e0-d748dfdaaa37

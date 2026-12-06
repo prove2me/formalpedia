@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ea.Thm_GlobalTheory_T_gluedFrame_congruent_unitriangular_at_primes
 -- name    : GlobalTheory.T.gluedFrame_congruent_unitriangular_at_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:45.623303+00:00
 -- url     : https://prove2.me/theorems/f2eafdb2-b3fb-5578-98d3-0c3d35e0ee50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ed.Thm_GlobalTheory_CompanionTheory_StrongUnip_compact_mod_near_of_filtration
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.compact_mod_near_of_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:24.238715+00:00
 -- url     : https://prove2.me/theorems/0eeda2b3-3d8a-58bf-b42b-a28802838008

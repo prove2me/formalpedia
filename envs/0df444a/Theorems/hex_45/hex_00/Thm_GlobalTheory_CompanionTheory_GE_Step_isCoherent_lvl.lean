@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_00.Thm_GlobalTheory_CompanionTheory_GE_Step_isCoherent_lvl
 -- name    : GlobalTheory.CompanionTheory.GE.Step.isCoherent_lvl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:26.491201+00:00
 -- url     : https://prove2.me/theorems/4500aab8-e795-5760-a32f-fb0174f0a516

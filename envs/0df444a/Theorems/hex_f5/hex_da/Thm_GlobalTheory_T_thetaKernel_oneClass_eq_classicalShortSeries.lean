@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_da.Thm_GlobalTheory_T_thetaKernel_oneClass_eq_classicalShortSeries
 -- name    : GlobalTheory.T.thetaKernel_oneClass_eq_classicalShortSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:07:25.955684+00:00
 -- url     : https://prove2.me/theorems/f5da8241-19c9-5615-b2d7-cc6ffabc4ab0

@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutHL.headLetter_of_minusPos
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T21:28:56.819034+00:00
+-- url     : https://prove2.me/submissions/8ad78e20-f108-4f29-995c-f2039221e2bc
+
+import Definitions.hex_83.hex_44.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLAsm
+import Definitions.hex_10.hex_7c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLTorus
+import Definitions.hex_4d.hex_c7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_EventuallyLevelPointMemOpen
+import Definitions.hex_24.hex_9e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Hpart1SingleEs
+import Definitions.hex_f8.hex_a4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLPlusZeroOfParts
+import Definitions.hex_49.hex_12.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutHLMinusZeroOfParts
+import Definitions.hex_bb.hex_0e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HeadLetterOfMinusPos
+import Theorems.hex_d2.hex_3c.Thm_Formalism_FourierDecayAlt_P_CutHL_headLetter_of_rest
+import Theorems.hex_a9.hex_6f.Thm_Formalism_FourierDecayAlt_P_CutHL_star_torus_x0
+import Theorems.hex_29.hex_38.Thm_Formalism_FourierDecayAlt_P_CutHL_torus_action_x0
+import Theorems.hex_5b.hex_2e.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_left_rule_level_point
+import Theorems.hex_5a.hex_08.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_plusPosOfParts
+import Theorems.hex_a6.hex_45.Thm_Formalism_FourierDecayAlt_P_minus_zero_of_parts
+import Theorems.hex_d2.hex_ec.Thm_Formalism_FourierDecayAlt_P_plus_zero_of_parts
+import Theorems.hex_20.hex_5b.Thm_Formalism_FourierDecayAlt_P_star_rule_x0
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutHL
+theorem solution (hMP : MinusPosOfParts) : LevelPointCoordinates.HeadLetter := by
+  exact headLetter_of_rest Formalism.FourierDecayAlt.P.LevelPointCoordinates.left_rule_level_point torus_action_x0 Formalism.FourierDecayAlt.P.star_rule_x0 star_torus_x0
+    Formalism.FourierDecayAlt.P.LevelPointCoordinates.plusPosOfParts Formalism.FourierDecayAlt.P.plus_zero_of_parts hMP Formalism.FourierDecayAlt.P.minus_zero_of_parts

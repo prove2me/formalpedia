@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b8.Thm_GlobalTheory_T_semiabelian_lie_lattice_agree
 -- name    : GlobalTheory.T.semiabelian_lie_lattice_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:45.565508+00:00
 -- url     : https://prove2.me/theorems/09b89c22-5b11-5fb4-a983-86842c7a09ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_56.Thm_GlobalTheory_locU_equiv_GL
 -- name    : GlobalTheory.locU_equiv_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:11:14.940193+00:00
 -- url     : https://prove2.me/theorems/b456ea21-ea4e-537e-8fc4-27b2fc3dc3e5

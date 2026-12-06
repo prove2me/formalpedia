@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ae.Thm_GlobalTheory_CompanionTheory_GL3BlockMatrixLocal_constant_term_bi_invariant
 -- name    : GlobalTheory.CompanionTheory.GL3BlockMatrixLocal.constant_term_bi_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:37:35.246268+00:00
 -- url     : https://prove2.me/theorems/48ae91ea-778a-5302-b42a-4448fab3b81e

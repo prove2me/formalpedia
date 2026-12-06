@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_88.Thm_GlobalTheory_ChainOnto_cayleyRule_of_vacCoeff
 -- name    : GlobalTheory.ChainOnto.cayleyRule_of_vacCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:08.446267+00:00
 -- url     : https://prove2.me/theorems/43883c54-9298-5b23-8b42-d17b9308032c

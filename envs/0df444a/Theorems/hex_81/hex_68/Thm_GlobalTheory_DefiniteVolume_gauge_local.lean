@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_68.Thm_GlobalTheory_DefiniteVolume_gauge_local
 -- name    : GlobalTheory.DefiniteVolume.gauge_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:36:38.779479+00:00
 -- url     : https://prove2.me/theorems/81688390-22cf-5c2e-871b-5a01474ad19d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d0.Thm_GlobalTheory_T_exists_unramifiedLocalSituation_of_embedding
 -- name    : GlobalTheory.T.exists_unramifiedLocalSituation_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:40.232631+00:00
 -- url     : https://prove2.me/theorems/3ed0c882-83a5-5335-af8e-d63db8b6beb3

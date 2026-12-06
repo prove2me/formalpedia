@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_55.Thm_GlobalTheory_T_compactUnitaryHaar_smallBall_lower_bound
 -- name    : GlobalTheory.T.compactUnitaryHaar_smallBall_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:49:18.908944+00:00
 -- url     : https://prove2.me/theorems/4055da8e-6ccd-5a88-ac87-b9c7d954a8d0

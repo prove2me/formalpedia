@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_T_isMetric_conjugate_framedPoint
 -- name    : GlobalTheory.T.isMetric_conjugate_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:57.143999+00:00
 -- url     : https://prove2.me/theorems/7888975a-8ebe-5a49-9f44-e8e7385a1626

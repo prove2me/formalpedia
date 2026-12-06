@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d8.Thm_GlobalTheory_St_G_hcExists_all
 -- name    : GlobalTheory.St.G.hcExists_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:57.435685+00:00
 -- url     : https://prove2.me/theorems/4dd83f4d-e3b0-5ee0-a5fc-9492055aabaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_eb.Thm_GlobalTheory_EisCont_finiteDimensional_span_domSet
 -- name    : GlobalTheory.EisCont.finiteDimensional_span_domSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:13.552832+00:00
 -- url     : https://prove2.me/theorems/bceb6691-3cc1-5c60-a69c-e8bb944784b3

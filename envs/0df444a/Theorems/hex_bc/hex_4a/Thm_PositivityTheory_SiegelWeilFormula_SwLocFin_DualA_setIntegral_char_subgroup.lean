@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4a.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_setIntegral_char_subgroup
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.setIntegral_char_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:21.407492+00:00
 -- url     : https://prove2.me/theorems/bc4a4e00-f18b-5229-ad0f-d6fa60e2dae0

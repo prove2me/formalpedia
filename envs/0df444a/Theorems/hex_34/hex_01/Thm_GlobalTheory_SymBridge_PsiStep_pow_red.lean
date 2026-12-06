@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_01.Thm_GlobalTheory_SymBridge_PsiStep_pow_red
 -- name    : GlobalTheory.SymBridge.PsiStep.pow_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:47.242794+00:00
 -- url     : https://prove2.me/theorems/3401c1f4-c38b-5208-acde-bb0ec60b8757

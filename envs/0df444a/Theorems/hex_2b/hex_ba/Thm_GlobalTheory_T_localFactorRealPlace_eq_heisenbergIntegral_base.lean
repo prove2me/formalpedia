@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ba.Thm_GlobalTheory_T_localFactorRealPlace_eq_heisenbergIntegral_base
 -- name    : GlobalTheory.T.localFactorRealPlace_eq_heisenbergIntegral_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:51.661497+00:00
 -- url     : https://prove2.me/theorems/2bba1fb7-9f7f-5711-9dd3-985c1b9ddd19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_22.Thm_GlobalTheory_SplitRowLat_mem_iff
 -- name    : GlobalTheory.SplitRowLat.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:13.381501+00:00
 -- url     : https://prove2.me/theorems/1e22454c-8568-58fd-9c2e-d9b1f4603461

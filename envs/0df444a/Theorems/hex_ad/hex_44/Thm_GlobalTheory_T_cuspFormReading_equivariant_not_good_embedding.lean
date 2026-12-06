@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_44.Thm_GlobalTheory_T_cuspFormReading_equivariant_not_good_embedding
 -- name    : GlobalTheory.T.cuspFormReading_equivariant_not_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:48:10.051882+00:00
 -- url     : https://prove2.me/theorems/ad448c40-694c-5a64-aa5a-56c7a8da92b5

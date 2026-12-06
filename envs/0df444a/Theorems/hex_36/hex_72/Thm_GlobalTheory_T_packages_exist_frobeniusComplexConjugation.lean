@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_72.Thm_GlobalTheory_T_packages_exist_frobeniusComplexConjugation
 -- name    : GlobalTheory.T.packages_exist_frobeniusComplexConjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:18:06.219967+00:00
 -- url     : https://prove2.me/theorems/3672c017-9246-59e4-bdbf-d0fd1a7a31bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_Giv_smallSections_upper_of_moriwaki
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.smallSections_upper_of_moriwaki
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:37.33148+00:00
 -- url     : https://prove2.me/theorems/186e0552-e13e-5edc-98be-7abc2e81232d

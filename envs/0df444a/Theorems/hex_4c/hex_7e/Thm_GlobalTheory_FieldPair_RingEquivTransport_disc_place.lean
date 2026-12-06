@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7e.Thm_GlobalTheory_FieldPair_RingEquivTransport_disc_place
 -- name    : GlobalTheory.FieldPair.RingEquivTransport.disc_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:53:48.834218+00:00
 -- url     : https://prove2.me/theorems/4c7eba60-78e7-5400-b3a9-68899af07e59

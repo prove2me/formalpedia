@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6b.Thm_GlobalTheory_TwU_sigW_sub_pow_dvd
 -- name    : GlobalTheory.TwU.sigW_sub_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:48.544911+00:00
 -- url     : https://prove2.me/theorems/e36b9448-8024-584c-a72c-e32dd693bc95

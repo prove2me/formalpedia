@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_80.Thm_GlobalTheory_T_lastKernelFiniteDatum_bounded_level_size
 -- name    : GlobalTheory.T.lastKernelFiniteDatum_bounded_level_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:16.684115+00:00
 -- url     : https://prove2.me/theorems/6c807260-6575-50cd-860a-4ff8d763c63b

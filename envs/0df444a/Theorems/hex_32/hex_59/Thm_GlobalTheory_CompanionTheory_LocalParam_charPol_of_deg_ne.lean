@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_59.Thm_GlobalTheory_CompanionTheory_LocalParam_charPol_of_deg_ne
 -- name    : GlobalTheory.CompanionTheory.LocalParam.charPol_of_deg_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:29.577813+00:00
 -- url     : https://prove2.me/theorems/32595170-5612-5b3f-b807-ef87fdf748b0

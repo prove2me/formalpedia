@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5c.Thm_GlobalTheory_CompanionTheory_Ar_Top_RootNum_exists_lim_arMono
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.RootNum.exists_lim_arMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:30:10.281414+00:00
 -- url     : https://prove2.me/theorems/165c3e73-99c8-5b79-abf7-e363aa118c59

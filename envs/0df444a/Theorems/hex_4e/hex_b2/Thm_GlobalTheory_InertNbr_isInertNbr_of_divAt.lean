@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b2.Thm_GlobalTheory_InertNbr_isInertNbr_of_divAt
 -- name    : GlobalTheory.InertNbr.isInertNbr_of_divAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:35:41.089656+00:00
 -- url     : https://prove2.me/theorems/4eb276af-461d-5e59-a8b4-a36273fc1d02

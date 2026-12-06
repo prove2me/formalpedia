@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6b.Thm_GlobalTheory_T_classPair_moved_of_multipliesLocalFunctional
 -- name    : GlobalTheory.T.classPair_moved_of_multipliesLocalFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:07.07538+00:00
 -- url     : https://prove2.me/theorems/dc6b3151-5f59-51af-be61-fe8abb2c3d88

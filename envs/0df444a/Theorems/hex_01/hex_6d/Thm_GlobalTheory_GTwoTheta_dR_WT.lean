@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6d.Thm_GlobalTheory_GTwoTheta_dR_WT
 -- name    : GlobalTheory.GTwoTheta.dR_WT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:19:43.212945+00:00
 -- url     : https://prove2.me/theorems/016d84fd-8e06-5297-aa44-ebd1a2a39340

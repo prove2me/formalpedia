@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0d.Thm_GlobalTheory_CompanionTheory_SW_MassHasse_hasse
 -- name    : GlobalTheory.CompanionTheory.SW.MassHasse.hasse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:07.847847+00:00
 -- url     : https://prove2.me/theorems/f70dbf70-dd8c-5c5b-a6cc-3269337b3fc1

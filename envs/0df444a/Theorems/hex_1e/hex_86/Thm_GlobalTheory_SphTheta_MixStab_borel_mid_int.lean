@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_86.Thm_GlobalTheory_SphTheta_MixStab_borel_mid_int
 -- name    : GlobalTheory.SphTheta.MixStab.borel_mid_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:23.481404+00:00
 -- url     : https://prove2.me/theorems/1e8658f6-60db-5b2f-879f-a5bdb7b9891f

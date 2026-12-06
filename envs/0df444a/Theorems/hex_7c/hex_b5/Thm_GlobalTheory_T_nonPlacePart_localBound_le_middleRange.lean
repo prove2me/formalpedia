@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b5.Thm_GlobalTheory_T_nonPlacePart_localBound_le_middleRange
 -- name    : GlobalTheory.T.nonPlacePart_localBound_le_middleRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:10:50.886978+00:00
 -- url     : https://prove2.me/theorems/7cb5ca90-1faf-573f-958d-594fda9ffa43

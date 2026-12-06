@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7e.Thm_GlobalTheory_T_thetaLiftVector_schroedingerImage_at_levelPrime
 -- name    : GlobalTheory.T.thetaLiftVector_schroedingerImage_at_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:59:27.601698+00:00
 -- url     : https://prove2.me/theorems/027ec7d3-3add-5487-8e0f-0a0fb7f1c1ab

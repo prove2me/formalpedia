@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2e.Thm_GlobalTheory_T_oneMajorantLength_moment_lowestKType
 -- name    : GlobalTheory.T.oneMajorantLength_moment_lowestKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:42:19.931551+00:00
 -- url     : https://prove2.me/theorems/fc2efb6a-57db-516f-a62a-0db6a827c902

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ca.Thm_GlobalTheory_St_G_ColLevel_act_frame
 -- name    : GlobalTheory.St.G.ColLevel.act_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:58:55.560405+00:00
 -- url     : https://prove2.me/theorems/87cabb4c-2ae2-5a7a-8c5c-86a0dfca33bd

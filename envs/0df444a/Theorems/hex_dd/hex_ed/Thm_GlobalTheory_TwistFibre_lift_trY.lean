@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ed.Thm_GlobalTheory_TwistFibre_lift_trY
 -- name    : GlobalTheory.TwistFibre.lift_trY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:08.786542+00:00
 -- url     : https://prove2.me/theorems/dded0fb0-8072-59a9-ad63-4d4a74bf5fb0

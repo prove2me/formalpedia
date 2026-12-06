@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f9.Thm_GlobalTheory_Mem_Col2_OneLevel_pt_move
 -- name    : GlobalTheory.Mem.Col2.OneLevel.pt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:43:19.181791+00:00
 -- url     : https://prove2.me/theorems/98f92649-a084-5fb4-b948-511030619fec

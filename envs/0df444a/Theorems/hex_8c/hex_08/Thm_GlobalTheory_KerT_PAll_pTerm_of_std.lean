@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_08.Thm_GlobalTheory_KerT_PAll_pTerm_of_std
 -- name    : GlobalTheory.KerT.PAll.pTerm_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:27:52.171522+00:00
 -- url     : https://prove2.me/theorems/8c088098-0c4d-5ce6-9725-a337b28f2ba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d6.Thm_GlobalTheory_StdLatImg_h_gen_mem
 -- name    : GlobalTheory.StdLatImg.h_gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:57.899483+00:00
 -- url     : https://prove2.me/theorems/96d67013-33b4-5044-9fbc-105d9e46b7eb

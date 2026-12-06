@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_31.Thm_GlobalTheory_LevRead_exists_pow_of_pointwise
 -- name    : GlobalTheory.LevRead.exists_pow_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:39.959478+00:00
 -- url     : https://prove2.me/theorems/2231d2d5-9edf-5ba0-a83f-f4dd92ef8e18

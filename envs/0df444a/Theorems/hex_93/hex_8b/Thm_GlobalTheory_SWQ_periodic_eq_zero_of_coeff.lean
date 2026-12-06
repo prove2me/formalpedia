@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8b.Thm_GlobalTheory_SWQ_periodic_eq_zero_of_coeff
 -- name    : GlobalTheory.SWQ.periodic_eq_zero_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:23:50.332241+00:00
 -- url     : https://prove2.me/theorems/938b6a14-48dc-57d1-8cf6-138948a290fe

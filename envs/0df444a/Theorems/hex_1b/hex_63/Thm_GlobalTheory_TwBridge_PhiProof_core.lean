@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_63.Thm_GlobalTheory_TwBridge_PhiProof_core
 -- name    : GlobalTheory.TwBridge.PhiProof.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:54:38.674686+00:00
 -- url     : https://prove2.me/theorems/1b63a467-5ecb-58c7-9791-ef7674b4f231

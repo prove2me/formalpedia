@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_99.Thm_GlobalTheory_T_hyperbolic_plane_unfolding_integral
 -- name    : GlobalTheory.T.hyperbolic_plane_unfolding_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:05:41.136795+00:00
 -- url     : https://prove2.me/theorems/2299ac81-9283-5cb8-b323-082d5df9a0e0

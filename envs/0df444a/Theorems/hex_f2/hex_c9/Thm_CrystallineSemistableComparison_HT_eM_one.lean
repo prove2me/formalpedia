@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c9.Thm_CrystallineSemistableComparison_HT_eM_one
 -- name    : CrystallineSemistableComparison.HT.eM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:55:04.549692+00:00
 -- url     : https://prove2.me/theorems/f2c9bc38-faf8-54dd-821a-c2deb50e1cb0

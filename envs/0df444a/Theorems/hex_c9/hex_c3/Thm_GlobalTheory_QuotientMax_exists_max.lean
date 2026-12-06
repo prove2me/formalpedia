@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c3.Thm_GlobalTheory_QuotientMax_exists_max
 -- name    : GlobalTheory.QuotientMax.exists_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:21.651902+00:00
 -- url     : https://prove2.me/theorems/c9c366cd-df98-5f70-b828-26d0cd1b8286

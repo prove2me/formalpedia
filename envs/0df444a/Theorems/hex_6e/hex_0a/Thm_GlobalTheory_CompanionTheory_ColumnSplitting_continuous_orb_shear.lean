@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0a.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_continuous_orb_shear
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.continuous_orb_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:23.962071+00:00
 -- url     : https://prove2.me/theorems/6e0a8940-2ed0-5e94-9a93-328ae9941c8a

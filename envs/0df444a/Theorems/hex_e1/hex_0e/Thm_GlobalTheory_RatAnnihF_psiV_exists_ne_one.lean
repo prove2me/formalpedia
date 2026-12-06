@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0e.Thm_GlobalTheory_RatAnnihF_psiV_exists_ne_one
 -- name    : GlobalTheory.RatAnnihF.psiV_exists_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:03:31.158271+00:00
 -- url     : https://prove2.me/theorems/e10eb1fd-d8fd-56c5-87da-31d0d0a602cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_70.Thm_GlobalTheory_AbLaw_finSecPullId_smul
 -- name    : GlobalTheory.AbLaw.finSecPullId_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:11:00.30285+00:00
 -- url     : https://prove2.me/theorems/f670102e-2f31-55ef-a122-0c55c2e8e389

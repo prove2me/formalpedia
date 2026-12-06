@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8b.Thm_GlobalTheory_HsLe_hs_toMK_sub_one_le
 -- name    : GlobalTheory.HsLe.hs_toMK_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:04:22.112244+00:00
 -- url     : https://prove2.me/theorems/6a8b3fb6-c8b5-5bdc-87bb-a15688d31ccf

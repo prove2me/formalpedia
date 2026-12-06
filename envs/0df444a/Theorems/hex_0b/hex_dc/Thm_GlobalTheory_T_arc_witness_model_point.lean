@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_dc.Thm_GlobalTheory_T_arc_witness_model_point
 -- name    : GlobalTheory.T.arc_witness_model_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:39:44.761194+00:00
 -- url     : https://prove2.me/theorems/0bdc82c3-aaad-55ec-8cd5-9099d1e16d35

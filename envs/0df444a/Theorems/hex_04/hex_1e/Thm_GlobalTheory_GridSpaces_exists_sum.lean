@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1e.Thm_GlobalTheory_GridSpaces_exists_sum
 -- name    : GlobalTheory.GridSpaces.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:05:08.334401+00:00
 -- url     : https://prove2.me/theorems/041e9803-c963-5cb8-bac0-ff70a5dfaea5

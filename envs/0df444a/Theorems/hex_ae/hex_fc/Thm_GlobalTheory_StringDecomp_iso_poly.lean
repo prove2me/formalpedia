@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fc.Thm_GlobalTheory_StringDecomp_iso_poly
 -- name    : GlobalTheory.StringDecomp.iso_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:46.219562+00:00
 -- url     : https://prove2.me/theorems/aefcd906-a49b-586a-b3bd-4f17ebeec824

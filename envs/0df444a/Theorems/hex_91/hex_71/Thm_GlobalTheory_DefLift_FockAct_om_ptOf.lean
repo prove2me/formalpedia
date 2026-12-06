@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_71.Thm_GlobalTheory_DefLift_FockAct_om_ptOf
 -- name    : GlobalTheory.DefLift.FockAct.om_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:08.19091+00:00
 -- url     : https://prove2.me/theorems/9171eef1-f684-5137-9241-5795a100c082

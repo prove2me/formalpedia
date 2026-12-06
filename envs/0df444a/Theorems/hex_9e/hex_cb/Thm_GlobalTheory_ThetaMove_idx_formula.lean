@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_GlobalTheory_ThetaMove_idx_formula
 -- name    : GlobalTheory.ThetaMove.idx_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:00.66178+00:00
 -- url     : https://prove2.me/theorems/9ecbbddf-56d0-5a58-83cd-5efa2fb523ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6c.Thm_Formalism_L2_SG_Closed_RealBracket_holds
 -- name    : Formalism.L2.SG.Closed.RealBracket_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:24:29.821478+00:00
 -- url     : https://prove2.me/theorems/c56c5d68-e970-5912-96ee-0a5ef6091d8b

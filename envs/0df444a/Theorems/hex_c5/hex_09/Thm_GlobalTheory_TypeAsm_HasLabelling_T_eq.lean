@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_09.Thm_GlobalTheory_TypeAsm_HasLabelling_T_eq
 -- name    : GlobalTheory.TypeAsm.HasLabelling.T_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:21.078453+00:00
 -- url     : https://prove2.me/theorems/c5097e11-fe4f-5300-916a-b8d6fe88b5c9

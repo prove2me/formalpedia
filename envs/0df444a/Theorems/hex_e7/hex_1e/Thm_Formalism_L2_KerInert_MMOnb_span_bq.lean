@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1e.Thm_Formalism_L2_KerInert_MMOnb_span_bq
 -- name    : Formalism.L2.KerInert.MMOnb.span_bq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:45.403208+00:00
 -- url     : https://prove2.me/theorems/e71e8b8f-b5dd-5c95-a143-bb1919383897

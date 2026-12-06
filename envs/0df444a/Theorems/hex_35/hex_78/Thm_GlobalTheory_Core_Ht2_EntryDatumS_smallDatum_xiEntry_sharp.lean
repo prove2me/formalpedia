@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_78.Thm_GlobalTheory_Core_Ht2_EntryDatumS_smallDatum_xiEntry_sharp
 -- name    : GlobalTheory.Core.Ht2.EntryDatumS.smallDatum_xiEntry_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:30:30.67376+00:00
 -- url     : https://prove2.me/theorems/3578988e-5477-55ac-ba90-7efc7a177f07

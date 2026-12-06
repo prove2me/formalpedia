@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_45.Thm_GlobalTheory_SympChangeGen_mem_of_isUnit
 -- name    : GlobalTheory.SympChangeGen.mem_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:21.045487+00:00
 -- url     : https://prove2.me/theorems/0945c27e-69b6-5131-9304-a7d54c9ab2cc

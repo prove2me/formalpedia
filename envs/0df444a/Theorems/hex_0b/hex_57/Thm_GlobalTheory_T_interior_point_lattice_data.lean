@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_57.Thm_GlobalTheory_T_interior_point_lattice_data
 -- name    : GlobalTheory.T.interior_point_lattice_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:34:12.679592+00:00
 -- url     : https://prove2.me/theorems/0b574804-60e1-565e-9630-4023e34179e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_da.Thm_GlobalTheory_T_cm_pack_pure_frame_open
 -- name    : GlobalTheory.T.cm_pack_pure_frame_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:51:46.354476+00:00
 -- url     : https://prove2.me/theorems/9ada1c89-3a08-54d8-aaf8-cad3ade9c8bd

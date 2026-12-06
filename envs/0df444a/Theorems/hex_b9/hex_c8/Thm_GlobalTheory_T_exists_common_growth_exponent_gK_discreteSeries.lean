@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c8.Thm_GlobalTheory_T_exists_common_growth_exponent_gK_discreteSeries
 -- name    : GlobalTheory.T.exists_common_growth_exponent_gK_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:59:46.612163+00:00
 -- url     : https://prove2.me/theorems/b9c8cca7-f42a-5be5-bdbc-5458a3ff4dd9

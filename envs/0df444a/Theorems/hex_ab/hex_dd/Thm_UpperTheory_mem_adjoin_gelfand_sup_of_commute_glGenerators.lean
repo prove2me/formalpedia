@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_dd.Thm_UpperTheory_mem_adjoin_gelfand_sup_of_commute_glGenerators
 -- name    : UpperTheory.mem_adjoin_gelfand_sup_of_commute_glGenerators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:21.658601+00:00
 -- url     : https://prove2.me/theorems/abddd3d4-0c6c-5d83-a85e-4fafd5a8a8c6

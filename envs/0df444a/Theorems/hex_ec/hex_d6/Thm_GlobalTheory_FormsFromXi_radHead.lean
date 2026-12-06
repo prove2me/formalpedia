@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d6.Thm_GlobalTheory_FormsFromXi_radHead
 -- name    : GlobalTheory.FormsFromXi.radHead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:47.105299+00:00
 -- url     : https://prove2.me/theorems/ecd68bc5-bff3-5fe1-9438-8bc16fa5d673

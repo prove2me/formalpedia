@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4d.Thm_GlobalTheory_Mem_R3_RatSpan_span_jW_wp
 -- name    : GlobalTheory.Mem.R3.RatSpan.span_jW_wp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:28:57.22716+00:00
 -- url     : https://prove2.me/theorems/364d02df-6405-5ff5-bc9d-b2bed7e0a8bf

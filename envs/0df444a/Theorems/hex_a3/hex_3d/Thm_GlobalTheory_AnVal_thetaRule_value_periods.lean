@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3d.Thm_GlobalTheory_AnVal_thetaRule_value_periods
 -- name    : GlobalTheory.AnVal.thetaRule_value_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:29:52.142419+00:00
 -- url     : https://prove2.me/theorems/a33dbcc2-6cb2-584a-a56e-054fbaf70980

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_19.Thm_GlobalTheory_Mem_RowSides_map_goodForm
 -- name    : GlobalTheory.Mem.RowSides.map_goodForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:18:36.315492+00:00
 -- url     : https://prove2.me/theorems/4b197a70-8645-5b70-a39d-7c462542c241

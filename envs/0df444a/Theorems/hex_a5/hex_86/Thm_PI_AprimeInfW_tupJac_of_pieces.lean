@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_86.Thm_PI_AprimeInfW_tupJac_of_pieces
 -- name    : PI.AprimeInfW.tupJac_of_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:22:12.227215+00:00
 -- url     : https://prove2.me/theorems/a5865abe-1dac-57c5-bee1-d99e89c4bd08

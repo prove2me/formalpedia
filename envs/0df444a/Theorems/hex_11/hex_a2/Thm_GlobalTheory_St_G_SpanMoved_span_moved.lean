@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a2.Thm_GlobalTheory_St_G_SpanMoved_span_moved
 -- name    : GlobalTheory.St.G.SpanMoved.span_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:07.78767+00:00
 -- url     : https://prove2.me/theorems/11a27ee0-5214-5f95-a96e-959cc7b38aa4

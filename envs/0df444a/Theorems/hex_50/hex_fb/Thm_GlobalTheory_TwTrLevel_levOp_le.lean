@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fb.Thm_GlobalTheory_TwTrLevel_levOp_le
 -- name    : GlobalTheory.TwTrLevel.levOp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:27.073479+00:00
 -- url     : https://prove2.me/theorems/50fb0166-aba5-5b67-9cdf-ecc91e448a72

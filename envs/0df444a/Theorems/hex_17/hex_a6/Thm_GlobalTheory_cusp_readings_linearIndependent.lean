@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a6.Thm_GlobalTheory_cusp_readings_linearIndependent
 -- name    : GlobalTheory.cusp_readings_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:05.896226+00:00
 -- url     : https://prove2.me/theorems/17a60ba9-b30d-58d3-b005-7729bc2584c7

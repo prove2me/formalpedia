@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_27.Thm_GlobalTheory_St_G_Proj_orthogonalProjection_anisotropic_eq_zero
 -- name    : GlobalTheory.St.G.Proj.orthogonalProjection_anisotropic_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:49.442411+00:00
 -- url     : https://prove2.me/theorems/5c2786a9-6b14-5f5d-ac2d-1cd51b1d5e22

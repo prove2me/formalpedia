@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_12.Thm_GlobalTheory_BSP_LiftProj_exists_idem
 -- name    : GlobalTheory.BSP.LiftProj.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:42.025817+00:00
 -- url     : https://prove2.me/theorems/b8120969-4d82-5cd1-b0f2-3611fbcc33ce

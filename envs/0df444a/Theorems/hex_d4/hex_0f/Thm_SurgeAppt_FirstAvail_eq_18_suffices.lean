@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0f.Thm_SurgeAppt_FirstAvail_eq_18_suffices
 -- name    : SurgeAppt.FirstAvail.eq_18_suffices
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:44.181069+00:00
 -- url     : https://prove2.me/theorems/d40f54a5-867c-4286-b4b3-0407a9997623

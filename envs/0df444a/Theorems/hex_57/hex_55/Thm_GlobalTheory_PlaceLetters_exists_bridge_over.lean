@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_55.Thm_GlobalTheory_PlaceLetters_exists_bridge_over
 -- name    : GlobalTheory.PlaceLetters.exists_bridge_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:37.151351+00:00
 -- url     : https://prove2.me/theorems/5755a393-8d1a-5aed-9e35-adaca0f6c845

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7a.Thm_GlobalTheory_SgGlob_ModFam_Ktop_of_ne
 -- name    : GlobalTheory.SgGlob.ModFam.Ktop_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:19:29.045947+00:00
 -- url     : https://prove2.me/theorems/0f7a7cf4-c815-58ae-b80b-36068b4e52bf

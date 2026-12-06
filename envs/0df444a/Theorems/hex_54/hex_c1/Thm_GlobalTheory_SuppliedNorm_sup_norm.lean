@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c1.Thm_GlobalTheory_SuppliedNorm_sup_norm
 -- name    : GlobalTheory.SuppliedNorm.sup_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:20.303582+00:00
 -- url     : https://prove2.me/theorems/54c12221-4dd8-5691-a0ff-7627a90ace58

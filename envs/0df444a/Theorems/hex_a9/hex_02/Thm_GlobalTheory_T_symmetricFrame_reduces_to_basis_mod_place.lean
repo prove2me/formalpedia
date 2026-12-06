@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_02.Thm_GlobalTheory_T_symmetricFrame_reduces_to_basis_mod_place
 -- name    : GlobalTheory.T.symmetricFrame_reduces_to_basis_mod_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:53:08.781805+00:00
 -- url     : https://prove2.me/theorems/a902ae7b-9826-5307-a7a5-d90a3c816627

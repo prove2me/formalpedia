@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a3.Thm_GlobalTheory_SlopeRec_muMaxDef_latCo
 -- name    : GlobalTheory.SlopeRec.muMaxDef_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:07.55172+00:00
 -- url     : https://prove2.me/theorems/90a3f282-9073-591f-8926-5ae9ccc5cba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_GLq_GenericConstituent_exists_generic_constituent
 -- name    : GlobalTheory.GLq.GenericConstituent.exists_generic_constituent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:33:31.587312+00:00
 -- url     : https://prove2.me/theorems/d0728401-911d-52e8-8605-943d14cd17e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a5.Thm_GlobalTheory_T_inertPlace_latticeIndex_sum_bound
 -- name    : GlobalTheory.T.inertPlace_latticeIndex_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:37.478201+00:00
 -- url     : https://prove2.me/theorems/f3a519bc-d01e-5e9b-9721-d224ebd0d9ec

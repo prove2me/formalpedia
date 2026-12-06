@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c5.Thm_Formalism_L2_KerInert_FrLocB_exists_loc_basis
 -- name    : Formalism.L2.KerInert.FrLocB.exists_loc_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:39.741922+00:00
 -- url     : https://prove2.me/theorems/15c590af-cd6f-5f5c-9024-0800a2f96d9e

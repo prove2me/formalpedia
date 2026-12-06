@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b5.Thm_GlobalTheory_TopPair_grid_card_weightX_le
 -- name    : GlobalTheory.TopPair.grid_card_weightX_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:34.015757+00:00
 -- url     : https://prove2.me/theorems/e9b568bc-ea2f-5e3d-adba-c5c0324e9ffa

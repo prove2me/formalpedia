@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_10.Thm_GlobalTheory_IdTorus_isIdTorusElt_uniq
 -- name    : GlobalTheory.IdTorus.isIdTorusElt_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:33.761554+00:00
 -- url     : https://prove2.me/theorems/c710cbc9-4bc7-510b-bd5e-f8be3f6a049e

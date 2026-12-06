@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d9.Thm_GlobalTheory_T_unitary_group_compact_quotient
 -- name    : GlobalTheory.T.unitary_group_compact_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:24.453288+00:00
 -- url     : https://prove2.me/theorems/1dd9a620-cc73-505a-84dd-b1434edbed06

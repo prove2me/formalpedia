@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c5.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_LocFrame_gIdx_glued
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.LocFrame.gIdx_glued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:19:46.206109+00:00
 -- url     : https://prove2.me/theorems/80c5599c-1ae9-502c-9b13-21ef644a60a6

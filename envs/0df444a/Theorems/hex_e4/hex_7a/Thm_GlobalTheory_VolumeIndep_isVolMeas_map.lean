@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7a.Thm_GlobalTheory_VolumeIndep_isVolMeas_map
 -- name    : GlobalTheory.VolumeIndep.isVolMeas_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:36.131845+00:00
 -- url     : https://prove2.me/theorems/e47a7fdc-93d8-5bb8-8671-4939743d6a28

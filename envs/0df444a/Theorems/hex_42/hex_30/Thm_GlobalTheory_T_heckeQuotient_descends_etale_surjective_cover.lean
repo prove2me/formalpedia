@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_30.Thm_GlobalTheory_T_heckeQuotient_descends_etale_surjective_cover
 -- name    : GlobalTheory.T.heckeQuotient_descends_etale_surjective_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:46:46.92378+00:00
 -- url     : https://prove2.me/theorems/423014a2-dbc3-5ef4-8452-2786cefbbef8

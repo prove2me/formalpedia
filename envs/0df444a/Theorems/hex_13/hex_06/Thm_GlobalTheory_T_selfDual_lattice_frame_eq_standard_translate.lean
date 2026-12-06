@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_06.Thm_GlobalTheory_T_selfDual_lattice_frame_eq_standard_translate
 -- name    : GlobalTheory.T.selfDual_lattice_frame_eq_standard_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:19.21301+00:00
 -- url     : https://prove2.me/theorems/13063f39-3ca2-5a3a-8868-188d831155e5

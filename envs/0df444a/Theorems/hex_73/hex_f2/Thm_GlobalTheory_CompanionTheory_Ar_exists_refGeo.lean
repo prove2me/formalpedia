@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_exists_refGeo
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_refGeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:00:36.447313+00:00
 -- url     : https://prove2.me/theorems/73f2d410-3728-59e9-89d7-5490a589a7cc

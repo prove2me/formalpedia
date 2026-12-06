@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c8.Thm_GlobalTheory_ShellSumEqv_shellSum_isEqv_and_ne_zero
 -- name    : GlobalTheory.ShellSumEqv.shellSum_isEqv_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:37:00.365411+00:00
 -- url     : https://prove2.me/theorems/13c84d93-e08b-5c30-8009-0c83df9ac4b3

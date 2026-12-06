@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9d.Thm_Formalism_L2_FormalSeriesBounds_SelfLinear_orth
 -- name    : Formalism.L2.FormalSeriesBounds.SelfLinear.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:11:38.187604+00:00
 -- url     : https://prove2.me/theorems/f89db0a6-0af5-58d4-a536-1d83723c1318

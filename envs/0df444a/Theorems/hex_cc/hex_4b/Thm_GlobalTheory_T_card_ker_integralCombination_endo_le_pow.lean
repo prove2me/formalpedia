@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4b.Thm_GlobalTheory_T_card_ker_integralCombination_endo_le_pow
 -- name    : GlobalTheory.T.card_ker_integralCombination_endo_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:11.410568+00:00
 -- url     : https://prove2.me/theorems/cc4bd3df-63f1-58c5-ac4d-9ed57952369a

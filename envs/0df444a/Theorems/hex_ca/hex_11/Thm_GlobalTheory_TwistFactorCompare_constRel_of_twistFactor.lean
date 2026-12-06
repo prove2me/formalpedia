@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_11.Thm_GlobalTheory_TwistFactorCompare_constRel_of_twistFactor
 -- name    : GlobalTheory.TwistFactorCompare.constRel_of_twistFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:19:46.377572+00:00
 -- url     : https://prove2.me/theorems/ca11aa8b-f81a-5fa6-931a-6d781c2f6101

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_14.Thm_GlobalTheory_T_unitaryAverage_kills_fock_complement_relInvariants
 -- name    : GlobalTheory.T.unitaryAverage_kills_fock_complement_relInvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:27.894638+00:00
 -- url     : https://prove2.me/theorems/8e140beb-1031-536d-a100-b3cf1b9f5b47

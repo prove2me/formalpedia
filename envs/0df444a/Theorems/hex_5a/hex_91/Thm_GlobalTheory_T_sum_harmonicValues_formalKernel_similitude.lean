@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_91.Thm_GlobalTheory_T_sum_harmonicValues_formalKernel_similitude
 -- name    : GlobalTheory.T.sum_harmonicValues_formalKernel_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:18.279251+00:00
 -- url     : https://prove2.me/theorems/5a91d2d9-276d-52f6-b14b-340766145cc1

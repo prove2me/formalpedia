@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e9.Thm_GlobalTheory_NL_CmpCris_cmp_iso
 -- name    : GlobalTheory.NL.CmpCris.cmp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:48:16.928698+00:00
 -- url     : https://prove2.me/theorems/2de9d89a-25e4-5ecc-a253-3a4f23928c1c

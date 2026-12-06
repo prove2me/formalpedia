@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5b.Thm_GlobalTheory_Hk3_SplitChain_step_match
 -- name    : GlobalTheory.Hk3.SplitChain.step_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:26:47.6484+00:00
 -- url     : https://prove2.me/theorems/095b6a43-264c-57be-afd2-ab0adc6524a1

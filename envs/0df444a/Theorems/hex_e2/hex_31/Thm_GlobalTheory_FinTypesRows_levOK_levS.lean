@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_31.Thm_GlobalTheory_FinTypesRows_levOK_levS
 -- name    : GlobalTheory.FinTypesRows.levOK_levS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:02:12.006519+00:00
 -- url     : https://prove2.me/theorems/e231de4e-2d52-508e-bb21-9b3766510567

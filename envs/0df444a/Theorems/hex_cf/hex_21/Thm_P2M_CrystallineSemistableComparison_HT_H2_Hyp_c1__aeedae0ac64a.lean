@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_21.Thm_P2M_CrystallineSemistableComparison_HT_H2_Hyp_c1__aeedae0ac64a
 -- name    : P2M_CrystallineSemistableComparison_HT_H2_Hyp_c1__aeedae0ac64a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:45.978245+00:00
 -- url     : https://prove2.me/theorems/cf2159ed-48e5-5c87-a6f7-4e86f1ca061b

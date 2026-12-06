@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4a.Thm_GlobalTheory_Survey_ArchimedeanCompatibility_gam_of_lawsM
 -- name    : GlobalTheory.Survey.ArchimedeanCompatibility.gam_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:40.717222+00:00
 -- url     : https://prove2.me/theorems/0a4a5892-1d60-5991-96e3-870a78e35a44

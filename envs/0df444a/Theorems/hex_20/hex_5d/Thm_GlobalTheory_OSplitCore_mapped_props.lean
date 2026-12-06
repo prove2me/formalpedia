@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_GlobalTheory_OSplitCore_mapped_props
 -- name    : GlobalTheory.OSplitCore.mapped_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:17.23987+00:00
 -- url     : https://prove2.me/theorems/205db6c9-df47-5c7a-a5f5-5b18f3b2b441

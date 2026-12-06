@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_38.Thm_GlobalTheory_SWQ_FourierSeries_fourier_series
 -- name    : GlobalTheory.SWQ.FourierSeries.fourier_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:33:52.525629+00:00
 -- url     : https://prove2.me/theorems/b43843eb-98c6-5b2f-a773-53edec49620e

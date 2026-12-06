@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fc.Thm_GlobalTheory_ArchRec_Lift_liftLaw_of_pairLaw
 -- name    : GlobalTheory.ArchRec.Lift.liftLaw_of_pairLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:54.200997+00:00
 -- url     : https://prove2.me/theorems/cffc0fdb-8508-5e48-9c0d-09b5728a4b89

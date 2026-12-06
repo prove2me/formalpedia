@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3f.Thm_GlobalTheory_xiCpl1_intOff
 -- name    : GlobalTheory.xiCpl1_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:34.057362+00:00
 -- url     : https://prove2.me/theorems/ee3f8b59-8a68-5f34-9bb6-78233098fa86

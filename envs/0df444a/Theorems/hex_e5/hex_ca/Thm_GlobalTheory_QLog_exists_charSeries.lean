@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ca.Thm_GlobalTheory_QLog_exists_charSeries
 -- name    : GlobalTheory.QLog.exists_charSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:47.83793+00:00
 -- url     : https://prove2.me/theorems/e5ca9ffd-15d9-51d3-ad37-6ef445aac784

@@ -16068,7 +16068,7 @@
 {"parent": "LinearPathTuran.Exact.corollary_3_7", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_3_1", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_3_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
-{"parent": "LinearPathTuran.Exact.lemma_3_6", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
+{"parent": "LinearPathTuran.Exact.lemma_3_6", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_4_2", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_4_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_4_4", "child": "EvenCycleTuran.EvenCount.theorem_2", "via": ["solution"]}
@@ -26637,8 +26637,8 @@
 {"parent": "LongGapsBetweenPrimes.zeroSurvivors_prime_or_smooth", "child": "LongGapsBetweenPrimes.prime_or_smooth_of_survives", "via": ["solution"]}
 {"parent": "LongShortSI.hhat_threshold", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
 {"parent": "LongShortSI.hhat_threshold", "child": "LongShortSI_Model", "via": ["statement"]}
-{"parent": "LongShortSI.lemma_EC_1", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
-{"parent": "LongShortSI.lemma_EC_1", "child": "LongShortSI_Model", "via": ["statement"]}
+{"parent": "LongShortSI.lemma_EC_1", "child": "LongShortSI_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "LongShortSI.lemma_EC_1", "child": "LongShortSI_Model", "via": ["solution", "statement"]}
 {"parent": "LongShortSI.lemma_EC_2", "child": "LongShortSI_ClosedForms", "via": ["statement"]}
 {"parent": "LongShortSI.lemma_EC_2", "child": "LongShortSI_Model", "via": ["statement"]}
 {"parent": "LongShortSI.lemma_EC_3", "child": "LongShortSI_ClosedForms", "via": ["statement"]}

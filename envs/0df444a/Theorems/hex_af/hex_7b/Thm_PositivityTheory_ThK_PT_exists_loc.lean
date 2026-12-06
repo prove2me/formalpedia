@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7b.Thm_PositivityTheory_ThK_PT_exists_loc
 -- name    : PositivityTheory.ThK.PT.exists_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:56.244986+00:00
 -- url     : https://prove2.me/theorems/af7b6464-fdfd-54f4-aabd-992832d46182

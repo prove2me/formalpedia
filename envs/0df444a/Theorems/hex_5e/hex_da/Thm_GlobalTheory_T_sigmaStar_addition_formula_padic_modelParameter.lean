@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_da.Thm_GlobalTheory_T_sigmaStar_addition_formula_padic_modelParameter
 -- name    : GlobalTheory.T.sigmaStar_addition_formula_padic_modelParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:56.730029+00:00
 -- url     : https://prove2.me/theorems/5edaa6d6-3eb0-5985-a50d-af700e194566

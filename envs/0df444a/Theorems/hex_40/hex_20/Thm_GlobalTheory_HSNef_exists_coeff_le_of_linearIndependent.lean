@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_20.Thm_GlobalTheory_HSNef_exists_coeff_le_of_linearIndependent
 -- name    : GlobalTheory.HSNef.exists_coeff_le_of_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:38.342363+00:00
 -- url     : https://prove2.me/theorems/4020e72a-3249-5678-b01f-6562a8415f74

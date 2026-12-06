@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8a.Thm_GlobalTheory_IdeleCongr_exists_open_congruence_subgroup
 -- name    : GlobalTheory.IdeleCongr.exists_open_congruence_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:59.054454+00:00
 -- url     : https://prove2.me/theorems/308a48e4-9fc3-52de-bbea-b8eead142fbe

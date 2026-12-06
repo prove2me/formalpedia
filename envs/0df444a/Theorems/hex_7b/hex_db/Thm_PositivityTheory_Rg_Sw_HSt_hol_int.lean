@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_db.Thm_PositivityTheory_Rg_Sw_HSt_hol_int
 -- name    : PositivityTheory.Rg.Sw.HSt.hol_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:04:16.668962+00:00
 -- url     : https://prove2.me/theorems/7bdb3d8f-b11a-5ccc-b368-07f886b75d68

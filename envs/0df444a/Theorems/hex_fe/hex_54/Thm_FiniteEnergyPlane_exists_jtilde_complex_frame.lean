@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_54.Thm_FiniteEnergyPlane_exists_jtilde_complex_frame
 -- name    : FiniteEnergyPlane.exists_jtilde_complex_frame
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T11:47:18.836602+00:00
 -- url     : https://prove2.me/theorems/fe5477ed-c425-5595-a9d8-8a73423dcefc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_70.Thm_GlobalTheory_LatSplit_main
 -- name    : GlobalTheory.LatSplit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:56.254038+00:00
 -- url     : https://prove2.me/theorems/1570ce5f-6ab7-58d7-b858-5c752f650d1b

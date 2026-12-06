@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_14.Thm_GlobalTheory_T_localModelSystem_transition_siegel_clauses
 -- name    : GlobalTheory.T.localModelSystem_transition_siegel_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:22:31.195623+00:00
 -- url     : https://prove2.me/theorems/34149d17-ffdb-5d55-861b-313ac8c117bb

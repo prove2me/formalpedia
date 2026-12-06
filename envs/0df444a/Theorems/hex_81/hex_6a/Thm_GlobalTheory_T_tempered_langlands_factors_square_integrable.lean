@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6a.Thm_GlobalTheory_T_tempered_langlands_factors_square_integrable
 -- name    : GlobalTheory.T.tempered_langlands_factors_square_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:48.1606+00:00
 -- url     : https://prove2.me/theorems/816a4e6e-5ce5-52a9-9443-062fdf3e2354

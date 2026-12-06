@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9f.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_infiniteEmbedding_of_isReal
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_infiniteEmbedding_of_isReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:00:16.038717+00:00
 -- url     : https://prove2.me/theorems/9f9feeeb-c803-5aa8-ac16-fc4cefcfc1a5

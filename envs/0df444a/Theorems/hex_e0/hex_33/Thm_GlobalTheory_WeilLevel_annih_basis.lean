@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_33.Thm_GlobalTheory_WeilLevel_annih_basis
 -- name    : GlobalTheory.WeilLevel.annih_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:15.257531+00:00
 -- url     : https://prove2.me/theorems/e03355b5-251a-5966-a76d-0f3e4122997a

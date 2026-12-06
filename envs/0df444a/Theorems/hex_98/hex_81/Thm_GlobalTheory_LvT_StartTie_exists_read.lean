@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_81.Thm_GlobalTheory_LvT_StartTie_exists_read
 -- name    : GlobalTheory.LvT.StartTie.exists_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:18:14.424105+00:00
 -- url     : https://prove2.me/theorems/98813e63-a49f-5934-b3de-cc38293af705

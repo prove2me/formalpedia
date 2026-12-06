@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_50.Thm_PositivityTheory_SiegelWeilFormula_RD_stepN_pf
 -- name    : PositivityTheory.SiegelWeilFormula.RD.stepN_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:26:22.547567+00:00
 -- url     : https://prove2.me/theorems/515042d2-040c-54c2-893e-eacc51d290d1

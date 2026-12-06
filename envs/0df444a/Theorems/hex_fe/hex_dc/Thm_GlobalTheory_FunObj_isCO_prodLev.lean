@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_dc.Thm_GlobalTheory_FunObj_isCO_prodLev
 -- name    : GlobalTheory.FunObj.isCO_prodLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:18:57.453555+00:00
 -- url     : https://prove2.me/theorems/fedccdf7-1f97-57df-b51b-38eb94d9af42

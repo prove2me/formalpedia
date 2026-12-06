@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_dd.Thm_GlobalTheory_T_spherical_schwartz_lattice_combination
 -- name    : GlobalTheory.T.spherical_schwartz_lattice_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:03:23.08816+00:00
 -- url     : https://prove2.me/theorems/c0dd39a2-9fd8-55fd-9c44-4439ebfa6ae5

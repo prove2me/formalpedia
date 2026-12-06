@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2e.Thm_GlobalTheory_RowTermReal_rowLat_first
 -- name    : GlobalTheory.RowTermReal.rowLat_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:56:27.594418+00:00
 -- url     : https://prove2.me/theorems/7b2e3297-05a9-580a-8c7a-0f288ef4fdcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_20.Thm_Formalism_L2_SG_Pf_PCount_modBlocks_full
 -- name    : Formalism.L2.SG.Pf.PCount.modBlocks_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:08.941837+00:00
 -- url     : https://prove2.me/theorems/2a20ab24-fb80-5378-95f9-eb30012e98f0

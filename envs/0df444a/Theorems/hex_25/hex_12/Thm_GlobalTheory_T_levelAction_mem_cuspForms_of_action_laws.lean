@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_12.Thm_GlobalTheory_T_levelAction_mem_cuspForms_of_action_laws
 -- name    : GlobalTheory.T.levelAction_mem_cuspForms_of_action_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:40.324394+00:00
 -- url     : https://prove2.me/theorems/251242e9-13be-5aea-bc65-7bb1cbfb38a0

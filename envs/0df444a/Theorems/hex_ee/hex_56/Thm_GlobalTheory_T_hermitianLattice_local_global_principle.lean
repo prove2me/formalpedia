@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_56.Thm_GlobalTheory_T_hermitianLattice_local_global_principle
 -- name    : GlobalTheory.T.hermitianLattice_local_global_principle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:31:38.399724+00:00
 -- url     : https://prove2.me/theorems/ee56f70d-bf44-564a-8699-ead221c49354

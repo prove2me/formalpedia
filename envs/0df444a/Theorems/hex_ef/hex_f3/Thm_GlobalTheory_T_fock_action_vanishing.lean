@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f3.Thm_GlobalTheory_T_fock_action_vanishing
 -- name    : GlobalTheory.T.fock_action_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:58.212394+00:00
 -- url     : https://prove2.me/theorems/eff3756d-8bad-5ba7-99b1-dde523e72f23

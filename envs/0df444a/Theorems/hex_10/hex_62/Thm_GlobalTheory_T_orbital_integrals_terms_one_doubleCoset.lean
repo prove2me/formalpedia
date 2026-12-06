@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_62.Thm_GlobalTheory_T_orbital_integrals_terms_one_doubleCoset
 -- name    : GlobalTheory.T.orbital_integrals_terms_one_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:20.873681+00:00
 -- url     : https://prove2.me/theorems/1062de34-b256-52b6-b973-f4e776c688fd

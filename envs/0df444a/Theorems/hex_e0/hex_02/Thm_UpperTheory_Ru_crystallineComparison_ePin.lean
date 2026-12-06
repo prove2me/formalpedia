@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_02.Thm_UpperTheory_Ru_crystallineComparison_ePin
 -- name    : UpperTheory.Ru.crystallineComparison.ePin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:23.943662+00:00
 -- url     : https://prove2.me/theorems/e0026990-34f2-5f1b-bb36-ef32f67d58a4

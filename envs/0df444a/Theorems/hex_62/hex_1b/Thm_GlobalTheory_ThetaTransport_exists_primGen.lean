@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1b.Thm_GlobalTheory_ThetaTransport_exists_primGen
 -- name    : GlobalTheory.ThetaTransport.exists_primGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:16.701481+00:00
 -- url     : https://prove2.me/theorems/621b6bf5-a394-5df2-992e-3fb00ae5d125

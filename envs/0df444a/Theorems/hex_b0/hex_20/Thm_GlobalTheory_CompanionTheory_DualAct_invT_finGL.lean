@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_20.Thm_GlobalTheory_CompanionTheory_DualAct_invT_finGL
 -- name    : GlobalTheory.CompanionTheory.DualAct.invT_finGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:24.131479+00:00
 -- url     : https://prove2.me/theorems/b02097ac-74d2-5451-86ee-d9305a3fbfb3

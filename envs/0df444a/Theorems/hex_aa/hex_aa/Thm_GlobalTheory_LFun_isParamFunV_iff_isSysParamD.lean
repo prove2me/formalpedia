@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_aa.Thm_GlobalTheory_LFun_isParamFunV_iff_isSysParamD
 -- name    : GlobalTheory.LFun.isParamFunV_iff_isSysParamD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:22:01.454666+00:00
 -- url     : https://prove2.me/theorems/aaaa8483-d1d3-5a4d-bc67-faa2a46f206c

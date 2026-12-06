@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6a.Thm_GlobalTheory_T_exists_coefficientLinear_lift_doubleCosetOperators
 -- name    : GlobalTheory.T.exists_coefficientLinear_lift_doubleCosetOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:12.312819+00:00
 -- url     : https://prove2.me/theorems/816a719a-bf42-5c90-bf09-9a7df7720e72

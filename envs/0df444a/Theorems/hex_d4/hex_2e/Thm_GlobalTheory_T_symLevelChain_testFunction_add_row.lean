@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2e.Thm_GlobalTheory_T_symLevelChain_testFunction_add_row
 -- name    : GlobalTheory.T.symLevelChain_testFunction_add_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:21.623425+00:00
 -- url     : https://prove2.me/theorems/d42e6938-ceef-5588-b82f-de01add1aa45

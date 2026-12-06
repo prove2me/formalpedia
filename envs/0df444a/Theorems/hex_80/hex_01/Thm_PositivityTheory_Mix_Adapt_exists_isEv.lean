@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_01.Thm_PositivityTheory_Mix_Adapt_exists_isEv
 -- name    : PositivityTheory.Mix.Adapt.exists_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:34.532892+00:00
 -- url     : https://prove2.me/theorems/8001fc75-9f63-5377-9693-c1ff78421268

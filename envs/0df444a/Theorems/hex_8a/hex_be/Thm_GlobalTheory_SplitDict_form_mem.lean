@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_be.Thm_GlobalTheory_SplitDict_form_mem
 -- name    : GlobalTheory.SplitDict.form_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:41.068759+00:00
 -- url     : https://prove2.me/theorems/8abe0ec7-65a6-5f57-9943-20d65330122e

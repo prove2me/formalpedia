@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_53.Thm_PositivityTheory_ThK_Vac_mem_int_of_psi
 -- name    : PositivityTheory.ThK.Vac.mem_int_of_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:26.667232+00:00
 -- url     : https://prove2.me/theorems/ee537103-fc3f-5bce-8492-d682e30a7ba8

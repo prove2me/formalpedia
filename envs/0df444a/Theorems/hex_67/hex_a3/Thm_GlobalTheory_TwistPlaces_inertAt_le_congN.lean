@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a3.Thm_GlobalTheory_TwistPlaces_inertAt_le_congN
 -- name    : GlobalTheory.TwistPlaces.inertAt_le_congN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:45.796774+00:00
 -- url     : https://prove2.me/theorems/67a36cb3-6819-520d-aae6-ac9cfcb4f69c

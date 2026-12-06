@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_55.Thm_GlobalTheory_SerSys_Bridge_tr_eSerC_eq
 -- name    : GlobalTheory.SerSys.Bridge.tr_eSerC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:00.867546+00:00
 -- url     : https://prove2.me/theorems/08550b02-2f62-5075-b131-8fe7b90ae1d1

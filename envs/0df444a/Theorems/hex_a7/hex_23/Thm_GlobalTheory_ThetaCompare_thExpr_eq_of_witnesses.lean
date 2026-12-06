@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_23.Thm_GlobalTheory_ThetaCompare_thExpr_eq_of_witnesses
 -- name    : GlobalTheory.ThetaCompare.thExpr_eq_of_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:24.137727+00:00
 -- url     : https://prove2.me/theorems/a7236919-1d80-5016-9629-85d489cfad63

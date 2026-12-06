@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_01.Thm_GlobalTheory_T_datumPhiA_splitPlace_transport_eq
 -- name    : GlobalTheory.T.datumPhiA_splitPlace_transport_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:40:01.021582+00:00
 -- url     : https://prove2.me/theorems/ca013612-6fb0-5dfd-a5f4-41e52d0cbff7

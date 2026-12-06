@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6e.Thm_GlobalTheory_T_localThetaGraph_rationalIsometry_moved_lattice
 -- name    : GlobalTheory.T.localThetaGraph_rationalIsometry_moved_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:49.996508+00:00
 -- url     : https://prove2.me/theorems/886ea120-2727-57d1-ace6-1167ba7705cb

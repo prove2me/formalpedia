@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e9.Thm_GlobalTheory_T_exists_equivariant_log_semistable_to_deRham
 -- name    : GlobalTheory.T.exists_equivariant_log_semistable_to_deRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:58.216202+00:00
 -- url     : https://prove2.me/theorems/dce932dd-166a-55bb-af9f-a18b2e5cc47c

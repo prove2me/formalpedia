@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fa.Thm_GlobalTheory_LevelHecke_nsmul_dual_mem_loc_adelic
 -- name    : GlobalTheory.LevelHecke.nsmul_dual_mem_loc_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:12.115509+00:00
 -- url     : https://prove2.me/theorems/92fa1ca1-d071-5c8a-9c29-b8ebf4d98b64

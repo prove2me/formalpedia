@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6b.Thm_GlobalTheory_FunObj_step_top
 -- name    : GlobalTheory.FunObj.step_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:53:21.5284+00:00
 -- url     : https://prove2.me/theorems/8b6bda27-b207-551b-b863-df1b04342d56

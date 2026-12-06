@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b2.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_integral_of_normalised
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_integral_of_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:45:21.994184+00:00
 -- url     : https://prove2.me/theorems/85b27f68-6bc9-5e0a-84ea-9eaf14f41b4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_46.Thm_GlobalTheory_KAvgDeriv_hasDerivAt_avg
 -- name    : GlobalTheory.KAvgDeriv.hasDerivAt_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:56:08.197902+00:00
 -- url     : https://prove2.me/theorems/5446fbd1-12c2-5ff6-98e6-7f8153d6b346

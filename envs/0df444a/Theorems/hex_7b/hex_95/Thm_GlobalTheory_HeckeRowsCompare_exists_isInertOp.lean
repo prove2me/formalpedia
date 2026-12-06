@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_95.Thm_GlobalTheory_HeckeRowsCompare_exists_isInertOp
 -- name    : GlobalTheory.HeckeRowsCompare.exists_isInertOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:52:24.649281+00:00
 -- url     : https://prove2.me/theorems/7b9580de-5ce6-56b3-b357-e8c469d638d5

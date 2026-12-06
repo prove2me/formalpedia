@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_db.Thm_GlobalTheory_T_harmonicValue_translated_product_valuation_bound
 -- name    : GlobalTheory.T.harmonicValue_translated_product_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:48.389907+00:00
 -- url     : https://prove2.me/theorems/67db49c2-b2fe-5c99-8d70-977244b43811

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6a.Thm_GlobalTheory_Mem_Top_V4_Model_exists_rowLay
 -- name    : GlobalTheory.Mem.Top.V4.Model.exists_rowLay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:44.292827+00:00
 -- url     : https://prove2.me/theorems/976ad6cc-2dd7-56ad-bdab-3cd57ee3ee57

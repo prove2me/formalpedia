@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0a.Thm_GlobalTheory_T_blochKatoDimensionFormula_concretePeriodRings
 -- name    : GlobalTheory.T.blochKatoDimensionFormula_concretePeriodRings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:37.556547+00:00
 -- url     : https://prove2.me/theorems/7b0a0693-3dc1-5d7c-b85e-fc40df0de7ac

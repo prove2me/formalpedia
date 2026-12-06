@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_90.Thm_GlobalTheory_SuppTop_smul_mem_of_inFr
 -- name    : GlobalTheory.SuppTop.smul_mem_of_inFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:35.857732+00:00
 -- url     : https://prove2.me/theorems/869042be-5a1b-585f-97c3-54e6c1554e29

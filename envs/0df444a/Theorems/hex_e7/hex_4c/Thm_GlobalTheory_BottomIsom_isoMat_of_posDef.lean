@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4c.Thm_GlobalTheory_BottomIsom_isoMat_of_posDef
 -- name    : GlobalTheory.BottomIsom.isoMat_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:56:05.368458+00:00
 -- url     : https://prove2.me/theorems/e74cef64-90fa-51f1-a9c6-53d74ca798ea

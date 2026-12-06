@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9c.Thm_CompanionTheory_RgGu_SRC_constituents_jac_sub
 -- name    : CompanionTheory.RgGu.SRC.constituents_jac_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:59:56.904227+00:00
 -- url     : https://prove2.me/theorems/da9c2765-3097-58e9-9b05-dba88dbcbf56

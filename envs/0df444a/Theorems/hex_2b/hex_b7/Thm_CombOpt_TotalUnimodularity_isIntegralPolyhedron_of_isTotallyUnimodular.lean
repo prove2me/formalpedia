@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b7.Thm_CombOpt_TotalUnimodularity_isIntegralPolyhedron_of_isTotallyUnimodular
 -- name    : CombOpt.TotalUnimodularity.isIntegralPolyhedron_of_isTotallyUnimodular
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:06:00.415756+00:00
 -- url     : https://prove2.me/theorems/2bb72bc0-1090-4429-8ed8-92305deb9e68

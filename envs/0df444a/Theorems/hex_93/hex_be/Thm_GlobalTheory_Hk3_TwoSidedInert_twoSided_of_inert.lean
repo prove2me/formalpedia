@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_be.Thm_GlobalTheory_Hk3_TwoSidedInert_twoSided_of_inert
 -- name    : GlobalTheory.Hk3.TwoSidedInert.twoSided_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:27:59.27031+00:00
 -- url     : https://prove2.me/theorems/93be396f-fdef-5a7b-b9e8-a58f0724d71a

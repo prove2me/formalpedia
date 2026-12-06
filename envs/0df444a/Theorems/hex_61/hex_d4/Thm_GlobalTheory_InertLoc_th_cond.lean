@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d4.Thm_GlobalTheory_InertLoc_th_cond
 -- name    : GlobalTheory.InertLoc.th_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:04:07.064507+00:00
 -- url     : https://prove2.me/theorems/61d4311a-209b-533d-9350-6fa1d4a8128a

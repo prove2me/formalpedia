@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d3.Thm_GlobalTheory_LvT_Built_ValLat_frame_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.frame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:17.791844+00:00
 -- url     : https://prove2.me/theorems/8ed3104a-8409-5e88-ae78-6e651aa4f7d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d0.Thm_GlobalTheory_T_reduction_conj_frame_eq_cast_reduction_at_level_prime
 -- name    : GlobalTheory.T.reduction_conj_frame_eq_cast_reduction_at_level_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:06.325725+00:00
 -- url     : https://prove2.me/theorems/e4d05289-6d7a-5314-beff-87c4d56e06fb

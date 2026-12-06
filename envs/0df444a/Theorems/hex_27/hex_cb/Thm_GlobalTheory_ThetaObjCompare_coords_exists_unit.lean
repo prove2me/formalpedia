@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cb.Thm_GlobalTheory_ThetaObjCompare_coords_exists_unit
 -- name    : GlobalTheory.ThetaObjCompare.coords_exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:03:26.689478+00:00
 -- url     : https://prove2.me/theorems/27cb233c-5520-57e2-82d1-7ad7d7fa6017

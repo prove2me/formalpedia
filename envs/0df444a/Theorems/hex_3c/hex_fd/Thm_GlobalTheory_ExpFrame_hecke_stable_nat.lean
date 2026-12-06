@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_fd.Thm_GlobalTheory_ExpFrame_hecke_stable_nat
 -- name    : GlobalTheory.ExpFrame.hecke_stable_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:34.761805+00:00
 -- url     : https://prove2.me/theorems/3cfd6b8e-87e8-5fa2-a54c-ce35e5da654b

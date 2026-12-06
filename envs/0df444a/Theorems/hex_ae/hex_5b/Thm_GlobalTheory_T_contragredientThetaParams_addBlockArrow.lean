@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5b.Thm_GlobalTheory_T_contragredientThetaParams_addBlockArrow
 -- name    : GlobalTheory.T.contragredientThetaParams_addBlockArrow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:36:06.036937+00:00
 -- url     : https://prove2.me/theorems/ae5b8377-a822-5197-9ce1-939ec7ea5f2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5a.Thm_GlobalTheory_DeepKernel_deep_kernel_bound_of_ptBound
 -- name    : GlobalTheory.DeepKernel.deep_kernel_bound_of_ptBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:16.612778+00:00
 -- url     : https://prove2.me/theorems/485a6424-6b68-5409-84cc-c1a452f71fba

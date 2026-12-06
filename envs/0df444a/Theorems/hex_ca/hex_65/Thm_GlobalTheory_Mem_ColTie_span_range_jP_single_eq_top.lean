@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_65.Thm_GlobalTheory_Mem_ColTie_span_range_jP_single_eq_top
 -- name    : GlobalTheory.Mem.ColTie.span_range_jP_single_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:27:35.815899+00:00
 -- url     : https://prove2.me/theorems/ca651bef-f6b5-50a2-b758-e1ebf96bcead

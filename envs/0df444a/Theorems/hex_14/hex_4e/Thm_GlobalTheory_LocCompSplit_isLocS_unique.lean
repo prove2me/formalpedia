@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4e.Thm_GlobalTheory_LocCompSplit_isLocS_unique
 -- name    : GlobalTheory.LocCompSplit.isLocS_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:50:37.607516+00:00
 -- url     : https://prove2.me/theorems/144efed0-dab7-5634-8e0e-1b171fd7929b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3a.Thm_GlobalTheory_BCT_ConjugationGramUnitary_gram_unitary
 -- name    : GlobalTheory.BCT.ConjugationGramUnitary.gram_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:19.836715+00:00
 -- url     : https://prove2.me/theorems/b33a52b8-18a7-5b3a-b5e1-7e9906611645

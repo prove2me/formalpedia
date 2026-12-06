@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_59.Thm_GlobalTheory_T_torusFieldComplexRoots_norm_eq_one_compact
 -- name    : GlobalTheory.T.torusFieldComplexRoots_norm_eq_one_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:01.679932+00:00
 -- url     : https://prove2.me/theorems/51595017-3650-5f54-addc-9503d9f7c9c9

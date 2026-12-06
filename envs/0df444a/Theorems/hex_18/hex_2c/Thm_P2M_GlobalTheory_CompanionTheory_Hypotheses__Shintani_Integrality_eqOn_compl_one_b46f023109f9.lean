@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_eqOn_compl_one_b46f023109f9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_eqOn_compl_one_b46f023109f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:16.404806+00:00
 -- url     : https://prove2.me/theorems/182ccac9-e3f9-5ee8-bc76-a2ac2e431a93

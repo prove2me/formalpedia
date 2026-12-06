@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fc.Thm_GlobalTheory_actTw_eq_twCoef_and_isCoc_iff
 -- name    : GlobalTheory.actTw_eq_twCoef_and_isCoc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:52:08.78079+00:00
 -- url     : https://prove2.me/theorems/55fc9da2-67ab-544a-8cc6-416b0e0310be

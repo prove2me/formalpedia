@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a3.Thm_GlobalTheory_T_harmonicValuationLowerBound_hostField_all_places
 -- name    : GlobalTheory.T.harmonicValuationLowerBound_hostField_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:17.117678+00:00
 -- url     : https://prove2.me/theorems/52a31561-8267-5b46-af3e-11c12061f9bf

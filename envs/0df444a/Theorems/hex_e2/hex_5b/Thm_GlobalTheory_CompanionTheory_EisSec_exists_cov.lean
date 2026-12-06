@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5b.Thm_GlobalTheory_CompanionTheory_EisSec_exists_cov
 -- name    : GlobalTheory.CompanionTheory.EisSec.exists_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:37.851471+00:00
 -- url     : https://prove2.me/theorems/e25b9b00-c460-5423-bc46-1d6352539469

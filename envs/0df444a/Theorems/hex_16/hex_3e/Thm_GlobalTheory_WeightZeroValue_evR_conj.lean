@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3e.Thm_GlobalTheory_WeightZeroValue_evR_conj
 -- name    : GlobalTheory.WeightZeroValue.evR_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:52.938802+00:00
 -- url     : https://prove2.me/theorems/163e8bcd-42ae-5c4a-893a-16dee3a5e956

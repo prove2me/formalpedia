@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_89.Thm_GlobalTheory_funEquiv_symm_mem_nabAt_of_nabAtr
 -- name    : GlobalTheory.funEquiv_symm_mem_nabAt_of_nabAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:24:15.198961+00:00
 -- url     : https://prove2.me/theorems/118901c0-580d-51e6-b3ad-d1b07a9a6142

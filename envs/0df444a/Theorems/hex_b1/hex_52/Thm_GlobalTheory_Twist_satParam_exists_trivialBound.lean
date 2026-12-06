@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_52.Thm_GlobalTheory_Twist_satParam_exists_trivialBound
 -- name    : GlobalTheory.Twist.satParam_exists_trivialBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:06.340505+00:00
 -- url     : https://prove2.me/theorems/b152fa6a-a854-5070-8f84-b1b6b57ac414

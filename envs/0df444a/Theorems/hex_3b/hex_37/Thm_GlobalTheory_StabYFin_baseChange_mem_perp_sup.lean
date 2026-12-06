@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_GlobalTheory_StabYFin_baseChange_mem_perp_sup
 -- name    : GlobalTheory.StabYFin.baseChange_mem_perp_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:07.355456+00:00
 -- url     : https://prove2.me/theorems/3b370a81-181b-5046-ba7e-ec13c98f38f8

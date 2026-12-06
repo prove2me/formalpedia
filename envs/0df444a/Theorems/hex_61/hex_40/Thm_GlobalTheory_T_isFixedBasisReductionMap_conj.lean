@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_40.Thm_GlobalTheory_T_isFixedBasisReductionMap_conj
 -- name    : GlobalTheory.T.isFixedBasisReductionMap_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:34.656478+00:00
 -- url     : https://prove2.me/theorems/61409f2b-21f3-5192-89e9-db95afb1bc7c

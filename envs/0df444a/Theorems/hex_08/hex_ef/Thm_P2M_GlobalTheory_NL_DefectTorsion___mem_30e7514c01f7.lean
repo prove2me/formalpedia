@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ef.Thm_P2M_GlobalTheory_NL_DefectTorsion___mem_30e7514c01f7
 -- name    : P2M_GlobalTheory_NL_DefectTorsion___mem_30e7514c01f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:22.042076+00:00
 -- url     : https://prove2.me/theorems/08eff45e-9441-5d43-98e2-63c35f4e67a0

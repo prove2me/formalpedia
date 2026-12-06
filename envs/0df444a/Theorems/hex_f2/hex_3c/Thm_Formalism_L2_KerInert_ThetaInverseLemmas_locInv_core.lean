@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3c.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_locInv_core
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.locInv_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:13.936879+00:00
 -- url     : https://prove2.me/theorems/f23cb737-440d-5b39-8085-883a2e30c6a0

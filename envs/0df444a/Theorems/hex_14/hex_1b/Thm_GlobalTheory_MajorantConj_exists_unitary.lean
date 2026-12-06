@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1b.Thm_GlobalTheory_MajorantConj_exists_unitary
 -- name    : GlobalTheory.MajorantConj.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:59.693658+00:00
 -- url     : https://prove2.me/theorems/141b2925-1a25-5fa7-b4cd-7b239a33308d

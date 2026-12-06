@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d4.Thm_GlobalTheory_ArchRec_PairTensor_exists_map
 -- name    : GlobalTheory.ArchRec.PairTensor.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:02.536075+00:00
 -- url     : https://prove2.me/theorems/1ad40f1d-34e6-5c58-a45a-f7e739559866

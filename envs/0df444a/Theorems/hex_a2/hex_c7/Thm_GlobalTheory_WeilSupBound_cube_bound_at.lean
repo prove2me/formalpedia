@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c7.Thm_GlobalTheory_WeilSupBound_cube_bound_at
 -- name    : GlobalTheory.WeilSupBound.cube_bound_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:36.698499+00:00
 -- url     : https://prove2.me/theorems/a2c7e762-0eb2-5dd7-adc4-880ee4fd07e1

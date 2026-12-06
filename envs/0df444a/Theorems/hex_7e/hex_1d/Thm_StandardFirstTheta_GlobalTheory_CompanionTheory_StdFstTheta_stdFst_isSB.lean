@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1d.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_stdFst_isSB
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.stdFst_isSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:30.394452+00:00
 -- url     : https://prove2.me/theorems/7e1d7cb0-694f-55e7-93ba-c33187e96d3c

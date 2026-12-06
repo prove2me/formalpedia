@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d9.Thm_GlobalTheory_T_ringHom_witt_algClosure_eq_of_congr_mod_prime
 -- name    : GlobalTheory.T.ringHom_witt_algClosure_eq_of_congr_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:31.350815+00:00
 -- url     : https://prove2.me/theorems/ced91ad8-d9f5-51f7-b1c1-3a03f6654268

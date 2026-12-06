@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_98.Thm_GlobalTheory_T_sphericalHecke_split_top_degree_recursion
 -- name    : GlobalTheory.T.sphericalHecke_split_top_degree_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:42.312478+00:00
 -- url     : https://prove2.me/theorems/fb98a4fd-f0e4-5f5b-884f-3a7dd068189f

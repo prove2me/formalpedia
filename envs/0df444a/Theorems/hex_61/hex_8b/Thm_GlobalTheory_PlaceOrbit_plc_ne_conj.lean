@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8b.Thm_GlobalTheory_PlaceOrbit_plc_ne_conj
 -- name    : GlobalTheory.PlaceOrbit.plc_ne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:12.71783+00:00
 -- url     : https://prove2.me/theorems/618b27fe-ff3e-5920-bef0-b9c02983ccdc

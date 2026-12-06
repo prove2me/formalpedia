@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_be.Thm_GlobalTheory_ArchFree_st_archSt
 -- name    : GlobalTheory.ArchFree.st.archSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:36.957495+00:00
 -- url     : https://prove2.me/theorems/42be031d-fb46-5dda-a2eb-261fdb482b79

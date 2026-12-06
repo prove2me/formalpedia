@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_63.Thm_GlobalTheory_T_nonempty_ampleFramedModel_PELThetaFamily
 -- name    : GlobalTheory.T.nonempty_ampleFramedModel_PELThetaFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:47.955627+00:00
 -- url     : https://prove2.me/theorems/b263cc71-c66e-5faf-8565-9235ad00cd24

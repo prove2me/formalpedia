@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cf.Thm_GlobalTheory_JSW_kerOp_integrable_continuous
 -- name    : GlobalTheory.JSW.kerOp_integrable_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:52:11.141713+00:00
 -- url     : https://prove2.me/theorems/e8cf9913-3341-51a6-a3b3-ba08b8f213bb

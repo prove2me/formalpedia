@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_18.Thm_GlobalTheory_TransportGerm_exists_rel
 -- name    : GlobalTheory.TransportGerm.exists_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:13.378772+00:00
 -- url     : https://prove2.me/theorems/1618f63c-7a81-5bd0-820d-a1bd5e3d965b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7e.Thm_GlobalTheory_Mem_R3_MjCoord_jW_basis
 -- name    : GlobalTheory.Mem.R3.MjCoord.jW_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:33.094487+00:00
 -- url     : https://prove2.me/theorems/ce7e7394-a678-5bc4-ab1a-26b3e01a3c0e

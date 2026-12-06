@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f7.Thm_GlobalTheory_SmoothAverage_hasFDerivAt_pr_zero
 -- name    : GlobalTheory.SmoothAverage.hasFDerivAt_pr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:34.85949+00:00
 -- url     : https://prove2.me/theorems/02f72881-4922-565b-9261-d48b11d837b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6b.Thm_GlobalTheory_GreenRegularCharactersInertiaEigenvalues_count
 -- name    : GlobalTheory.GreenRegularCharactersInertiaEigenvalues.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:40.52193+00:00
 -- url     : https://prove2.me/theorems/506bac54-2e24-512c-88e4-098b408c85d8

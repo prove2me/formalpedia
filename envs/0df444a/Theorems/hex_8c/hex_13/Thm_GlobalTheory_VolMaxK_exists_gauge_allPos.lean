@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_13.Thm_GlobalTheory_VolMaxK_exists_gauge_allPos
 -- name    : GlobalTheory.VolMaxK.exists_gauge_allPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:51.541835+00:00
 -- url     : https://prove2.me/theorems/8c138ea2-e348-51ec-bf78-968abb20ab3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c1.Thm_GlobalTheory_LevelProduct_red_cases
 -- name    : GlobalTheory.LevelProduct.red_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:30.248274+00:00
 -- url     : https://prove2.me/theorems/51c1f4d8-7c72-5df0-b74f-9bce206dcd38

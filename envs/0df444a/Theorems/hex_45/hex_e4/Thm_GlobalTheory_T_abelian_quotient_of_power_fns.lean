@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e4.Thm_GlobalTheory_T_abelian_quotient_of_power_fns
 -- name    : GlobalTheory.T.abelian_quotient_of_power_fns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:08.760122+00:00
 -- url     : https://prove2.me/theorems/45e415a5-73c4-5ce8-b85a-1dabc9ac6359

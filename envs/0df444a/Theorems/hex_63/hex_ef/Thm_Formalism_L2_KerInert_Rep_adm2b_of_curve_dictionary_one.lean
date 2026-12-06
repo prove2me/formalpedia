@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ef.Thm_Formalism_L2_KerInert_Rep_adm2b_of_curve_dictionary_one
 -- name    : Formalism.L2.KerInert.Rep.adm2b_of_curve_dictionary_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:08.4776+00:00
 -- url     : https://prove2.me/theorems/63ef9b91-25a3-5a19-91ba-2398b1a1fb79

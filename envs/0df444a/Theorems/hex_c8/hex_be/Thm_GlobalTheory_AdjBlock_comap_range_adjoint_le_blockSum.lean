@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_be.Thm_GlobalTheory_AdjBlock_comap_range_adjoint_le_blockSum
 -- name    : GlobalTheory.AdjBlock.comap_range_adjoint_le_blockSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:44.108474+00:00
 -- url     : https://prove2.me/theorems/c8bed04d-a33e-53e9-a889-8a088d213fa5

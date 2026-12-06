@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1e.Thm_GlobalTheory_T_zero_eigensystem_not_passage_of_finiteType
 -- name    : GlobalTheory.T.zero_eigensystem_not_passage_of_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:05.653885+00:00
 -- url     : https://prove2.me/theorems/9e1e1405-60b9-55fa-956b-4dcb3e88769c

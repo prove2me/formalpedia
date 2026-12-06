@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7a.Thm_GlobalTheory_NBand_bandPlaceWeightApproximation_tabX
 -- name    : GlobalTheory.NBand.bandPlaceWeightApproximation_tabX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:22.861181+00:00
 -- url     : https://prove2.me/theorems/d97a4543-a419-5904-8bf0-26167a7ff28b

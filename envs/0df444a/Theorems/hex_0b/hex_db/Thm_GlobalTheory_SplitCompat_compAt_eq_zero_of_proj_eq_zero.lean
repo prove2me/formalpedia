@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_db.Thm_GlobalTheory_SplitCompat_compAt_eq_zero_of_proj_eq_zero
 -- name    : GlobalTheory.SplitCompat.compAt_eq_zero_of_proj_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:59.763024+00:00
 -- url     : https://prove2.me/theorems/0bdbf617-146f-5d8f-a4f2-afb318039dc5

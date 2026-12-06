@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_06.Thm_Formalism_L2_SG_Pf_Coef_local_class_holds
 -- name    : Formalism.L2.SG.Pf.Coef.local_class_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:00:54.859024+00:00
 -- url     : https://prove2.me/theorems/dc0656b5-9669-5bbc-8b59-1c51d8d7cdb1

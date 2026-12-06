@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_10.Thm_GlobalTheory_T_weight_good_reduction_at_prime
 -- name    : GlobalTheory.T.weight_good_reduction_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:19.981813+00:00
 -- url     : https://prove2.me/theorems/ce10b27d-2996-59a1-8063-e922236ee81c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dd.Thm_GlobalTheory_Mem_Col2_TypeLev_isPtOf_mul_inv
 -- name    : GlobalTheory.Mem.Col2.TypeLev.isPtOf_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:52.89705+00:00
 -- url     : https://prove2.me/theorems/8fdd0f75-e806-565c-97c7-01a1ade7f990

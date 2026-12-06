@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ad.Thm_GlobalTheory_Per_LangUnit_lang_unit
 -- name    : GlobalTheory.Per.LangUnit.lang_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:03.456125+00:00
 -- url     : https://prove2.me/theorems/dbaddb43-bebf-51bd-afbe-f7cca10ff803

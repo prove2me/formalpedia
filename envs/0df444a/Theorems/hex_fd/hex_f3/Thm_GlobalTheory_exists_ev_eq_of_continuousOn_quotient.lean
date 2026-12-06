@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f3.Thm_GlobalTheory_exists_ev_eq_of_continuousOn_quotient
 -- name    : GlobalTheory.exists_ev_eq_of_continuousOn_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:41.992072+00:00
 -- url     : https://prove2.me/theorems/fdf347e3-498d-53b5-98df-d26e12dc29c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_52.Thm_GlobalTheory_T_satakeTrivialBound_inertPlace_unitarisable_spherical
 -- name    : GlobalTheory.T.satakeTrivialBound_inertPlace_unitarisable_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:32.08548+00:00
 -- url     : https://prove2.me/theorems/2752ee14-fea7-55b1-a40c-751295d7bb28

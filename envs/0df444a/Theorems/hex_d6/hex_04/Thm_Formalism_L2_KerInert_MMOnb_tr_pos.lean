@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_04.Thm_Formalism_L2_KerInert_MMOnb_tr_pos
 -- name    : Formalism.L2.KerInert.MMOnb.tr_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:23.79678+00:00
 -- url     : https://prove2.me/theorems/d604cc81-6e2b-5567-8565-f75c28aec35e

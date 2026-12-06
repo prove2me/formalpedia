@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_34.Thm_GlobalTheory_MetaplecticScalarDeriv_main_nonempty
 -- name    : GlobalTheory.MetaplecticScalarDeriv.main_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:42:25.632522+00:00
 -- url     : https://prove2.me/theorems/11340643-1882-5ca2-bbf6-da8fcc14187e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8e.Thm_GroundTheory_Global_IdeleClassLimit_layerField_le_sup_zhatField
 -- name    : GroundTheory.Global.IdeleClassLimit.layerField_le_sup_zhatField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:41.363615+00:00
 -- url     : https://prove2.me/theorems/118ee43c-e8cf-5818-8ff1-977fcfaa2825

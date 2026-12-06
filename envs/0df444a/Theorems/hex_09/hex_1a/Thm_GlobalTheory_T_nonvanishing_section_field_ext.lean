@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1a.Thm_GlobalTheory_T_nonvanishing_section_field_ext
 -- name    : GlobalTheory.T.nonvanishing_section_field_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:14.364345+00:00
 -- url     : https://prove2.me/theorems/091a4442-f1fc-53aa-a346-1dfdefa0e114

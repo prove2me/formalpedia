@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cb.Thm_GlobalTheory_RootExch_Mirror_mirror
 -- name    : GlobalTheory.RootExch.Mirror.mirror
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:16:47.268822+00:00
 -- url     : https://prove2.me/theorems/c2cb83e1-f9c3-55b3-a7a3-06721f33ac2e

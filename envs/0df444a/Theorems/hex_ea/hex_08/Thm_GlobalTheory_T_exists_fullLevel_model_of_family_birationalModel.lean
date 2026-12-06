@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_08.Thm_GlobalTheory_T_exists_fullLevel_model_of_family_birationalModel
 -- name    : GlobalTheory.T.exists_fullLevel_model_of_family_birationalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:09.097217+00:00
 -- url     : https://prove2.me/theorems/ea086040-84d9-52ce-8837-bbc4554db29a

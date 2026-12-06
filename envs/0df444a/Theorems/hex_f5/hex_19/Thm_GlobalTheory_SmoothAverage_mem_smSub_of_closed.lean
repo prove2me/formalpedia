@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_19.Thm_GlobalTheory_SmoothAverage_mem_smSub_of_closed
 -- name    : GlobalTheory.SmoothAverage.mem_smSub_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:59:26.200692+00:00
 -- url     : https://prove2.me/theorems/f5194583-d02b-5806-9ee8-e7348f342afb

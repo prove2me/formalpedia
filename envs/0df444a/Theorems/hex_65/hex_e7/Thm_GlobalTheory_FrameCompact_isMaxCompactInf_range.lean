@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e7.Thm_GlobalTheory_FrameCompact_isMaxCompactInf_range
 -- name    : GlobalTheory.FrameCompact.isMaxCompactInf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:06.9673+00:00
 -- url     : https://prove2.me/theorems/65e76be7-1e24-5fdb-a23e-6d88212fcdab

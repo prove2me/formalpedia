@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a9.Thm_GlobalTheory_T_exists_kFinite_besselPeriod_ne_zero_gap
 -- name    : GlobalTheory.T.exists_kFinite_besselPeriod_ne_zero_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:58:56.013383+00:00
 -- url     : https://prove2.me/theorems/fea9ef44-ceee-54a6-9b95-36d985e0bb1c

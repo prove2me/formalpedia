@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_67.Thm_GlobalTheory_KumVal_exists_unit_of_kum_eq_zero
 -- name    : GlobalTheory.KumVal.exists_unit_of_kum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:21:28.948486+00:00
 -- url     : https://prove2.me/theorems/a4673d2b-1397-5dda-b4e7-1a2fb89781a9

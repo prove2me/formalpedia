@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9e.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationCertificate_comap_iso
 -- name    : FunctorialResolution.EmbeddedResolution.PrincipalizationCertificate.comap_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:04:05.899651+00:00
 -- url     : https://prove2.me/theorems/d79e52fd-8d88-5eb5-a87d-6666839d4920

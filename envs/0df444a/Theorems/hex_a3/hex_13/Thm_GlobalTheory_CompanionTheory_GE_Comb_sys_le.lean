@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_13.Thm_GlobalTheory_CompanionTheory_GE_Comb_sys_le
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.sys_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:03:12.402516+00:00
 -- url     : https://prove2.me/theorems/a313182a-0f03-5371-b78b-9612b188c074

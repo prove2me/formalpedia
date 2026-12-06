@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_20.Thm_GlobalTheory_T_section_divisible_by_denominator
 -- name    : GlobalTheory.T.section_divisible_by_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:48.612957+00:00
 -- url     : https://prove2.me/theorems/ad206cba-d355-58ac-900e-3a9cc9044bbb

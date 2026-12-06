@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9d.Thm_GlobalTheory_FieldPair_UnramOrd_ord_eq_of_etTower
 -- name    : GlobalTheory.FieldPair.UnramOrd.ord_eq_of_etTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:53:36.513402+00:00
 -- url     : https://prove2.me/theorems/129dfc31-2db1-5366-ba5a-b2a10a251985

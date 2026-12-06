@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a7.Thm_GlobalTheory_CompanionTheory_StdSndTheta_stdSnd_shift
 -- name    : GlobalTheory.CompanionTheory.StdSndTheta.stdSnd_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:24.076492+00:00
 -- url     : https://prove2.me/theorems/4da7dd71-7aac-508a-b836-2efab6eb3cfb

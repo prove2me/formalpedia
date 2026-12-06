@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ed.Thm_Formalism_L2_SG_Pf_ThSomePf_thSome_of
 -- name    : Formalism.L2.SG.Pf.ThSomePf.thSome_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:16.667805+00:00
 -- url     : https://prove2.me/theorems/5aedff90-b5cc-5243-ae23-435ac5268e89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1d.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_AAop_pull
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.AAop_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:12:28.507164+00:00
 -- url     : https://prove2.me/theorems/b71da0bb-d086-59d0-a99e-86016533f7e7

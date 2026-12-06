@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3c.Thm_GlobalTheory_InertEig_veig
 -- name    : GlobalTheory.InertEig.veig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:55:34.387655+00:00
 -- url     : https://prove2.me/theorems/b93cc878-c2e6-51f1-a2b0-8622f1c5be19

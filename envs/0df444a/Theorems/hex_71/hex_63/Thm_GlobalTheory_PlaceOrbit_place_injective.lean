@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_63.Thm_GlobalTheory_PlaceOrbit_place_injective
 -- name    : GlobalTheory.PlaceOrbit.place_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:51.608589+00:00
 -- url     : https://prove2.me/theorems/7163e6a7-d28f-58f1-9090-8f55195f9657

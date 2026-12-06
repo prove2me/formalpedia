@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_48.Thm_GlobalTheory_LocFinU_bound
 -- name    : GlobalTheory.LocFinU.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:00:25.501663+00:00
 -- url     : https://prove2.me/theorems/434835a1-6aef-5bdf-8fbb-1b5a05d34878

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_81.Thm_GlobalTheory_T_unitLattice_stable_iff_conj_integral
 -- name    : GlobalTheory.T.unitLattice_stable_iff_conj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:20.767508+00:00
 -- url     : https://prove2.me/theorems/9881694c-ff27-51be-82e0-495bf4e0a413

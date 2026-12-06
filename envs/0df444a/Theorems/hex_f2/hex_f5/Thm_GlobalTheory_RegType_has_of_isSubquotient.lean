@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f5.Thm_GlobalTheory_RegType_has_of_isSubquotient
 -- name    : GlobalTheory.RegType.has_of_isSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:49.772192+00:00
 -- url     : https://prove2.me/theorems/f2f5a94a-c8c0-5b38-a4f0-45b4af201faf

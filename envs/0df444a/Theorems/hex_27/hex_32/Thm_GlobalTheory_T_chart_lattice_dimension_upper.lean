@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_32.Thm_GlobalTheory_T_chart_lattice_dimension_upper
 -- name    : GlobalTheory.T.chart_lattice_dimension_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:54.330163+00:00
 -- url     : https://prove2.me/theorems/2732ddfd-b7a3-5b75-8d86-936b055e2bea

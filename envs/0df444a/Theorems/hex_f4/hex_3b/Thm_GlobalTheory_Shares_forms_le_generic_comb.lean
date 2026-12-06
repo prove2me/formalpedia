@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3b.Thm_GlobalTheory_Shares_forms_le_generic_comb
 -- name    : GlobalTheory.Shares.forms_le_generic_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:53:52.760294+00:00
 -- url     : https://prove2.me/theorems/f43b61e6-89e0-52dd-beb4-173e94f5d7d4

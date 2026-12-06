@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_49.Thm_GlobalTheory_Per_frobenius_eq_mul_solvable
 -- name    : GlobalTheory.Per.frobenius_eq_mul_solvable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:11:32.225605+00:00
 -- url     : https://prove2.me/theorems/8a4918aa-119d-5093-8d04-c2e8e14d4513

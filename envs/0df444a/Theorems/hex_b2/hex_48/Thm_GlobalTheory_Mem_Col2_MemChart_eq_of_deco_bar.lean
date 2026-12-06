@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_48.Thm_GlobalTheory_Mem_Col2_MemChart_eq_of_deco_bar
 -- name    : GlobalTheory.Mem.Col2.MemChart.eq_of_deco_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:49.652865+00:00
 -- url     : https://prove2.me/theorems/b24831fd-4492-563a-adc3-e4abc8b47579

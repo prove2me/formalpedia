@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_44.Thm_GlobalTheory_SeeConjIdem_cpt_lt_of_smul_mem
 -- name    : GlobalTheory.SeeConjIdem.cpt_lt_of_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:40.211975+00:00
 -- url     : https://prove2.me/theorems/e344a3e6-dc2e-5ffa-8058-65e91b7336df

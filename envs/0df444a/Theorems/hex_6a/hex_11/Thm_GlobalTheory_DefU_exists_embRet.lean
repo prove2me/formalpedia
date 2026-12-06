@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_11.Thm_GlobalTheory_DefU_exists_embRet
 -- name    : GlobalTheory.DefU.exists_embRet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:27.937024+00:00
 -- url     : https://prove2.me/theorems/6a117ad4-7eed-5c3e-a4d4-66da8292b180

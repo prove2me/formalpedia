@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_de.Thm_GlobalTheory_T_hermitianLattices_level_one_genus
 -- name    : GlobalTheory.T.hermitianLattices_level_one_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:15.214126+00:00
 -- url     : https://prove2.me/theorems/71de574b-84c6-5cb2-a94e-c841d27ef1c9

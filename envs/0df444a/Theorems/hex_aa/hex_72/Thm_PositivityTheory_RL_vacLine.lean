@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_72.Thm_PositivityTheory_RL_vacLine
 -- name    : PositivityTheory.RL.vacLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:29:37.4076+00:00
 -- url     : https://prove2.me/theorems/aa72f522-7af6-53f7-989e-c480f79edee9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b3.Thm_GlobalTheory_T_lawNorm_classSum_fock
 -- name    : GlobalTheory.T.lawNorm_classSum_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:55.185472+00:00
 -- url     : https://prove2.me/theorems/1bb3fb84-0ceb-5d81-9844-c0f680fdf17a

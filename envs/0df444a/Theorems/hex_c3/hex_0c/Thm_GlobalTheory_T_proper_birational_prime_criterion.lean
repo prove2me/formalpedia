@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0c.Thm_GlobalTheory_T_proper_birational_prime_criterion
 -- name    : GlobalTheory.T.proper_birational_prime_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:08.537531+00:00
 -- url     : https://prove2.me/theorems/c30cccb2-1729-5a1a-9a30-49d1bc814210

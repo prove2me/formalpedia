@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bb.Thm_GlobalTheory_SmulMemOfSpan_exists_smul_mem_of_span
 -- name    : GlobalTheory.SmulMemOfSpan.exists_smul_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:44.70683+00:00
 -- url     : https://prove2.me/theorems/58bb9476-f4f6-54a4-8553-bf0268bf9fe8

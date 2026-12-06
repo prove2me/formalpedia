@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f6.Thm_P2M_CrystallineSemistableComparison_HT_Rees_surj__6ea632a280ef
 -- name    : P2M_CrystallineSemistableComparison_HT_Rees_surj__6ea632a280ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:08.116579+00:00
 -- url     : https://prove2.me/theorems/faf63d8d-ed83-54f4-9ee2-493a5ad2bc83

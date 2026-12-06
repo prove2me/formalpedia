@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cc.Thm_GlobalTheory_InertDblGen_inlD_mem_closure
 -- name    : GlobalTheory.InertDblGen.inlD_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:42.537186+00:00
 -- url     : https://prove2.me/theorems/5dccf6a0-2819-5dce-a344-15e8a18524c7

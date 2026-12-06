@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ce.Thm_GlobalTheory_CompHS_secOf_mul
 -- name    : GlobalTheory.CompHS.secOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:23.623202+00:00
 -- url     : https://prove2.me/theorems/55ce816a-6428-5215-b763-47a8fe9cafd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_13.Thm_GlobalTheory_ChartLevels_chart_levels
 -- name    : GlobalTheory.ChartLevels.chart_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:36.730238+00:00
 -- url     : https://prove2.me/theorems/bc135e14-3f0e-5af5-ad6e-bd7d74b0bb93

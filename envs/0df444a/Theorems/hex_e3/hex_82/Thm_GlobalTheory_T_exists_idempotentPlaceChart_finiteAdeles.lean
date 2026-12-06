@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_82.Thm_GlobalTheory_T_exists_idempotentPlaceChart_finiteAdeles
 -- name    : GlobalTheory.T.exists_idempotentPlaceChart_finiteAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:42.157955+00:00
 -- url     : https://prove2.me/theorems/e3820563-8e37-5453-a56f-fe41a5ccef7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_37.Thm_GlobalTheory_T_exists_monic_simple_root_generating_residue
 -- name    : GlobalTheory.T.exists_monic_simple_root_generating_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:24.088308+00:00
 -- url     : https://prove2.me/theorems/59372d84-51fc-5070-9285-0539341669cc

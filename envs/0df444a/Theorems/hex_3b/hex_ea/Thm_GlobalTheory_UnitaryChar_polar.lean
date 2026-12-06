@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ea.Thm_GlobalTheory_UnitaryChar_polar
 -- name    : GlobalTheory.UnitaryChar.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:14.8725+00:00
 -- url     : https://prove2.me/theorems/3bea6ed9-02e6-5222-bbcd-ee099e54bf7d

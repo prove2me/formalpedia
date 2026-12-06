@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_63.Thm_PI_AprimeInfW_fib_near
 -- name    : PI.AprimeInfW.fib_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:00:34.379486+00:00
 -- url     : https://prove2.me/theorems/7963ce35-47eb-5871-8bc8-a2871a723475

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_59.Thm_GlobalTheory_InertUnitOrb_LatStable_unitLat_stable_iff
 -- name    : GlobalTheory.InertUnitOrb.LatStable.unitLat_stable_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:54.786469+00:00
 -- url     : https://prove2.me/theorems/2959490e-42b9-530a-a31e-80fd0b56ad41

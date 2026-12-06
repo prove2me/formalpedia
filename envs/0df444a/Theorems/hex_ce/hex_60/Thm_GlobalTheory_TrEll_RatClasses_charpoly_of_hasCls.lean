@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_60.Thm_GlobalTheory_TrEll_RatClasses_charpoly_of_hasCls
 -- name    : GlobalTheory.TrEll.RatClasses.charpoly_of_hasCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:30.452862+00:00
 -- url     : https://prove2.me/theorems/ce602a57-18f7-553b-96d0-21d575a036ad

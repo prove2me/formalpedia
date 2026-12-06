@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_04.Thm_GlobalTheory_T_relative_different_order_bounded_absolute_ramification
 -- name    : GlobalTheory.T.relative_different_order_bounded_absolute_ramification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:29.568735+00:00
 -- url     : https://prove2.me/theorems/c80467bd-3101-59dd-bcfe-e86e7123de71

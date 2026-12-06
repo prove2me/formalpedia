@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e0.Thm_CrystallineSemistableComparison_HT_FirstChernHodgeTateFacts_b_eq
 -- name    : CrystallineSemistableComparison.HT.FirstChernHodgeTateFacts.b_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:49.181801+00:00
 -- url     : https://prove2.me/theorems/ebe00ad4-600e-5838-9555-38d7bf0eb957

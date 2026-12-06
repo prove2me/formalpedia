@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a3.Thm_GlobalTheory_CompanionTheory_HintLevel_finsum_out_of_le
 -- name    : GlobalTheory.CompanionTheory.HintLevel.finsum_out_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:22.588041+00:00
 -- url     : https://prove2.me/theorems/39a34a62-8d3a-573d-96f3-5faf9c4478cf

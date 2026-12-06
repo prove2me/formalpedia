@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_08.Thm_GlobalTheory_T_exists_max_valuation_ideal_splitPlace_and_conjugate
 -- name    : GlobalTheory.T.exists_max_valuation_ideal_splitPlace_and_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:09.909781+00:00
 -- url     : https://prove2.me/theorems/f6085d30-c26a-58f1-8b22-b46c95ce4733

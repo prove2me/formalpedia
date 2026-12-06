@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_GlobalTheory_SplitKernel_jet_surjective
 -- name    : GlobalTheory.SplitKernel.jet_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:32.778046+00:00
 -- url     : https://prove2.me/theorems/2af58ec8-2803-5b99-8ef3-b2376b556141

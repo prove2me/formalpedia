@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4e.Thm_GlobalTheory_HeckeModel_Splits_isDC
 -- name    : GlobalTheory.HeckeModel.Splits.isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:53.190644+00:00
 -- url     : https://prove2.me/theorems/0d4e9204-bcf3-54fc-a58b-e89c56725bd1

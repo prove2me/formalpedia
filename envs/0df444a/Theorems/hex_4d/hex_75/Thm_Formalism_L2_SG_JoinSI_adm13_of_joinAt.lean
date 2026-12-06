@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_75.Thm_Formalism_L2_SG_JoinSI_adm13_of_joinAt
 -- name    : Formalism.L2.SG.JoinSI.adm13_of_joinAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:00:26.916125+00:00
 -- url     : https://prove2.me/theorems/4d75e982-795d-5385-9d71-cd3bb0a14105

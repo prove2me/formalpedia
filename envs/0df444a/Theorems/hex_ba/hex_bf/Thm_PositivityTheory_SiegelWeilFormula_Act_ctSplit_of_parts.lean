@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bf.Thm_PositivityTheory_SiegelWeilFormula_Act_ctSplit_of_parts
 -- name    : PositivityTheory.SiegelWeilFormula.Act.ctSplit_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:05.278816+00:00
 -- url     : https://prove2.me/theorems/babf75e5-1b69-5cf4-8ee6-4d7b1a15ff53

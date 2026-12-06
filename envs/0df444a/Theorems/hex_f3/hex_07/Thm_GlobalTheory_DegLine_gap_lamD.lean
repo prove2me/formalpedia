@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_07.Thm_GlobalTheory_DegLine_gap_lamD
 -- name    : GlobalTheory.DegLine.gap_lamD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:08.900217+00:00
 -- url     : https://prove2.me/theorems/f307258e-4f50-5529-8727-fae5b3bd7aad

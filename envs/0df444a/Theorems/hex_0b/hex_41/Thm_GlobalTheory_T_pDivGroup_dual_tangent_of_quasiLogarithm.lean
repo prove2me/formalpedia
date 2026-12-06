@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_41.Thm_GlobalTheory_T_pDivGroup_dual_tangent_of_quasiLogarithm
 -- name    : GlobalTheory.T.pDivGroup_dual_tangent_of_quasiLogarithm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:48:13.195974+00:00
 -- url     : https://prove2.me/theorems/0b410c05-4c62-5a94-8303-54c3beb95b67

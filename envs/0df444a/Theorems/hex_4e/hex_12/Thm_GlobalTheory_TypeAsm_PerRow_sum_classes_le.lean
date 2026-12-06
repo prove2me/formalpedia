@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_12.Thm_GlobalTheory_TypeAsm_PerRow_sum_classes_le
 -- name    : GlobalTheory.TypeAsm.PerRow.sum_classes_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:13.684899+00:00
 -- url     : https://prove2.me/theorems/4e129b2f-0f08-5907-ad3d-32f9dcbe2fab

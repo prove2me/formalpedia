@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c4.Thm_GlobalTheory_LocalHeckeLevel_sum_mul_left_eq
 -- name    : GlobalTheory.LocalHeckeLevel.sum_mul_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:29.335576+00:00
 -- url     : https://prove2.me/theorems/0fc42358-90e2-5f9c-8e21-03068e3f1960

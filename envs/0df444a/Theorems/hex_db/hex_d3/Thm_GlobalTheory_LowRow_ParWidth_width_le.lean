@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d3.Thm_GlobalTheory_LowRow_ParWidth_width_le
 -- name    : GlobalTheory.LowRow.ParWidth.width_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:14.62768+00:00
 -- url     : https://prove2.me/theorems/dbd3dfe4-1b0a-5a53-b5f0-0c1f7dbc05b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c6.Thm_GlobalTheory_BottomNu_exists_heckeU_nu_inv
 -- name    : GlobalTheory.BottomNu.exists_heckeU_nu_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:50:37.151851+00:00
 -- url     : https://prove2.me/theorems/75c663a9-57cf-52cc-8e02-62718082af68

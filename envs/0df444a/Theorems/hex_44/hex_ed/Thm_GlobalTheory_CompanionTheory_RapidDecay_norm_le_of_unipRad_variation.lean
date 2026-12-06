@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ed.Thm_GlobalTheory_CompanionTheory_RapidDecay_norm_le_of_unipRad_variation
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.norm_le_of_unipRad_variation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:36.099662+00:00
 -- url     : https://prove2.me/theorems/44ed461b-4646-5839-bb62-2e4d5ff9f5f9

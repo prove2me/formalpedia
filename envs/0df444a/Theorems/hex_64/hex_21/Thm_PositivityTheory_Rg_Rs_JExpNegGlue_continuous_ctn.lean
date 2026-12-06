@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_21.Thm_PositivityTheory_Rg_Rs_JExpNegGlue_continuous_ctn
 -- name    : PositivityTheory.Rg.Rs.JExpNegGlue.continuous_ctn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:10.680652+00:00
 -- url     : https://prove2.me/theorems/64214335-db8e-5201-80f6-5bb1bc0ba29c

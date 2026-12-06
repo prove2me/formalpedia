@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_bc.Thm_GlobalTheory_T_strictFundamentalSet_unipotent_on_besselModels
 -- name    : GlobalTheory.T.strictFundamentalSet_unipotent_on_besselModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:56.544266+00:00
 -- url     : https://prove2.me/theorems/fabcc9ee-ecd9-5a74-bbd8-8e4a4a2780a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_10.Thm_GlobalTheory_RowsOrb_exists_row_of_unimod
 -- name    : GlobalTheory.RowsOrb.exists_row_of_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:50.056575+00:00
 -- url     : https://prove2.me/theorems/5910b8bf-9c9e-5e94-9456-f5d59395c534

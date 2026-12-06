@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6d.Thm_GlobalTheory_ParamEigen_exists_eig
 -- name    : GlobalTheory.ParamEigen.exists_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:55.749149+00:00
 -- url     : https://prove2.me/theorems/606d2ee0-60db-5159-9dc6-63a935ff6252

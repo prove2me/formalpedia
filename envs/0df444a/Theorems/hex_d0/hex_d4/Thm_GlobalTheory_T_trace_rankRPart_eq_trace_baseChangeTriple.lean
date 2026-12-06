@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d4.Thm_GlobalTheory_T_trace_rankRPart_eq_trace_baseChangeTriple
 -- name    : GlobalTheory.T.trace_rankRPart_eq_trace_baseChangeTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:16.050433+00:00
 -- url     : https://prove2.me/theorems/d0d47afc-02b6-5d7d-ad7d-e50dadf73f1a

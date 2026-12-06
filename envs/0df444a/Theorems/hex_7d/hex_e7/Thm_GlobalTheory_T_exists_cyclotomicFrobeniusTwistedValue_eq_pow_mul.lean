@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e7.Thm_GlobalTheory_T_exists_cyclotomicFrobeniusTwistedValue_eq_pow_mul
 -- name    : GlobalTheory.T.exists_cyclotomicFrobeniusTwistedValue_eq_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:11.087894+00:00
 -- url     : https://prove2.me/theorems/7de7aa80-5afd-535f-bc72-35d0ba505bcd

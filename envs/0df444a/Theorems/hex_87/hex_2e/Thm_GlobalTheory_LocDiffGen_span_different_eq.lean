@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2e.Thm_GlobalTheory_LocDiffGen_span_different_eq
 -- name    : GlobalTheory.LocDiffGen.span_different_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:38.234301+00:00
 -- url     : https://prove2.me/theorems/872ef350-5c71-58d0-ac47-5969222d5974

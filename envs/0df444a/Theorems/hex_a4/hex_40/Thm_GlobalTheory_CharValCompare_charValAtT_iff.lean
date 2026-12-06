@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_40.Thm_GlobalTheory_CharValCompare_charValAtT_iff
 -- name    : GlobalTheory.CharValCompare.charValAtT_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:01:40.220702+00:00
 -- url     : https://prove2.me/theorems/a440bdc2-269e-5ad7-883c-bb18f1728d0f

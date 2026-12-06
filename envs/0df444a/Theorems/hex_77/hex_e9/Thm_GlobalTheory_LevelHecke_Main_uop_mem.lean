@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e9.Thm_GlobalTheory_LevelHecke_Main_uop_mem
 -- name    : GlobalTheory.LevelHecke.Main.uop_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:52.844584+00:00
 -- url     : https://prove2.me/theorems/77e9c71c-54c7-5906-8b9d-744220cc67f2

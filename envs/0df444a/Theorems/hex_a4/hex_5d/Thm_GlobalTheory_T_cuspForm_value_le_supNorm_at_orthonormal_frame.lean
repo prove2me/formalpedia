@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5d.Thm_GlobalTheory_T_cuspForm_value_le_supNorm_at_orthonormal_frame
 -- name    : GlobalTheory.T.cuspForm_value_le_supNorm_at_orthonormal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:40.963986+00:00
 -- url     : https://prove2.me/theorems/a45df257-97d3-506b-bae0-eaf71137561e

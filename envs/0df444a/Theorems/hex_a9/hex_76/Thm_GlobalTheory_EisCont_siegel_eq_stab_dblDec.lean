@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_76.Thm_GlobalTheory_EisCont_siegel_eq_stab_dblDec
 -- name    : GlobalTheory.EisCont.siegel_eq_stab_dblDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:17.68478+00:00
 -- url     : https://prove2.me/theorems/a97699ca-f04f-5e0f-ad79-1124d326d179

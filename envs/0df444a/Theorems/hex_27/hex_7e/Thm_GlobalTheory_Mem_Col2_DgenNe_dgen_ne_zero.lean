@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7e.Thm_GlobalTheory_Mem_Col2_DgenNe_dgen_ne_zero
 -- name    : GlobalTheory.Mem.Col2.DgenNe.dgen_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:59.356515+00:00
 -- url     : https://prove2.me/theorems/277eba83-f8f1-525c-b76f-01e3a642b7b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c8.Thm_GlobalTheory_SphLoc_mem_Umax_of_mem_KO
 -- name    : GlobalTheory.SphLoc.mem_Umax_of_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:33.312765+00:00
 -- url     : https://prove2.me/theorems/4fc89ada-0d8a-5428-a862-ec0150ae2727

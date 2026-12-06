@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b7.Thm_GlobalTheory_Mass_UnimodLoc_gram
 -- name    : GlobalTheory.Mass.UnimodLoc.gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:07:13.323624+00:00
 -- url     : https://prove2.me/theorems/6cb78fb2-e0d9-5db4-b788-bea851e7db0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_30.Thm_GlobalTheory_BesselIsometry_besselQuotientMass_eq_const_mul_norm_sq_translates
 -- name    : GlobalTheory.BesselIsometry.besselQuotientMass_eq_const_mul_norm_sq_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:55:21.42293+00:00
 -- url     : https://prove2.me/theorems/db302dd8-59e4-5d50-b3cd-a731d60d6168

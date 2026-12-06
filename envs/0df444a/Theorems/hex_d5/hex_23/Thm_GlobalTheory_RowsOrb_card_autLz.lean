@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_23.Thm_GlobalTheory_RowsOrb_card_autLz
 -- name    : GlobalTheory.RowsOrb.card_autLz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:20.99069+00:00
 -- url     : https://prove2.me/theorems/d5231f4e-42f2-548a-a988-d17fb7c46dc9

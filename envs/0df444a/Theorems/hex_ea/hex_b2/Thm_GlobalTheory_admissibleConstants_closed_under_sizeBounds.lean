@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b2.Thm_GlobalTheory_admissibleConstants_closed_under_sizeBounds
 -- name    : GlobalTheory.admissibleConstants_closed_under_sizeBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:00.796681+00:00
 -- url     : https://prove2.me/theorems/eab2173d-9c97-5801-9ca4-b68a12c43fc5

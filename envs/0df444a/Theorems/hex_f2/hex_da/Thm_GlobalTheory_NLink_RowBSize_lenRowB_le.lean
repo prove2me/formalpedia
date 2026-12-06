@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_da.Thm_GlobalTheory_NLink_RowBSize_lenRowB_le
 -- name    : GlobalTheory.NLink.RowBSize.lenRowB_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:01.893499+00:00
 -- url     : https://prove2.me/theorems/f2daf5fc-f217-590a-af49-520a4d2570b2

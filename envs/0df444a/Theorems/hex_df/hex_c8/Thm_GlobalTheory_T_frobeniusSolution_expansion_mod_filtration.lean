@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c8.Thm_GlobalTheory_T_frobeniusSolution_expansion_mod_filtration
 -- name    : GlobalTheory.T.frobeniusSolution_expansion_mod_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:12.092669+00:00
 -- url     : https://prove2.me/theorems/dfc8ee6d-2780-5872-93e7-a6b7ece1e00d

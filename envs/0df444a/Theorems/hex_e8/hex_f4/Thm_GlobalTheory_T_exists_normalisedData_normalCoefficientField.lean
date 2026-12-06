@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f4.Thm_GlobalTheory_T_exists_normalisedData_normalCoefficientField
 -- name    : GlobalTheory.T.exists_normalisedData_normalCoefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:42:37.858748+00:00
 -- url     : https://prove2.me/theorems/e8f4b885-4249-5810-ac16-54d3cd94d11a

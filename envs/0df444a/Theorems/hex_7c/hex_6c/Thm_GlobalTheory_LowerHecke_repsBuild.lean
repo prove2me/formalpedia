@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6c.Thm_GlobalTheory_LowerHecke_repsBuild
 -- name    : GlobalTheory.LowerHecke.repsBuild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:34.414514+00:00
 -- url     : https://prove2.me/theorems/7c6ca8a5-2304-5f23-aa57-e0cdddd9e349

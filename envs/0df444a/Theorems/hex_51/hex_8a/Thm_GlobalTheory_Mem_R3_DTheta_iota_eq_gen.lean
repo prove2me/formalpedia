@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8a.Thm_GlobalTheory_Mem_R3_DTheta_iota_eq_gen
 -- name    : GlobalTheory.Mem.R3.DTheta.iota_eq_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:00.288585+00:00
 -- url     : https://prove2.me/theorems/518aaa4b-adc1-5b14-a96c-1a05d60bb810

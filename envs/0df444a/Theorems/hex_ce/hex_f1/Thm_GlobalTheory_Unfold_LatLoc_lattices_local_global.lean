@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f1.Thm_GlobalTheory_Unfold_LatLoc_lattices_local_global
 -- name    : GlobalTheory.Unfold.LatLoc.lattices_local_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:23:00.165166+00:00
 -- url     : https://prove2.me/theorems/cef1b1cd-fb97-5942-979c-9433d9278ac9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cc.Thm_GlobalTheory_Mass_CyclicGenus_backward
 -- name    : GlobalTheory.Mass.CyclicGenus.backward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:58.914695+00:00
 -- url     : https://prove2.me/theorems/f4cc3dde-a6d3-50f3-8635-de43b628d47b

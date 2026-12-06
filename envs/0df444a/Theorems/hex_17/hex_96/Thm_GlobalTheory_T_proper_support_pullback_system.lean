@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_96.Thm_GlobalTheory_T_proper_support_pullback_system
 -- name    : GlobalTheory.T.proper_support_pullback_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:43.268305+00:00
 -- url     : https://prove2.me/theorems/179601d3-6014-5e5d-942e-2d8dde7d1c38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_84.Thm_GlobalTheory_T_contragredient_isIrreducible_finiteDimensional
 -- name    : GlobalTheory.T.contragredient_isIrreducible_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:29:49.294519+00:00
 -- url     : https://prove2.me/theorems/3c843c00-535c-5130-927b-effafe4a4aef

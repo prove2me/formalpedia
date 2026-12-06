@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0d.Thm_GlobalTheory_FunObj_SumModel_funOf_rhoV
 -- name    : GlobalTheory.FunObj.SumModel.funOf_rhoV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:08.327214+00:00
 -- url     : https://prove2.me/theorems/230dd6c8-82b7-5e89-9018-50385a1ba643

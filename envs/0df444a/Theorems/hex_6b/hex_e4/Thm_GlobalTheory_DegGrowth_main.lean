@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e4.Thm_GlobalTheory_DegGrowth_main
 -- name    : GlobalTheory.DegGrowth.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:45:39.512872+00:00
 -- url     : https://prove2.me/theorems/6be49d8b-da0f-5991-8640-ec74870637c2

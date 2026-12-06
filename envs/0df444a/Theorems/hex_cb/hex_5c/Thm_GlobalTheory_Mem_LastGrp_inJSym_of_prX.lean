@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5c.Thm_GlobalTheory_Mem_LastGrp_inJSym_of_prX
 -- name    : GlobalTheory.Mem.LastGrp.inJSym_of_prX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:34.911649+00:00
 -- url     : https://prove2.me/theorems/cb5cc116-9fa1-581a-b014-d7d1e44abf4f

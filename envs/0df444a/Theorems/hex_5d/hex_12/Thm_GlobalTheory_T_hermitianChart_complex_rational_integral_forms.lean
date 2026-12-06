@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_12.Thm_GlobalTheory_T_hermitianChart_complex_rational_integral_forms
 -- name    : GlobalTheory.T.hermitianChart_complex_rational_integral_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:56:23.474462+00:00
 -- url     : https://prove2.me/theorems/5d127d5b-a41c-5e23-bd6a-6178c45cd87b

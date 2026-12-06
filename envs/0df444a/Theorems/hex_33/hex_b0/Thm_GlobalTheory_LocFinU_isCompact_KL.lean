@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b0.Thm_GlobalTheory_LocFinU_isCompact_KL
 -- name    : GlobalTheory.LocFinU.isCompact_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:08:31.812656+00:00
 -- url     : https://prove2.me/theorems/33b0d9a5-084f-5082-829b-46ecdafd6489

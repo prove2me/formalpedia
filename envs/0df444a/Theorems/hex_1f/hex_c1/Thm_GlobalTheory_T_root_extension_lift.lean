@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c1.Thm_GlobalTheory_T_root_extension_lift
 -- name    : GlobalTheory.T.root_extension_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:58.622251+00:00
 -- url     : https://prove2.me/theorems/1fc16bb4-ca2d-5936-b6a9-4e2010db9d88

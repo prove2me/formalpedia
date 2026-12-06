@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_17.Thm_GlobalTheory_CompanionTheory_SquareIntegrableSegments_card_eq_one
 -- name    : GlobalTheory.CompanionTheory.SquareIntegrableSegments.card_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:13:29.247552+00:00
 -- url     : https://prove2.me/theorems/ab17a5b0-2b4a-5541-972f-7def5ef50b29

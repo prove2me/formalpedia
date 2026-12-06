@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_18.Thm_GlobalTheory_RowPar_satAtS_indep
 -- name    : GlobalTheory.RowPar.satAtS_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:38.174284+00:00
 -- url     : https://prove2.me/theorems/e818c5e8-19e5-51a1-95ed-accb858417a4

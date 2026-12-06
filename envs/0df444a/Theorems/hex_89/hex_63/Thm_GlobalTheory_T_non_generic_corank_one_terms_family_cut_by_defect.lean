@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_63.Thm_GlobalTheory_T_non_generic_corank_one_terms_family_cut_by_defect
 -- name    : GlobalTheory.T.non_generic_corank_one_terms_family_cut_by_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:02.340403+00:00
 -- url     : https://prove2.me/theorems/8963d9c6-ade2-5b44-899e-c834bb9189ca

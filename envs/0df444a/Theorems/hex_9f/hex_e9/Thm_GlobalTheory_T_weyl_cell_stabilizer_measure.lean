@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e9.Thm_GlobalTheory_T_weyl_cell_stabilizer_measure
 -- name    : GlobalTheory.T.weyl_cell_stabilizer_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:26.793613+00:00
 -- url     : https://prove2.me/theorems/9fe9f2a6-2dc6-51d0-9980-41937621afcd

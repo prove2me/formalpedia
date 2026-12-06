@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_25.Thm_GlobalTheory_AdSpan_TorWt_mvB_torAt
 -- name    : GlobalTheory.AdSpan.TorWt.mvB_torAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:43.30304+00:00
 -- url     : https://prove2.me/theorems/d32529e5-89d6-518c-9002-edc2163dcdbb

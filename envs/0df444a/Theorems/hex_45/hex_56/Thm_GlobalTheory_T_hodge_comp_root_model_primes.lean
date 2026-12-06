@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_56.Thm_GlobalTheory_T_hodge_comp_root_model_primes
 -- name    : GlobalTheory.T.hodge_comp_root_model_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T03:48:49.943135+00:00
 -- url     : https://prove2.me/theorems/45569b00-018f-546f-859a-184d91162a24

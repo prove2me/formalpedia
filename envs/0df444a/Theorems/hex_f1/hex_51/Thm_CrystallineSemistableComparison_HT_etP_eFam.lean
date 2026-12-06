@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_51.Thm_CrystallineSemistableComparison_HT_etP_eFam
 -- name    : CrystallineSemistableComparison.HT.etP_eFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:55:22.345355+00:00
 -- url     : https://prove2.me/theorems/f151e815-7df5-543c-bba4-db9c14d46fc5

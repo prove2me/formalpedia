@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fb.Thm_GlobalTheory_T_summable_partialFourier_adelicSchwartz_rationalPairs
 -- name    : GlobalTheory.T.summable_partialFourier_adelicSchwartz_rationalPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:39.791991+00:00
 -- url     : https://prove2.me/theorems/20fb10ef-6a8c-5a15-b082-cd229b15fce1

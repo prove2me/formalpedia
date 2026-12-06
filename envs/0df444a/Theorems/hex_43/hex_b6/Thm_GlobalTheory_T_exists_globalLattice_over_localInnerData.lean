@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b6.Thm_GlobalTheory_T_exists_globalLattice_over_localInnerData
 -- name    : GlobalTheory.T.exists_globalLattice_over_localInnerData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:32.312027+00:00
 -- url     : https://prove2.me/theorems/43b6b38a-4bb0-5ecc-a29d-9810adf210c8

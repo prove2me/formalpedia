@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3f.Thm_GlobalTheory_SubLevel_stab_mono_mem
 -- name    : GlobalTheory.SubLevel.stab_mono_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:10.823287+00:00
 -- url     : https://prove2.me/theorems/a73ff41a-38f2-50af-805f-0e3047fb23c1

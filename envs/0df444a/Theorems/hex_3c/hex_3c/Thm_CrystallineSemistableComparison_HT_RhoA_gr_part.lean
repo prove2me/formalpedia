@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3c.Thm_CrystallineSemistableComparison_HT_RhoA_gr_part
 -- name    : CrystallineSemistableComparison.HT.RhoA.gr_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:04.319861+00:00
 -- url     : https://prove2.me/theorems/3c3c6321-8113-5193-bdc1-67ca4f558b65

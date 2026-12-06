@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6f.Thm_GlobalTheory_T_card_row_automorphisms_eq_lattice_stabilizer
 -- name    : GlobalTheory.T.card_row_automorphisms_eq_lattice_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:53.463364+00:00
 -- url     : https://prove2.me/theorems/296f99fa-8d32-5081-b62b-4cbff56e80b4

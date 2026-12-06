@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_BCT_finite_globFn_ne_zero
 -- name    : GlobalTheory.BCT.finite_globFn_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:20.006866+00:00
 -- url     : https://prove2.me/theorems/090baf13-2528-57df-b734-ccb6c1a5c1ed

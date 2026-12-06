@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a5.Thm_GlobalTheory_TwistFactorCompare_baseIn_iff
 -- name    : GlobalTheory.TwistFactorCompare.baseIn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:52.333171+00:00
 -- url     : https://prove2.me/theorems/89a5a4dd-1509-5ec5-8b05-1368b6b60499

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_39.Thm_GlobalTheory_WeylSpan_schA_eq_span_pure
 -- name    : GlobalTheory.WeylSpan.schA_eq_span_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:27:01.860232+00:00
 -- url     : https://prove2.me/theorems/1e39b49f-1cc5-58c0-8ef0-b2c834071283

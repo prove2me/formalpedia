@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_73.Thm_GlobalTheory_StdReps_eventually_int
 -- name    : GlobalTheory.StdReps.eventually_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:59.302042+00:00
 -- url     : https://prove2.me/theorems/567328cd-454d-566f-bb73-d8a411335984

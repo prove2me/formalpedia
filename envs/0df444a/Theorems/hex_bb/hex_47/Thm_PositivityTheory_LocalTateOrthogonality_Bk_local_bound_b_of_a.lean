@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_47.Thm_PositivityTheory_LocalTateOrthogonality_Bk_local_bound_b_of_a
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.local_bound_b_of_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:03:42.610191+00:00
 -- url     : https://prove2.me/theorems/bb479d7b-8455-59dc-a5ce-03ebc31556d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4d.Thm_GlobalTheory_LevelActionPinned_congr_of_levIs
 -- name    : GlobalTheory.LevelActionPinned.congr_of_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:13:11.851851+00:00
 -- url     : https://prove2.me/theorems/6c4dc2f5-09a4-5c09-a7f9-40c9dcb152e1

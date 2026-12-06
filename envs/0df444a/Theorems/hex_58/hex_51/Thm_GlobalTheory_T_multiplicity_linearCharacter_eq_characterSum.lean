@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_51.Thm_GlobalTheory_T_multiplicity_linearCharacter_eq_characterSum
 -- name    : GlobalTheory.T.multiplicity_linearCharacter_eq_characterSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:03.596413+00:00
 -- url     : https://prove2.me/theorems/5851638b-d80f-5a5f-b23d-75236a31150b

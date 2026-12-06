@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cc.Thm_GlobalTheory_RowTieRead_weak_tie
 -- name    : GlobalTheory.RowTieRead.weak_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:10.038642+00:00
 -- url     : https://prove2.me/theorems/53ccc41f-c18a-5ee7-a6c8-b608e7fe7072

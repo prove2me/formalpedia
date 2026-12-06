@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ef.Thm_GlobalTheory_ConjCoh_hasCohomology_transport
 -- name    : GlobalTheory.ConjCoh.hasCohomology_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:32.187994+00:00
 -- url     : https://prove2.me/theorems/5fef2718-2200-5ebd-83a6-9509da3c3dd6

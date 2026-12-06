@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b5.Thm_GlobalTheory_StdFrameCong_swapCast_symm_smul_mem
 -- name    : GlobalTheory.StdFrameCong.swapCast_symm_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:31.214371+00:00
 -- url     : https://prove2.me/theorems/04b54c84-9eff-5b06-953a-fe3491f5edb9

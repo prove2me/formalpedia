@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_41.Thm_GlobalTheory_isCompact_cent_of_mem_KG
 -- name    : GlobalTheory.isCompact_cent_of_mem_KG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:25.281491+00:00
 -- url     : https://prove2.me/theorems/72414a54-f86f-5916-a8c3-3e0950eed851

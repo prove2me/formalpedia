@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6d.Thm_GlobalTheory_UnifEvery_ind_one_iff
 -- name    : GlobalTheory.UnifEvery.ind_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:12.193071+00:00
 -- url     : https://prove2.me/theorems/b66d7140-5516-5db3-a21d-3d7146c2d011

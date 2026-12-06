@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e3.Thm_GlobalTheory_Adopt_heckeCharacter_finiteOrder_values_in_field
 -- name    : GlobalTheory.Adopt.heckeCharacter_finiteOrder_values_in_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:54.361955+00:00
 -- url     : https://prove2.me/theorems/6de34306-10b1-5574-8ba0-7fd0930c6cf6

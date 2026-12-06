@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_99.Thm_GlobalTheory_T_unfoldingTerm_coef_eq_residueCard_zpow
 -- name    : GlobalTheory.T.unfoldingTerm_coef_eq_residueCard_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:47.205078+00:00
 -- url     : https://prove2.me/theorems/44995e4d-ea0f-5973-8161-a8a5a5bb7f30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_18.Thm_WilliamsonShmoys_planarDrawingOn_nonacyclic_face_count
 -- name    : WilliamsonShmoys.planarDrawingOn_nonacyclic_face_count
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T09:11:03.498686+00:00
 -- url     : https://prove2.me/theorems/5218b1c3-49ee-4845-a092-e63d33b07a5a

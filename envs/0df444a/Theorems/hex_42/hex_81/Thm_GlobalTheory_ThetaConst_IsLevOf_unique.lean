@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_81.Thm_GlobalTheory_ThetaConst_IsLevOf_unique
 -- name    : GlobalTheory.ThetaConst.IsLevOf.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:27.056452+00:00
 -- url     : https://prove2.me/theorems/428163da-71e2-5dd7-a310-4ddf44f9cc9f

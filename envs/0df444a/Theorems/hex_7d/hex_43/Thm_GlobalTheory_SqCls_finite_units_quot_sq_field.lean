@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_43.Thm_GlobalTheory_SqCls_finite_units_quot_sq_field
 -- name    : GlobalTheory.SqCls.finite_units_quot_sq_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:38.145374+00:00
 -- url     : https://prove2.me/theorems/7d432215-6022-5e39-9efe-b354cf585401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c6.Thm_GlobalTheory_TieGalAssembly_potCrysIffWD
 -- name    : GlobalTheory.TieGalAssembly.potCrysIffWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:48.675087+00:00
 -- url     : https://prove2.me/theorems/dfc67eed-7595-57de-82c2-efc8422e53db

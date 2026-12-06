@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_JointHarm_MinorBottom_eigen
 -- name    : GlobalTheory.JointHarm.MinorBottom.eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:38.177739+00:00
 -- url     : https://prove2.me/theorems/69e43894-01df-5b7d-9791-253dbe8e0981

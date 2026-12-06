@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_55.Thm_GlobalTheory_ConvSmooth_contDiff_integral_of_compact
 -- name    : GlobalTheory.ConvSmooth.contDiff_integral_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:03.558628+00:00
 -- url     : https://prove2.me/theorems/32556019-84cc-5792-85cc-9b575c751fdd

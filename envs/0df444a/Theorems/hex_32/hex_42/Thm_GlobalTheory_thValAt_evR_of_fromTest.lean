@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_42.Thm_GlobalTheory_thValAt_evR_of_fromTest
 -- name    : GlobalTheory.thValAt_evR_of_fromTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:59:09.984507+00:00
 -- url     : https://prove2.me/theorems/3242ef12-46fe-5bc3-949d-a1621c1b743b

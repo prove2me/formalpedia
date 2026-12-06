@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ca.Thm_GlobalTheory_T_principalCongruence_conj_mem_arithmeticGroup
 -- name    : GlobalTheory.T.principalCongruence_conj_mem_arithmeticGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:57.583561+00:00
 -- url     : https://prove2.me/theorems/3bca26fe-bbab-56e5-86c6-621ba8bcc3a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_81.Thm_PositivityTheory_RgUd_Exp_Comm_isIrreducible_of_contra_swap
 -- name    : PositivityTheory.RgUd.Exp.Comm.isIrreducible_of_contra_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:43:44.977978+00:00
 -- url     : https://prove2.me/theorems/fd81db2c-8018-5cfa-93d6-da1d9e976e9f

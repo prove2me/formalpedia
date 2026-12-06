@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0e.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_exists_nat_mul_mem_chartRingZ_5d579ca2f9fd
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_exists_nat_mul_mem_chartRingZ_5d579ca2f9fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:32:07.921049+00:00
 -- url     : https://prove2.me/theorems/740e9067-3903-5971-951c-c5da472407f8

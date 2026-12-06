@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d4.Thm_GlobalTheory_ThK_UnipMat_Psi_cont
 -- name    : GlobalTheory.ThK.UnipMat.Psi_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:42.099597+00:00
 -- url     : https://prove2.me/theorems/dfd44582-70d9-5cb6-b7d9-b96eb17962ed

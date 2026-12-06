@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_37.Thm_FunctorialResolution_EmbeddedResolution_DivisorReductionBoundary_take_eraseIdx_lowerBoundaryAfterBlowup
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReductionBoundary.take_eraseIdx_lowerBoundaryAfterBlowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:21:59.510984+00:00
 -- url     : https://prove2.me/theorems/f637750b-dd09-51ef-996a-779c7867b2fc

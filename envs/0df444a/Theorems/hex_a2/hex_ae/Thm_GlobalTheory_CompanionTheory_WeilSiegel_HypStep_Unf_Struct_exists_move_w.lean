@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ae.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_exists_move_w
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.exists_move_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:59:25.329622+00:00
 -- url     : https://prove2.me/theorems/a2ae775c-b09b-5464-861d-0b999619c4fb

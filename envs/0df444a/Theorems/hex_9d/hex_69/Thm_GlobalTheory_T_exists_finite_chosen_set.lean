@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_69.Thm_GlobalTheory_T_exists_finite_chosen_set
 -- name    : GlobalTheory.T.exists_finite_chosen_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:01.827293+00:00
 -- url     : https://prove2.me/theorems/9d69da82-f5ad-51bf-a653-8955ccc23cfa

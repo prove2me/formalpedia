@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_62.Thm_GlobalTheory_RowLev_exists_red_actsBy
 -- name    : GlobalTheory.RowLev.exists_red_actsBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:58:07.085039+00:00
 -- url     : https://prove2.me/theorems/c862aba0-7197-55bb-9945-1db8c6d53ad6

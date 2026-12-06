@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_15.Thm_Formalism_L2_SG_Pf_FibPart_sumFr_of
 -- name    : Formalism.L2.SG.Pf.FibPart.sumFr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:23.115946+00:00
 -- url     : https://prove2.me/theorems/8e1503fd-08e8-5617-8b2f-80b3e0ea53ec

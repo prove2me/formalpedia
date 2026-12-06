@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_GlobalTheory_GenMass_base_frames_linInd
 -- name    : GlobalTheory.GenMass.base_frames_linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:47.363332+00:00
 -- url     : https://prove2.me/theorems/25692536-79d8-5d75-9813-81a180885827

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4c.Thm_GlobalTheory_T_lastStep_testFunctions_agree_rationalPoints
 -- name    : GlobalTheory.T.lastStep_testFunctions_agree_rationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:13.410006+00:00
 -- url     : https://prove2.me/theorems/874c4e1f-0610-5bb7-8361-ec654209c877

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b0.Thm_GlobalTheory_exists_veryAmpleBy_basis_of_dvr
 -- name    : GlobalTheory.exists_veryAmpleBy_basis_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:39:21.302673+00:00
 -- url     : https://prove2.me/theorems/ecb08bbe-7add-5639-8608-58f82e2d7a04

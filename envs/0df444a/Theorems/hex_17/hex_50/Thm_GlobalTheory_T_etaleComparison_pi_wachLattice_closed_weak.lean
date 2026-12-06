@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_50.Thm_GlobalTheory_T_etaleComparison_pi_wachLattice_closed_weak
 -- name    : GlobalTheory.T.etaleComparison_pi_wachLattice_closed_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:35.667319+00:00
 -- url     : https://prove2.me/theorems/1750896a-b15a-5a17-8263-8cf699835721

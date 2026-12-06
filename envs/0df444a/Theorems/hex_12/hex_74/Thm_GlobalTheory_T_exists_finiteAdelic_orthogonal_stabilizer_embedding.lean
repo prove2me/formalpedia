@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_74.Thm_GlobalTheory_T_exists_finiteAdelic_orthogonal_stabilizer_embedding
 -- name    : GlobalTheory.T.exists_finiteAdelic_orthogonal_stabilizer_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:10.936517+00:00
 -- url     : https://prove2.me/theorems/1274f541-f1e7-5353-ad0c-9174ec4b0c6f

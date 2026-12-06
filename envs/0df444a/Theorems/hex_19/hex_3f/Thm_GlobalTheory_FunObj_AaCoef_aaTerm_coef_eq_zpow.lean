@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3f.Thm_GlobalTheory_FunObj_AaCoef_aaTerm_coef_eq_zpow
 -- name    : GlobalTheory.FunObj.AaCoef.aaTerm_coef_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:58:06.621155+00:00
 -- url     : https://prove2.me/theorems/193f62cf-77b6-59cb-af7f-4253443ad745

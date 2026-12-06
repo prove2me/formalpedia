@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d3.Thm_GlobalTheory_Mem_AwayChar_exists_psi
 -- name    : GlobalTheory.Mem.AwayChar.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:49:35.77177+00:00
 -- url     : https://prove2.me/theorems/cad30019-8f83-5b5b-99c9-f93a33df22dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_CrystallineSemistableComparison_HT_FirstChernHodgeTateFacts_res_red
 -- name    : CrystallineSemistableComparison.HT.FirstChernHodgeTateFacts.res_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:57:22.480025+00:00
 -- url     : https://prove2.me/theorems/47602b8e-618e-5513-a608-b98e3485152a

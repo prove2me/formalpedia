@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ca.Thm_GlobalTheory_LeviFactor_Model_neg_mem_specialLinearPart_siegel
 -- name    : GlobalTheory.LeviFactor.Model.neg_mem_specialLinearPart_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:36.466612+00:00
 -- url     : https://prove2.me/theorems/deca23b0-6d68-5078-8d96-f282c4323363

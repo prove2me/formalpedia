@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f9.Thm_GlobalTheory_St_G_IdxLower_sq_le_local_index
 -- name    : GlobalTheory.St.G.IdxLower.sq_le_local_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:05.074026+00:00
 -- url     : https://prove2.me/theorems/35f93d96-aef7-5f58-a6de-ebce2d22463c

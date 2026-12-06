@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fd.Thm_GlobalTheory_TwU_Served_jacobi_eq_neg_one
 -- name    : GlobalTheory.TwU.Served.jacobi_eq_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:47.211765+00:00
 -- url     : https://prove2.me/theorems/4bfdb86d-5fc1-5477-aaaf-e9f2da81fe07

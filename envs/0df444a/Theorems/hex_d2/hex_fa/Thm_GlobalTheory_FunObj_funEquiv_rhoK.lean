@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fa.Thm_GlobalTheory_FunObj_funEquiv_rhoK
 -- name    : GlobalTheory.FunObj.funEquiv_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:49:22.189645+00:00
 -- url     : https://prove2.me/theorems/d2fa642a-a6f6-52bc-b3a2-7d96c41d4f08

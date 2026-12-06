@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b3.Thm_GlobalTheory_RealLift_PolRangePf_sumPl_twist_one
 -- name    : GlobalTheory.RealLift.PolRangePf.sumPl_twist_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:39.126712+00:00
 -- url     : https://prove2.me/theorems/6bb3159d-c7de-50bf-bfd8-bb801db728fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9c.Thm_GlobalTheory_MomT_ThShape_expS_conj
 -- name    : GlobalTheory.MomT.ThShape.expS_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:24:02.819319+00:00
 -- url     : https://prove2.me/theorems/4f9c4d3e-2e03-556c-b24f-78a5d9cd4878

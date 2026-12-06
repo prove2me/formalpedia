@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b3.Thm_GlobalTheory_T_exists_heckeKernelLists_modulo_permutations
 -- name    : GlobalTheory.T.exists_heckeKernelLists_modulo_permutations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:28.285954+00:00
 -- url     : https://prove2.me/theorems/dfb3e6b2-2744-5717-8441-847739816730

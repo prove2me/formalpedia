@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5b.Thm_GlobalTheory_latSum_tower_reps
 -- name    : GlobalTheory.latSum_tower_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.581706+00:00
 -- url     : https://prove2.me/theorems/ec5b1eb4-c32c-5f30-8f33-d63f073a5acd

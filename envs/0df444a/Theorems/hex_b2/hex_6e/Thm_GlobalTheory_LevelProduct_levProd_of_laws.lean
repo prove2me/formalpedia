@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6e.Thm_GlobalTheory_LevelProduct_levProd_of_laws
 -- name    : GlobalTheory.LevelProduct.levProd_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:22:13.320165+00:00
 -- url     : https://prove2.me/theorems/b26e8800-6d2f-5100-b1dd-c302c60df49b

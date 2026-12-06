@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b1.Thm_GlobalTheory_RatAut_rat_induction
 -- name    : GlobalTheory.RatAut.rat_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:20.393674+00:00
 -- url     : https://prove2.me/theorems/adb14620-f4c9-5520-be5f-de3c421124a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e7.Thm_GlobalTheory_T_exists_traceForm_of_twistedNorm_charpoly
 -- name    : GlobalTheory.T.exists_traceForm_of_twistedNorm_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:06.630258+00:00
 -- url     : https://prove2.me/theorems/19e7d9cd-cb5e-5a19-84e8-46cdb5249251

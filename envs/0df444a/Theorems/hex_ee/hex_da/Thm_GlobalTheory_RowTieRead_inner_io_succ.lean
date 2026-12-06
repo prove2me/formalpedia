@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_da.Thm_GlobalTheory_RowTieRead_inner_io_succ
 -- name    : GlobalTheory.RowTieRead.inner_io_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:46:59.021933+00:00
 -- url     : https://prove2.me/theorems/eedaa364-25dd-5e4f-be58-f40f9b597f89

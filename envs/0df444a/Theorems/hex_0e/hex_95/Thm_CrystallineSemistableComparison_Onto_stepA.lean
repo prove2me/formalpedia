@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_95.Thm_CrystallineSemistableComparison_Onto_stepA
 -- name    : CrystallineSemistableComparison.Onto.stepA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:04.490435+00:00
 -- url     : https://prove2.me/theorems/0e95e092-c44c-5ca0-b9b9-e0abb7a13f31

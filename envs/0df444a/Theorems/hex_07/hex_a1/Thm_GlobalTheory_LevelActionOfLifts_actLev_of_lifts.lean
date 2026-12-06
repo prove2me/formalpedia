@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a1.Thm_GlobalTheory_LevelActionOfLifts_actLev_of_lifts
 -- name    : GlobalTheory.LevelActionOfLifts.actLev_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:41.493483+00:00
 -- url     : https://prove2.me/theorems/07a108a5-d880-5610-b8df-326894d836da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_TraceConjugationCover_stabE
 -- name    : GlobalTheory.TraceConjugationCover.stabE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:13.227568+00:00
 -- url     : https://prove2.me/theorems/45937a15-5f03-5c6f-afec-67563e0e1aa1

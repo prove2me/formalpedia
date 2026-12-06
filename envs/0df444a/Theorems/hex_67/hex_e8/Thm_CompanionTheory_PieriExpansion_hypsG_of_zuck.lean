@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e8.Thm_CompanionTheory_PieriExpansion_hypsG_of_zuck
 -- name    : CompanionTheory.PieriExpansion.hypsG_of_zuck
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:17:15.990622+00:00
 -- url     : https://prove2.me/theorems/67e8be2e-1625-57eb-af71-c2816eb3be40

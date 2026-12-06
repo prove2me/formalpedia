@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d1.Thm_GlobalTheory_StabCnt_adapt_nrat
 -- name    : GlobalTheory.StabCnt.adapt_nrat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:17:07.68317+00:00
 -- url     : https://prove2.me/theorems/b6d182f8-f52b-52c2-bfba-3f4670424df4

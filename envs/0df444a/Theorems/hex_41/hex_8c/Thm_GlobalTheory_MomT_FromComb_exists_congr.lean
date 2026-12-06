@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8c.Thm_GlobalTheory_MomT_FromComb_exists_congr
 -- name    : GlobalTheory.MomT.FromComb.exists_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:32.523657+00:00
 -- url     : https://prove2.me/theorems/418c36e9-3184-5bda-ad26-df92b8f84315

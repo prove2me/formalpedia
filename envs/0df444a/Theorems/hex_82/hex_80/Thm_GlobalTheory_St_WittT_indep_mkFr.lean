@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_80.Thm_GlobalTheory_St_WittT_indep_mkFr
 -- name    : GlobalTheory.St.WittT.indep_mkFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:18:49.11059+00:00
 -- url     : https://prove2.me/theorems/8280e79e-0125-5012-8552-677735c80043

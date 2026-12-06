@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6e.Thm_GlobalTheory_TorsionForm_symplecticInv
 -- name    : GlobalTheory.TorsionForm.symplecticInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T23:27:10.234733+00:00
 -- url     : https://prove2.me/theorems/dc6ee946-335b-54a8-8116-1eca97ba82c8

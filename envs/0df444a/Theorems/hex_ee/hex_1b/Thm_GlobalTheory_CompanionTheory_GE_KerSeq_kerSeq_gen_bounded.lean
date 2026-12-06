@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1b.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_kerSeq_gen_bounded
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.kerSeq_gen_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:11.535057+00:00
 -- url     : https://prove2.me/theorems/ee1b5806-a6ae-5b9e-97c5-eff7ce23d4f3

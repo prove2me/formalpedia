@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ac.Thm_GlobalTheory_T_isPow_of_gauss_valuation_congr_one_almost_all_primes
 -- name    : GlobalTheory.T.isPow_of_gauss_valuation_congr_one_almost_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:14:37.219488+00:00
 -- url     : https://prove2.me/theorems/96acbda8-ed0b-5271-a732-57dc07d97a6c

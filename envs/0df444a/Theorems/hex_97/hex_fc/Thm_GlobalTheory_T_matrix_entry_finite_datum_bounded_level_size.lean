@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fc.Thm_GlobalTheory_T_matrix_entry_finite_datum_bounded_level_size
 -- name    : GlobalTheory.T.matrix_entry_finite_datum_bounded_level_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:13.34789+00:00
 -- url     : https://prove2.me/theorems/97fcd0c9-205e-5682-ad3a-ebe96bb64129

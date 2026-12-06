@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6e.Thm_GlobalTheory_T_matrixHomLattice_le_span_ideal_hom_image
 -- name    : GlobalTheory.T.matrixHomLattice_le_span_ideal_hom_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:03.914702+00:00
 -- url     : https://prove2.me/theorems/7e6e62d4-f47e-56b1-812e-46a669a2027d

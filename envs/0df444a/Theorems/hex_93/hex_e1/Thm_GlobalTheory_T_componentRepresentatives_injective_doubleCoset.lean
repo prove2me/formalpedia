@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e1.Thm_GlobalTheory_T_componentRepresentatives_injective_doubleCoset
 -- name    : GlobalTheory.T.componentRepresentatives_injective_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:06:01.915423+00:00
 -- url     : https://prove2.me/theorems/93e159cb-4936-5bdb-a109-d0f02c91fcca

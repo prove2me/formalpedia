@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_34.Thm_GlobalTheory_ThetaGLRank_boundedChains_thetaGL
 -- name    : GlobalTheory.ThetaGLRank.boundedChains_thetaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:03.245488+00:00
 -- url     : https://prove2.me/theorems/dd34d6e2-c466-5280-ad76-f2e3bb37c9e0

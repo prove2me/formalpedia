@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a4.Thm_GlobalTheory_GeoTie_ReadExt_norm_eq_zpow
 -- name    : GlobalTheory.GeoTie.ReadExt.norm_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:32.043899+00:00
 -- url     : https://prove2.me/theorems/c3a49f3a-00e9-5dd0-9e66-88494c4a1942

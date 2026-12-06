@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8d.Thm_HKOT23_dyadic_power_readout_maximum
 -- name    : HKOT23.dyadic_power_readout_maximum
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-04T17:34:17.832659+00:00
 -- url     : https://prove2.me/theorems/448db6c5-6cf0-54bd-adb7-57544184044f

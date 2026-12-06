@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f1.Thm_GlobalTheory_T_component_data_intersection_bound
 -- name    : GlobalTheory.T.component_data_intersection_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:14:30.700824+00:00
 -- url     : https://prove2.me/theorems/b6f17c58-faed-5888-9c8a-cfa579123a1a

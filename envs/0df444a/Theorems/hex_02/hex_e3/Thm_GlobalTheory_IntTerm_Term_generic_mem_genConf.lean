@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e3.Thm_GlobalTheory_IntTerm_Term_generic_mem_genConf
 -- name    : GlobalTheory.IntTerm.Term.generic.mem_genConf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:26.042561+00:00
 -- url     : https://prove2.me/theorems/02e3e115-2b70-59ce-9b5d-78ec3e85ed07

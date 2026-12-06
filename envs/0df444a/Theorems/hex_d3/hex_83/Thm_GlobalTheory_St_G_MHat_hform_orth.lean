@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_83.Thm_GlobalTheory_St_G_MHat_hform_orth
 -- name    : GlobalTheory.St.G.MHat.hform_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:07.625869+00:00
 -- url     : https://prove2.me/theorems/d383f2f9-9f4e-53ac-8b7a-24135decb3e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e3.Thm_GlobalTheory_NLink_admissible_table_of_conclusion
 -- name    : GlobalTheory.NLink.admissible_table_of_conclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:34.980629+00:00
 -- url     : https://prove2.me/theorems/85e3349e-647b-529e-a43a-59c6389092c4

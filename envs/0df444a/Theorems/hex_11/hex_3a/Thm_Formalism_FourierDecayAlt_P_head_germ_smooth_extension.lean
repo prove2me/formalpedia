@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3a.Thm_Formalism_FourierDecayAlt_P_head_germ_smooth_extension
 -- name    : Formalism.FourierDecayAlt.P.head_germ_smooth_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:15.999485+00:00
 -- url     : https://prove2.me/theorems/113ab377-9cd5-5a18-9fd6-edd2f5606539

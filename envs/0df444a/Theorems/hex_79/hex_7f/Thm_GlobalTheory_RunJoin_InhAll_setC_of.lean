@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7f.Thm_GlobalTheory_RunJoin_InhAll_setC_of
 -- name    : GlobalTheory.RunJoin.InhAll.setC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:31.462908+00:00
 -- url     : https://prove2.me/theorems/797ff2bb-9c8e-55c9-9819-cb194452a85c

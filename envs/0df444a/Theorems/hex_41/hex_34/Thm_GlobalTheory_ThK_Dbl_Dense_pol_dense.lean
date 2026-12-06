@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_34.Thm_GlobalTheory_ThK_Dbl_Dense_pol_dense
 -- name    : GlobalTheory.ThK.Dbl.Dense.pol_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:10.636251+00:00
 -- url     : https://prove2.me/theorems/41341eaf-7c55-5fe3-b3c0-a672fe495bd9

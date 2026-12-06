@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f6.Thm_GlobalTheory_SerSys_SuppTame_hasSupport_zero
 -- name    : GlobalTheory.SerSys.SuppTame.hasSupport_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:23.261598+00:00
 -- url     : https://prove2.me/theorems/41f66f26-ab24-5095-be92-d9a84c005198

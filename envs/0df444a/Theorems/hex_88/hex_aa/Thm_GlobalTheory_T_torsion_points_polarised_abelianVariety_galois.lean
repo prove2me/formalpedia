@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_aa.Thm_GlobalTheory_T_torsion_points_polarised_abelianVariety_galois
 -- name    : GlobalTheory.T.torsion_points_polarised_abelianVariety_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:58.73015+00:00
 -- url     : https://prove2.me/theorems/88aac755-a991-58ea-a477-7f8ba340137c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_99.Thm_GlobalTheory_TypeAsm_CovTrans_isFund_trI
 -- name    : GlobalTheory.TypeAsm.CovTrans.isFund_trI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:35.834459+00:00
 -- url     : https://prove2.me/theorems/0499b1f1-c982-5bcf-b3da-875b8718b49c

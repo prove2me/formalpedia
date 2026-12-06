@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_65.Thm_GlobalTheory_FunObj_GridChoice_isCO_levTop
 -- name    : GlobalTheory.FunObj.GridChoice.isCO_levTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:18:53.265409+00:00
 -- url     : https://prove2.me/theorems/3f652f28-ae16-560c-9bb7-b93d631da5f3

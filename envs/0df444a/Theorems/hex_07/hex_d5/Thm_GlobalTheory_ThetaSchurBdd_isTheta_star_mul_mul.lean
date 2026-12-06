@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d5.Thm_GlobalTheory_ThetaSchurBdd_isTheta_star_mul_mul
 -- name    : GlobalTheory.ThetaSchurBdd.isTheta_star_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:47.244585+00:00
 -- url     : https://prove2.me/theorems/07d5fc5f-3bc3-5fe5-9933-d74c5adf3498

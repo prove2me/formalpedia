@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_21.Thm_GlobalTheory_ThetaGLSub_SumProper_isIrreducible_rhoQ
 -- name    : GlobalTheory.ThetaGLSub.SumProper.isIrreducible_rhoQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:49:17.615977+00:00
 -- url     : https://prove2.me/theorems/d121b7c7-3e57-58b4-addc-f2a31c7f4282

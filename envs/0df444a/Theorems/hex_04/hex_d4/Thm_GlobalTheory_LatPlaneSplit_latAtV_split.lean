@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d4.Thm_GlobalTheory_LatPlaneSplit_latAtV_split
 -- name    : GlobalTheory.LatPlaneSplit.latAtV_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:37:42.971153+00:00
 -- url     : https://prove2.me/theorems/04d42e3f-b247-59e5-bfc2-64f90749fcdd

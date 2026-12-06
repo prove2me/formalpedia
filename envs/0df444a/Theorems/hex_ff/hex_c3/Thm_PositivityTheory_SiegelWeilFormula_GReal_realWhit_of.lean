@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c3.Thm_PositivityTheory_SiegelWeilFormula_GReal_realWhit_of
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.realWhit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:31.381832+00:00
 -- url     : https://prove2.me/theorems/ffc3888c-4c6c-5c5c-9b99-0065363036de

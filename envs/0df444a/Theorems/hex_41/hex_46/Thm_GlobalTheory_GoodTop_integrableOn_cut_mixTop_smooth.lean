@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_46.Thm_GlobalTheory_GoodTop_integrableOn_cut_mixTop_smooth
 -- name    : GlobalTheory.GoodTop.integrableOn_cut_mixTop_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:17.885337+00:00
 -- url     : https://prove2.me/theorems/4146e7c0-e7d7-5568-ae53-69a4118225b2

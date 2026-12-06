@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_52.Thm_GlobalTheory_IntTerm_liesAt_unique
 -- name    : GlobalTheory.IntTerm.liesAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:52.754777+00:00
 -- url     : https://prove2.me/theorems/5e52ac2a-b145-5913-8941-d7b2a619835f

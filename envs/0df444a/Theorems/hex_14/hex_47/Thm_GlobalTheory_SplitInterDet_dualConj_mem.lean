@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_47.Thm_GlobalTheory_SplitInterDet_dualConj_mem
 -- name    : GlobalTheory.SplitInterDet.dualConj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:19.738025+00:00
 -- url     : https://prove2.me/theorems/1447681a-897a-589c-a836-50b2f4f9d075

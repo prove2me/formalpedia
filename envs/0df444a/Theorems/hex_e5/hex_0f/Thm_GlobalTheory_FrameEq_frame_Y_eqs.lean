@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0f.Thm_GlobalTheory_FrameEq_frame_Y_eqs
 -- name    : GlobalTheory.FrameEq.frame_Y_eqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:03:46.525989+00:00
 -- url     : https://prove2.me/theorems/e50fc03c-5aea-5889-a504-3dc2d4ff64ce

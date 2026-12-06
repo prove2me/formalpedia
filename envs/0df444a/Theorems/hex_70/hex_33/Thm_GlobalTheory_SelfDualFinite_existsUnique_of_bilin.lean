@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_33.Thm_GlobalTheory_SelfDualFinite_existsUnique_of_bilin
 -- name    : GlobalTheory.SelfDualFinite.existsUnique_of_bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:59.941562+00:00
 -- url     : https://prove2.me/theorems/7033d29f-5acf-56d7-97aa-43dfc34bb462

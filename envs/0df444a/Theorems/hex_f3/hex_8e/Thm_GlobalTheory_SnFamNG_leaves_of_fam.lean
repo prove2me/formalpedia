@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8e.Thm_GlobalTheory_SnFamNG_leaves_of_fam
 -- name    : GlobalTheory.SnFamNG.leaves_of_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:29.703488+00:00
 -- url     : https://prove2.me/theorems/f38eb196-90e5-5eed-9a84-ddfbd8012b92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2b.Thm_GlobalTheory_ShellSum_integral_geom_on_shells
 -- name    : GlobalTheory.ShellSum.integral_geom_on_shells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:51.588749+00:00
 -- url     : https://prove2.me/theorems/cb2be6e7-7d9a-5ac5-b44b-72f94703c874

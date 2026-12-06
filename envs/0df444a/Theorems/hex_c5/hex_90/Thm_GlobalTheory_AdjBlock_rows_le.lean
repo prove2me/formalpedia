@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_90.Thm_GlobalTheory_AdjBlock_rows_le
 -- name    : GlobalTheory.AdjBlock.rows_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:03.036536+00:00
 -- url     : https://prove2.me/theorems/c590fb5e-4be7-5262-85ef-095383138264

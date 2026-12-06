@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dc.Thm_GlobalTheory_MomT_CosetBar_clo_class
 -- name    : GlobalTheory.MomT.CosetBar.clo_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:59.928593+00:00
 -- url     : https://prove2.me/theorems/badc00e1-b406-52d4-82fc-3c092c6790b0

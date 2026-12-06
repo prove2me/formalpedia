@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_99.Thm_BlockchainNV_expected_sales_blockchain
 -- name    : BlockchainNV.expected_sales_blockchain
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:42:06.426729+00:00
 -- url     : https://prove2.me/theorems/b799245f-b8cc-406a-a76d-d088d3f5d68c

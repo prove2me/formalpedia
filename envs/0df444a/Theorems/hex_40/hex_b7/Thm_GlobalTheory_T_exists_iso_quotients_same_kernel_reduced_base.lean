@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b7.Thm_GlobalTheory_T_exists_iso_quotients_same_kernel_reduced_base
 -- name    : GlobalTheory.T.exists_iso_quotients_same_kernel_reduced_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:11:21.996729+00:00
 -- url     : https://prove2.me/theorems/40b7c272-098c-5c00-9dbd-afb32edd5c25

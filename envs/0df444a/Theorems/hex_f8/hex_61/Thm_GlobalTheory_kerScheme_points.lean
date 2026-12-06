@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_61.Thm_GlobalTheory_kerScheme_points
 -- name    : GlobalTheory.kerScheme_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:16:06.666482+00:00
 -- url     : https://prove2.me/theorems/f8611f51-191c-5b42-8597-626e3f7c1343

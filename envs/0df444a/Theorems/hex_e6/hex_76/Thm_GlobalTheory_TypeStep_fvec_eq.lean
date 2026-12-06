@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_76.Thm_GlobalTheory_TypeStep_fvec_eq
 -- name    : GlobalTheory.TypeStep.fvec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:37:40.791622+00:00
 -- url     : https://prove2.me/theorems/e676e121-e111-547f-8532-b1c537401749

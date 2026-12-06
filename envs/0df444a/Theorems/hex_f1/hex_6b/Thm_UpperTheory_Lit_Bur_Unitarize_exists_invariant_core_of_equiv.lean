@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6b.Thm_UpperTheory_Lit_Bur_Unitarize_exists_invariant_core_of_equiv
 -- name    : UpperTheory.Lit.Bur.Unitarize.exists_invariant_core_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:28.060713+00:00
 -- url     : https://prove2.me/theorems/f16b2b94-f9a3-502d-b57c-c3a106242cf3

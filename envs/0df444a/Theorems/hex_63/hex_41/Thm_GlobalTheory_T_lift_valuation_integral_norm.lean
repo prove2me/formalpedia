@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_41.Thm_GlobalTheory_T_lift_valuation_integral_norm
 -- name    : GlobalTheory.T.lift_valuation_integral_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:56:34.83857+00:00
 -- url     : https://prove2.me/theorems/634170d2-0e46-5d11-8059-98b31364cc8c

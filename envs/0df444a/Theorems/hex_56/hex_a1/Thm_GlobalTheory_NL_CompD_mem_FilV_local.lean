@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a1.Thm_GlobalTheory_NL_CompD_mem_FilV_local
 -- name    : GlobalTheory.NL.CompD.mem_FilV_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:30.267696+00:00
 -- url     : https://prove2.me/theorems/56a19572-9533-5ed5-bad5-d8a17dc51e6b

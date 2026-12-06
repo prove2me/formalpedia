@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_70.Thm_GlobalTheory_ChernIso_chernPart_ofIso
 -- name    : GlobalTheory.ChernIso.chernPart_ofIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:45.602825+00:00
 -- url     : https://prove2.me/theorems/d8709c08-3d82-5a66-8cb2-008ae3253df4

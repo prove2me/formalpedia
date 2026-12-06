@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7d.Thm_GlobalTheory_SplitIndexSum_latIndex_eq_split
 -- name    : GlobalTheory.SplitIndexSum.latIndex_eq_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:32.278991+00:00
 -- url     : https://prove2.me/theorems/047d5171-1690-54ab-9532-352a11d731e4

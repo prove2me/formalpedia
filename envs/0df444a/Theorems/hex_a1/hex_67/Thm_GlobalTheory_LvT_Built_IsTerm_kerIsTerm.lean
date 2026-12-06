@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_67.Thm_GlobalTheory_LvT_Built_IsTerm_kerIsTerm
 -- name    : GlobalTheory.LvT.Built.IsTerm.kerIsTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:21.13601+00:00
 -- url     : https://prove2.me/theorems/a1679951-b977-5a89-b5cd-449236a094e9

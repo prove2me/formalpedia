@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_69.Thm_GlobalTheory_CompanionTheory_RgEisFix_halfTr_one
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.halfTr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:11.208313+00:00
 -- url     : https://prove2.me/theorems/2c69260c-508a-5256-bafe-22c0d5630dc4

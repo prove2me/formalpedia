@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_de.Thm_GlobalTheory_CentCpt_main
 -- name    : GlobalTheory.CentCpt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:32.759482+00:00
 -- url     : https://prove2.me/theorems/b5de2eea-bd0c-5ec9-978b-9c39e2c383c7

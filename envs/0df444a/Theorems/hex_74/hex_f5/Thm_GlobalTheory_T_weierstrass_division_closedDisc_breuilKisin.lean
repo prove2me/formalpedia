@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f5.Thm_GlobalTheory_T_weierstrass_division_closedDisc_breuilKisin
 -- name    : GlobalTheory.T.weierstrass_division_closedDisc_breuilKisin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:00.255281+00:00
 -- url     : https://prove2.me/theorems/74f50923-179f-5a54-81a6-be754c24287a

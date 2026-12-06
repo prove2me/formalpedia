@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1c.Thm_GlobalTheory_T_mass_genus_cyclicDiscriminant_splitPrime
 -- name    : GlobalTheory.T.mass_genus_cyclicDiscriminant_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:55.750221+00:00
 -- url     : https://prove2.me/theorems/ad1c56be-0b32-518d-b17a-c43106185748

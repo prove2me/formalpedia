@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0d.Thm_GlobalTheory_T_conjAverage_unipotent_locallyConstant_compactSupport
 -- name    : GlobalTheory.T.conjAverage_unipotent_locallyConstant_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:15.799659+00:00
 -- url     : https://prove2.me/theorems/8f0d781b-f3fd-538b-a349-7bd2dd3000e7

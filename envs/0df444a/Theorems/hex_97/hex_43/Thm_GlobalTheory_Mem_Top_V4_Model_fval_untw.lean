@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_43.Thm_GlobalTheory_Mem_Top_V4_Model_fval_untw
 -- name    : GlobalTheory.Mem.Top.V4.Model.fval_untw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:17:21.587642+00:00
 -- url     : https://prove2.me/theorems/97434d46-aa76-5c26-84ca-de0f6548b077

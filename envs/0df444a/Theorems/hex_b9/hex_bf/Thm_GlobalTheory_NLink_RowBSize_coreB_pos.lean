@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bf.Thm_GlobalTheory_NLink_RowBSize_coreB_pos
 -- name    : GlobalTheory.NLink.RowBSize.coreB_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:58:20.223478+00:00
 -- url     : https://prove2.me/theorems/b9bff911-bedf-52e4-bea8-c0fe65b75adb

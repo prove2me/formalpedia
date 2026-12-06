@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c1.Thm_GlobalTheory_Mem_LamMul_lamJ_mul
 -- name    : GlobalTheory.Mem.LamMul.lamJ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:42.911124+00:00
 -- url     : https://prove2.me/theorems/60c1489b-ba74-5050-a6a4-55f43f565aaf

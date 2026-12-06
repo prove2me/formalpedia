@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_56.Thm_GlobalTheory_LatAlmostAll_exists_finset_keeps
 -- name    : GlobalTheory.LatAlmostAll.exists_finset_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:10:31.91772+00:00
 -- url     : https://prove2.me/theorems/a7561c4f-e6da-5c3a-af95-418c6b680261

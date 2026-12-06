@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ff.Thm_GlobalTheory_T_dualWeyl_highest_weight_restriction_blockDiagonal
 -- name    : GlobalTheory.T.dualWeyl_highest_weight_restriction_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:16.356224+00:00
 -- url     : https://prove2.me/theorems/83ff4506-2af2-508c-8942-5db6c4a2293b

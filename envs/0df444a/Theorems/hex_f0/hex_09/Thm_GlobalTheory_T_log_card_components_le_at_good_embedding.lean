@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_09.Thm_GlobalTheory_T_log_card_components_le_at_good_embedding
 -- name    : GlobalTheory.T.log_card_components_le_at_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:28:56.211812+00:00
 -- url     : https://prove2.me/theorems/f0092f52-5f4e-5e3b-8b2e-4bae8e7345b8

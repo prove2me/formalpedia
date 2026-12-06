@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_28.Thm_GlobalTheory_LvT_Built_IsTerm_kerIsTerm_of_muqUnit
 -- name    : GlobalTheory.LvT.Built.IsTerm.kerIsTerm_of_muqUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:23.861689+00:00
 -- url     : https://prove2.me/theorems/ea2839b8-f094-52d3-8705-3577f7ee5fea

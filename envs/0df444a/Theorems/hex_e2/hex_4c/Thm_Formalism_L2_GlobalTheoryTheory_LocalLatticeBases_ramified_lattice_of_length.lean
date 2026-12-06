@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_ramified_lattice_of_length
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:00:14.180701+00:00
 -- url     : https://prove2.me/theorems/e24c3ec8-938d-56bb-a3a7-3a606ab6c2a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bb.Thm_GlobalTheory_T_orthogonal_hyperbolicFrame_anisotropic_mem_span_transported
 -- name    : GlobalTheory.T.orthogonal_hyperbolicFrame_anisotropic_mem_span_transported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:36.536079+00:00
 -- url     : https://prove2.me/theorems/f4bbe8a3-ac5f-5830-9b89-1a0d6d8e4c95

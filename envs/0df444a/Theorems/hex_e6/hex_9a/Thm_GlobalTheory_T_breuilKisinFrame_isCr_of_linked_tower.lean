@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9a.Thm_GlobalTheory_T_breuilKisinFrame_isCr_of_linked_tower
 -- name    : GlobalTheory.T.breuilKisinFrame_isCr_of_linked_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:44.17606+00:00
 -- url     : https://prove2.me/theorems/e69a4aa6-e82f-56fa-8550-823eaa091e0c

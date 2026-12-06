@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_GlobalTheory_TopInv_ftY_add
 -- name    : GlobalTheory.TopInv.ftY_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:33:38.484992+00:00
 -- url     : https://prove2.me/theorems/f1e3dabf-6ad8-516b-95bf-c703e767bca3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d1.Thm_GlobalTheory_LevelHecke_eq_zero_of_upSum_of_norm
 -- name    : GlobalTheory.LevelHecke.eq_zero_of_upSum_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:30.344939+00:00
 -- url     : https://prove2.me/theorems/bfd12a92-6edb-53e6-82d1-c0930f94a096

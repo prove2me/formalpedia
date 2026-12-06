@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6e.Thm_GlobalTheory_RawLift_lagTerm_frame_indep
 -- name    : GlobalTheory.RawLift.lagTerm_frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:33:02.544156+00:00
 -- url     : https://prove2.me/theorems/416ece0b-d49e-5067-bfe9-c81e7a97d447

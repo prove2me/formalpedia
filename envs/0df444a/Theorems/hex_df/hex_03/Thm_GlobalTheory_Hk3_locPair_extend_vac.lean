@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_03.Thm_GlobalTheory_Hk3_locPair_extend_vac
 -- name    : GlobalTheory.Hk3.locPair_extend_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:51:20.38235+00:00
 -- url     : https://prove2.me/theorems/df039344-d7d1-5d9d-8787-a4d3967d38a9

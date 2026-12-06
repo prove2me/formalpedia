@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cc.Thm_GlobalTheory_T_realCoordinateAction_unitary_preserves_hermitianForm
 -- name    : GlobalTheory.T.realCoordinateAction_unitary_preserves_hermitianForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:09.868968+00:00
 -- url     : https://prove2.me/theorems/1acc4ecd-69cf-57af-b795-80ea44189190

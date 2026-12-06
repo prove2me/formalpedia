@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_77.Thm_GlobalTheory_SectionProduct_tieS
 -- name    : GlobalTheory.SectionProduct.tieS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:52:53.356554+00:00
 -- url     : https://prove2.me/theorems/bd777a61-9581-514c-bec6-57482a305cb4

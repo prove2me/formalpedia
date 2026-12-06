@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ad.Thm_GlobalTheory_HWL_exists_hwOf_fonOf_cmpOf
 -- name    : GlobalTheory.HWL.exists_hwOf_fonOf_cmpOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:44:35.912483+00:00
 -- url     : https://prove2.me/theorems/bbad23d8-18e7-54d6-85ea-a34f8bfc9407

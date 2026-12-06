@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_aa.Thm_GlobalTheory_SumRepAdd_jumps_sum
 -- name    : GlobalTheory.SumRepAdd.jumps_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:44:50.836953+00:00
 -- url     : https://prove2.me/theorems/9faa6436-6a91-5d96-a4d3-9401130a738f

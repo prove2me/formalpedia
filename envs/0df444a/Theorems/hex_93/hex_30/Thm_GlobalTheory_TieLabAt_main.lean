@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_30.Thm_GlobalTheory_TieLabAt_main
 -- name    : GlobalTheory.TieLabAt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:38:31.99932+00:00
 -- url     : https://prove2.me/theorems/93303318-8337-5eae-9dc6-c5128fdf30b2

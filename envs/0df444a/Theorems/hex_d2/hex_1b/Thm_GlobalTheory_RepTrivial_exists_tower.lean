@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_GlobalTheory_RepTrivial_exists_tower
 -- name    : GlobalTheory.RepTrivial.exists_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:03:18.341042+00:00
 -- url     : https://prove2.me/theorems/d21ba3d8-c34a-5497-b18f-3436b954ccc2

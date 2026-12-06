@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_16.Thm_GlobalTheory_SmallSecond_frob_congr_to_O
 -- name    : GlobalTheory.SmallSecond.frob_congr_to_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:37.779573+00:00
 -- url     : https://prove2.me/theorems/9e162705-6676-5e17-9fc4-3590f7d34b57

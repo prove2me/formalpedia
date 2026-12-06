@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a0.Thm_GlobalTheory_T_exists_abelian_part_extension
 -- name    : GlobalTheory.T.exists_abelian_part_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:18:33.776121+00:00
 -- url     : https://prove2.me/theorems/e4a0b7a4-68f6-5cef-94cb-996b9762deb9

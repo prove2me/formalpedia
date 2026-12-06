@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7e.Thm_P2M_GlobalTheory_H1fGeneratorsAlt_exists_generators_H1fT__0e52d3661893
 -- name    : P2M_GlobalTheory_H1fGeneratorsAlt_exists_generators_H1fT__0e52d3661893
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:50:15.112455+00:00
 -- url     : https://prove2.me/theorems/f47e3560-60df-5ecf-8890-ba4af9df2781

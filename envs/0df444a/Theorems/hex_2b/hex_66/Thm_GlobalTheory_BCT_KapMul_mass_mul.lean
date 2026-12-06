@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_66.Thm_GlobalTheory_BCT_KapMul_mass_mul
 -- name    : GlobalTheory.BCT.KapMul.mass_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:03.078947+00:00
 -- url     : https://prove2.me/theorems/2b662d7e-1271-51fa-b156-913c4b429c47

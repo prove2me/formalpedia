@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_T_splitPlace_component_unitaryAdelic_determined
 -- name    : GlobalTheory.T.splitPlace_component_unitaryAdelic_determined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:07:40.607988+00:00
 -- url     : https://prove2.me/theorems/b3333f3e-ec52-58eb-bfbb-150b8c12e73b

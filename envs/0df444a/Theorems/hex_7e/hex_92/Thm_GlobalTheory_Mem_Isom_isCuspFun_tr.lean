@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_92.Thm_GlobalTheory_Mem_Isom_isCuspFun_tr
 -- name    : GlobalTheory.Mem.Isom.isCuspFun_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:36.524956+00:00
 -- url     : https://prove2.me/theorems/7e921d86-49ee-58b5-9145-75e4043cdcd0

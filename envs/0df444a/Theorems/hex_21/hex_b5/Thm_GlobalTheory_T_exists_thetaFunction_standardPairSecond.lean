@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b5.Thm_GlobalTheory_T_exists_thetaFunction_standardPairSecond
 -- name    : GlobalTheory.T.exists_thetaFunction_standardPairSecond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:38.508854+00:00
 -- url     : https://prove2.me/theorems/21b58ad6-1239-5677-b248-0b539da35b78

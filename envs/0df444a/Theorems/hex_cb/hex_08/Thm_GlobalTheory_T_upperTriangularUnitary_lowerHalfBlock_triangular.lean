@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_08.Thm_GlobalTheory_T_upperTriangularUnitary_lowerHalfBlock_triangular
 -- name    : GlobalTheory.T.upperTriangularUnitary_lowerHalfBlock_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:15.981943+00:00
 -- url     : https://prove2.me/theorems/cb084ea5-f31f-546a-993c-0069c16b9869

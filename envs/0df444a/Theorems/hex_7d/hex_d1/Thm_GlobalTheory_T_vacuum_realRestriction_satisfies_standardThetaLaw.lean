@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d1.Thm_GlobalTheory_T_vacuum_realRestriction_satisfies_standardThetaLaw
 -- name    : GlobalTheory.T.vacuum_realRestriction_satisfies_standardThetaLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:34.265407+00:00
 -- url     : https://prove2.me/theorems/7dd1479b-49bd-5819-97c5-393beca64166

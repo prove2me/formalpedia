@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ed.Thm_SubSuperStoch_AsyncTrack_theorem_3_3
 -- name    : SubSuperStoch.AsyncTrack.theorem_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:43:30.538805+00:00
 -- url     : https://prove2.me/theorems/67ed8e1c-8966-4d79-ae90-7a89f8732726

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_55.Thm_GlobalTheory_Mem_Col2_TC_GLev0_exists_w
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.exists_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:50.164481+00:00
 -- url     : https://prove2.me/theorems/f7557682-ecf6-5f55-90d8-e997fec63d0c

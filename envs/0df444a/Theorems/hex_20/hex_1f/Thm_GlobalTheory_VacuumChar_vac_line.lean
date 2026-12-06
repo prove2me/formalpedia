@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1f.Thm_GlobalTheory_VacuumChar_vac_line
 -- name    : GlobalTheory.VacuumChar.vac_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:56.16232+00:00
 -- url     : https://prove2.me/theorems/201f776f-d292-51bc-b381-b0cc64b34b98

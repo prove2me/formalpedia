@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a2.Thm_GlobalTheory_BarStd_jetOp_of_closure
 -- name    : GlobalTheory.BarStd.jetOp_of_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:54:49.614225+00:00
 -- url     : https://prove2.me/theorems/03a2e41e-fbba-5d2d-b604-a587359ff7af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4f.Thm_GlobalTheory_T_exists_gammaLayer_padic_coordinates
 -- name    : GlobalTheory.T.exists_gammaLayer_padic_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:23.228489+00:00
 -- url     : https://prove2.me/theorems/9e4fb325-fe12-52d6-a556-ee745f1f0391

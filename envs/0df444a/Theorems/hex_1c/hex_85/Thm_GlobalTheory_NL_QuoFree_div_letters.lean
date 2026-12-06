@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_85.Thm_GlobalTheory_NL_QuoFree_div_letters
 -- name    : GlobalTheory.NL.QuoFree.div_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:24.146559+00:00
 -- url     : https://prove2.me/theorems/1c854d50-05bc-50e5-8a69-ffff4530e1e7

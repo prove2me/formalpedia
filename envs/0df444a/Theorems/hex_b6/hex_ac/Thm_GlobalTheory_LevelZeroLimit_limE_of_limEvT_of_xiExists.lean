@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ac.Thm_GlobalTheory_LevelZeroLimit_limE_of_limEvT_of_xiExists
 -- name    : GlobalTheory.LevelZeroLimit.limE_of_limEvT_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:58:55.555091+00:00
 -- url     : https://prove2.me/theorems/b6acc409-53be-5927-a0bc-e58666d67467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_94.Thm_GlobalTheory_PlaneSkewIdeal_count_eq_zero
 -- name    : GlobalTheory.PlaneSkewIdeal.count_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:25.93571+00:00
 -- url     : https://prove2.me/theorems/2294a6b9-1bd4-5ce1-8229-ff1a296146c9

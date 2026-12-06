@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ef.Thm_GlobalTheory_TypeVecEig_main
 -- name    : GlobalTheory.TypeVecEig.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:26:56.803488+00:00
 -- url     : https://prove2.me/theorems/37ef7fce-4e01-5cba-939b-b745cdba616c

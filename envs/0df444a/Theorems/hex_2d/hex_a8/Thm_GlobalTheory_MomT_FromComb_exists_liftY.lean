@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a8.Thm_GlobalTheory_MomT_FromComb_exists_liftY
 -- name    : GlobalTheory.MomT.FromComb.exists_liftY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:56.298521+00:00
 -- url     : https://prove2.me/theorems/2da8602c-6fbd-5b41-a578-79a1be95e21c

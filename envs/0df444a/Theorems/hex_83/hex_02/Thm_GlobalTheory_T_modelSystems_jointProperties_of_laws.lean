@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_02.Thm_GlobalTheory_T_modelSystems_jointProperties_of_laws
 -- name    : GlobalTheory.T.modelSystems_jointProperties_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:29:05.10257+00:00
 -- url     : https://prove2.me/theorems/83021017-7cad-5098-bf0a-8eda2d1f2527

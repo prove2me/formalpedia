@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3a.Thm_GlobalTheory_TiePlace_tie_mem_iff
 -- name    : GlobalTheory.TiePlace.tie_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:17.968469+00:00
 -- url     : https://prove2.me/theorems/723af6c5-18c9-55ad-b8da-6814d8b21b32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_82.Thm_GlobalTheory_T_gridBottomLevel_le_formLevel_largeDepth
 -- name    : GlobalTheory.T.gridBottomLevel_le_formLevel_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:18:29.807485+00:00
 -- url     : https://prove2.me/theorems/a0821486-0357-53dc-a4b7-b9bf533c4323

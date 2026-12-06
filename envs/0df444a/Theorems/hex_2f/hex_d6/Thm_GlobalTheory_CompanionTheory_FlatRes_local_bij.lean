@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d6.Thm_GlobalTheory_CompanionTheory_FlatRes_local_bij
 -- name    : GlobalTheory.CompanionTheory.FlatRes.local_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:29.9797+00:00
 -- url     : https://prove2.me/theorems/2fd68845-7a21-550e-a489-961f42fbb5bc

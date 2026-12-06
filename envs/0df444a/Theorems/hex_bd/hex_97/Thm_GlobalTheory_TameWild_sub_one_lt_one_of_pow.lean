@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_97.Thm_GlobalTheory_TameWild_sub_one_lt_one_of_pow
 -- name    : GlobalTheory.TameWild.sub_one_lt_one_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:14.084791+00:00
 -- url     : https://prove2.me/theorems/bd97f82a-1c07-5485-a919-6231d35e7230

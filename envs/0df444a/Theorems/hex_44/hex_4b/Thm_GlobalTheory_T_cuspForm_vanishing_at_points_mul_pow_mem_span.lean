@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4b.Thm_GlobalTheory_T_cuspForm_vanishing_at_points_mul_pow_mem_span
 -- name    : GlobalTheory.T.cuspForm_vanishing_at_points_mul_pow_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:00.430241+00:00
 -- url     : https://prove2.me/theorems/444b87d7-aa8d-556c-a852-f3dc38bfdbf9

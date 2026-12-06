@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_dc.Thm_GlobalTheory_DcosetCompl_th_eq_hp
 -- name    : GlobalTheory.DcosetCompl.th_eq_hp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:58.834188+00:00
 -- url     : https://prove2.me/theorems/f0dcc768-e4b7-5377-9eae-ade31b8ff404

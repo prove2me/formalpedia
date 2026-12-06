@@ -1,0 +1,75 @@
+-- Prove2me | solution 1 for GlobalTheory.levelMaps_closed
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T22:28:55.021178+00:00
+-- url     : https://prove2.me/submissions/62ce6da6-ffbb-452e-bee8-fb8cae08fc6b
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_24.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapsOfParts
+import Definitions.hex_e2.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapFiniteEtaleSurjectiveOfLaws
+import Definitions.hex_a3.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjPull
+import Definitions.hex_b8.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjRigidClosed
+import Definitions.hex_bc.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabMapOfBaseEq
+import Definitions.hex_e1.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompEqIdOfTwists
+import Definitions.hex_8b.hex_15.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapFibreOrbit
+import Definitions.hex_e5.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel
+import Definitions.hex_12.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_NsmulMemSmulTop
+import Definitions.hex_55.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjIsAbelianSchemeDimRigidifiedSym
+import Definitions.hex_ab.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsObjTwistBySimilitude
+import Definitions.hex_3e.hex_82.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliRepOfBase
+import Definitions.hex_91.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFormEqOne
+import Definitions.hex_36.hex_49.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsReducedIsNormalSchemeIsLocallyNoetherianOfSmoo
+import Definitions.hex_b3.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_TateIsoDifferBySimilitude
+import Definitions.hex_79.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapsClosed
+import Theorems.hex_35.hex_78.Thm_GlobalTheory_LevCover_levelMap_finite_etale_surjective_of_laws
+import Theorems.hex_e3.hex_2a.Thm_GlobalTheory_Moduli_LevelAction_similitude_acts
+import Theorems.hex_6f.hex_ae.Thm_GlobalTheory_ObjMaps_id_comp_cancel
+import Theorems.hex_07.hex_c1.Thm_GlobalTheory_SimAlg_sim_group
+import Theorems.hex_8e.hex_d5.Thm_GlobalTheory_exists_levelMap
+import Theorems.hex_a9.hex_9e.Thm_GlobalTheory_exists_obj_twist_by_similitude
+import Theorems.hex_42.hex_6c.Thm_GlobalTheory_isReduced_isNormalScheme_isLocallyNoetherian_of_smooth_over_field
+import Theorems.hex_8f.hex_b4.Thm_GlobalTheory_levelMap_fibre_orbit
+import Theorems.hex_d7.hex_a6.Thm_GlobalTheory_levelMaps_of_parts
+import Theorems.hex_e2.hex_f2.Thm_GlobalTheory_moduli_rep_of_base
+import Theorems.hex_ad.hex_e7.Thm_GlobalTheory_obj_isAbelianScheme_dim_rigidified_sym
+import Theorems.hex_b2.hex_1e.Thm_GlobalTheory_obj_lower_level
+import Theorems.hex_26.hex_f2.Thm_GlobalTheory_obj_pull
+import Theorems.hex_6d.hex_fa.Thm_GlobalTheory_obj_rigid_closed
+import Theorems.hex_0a.hex_43.Thm_GlobalTheory_tateIso_differ_by_similitude
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj TensorProduct
+open GlobalTheory
+theorem solution : Out.Laws → ∀ (E : Type) [Field E] [NumberField E] [IsCMField E] (H : Host E) (D : Datum H), 1 ≤ D.p + D.q → ToroidalLevelCompatibility (H := H) (D := D) := by
+  intro hL
+
+  have hsm := isReduced_isNormalScheme_isLocallyNoetherian_of_smooth_over_field
+  have hid := ObjMaps.id_comp_cancel
+  have hlow := obj_lower_level
+  have hrep := moduli_rep_of_base hid
+  have hsim := SimAlg.sim_group
+  have hact := Moduli.LevelAction.similitude_acts hsm hid hlow hrep
+    (exists_obj_twist_by_similitude hsim) hsim
+  exact levelMaps_of_parts (exists_levelMap hsm hid hlow hrep) hact
+    (LevCover.levelMap_finite_etale_surjective_of_laws hL)
+    (levelMap_fibre_orbit hL obj_pull hid obj_isAbelianScheme_dim_rigidified_sym hlow
+      (obj_rigid_closed hL) hrep tateIso_differ_by_similitude hsim hact)

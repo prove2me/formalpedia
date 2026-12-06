@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b0.Thm_GlobalTheory_BSP_WDiv_div_disc_poly
 -- name    : GlobalTheory.BSP.WDiv.div_disc_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:08.846604+00:00
 -- url     : https://prove2.me/theorems/83b09558-b007-5b12-8e6a-9dcd7105ab58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_90.Thm_GlobalTheory_WeightRealExt_dense_rat_fin
 -- name    : GlobalTheory.WeightRealExt.dense_rat_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:01.719977+00:00
 -- url     : https://prove2.me/theorems/a09054e0-8f7c-5909-96d7-a933b2e8010b

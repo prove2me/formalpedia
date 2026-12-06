@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_39.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_coef_avgSpan
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.coef_avgSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:52.595672+00:00
 -- url     : https://prove2.me/theorems/e9395d6b-eea8-554f-90ce-83c75572139d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c7.Thm_GlobalTheory_T_regular_semisimple_test_vanishing
 -- name    : GlobalTheory.T.regular_semisimple_test_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:10:41.954714+00:00
 -- url     : https://prove2.me/theorems/75c7b3fc-7b96-591c-b058-e76f9f6aaf2d

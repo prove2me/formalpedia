@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_32.Thm_GlobalTheory_T_deep_cone_weight_ratio_bound
 -- name    : GlobalTheory.T.deep_cone_weight_ratio_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:04.459576+00:00
 -- url     : https://prove2.me/theorems/97327751-c380-59ed-91c4-947bce065e2b

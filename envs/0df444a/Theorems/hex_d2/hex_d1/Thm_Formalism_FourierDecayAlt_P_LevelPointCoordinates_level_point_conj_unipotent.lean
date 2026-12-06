@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d1.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_level_point_conj_unipotent
 -- name    : Formalism.FourierDecayAlt.P.LevelPointCoordinates.level_point_conj_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:30:46.353268+00:00
 -- url     : https://prove2.me/theorems/d2d1acd8-2af7-5824-be65-5c31dc5bc8a1

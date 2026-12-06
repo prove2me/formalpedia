@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b3.Thm_GlobalTheory_T_smooth_admissible_unitary_mem_sup_isotypic_parts
 -- name    : GlobalTheory.T.smooth_admissible_unitary_mem_sup_isotypic_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:07.318663+00:00
 -- url     : https://prove2.me/theorems/d7b3991d-c16d-5e40-b7bc-6f9af62604f2

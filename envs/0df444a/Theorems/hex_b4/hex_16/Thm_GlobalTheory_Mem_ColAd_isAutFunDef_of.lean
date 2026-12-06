@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_16.Thm_GlobalTheory_Mem_ColAd_isAutFunDef_of
 -- name    : GlobalTheory.Mem.ColAd.isAutFunDef_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:25.798419+00:00
 -- url     : https://prove2.me/theorems/b416cad9-4cfc-5bfa-9a8d-04b35ebdde09

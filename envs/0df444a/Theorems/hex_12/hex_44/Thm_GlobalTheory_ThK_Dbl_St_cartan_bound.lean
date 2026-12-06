@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_44.Thm_GlobalTheory_ThK_Dbl_St_cartan_bound
 -- name    : GlobalTheory.ThK.Dbl.St.cartan_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:50.681411+00:00
 -- url     : https://prove2.me/theorems/12441e6c-50fd-51a4-a12c-4f468736a1a9

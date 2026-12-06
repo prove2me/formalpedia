@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_64.Thm_GlobalTheory_TwBridge_Model_exists_psi
 -- name    : GlobalTheory.TwBridge.Model.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:08.600932+00:00
 -- url     : https://prove2.me/theorems/cc64a1d8-d2ea-5c51-9db2-35c74b17b64f

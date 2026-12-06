@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2b.Thm_GlobalTheory_T_pair_isScalar_in_unipotentRadical_doubleCoset
 -- name    : GlobalTheory.T.pair_isScalar_in_unipotentRadical_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:57.954092+00:00
 -- url     : https://prove2.me/theorems/f32b2170-3203-59f4-888a-e313ee7caf91

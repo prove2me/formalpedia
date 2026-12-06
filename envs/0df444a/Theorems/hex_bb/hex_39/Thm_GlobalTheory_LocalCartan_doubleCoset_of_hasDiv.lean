@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_39.Thm_GlobalTheory_LocalCartan_doubleCoset_of_hasDiv
 -- name    : GlobalTheory.LocalCartan.doubleCoset_of_hasDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:29.701486+00:00
 -- url     : https://prove2.me/theorems/bb390dca-bde9-5dfc-96ae-1411ae4c4d0b

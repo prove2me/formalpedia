@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_88.Thm_GlobalTheory_ParamSard_main
 -- name    : GlobalTheory.ParamSard.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:39:55.745011+00:00
 -- url     : https://prove2.me/theorems/9b8801cb-9b22-58ce-8258-da6877715f22

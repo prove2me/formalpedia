@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_03.Thm_GlobalTheory_cmPoint_complex
 -- name    : GlobalTheory.cmPoint_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:32:36.766147+00:00
 -- url     : https://prove2.me/theorems/3b032ba6-9fe5-58ee-9a66-98a7e848d7fa

@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for GlobalTheory.AdmAllRecords.localLifting_admittedHypotheses_all_alt
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T21:36:50.256561+00:00
+-- url     : https://prove2.me/submissions/bee92452-9d5f-4aad-bb2f-542b5c0b2246
+
+import Mathlib
+import Definitions.hex_02.hex_95.Def_Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_ArchimedeanSignatureMatchingOfLiftingTheory
+import Definitions.hex_2c.hex_c9.Def_Formalism_SharpRestriction_LevelLetterCocycles_UsedConclusionOfUsedInputs
+import Definitions.hex_e2.hex_57.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a
+import Definitions.hex_5b.hex_ec.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_43.hex_ff.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483
+import Definitions.hex_37.hex_64.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FrobeniusSubOneSurjectiveWittTiltStatement
+import Definitions.hex_c4.hex_52.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RestrictionCorestrictionH1fStatement
+import Definitions.hex_14.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoLocalAllOfTateDualityEulerCharStatement
+import Definitions.hex_85.hex_03.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FontaineBounds
+import Definitions.hex_b6.hex_76.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_StrictAdm
+import Definitions.hex_e1.hex_98.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystallineRestrictFiniteExtensionJumpsStatement
+import Definitions.hex_32.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLiftingAdmittedHypothesesAll
+import Theorems.hex_dc.hex_9f.Thm_GlobalTheory_Per_FontaineAdm_fontaine_bounds
+import Theorems.hex_1c.hex_26.Thm_GlobalTheory_Per_StrictAdm_strict_adm
+import Theorems.hex_6b.hex_20.Thm_GlobalTheory_T_blochKatoLocal_all_of_tateDuality_eulerChar
+import Theorems.hex_2e.hex_f8.Thm_GlobalTheory_T_crystalline_restrict_finite_extension_jumps
+import Theorems.hex_b7.hex_82.Thm_GlobalTheory_T_frobenius_sub_one_surjective_witt_tilt
+import Theorems.hex_3e.hex_5c.Thm_GlobalTheory_T_restriction_corestriction_H1f
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations Module
+open GlobalTheory GlobalTheory.AdmAllRecords
+theorem solution : GlobalTheory.Published.BlochKatoLocal → Formalism.GaloisCohomology.LocalTateDualityK → Formalism.GaloisCohomology.LocalEulerCharK →
+    ∀ (D : D7) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW) (Cm : CmpOf D.loc D.locA HW F),
+      ElementDenominator.Adm2 D HW F := by
+  intro hBK hTD hEC D HW F _
+  exact ⟨GlobalTheory.T.restriction_corestriction_H1f D HW F, GlobalTheory.T.blochKatoLocal_all_of_tateDuality_eulerChar hBK hTD hEC D, GlobalTheory.Per.FontaineAdm.fontaine_bounds D,
+    GlobalTheory.Per.StrictAdm.strict_adm D, GlobalTheory.T.crystalline_restrict_finite_extension_jumps D, GlobalTheory.T.frobenius_sub_one_surjective_witt_tilt⟩

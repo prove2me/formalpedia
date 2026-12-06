@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f6.Thm_GlobalTheory_T_exists_hodgeTateDatum_polarisedAbelian_characters
 -- name    : GlobalTheory.T.exists_hodgeTateDatum_polarisedAbelian_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:37:35.684636+00:00
 -- url     : https://prove2.me/theorems/69f61d38-0712-5dd6-92c0-de198d9b579e

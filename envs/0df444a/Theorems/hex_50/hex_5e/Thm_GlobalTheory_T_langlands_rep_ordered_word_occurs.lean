@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5e.Thm_GlobalTheory_T_langlands_rep_ordered_word_occurs
 -- name    : GlobalTheory.T.langlands_rep_ordered_word_occurs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:50:30.839061+00:00
 -- url     : https://prove2.me/theorems/505e0876-9260-5c40-9558-fa2722e497b4

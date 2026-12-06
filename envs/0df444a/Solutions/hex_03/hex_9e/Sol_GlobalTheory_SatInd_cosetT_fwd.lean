@@ -1,0 +1,80 @@
+-- Prove2me | solution 1 for GlobalTheory.SatInd.cosetT_fwd
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T22:15:37.65931+00:00
+-- url     : https://prove2.me/submissions/8cd110be-7c0b-4144-b3c1-3bcf82f21067
+
+import Mathlib
+import Definitions.hex_5f.hex_71.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GEquivIntL
+import Definitions.hex_eb.hex_33.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_FSatakeC
+import Definitions.hex_66.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitaryTorusUnipotentCosetTransportIff
+import Theorems.hex_8f.hex_da.Thm_Formalism_UG_P_fSatake_borel_diag_inv
+import Theorems.hex_a0.hex_94.Thm_Formalism_UG_P_fSatake_borel_diag_mul
+import Theorems.hex_41.hex_ce.Thm_Formalism_UG_P_fSatake_borel_inv
+import Theorems.hex_18.hex_f3.Thm_Formalism_UG_P_fSatake_borel_mul
+import Theorems.hex_a9.hex_a8.Thm_Formalism_UG_P_fSatake_borel_tMat
+import Theorems.hex_65.hex_29.Thm_GlobalTheory_SatInd_cosetT_guMap_mem_KU
+import Theorems.hex_0e.hex_e2.Thm_GlobalTheory_SatInd_cosetT_tMat_map
+import Theorems.hex_65.hex_68.Thm_GlobalTheory_SatInd_cosetT_tMat_mul
+import Theorems.hex_72.hex_12.Thm_GlobalTheory_SatInd_cosetT_tMat_unit
+import Theorems.hex_fe.hex_d8.Thm_GlobalTheory_SatInd_cosetT_unit
+import Theorems.hex_f3.hex_aa.Thm_GlobalTheory_SatInd_guMap_val
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.Host Formalism.L2.NT Formalism.IndefR.NX GlobalTheory.HeightCounting NumberField IsDedekindDomain Polynomial Formalism.UG GlobalTheory.SatInd Formalism.UG.P
+open GlobalTheory GlobalTheory.SatInd
+variable {K : Type} [Field K] [Valued K (WithZero (Multiplicative ℤ))]
+theorem solution (g : K ≃+* K) {σ σ' : K →+* K} (hg : ∀ x, g (σ x) = σ' (g x))
+    (hint : ∀ x, x ∈ intL K ↔ g x ∈ intL K) (ϖ ϖ' : K) (q q' n m : ℕ)
+    (hU : IsUnramInv ϖ σ q) (hU' : IsUnramInv ϖ' σ' q') (hm : 2 * m ≤ n) (a : Fin m → ℤ)
+    (y : GU σ n)
+    (h : ∃ u : GU σ n, IsUnipU u ∧ ∃ k ∈ KU σ n,
+      ((y : GL (Fin n) K) : Matrix (Fin n) (Fin n) K) =
+        tMat ϖ n m a * ((u : GL (Fin n) K) : Matrix (Fin n) (Fin n) K) *
+          ((k : GL (Fin n) K) : Matrix (Fin n) (Fin n) K)) :
+    ∃ u : GU σ' n, IsUnipU u ∧ ∃ k ∈ KU σ' n,
+      ((guMap g hg n y : GL (Fin n) K) : Matrix (Fin n) (Fin n) K) =
+        tMat ϖ' n m a * ((u : GL (Fin n) K) : Matrix (Fin n) (Fin n) K) *
+          ((k : GL (Fin n) K) : Matrix (Fin n) (Fin n) K) := by
+  obtain ⟨u₁, hu₁, k, hk, hy⟩ := h
+  have hϖ'0 : ϖ' ≠ 0 := by
+    intro h0; have := hU'.2.2.2.1; rw [h0, Valuation.map_zero] at this
+    exact absurd this WithZero.zero_ne_coe
+  have hcv : Valued.v (g ϖ * ϖ'⁻¹) = 1 := cosetT_unit g hint hU.2.2.2.1 hU'.2.2.2.1
+  have hcσ : σ' (g ϖ * ϖ'⁻¹) = g ϖ * ϖ'⁻¹ := by
+    rw [map_mul, map_inv₀, ← hg, hU.2.2.1, hU'.2.2.1]
+  obtain ⟨t, ht, htK⟩ := cosetT_tMat_unit hcσ hcv hm a
+  have hgϖ : g ϖ = ϖ' * (g ϖ * ϖ'⁻¹) := by field_simp
+  have hmap : ∀ M N : Matrix (Fin n) (Fin n) K, (M * N).map g = M.map g * N.map g :=
+    fun M N => Matrix.map_mul (f := (g : K →+* K))
+  have htm : (tMat ϖ n m a).map g = tMat (g ϖ) n m a := cosetT_tMat_map (g : K →+* K) ϖ n m a
+  have hgu : IsBorelU (guMap g hg n u₁) := fun i j hij => by
+    rw [guMap_val, Matrix.map_apply, hu₁.1 i j hij, map_zero]
+  have htb : IsBorelU t := fSatake_borel_tMat ht
+  refine ⟨t * guMap g hg n u₁ * t⁻¹,
+    ⟨fSatake_borel_mul (fSatake_borel_mul htb hgu) (fSatake_borel_inv htb), fun i => ?_⟩,
+    t * guMap g hg n k, mul_mem htK (cosetT_guMap_mem_KU g hg hint hk), ?_⟩
+  · rw [fSatake_borel_diag_mul (fSatake_borel_mul htb hgu) (fSatake_borel_inv htb),
+      fSatake_borel_diag_mul htb hgu, guMap_val, Matrix.map_apply, hu₁.2 i, map_one, mul_one,
+      mul_comm]
+    exact fSatake_borel_diag_inv htb i
+  · have e : t * guMap g hg n u₁ * t⁻¹ * (t * guMap g hg n k) =
+        t * guMap g hg n u₁ * guMap g hg n k := by group
+    rw [Matrix.mul_assoc (tMat ϖ' n m a), ← Units.val_mul, ← Subgroup.coe_mul, e, guMap_val, hy,
+      hmap, hmap, htm, hgϖ, cosetT_tMat_mul, ← ht]
+    simp only [Subgroup.coe_mul, Units.val_mul, guMap_val, Matrix.mul_assoc]

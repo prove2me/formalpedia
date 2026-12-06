@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fc.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_descend
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:07.051331+00:00
 -- url     : https://prove2.me/theorems/ddfcb6f9-7e98-52bc-b81b-d49644c66018

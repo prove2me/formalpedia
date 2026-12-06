@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_PTCommutant_OperatorBasis_lemma_26
 -- name    : PTCommutant.OperatorBasis.lemma_26
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:30.056857+00:00
 -- url     : https://prove2.me/theorems/b6248b7c-4a26-4c4b-81db-93ad1b389e81

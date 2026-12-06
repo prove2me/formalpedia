@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e0.Thm_GroundTheory_PAdicHodge_ACris_phiB_logTeichB
 -- name    : GroundTheory.PAdicHodge.ACris.phiB_logTeichB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:34:04.170897+00:00
 -- url     : https://prove2.me/theorems/dce0c4e3-3043-59d4-9e95-1fbc54acee61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4d.Thm_GlobalTheory_ThetaCube_cube_addInt_beBiadd
 -- name    : GlobalTheory.ThetaCube.cube_addInt_beBiadd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:42:41.252027+00:00
 -- url     : https://prove2.me/theorems/9c4d5756-0496-52ee-b721-fede96206163

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_46.Thm_GlobalTheory_UnramGen_exists_normalised
 -- name    : GlobalTheory.UnramGen.exists_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:03.882316+00:00
 -- url     : https://prove2.me/theorems/e1468488-0a26-5b0d-b31c-1d52587e4faa

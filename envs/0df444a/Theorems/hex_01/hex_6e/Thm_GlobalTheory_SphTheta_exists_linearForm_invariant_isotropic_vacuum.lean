@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6e.Thm_GlobalTheory_SphTheta_exists_linearForm_invariant_isotropic_vacuum
 -- name    : GlobalTheory.SphTheta.exists_linearForm_invariant_isotropic_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:02:42.865061+00:00
 -- url     : https://prove2.me/theorems/016e273d-bc01-52c7-ba02-9e5eced9ecfd

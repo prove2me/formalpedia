@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ef.Thm_PositivityTheory_ThKEst_W_sz_le
 -- name    : PositivityTheory.ThKEst.W.sz_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:03.634901+00:00
 -- url     : https://prove2.me/theorems/25ef3c5e-a876-5eb9-87aa-7613fb048581

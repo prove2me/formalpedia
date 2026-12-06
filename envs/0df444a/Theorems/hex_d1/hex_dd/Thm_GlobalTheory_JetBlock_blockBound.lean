@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_dd.Thm_GlobalTheory_JetBlock_blockBound
 -- name    : GlobalTheory.JetBlock.blockBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:06.385421+00:00
 -- url     : https://prove2.me/theorems/d1dd18a6-2ced-5363-a300-9209a01128d5

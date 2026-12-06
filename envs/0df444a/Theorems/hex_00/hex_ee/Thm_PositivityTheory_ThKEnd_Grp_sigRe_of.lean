@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ee.Thm_PositivityTheory_ThKEnd_Grp_sigRe_of
 -- name    : PositivityTheory.ThKEnd.Grp.sigRe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:02:49.723519+00:00
 -- url     : https://prove2.me/theorems/00eeeabf-7e4b-508d-8e6a-c6b4d0e3ead1

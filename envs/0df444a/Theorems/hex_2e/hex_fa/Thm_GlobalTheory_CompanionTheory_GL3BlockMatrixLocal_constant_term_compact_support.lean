@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fa.Thm_GlobalTheory_CompanionTheory_GL3BlockMatrixLocal_constant_term_compact_support
 -- name    : GlobalTheory.CompanionTheory.GL3BlockMatrixLocal.constant_term_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:33:35.199033+00:00
 -- url     : https://prove2.me/theorems/2efa4327-d836-5528-9cc8-ac7c54c49d23

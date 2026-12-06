@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ef.Thm_GlobalTheory_StdFrameModel_stdPsi_unitPsi
 -- name    : GlobalTheory.StdFrameModel.stdPsi_unitPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:39:56.234883+00:00
 -- url     : https://prove2.me/theorems/efef754e-ff6e-59c0-a727-39eaf938351f

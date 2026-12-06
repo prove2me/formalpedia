@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f6.Thm_GlobalTheory_ThK_Dbl_int_th
 -- name    : GlobalTheory.ThK.Dbl.int_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:51.216596+00:00
 -- url     : https://prove2.me/theorems/2ef60010-3921-5565-b998-af115d80b714

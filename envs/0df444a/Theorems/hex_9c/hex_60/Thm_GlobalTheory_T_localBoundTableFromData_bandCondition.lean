@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_60.Thm_GlobalTheory_T_localBoundTableFromData_bandCondition
 -- name    : GlobalTheory.T.localBoundTableFromData_bandCondition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:07.702277+00:00
 -- url     : https://prove2.me/theorems/9c600d8f-2be1-51fb-9f08-937fd0f1fdc4

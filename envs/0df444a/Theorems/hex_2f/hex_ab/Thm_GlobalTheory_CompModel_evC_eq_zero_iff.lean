@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ab.Thm_GlobalTheory_CompModel_evC_eq_zero_iff
 -- name    : GlobalTheory.CompModel.evC_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:49:13.044475+00:00
 -- url     : https://prove2.me/theorems/2fabae6e-e2f9-5691-9965-856b54376ec1

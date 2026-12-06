@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_66.Thm_GlobalTheory_RowEvalHHNorm_evF_multilinear_norm
 -- name    : GlobalTheory.RowEvalHHNorm.evF_multilinear_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:03:11.318901+00:00
 -- url     : https://prove2.me/theorems/e266da8b-36d1-5cb3-a94c-f1341718f6d2

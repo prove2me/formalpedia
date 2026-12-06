@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_63.Thm_GlobalTheory_PowDescent_descent_cast
 -- name    : GlobalTheory.PowDescent.descent_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:40.796216+00:00
 -- url     : https://prove2.me/theorems/d063cbda-21ea-5409-814e-cd57d7a2f3c7

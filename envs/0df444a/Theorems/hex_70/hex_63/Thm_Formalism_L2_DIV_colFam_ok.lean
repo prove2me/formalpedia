@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_63.Thm_Formalism_L2_DIV_colFam_ok
 -- name    : Formalism.L2.DIV.colFam_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:25:16.729281+00:00
 -- url     : https://prove2.me/theorems/7063ece1-b59b-524e-b7bb-df69bd7ad35d

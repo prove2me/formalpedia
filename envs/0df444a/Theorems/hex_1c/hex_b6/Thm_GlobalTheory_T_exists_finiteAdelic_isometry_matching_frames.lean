@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b6.Thm_GlobalTheory_T_exists_finiteAdelic_isometry_matching_frames
 -- name    : GlobalTheory.T.exists_finiteAdelic_isometry_matching_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:58:38.925821+00:00
 -- url     : https://prove2.me/theorems/1cb68c0a-8c12-52d9-816e-2950e18fb9d0

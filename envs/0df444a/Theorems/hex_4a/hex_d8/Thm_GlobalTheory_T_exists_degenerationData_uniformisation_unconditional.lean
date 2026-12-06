@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d8.Thm_GlobalTheory_T_exists_degenerationData_uniformisation_unconditional
 -- name    : GlobalTheory.T.exists_degenerationData_uniformisation_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:33:56.548882+00:00
 -- url     : https://prove2.me/theorems/4ad83a26-cb48-5cea-8f6a-aa1796036a06

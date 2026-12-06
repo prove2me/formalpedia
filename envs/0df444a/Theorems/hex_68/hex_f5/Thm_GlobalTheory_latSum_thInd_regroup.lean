@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f5.Thm_GlobalTheory_latSum_thInd_regroup
 -- name    : GlobalTheory.latSum_thInd_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:45:56.716204+00:00
 -- url     : https://prove2.me/theorems/68f5e943-96e7-5cab-a2a6-2ba58664dca9

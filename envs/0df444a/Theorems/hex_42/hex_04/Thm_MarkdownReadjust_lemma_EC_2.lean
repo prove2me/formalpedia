@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_04.Thm_MarkdownReadjust_lemma_EC_2
 -- name    : MarkdownReadjust.lemma_EC_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:16:41.198389+00:00
 -- url     : https://prove2.me/theorems/4204dacc-57b3-46b8-9053-62ab6cd01a4e

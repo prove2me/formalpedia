@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_75.Thm_GlobalTheory_JetBlock_scalar_block
 -- name    : GlobalTheory.JetBlock.scalar_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:18.458816+00:00
 -- url     : https://prove2.me/theorems/9e756e4e-205b-5a39-8c61-616dfd6bddee

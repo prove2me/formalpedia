@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_GlobalTheory_T_exists_frobenius_gen_degree_hom_to_Zl
 -- name    : GlobalTheory.T.exists_frobenius_gen_degree_hom_to_Zl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:17.997053+00:00
 -- url     : https://prove2.me/theorems/06ed0cfc-e7a3-5c2e-8404-32e44c3213c8

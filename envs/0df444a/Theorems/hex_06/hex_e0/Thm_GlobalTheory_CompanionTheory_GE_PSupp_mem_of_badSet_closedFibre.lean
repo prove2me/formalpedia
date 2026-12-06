@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e0.Thm_GlobalTheory_CompanionTheory_GE_PSupp_mem_of_badSet_closedFibre
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.mem_of_badSet_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:56.556971+00:00
 -- url     : https://prove2.me/theorems/06e0d1c0-b6ae-5167-98b7-08d27f63885b

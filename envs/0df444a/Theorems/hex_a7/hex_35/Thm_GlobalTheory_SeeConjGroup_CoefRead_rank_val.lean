@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_35.Thm_GlobalTheory_SeeConjGroup_CoefRead_rank_val
 -- name    : GlobalTheory.SeeConjGroup.CoefRead.rank_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:19.024224+00:00
 -- url     : https://prove2.me/theorems/a7352a47-a42e-5643-87ab-9c27a21fa027

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7f.Thm_GlobalTheory_T_exists_gramClass_reps_selfDualLattice_group
 -- name    : GlobalTheory.T.exists_gramClass_reps_selfDualLattice_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:34.218861+00:00
 -- url     : https://prove2.me/theorems/9d7f1034-7010-53c1-bd7e-ab9576078013

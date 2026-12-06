@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_dc.Thm_GlobalTheory_DefU_AU_isLoc_unique_of_isSplitAt
 -- name    : GlobalTheory.DefU.AU.isLoc_unique_of_isSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:07:51.718478+00:00
 -- url     : https://prove2.me/theorems/55dc1cb6-bfb0-5ea4-841d-a160431ef2d3

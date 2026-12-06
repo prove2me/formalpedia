@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_58.Thm_GlobalTheory_UnitLemma_ShiftRes_val_resultant_shift
 -- name    : GlobalTheory.UnitLemma.ShiftRes.val_resultant_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:28:55.27879+00:00
 -- url     : https://prove2.me/theorems/b4583f85-53c3-56b8-95fd-37d27b8e8510

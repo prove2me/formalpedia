@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5e.Thm_GlobalTheory_SmallerLevelHecke_local_group_two
 -- name    : GlobalTheory.SmallerLevelHecke.local_group_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:21.79299+00:00
 -- url     : https://prove2.me/theorems/445e7f04-3da4-557c-8667-248648f82bdf

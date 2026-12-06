@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_GlobalTheory_NL_CmpCris_wachLattice_comparison_dcris
 -- name    : GlobalTheory.NL.CmpCris.wachLattice_comparison_dcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:23:43.281785+00:00
 -- url     : https://prove2.me/theorems/fa932c53-5b16-598e-b215-8c5635556db9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_eb.Thm_GlobalTheory_SphTheta_IntTranslate_isIntUnit_antiG
 -- name    : GlobalTheory.SphTheta.IntTranslate.isIntUnit_antiG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:40.979123+00:00
 -- url     : https://prove2.me/theorems/c4eb04b2-5e65-5d83-beb6-a5126f77f415

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_46.Thm_ProjReflGrad_Adaptive_eq_4_10
 -- name    : ProjReflGrad.Adaptive.eq_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:15:30.071256+00:00
 -- url     : https://prove2.me/theorems/f946aabd-1041-4fef-bbd0-d4e5ddecf0d0

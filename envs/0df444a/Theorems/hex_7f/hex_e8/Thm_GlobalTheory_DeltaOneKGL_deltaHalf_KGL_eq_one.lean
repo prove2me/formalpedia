@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e8.Thm_GlobalTheory_DeltaOneKGL_deltaHalf_KGL_eq_one
 -- name    : GlobalTheory.DeltaOneKGL.deltaHalf_KGL_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:06.005897+00:00
 -- url     : https://prove2.me/theorems/7fe8f1db-2238-5362-bbcb-17bd544b6437

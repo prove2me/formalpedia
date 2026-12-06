@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c0.Thm_GlobalTheory_TypeAsm_FibCard_nlam_of_same
 -- name    : GlobalTheory.TypeAsm.FibCard.nlam_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:07.35042+00:00
 -- url     : https://prove2.me/theorems/abc0133c-f74f-5fc4-a2c2-44902285ffee

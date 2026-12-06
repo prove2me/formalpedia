@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5d.Thm_GlobalTheory_TopSteps_FinSummand_codim_fil_zero
 -- name    : GlobalTheory.TopSteps.FinSummand.codim_fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:29:18.405139+00:00
 -- url     : https://prove2.me/theorems/425db592-4320-54ba-890f-e07e64e08fa2

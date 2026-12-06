@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_82.Thm_GlobalTheory_HeckePointLaw_heckePointLaws_of_transport
 -- name    : GlobalTheory.HeckePointLaw.heckePointLaws_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:27:14.76798+00:00
 -- url     : https://prove2.me/theorems/cc82e557-8c4d-5d78-a531-8617d71c93f9

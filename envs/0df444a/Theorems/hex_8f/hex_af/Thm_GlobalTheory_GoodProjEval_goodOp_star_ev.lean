@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_af.Thm_GlobalTheory_GoodProjEval_goodOp_star_ev
 -- name    : GlobalTheory.GoodProjEval.goodOp_star_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:03:39.726672+00:00
 -- url     : https://prove2.me/theorems/8faf9012-e65d-5aab-ab9b-c829a2fa4531

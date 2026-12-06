@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9b.Thm_GlobalTheory_Mem_Col2_Princ_stepX_ok
 -- name    : GlobalTheory.Mem.Col2.Princ.stepX_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:45.763321+00:00
 -- url     : https://prove2.me/theorems/f69b6169-18b7-5ad5-8ad7-6706571effb8

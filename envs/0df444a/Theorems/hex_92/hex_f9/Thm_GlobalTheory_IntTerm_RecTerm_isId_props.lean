@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f9.Thm_GlobalTheory_IntTerm_RecTerm_isId_props
 -- name    : GlobalTheory.IntTerm.RecTerm.isId_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:33.994539+00:00
 -- url     : https://prove2.me/theorems/92f9eeeb-0858-58b9-96c9-68b543fa73be

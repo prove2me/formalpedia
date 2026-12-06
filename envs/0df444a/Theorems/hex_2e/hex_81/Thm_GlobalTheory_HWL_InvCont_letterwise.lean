@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_81.Thm_GlobalTheory_HWL_InvCont_letterwise
 -- name    : GlobalTheory.HWL.InvCont.letterwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:27:27.399875+00:00
 -- url     : https://prove2.me/theorems/2e81bea1-f8d6-5fff-b376-cc6586a5e342

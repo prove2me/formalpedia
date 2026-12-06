@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1e.Thm_P2M_ChowFormHeightComparison__CF_P_specializes_iff_ab303775f4b6
 -- name    : P2M_ChowFormHeightComparison__CF_P_specializes_iff_ab303775f4b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:14:39.67151+00:00
 -- url     : https://prove2.me/theorems/2c1eb7eb-3265-50f9-b80d-669eafcf73f4

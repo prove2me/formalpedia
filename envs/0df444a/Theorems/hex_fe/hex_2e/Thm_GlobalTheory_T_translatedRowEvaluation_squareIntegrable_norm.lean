@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2e.Thm_GlobalTheory_T_translatedRowEvaluation_squareIntegrable_norm
 -- name    : GlobalTheory.T.translatedRowEvaluation_squareIntegrable_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:38:33.640835+00:00
 -- url     : https://prove2.me/theorems/fe2e6291-b33e-5c6c-87cf-ce53eef1010a

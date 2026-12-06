@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e0.Thm_PCLAssort_lemma_1_hz_eq_cut
 -- name    : PCLAssort.lemma_1_hz_eq_cut
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T04:22:14.214034+00:00
 -- url     : https://prove2.me/theorems/a1e0e88d-8320-4f9a-b0c8-a178dc1138c1

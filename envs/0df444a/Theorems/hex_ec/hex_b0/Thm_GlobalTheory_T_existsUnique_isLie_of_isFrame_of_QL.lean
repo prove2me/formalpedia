@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b0.Thm_GlobalTheory_T_existsUnique_isLie_of_isFrame_of_QL
 -- name    : GlobalTheory.T.existsUnique_isLie_of_isFrame_of_QL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:27:22.451979+00:00
 -- url     : https://prove2.me/theorems/ecb0ffa8-cf85-5da0-b62d-ee47f9fd98ad

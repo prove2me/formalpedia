@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_99.Thm_GlobalTheory_KerStd_stdBases_of_basR
 -- name    : GlobalTheory.KerStd.stdBases_of_basR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:45.053938+00:00
 -- url     : https://prove2.me/theorems/ca9934d2-2228-5a7b-b6d4-23374fd885c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3a.Thm_GlobalTheory_St_G_FirstColumn_inJ_red_iff
 -- name    : GlobalTheory.St.G.FirstColumn.inJ_red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:50.156458+00:00
 -- url     : https://prove2.me/theorems/4d3af370-ed34-50e3-993d-d9f51c7167af

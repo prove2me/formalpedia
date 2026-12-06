@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_07.Thm_GlobalTheory_T_thetaDistribution_invariant_rationalTarget
 -- name    : GlobalTheory.T.thetaDistribution_invariant_rationalTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:40.994889+00:00
 -- url     : https://prove2.me/theorems/7b0718f3-186c-5671-8bbd-45e7d44b18cf

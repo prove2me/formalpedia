@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2c.Thm_GlobalTheory_SemiCharValue_exists_abstract_value
 -- name    : GlobalTheory.SemiCharValue.exists_abstract_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:27.563231+00:00
 -- url     : https://prove2.me/theorems/bf2c5867-c508-5746-875d-5c41b7a4cc7e

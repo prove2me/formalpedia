@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_1e.Thm_PositivityTheory_Mix_Adapt_frame_iota
 -- name    : PositivityTheory.Mix.Adapt.frame_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:19.708605+00:00
 -- url     : https://prove2.me/theorems/ce1e8c0c-d224-5230-a35a-39f2f39b1f3d

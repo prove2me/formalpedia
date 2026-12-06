@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a3.Thm_GlobalTheory_LocOver_SameDC_N_map_X
 -- name    : GlobalTheory.LocOver.SameDC.N_map_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:27.352741+00:00
 -- url     : https://prove2.me/theorems/9fa3398e-567f-5978-95d6-6ee5146c6df8

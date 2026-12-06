@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_76.Thm_GlobalTheory_FlagMeas_VolRatio_volumeRatio_of_volumeStep
 -- name    : GlobalTheory.FlagMeas.VolRatio.volumeRatio_of_volumeStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:58:03.731108+00:00
 -- url     : https://prove2.me/theorems/d976e079-c386-52ed-b4aa-8d8fefe076bc

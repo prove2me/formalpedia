@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_48.Thm_GlobalTheory_T_vacuum_real_restriction_gaussian_mul_theta
 -- name    : GlobalTheory.T.vacuum_real_restriction_gaussian_mul_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:34.527274+00:00
 -- url     : https://prove2.me/theorems/2a48805c-c5a4-5abc-bff7-b21682da553d

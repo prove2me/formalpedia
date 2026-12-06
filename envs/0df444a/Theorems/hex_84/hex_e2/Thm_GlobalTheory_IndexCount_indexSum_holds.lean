@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e2.Thm_GlobalTheory_IndexCount_indexSum_holds
 -- name    : GlobalTheory.IndexCount.indexSum_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:56:01.910652+00:00
 -- url     : https://prove2.me/theorems/84e2ff95-2f09-551a-b257-34228c93f3bc

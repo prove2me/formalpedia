@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6f.Thm_GlobalTheory_TameInertia_exists_generator_mod_sq
 -- name    : GlobalTheory.TameInertia.exists_generator_mod_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:17.310754+00:00
 -- url     : https://prove2.me/theorems/876ffbc9-66e2-5621-962f-efb14d654d81

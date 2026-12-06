@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_86.Thm_GlobalTheory_T_symplectic_datum_moduli_family
 -- name    : GlobalTheory.T.symplectic_datum_moduli_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:53.2446+00:00
 -- url     : https://prove2.me/theorems/378673f5-2240-554c-be92-372953ec4920

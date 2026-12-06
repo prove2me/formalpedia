@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d7.Thm_GlobalTheory_T_upperUnipotentGenericCharacter_mem_integralField
 -- name    : GlobalTheory.T.upperUnipotentGenericCharacter_mem_integralField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:27.428194+00:00
 -- url     : https://prove2.me/theorems/a1d7d616-e431-51c4-8ab1-45f924feaad2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5f.Thm_P2M_Formalism_L2_SG_Pf_NcReal_JX_map__c_f5734e0989db
 -- name    : P2M_Formalism_L2_SG_Pf_NcReal_JX_map__c_f5734e0989db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:16.044638+00:00
 -- url     : https://prove2.me/theorems/605fb02b-28a7-5b82-acbc-27ac09b4cea0

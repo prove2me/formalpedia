@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a2.Thm_CrystallineSemistableComparison_Onto_RKillOf3_cupC_assoc
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.cupC_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:17.71418+00:00
 -- url     : https://prove2.me/theorems/34a2e9a3-f316-5ed1-a0e3-84222e58a1b7

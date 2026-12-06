@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e1.Thm_PositivityTheory_RL_Up_IsD_comm
 -- name    : PositivityTheory.RL.Up.IsD.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:55:44.960052+00:00
 -- url     : https://prove2.me/theorems/13e1dcbe-b3dd-51ac-bc7c-f5dbc8db452c

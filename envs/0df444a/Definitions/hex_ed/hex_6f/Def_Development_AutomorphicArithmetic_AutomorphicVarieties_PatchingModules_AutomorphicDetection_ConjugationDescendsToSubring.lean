@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_ed.hex_6f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_AutomorphicDetection_ConjugationDescendsToSubring
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_AutomorphicDetection_ConjugationDescendsToSubring
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-05T21:20:24.735489+00:00
+-- url     : https://prove2.me/theorems/ed6fad35-636d-5974-8344-73b33cea04e8
+-- title:
+--   Conjugation Descends To Subring
+-- statement:
+--   Definitions and structural lemmas for Conjugation Descends To Subring, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/ConjugationDescendsToSubring.lean
+
+import Definitions.hex_e5.hex_32.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_TaylorWilesObstructionBound
+import Definitions.hex_76.hex_e3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_FrameWith
+import Definitions.hex_6c.hex_94.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_BlockForm
+import Definitions.hex_f9.hex_ee.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_FiniteOfGeneratedByOneElement
+import Definitions.hex_73.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_ResSqField
+import Definitions.hex_8e.hex_35.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_TwoBlock
+import Definitions.hex_b6.hex_8b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_ZlUniq
+import Definitions.hex_a7.hex_ef.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_SpanDesc
+import Definitions.hex_e9.hex_62.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_SpanInt
+import Definitions.hex_f8.hex_ce.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_FlagBasis
+import Definitions.hex_15.hex_bf.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_ConjCont
+import Definitions.hex_2e.hex_6c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_ClosedOfComb
+import Definitions.hex_53.hex_de.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DeterminantPadicFree_SolBase
+import Definitions.hex_de.hex_db.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CommutativeAlgebraHeight_DGext
+import Theorems.hex_e5.hex_32.Thm_UpperTheory_V_ThmBab_a
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix IsLocalRing UpperTheory.V.Alg UpperTheory.V.W UpperTheory.V.Pa
+section SlopeTestRemainingChoices
+variable {R S : Type} [CommRing R] [CommRing S] {n a : ℕ}
+end SlopeTestRemainingChoices
+
+

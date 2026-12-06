@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ba.Thm_GlobalTheory_LamT_MetUniq_isMetric_unique
 -- name    : GlobalTheory.LamT.MetUniq.isMetric_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:42:45.109294+00:00
 -- url     : https://prove2.me/theorems/80ba2531-3914-55ac-b6b7-c3c4112fcf38

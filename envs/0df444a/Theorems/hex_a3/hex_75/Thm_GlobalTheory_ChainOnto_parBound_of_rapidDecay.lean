@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_75.Thm_GlobalTheory_ChainOnto_parBound_of_rapidDecay
 -- name    : GlobalTheory.ChainOnto.parBound_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:56:42.57639+00:00
 -- url     : https://prove2.me/theorems/a3758a0c-e4e8-5f49-b5ae-cc2ae9de7a8c

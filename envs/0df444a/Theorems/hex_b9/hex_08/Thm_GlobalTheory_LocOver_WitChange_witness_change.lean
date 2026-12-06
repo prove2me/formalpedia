@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_08.Thm_GlobalTheory_LocOver_WitChange_witness_change
 -- name    : GlobalTheory.LocOver.WitChange.witness_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:14.531553+00:00
 -- url     : https://prove2.me/theorems/b908cdfc-9801-5f44-8ff7-6f73247836a5

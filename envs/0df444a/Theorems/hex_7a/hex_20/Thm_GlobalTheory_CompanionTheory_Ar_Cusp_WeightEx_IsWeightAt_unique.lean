@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightEx_IsWeightAt_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightEx.IsWeightAt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:38:25.751642+00:00
 -- url     : https://prove2.me/theorems/7a20ce52-f893-5342-976a-855b3a50026b

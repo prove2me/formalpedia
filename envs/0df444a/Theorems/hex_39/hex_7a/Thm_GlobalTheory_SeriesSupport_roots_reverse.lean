@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7a.Thm_GlobalTheory_SeriesSupport_roots_reverse
 -- name    : GlobalTheory.SeriesSupport.roots_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:38.811411+00:00
 -- url     : https://prove2.me/theorems/397a8f1b-0b4b-5cec-b25f-df29a27be6b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dd.Thm_GlobalTheory_T_character_tameQuotient_jointPowers_tameGenerator
 -- name    : GlobalTheory.T.character_tameQuotient_jointPowers_tameGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:27:50.287146+00:00
 -- url     : https://prove2.me/theorems/dbdd7079-8e7a-5126-bcc6-b754b12cc85c

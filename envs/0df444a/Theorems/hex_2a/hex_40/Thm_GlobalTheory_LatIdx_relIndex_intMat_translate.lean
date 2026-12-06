@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_40.Thm_GlobalTheory_LatIdx_relIndex_intMat_translate
 -- name    : GlobalTheory.LatIdx.relIndex_intMat_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:26:35.975715+00:00
 -- url     : https://prove2.me/theorems/2a406895-e4a4-5aa5-b8ec-e8e793935a54

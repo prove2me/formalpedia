@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_96.Thm_GlobalTheory_ThetaIrred_orth_heis_translates
 -- name    : GlobalTheory.ThetaIrred.orth_heis_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:50.933871+00:00
 -- url     : https://prove2.me/theorems/6596d324-9c16-5a31-ad5a-ba9360553d25

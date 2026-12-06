@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0b.Thm_GlobalTheory_TrFinite_finite_preimage_of_nhds_zero
 -- name    : GlobalTheory.TrFinite.finite_preimage_of_nhds_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:32.61693+00:00
 -- url     : https://prove2.me/theorems/070bdbce-d5db-5069-b4fc-ac7dfe8cb8fa

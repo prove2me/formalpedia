@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_57.Thm_GlobalTheory_T_mem_unitaryGroup_gramMatrix_iff_map_symm
 -- name    : GlobalTheory.T.mem_unitaryGroup_gramMatrix_iff_map_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:40.802297+00:00
 -- url     : https://prove2.me/theorems/3257abbe-b938-5c75-99b2-c2e9cc4a37c1

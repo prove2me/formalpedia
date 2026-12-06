@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a6.Thm_GlobalTheory_T_norm_sh_le_sh_int_sum_of_orthogonal
 -- name    : GlobalTheory.T.norm_sh_le_sh_int_sum_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:16.952922+00:00
 -- url     : https://prove2.me/theorems/b8a63da7-5025-531b-be5a-fb98482a37e0

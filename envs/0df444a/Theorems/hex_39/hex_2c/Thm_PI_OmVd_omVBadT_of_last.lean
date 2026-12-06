@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2c.Thm_PI_OmVd_omVBadT_of_last
 -- name    : PI.OmVd.omVBadT_of_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:30.529558+00:00
 -- url     : https://prove2.me/theorems/392c1a8f-28f9-52c1-8cf5-19c436aed2c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_27.Thm_GlobalTheory_ScalChoice_exists_isScal
 -- name    : GlobalTheory.ScalChoice.exists_isScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:31.76288+00:00
 -- url     : https://prove2.me/theorems/a4277479-c183-59d4-9451-f05cb931daeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b6.Thm_GlobalTheory_T_exists_besselMaps_largeGap_periodIdentities
 -- name    : GlobalTheory.T.exists_besselMaps_largeGap_periodIdentities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:19:16.014146+00:00
 -- url     : https://prove2.me/theorems/02b6442b-f69f-5ef0-8f7d-341257765f72

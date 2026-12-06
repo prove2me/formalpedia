@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_78.Thm_GlobalTheory_QLog_ChartMul_nmul_ev
 -- name    : GlobalTheory.QLog.ChartMul.nmul_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:51:57.095558+00:00
 -- url     : https://prove2.me/theorems/bf784b73-e474-511d-8a29-48162e241cff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1b.Thm_Formalism_FourierDecayAlt_P_energy_of_built_setting
 -- name    : Formalism.FourierDecayAlt.P.energy_of_built_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T10:38:41.78189+00:00
 -- url     : https://prove2.me/theorems/911b0515-193c-4bef-b67b-c23af3471a44

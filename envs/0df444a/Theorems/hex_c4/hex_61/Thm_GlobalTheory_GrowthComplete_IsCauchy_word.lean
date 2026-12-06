@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_61.Thm_GlobalTheory_GrowthComplete_IsCauchy_word
 -- name    : GlobalTheory.GrowthComplete.IsCauchy.word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:25:26.123547+00:00
 -- url     : https://prove2.me/theorems/c4614613-b4a3-5a42-9d92-bd07fae20a7f

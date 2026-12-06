@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6f.Thm_GlobalTheory_CenOAct_cenO_nonempty
 -- name    : GlobalTheory.CenOAct.cenO_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:44:56.001482+00:00
 -- url     : https://prove2.me/theorems/726f9bb7-400d-5fe6-969b-0bf725783ef3

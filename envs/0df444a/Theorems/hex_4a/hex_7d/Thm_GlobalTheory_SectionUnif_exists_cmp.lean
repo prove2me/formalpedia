@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7d.Thm_GlobalTheory_SectionUnif_exists_cmp
 -- name    : GlobalTheory.SectionUnif.exists_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:22:36.231647+00:00
 -- url     : https://prove2.me/theorems/4a7d868a-c9f5-5126-b3b0-effbbc355c57

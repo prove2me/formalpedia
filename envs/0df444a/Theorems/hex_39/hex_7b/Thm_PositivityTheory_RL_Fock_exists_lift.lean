@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7b.Thm_PositivityTheory_RL_Fock_exists_lift
 -- name    : PositivityTheory.RL.Fock.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:05:55.110329+00:00
 -- url     : https://prove2.me/theorems/397bd9ae-a976-5a2f-b342-32247dcaaf96

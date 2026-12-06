@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_96.Thm_GlobalTheory_T_unitaryJ_haar_entryBounded_polynomial_growth
 -- name    : GlobalTheory.T.unitaryJ_haar_entryBounded_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:28.666359+00:00
 -- url     : https://prove2.me/theorems/3296e16e-078a-5ce1-9846-256d78bd6aa1

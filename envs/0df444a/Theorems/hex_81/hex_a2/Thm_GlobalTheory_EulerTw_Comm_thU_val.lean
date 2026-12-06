@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a2.Thm_GlobalTheory_EulerTw_Comm_thU_val
 -- name    : GlobalTheory.EulerTw.Comm.thU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:31.22098+00:00
 -- url     : https://prove2.me/theorems/81a2852e-02f3-56f3-a59a-e920bca7feaa

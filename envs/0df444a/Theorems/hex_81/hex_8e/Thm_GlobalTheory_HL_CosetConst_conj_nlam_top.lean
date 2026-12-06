@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8e.Thm_GlobalTheory_HL_CosetConst_conj_nlam_top
 -- name    : GlobalTheory.HL.CosetConst.conj_nlam_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:02:41.915693+00:00
 -- url     : https://prove2.me/theorems/818ee472-7260-5679-b48a-c78fadd2aa6c

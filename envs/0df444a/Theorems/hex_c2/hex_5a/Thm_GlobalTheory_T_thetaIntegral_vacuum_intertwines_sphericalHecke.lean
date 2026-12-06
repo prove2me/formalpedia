@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5a.Thm_GlobalTheory_T_thetaIntegral_vacuum_intertwines_sphericalHecke
 -- name    : GlobalTheory.T.thetaIntegral_vacuum_intertwines_sphericalHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:21.550493+00:00
 -- url     : https://prove2.me/theorems/c25aa717-be60-596a-8bee-5fadb5f1a6f7

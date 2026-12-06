@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_64.Thm_GlobalTheory_AdTh_MovedSum_moved_transSum
 -- name    : GlobalTheory.AdTh.MovedSum.moved_transSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:19:18.876854+00:00
 -- url     : https://prove2.me/theorems/13647c32-1964-5b1d-afcf-adaac54208c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2b.Thm_FunctorialResolution_EmbeddedResolution_isInvariantUnderIso_hasPrincipalizationCenter
 -- name    : FunctorialResolution.EmbeddedResolution.isInvariantUnderIso_hasPrincipalizationCenter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:11:46.908368+00:00
 -- url     : https://prove2.me/theorems/182bef56-bd52-551c-95ab-3301e144cdaa

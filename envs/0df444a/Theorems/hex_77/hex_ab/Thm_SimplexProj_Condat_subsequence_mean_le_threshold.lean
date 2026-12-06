@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ab.Thm_SimplexProj_Condat_subsequence_mean_le_threshold
 -- name    : SimplexProj.Condat.subsequence_mean_le_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-01T23:32:21.222988+00:00
 -- url     : https://prove2.me/theorems/77ab2d46-1469-4cd5-bc16-b5e774e3855c

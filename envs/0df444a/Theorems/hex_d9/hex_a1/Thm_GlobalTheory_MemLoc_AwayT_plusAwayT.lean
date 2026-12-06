@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a1.Thm_GlobalTheory_MemLoc_AwayT_plusAwayT
 -- name    : GlobalTheory.MemLoc.AwayT.plusAwayT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:34.72738+00:00
 -- url     : https://prove2.me/theorems/d9a1e748-f853-5e55-bff8-54a4e98daeb4

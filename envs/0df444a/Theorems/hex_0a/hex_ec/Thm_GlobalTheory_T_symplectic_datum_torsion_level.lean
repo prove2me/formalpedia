@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ec.Thm_GlobalTheory_T_symplectic_datum_torsion_level
 -- name    : GlobalTheory.T.symplectic_datum_torsion_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:43.080885+00:00
 -- url     : https://prove2.me/theorems/0aece6b4-4b99-52d4-b503-eda519c32469

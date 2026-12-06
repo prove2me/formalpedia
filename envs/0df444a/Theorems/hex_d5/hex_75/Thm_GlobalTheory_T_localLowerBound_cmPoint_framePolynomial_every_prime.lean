@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_75.Thm_GlobalTheory_T_localLowerBound_cmPoint_framePolynomial_every_prime
 -- name    : GlobalTheory.T.localLowerBound_cmPoint_framePolynomial_every_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:32.298675+00:00
 -- url     : https://prove2.me/theorems/d575fcb2-3234-5323-aed0-785d05a98ec2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_be.Thm_GlobalTheory_ArchRec_BasisChange_ptAt_basis
 -- name    : GlobalTheory.ArchRec.BasisChange.ptAt_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:48.864124+00:00
 -- url     : https://prove2.me/theorems/60beabc6-0e60-5cad-a949-192cf3e42161

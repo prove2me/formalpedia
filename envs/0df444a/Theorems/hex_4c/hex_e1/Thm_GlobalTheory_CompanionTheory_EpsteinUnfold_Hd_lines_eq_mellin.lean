@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e1.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_lines_eq_mellin
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.lines_eq_mellin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:53:07.937787+00:00
 -- url     : https://prove2.me/theorems/4ce1e4ce-0af8-56ad-b365-d15807484f70

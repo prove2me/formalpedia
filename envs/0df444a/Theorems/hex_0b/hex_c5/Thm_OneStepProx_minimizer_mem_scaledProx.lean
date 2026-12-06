@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c5.Thm_OneStepProx_minimizer_mem_scaledProx
 -- name    : OneStepProx.minimizer_mem_scaledProx
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T04:10:24.307009+00:00
 -- url     : https://prove2.me/theorems/0bc5de3e-3105-4264-a4bd-a0902d4b644c

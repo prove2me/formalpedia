@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.ZH.thmU_and_uTors
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T21:38:48.537721+00:00
+-- url     : https://prove2.me/submissions/81e9d150-9af9-4dd5-88d8-3aa3f340fbd2
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_1a.hex_96.Def_Development_AbelianVarietyTheory_Statements_SemistableTorsion_UTorsSt
+import Definitions.hex_9d.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_HomExtensionSemiAbelianDiscreteValuationRing
+import Definitions.hex_e2.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement
+import Definitions.hex_d3.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_CardTorsionPointsAbelianVarietyStatement
+import Definitions.hex_9d.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsDegenerationDataUniformisationOfTorsionCouStatement
+import Definitions.hex_43.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationTorsionEqOfLawsStatement
+import Definitions.hex_b0.hex_70.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThmUOfAllSet
+import Definitions.hex_68.hex_65.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_UniformisationExistenceAndTorsionStatements
+import Theorems.hex_84.hex_86.Thm_GlobalTheory_T_all_six_abelian_scheme_laws_hold
+import Theorems.hex_1d.hex_65.Thm_GlobalTheory_T_card_torsion_points_abelianVariety
+import Theorems.hex_2c.hex_d4.Thm_GlobalTheory_T_exists_degenerationData_uniformisation_of_torsionCount
+import Theorems.hex_49.hex_65.Thm_GlobalTheory_T_uniformisation_torsion_eq_of_laws
+import Theorems.hex_f4.hex_16.Thm_GlobalTheory_ZH_thmU_of_allSet
+import Theorems.hex_66.hex_18.Thm_GlobalTheory_homExtension_semiAbelian_dvr
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory GlobalTheory.ZH
+theorem solution : GlobalTheory.ZH.ThmUSt ∧ GlobalTheory.ZH.UTorsSt := by
+  obtain ⟨L, L2, L3, L4, L5, -⟩ := GlobalTheory.T.all_six_abelian_scheme_laws_hold
+  refine ⟨GlobalTheory.ZH.thmU_of_allSet L GlobalTheory.homExtension_semiAbelian_dvr ?_, GlobalTheory.T.uniformisation_torsion_eq_of_laws L L2 L3 L4 L5⟩
+  have h := GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount (GlobalTheory.T.card_torsion_points_abelianVariety L.globalFns L.rigidity) L L2
+  intro V _ _ _ A G _ _ s
+  obtain ⟨D, U, -, hg, -⟩ := h V A G s
+  exact ⟨D, U, hg⟩

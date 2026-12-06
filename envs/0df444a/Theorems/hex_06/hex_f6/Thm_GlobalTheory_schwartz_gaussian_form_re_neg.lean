@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f6.Thm_GlobalTheory_schwartz_gaussian_form_re_neg
 -- name    : GlobalTheory.schwartz_gaussian_form_re_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.758672+00:00
 -- url     : https://prove2.me/theorems/06f6e6cd-9813-54a7-9c4d-7dc3f21c6da8

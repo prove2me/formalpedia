@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7b.Thm_GlobalTheory_T_reachedSection_regular_on_integralModel
 -- name    : GlobalTheory.T.reachedSection_regular_on_integralModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:17:18.918103+00:00
 -- url     : https://prove2.me/theorems/3b7bb1a9-c3ea-5656-88e2-473d99e2f824

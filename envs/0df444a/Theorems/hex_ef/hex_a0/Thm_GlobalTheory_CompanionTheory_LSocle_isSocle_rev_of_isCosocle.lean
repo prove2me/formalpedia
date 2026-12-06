@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a0.Thm_GlobalTheory_CompanionTheory_LSocle_isSocle_rev_of_isCosocle
 -- name    : GlobalTheory.CompanionTheory.LSocle.isSocle_rev_of_isCosocle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:25:48.475571+00:00
 -- url     : https://prove2.me/theorems/efa0b145-c758-55bc-a63c-005ad067dfab

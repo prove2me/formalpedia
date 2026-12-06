@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7c.Thm_GlobalTheory_ThK_Dbl_hgtEx_of
 -- name    : GlobalTheory.ThK.Dbl.hgtEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:22:39.085494+00:00
 -- url     : https://prove2.me/theorems/547cad16-f081-5f8d-ad23-aaeafe3acb2a

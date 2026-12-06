@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7e.Thm_GlobalTheory_FunObj_GridChoice_sumOK_ex
 -- name    : GlobalTheory.FunObj.GridChoice.sumOK_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:19:53.217491+00:00
 -- url     : https://prove2.me/theorems/387e5992-6e46-52fc-9ae8-2b92a9796838

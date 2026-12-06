@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b4.Thm_GlobalTheory_T_principalLevelForm_mem_faceLevelMultiplicity
 -- name    : GlobalTheory.T.principalLevelForm_mem_faceLevelMultiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:49:43.456292+00:00
 -- url     : https://prove2.me/theorems/2ab45c47-1726-50d3-8d44-891e5610dbe1

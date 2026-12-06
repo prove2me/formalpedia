@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b0.Thm_GlobalTheory_FunObj_SqNum_Model_isValChar_twist
 -- name    : GlobalTheory.FunObj.SqNum.Model.isValChar_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:17.4364+00:00
 -- url     : https://prove2.me/theorems/6db0b539-0a02-5d12-9369-c9c7b8e2e529

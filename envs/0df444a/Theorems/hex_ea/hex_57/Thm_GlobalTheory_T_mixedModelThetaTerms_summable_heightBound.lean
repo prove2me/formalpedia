@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_57.Thm_GlobalTheory_T_mixedModelThetaTerms_summable_heightBound
 -- name    : GlobalTheory.T.mixedModelThetaTerms_summable_heightBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:38:31.984551+00:00
 -- url     : https://prove2.me/theorems/ea576efa-a34a-5078-9b85-9aa7fa3c1763

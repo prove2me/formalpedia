@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a6.Thm_GlobalTheory_T_exists_uniformisation_of_functionalEquation_degreeOne
 -- name    : GlobalTheory.T.exists_uniformisation_of_functionalEquation_degreeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:46.183341+00:00
 -- url     : https://prove2.me/theorems/faa6675d-5a69-5b0f-a2b1-68101f9d6045

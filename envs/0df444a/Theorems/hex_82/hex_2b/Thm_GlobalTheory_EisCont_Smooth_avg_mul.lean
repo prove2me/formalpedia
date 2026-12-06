@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2b.Thm_GlobalTheory_EisCont_Smooth_avg_mul
 -- name    : GlobalTheory.EisCont.Smooth.avg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:06.444287+00:00
 -- url     : https://prove2.me/theorems/822b4d70-c531-53b6-a906-cb500f0d7470

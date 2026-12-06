@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f5.Thm_GlobalTheory_SeriesToClosure_moves_avg
 -- name    : GlobalTheory.SeriesToClosure.moves_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:02.811724+00:00
 -- url     : https://prove2.me/theorems/d7f5093d-4011-5f11-a21b-b20d9f881f83

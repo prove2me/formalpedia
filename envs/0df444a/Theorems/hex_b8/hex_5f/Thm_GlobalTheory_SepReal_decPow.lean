@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5f.Thm_GlobalTheory_SepReal_decPow
 -- name    : GlobalTheory.SepReal.decPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:42.938245+00:00
 -- url     : https://prove2.me/theorems/b85f9ef6-793f-5795-ba5f-115e9eca7c7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f3.Thm_GlobalTheory_GenericFlat_exists_generic_flatAt
 -- name    : GlobalTheory.GenericFlat.exists_generic_flatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:09:47.086954+00:00
 -- url     : https://prove2.me/theorems/48f34c0a-0be9-5833-8ee2-cdc9d52c91d0

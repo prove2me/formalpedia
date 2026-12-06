@@ -21225,14 +21225,14 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.PFl.not_mem_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FrameDataLocalIntegrability", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2240", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3497", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPreFamilyOfLatticeFamilyTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateNormComparison", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagOnHodge", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBoundAllPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompRootModelPrimesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompRootModelPrimes", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPreFamilyOfLatticeFamilyTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateNormComparison", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagOnHodge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBoundAllPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompRootModelPrimesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodge_comp_root_model_primes", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompRootModelPrimes", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3468", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2397", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3046", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -65800,7 +65800,7 @@
 {"parent": "UpperTheory.Et.E3.n32", "child": "Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_CechLevelIsoSigmaIntersectionsOfCoprod", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Et.E3.n32", "child": "Development_EtaleCohomology_EtaleSheaves_FiltrationLevelInjectivity", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Et.E3.n32", "child": "Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_SimplicialChainsDegreeZeroInjective", "via": ["solution", "statement"]}
-{"parent": "OAI.Computability.BorderVNP.ProvedStretch.profile", "child": "OAIQ682EF000", "via": ["statement"]}
+{"parent": "OAI.Computability.BorderVNP.ProvedStretch.profile", "child": "OAIQ682EF000", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0293", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KOrb.uElt_cont_n", "child": "Formalism_AdmissibleDesigns_EKSymmCont", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KOrb.uElt_cont_n", "child": "Formalism_AdmissibleDesigns_ExistsWildInertiaCyclotomicGenerator", "via": ["solution", "statement"]}
@@ -83424,15 +83424,15 @@
 {"parent": "UpperTheory.V.Pr.thickOf", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ThickOf", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Pr.thickOf", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ThickAlg", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Pr.thickOf", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_PhiMaps", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondPolynomialClauses", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_StatementJCT", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentCoordinatesMeasurePreserving", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RealInputsBuiltClosedForm", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelZeroEstimateProduct", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConcreteBoundOfRecursion", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BlockEstimatesSumForm", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ComponentFamilySettingOfSetting", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondPolynomialClauses", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_StatementJCT", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentCoordinatesMeasurePreserving", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RealInputsBuiltClosedForm", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelZeroEstimateProduct", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConcreteBoundOfRecursion", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BlockEstimatesSumForm", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ComponentFamilySettingOfSetting", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.WSq.Pts.transv_det", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogPeriodStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.WSq.Pts.transv_det", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentSwapVarietiesArithmeticStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.WSq.Pts.transv_det", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BlockDiagonalMinorVanishingStatement", "via": ["solution", "statement"]}
@@ -94098,19 +94098,19 @@
 {"parent": "HKOT23.BHH.groundSpaceDifference_decomposition", "child": "HKOT23.BHH.groundSpaceDifference_mul_zero", "via": ["solution", "statement"]}
 {"parent": "HKOT23.BHH.groundSpaceDifference_decomposition", "child": "HKOT23Verified_HKOT23NachtergaeleDifferences", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0064", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_NormBcharMulNfacRmul", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_PhlaBlockWtCpt", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BasePsiLeviLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BasePsiLeviLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_CurvatureFamilyNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfA", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasureStatements", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LeviFormWeightMetricOrthonormalDiagonal", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BorelDiagNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajorantFamilyNorms", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_NormBcharMulNfacRmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_PhlaBlockWtCpt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BasePsiLeviLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BasePsiLeviLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_CurvatureFamilyNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasureStatements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LeviFormWeightMetricOrthonormalDiagonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BorelDiagNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajorantFamilyNorms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.posF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KTate.rankFf_of", "child": "Formalism_AdmissibleDesigns_EKSymmCont", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KTate.rankFf_of", "child": "Formalism_SharpRestriction_LevelLetterCocycles_IsobaricMultiplicityOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KTate.rankFf_of", "child": "Formalism_AdmissibleDesigns_CohomZeroEquivContinuous", "via": ["solution", "statement"]}

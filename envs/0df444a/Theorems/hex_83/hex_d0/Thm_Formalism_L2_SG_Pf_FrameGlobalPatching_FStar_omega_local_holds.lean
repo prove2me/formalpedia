@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d0.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_omega_local_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omega_local_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:41:28.932314+00:00
 -- url     : https://prove2.me/theorems/83d0da7d-b2ee-565e-964f-45a430e1ad7b

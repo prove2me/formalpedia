@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c3.Thm_GlobalTheory_DegOneLift_pullSub_pullSub
 -- name    : GlobalTheory.DegOneLift.pullSub_pullSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:39.090984+00:00
 -- url     : https://prove2.me/theorems/3ac3b089-e230-596e-8924-2387fbd3e53f

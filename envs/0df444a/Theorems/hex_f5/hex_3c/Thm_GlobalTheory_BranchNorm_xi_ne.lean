@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3c.Thm_GlobalTheory_BranchNorm_xi_ne
 -- name    : GlobalTheory.BranchNorm.xi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:13:16.620178+00:00
 -- url     : https://prove2.me/theorems/f53ca48c-7f69-5948-861a-2b6117973f57

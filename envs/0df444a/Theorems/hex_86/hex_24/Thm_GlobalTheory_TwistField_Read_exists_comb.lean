@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_24.Thm_GlobalTheory_TwistField_Read_exists_comb
 -- name    : GlobalTheory.TwistField.Read.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:50.563516+00:00
 -- url     : https://prove2.me/theorems/862437ac-c1cd-5d64-9143-12efd85be402

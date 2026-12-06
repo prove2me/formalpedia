@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_02.Thm_GlobalTheory_CompanionTheory_RelSym_exists_tame
 -- name    : GlobalTheory.CompanionTheory.RelSym.exists_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:31.429315+00:00
 -- url     : https://prove2.me/theorems/7e024a99-4e61-541f-824c-afec8795e59f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3b.Thm_GlobalTheory_FlagPlucker_plkLoc_sec
 -- name    : GlobalTheory.FlagPlucker.plkLoc_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:53.55958+00:00
 -- url     : https://prove2.me/theorems/613b0773-9569-5b32-acff-b4573bad8dbe

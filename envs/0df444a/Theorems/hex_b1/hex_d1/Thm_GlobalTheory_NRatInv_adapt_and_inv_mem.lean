@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d1.Thm_GlobalTheory_NRatInv_adapt_and_inv_mem
 -- name    : GlobalTheory.NRatInv.adapt_and_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:13.915258+00:00
 -- url     : https://prove2.me/theorems/b1d1066a-1a45-5de5-a110-2c357861cb8e

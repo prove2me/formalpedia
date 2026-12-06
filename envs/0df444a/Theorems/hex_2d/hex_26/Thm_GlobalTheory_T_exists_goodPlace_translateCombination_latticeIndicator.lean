@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_26.Thm_GlobalTheory_T_exists_goodPlace_translateCombination_latticeIndicator
 -- name    : GlobalTheory.T.exists_goodPlace_translateCombination_latticeIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:23:00.59034+00:00
 -- url     : https://prove2.me/theorems/2d268d61-f2b2-5d3c-bbe3-c7dac9cbba12

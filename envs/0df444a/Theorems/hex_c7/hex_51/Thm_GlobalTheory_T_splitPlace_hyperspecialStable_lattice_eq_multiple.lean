@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_51.Thm_GlobalTheory_T_splitPlace_hyperspecialStable_lattice_eq_multiple
 -- name    : GlobalTheory.T.splitPlace_hyperspecialStable_lattice_eq_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:38.38699+00:00
 -- url     : https://prove2.me/theorems/c751e89c-f501-51c1-bdfb-dcb44f705169

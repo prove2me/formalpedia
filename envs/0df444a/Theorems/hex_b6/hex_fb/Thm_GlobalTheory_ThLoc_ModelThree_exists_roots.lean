@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fb.Thm_GlobalTheory_ThLoc_ModelThree_exists_roots
 -- name    : GlobalTheory.ThLoc.ModelThree.exists_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:27.525855+00:00
 -- url     : https://prove2.me/theorems/b6fbf66a-5636-5783-8da7-c3ad561f8156

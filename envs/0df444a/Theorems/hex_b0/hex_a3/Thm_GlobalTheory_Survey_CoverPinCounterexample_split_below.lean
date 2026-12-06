@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a3.Thm_GlobalTheory_Survey_CoverPinCounterexample_split_below
 -- name    : GlobalTheory.Survey.CoverPinCounterexample.split_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:57.910602+00:00
 -- url     : https://prove2.me/theorems/b0a327ff-4612-58aa-8dbd-6c4de958f361

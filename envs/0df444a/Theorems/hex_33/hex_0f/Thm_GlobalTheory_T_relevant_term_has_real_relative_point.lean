@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0f.Thm_GlobalTheory_T_relevant_term_has_real_relative_point
 -- name    : GlobalTheory.T.relevant_term_has_real_relative_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:05.632744+00:00
 -- url     : https://prove2.me/theorems/330f8728-887a-5c05-b2f1-0150e4abd2c4

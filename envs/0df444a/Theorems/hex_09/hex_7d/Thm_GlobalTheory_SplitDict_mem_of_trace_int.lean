@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7d.Thm_GlobalTheory_SplitDict_mem_of_trace_int
 -- name    : GlobalTheory.SplitDict.mem_of_trace_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:54.2484+00:00
 -- url     : https://prove2.me/theorems/097dffc6-f4a0-54e1-86d1-47cf17685b53

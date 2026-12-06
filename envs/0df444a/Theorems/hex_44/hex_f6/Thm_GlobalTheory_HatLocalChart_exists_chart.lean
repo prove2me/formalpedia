@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f6.Thm_GlobalTheory_HatLocalChart_exists_chart
 -- name    : GlobalTheory.HatLocalChart.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:45.340805+00:00
 -- url     : https://prove2.me/theorems/44f69669-f9fe-5c35-b2a9-aa017dc176a1

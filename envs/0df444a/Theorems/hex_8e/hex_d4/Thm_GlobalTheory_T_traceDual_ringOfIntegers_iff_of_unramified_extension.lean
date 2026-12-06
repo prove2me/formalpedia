@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d4.Thm_GlobalTheory_T_traceDual_ringOfIntegers_iff_of_unramified_extension
 -- name    : GlobalTheory.T.traceDual_ringOfIntegers_iff_of_unramified_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:59.418832+00:00
 -- url     : https://prove2.me/theorems/8ed4c362-2cdf-5de1-b3ed-f4883351f16a

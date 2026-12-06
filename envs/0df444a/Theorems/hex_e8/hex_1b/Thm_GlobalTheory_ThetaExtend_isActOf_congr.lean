@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1b.Thm_GlobalTheory_ThetaExtend_isActOf_congr
 -- name    : GlobalTheory.ThetaExtend.isActOf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:49.554973+00:00
 -- url     : https://prove2.me/theorems/e81b0930-f891-5b44-ac29-315cfe54bcf7

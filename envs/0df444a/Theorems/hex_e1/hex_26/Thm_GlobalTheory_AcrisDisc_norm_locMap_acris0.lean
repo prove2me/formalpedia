@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_26.Thm_GlobalTheory_AcrisDisc_norm_locMap_acris0
 -- name    : GlobalTheory.AcrisDisc.norm_locMap_acris0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:49.505366+00:00
 -- url     : https://prove2.me/theorems/e12629c0-f9aa-535c-b87c-f63495069ac3

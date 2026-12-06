@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d8.Thm_GlobalTheory_SeeConjRead_mem_levS_dat0_PsharpSym_iff
 -- name    : GlobalTheory.SeeConjRead.mem_levS_dat0_PsharpSym_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:56.478068+00:00
 -- url     : https://prove2.me/theorems/5dd8189c-f090-575e-850f-b565a70c44b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_31.Thm_GlobalTheory_T_exists_residue_char_of_tame_char_prime_residue_field
 -- name    : GlobalTheory.T.exists_residue_char_of_tame_char_prime_residue_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:13.92698+00:00
 -- url     : https://prove2.me/theorems/7b31cd31-df68-5acd-aa04-d446445b0ebf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_67.Thm_GlobalTheory_KFourier_isKer_conj
 -- name    : GlobalTheory.KFourier.isKer_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:00:15.125334+00:00
 -- url     : https://prove2.me/theorems/c7678fb9-9ed2-59ef-8d21-d87e41119982

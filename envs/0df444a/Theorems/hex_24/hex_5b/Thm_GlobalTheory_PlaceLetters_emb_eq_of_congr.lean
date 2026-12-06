@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5b.Thm_GlobalTheory_PlaceLetters_emb_eq_of_congr
 -- name    : GlobalTheory.PlaceLetters.emb_eq_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:41.934585+00:00
 -- url     : https://prove2.me/theorems/245b45c9-f7a1-5549-9f39-acc1067484d5

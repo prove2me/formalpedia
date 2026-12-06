@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c1.Thm_Formalism_L2_KerInert_FrLocB_exists_loc_basis_unif
 -- name    : Formalism.L2.KerInert.FrLocB.exists_loc_basis_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:35.136601+00:00
 -- url     : https://prove2.me/theorems/ebc1499a-9711-54af-9e52-cdb075b0df1b

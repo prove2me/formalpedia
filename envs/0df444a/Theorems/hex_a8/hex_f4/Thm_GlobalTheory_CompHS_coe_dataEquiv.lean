@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f4.Thm_GlobalTheory_CompHS_coe_dataEquiv
 -- name    : GlobalTheory.CompHS.coe_dataEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:04.630677+00:00
 -- url     : https://prove2.me/theorems/a8f43ad2-ed77-5ea6-9dbf-75500ab7fa5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_70.Thm_GlobalTheory_T_invariantExtension_measurable_contDiffOn_chart
 -- name    : GlobalTheory.T.invariantExtension_measurable_contDiffOn_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:21.029484+00:00
 -- url     : https://prove2.me/theorems/9170487f-9d0c-57a0-a3f1-b8db4c1cb6f2

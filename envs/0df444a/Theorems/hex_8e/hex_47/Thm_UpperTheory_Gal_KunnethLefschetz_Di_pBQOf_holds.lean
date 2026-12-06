@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_47.Thm_UpperTheory_Gal_KunnethLefschetz_Di_pBQOf_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.pBQOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:07.672378+00:00
 -- url     : https://prove2.me/theorems/8e476b45-b66f-5194-a86a-314f34686486

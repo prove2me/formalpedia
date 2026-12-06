@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_17.Thm_NonAbelianDMNRG_Recursion_eq_21
 -- name    : NonAbelianDMNRG.Recursion.eq_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:01.94292+00:00
 -- url     : https://prove2.me/theorems/54171eae-3bc5-4bc2-ba43-d8dc3a04e6fb

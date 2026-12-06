@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_28.Thm_GlobalTheory_T_exists_subspaceReps_sum_orbitMass_le
 -- name    : GlobalTheory.T.exists_subspaceReps_sum_orbitMass_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:48.821396+00:00
 -- url     : https://prove2.me/theorems/97283470-0f4e-5448-8007-fd42687c41ed

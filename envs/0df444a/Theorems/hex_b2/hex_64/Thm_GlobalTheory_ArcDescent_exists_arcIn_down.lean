@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_64.Thm_GlobalTheory_ArcDescent_exists_arcIn_down
 -- name    : GlobalTheory.ArcDescent.exists_arcIn_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:22:05.469638+00:00
 -- url     : https://prove2.me/theorems/b264ce1f-2e36-53d1-9c91-c08705f2cb8a

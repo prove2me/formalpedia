@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_75.Thm_GlobalTheory_AmplePos_topSelf_pos
 -- name    : GlobalTheory.AmplePos.topSelf_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:10.234626+00:00
 -- url     : https://prove2.me/theorems/6b752d1a-350b-57f4-93af-187b243df81a

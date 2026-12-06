@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_53.Thm_GlobalTheory_TransUnit_exists_unit_ph
 -- name    : GlobalTheory.TransUnit.exists_unit_ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:39.454571+00:00
 -- url     : https://prove2.me/theorems/5953ae29-c3c1-59b7-9a11-df47fb9559d8

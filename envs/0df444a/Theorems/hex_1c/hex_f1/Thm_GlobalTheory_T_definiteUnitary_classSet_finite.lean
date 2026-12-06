@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_GlobalTheory_T_definiteUnitary_classSet_finite
 -- name    : GlobalTheory.T.definiteUnitary_classSet_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:47:56.266766+00:00
 -- url     : https://prove2.me/theorems/1cf1ada0-e9a5-5b84-a98c-2a2e29ad5735

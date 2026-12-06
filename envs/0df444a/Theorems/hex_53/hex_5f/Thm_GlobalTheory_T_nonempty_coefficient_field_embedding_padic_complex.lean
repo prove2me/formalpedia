@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5f.Thm_GlobalTheory_T_nonempty_coefficient_field_embedding_padic_complex
 -- name    : GlobalTheory.T.nonempty_coefficient_field_embedding_padic_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:34.33911+00:00
 -- url     : https://prove2.me/theorems/535f2c98-b543-5ca2-a4bd-0068936d0d83

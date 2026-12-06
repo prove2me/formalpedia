@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ae.Thm_GlobalTheory_RowsSign_pairV_gramR_eq
 -- name    : GlobalTheory.RowsSign.pairV_gramR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:46:24.566668+00:00
 -- url     : https://prove2.me/theorems/47aeff0d-5139-51de-8b7b-240e2c1ba490

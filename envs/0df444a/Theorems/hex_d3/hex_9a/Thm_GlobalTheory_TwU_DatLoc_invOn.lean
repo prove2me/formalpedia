@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9a.Thm_GlobalTheory_TwU_DatLoc_invOn
 -- name    : GlobalTheory.TwU.DatLoc.invOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:50.512881+00:00
 -- url     : https://prove2.me/theorems/d39a8502-0ec6-5cf3-b30e-d4d0be12f2a9

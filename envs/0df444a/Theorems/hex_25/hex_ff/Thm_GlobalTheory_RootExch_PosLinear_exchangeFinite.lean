@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ff.Thm_GlobalTheory_RootExch_PosLinear_exchangeFinite
 -- name    : GlobalTheory.RootExch.PosLinear.exchangeFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:20:41.308138+00:00
 -- url     : https://prove2.me/theorems/25ff8553-e1c3-5bab-baea-a414b4b07cb3

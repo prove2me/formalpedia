@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_03.Thm_GlobalTheory_ThetaSchurF_prod_eq
 -- name    : GlobalTheory.ThetaSchurF.prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:09:56.886619+00:00
 -- url     : https://prove2.me/theorems/a103ec8f-dd8e-5fbe-a570-3aa86073be6b

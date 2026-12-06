@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f7.Thm_GlobalTheory_T_unfoldedEntry_typePrime_support_period_size
 -- name    : GlobalTheory.T.unfoldedEntry_typePrime_support_period_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:33.521762+00:00
 -- url     : https://prove2.me/theorems/cff75293-b302-5eb9-b4f5-5ffe5a3405ff

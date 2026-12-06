@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_63.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_M_even_im_hermitian_sub
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.M.even_im_hermitian_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:17.977819+00:00
 -- url     : https://prove2.me/theorems/1163ddc7-085c-5d1e-bc3c-31814df95a20

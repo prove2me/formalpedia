@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c2.Thm_GlobalTheory_Mem_Isom_IsoMat_RderC_tr
 -- name    : GlobalTheory.Mem.Isom.IsoMat.RderC_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:27.338064+00:00
 -- url     : https://prove2.me/theorems/bfc2d9bd-25d2-54ae-abf7-1009e2243d74

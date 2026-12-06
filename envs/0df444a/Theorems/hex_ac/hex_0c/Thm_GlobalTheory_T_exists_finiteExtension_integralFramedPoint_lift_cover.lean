@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0c.Thm_GlobalTheory_T_exists_finiteExtension_integralFramedPoint_lift_cover
 -- name    : GlobalTheory.T.exists_finiteExtension_integralFramedPoint_lift_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:40:44.530133+00:00
 -- url     : https://prove2.me/theorems/ac0c6be9-94a7-5265-8471-7b1d1674b56a

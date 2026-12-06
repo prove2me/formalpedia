@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_14.Thm_GlobalTheory_deg_lineLat_le_deg_lineLat_map
 -- name    : GlobalTheory.deg_lineLat_le_deg_lineLat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:16.390828+00:00
 -- url     : https://prove2.me/theorems/2514eaf8-7293-551d-9028-8e664c7957e5

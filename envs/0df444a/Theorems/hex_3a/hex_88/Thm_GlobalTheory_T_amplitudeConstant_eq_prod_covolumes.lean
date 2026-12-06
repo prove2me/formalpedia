@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_88.Thm_GlobalTheory_T_amplitudeConstant_eq_prod_covolumes
 -- name    : GlobalTheory.T.amplitudeConstant_eq_prod_covolumes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:28:53.957518+00:00
 -- url     : https://prove2.me/theorems/3a880ba6-e718-538e-ad77-80e872de10a9

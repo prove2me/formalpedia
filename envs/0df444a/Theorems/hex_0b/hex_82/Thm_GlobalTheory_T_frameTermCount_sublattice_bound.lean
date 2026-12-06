@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_82.Thm_GlobalTheory_T_frameTermCount_sublattice_bound
 -- name    : GlobalTheory.T.frameTermCount_sublattice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:38:20.835146+00:00
 -- url     : https://prove2.me/theorems/0b821509-6f22-513a-8bdf-4963c7297b70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_74.Thm_GlobalTheory_T_wordConditions_at_place_of_frobeniusOrbit
 -- name    : GlobalTheory.T.wordConditions_at_place_of_frobeniusOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:54.315309+00:00
 -- url     : https://prove2.me/theorems/2e7496ce-c350-5bc8-a1c3-98d33a0ead8b

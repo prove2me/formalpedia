@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d2.Thm_GlobalTheory_T_unit_vacuum_entire_factor_isThetaFunction_standard
 -- name    : GlobalTheory.T.unit_vacuum_entire_factor_isThetaFunction_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:54:40.29224+00:00
 -- url     : https://prove2.me/theorems/dbd23d36-f672-55be-826b-755a2ce0704b

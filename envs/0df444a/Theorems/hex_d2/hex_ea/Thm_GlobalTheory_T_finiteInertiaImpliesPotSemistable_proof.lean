@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ea.Thm_GlobalTheory_T_finiteInertiaImpliesPotSemistable_proof
 -- name    : GlobalTheory.T.finiteInertiaImpliesPotSemistable_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:05.260678+00:00
 -- url     : https://prove2.me/theorems/d2eafa1d-6662-5143-9024-4f1e29ca4c7b

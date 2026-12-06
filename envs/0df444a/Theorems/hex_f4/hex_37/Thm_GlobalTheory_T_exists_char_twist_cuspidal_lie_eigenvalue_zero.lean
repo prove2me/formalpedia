@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_37.Thm_GlobalTheory_T_exists_char_twist_cuspidal_lie_eigenvalue_zero
 -- name    : GlobalTheory.T.exists_char_twist_cuspidal_lie_eigenvalue_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:36.312728+00:00
 -- url     : https://prove2.me/theorems/f437e44f-f8b5-57fe-8665-905e4963ac6d

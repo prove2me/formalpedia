@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_01.Thm_GlobalTheory_SymChain_allPositions_holds
 -- name    : GlobalTheory.SymChain.allPositions_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:40:19.825943+00:00
 -- url     : https://prove2.me/theorems/590120d1-373d-52a8-b7df-d7cf18815f26

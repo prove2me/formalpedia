@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_62.Thm_GlobalTheory_T_relIndex_levelUnipotent_coprime_prime
 -- name    : GlobalTheory.T.relIndex_levelUnipotent_coprime_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:15.947646+00:00
 -- url     : https://prove2.me/theorems/ef624c19-7aac-595e-8576-b4b1b59d4a26

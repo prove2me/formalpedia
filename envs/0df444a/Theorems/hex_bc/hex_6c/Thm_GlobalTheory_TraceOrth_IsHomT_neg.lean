@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6c.Thm_GlobalTheory_TraceOrth_IsHomT_neg
 -- name    : GlobalTheory.TraceOrth.IsHomT.neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:36.182607+00:00
 -- url     : https://prove2.me/theorems/bc6c4fb4-f3e8-5c67-9391-1c138624a4a1

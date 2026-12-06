@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ff.Thm_P2M_GlobalTheory_EnvCommLie_envRepAll___of_tmul_52da2c96cb1c
 -- name    : P2M_GlobalTheory_EnvCommLie_envRepAll___of_tmul_52da2c96cb1c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:54:21.938478+00:00
 -- url     : https://prove2.me/theorems/a0ff28c2-8f2e-5231-8880-b8c829d48ab6

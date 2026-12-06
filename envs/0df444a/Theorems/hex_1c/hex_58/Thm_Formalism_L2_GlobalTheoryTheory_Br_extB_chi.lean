@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_58.Thm_Formalism_L2_GlobalTheoryTheory_Br_extB_chi
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extB_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:42.960873+00:00
 -- url     : https://prove2.me/theorems/1c58a5e1-3a81-52cd-9de9-f8a9849794b8

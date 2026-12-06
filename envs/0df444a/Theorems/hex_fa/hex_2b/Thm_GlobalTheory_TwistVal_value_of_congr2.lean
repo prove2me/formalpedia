@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2b.Thm_GlobalTheory_TwistVal_value_of_congr2
 -- name    : GlobalTheory.TwistVal.value_of_congr2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:33.024072+00:00
 -- url     : https://prove2.me/theorems/fa2b0ad5-48a1-528c-b944-6ff4ac659d02

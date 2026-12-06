@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_97.Thm_GlobalTheory_T_admissibleKernelSeries_inertPrime_nonConjugateFrobenius
 -- name    : GlobalTheory.T.admissibleKernelSeries_inertPrime_nonConjugateFrobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:48:18.685696+00:00
 -- url     : https://prove2.me/theorems/fe971986-d1a6-5304-94da-3383c6ba605b

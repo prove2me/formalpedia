@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_85.Thm_GlobalTheory_TilClass_exists_ext_deco
 -- name    : GlobalTheory.TilClass.exists_ext_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:55.036373+00:00
 -- url     : https://prove2.me/theorems/2385655f-88b9-5afa-bb2c-6b27025b5db4

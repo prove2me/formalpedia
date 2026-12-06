@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6b.Thm_P2M_GlobalTheory_RegSch_Inhab_i__mem_c2b7307b2af2
 -- name    : P2M_GlobalTheory_RegSch_Inhab_i__mem_c2b7307b2af2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:55.23255+00:00
 -- url     : https://prove2.me/theorems/446be284-77d8-5fa5-87c2-50565f6db387

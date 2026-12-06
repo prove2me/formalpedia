@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fc.Thm_GlobalTheory_T_tate_no_twisted_invariants_complexPadic
 -- name    : GlobalTheory.T.tate_no_twisted_invariants_complexPadic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:34:17.170948+00:00
 -- url     : https://prove2.me/theorems/84fca5e9-1a7b-596a-bbda-c96771bce856

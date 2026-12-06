@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_92.Thm_GlobalTheory_HeckeModel_comm_card_of_place
 -- name    : GlobalTheory.HeckeModel.comm_card_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:23.27268+00:00
 -- url     : https://prove2.me/theorems/4d9276c9-84a4-58f9-a780-84caf4a59dd2

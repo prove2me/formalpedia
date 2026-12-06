@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_33.Thm_GlobalTheory_T_finrank_H1f_de_rham
 -- name    : GlobalTheory.T.finrank_H1f_de_rham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:14:26.68455+00:00
 -- url     : https://prove2.me/theorems/7a33ddc7-ff2f-5b62-b96a-ff86c7d9263f

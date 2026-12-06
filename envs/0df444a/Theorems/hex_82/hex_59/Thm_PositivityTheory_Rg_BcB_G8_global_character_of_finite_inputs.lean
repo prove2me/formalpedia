@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_59.Thm_PositivityTheory_Rg_BcB_G8_global_character_of_finite_inputs
 -- name    : PositivityTheory.Rg.BcB.G8.global_character_of_finite_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:12:39.879605+00:00
 -- url     : https://prove2.me/theorems/8259e60f-8983-54c7-8906-98b1bd106f6c

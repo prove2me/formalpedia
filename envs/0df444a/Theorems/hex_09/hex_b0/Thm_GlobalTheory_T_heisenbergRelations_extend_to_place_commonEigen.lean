@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b0.Thm_GlobalTheory_T_heisenbergRelations_extend_to_place_commonEigen
 -- name    : GlobalTheory.T.heisenbergRelations_extend_to_place_commonEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:04.16978+00:00
 -- url     : https://prove2.me/theorems/09b0c1ae-a2fc-5964-b6cb-ac2a66815948

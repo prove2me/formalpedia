@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ac.Thm_GlobalTheory_T_adelicLift_scalar_of_innerProductFormula
 -- name    : GlobalTheory.T.adelicLift_scalar_of_innerProductFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:17:41.857485+00:00
 -- url     : https://prove2.me/theorems/56ac09c8-87d2-59f7-93a2-de90da2355b3

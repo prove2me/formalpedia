@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6a.Thm_GlobalTheory_Unfold_sameInner_unip
 -- name    : GlobalTheory.Unfold.sameInner_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:57:32.211098+00:00
 -- url     : https://prove2.me/theorems/656a10aa-f5d4-53df-8fa5-d0942e3c7efa

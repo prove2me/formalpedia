@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c2.Thm_GlobalTheory_ThK_Dbl_goodNe
 -- name    : GlobalTheory.ThK.Dbl.goodNe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:22.029542+00:00
 -- url     : https://prove2.me/theorems/bdc2692f-0868-5995-8e14-d6137eac60f3

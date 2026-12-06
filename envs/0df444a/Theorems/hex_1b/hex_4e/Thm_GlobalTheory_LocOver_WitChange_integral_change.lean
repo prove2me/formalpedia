@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4e.Thm_GlobalTheory_LocOver_WitChange_integral_change
 -- name    : GlobalTheory.LocOver.WitChange.integral_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:52.511193+00:00
 -- url     : https://prove2.me/theorems/1b4e2388-f20e-5d15-acf4-08685fe15307

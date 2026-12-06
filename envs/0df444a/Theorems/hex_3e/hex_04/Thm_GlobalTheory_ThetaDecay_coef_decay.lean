@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_04.Thm_GlobalTheory_ThetaDecay_coef_decay
 -- name    : GlobalTheory.ThetaDecay.coef_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:36:04.382125+00:00
 -- url     : https://prove2.me/theorems/3e041632-9937-5e96-b91e-e9efb93dd074

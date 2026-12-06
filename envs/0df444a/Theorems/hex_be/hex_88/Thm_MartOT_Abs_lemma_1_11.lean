@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_88.Thm_MartOT_Abs_lemma_1_11
 -- name    : MartOT.Abs.lemma_1_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:19:10.42998+00:00
 -- url     : https://prove2.me/theorems/be88a1be-8010-4d57-8893-224f3c04ff3e

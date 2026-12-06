@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_67.Thm_GlobalTheory_T_analyticFacts_of_thetaData_on_models
 -- name    : GlobalTheory.T.analyticFacts_of_thetaData_on_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:29.915691+00:00
 -- url     : https://prove2.me/theorems/d8676569-b5e6-504a-acc5-335853617a0b

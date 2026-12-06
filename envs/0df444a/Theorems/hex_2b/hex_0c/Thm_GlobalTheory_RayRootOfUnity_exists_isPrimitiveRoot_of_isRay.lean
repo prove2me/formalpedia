@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0c.Thm_GlobalTheory_RayRootOfUnity_exists_isPrimitiveRoot_of_isRay
 -- name    : GlobalTheory.RayRootOfUnity.exists_isPrimitiveRoot_of_isRay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:00:22.539855+00:00
 -- url     : https://prove2.me/theorems/2b0c7b4e-0b96-589e-8fb9-fa72eec150a3

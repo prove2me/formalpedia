@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_80.Thm_GlobalTheory_VacInert_trace_mem
 -- name    : GlobalTheory.VacInert.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:48:02.314747+00:00
 -- url     : https://prove2.me/theorems/ca80c09e-9827-53c2-9651-ca00f84a67b3

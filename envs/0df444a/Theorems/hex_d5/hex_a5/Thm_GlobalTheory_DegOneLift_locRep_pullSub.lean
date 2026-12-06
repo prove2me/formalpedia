@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a5.Thm_GlobalTheory_DegOneLift_locRep_pullSub
 -- name    : GlobalTheory.DegOneLift.locRep_pullSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:59.892364+00:00
 -- url     : https://prove2.me/theorems/d5a5f649-e29c-5cbc-9b7e-c02637d2570d

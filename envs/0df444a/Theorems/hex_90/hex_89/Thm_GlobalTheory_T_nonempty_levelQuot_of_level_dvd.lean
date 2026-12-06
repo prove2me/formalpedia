@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_89.Thm_GlobalTheory_T_nonempty_levelQuot_of_level_dvd
 -- name    : GlobalTheory.T.nonempty_levelQuot_of_level_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:55.14907+00:00
 -- url     : https://prove2.me/theorems/90895cb5-dae3-51a3-82c2-d21be2379974

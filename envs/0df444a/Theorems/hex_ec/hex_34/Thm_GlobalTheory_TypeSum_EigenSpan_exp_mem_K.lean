@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_34.Thm_GlobalTheory_TypeSum_EigenSpan_exp_mem_K
 -- name    : GlobalTheory.TypeSum.EigenSpan.exp_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:32.27279+00:00
 -- url     : https://prove2.me/theorems/ec34f087-71d8-5355-97b1-705f430f2004

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_42.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_int_of_loc
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.int_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:01.656286+00:00
 -- url     : https://prove2.me/theorems/684273a1-6b6d-5342-9a53-d0c4cbedfe01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f7.Thm_GlobalTheory_WeightZeroValue_keeps_upper
 -- name    : GlobalTheory.WeightZeroValue.keeps_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:55:08.919666+00:00
 -- url     : https://prove2.me/theorems/88f79202-9b2f-54b2-acdf-eaca2f96c704

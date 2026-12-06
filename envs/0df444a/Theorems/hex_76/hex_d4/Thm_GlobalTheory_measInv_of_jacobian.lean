@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d4.Thm_GlobalTheory_measInv_of_jacobian
 -- name    : GlobalTheory.measInv_of_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:36:57.6405+00:00
 -- url     : https://prove2.me/theorems/76d45831-5863-5f2b-ae21-177b128af0fa

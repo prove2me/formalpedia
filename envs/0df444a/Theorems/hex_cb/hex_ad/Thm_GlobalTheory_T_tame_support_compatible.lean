@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ad.Thm_GlobalTheory_T_tame_support_compatible
 -- name    : GlobalTheory.T.tame_support_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:17:25.218482+00:00
 -- url     : https://prove2.me/theorems/cbad56f4-c8fd-5a06-9aea-345eb89edc71

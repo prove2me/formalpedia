@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_64.Thm_P2M_ChowFormHeightComparison__CF_V_length_push_6fa50a80896e
 -- name    : P2M_ChowFormHeightComparison__CF_V_length_push_6fa50a80896e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:44.348959+00:00
 -- url     : https://prove2.me/theorems/01649c4a-8f99-5724-9658-de3fb5d6ff6d

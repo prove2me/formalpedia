@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6a.Thm_GlobalTheory_CompanionTheory_SiegelArch_isCompact_stabFn
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.isCompact_stabFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:34.271994+00:00
 -- url     : https://prove2.me/theorems/066a9d55-571c-59e0-a69b-3b07e4df6139

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_81.Thm_GlobalTheory_LocalSpan_idem_fin
 -- name    : GlobalTheory.LocalSpan.idem_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:25.927048+00:00
 -- url     : https://prove2.me/theorems/9b81cbe3-25ff-589b-90f8-2a3bd8906ff3

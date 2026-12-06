@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ad.Thm_GlobalTheory_conj_entry_smul_eigenSum
 -- name    : GlobalTheory.conj_entry_smul_eigenSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:53:46.878673+00:00
 -- url     : https://prove2.me/theorems/acadcdc5-3ddb-5d2b-b3f2-92b84f31ffe7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_88.Thm_GlobalTheory_Mem_TorsionRam_dvd_or_dvd_of_eq
 -- name    : GlobalTheory.Mem.TorsionRam.dvd_or_dvd_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:41:53.633278+00:00
 -- url     : https://prove2.me/theorems/5388fd96-c414-54c6-a69c-ca6acc3c3510

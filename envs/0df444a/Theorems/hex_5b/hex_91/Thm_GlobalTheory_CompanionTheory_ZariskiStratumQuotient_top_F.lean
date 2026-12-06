@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_91.Thm_GlobalTheory_CompanionTheory_ZariskiStratumQuotient_top_F
 -- name    : GlobalTheory.CompanionTheory.ZariskiStratumQuotient.top_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:51.111654+00:00
 -- url     : https://prove2.me/theorems/5b9182c6-9d14-5977-87b8-7e451bb43fec

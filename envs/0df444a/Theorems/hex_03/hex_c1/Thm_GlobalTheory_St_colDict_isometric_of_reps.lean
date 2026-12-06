@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c1.Thm_GlobalTheory_St_colDict_isometric_of_reps
 -- name    : GlobalTheory.St.colDict_isometric_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:46.784619+00:00
 -- url     : https://prove2.me/theorems/03c1507b-f915-5965-b80d-857e1950a651

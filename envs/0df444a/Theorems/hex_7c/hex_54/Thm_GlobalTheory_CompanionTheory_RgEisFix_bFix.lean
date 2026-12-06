@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_54.Thm_GlobalTheory_CompanionTheory_RgEisFix_bFix
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.bFix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:53.320659+00:00
 -- url     : https://prove2.me/theorems/7c543bad-ad6d-59c9-b9c1-8fa7c530d1ce

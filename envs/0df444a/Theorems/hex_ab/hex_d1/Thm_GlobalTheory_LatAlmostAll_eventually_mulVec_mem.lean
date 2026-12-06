@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d1.Thm_GlobalTheory_LatAlmostAll_eventually_mulVec_mem
 -- name    : GlobalTheory.LatAlmostAll.eventually_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:10:07.982087+00:00
 -- url     : https://prove2.me/theorems/abd1d3b0-5a68-52b8-b6a4-f5319056014c

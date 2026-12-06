@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fb.Thm_GlobalTheory_ModuliInhabitant_exists_unif_point
 -- name    : GlobalTheory.ModuliInhabitant.exists_unif_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:46:04.534488+00:00
 -- url     : https://prove2.me/theorems/61fb91e7-7cb0-52a9-af2b-18824eb1d4d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7e.Thm_GlobalTheory_GO_locTop_add
 -- name    : GlobalTheory.GO.locTop_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:55:56.569853+00:00
 -- url     : https://prove2.me/theorems/8b7ea525-cc4f-5b50-a8c5-1536591fb485

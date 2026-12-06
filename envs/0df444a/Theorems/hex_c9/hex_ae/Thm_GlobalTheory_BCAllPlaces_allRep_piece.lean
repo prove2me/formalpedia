@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ae.Thm_GlobalTheory_BCAllPlaces_allRep_piece
 -- name    : GlobalTheory.BCAllPlaces.allRep_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:03.761973+00:00
 -- url     : https://prove2.me/theorems/c9aeaae1-5c25-50d6-b9d6-57489e513262

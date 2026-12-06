@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_15.Thm_Formalism_FourierDecayAlt_P_CutBP_germ_data_low_levels
 -- name    : Formalism.FourierDecayAlt.P.CutBP.germ_data_low_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:03:18.087484+00:00
 -- url     : https://prove2.me/theorems/2215ab9e-d23a-5e37-9900-7cc25bcbc926

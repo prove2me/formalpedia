@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8a.Thm_GlobalTheory_GoodTypeNoChi_charLab_inv
 -- name    : GlobalTheory.GoodTypeNoChi.charLab_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:06.319474+00:00
 -- url     : https://prove2.me/theorems/dc8a81ae-ff37-52ed-bde2-ca9f29b266d0

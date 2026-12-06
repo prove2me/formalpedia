@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9f.Thm_CrystallineSemistableComparison_Onto_gen_sec
 -- name    : CrystallineSemistableComparison.Onto.gen_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:42.564821+00:00
 -- url     : https://prove2.me/theorems/af9f2083-6013-5aba-837c-56e22386070f

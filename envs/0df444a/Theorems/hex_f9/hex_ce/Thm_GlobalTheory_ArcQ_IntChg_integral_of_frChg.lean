@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ce.Thm_GlobalTheory_ArcQ_IntChg_integral_of_frChg
 -- name    : GlobalTheory.ArcQ.IntChg.integral_of_frChg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:33.886142+00:00
 -- url     : https://prove2.me/theorems/f9ce8521-da68-566f-874a-bf7025d708cd

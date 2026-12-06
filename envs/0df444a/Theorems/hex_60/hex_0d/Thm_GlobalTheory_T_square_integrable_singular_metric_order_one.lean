@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0d.Thm_GlobalTheory_T_square_integrable_singular_metric_order_one
 -- name    : GlobalTheory.T.square_integrable_singular_metric_order_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:43.711929+00:00
 -- url     : https://prove2.me/theorems/600d926f-517c-5b65-bf0e-7bd9787f3e42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_97.Thm_GlobalTheory_T_exists_row_of_unimodular_lattice_primitive_vector
 -- name    : GlobalTheory.T.exists_row_of_unimodular_lattice_primitive_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:09.362851+00:00
 -- url     : https://prove2.me/theorems/3c97e1a4-56d6-54e4-8ab2-645c219af55b

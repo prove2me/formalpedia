@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_55.Thm_GlobalTheory_T_exists_levelGroup_with_character_at_type_places
 -- name    : GlobalTheory.T.exists_levelGroup_with_character_at_type_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:07:21.830321+00:00
 -- url     : https://prove2.me/theorems/d3556b66-e5fa-531c-9ac4-a734166c3e8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_GlobalTheory_TrEll_BaseChg_exists_natural
 -- name    : GlobalTheory.TrEll.BaseChg.exists_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:24.307406+00:00
 -- url     : https://prove2.me/theorems/cd289c4c-9e5b-5920-a756-4511f78f3b55

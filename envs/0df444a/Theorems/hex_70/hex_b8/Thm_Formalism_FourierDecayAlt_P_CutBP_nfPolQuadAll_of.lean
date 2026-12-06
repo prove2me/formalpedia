@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b8.Thm_Formalism_FourierDecayAlt_P_CutBP_nfPolQuadAll_of
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nfPolQuadAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:40:33.427484+00:00
 -- url     : https://prove2.me/theorems/70b8e4cd-26c2-5402-8658-1b221745e149

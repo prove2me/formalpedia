@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a6.Thm_GlobalTheory_T_biInvariant_eigenfunction_eq_mul_zonalSpherical
 -- name    : GlobalTheory.T.biInvariant_eigenfunction_eq_mul_zonalSpherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:01.674799+00:00
 -- url     : https://prove2.me/theorems/f8a600df-da41-5d8d-8a5a-c164f7870ac7

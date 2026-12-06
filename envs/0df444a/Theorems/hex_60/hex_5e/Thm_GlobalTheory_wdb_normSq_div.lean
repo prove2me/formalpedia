@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5e.Thm_GlobalTheory_wdb_normSq_div
 -- name    : GlobalTheory.wdb_normSq_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:57.748221+00:00
 -- url     : https://prove2.me/theorems/605e8218-d334-5725-b40b-68c9a5efc6ab

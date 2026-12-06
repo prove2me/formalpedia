@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_53.Thm_GlobalTheory_FullPoint_fullAt_existsUnique_exists_ext
 -- name    : GlobalTheory.FullPoint.fullAt_existsUnique_exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T13:45:13.631652+00:00
 -- url     : https://prove2.me/theorems/bf531329-bc5e-4663-bdd4-e82a44d889ab

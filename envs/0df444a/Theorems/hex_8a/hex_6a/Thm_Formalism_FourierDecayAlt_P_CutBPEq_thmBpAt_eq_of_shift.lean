@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6a.Thm_Formalism_FourierDecayAlt_P_CutBPEq_thmBpAt_eq_of_shift
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.thmBpAt_eq_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:44:39.320747+00:00
 -- url     : https://prove2.me/theorems/8a6afebc-7f3f-5ff3-ba29-c268f62d3d68

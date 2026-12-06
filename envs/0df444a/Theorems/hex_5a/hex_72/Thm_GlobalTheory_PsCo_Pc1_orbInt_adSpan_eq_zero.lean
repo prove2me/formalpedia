@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_72.Thm_GlobalTheory_PsCo_Pc1_orbInt_adSpan_eq_zero
 -- name    : GlobalTheory.PsCo.Pc1.orbInt_adSpan_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:04.531701+00:00
 -- url     : https://prove2.me/theorems/5a72c906-8c4e-588d-9167-b269575bcbdb

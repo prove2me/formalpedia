@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_78.Thm_GlobalTheory_TwistPlacesObj_lin_injective
 -- name    : GlobalTheory.TwistPlacesObj.lin_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:33.782558+00:00
 -- url     : https://prove2.me/theorems/947859a4-c624-5568-a255-67c133346245

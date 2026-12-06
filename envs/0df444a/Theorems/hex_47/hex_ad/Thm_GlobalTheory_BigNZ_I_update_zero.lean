@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ad.Thm_GlobalTheory_BigNZ_I_update_zero
 -- name    : GlobalTheory.BigNZ.I_update_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:04:33.761224+00:00
 -- url     : https://prove2.me/theorems/47adfdd3-2b95-5167-882b-b18c109d7bf5

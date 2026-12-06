@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b4.Thm_GlobalTheory_T_inf_fixedVectors_adelicLevel_ne_bot_of_localLevel
 -- name    : GlobalTheory.T.inf_fixedVectors_adelicLevel_ne_bot_of_localLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:35:14.183936+00:00
 -- url     : https://prove2.me/theorems/d3b49383-5ae1-5e42-bf6d-0b88f981001f

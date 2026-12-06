@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f8.Thm_GlobalTheory_SelfDualFinite_existsUnique_selfDual_finite
 -- name    : GlobalTheory.SelfDualFinite.existsUnique_selfDual_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:13.720822+00:00
 -- url     : https://prove2.me/theorems/00f867e2-4583-52e7-afc7-e929008edfb5

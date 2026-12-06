@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f9.Thm_GlobalTheory_UnramAdm_crys_sumLat
 -- name    : GlobalTheory.UnramAdm.crys_sumLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:48.263338+00:00
 -- url     : https://prove2.me/theorems/58f90b96-8127-59a5-8b2b-23ab58296931

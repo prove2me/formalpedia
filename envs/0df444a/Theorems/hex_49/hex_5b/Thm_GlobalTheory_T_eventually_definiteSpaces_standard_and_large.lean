@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5b.Thm_GlobalTheory_T_eventually_definiteSpaces_standard_and_large
 -- name    : GlobalTheory.T.eventually_definiteSpaces_standard_and_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:52:19.177986+00:00
 -- url     : https://prove2.me/theorems/495b0c7f-754c-586c-a18f-7100af526f68

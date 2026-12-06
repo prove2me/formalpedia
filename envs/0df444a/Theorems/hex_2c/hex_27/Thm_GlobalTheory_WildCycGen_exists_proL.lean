@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_27.Thm_GlobalTheory_WildCycGen_exists_proL
 -- name    : GlobalTheory.WildCycGen.exists_proL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:36.274745+00:00
 -- url     : https://prove2.me/theorems/2c271a21-76d3-525d-8388-7338aa050a6e

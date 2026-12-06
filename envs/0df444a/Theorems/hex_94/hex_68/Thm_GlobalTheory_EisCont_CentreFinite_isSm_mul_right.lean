@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_68.Thm_GlobalTheory_EisCont_CentreFinite_isSm_mul_right
 -- name    : GlobalTheory.EisCont.CentreFinite.isSm_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:01.126848+00:00
 -- url     : https://prove2.me/theorems/9468b027-dc9e-5614-8cb1-37903e73c8a9

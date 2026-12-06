@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8c.Thm_GlobalTheory_ThK_Dbl_Box_Imp_of_ne
 -- name    : GlobalTheory.ThK.Dbl.Box.Imp.of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:36.693323+00:00
 -- url     : https://prove2.me/theorems/598cfba7-88ba-5218-95b4-a55f40168dd6

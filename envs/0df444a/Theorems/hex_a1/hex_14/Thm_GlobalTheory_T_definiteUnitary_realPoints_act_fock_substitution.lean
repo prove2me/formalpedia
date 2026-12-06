@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_14.Thm_GlobalTheory_T_definiteUnitary_realPoints_act_fock_substitution
 -- name    : GlobalTheory.T.definiteUnitary_realPoints_act_fock_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:59:20.898993+00:00
 -- url     : https://prove2.me/theorems/a114a592-cbda-56aa-8689-1d900d0d06e0

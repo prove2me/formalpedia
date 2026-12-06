@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_14.Thm_GlobalTheory_ThK_Dbl_Prs_pairs_lin
 -- name    : GlobalTheory.ThK.Dbl.Prs.pairs_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:54.686831+00:00
 -- url     : https://prove2.me/theorems/2014baf8-49cc-5344-84ae-a99bcfa0ba8b

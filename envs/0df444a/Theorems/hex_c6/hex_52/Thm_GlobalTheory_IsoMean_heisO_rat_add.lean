@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_52.Thm_GlobalTheory_IsoMean_heisO_rat_add
 -- name    : GlobalTheory.IsoMean.heisO_rat_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:08.354111+00:00
 -- url     : https://prove2.me/theorems/c65237e7-d724-54d7-80b8-e3013cf9b1bd

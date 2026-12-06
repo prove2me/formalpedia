@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_02.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_synthesisRings_equal
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.synthesisRings_equal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:17:30.295+00:00
 -- url     : https://prove2.me/theorems/380221b9-6fb5-4380-b4dd-224dbe51f86a

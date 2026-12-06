@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fa.Thm_GlobalTheory_SiegelInhabitant_sum_stdSymp
 -- name    : GlobalTheory.SiegelInhabitant.sum_stdSymp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:57:43.347737+00:00
 -- url     : https://prove2.me/theorems/98fa4fe9-09fb-5af7-ac44-0935c9a18bdd

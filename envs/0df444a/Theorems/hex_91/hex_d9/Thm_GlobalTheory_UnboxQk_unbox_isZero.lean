@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d9.Thm_GlobalTheory_UnboxQk_unbox_isZero
 -- name    : GlobalTheory.UnboxQk.unbox_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:43.928203+00:00
 -- url     : https://prove2.me/theorems/91d9185d-de98-5bc2-8533-f737f749ea04

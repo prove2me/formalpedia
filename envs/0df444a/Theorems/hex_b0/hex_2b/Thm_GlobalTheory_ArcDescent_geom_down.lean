@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2b.Thm_GlobalTheory_ArcDescent_geom_down
 -- name    : GlobalTheory.ArcDescent.geom_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:22:04.148312+00:00
 -- url     : https://prove2.me/theorems/b02b5737-3627-55eb-882c-53f00069df8b

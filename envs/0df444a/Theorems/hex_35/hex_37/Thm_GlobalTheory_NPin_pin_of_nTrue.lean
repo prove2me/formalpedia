@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_37.Thm_GlobalTheory_NPin_pin_of_nTrue
 -- name    : GlobalTheory.NPin.pin_of_nTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:05:02.525695+00:00
 -- url     : https://prove2.me/theorems/35372444-b3d4-5b44-a43f-39b8d58203be

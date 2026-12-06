@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_08.Thm_GlobalTheory_TransODE_main
 -- name    : GlobalTheory.TransODE.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:56:12.233467+00:00
 -- url     : https://prove2.me/theorems/b60834af-0888-5adb-aa1d-5fbd6b3c02e6

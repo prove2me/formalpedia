@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ac.Thm_GlobalTheory_SWAbsInv_tsum_left
 -- name    : GlobalTheory.SWAbsInv.tsum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:58:25.644266+00:00
 -- url     : https://prove2.me/theorems/b2ac477f-f81c-57f2-a364-610f8b2a66fb

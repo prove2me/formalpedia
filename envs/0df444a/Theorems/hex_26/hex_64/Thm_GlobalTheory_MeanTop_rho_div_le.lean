@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_64.Thm_GlobalTheory_MeanTop_rho_div_le
 -- name    : GlobalTheory.MeanTop.rho_div_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:17.893722+00:00
 -- url     : https://prove2.me/theorems/26641dd4-e2b7-5daf-afc7-00bcef165e9f

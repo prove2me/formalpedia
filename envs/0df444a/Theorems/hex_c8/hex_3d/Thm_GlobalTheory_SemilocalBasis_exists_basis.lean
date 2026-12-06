@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3d.Thm_GlobalTheory_SemilocalBasis_exists_basis
 -- name    : GlobalTheory.SemilocalBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:46.01839+00:00
 -- url     : https://prove2.me/theorems/c83d36c1-487a-5dcb-8822-d049f8fb01ae

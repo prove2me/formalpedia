@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ab.Thm_GlobalTheory_T_standardUnitaryHeight_isSiegelHeightFunction
 -- name    : GlobalTheory.T.standardUnitaryHeight_isSiegelHeightFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:07:07.365853+00:00
 -- url     : https://prove2.me/theorems/53ab120f-0dc7-5e84-bb3b-776588367f40

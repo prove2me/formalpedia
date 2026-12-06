@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0f.Thm_GlobalTheory_T_lowestKType_infinitesimalChar_large_gap
 -- name    : GlobalTheory.T.lowestKType_infinitesimalChar_large_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:37.103397+00:00
 -- url     : https://prove2.me/theorems/460f75b1-357c-5a38-a318-c5a60b3cc70f

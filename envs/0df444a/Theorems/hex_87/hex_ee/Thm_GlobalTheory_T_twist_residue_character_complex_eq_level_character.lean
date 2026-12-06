@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ee.Thm_GlobalTheory_T_twist_residue_character_complex_eq_level_character
 -- name    : GlobalTheory.T.twist_residue_character_complex_eq_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:01:56.818618+00:00
 -- url     : https://prove2.me/theorems/87ee6c91-aca1-5cd6-8054-0388a749d67c

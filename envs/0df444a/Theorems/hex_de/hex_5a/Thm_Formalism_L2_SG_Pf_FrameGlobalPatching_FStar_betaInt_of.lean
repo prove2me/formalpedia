@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5a.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_betaInt_of
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.betaInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:16:31.845622+00:00
 -- url     : https://prove2.me/theorems/de5a7911-0950-5d06-bc31-bfc78f06c439

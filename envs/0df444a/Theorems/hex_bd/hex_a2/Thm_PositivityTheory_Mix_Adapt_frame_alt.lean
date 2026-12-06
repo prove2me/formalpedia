@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a2.Thm_PositivityTheory_Mix_Adapt_frame_alt
 -- name    : PositivityTheory.Mix.Adapt.frame_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:56:01.304863+00:00
 -- url     : https://prove2.me/theorems/bda20cba-a596-599e-b379-aa33cf925b92

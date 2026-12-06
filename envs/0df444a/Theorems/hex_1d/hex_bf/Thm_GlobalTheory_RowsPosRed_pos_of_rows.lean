@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bf.Thm_GlobalTheory_RowsPosRed_pos_of_rows
 -- name    : GlobalTheory.RowsPosRed.pos_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:06.840231+00:00
 -- url     : https://prove2.me/theorems/1dbfbf59-396f-5bb8-a3c9-f85a85a82398

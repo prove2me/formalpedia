@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9e.Thm_GlobalTheory_T_torsion_bound_of_weight_hyp
 -- name    : GlobalTheory.T.torsion_bound_of_weight_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:00.771084+00:00
 -- url     : https://prove2.me/theorems/f49e5b02-75cd-573d-99ff-db81ad2ad94a

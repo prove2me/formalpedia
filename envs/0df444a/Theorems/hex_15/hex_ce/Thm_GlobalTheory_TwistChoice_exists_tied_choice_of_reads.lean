@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ce.Thm_GlobalTheory_TwistChoice_exists_tied_choice_of_reads
 -- name    : GlobalTheory.TwistChoice.exists_tied_choice_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:49:13.220034+00:00
 -- url     : https://prove2.me/theorems/15ce7305-9dd9-5280-80da-f8bda739f9bc

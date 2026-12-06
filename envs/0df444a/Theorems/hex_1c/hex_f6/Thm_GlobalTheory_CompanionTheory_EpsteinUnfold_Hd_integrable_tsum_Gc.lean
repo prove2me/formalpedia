@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f6.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_integrable_tsum_Gc
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.integrable_tsum_Gc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:53:02.791479+00:00
 -- url     : https://prove2.me/theorems/1cf6c336-539a-5abb-bf5f-80cfeab4503a

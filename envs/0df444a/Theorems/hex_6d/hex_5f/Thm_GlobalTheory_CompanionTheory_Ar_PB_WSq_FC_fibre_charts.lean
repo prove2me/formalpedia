@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5f.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FC_fibre_charts
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FC.fibre_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:24:26.1679+00:00
 -- url     : https://prove2.me/theorems/6d5f6c81-a99c-58ac-83f8-a4b0ea656d2e

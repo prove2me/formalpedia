@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_37.Thm_GlobalTheory_ArcQ_IntChg_integral_chg
 -- name    : GlobalTheory.ArcQ.IntChg.integral_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:54:08.061765+00:00
 -- url     : https://prove2.me/theorems/4e3748f5-2488-54a9-820e-1ad91921a646

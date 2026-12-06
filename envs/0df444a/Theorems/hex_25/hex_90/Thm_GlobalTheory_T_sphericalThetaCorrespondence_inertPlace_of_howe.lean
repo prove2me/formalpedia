@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_90.Thm_GlobalTheory_T_sphericalThetaCorrespondence_inertPlace_of_howe
 -- name    : GlobalTheory.T.sphericalThetaCorrespondence_inertPlace_of_howe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:52.470719+00:00
 -- url     : https://prove2.me/theorems/25908a0d-9859-5c0f-9feb-4a55ef3f9d33

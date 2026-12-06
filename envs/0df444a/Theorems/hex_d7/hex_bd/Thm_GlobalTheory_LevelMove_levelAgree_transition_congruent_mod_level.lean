@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bd.Thm_GlobalTheory_LevelMove_levelAgree_transition_congruent_mod_level
 -- name    : GlobalTheory.LevelMove.levelAgree_transition_congruent_mod_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:04:21.769209+00:00
 -- url     : https://prove2.me/theorems/d7bd7787-43b4-574f-a439-455a272b8f28

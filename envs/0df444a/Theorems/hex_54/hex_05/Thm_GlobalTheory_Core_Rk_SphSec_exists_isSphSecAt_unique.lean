@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_GlobalTheory_Core_Rk_SphSec_exists_isSphSecAt_unique
 -- name    : GlobalTheory.Core.Rk.SphSec.exists_isSphSecAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:37:24.641836+00:00
 -- url     : https://prove2.me/theorems/5405c6f4-47bb-595c-a77c-58c645f03717

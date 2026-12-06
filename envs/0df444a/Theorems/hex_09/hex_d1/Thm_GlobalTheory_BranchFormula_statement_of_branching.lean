@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d1.Thm_GlobalTheory_BranchFormula_statement_of_branching
 -- name    : GlobalTheory.BranchFormula.statement_of_branching
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:12.673831+00:00
 -- url     : https://prove2.me/theorems/09d1c968-1d17-5ae3-b4c1-dea493b78c53

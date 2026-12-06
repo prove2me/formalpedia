@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_72.Thm_GlobalTheory_T_torsion_representable_finite_etale
 -- name    : GlobalTheory.T.torsion_representable_finite_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:18.152407+00:00
 -- url     : https://prove2.me/theorems/e2728f8a-03f8-5f3d-91ec-c692fc1d154f

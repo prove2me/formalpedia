@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5a.Thm_GlobalTheory_StdIsom_isDec_rescale
 -- name    : GlobalTheory.StdIsom.isDec_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:20.049912+00:00
 -- url     : https://prove2.me/theorems/bd5a2c52-2f35-52f1-9e32-64630d5c13a4

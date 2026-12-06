@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8f.Thm_GlobalTheory_CompanionTheory_GE_ImageOpen_map_mem_secs_powSub
 -- name    : GlobalTheory.CompanionTheory.GE.ImageOpen.map_mem_secs_powSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:50:21.833789+00:00
 -- url     : https://prove2.me/theorems/da8f734b-4d7e-57b1-8531-9cdf8c85cce7

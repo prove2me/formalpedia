@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_51.Thm_GlobalTheory_T_inertPrimeDepthDataExistsAtPoints_proof
 -- name    : GlobalTheory.T.inertPrimeDepthDataExistsAtPoints_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:17:31.962499+00:00
 -- url     : https://prove2.me/theorems/5751d1c4-6512-57b0-8c54-aa486c64f7d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_72.Thm_GlobalTheory_T_split_prime_label_operators_eq_chart_hecke_operators
 -- name    : GlobalTheory.T.split_prime_label_operators_eq_chart_hecke_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:29:51.297511+00:00
 -- url     : https://prove2.me/theorems/8572c172-f67b-5870-a5aa-75418ef9083f

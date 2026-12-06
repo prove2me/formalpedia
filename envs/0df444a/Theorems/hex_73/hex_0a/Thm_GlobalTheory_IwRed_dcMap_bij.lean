@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0a.Thm_GlobalTheory_IwRed_dcMap_bij
 -- name    : GlobalTheory.IwRed.dcMap_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:08.655266+00:00
 -- url     : https://prove2.me/theorems/730a8ec2-96e4-5a34-a79c-7b187827bab4

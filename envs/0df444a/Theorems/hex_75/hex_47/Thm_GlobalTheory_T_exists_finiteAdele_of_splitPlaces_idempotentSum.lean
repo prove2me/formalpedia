@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_47.Thm_GlobalTheory_T_exists_finiteAdele_of_splitPlaces_idempotentSum
 -- name    : GlobalTheory.T.exists_finiteAdele_of_splitPlaces_idempotentSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:46.624964+00:00
 -- url     : https://prove2.me/theorems/75478ce7-d31c-5245-bc58-6fd36edbe534

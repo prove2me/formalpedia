@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_df.Thm_GlobalTheory_TameLift_exists_lift
 -- name    : GlobalTheory.TameLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:54.391624+00:00
 -- url     : https://prove2.me/theorems/b1df1e87-603d-541c-a2d7-4233467f6893

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_86.Thm_GlobalTheory_T_blochKato_exact_annihilators_periodDatum
 -- name    : GlobalTheory.T.blochKato_exact_annihilators_periodDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:28:33.206752+00:00
 -- url     : https://prove2.me/theorems/5386bd3d-83d9-515b-97f3-0b51245c2c05

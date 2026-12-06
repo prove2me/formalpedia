@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_83.Thm_GlobalTheory_T_stabiliserMap_hyperplane_eq_conj_classMap
 -- name    : GlobalTheory.T.stabiliserMap_hyperplane_eq_conj_classMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:06:34.248794+00:00
 -- url     : https://prove2.me/theorems/30834105-758c-58fe-9318-0bc29a63d759

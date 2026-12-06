@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_95.Thm_Formalism_L2_SG_Pf_PCountEx_exist_holds
 -- name    : Formalism.L2.SG.Pf.PCountEx.exist_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:51:34.859454+00:00
 -- url     : https://prove2.me/theorems/bc956642-f160-578e-a51c-584a12c4588d

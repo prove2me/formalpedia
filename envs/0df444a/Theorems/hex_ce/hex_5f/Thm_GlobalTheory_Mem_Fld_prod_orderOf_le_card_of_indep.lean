@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5f.Thm_GlobalTheory_Mem_Fld_prod_orderOf_le_card_of_indep
 -- name    : GlobalTheory.Mem.Fld.prod_orderOf_le_card_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:10:22.625554+00:00
 -- url     : https://prove2.me/theorems/ce5f1323-5df4-5f99-8ac9-7cc042cef8e8

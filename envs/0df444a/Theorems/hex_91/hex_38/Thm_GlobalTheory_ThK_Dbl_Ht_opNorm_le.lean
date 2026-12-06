@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_38.Thm_GlobalTheory_ThK_Dbl_Ht_opNorm_le
 -- name    : GlobalTheory.ThK.Dbl.Ht.opNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:26.363652+00:00
 -- url     : https://prove2.me/theorems/9138d66d-347e-57e5-9619-cbd129226c97

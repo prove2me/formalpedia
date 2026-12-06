@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6f.Thm_GlobalTheory_T_coefficient_bound_of_hypotheses
 -- name    : GlobalTheory.T.coefficient_bound_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:08:40.942472+00:00
 -- url     : https://prove2.me/theorems/406f328e-37e1-587d-9a41-6294bf74446b

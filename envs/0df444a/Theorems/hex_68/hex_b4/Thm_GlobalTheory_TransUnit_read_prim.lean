@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b4.Thm_GlobalTheory_TransUnit_read_prim
 -- name    : GlobalTheory.TransUnit.read_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:00.952781+00:00
 -- url     : https://prove2.me/theorems/68b41cff-8768-5ee6-a67a-bab7d86f9b01

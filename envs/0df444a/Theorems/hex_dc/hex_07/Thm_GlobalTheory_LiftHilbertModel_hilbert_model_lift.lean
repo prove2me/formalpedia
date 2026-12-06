@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_07.Thm_GlobalTheory_LiftHilbertModel_hilbert_model_lift
 -- name    : GlobalTheory.LiftHilbertModel.hilbert_model_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:09.456243+00:00
 -- url     : https://prove2.me/theorems/dc070894-e5ce-5ebd-96ea-9916b32ee6f7

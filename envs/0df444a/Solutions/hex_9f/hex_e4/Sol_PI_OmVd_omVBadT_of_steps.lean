@@ -1,0 +1,231 @@
+-- Prove2me | solution 1 for PI.OmVd.omVBadT_of_steps
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T20:49:54.755183+00:00
+-- url     : https://prove2.me/submissions/9558265c-eab0-49fa-b1f9-9125841dd077
+
+import Mathlib
+import Definitions.hex_81.hex_51.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_FibPOfDual
+import Definitions.hex_8c.hex_ab.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_OrbPOf
+import Definitions.hex_bb.hex_0f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_CountPOf
+import Definitions.hex_4c.hex_5e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalUnitaryOrbits_LocalOmegaVolumeUnique
+import Definitions.hex_21.hex_10.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcXOmVSt
+import Definitions.hex_5d.hex_b0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ValuationLocalVolumes_OmVBadTOfStepsX
+import Definitions.hex_d5.hex_b4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TensTop
+import Theorems.hex_4c.hex_86.Thm_PI_OmLocU_hermOC_holds
+import Theorems.hex_2d.hex_33.Thm_PI_OmLocU_lamOC_holds
+import Theorems.hex_03.hex_54.Thm_PI_OmLocU_lamS_smul
+import Theorems.hex_0f.hex_ab.Thm_PI_OmLocU_mem_uniformizer_hermitian_ideal
+import Theorems.hex_d2.hex_0c.Thm_PI_OmLocU_unif_spec
+import Theorems.hex_96.hex_31.Thm_PI_OmVd_countP_of
+import Theorems.hex_63.hex_f3.Thm_PI_OmVd_fiberHensel_of_henselOnto
+import Theorems.hex_c1.hex_a8.Thm_PI_OmVd_henselSurjective_of_primitiveDual
+import Theorems.hex_3b.hex_ab.Thm_PI_OmVd_omVBadT_of
+import Theorems.hex_b7.hex_ff.Thm_PI_OmVd_omVdEx_holds
+import Theorems.hex_3b.hex_c0.Thm_PI_OmVd_omVdSdH_holds
+import Theorems.hex_d7.hex_e1.Thm_PI_OmVd_omVdSdW_holds
+import Theorems.hex_b3.hex_ce.Thm_PI_OmVd_omVdUniq_holds
+import Theorems.hex_e2.hex_51.Thm_PI_OmVd_orbP_of
+import Theorems.hex_33.hex_e7.Thm_PI_OmVd_prim_indep
+import Theorems.hex_3e.hex_9c.Thm_PI_VolStabSW_coe_smulSub
+import Theorems.hex_31.hex_b5.Thm_PI_VolStabSW_continuous_gramH
+import Theorems.hex_94.hex_cc.Thm_PI_VolStabSW_eventually_smul_sub
+import Theorems.hex_a6.hex_44.Thm_PI_VolStabSW_fibLatGen_holds
+import Theorems.hex_50.hex_05.Thm_PI_VolStabSW_isCompact_smulSub
+import Theorems.hex_7a.hex_3d.Thm_PI_VolStabSW_isOpen_smulSub
+import Theorems.hex_b7.hex_86.Thm_PI_VolStabSW_locallyCompact_Fv
+import Theorems.hex_ff.hex_68.Thm_PI_VolStabSW_mem_smulSub
+import Theorems.hex_ff.hex_7a.Thm_PI_VolStabSW_secondCountable_Fv
+import Theorems.hex_8b.hex_02.Thm_PI_VolStabSW_sigma_invol
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+section
+noncomputable section
+namespace PI.OmVd
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.LocVol NumberField IsDedekindDomain MeasureTheory Topology Filter
+  PI.OmLocU
+open scoped TensorProduct
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+  (σ : E →ₐ[F] E) {n : ℕ} (J : Matrix (Fin n) (Fin n) E) (ψ : AddChar (AF F) ℂ)
+  (v : HeightOneSpectrum (𝓞 F)) (Λ : Set (Fin n → E))
+theorem fibP_of (a : ℕ) (Y : TupV (E := E) v n a) (hC : PrimCos σ J ψ v Λ a) (h3 : FibHensP σ J ψ v Λ a Y) :
+    FibP σ J ψ v Λ a Y := by
+  intro hG hW hH hfib ϖ hϖ
+  have hG' := hG
+  obtain ⟨hS, hL, hSD, hUn, ha, hP⟩ := hG
+  have hσ : ∀ x, σ (σ x) = x := PI.VolStabSW.sigma_invol σ hS.1.2.2.2
+  have hJ : ∀ i j, σ (J j i) = J i j := hS.2.1.1
+  obtain ⟨h0, hπ, hint⟩ := unif_spec v ϖ hϖ
+  obtain ⟨hLo, hLc⟩ := lamOC_holds v Λ a hL
+  obtain ⟨hHo', hHc'⟩ := hermOC_holds v σ a
+  have := PI.VolStabSW.secondCountable_Fv F v
+  have := PI.VolStabSW.locallyCompact_Fv F v
+  have : SecondCountableTopology (Matrix (Fin a) (Fin a) (Fv F v ⊗[F] E)) :=
+    inferInstanceAs (SecondCountableTopology (Fin a → Fin a → Fv F v ⊗[F] E))
+  have : T2Space (Matrix (Fin a) (Fin a) (Fv F v ⊗[F] E)) :=
+    inferInstanceAs (T2Space (Fin a → Fin a → Fv F v ⊗[F] E))
+  have : LocallyCompactSpace (Matrix (Fin a) (Fin a) (Fv F v ⊗[F] E)) :=
+    inferInstanceAs (LocallyCompactSpace (Fin a → Fin a → Fv F v ⊗[F] E))
+  have : SecondCountableTopology (HermR (Fv F v) σ a) :=
+    TopologicalSpace.Subtype.secondCountableTopology _
+  have hμ : SdW F E σ n J (Fv F v) (psiV F ψ v) a (dX σ J ψ v a) := by
+    unfold dX; rw [dif_pos hW]; exact hW.choose_spec
+  have hν : SdHerm F E σ (Fv F v) (psiV F ψ v) a (dT σ ψ v a) := by
+    unfold dT; rw [dif_pos hH]; exact hH.choose_spec
+  have := hμ.1
+  have := hν.1
+  have hfibC : IsOm σ J ψ v a (omFam σ J ψ v a) := by
+    unfold omFam; rw [dif_pos hfib]; exact hfib.choose_spec
+  have hTm := PI.VolStabSW.gramR_mem (Fv F v) σ hσ J hJ Y
+  have hom : omAt σ J ψ v (gramR (Fv F v) σ J Y) =
+      omFam σ J ψ v a (PI.VolStabSW.gramH (Fv F v) σ hσ J hJ Y) := by
+    unfold omAt; rw [dif_pos hTm]; rfl
+  rw [hom]
+  set G := PI.VolStabSW.gramH (n := a) (Fv F v) σ hσ J hJ with hGdef
+  set T := G Y with hTdef
+  set fb := omFam σ J ψ v a with hfb
+
+  have hΛL : lamN v Λ ϖ a 0 ≤ lamS v Λ a := by
+    intro x hx
+    obtain ⟨p, hp, rfl⟩ := (PI.VolStabSW.mem_smulSub _ _ _).1 hx
+    exact lamS_smul v Λ (pow_mem hint _) hp
+  have hΛo : ∀ k, IsOpen (lamN v Λ ϖ a k : Set (TupV (E := E) v n a)) := fun k =>
+    PI.VolStabSW.isOpen_smulSub _ (pow_ne_zero _ h0) _ hLo
+  have hΛc : ∀ k, IsCompact (lamN v Λ ϖ a k : Set (TupV (E := E) v n a)) := fun k =>
+    PI.VolStabSW.isCompact_smulSub _ _ hLc
+  have hΛa : Antitone (lamN v Λ ϖ a) := by
+    intro m k hmk x hx
+    simp only [lamN, PI.VolStabSW.mem_smulSub] at hx ⊢
+    obtain ⟨p, hp, rfl⟩ := hx
+    refine ⟨ϖ ^ (k - m) • p, lamS_smul v Λ (pow_mem hint _) hp, ?_⟩
+    rw [smul_smul, ← pow_add]
+    congr 2
+    omega
+  have hHo : ∀ k, IsOpen (hN σ v ϖ a k : Set (HermR (Fv F v) σ a)) := fun k =>
+    PI.VolStabSW.isOpen_smulSub _ (pow_ne_zero _ h0) _ hHo'
+  have hHc : ∀ k, IsCompact (hN σ v ϖ a k : Set (HermR (Fv F v) σ a)) := fun k =>
+    PI.VolStabSW.isCompact_smulSub _ _ hHc'
+  have hHb : ∀ N' ∈ 𝓝 (0 : HermR (Fv F v) σ a), ∃ k, (hN σ v ϖ a k : Set (HermR (Fv F v) σ a)) ⊆ N' := by
+    intro N hN'
+    obtain ⟨k, hk⟩ := PI.VolStabSW.eventually_smul_sub (hermOE σ v a : Set (HermR (Fv F v) σ a))
+      hHc' (fun k => ϖ ^ (k + 1)) (hπ.comp (tendsto_add_atTop_nat 1)) N hN'
+    refine ⟨k, ?_⟩
+    simp only [hN, PI.VolStabSW.coe_smulSub]
+    rintro _ ⟨p, hp, rfl⟩
+    exact hk p hp
+
+  have hPcos : ∀ y ∈ PrimT v Λ a, ∀ Z ∈ lamN v Λ ϖ a 0, y + Z ∈ PrimT v Λ a := hC hS hL hSD hUn ϖ hϖ
+  have hPsub : PrimT v Λ a ⊆ LamT v Λ a := fun x hx => hx.1
+  have hPo : IsOpen (PrimT v Λ a) := by
+    rw [isOpen_iff_mem_nhds]
+    intro y hy
+    refine Filter.mem_of_superset (((hΛo 0).preimage (continuous_id.sub continuous_const)).mem_nhds
+      (show y - y ∈ (lamN v Λ ϖ a 0 : Set (TupV (E := E) v n a)) by rw [sub_self]; exact zero_mem _)) ?_
+    intro x hx
+    have := hPcos y hy (x - y) hx
+    rwa [show y + (x - y) = x by abel] at this
+  have hPcl : IsClosed (PrimT v Λ a) := by
+    rw [← isOpen_compl_iff, isOpen_iff_mem_nhds]
+    intro y hy
+    refine Filter.mem_of_superset (((hΛo 0).preimage (continuous_id.sub continuous_const)).mem_nhds
+      (show y - y ∈ (lamN v Λ ϖ a 0 : Set (TupV (E := E) v n a)) by rw [sub_self]; exact zero_mem _)) ?_
+    intro x hx hxP
+    apply hy
+    have := hPcos x hxP (-(x - y)) (neg_mem hx)
+    rwa [show x + -(x - y) = y by abel] at this
+  have hPc : IsCompact (PrimT v Λ a) := hLc.of_isClosed_subset hPcl hPsub
+  have hPU : PrimT v Λ a ⊆ IndepV (E := E) (n := n) v a := fun x hx => prim_indep v Λ x hx
+  have e := PI.VolStabSW.fibLatGen_holds _ _ _ (dX σ J ψ v a) (dT σ ψ v a) hμ.1 hν.1
+    (gramR (Fv F v) σ J) Subtype.val Subtype.val_injective G
+    (PI.VolStabSW.continuous_gramH (Fv F v) σ hσ J hJ) (fun _ => rfl) (IndepV (E := E) (n := n) v a)
+    Set.univ fb hfibC T Filter.univ_mem (lamS v Λ a) hLo hLc (lamN v Λ ϖ a) (hN σ v ϖ a) hΛL hΛo hΛc
+    hΛa hHo hHc hHb (PrimT v Λ a) hPsub hPcos
+    hPo hPcl Set.univ Filter.univ_mem (fun x hx _ => hPU hx) (fun y hy hyT => h3 hG' ϖ hϖ hσ hJ y hy hyT)
+  have hA : PrimT v Λ a ∩ G ⁻¹' {z | z - T ∈ hN σ v ϖ a 0} =
+      PrimT v Λ a ∩ NearT v σ J ϖ (gramR (Fv F v) σ J Y) := by
+    ext x
+    simp only [Set.mem_inter_iff, Set.mem_preimage, Set.mem_ofPred_eq]
+    rw [mem_uniformizer_hermitian_ideal σ v ϖ h0]
+    rfl
+  have hHP : (hN σ v ϖ a 0 : Set (HermR (Fv F v) σ a)) = HermP v σ a ϖ := by
+    ext z
+    exact mem_uniformizer_hermitian_ideal σ v ϖ h0 a z
+  rw [hA, hHP] at e
+  have hPm : MeasurableSet (PrimT v Λ a) := hPo.measurableSet
+  have hind : (PrimT v Λ a).indicator (1 : TupV (E := E) v n a → ℂ) =
+      fun x => (((PrimT v Λ a).indicator (1 : TupV (E := E) v n a → ℝ) x : ℝ) : ℂ) := by
+    funext x
+    by_cases hx : x ∈ PrimT v Λ a <;> simp [Set.indicator, hx]
+  rw [hind, integral_complex_ofReal, integral_indicator_one hPm] at e
+  have e' := Complex.ofReal_injective e
+  set φ : TupV (E := E) v n a → ℝ := (PrimT v Λ a).indicator (fun _ => (1 : ℝ)) with hφdef
+  have hφc : Continuous φ :=
+    (LocallyConstant.indicator (LocallyConstant.const _ (1 : ℝ)) ⟨hPcl, hPo⟩).isLocallyConstant.continuous
+  have hφs : HasCompactSupport φ :=
+    HasCompactSupport.intro' hPc hPcl fun x hx => Set.indicator_of_notMem hx _
+  have hφU : tsupport φ ⊆ IndepV (E := E) (n := n) v a :=
+    (closure_minimal Set.support_indicator_subset hPcl).trans hPU
+  obtain ⟨hint', -⟩ := hfibC.2.2 φ hφc hφs hφU
+  have hfin : fb T (PrimT v Λ a) ≠ ⊤ := by
+    have h := hint' T (Set.mem_univ _)
+    rw [hφdef, integrable_indicator_iff hPm] at h
+    exact ((integrableOn_const_iff (C := (1 : ℝ))).1 h).resolve_left (by simp) |>.ne
+  have hR : dX σ J ψ v a (PrimT v Λ a ∩ NearT v σ J ϖ (gramR (Fv F v) σ J Y)) /
+      dT σ ψ v a (HermP v σ a ϖ) ≠ ⊤ := by
+    refine (ENNReal.div_lt_top ?_ ?_).ne
+    · exact ((measure_mono Set.inter_subset_left).trans_lt hPc.measure_lt_top).ne
+    · rw [← hHP]
+      exact ((hHo 0).measure_pos _ ⟨0, (hN σ v ϖ a 0).zero_mem⟩).ne'
+  rw [measureReal_def] at e'
+  exact (ENNReal.toReal_eq_toReal_iff' hfin hR).1 e'
+end PI.OmVd
+end
+end
+section
+noncomputable section
+namespace PI.OmVd
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.LocVol NumberField IsDedekindDomain MeasureTheory PI.OmLocU
+open scoped TensorProduct
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+  (σ : E →ₐ[F] E) {n : ℕ} (J : Matrix (Fin n) (Fin n) E) (ψ : AddChar (AF F) ℂ)
+  (v : HeightOneSpectrum (𝓞 F)) (Λ : Set (Fin n → E))
+theorem fibP_of_dual (a : ℕ) (Y : TupV (E := E) v n a) (hC : PrimCos σ J ψ v Λ a) (hD : PrimDual σ J ψ v Λ a) :
+    FibP σ J ψ v Λ a Y :=
+  fibP_of σ J ψ v Λ a Y hC (fiberHensel_of_henselOnto σ J ψ v Λ a Y (henselSurjective_of_primitiveDual σ J ψ v Λ a hD))
+end PI.OmVd
+end
+end
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.OmVd
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.LocVol NumberField IsDedekindDomain MeasureTheory PI.OmLocU
+open Formalism.L2.SG.Pf.NcVal.OmVSt Formalism.BasicNotions Formalism.L2.SG.HidaSetting Formalism.L2.SG.TypedSets
+open scoped TensorProduct
+variable {D : D7} (X : HidaSetting D) (u' : D.what₂.Word) (ψ : AddChar (AF X.B.I.F) ℂ)
+theorem solution (hStd : OmVStd X ψ) (hLat : OmVLat X) (hGram : OmVGram X u')
+    (hExt : ∀ v : PlX X, ((Tw u' : ℕ) : 𝓞 X.B.I.F) ∈ v.asIdeal →
+      ExtP X.B.I.cm.sig X.B.I.J ψ v (abelian₂ X) (D.R.rS + 1 + D.R.rS) (yTup X u' v))
+    (hPC : ∀ v : PlX X, PrimCos X.B.I.cm.sig X.B.I.J ψ v (abelian₂ X) (D.R.rS + 1 + D.R.rS))
+    (hPD : ∀ v : PlX X, PrimDual X.B.I.cm.sig X.B.I.J ψ v (abelian₂ X) (D.R.rS + 1 + D.R.rS))
+    (hM : ∀ v : PlX X, MeasP X.B.I.cm.sig X.B.I.J ψ v (abelian₂ X) (D.R.rS + 1 + D.R.rS) (yTup X u' v))
+    (hI : ∀ v : PlX X, IdxP X.B.I.cm.sig X.B.I.J ψ v (abelian₂ X) (D.R.rS + 1 + D.R.rS) (yTup X u' v))
+    (hCl : ∀ v : PlX X, ((Tw u' : ℕ) : 𝓞 X.B.I.F) ∈ v.asIdeal →
+      ClsP X.B.I.cm.sig X.B.I.J ψ v (abelian₂ X) (D.R.rS + 1 + D.R.rS) (yTup X u' v)) :
+    OmVBadT X u' ψ := by
+  exact omVBadT_of X u' ψ hStd hLat hGram (omVdEx_holds X ψ) (omVdUniq_holds X ψ)
+    (fun v hv => orbP_of _ _ _ _ _ _ _ (hExt v hv))
+    (fun v => fibP_of_dual _ _ _ _ _ _ _ (hPC v) (hPD v))
+    (fun v hv => countP_of _ _ _ _ _ _ _ (hM v) (hI v) (hCl v hv) (hPC v))
+    (omVdSdW_holds X ψ) (omVdSdH_holds X ψ)

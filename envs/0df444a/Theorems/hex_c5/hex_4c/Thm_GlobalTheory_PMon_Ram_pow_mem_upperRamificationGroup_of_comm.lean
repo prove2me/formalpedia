@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4c.Thm_GlobalTheory_PMon_Ram_pow_mem_upperRamificationGroup_of_comm
 -- name    : GlobalTheory.PMon.Ram.pow_mem_upperRamificationGroup_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:32.640579+00:00
 -- url     : https://prove2.me/theorems/c54c10a4-e00b-5ca2-b797-ceafcee33362

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_86.Thm_GlobalTheory_DegStepG_degI_along_family
 -- name    : GlobalTheory.DegStepG.degI_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:52:45.324763+00:00
 -- url     : https://prove2.me/theorems/58867e72-1895-5f3b-be3c-99841f649b6c

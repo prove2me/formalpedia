@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_10.Thm_GlobalTheory_GalSum_main
 -- name    : GlobalTheory.GalSum.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:13:59.774723+00:00
 -- url     : https://prove2.me/theorems/771034c8-dc23-5132-8859-edb41f240737

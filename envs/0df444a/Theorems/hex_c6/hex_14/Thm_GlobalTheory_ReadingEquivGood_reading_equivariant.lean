@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_14.Thm_GlobalTheory_ReadingEquivGood_reading_equivariant
 -- name    : GlobalTheory.ReadingEquivGood.reading_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:45.423302+00:00
 -- url     : https://prove2.me/theorems/c614d115-3f11-5537-b65c-ff5224f783c9

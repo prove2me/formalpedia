@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ab.Thm_GlobalTheory_UU_exists_pelUnif_of_cdvr_unconditional
 -- name    : GlobalTheory.UU.exists_pelUnif_of_cdvr_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:51:48.639682+00:00
 -- url     : https://prove2.me/theorems/b9ab93d4-6ad2-5eea-be31-c5533a401ad8

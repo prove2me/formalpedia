@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_02.Thm_GlobalTheory_GJForm_isEqv_integral
 -- name    : GlobalTheory.GJForm.isEqv_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:19.395889+00:00
 -- url     : https://prove2.me/theorems/c4028a10-6783-53a1-94df-fafc3adb8cfb

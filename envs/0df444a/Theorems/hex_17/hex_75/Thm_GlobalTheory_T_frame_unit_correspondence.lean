@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_75.Thm_GlobalTheory_T_frame_unit_correspondence
 -- name    : GlobalTheory.T.frame_unit_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:16:51.072046+00:00
 -- url     : https://prove2.me/theorems/1775e670-9c15-5cd7-9aba-835da042729f

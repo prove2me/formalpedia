@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0b.Thm_Formalism_FourierDecayAlt_P_CutSE_base0_le_waveJc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.base0_le_waveJc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:52:49.913438+00:00
 -- url     : https://prove2.me/theorems/f80b3b57-78e4-57ae-b91f-3d64c4db1f38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_65.Thm_GlobalTheory_T_splitPlaceHomLattice_entries_bounded_by_idealValuation
 -- name    : GlobalTheory.T.splitPlaceHomLattice_entries_bounded_by_idealValuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:55.086637+00:00
 -- url     : https://prove2.me/theorems/0965e105-ae57-5e0f-b3a3-fd0bca39b6d0

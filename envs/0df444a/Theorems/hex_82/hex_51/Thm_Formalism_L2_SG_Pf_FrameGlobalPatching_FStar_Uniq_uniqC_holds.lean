@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_51.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_uniqC_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.uniqC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:56:43.637723+00:00
 -- url     : https://prove2.me/theorems/82514b85-bec5-57e1-8da4-63419b700a02

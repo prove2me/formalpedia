@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_GlobalTheory_T_stabiliser_self_dual_lattice_level_index_formula
 -- name    : GlobalTheory.T.stabiliser_self_dual_lattice_level_index_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:38.591611+00:00
 -- url     : https://prove2.me/theorems/b616b717-d3ac-5d7f-9e56-187b7f87e270

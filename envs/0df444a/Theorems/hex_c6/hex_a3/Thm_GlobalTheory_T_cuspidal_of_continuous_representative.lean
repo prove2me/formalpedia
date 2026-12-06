@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a3.Thm_GlobalTheory_T_cuspidal_of_continuous_representative
 -- name    : GlobalTheory.T.cuspidal_of_continuous_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:53.397611+00:00
 -- url     : https://prove2.me/theorems/c6a36363-e4ae-5732-a9bb-9bb7da0bebc1

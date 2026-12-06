@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ab.Thm_Formalism_L2_SG_Pf_LocalDenominators_exists_isLattice_eq_localLattice
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.exists_isLattice_eq_localLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:28.001488+00:00
 -- url     : https://prove2.me/theorems/dcab3144-f104-5a07-9598-abb1bdfe5003

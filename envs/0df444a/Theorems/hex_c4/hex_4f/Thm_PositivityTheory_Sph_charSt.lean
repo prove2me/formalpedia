@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4f.Thm_PositivityTheory_Sph_charSt
 -- name    : PositivityTheory.Sph.charSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:08:17.808893+00:00
 -- url     : https://prove2.me/theorems/c44fa5b8-27f9-5d49-b0fc-74ffb3962bea

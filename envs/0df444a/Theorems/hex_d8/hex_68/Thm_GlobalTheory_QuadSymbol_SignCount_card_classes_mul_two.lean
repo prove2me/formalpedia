@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_68.Thm_GlobalTheory_QuadSymbol_SignCount_card_classes_mul_two
 -- name    : GlobalTheory.QuadSymbol.SignCount.card_classes_mul_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:04.581917+00:00
 -- url     : https://prove2.me/theorems/d8680cde-c8b3-5e9f-bee7-1052659e7476

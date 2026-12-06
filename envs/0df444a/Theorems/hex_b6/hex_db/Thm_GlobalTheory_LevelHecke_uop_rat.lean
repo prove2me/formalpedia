@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_db.Thm_GlobalTheory_LevelHecke_uop_rat
 -- name    : GlobalTheory.LevelHecke.uop_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:29.672792+00:00
 -- url     : https://prove2.me/theorems/b6dba07c-9631-5778-9315-6c9044529788

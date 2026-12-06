@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d6.Thm_GlobalTheory_T_mem_N1_iff_locHom_mem_N_one
 -- name    : GlobalTheory.T.mem_N1_iff_locHom_mem_N_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:59.418642+00:00
 -- url     : https://prove2.me/theorems/d6d6ae81-b285-53bc-be08-6405fb67e311

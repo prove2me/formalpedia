@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b3.Thm_GlobalTheory_SmallRootCl_inv_le_norm_prime
 -- name    : GlobalTheory.SmallRootCl.inv_le_norm_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:33.1321+00:00
 -- url     : https://prove2.me/theorems/90b34a17-06a1-506e-ba60-22aa3183661c

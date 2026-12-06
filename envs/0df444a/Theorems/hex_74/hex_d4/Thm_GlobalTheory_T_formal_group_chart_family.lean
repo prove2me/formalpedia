@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d4.Thm_GlobalTheory_T_formal_group_chart_family
 -- name    : GlobalTheory.T.formal_group_chart_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:21.658075+00:00
 -- url     : https://prove2.me/theorems/74d41b88-11c4-51d4-b148-693119ceb872

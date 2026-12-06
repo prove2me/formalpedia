@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d1.Thm_GlobalTheory_TorsionAnyChar_eq_one_of_field_any
 -- name    : GlobalTheory.TorsionAnyChar.eq_one_of_field_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:27.848668+00:00
 -- url     : https://prove2.me/theorems/45d10787-67f7-53bd-b753-1978fe11990d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cb.Thm_GlobalTheory_T_splitHeckeOperator_inverse_conjugatePlace_cosetSum
 -- name    : GlobalTheory.T.splitHeckeOperator_inverse_conjugatePlace_cosetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:34.462968+00:00
 -- url     : https://prove2.me/theorems/72cbba1c-1271-5236-85a3-aaa7157e372c

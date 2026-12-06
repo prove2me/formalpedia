@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b7.Thm_TreeEdgeRankPC_lemma_4_10
 -- name    : TreeEdgeRankPC.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T06:36:49.084519+00:00
 -- url     : https://prove2.me/theorems/abb7b432-aa1a-4b50-9123-116fbe97cecf

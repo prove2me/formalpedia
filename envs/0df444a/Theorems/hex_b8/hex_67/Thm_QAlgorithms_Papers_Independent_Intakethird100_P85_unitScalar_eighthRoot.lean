@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_67.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_unitScalar_eighthRoot
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.unitScalar_eighthRoot
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:20:16.898882+00:00
 -- url     : https://prove2.me/theorems/b8673612-9eb5-4657-9225-783ec90edb4c

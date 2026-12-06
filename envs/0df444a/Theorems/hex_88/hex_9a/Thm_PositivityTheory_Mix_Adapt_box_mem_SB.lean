@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9a.Thm_PositivityTheory_Mix_Adapt_box_mem_SB
 -- name    : PositivityTheory.Mix.Adapt.box_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:38.219765+00:00
 -- url     : https://prove2.me/theorems/889a5801-4bff-500e-830c-e9aabf0a6bfe

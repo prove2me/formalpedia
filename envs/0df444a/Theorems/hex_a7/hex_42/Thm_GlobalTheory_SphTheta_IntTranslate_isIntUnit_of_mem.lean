@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_42.Thm_GlobalTheory_SphTheta_IntTranslate_isIntUnit_of_mem
 -- name    : GlobalTheory.SphTheta.IntTranslate.isIntUnit_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:48.620851+00:00
 -- url     : https://prove2.me/theorems/a742d6ef-85c4-5440-b82a-4f1575eefa7c

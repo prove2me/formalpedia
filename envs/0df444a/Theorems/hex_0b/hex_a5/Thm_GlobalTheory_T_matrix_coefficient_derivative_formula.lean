@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a5.Thm_GlobalTheory_T_matrix_coefficient_derivative_formula
 -- name    : GlobalTheory.T.matrix_coefficient_derivative_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:39.587562+00:00
 -- url     : https://prove2.me/theorems/0ba5af7f-7f13-57a8-a92f-4e78af35c6e1

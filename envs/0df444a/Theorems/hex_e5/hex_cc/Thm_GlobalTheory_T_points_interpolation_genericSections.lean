@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cc.Thm_GlobalTheory_T_points_interpolation_genericSections
 -- name    : GlobalTheory.T.points_interpolation_genericSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:51.223572+00:00
 -- url     : https://prove2.me/theorems/e5ccde40-0267-58e2-89a4-c9e6d6ba417d

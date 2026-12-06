@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_65.Thm_GlobalTheory_T_unitaryTorus_compact_quotient_finite_volume
 -- name    : GlobalTheory.T.unitaryTorus_compact_quotient_finite_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:30:08.025521+00:00
 -- url     : https://prove2.me/theorems/1065e442-24d7-54be-8117-0be7cd3756ff

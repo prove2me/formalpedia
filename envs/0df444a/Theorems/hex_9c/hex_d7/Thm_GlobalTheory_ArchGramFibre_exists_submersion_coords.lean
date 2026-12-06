@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d7.Thm_GlobalTheory_ArchGramFibre_exists_submersion_coords
 -- name    : GlobalTheory.ArchGramFibre.exists_submersion_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:54.258488+00:00
 -- url     : https://prove2.me/theorems/9cd7e062-3526-59a4-ab61-5c3c61df1472

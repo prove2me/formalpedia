@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_72.Thm_GlobalTheory_AvgRestr_avg_restrProd
 -- name    : GlobalTheory.AvgRestr.avg_restrProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:16.5801+00:00
 -- url     : https://prove2.me/theorems/e172a3a8-2b68-5edb-b833-aefdcb475305

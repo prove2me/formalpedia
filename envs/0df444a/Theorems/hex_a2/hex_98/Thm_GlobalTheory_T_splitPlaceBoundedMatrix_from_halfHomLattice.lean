@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_98.Thm_GlobalTheory_T_splitPlaceBoundedMatrix_from_halfHomLattice
 -- name    : GlobalTheory.T.splitPlaceBoundedMatrix_from_halfHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:42.020413+00:00
 -- url     : https://prove2.me/theorems/a29880bb-3be8-56f4-96dd-8eb3641ef259

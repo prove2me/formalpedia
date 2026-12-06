@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e1.Thm_CompanionTheory_RgGu_SRC_SrPerm_exists_perm_of_cell
 -- name    : CompanionTheory.RgGu.SRC.SrPerm.exists_perm_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:00.514708+00:00
 -- url     : https://prove2.me/theorems/e9e1f868-e44d-55aa-9b6e-8d8b6490db04

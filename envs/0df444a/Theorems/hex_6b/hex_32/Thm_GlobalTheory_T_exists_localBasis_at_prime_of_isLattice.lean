@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_32.Thm_GlobalTheory_T_exists_localBasis_at_prime_of_isLattice
 -- name    : GlobalTheory.T.exists_localBasis_at_prime_of_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:11.513224+00:00
 -- url     : https://prove2.me/theorems/6b32898e-a10f-5a34-a561-4106d0eaf74c

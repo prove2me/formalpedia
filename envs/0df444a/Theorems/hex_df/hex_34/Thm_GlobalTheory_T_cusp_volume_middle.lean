@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_34.Thm_GlobalTheory_T_cusp_volume_middle
 -- name    : GlobalTheory.T.cusp_volume_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:26.674148+00:00
 -- url     : https://prove2.me/theorems/df343b02-30a3-551d-bb55-88a3a145ed64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_57.Thm_GlobalTheory_T_fontaineAtPlacesOverL
 -- name    : GlobalTheory.T.fontaineAtPlacesOverL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:20:44.103736+00:00
 -- url     : https://prove2.me/theorems/2557192d-dd8e-52cf-a4fd-b8320475d91a

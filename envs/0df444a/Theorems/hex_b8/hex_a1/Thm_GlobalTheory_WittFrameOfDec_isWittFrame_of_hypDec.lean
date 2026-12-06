@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a1.Thm_GlobalTheory_WittFrameOfDec_isWittFrame_of_hypDec
 -- name    : GlobalTheory.WittFrameOfDec.isWittFrame_of_hypDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:04.573766+00:00
 -- url     : https://prove2.me/theorems/b8a15910-e29f-591b-a9dd-34809ef6e761

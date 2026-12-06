@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e7.Thm_GlobalTheory_GoodTop_continuousAt_corrC
 -- name    : GlobalTheory.GoodTop.continuousAt_corrC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:39.755344+00:00
 -- url     : https://prove2.me/theorems/5ee70abb-93c3-5400-be10-3659e81fb415

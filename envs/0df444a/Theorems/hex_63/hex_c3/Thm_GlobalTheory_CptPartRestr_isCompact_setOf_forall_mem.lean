@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c3.Thm_GlobalTheory_CptPartRestr_isCompact_setOf_forall_mem
 -- name    : GlobalTheory.CptPartRestr.isCompact_setOf_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:00.677018+00:00
 -- url     : https://prove2.me/theorems/63c3dcd6-2f41-50d2-9880-e3849860d529

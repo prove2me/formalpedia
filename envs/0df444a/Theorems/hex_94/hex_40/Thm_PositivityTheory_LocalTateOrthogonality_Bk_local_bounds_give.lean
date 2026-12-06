@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_40.Thm_PositivityTheory_LocalTateOrthogonality_Bk_local_bounds_give
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.local_bounds_give
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:11:29.115523+00:00
 -- url     : https://prove2.me/theorems/9440a02a-201f-56a3-b8e2-b9201682e129

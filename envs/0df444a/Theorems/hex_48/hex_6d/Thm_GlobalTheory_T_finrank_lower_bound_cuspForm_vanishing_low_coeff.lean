@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6d.Thm_GlobalTheory_T_finrank_lower_bound_cuspForm_vanishing_low_coeff
 -- name    : GlobalTheory.T.finrank_lower_bound_cuspForm_vanishing_low_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:37.360635+00:00
 -- url     : https://prove2.me/theorems/486dde73-865d-58a8-9336-3e0c9c46be89

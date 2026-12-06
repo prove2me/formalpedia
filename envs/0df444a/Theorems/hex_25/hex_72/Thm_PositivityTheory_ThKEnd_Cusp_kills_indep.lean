@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_72.Thm_PositivityTheory_ThKEnd_Cusp_kills_indep
 -- name    : PositivityTheory.ThKEnd.Cusp.kills_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:01.159735+00:00
 -- url     : https://prove2.me/theorems/25728f87-2545-5775-b2ea-f05973707310

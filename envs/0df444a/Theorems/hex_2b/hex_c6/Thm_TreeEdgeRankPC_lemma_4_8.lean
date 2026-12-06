@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c6.Thm_TreeEdgeRankPC_lemma_4_8
 -- name    : TreeEdgeRankPC.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T06:35:54.032844+00:00
 -- url     : https://prove2.me/theorems/2bc638af-e5c5-4bba-888f-9a5d7ae6bb03

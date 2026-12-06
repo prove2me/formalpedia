@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_95.Thm_GlobalTheory_VacMoveLow_om_base_law
 -- name    : GlobalTheory.VacMoveLow.om_base_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:30.842133+00:00
 -- url     : https://prove2.me/theorems/499517ba-348a-5727-b2d3-887cfb638a1b

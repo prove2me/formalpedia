@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_22.Thm_GlobalTheory_Shares_DivOne_divOne_up
 -- name    : GlobalTheory.Shares.DivOne.divOne_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:08.578432+00:00
 -- url     : https://prove2.me/theorems/5d226ad0-0ea7-51e4-ba29-c47d0e53df99

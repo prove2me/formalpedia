@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_10.Thm_GlobalTheory_T_theta_chain_occurring_params_norm_half_rank_bound
 -- name    : GlobalTheory.T.theta_chain_occurring_params_norm_half_rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:08.052482+00:00
 -- url     : https://prove2.me/theorems/d710a0e9-9878-51af-a525-259ccf01b275

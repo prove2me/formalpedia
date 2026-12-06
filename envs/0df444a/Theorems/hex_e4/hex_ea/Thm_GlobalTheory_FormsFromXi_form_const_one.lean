@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ea.Thm_GlobalTheory_FormsFromXi_form_const_one
 -- name    : GlobalTheory.FormsFromXi.form_const_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:55:08.716481+00:00
 -- url     : https://prove2.me/theorems/e4ea7806-166d-55f1-b80e-b2808fe00a53

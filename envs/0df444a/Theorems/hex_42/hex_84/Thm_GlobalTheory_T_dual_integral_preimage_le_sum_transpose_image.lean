@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_84.Thm_GlobalTheory_T_dual_integral_preimage_le_sum_transpose_image
 -- name    : GlobalTheory.T.dual_integral_preimage_le_sum_transpose_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:43.543838+00:00
 -- url     : https://prove2.me/theorems/428460bf-13a8-5d93-bd34-549ce623c257

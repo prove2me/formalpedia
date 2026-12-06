@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7a.Thm_GlobalTheory_T_rows_of_part_have_part_params_first_chain_member
 -- name    : GlobalTheory.T.rows_of_part_have_part_params_first_chain_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:54.961128+00:00
 -- url     : https://prove2.me/theorems/f27a0d8c-07dd-5a3d-8e91-49de94603e65

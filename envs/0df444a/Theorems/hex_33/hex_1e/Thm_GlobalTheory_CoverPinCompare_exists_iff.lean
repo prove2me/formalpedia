@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1e.Thm_GlobalTheory_CoverPinCompare_exists_iff
 -- name    : GlobalTheory.CoverPinCompare.exists_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:07:51.365477+00:00
 -- url     : https://prove2.me/theorems/331e03e3-ba46-572a-9b6d-1e48448e7cdf

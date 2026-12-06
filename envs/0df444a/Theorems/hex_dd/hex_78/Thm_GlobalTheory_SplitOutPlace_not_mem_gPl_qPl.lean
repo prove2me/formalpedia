@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_78.Thm_GlobalTheory_SplitOutPlace_not_mem_gPl_qPl
 -- name    : GlobalTheory.SplitOutPlace.not_mem_gPl_qPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:18:29.777547+00:00
 -- url     : https://prove2.me/theorems/dd78b528-1085-5382-8a5f-a681154dccf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_70.Thm_GlobalTheory_VolRatioUp_volRatio_up
 -- name    : GlobalTheory.VolRatioUp.volRatio_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:31.274155+00:00
 -- url     : https://prove2.me/theorems/cf7000d3-421d-551b-bca2-3f8e21b4ec49

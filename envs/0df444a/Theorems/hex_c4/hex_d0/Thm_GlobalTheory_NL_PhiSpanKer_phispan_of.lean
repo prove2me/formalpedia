@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d0.Thm_GlobalTheory_NL_PhiSpanKer_phispan_of
 -- name    : GlobalTheory.NL.PhiSpanKer.phispan_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:39.664487+00:00
 -- url     : https://prove2.me/theorems/c4d032bb-ff88-53df-9bf5-547d0f20c52a

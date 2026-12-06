@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9b.Thm_GlobalTheory_T_exists_finite_unitary_mover_standard_lattice
 -- name    : GlobalTheory.T.exists_finite_unitary_mover_standard_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:32:36.26536+00:00
 -- url     : https://prove2.me/theorems/149b49e7-dd39-59e3-91c7-5e0cd94d4add

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ff.Thm_GlobalTheory_SqRootPairing_weilIs_lev_of_sqOf
 -- name    : GlobalTheory.SqRootPairing.weilIs_lev_of_sqOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:28.666748+00:00
 -- url     : https://prove2.me/theorems/5effeaaf-2a7b-5bf1-a828-f7d9d3608768

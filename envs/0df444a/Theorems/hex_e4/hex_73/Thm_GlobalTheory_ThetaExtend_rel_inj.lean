@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_73.Thm_GlobalTheory_ThetaExtend_rel_inj
 -- name    : GlobalTheory.ThetaExtend.rel_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:39.753823+00:00
 -- url     : https://prove2.me/theorems/e473e158-078a-53d2-9a00-797197b3fa77

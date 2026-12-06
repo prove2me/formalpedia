@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_66.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_last_coord_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.last_coord_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:48.498486+00:00
 -- url     : https://prove2.me/theorems/3666210a-1f4d-531b-92f8-3e30f37f0692

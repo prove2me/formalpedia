@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bf.Thm_FocusSetRB_lemma_11
 -- name    : FocusSetRB.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:18:18.906978+00:00
 -- url     : https://prove2.me/theorems/dbbf2475-dd59-4ccb-9fa9-b9c1b7d1ac7b

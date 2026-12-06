@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b2.Thm_GlobalTheory_T_taylor_period_eq_period_over_thickening_alt
 -- name    : GlobalTheory.T.taylor_period_eq_period_over_thickening_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:13.311816+00:00
 -- url     : https://prove2.me/theorems/bcb213cd-4086-57d2-993b-fea181cbdde5

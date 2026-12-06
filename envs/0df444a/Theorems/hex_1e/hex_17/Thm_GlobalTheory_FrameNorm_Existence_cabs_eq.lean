@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_17.Thm_GlobalTheory_FrameNorm_Existence_cabs_eq
 -- name    : GlobalTheory.FrameNorm.Existence.cabs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:54.20277+00:00
 -- url     : https://prove2.me/theorems/1e1791df-231f-5383-9672-faebde26598a

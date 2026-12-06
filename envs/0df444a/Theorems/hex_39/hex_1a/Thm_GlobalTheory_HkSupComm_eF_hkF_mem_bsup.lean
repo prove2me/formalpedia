@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1a.Thm_GlobalTheory_HkSupComm_eF_hkF_mem_bsup
 -- name    : GlobalTheory.HkSupComm.eF_hkF_mem_bsup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:53.559298+00:00
 -- url     : https://prove2.me/theorems/391abaa4-79be-5ed0-ba82-7fe620ce6fcf

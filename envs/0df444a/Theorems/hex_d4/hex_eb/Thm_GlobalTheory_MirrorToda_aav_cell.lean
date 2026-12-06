@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_eb.Thm_GlobalTheory_MirrorToda_aav_cell
 -- name    : GlobalTheory.MirrorToda.aav_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:26.703629+00:00
 -- url     : https://prove2.me/theorems/d4eba1a4-b16d-517c-94c0-dc7a1d923773

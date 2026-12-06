@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_13.Thm_Formalism_L2_GlobalTheoryTheory_Br_brOne_gFull
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.brOne_gFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:28.823177+00:00
 -- url     : https://prove2.me/theorems/8f136415-dfaf-5c68-8ec4-9cd8001a6329

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e5.Thm_GlobalTheory_SgGlob_ModFam_xmod_sub
 -- name    : GlobalTheory.SgGlob.ModFam.xmod_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:05.303031+00:00
 -- url     : https://prove2.me/theorems/12e5279f-f23b-58f9-8fe6-24b987ca8f79

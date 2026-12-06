@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_22.Thm_UpperTheory_V_AlgRepEndIrreducible_cohTransport
 -- name    : UpperTheory.V.AlgRepEndIrreducible.cohTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:28:31.104525+00:00
 -- url     : https://prove2.me/theorems/ac227796-36f0-574e-9968-96ad2d6c5404

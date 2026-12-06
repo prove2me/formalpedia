@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_33.Thm_GlobalTheory_StdUnn_FockSlice_mem_fockA_of_slices
 -- name    : GlobalTheory.StdUnn.FockSlice.mem_fockA_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:35.128486+00:00
 -- url     : https://prove2.me/theorems/0f33c45f-dd18-57f0-8069-0dcc35f418f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6d.Thm_GlobalTheory_T_summable_denominator_power_of_lt
 -- name    : GlobalTheory.T.summable_denominator_power_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:24.131583+00:00
 -- url     : https://prove2.me/theorems/6e6d1c4b-e266-5096-80d6-7d0a377d1247

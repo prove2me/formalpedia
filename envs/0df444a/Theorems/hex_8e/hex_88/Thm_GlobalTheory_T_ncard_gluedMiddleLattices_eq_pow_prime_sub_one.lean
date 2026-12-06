@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_88.Thm_GlobalTheory_T_ncard_gluedMiddleLattices_eq_pow_prime_sub_one
 -- name    : GlobalTheory.T.ncard_gluedMiddleLattices_eq_pow_prime_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:53.389215+00:00
 -- url     : https://prove2.me/theorems/8e88b4fc-e195-5fa6-a46b-4e3445baf218

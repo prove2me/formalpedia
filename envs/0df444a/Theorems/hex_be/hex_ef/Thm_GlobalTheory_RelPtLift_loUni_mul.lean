@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ef.Thm_GlobalTheory_RelPtLift_loUni_mul
 -- name    : GlobalTheory.RelPtLift.loUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:32.2213+00:00
 -- url     : https://prove2.me/theorems/beef1fc5-ca83-5613-8d18-10da68c9278f

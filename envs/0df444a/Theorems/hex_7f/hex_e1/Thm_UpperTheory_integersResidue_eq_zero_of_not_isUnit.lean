@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_UpperTheory_integersResidue_eq_zero_of_not_isUnit
 -- name    : UpperTheory.integersResidue_eq_zero_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:00.475296+00:00
 -- url     : https://prove2.me/theorems/7fe18270-fa38-505e-905b-5089e4bd1907

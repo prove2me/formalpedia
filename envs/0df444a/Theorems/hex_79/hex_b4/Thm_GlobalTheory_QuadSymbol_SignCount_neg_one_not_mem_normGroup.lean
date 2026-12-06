@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b4.Thm_GlobalTheory_QuadSymbol_SignCount_neg_one_not_mem_normGroup
 -- name    : GlobalTheory.QuadSymbol.SignCount.neg_one_not_mem_normGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:08.894953+00:00
 -- url     : https://prove2.me/theorems/79b466bc-2c5f-5008-ae8d-88682808c489

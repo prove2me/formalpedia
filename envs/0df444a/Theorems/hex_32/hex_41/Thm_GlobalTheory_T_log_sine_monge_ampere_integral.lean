@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_41.Thm_GlobalTheory_T_log_sine_monge_ampere_integral
 -- name    : GlobalTheory.T.log_sine_monge_ampere_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:04.128268+00:00
 -- url     : https://prove2.me/theorems/32411a00-82c7-50d9-b877-aada942accec

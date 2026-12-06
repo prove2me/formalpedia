@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_71.Thm_GroundTheory_Automorphic_GJStandardL_zetaIntegrand_eq
 -- name    : GroundTheory.Automorphic.GJStandardL.zetaIntegrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:41.243003+00:00
 -- url     : https://prove2.me/theorems/8371c134-f38c-5528-b4c0-1e9592618cca

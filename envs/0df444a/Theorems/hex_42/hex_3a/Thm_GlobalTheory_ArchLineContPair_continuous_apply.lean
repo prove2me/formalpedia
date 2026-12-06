@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3a.Thm_GlobalTheory_ArchLineContPair_continuous_apply
 -- name    : GlobalTheory.ArchLineContPair.continuous_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:38:47.373773+00:00
 -- url     : https://prove2.me/theorems/423a3faf-b165-501e-be36-b95082472a2c

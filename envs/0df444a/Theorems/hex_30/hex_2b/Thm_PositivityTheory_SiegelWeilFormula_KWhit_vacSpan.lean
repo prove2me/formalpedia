@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2b.Thm_PositivityTheory_SiegelWeilFormula_KWhit_vacSpan
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.vacSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:33:25.342613+00:00
 -- url     : https://prove2.me/theorems/302b891e-975e-556d-b4c4-d759fdca3413

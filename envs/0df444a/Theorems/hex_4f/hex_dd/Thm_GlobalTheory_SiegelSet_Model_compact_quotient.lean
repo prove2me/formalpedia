@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_dd.Thm_GlobalTheory_SiegelSet_Model_compact_quotient
 -- name    : GlobalTheory.SiegelSet.Model.compact_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:10.388998+00:00
 -- url     : https://prove2.me/theorems/4fdde607-77f0-5d5b-9682-e9c6e6e1ba97

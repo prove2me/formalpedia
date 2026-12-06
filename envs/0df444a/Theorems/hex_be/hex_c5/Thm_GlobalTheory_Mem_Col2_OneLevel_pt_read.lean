@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c5.Thm_GlobalTheory_Mem_Col2_OneLevel_pt_read
 -- name    : GlobalTheory.Mem.Col2.OneLevel.pt_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:43:31.501994+00:00
 -- url     : https://prove2.me/theorems/bec55d48-6f99-5d94-b725-ee2d4fe9c441

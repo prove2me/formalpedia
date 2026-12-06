@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_83.Thm_GlobalTheory_T_norm_cmArcCoefficientFunctional_le
 -- name    : GlobalTheory.T.norm_cmArcCoefficientFunctional_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:21.248709+00:00
 -- url     : https://prove2.me/theorems/9283c209-0e13-5706-8df0-f22868aeec76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8f.Thm_GlobalTheory_RealWeilF_mMF_unitary
 -- name    : GlobalTheory.RealWeilF.mMF_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:17.333036+00:00
 -- url     : https://prove2.me/theorems/448f94c9-ff45-577a-afef-2fce83f76af0

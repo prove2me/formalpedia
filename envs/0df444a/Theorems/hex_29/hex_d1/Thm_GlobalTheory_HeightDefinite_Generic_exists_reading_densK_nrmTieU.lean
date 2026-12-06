@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d1.Thm_GlobalTheory_HeightDefinite_Generic_exists_reading_densK_nrmTieU
 -- name    : GlobalTheory.HeightDefinite.Generic.exists_reading_densK_nrmTieU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:27:37.047006+00:00
 -- url     : https://prove2.me/theorems/29d13e79-e038-5a92-bb09-137f90395c3d

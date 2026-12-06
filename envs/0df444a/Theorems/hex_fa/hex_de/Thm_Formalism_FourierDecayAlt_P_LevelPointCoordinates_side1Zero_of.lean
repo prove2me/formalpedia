@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_de.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_side1Zero_of
 -- name    : Formalism.FourierDecayAlt.P.LevelPointCoordinates.side1Zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:36:38.535869+00:00
 -- url     : https://prove2.me/theorems/fadee6d6-916c-5750-a7ee-b9b03fe71675

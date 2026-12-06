@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_81.Thm_GlobalTheory_T_splitPlace_doubleCosetOperator_semisimple_typeSpace
 -- name    : GlobalTheory.T.splitPlace_doubleCosetOperator_semisimple_typeSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:30.283673+00:00
 -- url     : https://prove2.me/theorems/ed813657-7e39-57db-b4e4-fa88d80da439

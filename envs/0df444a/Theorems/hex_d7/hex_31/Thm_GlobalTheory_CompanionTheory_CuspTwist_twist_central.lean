@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_31.Thm_GlobalTheory_CompanionTheory_CuspTwist_twist_central
 -- name    : GlobalTheory.CompanionTheory.CuspTwist.twist_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:35.258873+00:00
 -- url     : https://prove2.me/theorems/d7316b20-c7d1-580c-9024-0d47bd774880

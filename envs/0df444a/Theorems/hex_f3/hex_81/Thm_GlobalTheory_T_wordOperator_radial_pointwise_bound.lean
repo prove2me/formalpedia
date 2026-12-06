@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_81.Thm_GlobalTheory_T_wordOperator_radial_pointwise_bound
 -- name    : GlobalTheory.T.wordOperator_radial_pointwise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:24.837745+00:00
 -- url     : https://prove2.me/theorems/f3811972-f4b2-5498-b3cc-580319d58e52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6b.Thm_GlobalTheory_SmoothAverage_hasDerivAt_orbit
 -- name    : GlobalTheory.SmoothAverage.hasDerivAt_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:59.949675+00:00
 -- url     : https://prove2.me/theorems/b06b0bd5-2bde-5349-a204-ca09f4544742

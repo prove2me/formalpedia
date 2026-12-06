@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1c.Thm_GlobalTheory_EisCont_Smooth_MatSmooth_continuous
 -- name    : GlobalTheory.EisCont.Smooth.MatSmooth.continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:43.893579+00:00
 -- url     : https://prove2.me/theorems/191c757d-554d-59f8-9493-82ddb5b7af47

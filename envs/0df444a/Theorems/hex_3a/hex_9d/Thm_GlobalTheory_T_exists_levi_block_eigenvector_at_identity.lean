@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9d.Thm_GlobalTheory_T_exists_levi_block_eigenvector_at_identity
 -- name    : GlobalTheory.T.exists_levi_block_eigenvector_at_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:00:11.399477+00:00
 -- url     : https://prove2.me/theorems/3a9d1a23-dd43-5cb3-a021-6739a4554a7f

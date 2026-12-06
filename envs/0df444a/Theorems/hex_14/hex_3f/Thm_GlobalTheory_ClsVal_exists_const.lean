@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3f.Thm_GlobalTheory_ClsVal_exists_const
 -- name    : GlobalTheory.ClsVal.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:07.192092+00:00
 -- url     : https://prove2.me/theorems/143ff032-6a3f-5d40-9361-ad270477ab0f

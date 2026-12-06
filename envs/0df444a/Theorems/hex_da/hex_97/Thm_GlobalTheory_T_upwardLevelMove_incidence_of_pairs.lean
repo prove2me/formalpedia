@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_97.Thm_GlobalTheory_T_upwardLevelMove_incidence_of_pairs
 -- name    : GlobalTheory.T.upwardLevelMove_incidence_of_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:55.55049+00:00
 -- url     : https://prove2.me/theorems/da97ee28-e9f0-5342-bcdd-6bd16c44b54a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d4.Thm_GlobalTheory_SlopeRec_rhoB_toWt
 -- name    : GlobalTheory.SlopeRec.rhoB_toWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:58.687794+00:00
 -- url     : https://prove2.me/theorems/72d4b243-c908-5d9f-8390-34533e22b4c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_02.Thm_GlobalTheory_ThetaMove_analytic_opU
 -- name    : GlobalTheory.ThetaMove.analytic_opU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:32.629846+00:00
 -- url     : https://prove2.me/theorems/9002cd02-9c1d-5175-ad0e-b17012f36244

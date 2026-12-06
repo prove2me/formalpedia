@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_50.Thm_GlobalTheory_StdCharDegOne_intTrace_modEq
 -- name    : GlobalTheory.StdCharDegOne.intTrace_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:33.027511+00:00
 -- url     : https://prove2.me/theorems/8050432a-af33-5ca0-afe9-e31c9467a444

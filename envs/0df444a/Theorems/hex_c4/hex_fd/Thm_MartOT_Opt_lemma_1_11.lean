@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fd.Thm_MartOT_Opt_lemma_1_11
 -- name    : MartOT.Opt.lemma_1_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:19:07.486185+00:00
 -- url     : https://prove2.me/theorems/c4fd74c8-ed9f-4368-adbf-8f54de72915d

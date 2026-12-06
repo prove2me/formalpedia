@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_75.Thm_GlobalTheory_Mem_Col2_KerRat_ptilCol_ev
 -- name    : GlobalTheory.Mem.Col2.KerRat.ptilCol_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:44:52.671023+00:00
 -- url     : https://prove2.me/theorems/2375694d-c451-5f13-8086-216d4a279477

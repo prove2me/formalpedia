@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e6.Thm_GlobalTheory_T_square_integrable_single_segment
 -- name    : GlobalTheory.T.square_integrable_single_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:37:28.284692+00:00
 -- url     : https://prove2.me/theorems/2ee60b1e-5655-5d51-9e2a-82304542a099

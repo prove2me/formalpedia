@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7e.Thm_Formalism_FourierDecayAlt_P_real_inputs_built
 -- name    : Formalism.FourierDecayAlt.P.real_inputs_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:32.523728+00:00
 -- url     : https://prove2.me/theorems/d07e3c4b-e1b9-5252-b60c-c616fe9048df

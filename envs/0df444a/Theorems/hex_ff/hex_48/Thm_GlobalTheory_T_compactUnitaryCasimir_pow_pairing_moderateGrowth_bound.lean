@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_48.Thm_GlobalTheory_T_compactUnitaryCasimir_pow_pairing_moderateGrowth_bound
 -- name    : GlobalTheory.T.compactUnitaryCasimir_pow_pairing_moderateGrowth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:23:20.867127+00:00
 -- url     : https://prove2.me/theorems/ff48ea0a-a6cb-51d8-bb1b-b4055878d3fc

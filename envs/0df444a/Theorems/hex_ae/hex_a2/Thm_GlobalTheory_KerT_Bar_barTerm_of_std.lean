@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a2.Thm_GlobalTheory_KerT_Bar_barTerm_of_std
 -- name    : GlobalTheory.KerT.Bar.barTerm_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:20:03.452874+00:00
 -- url     : https://prove2.me/theorems/aea2cf36-d04b-5944-a7b2-369a152ed94b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_af.Thm_Formalism_FourierDecayAlt_P_head_jacquet
 -- name    : Formalism.FourierDecayAlt.P.head_jacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:37:00.32772+00:00
 -- url     : https://prove2.me/theorems/dcaf6b5d-8722-5f8b-939d-b35279df1bbd

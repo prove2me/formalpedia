@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3a.Thm_GlobalTheory_LatCongImage_exists_nat_smul_frame
 -- name    : GlobalTheory.LatCongImage.exists_nat_smul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:49.651526+00:00
 -- url     : https://prove2.me/theorems/963a27f6-6b47-54e4-b6a2-febeebb63021

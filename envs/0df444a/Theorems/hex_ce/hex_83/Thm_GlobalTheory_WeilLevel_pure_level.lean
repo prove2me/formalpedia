@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_83.Thm_GlobalTheory_WeilLevel_pure_level
 -- name    : GlobalTheory.WeilLevel.pure_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:10.019209+00:00
 -- url     : https://prove2.me/theorems/ce835b3c-2e7b-58ee-a64d-0475aaff7661

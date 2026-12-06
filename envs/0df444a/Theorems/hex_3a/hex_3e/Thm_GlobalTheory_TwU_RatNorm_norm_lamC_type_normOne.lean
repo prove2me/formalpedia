@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3e.Thm_GlobalTheory_TwU_RatNorm_norm_lamC_type_normOne
 -- name    : GlobalTheory.TwU.RatNorm.norm_lamC_type_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:16.528988+00:00
 -- url     : https://prove2.me/theorems/3a3e636c-774a-5a08-937c-f36356684ec4

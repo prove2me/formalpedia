@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c4.Thm_GlobalTheory_CompanionTheory_RgEisFix_algebraMap_halfTr
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.algebraMap_halfTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:42.68949+00:00
 -- url     : https://prove2.me/theorems/dfc4920c-79be-555e-8ce2-c5b5efdddcdb

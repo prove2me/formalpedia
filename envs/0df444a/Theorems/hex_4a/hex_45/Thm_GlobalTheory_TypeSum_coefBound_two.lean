@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_45.Thm_GlobalTheory_TypeSum_coefBound_two
 -- name    : GlobalTheory.TypeSum.coefBound_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:09.088506+00:00
 -- url     : https://prove2.me/theorems/4a45ab97-31b1-54c8-aa71-6d0f745c76db

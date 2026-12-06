@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_03.Thm_PositivityTheory_Rg_Sw_Glob_gIauto_of
 -- name    : PositivityTheory.Rg.Sw.Glob.gIauto_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:07:42.262646+00:00
 -- url     : https://prove2.me/theorems/af032c2a-5de3-5958-886c-9a09ecf31e1b

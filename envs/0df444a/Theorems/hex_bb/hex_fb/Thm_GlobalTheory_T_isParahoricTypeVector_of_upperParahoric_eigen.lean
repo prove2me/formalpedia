@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fb.Thm_GlobalTheory_T_isParahoricTypeVector_of_upperParahoric_eigen
 -- name    : GlobalTheory.T.isParahoricTypeVector_of_upperParahoric_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:53.234296+00:00
 -- url     : https://prove2.me/theorems/bbfbc7c8-9be2-5c21-856c-27023ad1df20

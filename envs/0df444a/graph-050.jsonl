@@ -48538,8 +48538,8 @@
 {"parent": "TreeEdgeRankPC.am2cvp_p_complete", "child": "TreeEdgeRankPC_NC1", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.lemma_3_3", "child": "TreeEdgeRankPC_CriticalSet", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.lemma_3_3", "child": "TreeEdgeRankPC_EdgeRanking", "via": ["statement"]}
-{"parent": "TreeEdgeRankPC.lemma_4_10", "child": "TreeEdgeRankPC_Gadgets", "via": ["statement"]}
-{"parent": "TreeEdgeRankPC.lemma_4_10", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["statement"]}
+{"parent": "TreeEdgeRankPC.lemma_4_10", "child": "TreeEdgeRankPC_Gadgets", "via": ["solution", "statement"]}
+{"parent": "TreeEdgeRankPC.lemma_4_10", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["solution", "statement"]}
 {"parent": "TreeEdgeRankPC.lemma_4_3", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.lemma_4_3", "child": "TreeEdgeRankPC_NC1", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.lemma_4_3", "child": "TreeEdgeRankPC_TreeGadget", "via": ["statement"]}
@@ -48550,9 +48550,9 @@
 {"parent": "TreeEdgeRankPC.lemma_4_6", "child": "TreeEdgeRankPC_Gadgets", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.lemma_4_6", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.lemma_4_6", "child": "TreeEdgeRankPC_NC1", "via": ["statement"]}
-{"parent": "TreeEdgeRankPC.lemma_4_8", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["statement"]}
-{"parent": "TreeEdgeRankPC.lemma_4_9", "child": "TreeEdgeRankPC_Gadgets", "via": ["statement"]}
-{"parent": "TreeEdgeRankPC.lemma_4_9", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["statement"]}
+{"parent": "TreeEdgeRankPC.lemma_4_8", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["solution", "statement"]}
+{"parent": "TreeEdgeRankPC.lemma_4_9", "child": "TreeEdgeRankPC_Gadgets", "via": ["solution", "statement"]}
+{"parent": "TreeEdgeRankPC.lemma_4_9", "child": "TreeEdgeRankPC_GreedyAllocation", "via": ["solution", "statement"]}
 {"parent": "TreeEdgeRankPC.nc1_reductions_compose", "child": "TreeEdgeRankPC_NC1", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.proposition_3_1", "child": "TreeEdgeRankPC_CriticalSet", "via": ["statement"]}
 {"parent": "TreeEdgeRankPC.proposition_3_1", "child": "TreeEdgeRankPC_EdgeRanking", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1f.Thm_GlobalTheory_T_heisenbergOperator_finitePart_latticeVacuum_sign
 -- name    : GlobalTheory.T.heisenbergOperator_finitePart_latticeVacuum_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:27.928786+00:00
 -- url     : https://prove2.me/theorems/f91fde7c-b1c7-5fe8-9677-0d5ea1893794

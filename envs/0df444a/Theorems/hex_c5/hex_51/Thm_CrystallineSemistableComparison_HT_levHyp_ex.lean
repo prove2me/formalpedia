@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_51.Thm_CrystallineSemistableComparison_HT_levHyp_ex
 -- name    : CrystallineSemistableComparison.HT.levHyp_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:59:36.191751+00:00
 -- url     : https://prove2.me/theorems/c5515864-2fb1-5120-8515-56428b125f0c

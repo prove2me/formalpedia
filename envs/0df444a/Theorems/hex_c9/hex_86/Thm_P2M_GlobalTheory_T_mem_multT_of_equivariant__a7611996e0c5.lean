@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_86.Thm_P2M_GlobalTheory_T_mem_multT_of_equivariant__a7611996e0c5
 -- name    : P2M_GlobalTheory_T_mem_multT_of_equivariant__a7611996e0c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:50:51.074387+00:00
 -- url     : https://prove2.me/theorems/c98662da-fa84-5e8e-b419-9238b7a311af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_95.Thm_GlobalTheory_LevelHecke_pc_act_down
 -- name    : GlobalTheory.LevelHecke.pc_act_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:08.950726+00:00
 -- url     : https://prove2.me/theorems/7295edff-0e43-53ee-b652-55e96b392dbd

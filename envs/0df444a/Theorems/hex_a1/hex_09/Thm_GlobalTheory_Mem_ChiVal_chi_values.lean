@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_09.Thm_GlobalTheory_Mem_ChiVal_chi_values
 -- name    : GlobalTheory.Mem.ChiVal.chi_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:45:10.286591+00:00
 -- url     : https://prove2.me/theorems/a1090596-5bbb-56ba-8c36-036d095f6130

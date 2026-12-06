@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9f.Thm_CompanionTheory_BpCpt_NFId_nfTopId_of_lim
 -- name    : CompanionTheory.BpCpt.NFId.nfTopId_of_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:22:15.509766+00:00
 -- url     : https://prove2.me/theorems/859f0aff-ec41-5633-a3bd-dcef42223bd3

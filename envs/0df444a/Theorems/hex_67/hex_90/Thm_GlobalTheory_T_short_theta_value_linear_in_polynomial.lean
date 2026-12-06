@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_90.Thm_GlobalTheory_T_short_theta_value_linear_in_polynomial
 -- name    : GlobalTheory.T.short_theta_value_linear_in_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:44.01148+00:00
 -- url     : https://prove2.me/theorems/67907e77-50cf-58b0-96ca-093482732f32

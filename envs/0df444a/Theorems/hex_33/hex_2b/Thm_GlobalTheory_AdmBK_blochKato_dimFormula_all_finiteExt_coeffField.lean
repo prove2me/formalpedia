@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2b.Thm_GlobalTheory_AdmBK_blochKato_dimFormula_all_finiteExt_coeffField
 -- name    : GlobalTheory.AdmBK.blochKato_dimFormula_all_finiteExt_coeffField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:11.00466+00:00
 -- url     : https://prove2.me/theorems/332b8f08-57b5-5635-af97-eab714c59fef

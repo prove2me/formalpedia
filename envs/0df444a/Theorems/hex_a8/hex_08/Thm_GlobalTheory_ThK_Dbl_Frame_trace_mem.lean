@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_08.Thm_GlobalTheory_ThK_Dbl_Frame_trace_mem
 -- name    : GlobalTheory.ThK.Dbl.Frame.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:34:48.008129+00:00
 -- url     : https://prove2.me/theorems/a80888ee-fc7a-5563-96c9-2ad6898fba14

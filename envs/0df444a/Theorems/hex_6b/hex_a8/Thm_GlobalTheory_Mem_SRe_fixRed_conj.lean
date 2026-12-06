@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a8.Thm_GlobalTheory_Mem_SRe_fixRed_conj
 -- name    : GlobalTheory.Mem.SRe.fixRed_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:23.982482+00:00
 -- url     : https://prove2.me/theorems/6ba86ee7-a131-5f7a-b050-74c135d36c3f

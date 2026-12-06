@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_ea.hex_6e.Thm_GlobalTheory_HTLat_Model_gaussMat_star
+-- name    : GlobalTheory.HTLat.Model.gaussMat_star
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-05T20:17:29.704302+00:00
+-- url     : https://prove2.me/theorems/ea6e6ba6-c6b8-5fe8-abe6-d75e480df657
+-- title:
+--   Model: gauss Mat star
+-- statement:
+--   The Model construction uses the gauss Mat star property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/ExistsPointGaussian.lean#L158-L159
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/ExistsPointGaussian.lean#L158-L159
+
+import Mathlib
+import Definitions.hex_77.hex_ff.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HodgeTateLatticePointFinrankTateModule
+import Definitions.hex_ff.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPowPolAVPowPolOf
+import Definitions.hex_50.hex_90.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMatrixOrderActionOnPower
+import Definitions.hex_c7.hex_92.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsPointGaussian
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj CategoryTheory.MonObj TensorProduct NNReal
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Pdiv ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.ChTor GlobalTheory.EigenSplit
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.HTLat GlobalTheory.HTLat.Model
+
+theorem GlobalTheory.HTLat.Model.gaussMat_star (z : GaussianInt) : gaussMat (star z) = star (gaussMat z) := by sorry

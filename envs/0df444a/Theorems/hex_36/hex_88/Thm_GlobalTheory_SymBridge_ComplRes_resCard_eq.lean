@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_88.Thm_GlobalTheory_SymBridge_ComplRes_resCard_eq
 -- name    : GlobalTheory.SymBridge.ComplRes.resCard_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:15:55.442774+00:00
 -- url     : https://prove2.me/theorems/36882c29-4ade-5533-a9a4-c13fea27319c

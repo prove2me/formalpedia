@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ab.Thm_GlobalTheory_Mem_LiftForms_exists_coord_tie
 -- name    : GlobalTheory.Mem.LiftForms.exists_coord_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:31.454067+00:00
 -- url     : https://prove2.me/theorems/40abbeeb-8ed3-5321-8c2e-e87ffe911bfc

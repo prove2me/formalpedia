@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1d.Thm_ErrBoundQG_ProxGrad_theorem_3_4_subdiff_to_prox
 -- name    : ErrBoundQG.ProxGrad.theorem_3_4_subdiff_to_prox
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:12:09.809044+00:00
 -- url     : https://prove2.me/theorems/681dfa0b-5805-448e-adfe-c7a0907c7de9

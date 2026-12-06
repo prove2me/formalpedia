@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6f.Thm_GlobalTheory_CompanionTheory_GE_TwGen_imageSubobject_add_le
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.imageSubobject_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:00.361791+00:00
 -- url     : https://prove2.me/theorems/886fce56-8519-5f45-b713-6872c271467f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_42.Thm_GlobalTheory_KerT_RatLaw_unr_off
 -- name    : GlobalTheory.KerT.RatLaw.unr_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:54.931046+00:00
 -- url     : https://prove2.me/theorems/2242561c-df64-53cc-a03d-de2136ff9369

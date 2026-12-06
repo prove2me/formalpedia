@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3d.Thm_GlobalTheory_ChartStab_isSplitBasis_frCo
 -- name    : GlobalTheory.ChartStab.isSplitBasis_frCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:51:27.518478+00:00
 -- url     : https://prove2.me/theorems/1e3d30e6-b7bf-529a-969f-bff7503c15fe

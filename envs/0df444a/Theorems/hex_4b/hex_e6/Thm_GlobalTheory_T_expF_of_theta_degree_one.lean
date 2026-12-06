@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e6.Thm_GlobalTheory_T_expF_of_theta_degree_one
 -- name    : GlobalTheory.T.expF_of_theta_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:57:36.07706+00:00
 -- url     : https://prove2.me/theorems/4be6256c-c111-5909-b60e-c0496a247d11

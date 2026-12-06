@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_17.Thm_GlobalTheory_UnitaryFromModules_uEquiv_of_isFactor
 -- name    : GlobalTheory.UnitaryFromModules.uEquiv_of_isFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:10.101077+00:00
 -- url     : https://prove2.me/theorems/1617c01a-16bb-5d56-acf7-6b6fe47e96b0

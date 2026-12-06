@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f0.Thm_GlobalTheory_TateDualFil_tateDual
 -- name    : GlobalTheory.TateDualFil.tateDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:20.444705+00:00
 -- url     : https://prove2.me/theorems/c7f012f6-d406-57f1-950e-89112a607548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a6.Thm_GlobalTheory_T_isLabel_thetaLiftSpace_iff_dual
 -- name    : GlobalTheory.T.isLabel_thetaLiftSpace_iff_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:17:09.927319+00:00
 -- url     : https://prove2.me/theorems/17a6bb9f-5d64-5710-bca6-c04e07671825

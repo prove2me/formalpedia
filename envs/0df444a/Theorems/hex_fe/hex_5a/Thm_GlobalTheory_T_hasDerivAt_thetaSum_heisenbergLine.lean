@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5a.Thm_GlobalTheory_T_hasDerivAt_thetaSum_heisenbergLine
 -- name    : GlobalTheory.T.hasDerivAt_thetaSum_heisenbergLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:18:52.897924+00:00
 -- url     : https://prove2.me/theorems/fe5aba35-4e8b-5a14-993c-acf26f259823

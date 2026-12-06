@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_0e.Thm_GlobalTheory_MixModel_HypDec_wittDecomp_anisotropicEmbedding_mem_rationalPoints
 -- name    : GlobalTheory.MixModel.HypDec.wittDecomp_anisotropicEmbedding_mem_rationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T20:06:03.470777+00:00
 -- url     : https://prove2.me/theorems/130e0255-f28d-5594-89b5-3c463d84599e

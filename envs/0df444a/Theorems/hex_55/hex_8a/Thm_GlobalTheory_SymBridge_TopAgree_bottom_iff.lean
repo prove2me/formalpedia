@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8a.Thm_GlobalTheory_SymBridge_TopAgree_bottom_iff
 -- name    : GlobalTheory.SymBridge.TopAgree.bottom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:25.776162+00:00
 -- url     : https://prove2.me/theorems/558a6789-6354-5e9b-8d66-ecd4171df35b

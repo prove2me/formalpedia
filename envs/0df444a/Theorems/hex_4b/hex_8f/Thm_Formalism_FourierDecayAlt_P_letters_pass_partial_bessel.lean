@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8f.Thm_Formalism_FourierDecayAlt_P_letters_pass_partial_bessel
 -- name    : Formalism.FourierDecayAlt.P.letters_pass_partial_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:33.429468+00:00
 -- url     : https://prove2.me/theorems/4b8fd9d8-d6b2-502f-8483-5ba586be7a77

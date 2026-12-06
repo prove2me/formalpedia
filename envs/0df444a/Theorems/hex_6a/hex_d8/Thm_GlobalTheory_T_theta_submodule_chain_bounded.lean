@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d8.Thm_GlobalTheory_T_theta_submodule_chain_bounded
 -- name    : GlobalTheory.T.theta_submodule_chain_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:27.95656+00:00
 -- url     : https://prove2.me/theorems/6ad8dcb8-400e-516d-aea7-77088675c001

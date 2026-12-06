@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a7.Thm_PositivityTheory_LocalTateOrthogonality_Bk_forms
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:03:01.77288+00:00
 -- url     : https://prove2.me/theorems/e5a7c71c-e79f-519b-921c-b59c03303c53

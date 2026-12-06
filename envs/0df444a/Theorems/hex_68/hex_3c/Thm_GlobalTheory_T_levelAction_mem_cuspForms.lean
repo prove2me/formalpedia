@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3c.Thm_GlobalTheory_T_levelAction_mem_cuspForms
 -- name    : GlobalTheory.T.levelAction_mem_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:41.982706+00:00
 -- url     : https://prove2.me/theorems/683cea38-a2d6-53e5-bbeb-430d0df79cb3

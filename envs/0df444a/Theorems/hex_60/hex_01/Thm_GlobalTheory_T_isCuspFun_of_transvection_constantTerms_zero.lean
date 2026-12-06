@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_01.Thm_GlobalTheory_T_isCuspFun_of_transvection_constantTerms_zero
 -- name    : GlobalTheory.T.isCuspFun_of_transvection_constantTerms_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:52:42.616977+00:00
 -- url     : https://prove2.me/theorems/60011bb8-7590-54a9-85e9-c8cdeb965701

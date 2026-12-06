@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ad.Thm_GlobalTheory_FrameThetaCompare_margin_of_gaps
 -- name    : GlobalTheory.FrameThetaCompare.margin_of_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:10:17.419422+00:00
 -- url     : https://prove2.me/theorems/c5ad12cd-b5b4-5414-81aa-f291458a60a0

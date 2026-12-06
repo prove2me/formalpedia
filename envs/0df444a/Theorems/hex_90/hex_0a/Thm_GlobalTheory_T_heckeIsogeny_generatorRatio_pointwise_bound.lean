@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0a.Thm_GlobalTheory_T_heckeIsogeny_generatorRatio_pointwise_bound
 -- name    : GlobalTheory.T.heckeIsogeny_generatorRatio_pointwise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:27.314001+00:00
 -- url     : https://prove2.me/theorems/900a2d5e-2e85-5140-97c8-dd890ebdd34f

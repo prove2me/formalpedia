@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d5.Thm_GlobalTheory_Mem_GroupLoc_Coords_int_comb
 -- name    : GlobalTheory.Mem.GroupLoc.Coords.int_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:19.353956+00:00
 -- url     : https://prove2.me/theorems/cfd59649-2af3-583b-9148-a2f7782c0ce2

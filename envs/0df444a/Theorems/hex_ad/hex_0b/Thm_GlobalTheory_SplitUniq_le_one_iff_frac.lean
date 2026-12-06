@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0b.Thm_GlobalTheory_SplitUniq_le_one_iff_frac
 -- name    : GlobalTheory.SplitUniq.le_one_iff_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:37.844602+00:00
 -- url     : https://prove2.me/theorems/ad0b337e-5d5f-5976-947e-ed54e2e2b306

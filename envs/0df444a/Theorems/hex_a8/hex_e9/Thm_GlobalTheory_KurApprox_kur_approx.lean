@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e9.Thm_GlobalTheory_KurApprox_kur_approx
 -- name    : GlobalTheory.KurApprox.kur_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:38.220366+00:00
 -- url     : https://prove2.me/theorems/a8e95281-d8ac-5236-aec0-94c854567c5b

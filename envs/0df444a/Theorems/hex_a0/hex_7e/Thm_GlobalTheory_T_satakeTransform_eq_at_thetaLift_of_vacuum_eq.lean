@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7e.Thm_GlobalTheory_T_satakeTransform_eq_at_thetaLift_of_vacuum_eq
 -- name    : GlobalTheory.T.satakeTransform_eq_at_thetaLift_of_vacuum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:42:43.59455+00:00
 -- url     : https://prove2.me/theorems/a07e4447-57d7-51a7-804a-a806a472db9e

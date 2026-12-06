@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_10.Thm_GlobalTheory_T_inverseMajorantLength_moment_largeGap
 -- name    : GlobalTheory.T.inverseMajorantLength_moment_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:51.019665+00:00
 -- url     : https://prove2.me/theorems/9d10b39b-7111-5bf8-adce-0ba0a45b0209

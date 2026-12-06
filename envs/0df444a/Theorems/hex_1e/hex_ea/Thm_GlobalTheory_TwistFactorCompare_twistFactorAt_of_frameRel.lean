@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ea.Thm_GlobalTheory_TwistFactorCompare_twistFactorAt_of_frameRel
 -- name    : GlobalTheory.TwistFactorCompare.twistFactorAt_of_frameRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:29:18.217314+00:00
 -- url     : https://prove2.me/theorems/1eea5723-2be8-592e-849d-8f4c122e5b14

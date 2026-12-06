@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_44.Thm_PositivityTheory_ThK_PT_resEtaPow_loc
 -- name    : PositivityTheory.ThK.PT.resEtaPow_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:51.472868+00:00
 -- url     : https://prove2.me/theorems/e14442af-d078-5652-bf30-f900dc7c8643

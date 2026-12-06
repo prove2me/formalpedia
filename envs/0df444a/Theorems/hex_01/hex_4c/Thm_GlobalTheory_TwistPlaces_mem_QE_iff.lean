@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4c.Thm_GlobalTheory_TwistPlaces_mem_QE_iff
 -- name    : GlobalTheory.TwistPlaces.mem_QE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:22:26.216332+00:00
 -- url     : https://prove2.me/theorems/014c36de-0350-5147-bfb4-127988a9fb41

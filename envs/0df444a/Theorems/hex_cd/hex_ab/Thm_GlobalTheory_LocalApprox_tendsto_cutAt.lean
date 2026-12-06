@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ab.Thm_GlobalTheory_LocalApprox_tendsto_cutAt
 -- name    : GlobalTheory.LocalApprox.tendsto_cutAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:35.959611+00:00
 -- url     : https://prove2.me/theorems/cdabf359-1a49-5bea-add9-4891abaf26e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_57.Thm_GlobalTheory_FieldPair_RingEquivTransport_klt_iff
 -- name    : GlobalTheory.FieldPair.RingEquivTransport.klt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:50.884226+00:00
 -- url     : https://prove2.me/theorems/a3578b0d-5205-5649-a6d6-ae3da03f7a8a

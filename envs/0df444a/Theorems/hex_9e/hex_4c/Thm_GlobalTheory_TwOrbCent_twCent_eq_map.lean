@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4c.Thm_GlobalTheory_TwOrbCent_twCent_eq_map
 -- name    : GlobalTheory.TwOrbCent.twCent_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:05:35.988411+00:00
 -- url     : https://prove2.me/theorems/9e4c6f85-a760-5334-9f11-8edd704170ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e5.Thm_GlobalTheory_SpecialFibreExt_exists_level
 -- name    : GlobalTheory.SpecialFibreExt.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:19.961473+00:00
 -- url     : https://prove2.me/theorems/8ae5f444-e648-5804-9094-b6d438827cbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryModel_exists_chart_at_point
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryModel.exists_chart_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:41.085093+00:00
 -- url     : https://prove2.me/theorems/ada3abc1-283d-5395-9a18-9c9da2d67741

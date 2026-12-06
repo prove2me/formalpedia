@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_93.Thm_GlobalTheory_Mem_Col2_exists_roots_valsIn
 -- name    : GlobalTheory.Mem.Col2.exists_roots_valsIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:54.297802+00:00
 -- url     : https://prove2.me/theorems/da93483d-5356-5e4a-87b6-f07b40323aba

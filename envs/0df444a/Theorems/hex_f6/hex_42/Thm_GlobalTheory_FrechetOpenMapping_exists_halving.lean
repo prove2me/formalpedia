@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_42.Thm_GlobalTheory_FrechetOpenMapping_exists_halving
 -- name    : GlobalTheory.FrechetOpenMapping.exists_halving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:48:21.705339+00:00
 -- url     : https://prove2.me/theorems/f6427b70-8d24-5cde-bd05-de1cd85ad19a

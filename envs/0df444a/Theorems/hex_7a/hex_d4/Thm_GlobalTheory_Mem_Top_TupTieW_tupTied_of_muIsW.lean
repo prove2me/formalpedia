@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d4.Thm_GlobalTheory_Mem_Top_TupTieW_tupTied_of_muIsW
 -- name    : GlobalTheory.Mem.Top.TupTieW.tupTied_of_muIsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:22.160532+00:00
 -- url     : https://prove2.me/theorems/7ad40a2e-273d-58a5-b0ed-1f888e1a9265

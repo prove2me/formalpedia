@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a1.Thm_GlobalTheory_FramePrim_coef_integral
 -- name    : GlobalTheory.FramePrim.coef_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:34.421604+00:00
 -- url     : https://prove2.me/theorems/15a175b1-5cb5-59f3-b6e4-a10e3806ca77

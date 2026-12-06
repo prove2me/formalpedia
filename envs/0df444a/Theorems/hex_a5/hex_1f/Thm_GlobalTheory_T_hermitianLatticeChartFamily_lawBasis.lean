@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1f.Thm_GlobalTheory_T_hermitianLatticeChartFamily_lawBasis
 -- name    : GlobalTheory.T.hermitianLatticeChartFamily_lawBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:43.399947+00:00
 -- url     : https://prove2.me/theorems/a51f3b83-31ee-5ee2-a968-987a95eead0c

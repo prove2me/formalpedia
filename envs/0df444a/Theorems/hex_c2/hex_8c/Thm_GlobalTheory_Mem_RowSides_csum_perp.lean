@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8c.Thm_GlobalTheory_Mem_RowSides_csum_perp
 -- name    : GlobalTheory.Mem.RowSides.csum_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:48.976186+00:00
 -- url     : https://prove2.me/theorems/c28cfe8a-c976-5d84-8164-7327ba37cee7

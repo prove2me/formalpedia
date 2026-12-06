@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5b.Thm_GlobalTheory_T_adelicCuspForm_transvection_constantTerms_zero
 -- name    : GlobalTheory.T.adelicCuspForm_transvection_constantTerms_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:42.078486+00:00
 -- url     : https://prove2.me/theorems/e35b0759-ca8d-5607-b895-5bcbc5abe995

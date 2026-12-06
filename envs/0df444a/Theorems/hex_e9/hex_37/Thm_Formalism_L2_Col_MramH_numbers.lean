@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_37.Thm_Formalism_L2_Col_MramH_numbers
 -- name    : Formalism.L2.Col.MramH_numbers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:58:09.982287+00:00
 -- url     : https://prove2.me/theorems/e93775cc-0619-5733-a757-60bbabb2d263

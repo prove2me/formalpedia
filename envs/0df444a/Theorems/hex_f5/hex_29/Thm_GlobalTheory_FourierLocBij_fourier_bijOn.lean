@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_29.Thm_GlobalTheory_FourierLocBij_fourier_bijOn
 -- name    : GlobalTheory.FourierLocBij.fourier_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:51:37.79049+00:00
 -- url     : https://prove2.me/theorems/f529c2a8-6f42-5a1f-8bb2-d90faeceea38

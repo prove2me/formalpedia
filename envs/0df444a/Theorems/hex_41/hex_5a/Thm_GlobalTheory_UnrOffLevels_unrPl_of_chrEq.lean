@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5a.Thm_GlobalTheory_UnrOffLevels_unrPl_of_chrEq
 -- name    : GlobalTheory.UnrOffLevels.unrPl_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:20.893609+00:00
 -- url     : https://prove2.me/theorems/415ac987-6f22-55cf-bea8-0387805a0fe3

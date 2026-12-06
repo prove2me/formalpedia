@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f3.Thm_GlobalTheory_T_wachKernel_intersection_free_of_baseChange
 -- name    : GlobalTheory.T.wachKernel_intersection_free_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:08.403812+00:00
 -- url     : https://prove2.me/theorems/c9f3eac3-3b45-5c8d-81ab-5a29eb65d540

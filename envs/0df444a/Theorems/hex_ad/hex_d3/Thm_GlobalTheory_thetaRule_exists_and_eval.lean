@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d3.Thm_GlobalTheory_thetaRule_exists_and_eval
 -- name    : GlobalTheory.thetaRule_exists_and_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:04.261203+00:00
 -- url     : https://prove2.me/theorems/add36f2e-c478-5dab-a929-b1e2f6149806

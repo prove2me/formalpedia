@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_15.Thm_GlobalTheory_T_kerChain_matrices_with_norm_bounds
 -- name    : GlobalTheory.T.kerChain_matrices_with_norm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:15:31.0127+00:00
 -- url     : https://prove2.me/theorems/86153f12-4052-55ab-b1e1-39101ece2c33

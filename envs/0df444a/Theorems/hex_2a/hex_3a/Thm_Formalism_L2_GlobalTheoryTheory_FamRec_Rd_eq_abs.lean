@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3a.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Rd_eq_abs
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Rd_eq_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:43:35.481782+00:00
 -- url     : https://prove2.me/theorems/2a3a68b6-36e3-5733-9510-33f1f0b19f77

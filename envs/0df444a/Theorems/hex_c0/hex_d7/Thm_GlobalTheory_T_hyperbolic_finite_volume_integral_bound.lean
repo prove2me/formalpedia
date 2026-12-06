@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d7.Thm_GlobalTheory_T_hyperbolic_finite_volume_integral_bound
 -- name    : GlobalTheory.T.hyperbolic_finite_volume_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T20:32:19.16915+00:00
 -- url     : https://prove2.me/theorems/c0d72dad-3b48-590f-b869-b23c5639266c

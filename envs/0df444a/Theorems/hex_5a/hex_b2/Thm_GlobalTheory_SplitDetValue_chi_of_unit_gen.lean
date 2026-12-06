@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b2.Thm_GlobalTheory_SplitDetValue_chi_of_unit_gen
 -- name    : GlobalTheory.SplitDetValue.chi_of_unit_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:38.392202+00:00
 -- url     : https://prove2.me/theorems/5ab2afe6-83ac-5393-a724-41644d5fbc46

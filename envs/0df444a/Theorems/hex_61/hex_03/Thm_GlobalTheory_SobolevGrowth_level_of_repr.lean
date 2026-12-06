@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_03.Thm_GlobalTheory_SobolevGrowth_level_of_repr
 -- name    : GlobalTheory.SobolevGrowth.level_of_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:35:04.559059+00:00
 -- url     : https://prove2.me/theorems/61033c47-661a-5cd1-92bc-919a5ab30b73

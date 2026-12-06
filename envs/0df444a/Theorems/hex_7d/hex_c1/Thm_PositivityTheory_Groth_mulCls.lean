@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_PositivityTheory_Groth_mulCls
 -- name    : PositivityTheory.Groth.mulCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:25.084863+00:00
 -- url     : https://prove2.me/theorems/7dc14519-dea1-54eb-b0db-4597b3c6157e

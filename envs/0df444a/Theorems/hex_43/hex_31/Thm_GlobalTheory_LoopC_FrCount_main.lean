@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_31.Thm_GlobalTheory_LoopC_FrCount_main
 -- name    : GlobalTheory.LoopC.FrCount.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T18:17:15.006845+00:00
 -- url     : https://prove2.me/theorems/4331599f-18d4-5c4d-8f77-9f12f0c2b2dc

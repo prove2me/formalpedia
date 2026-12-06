@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a4.Thm_GlobalTheory_T_lattice_basis_free_module_place
 -- name    : GlobalTheory.T.lattice_basis_free_module_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:16.209389+00:00
 -- url     : https://prove2.me/theorems/66a49253-3a23-584a-9fbb-69587a32627f

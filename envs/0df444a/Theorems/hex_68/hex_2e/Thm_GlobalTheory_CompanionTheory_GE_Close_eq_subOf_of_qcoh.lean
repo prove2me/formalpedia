@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2e.Thm_GlobalTheory_CompanionTheory_GE_Close_eq_subOf_of_qcoh
 -- name    : GlobalTheory.CompanionTheory.GE.Close.eq_subOf_of_qcoh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:01.812686+00:00
 -- url     : https://prove2.me/theorems/682e80ec-d8e5-538c-8108-8a466e4df088

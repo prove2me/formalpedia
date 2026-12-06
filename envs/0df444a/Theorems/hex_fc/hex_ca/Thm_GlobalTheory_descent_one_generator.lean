@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ca.Thm_GlobalTheory_descent_one_generator
 -- name    : GlobalTheory.descent_one_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:55.560708+00:00
 -- url     : https://prove2.me/theorems/fcca1108-f5f4-5dc6-bdb0-67c2f7b4d1d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_75.Thm_GlobalTheory_TypeSum_EigenSpan_inK_smul
 -- name    : GlobalTheory.TypeSum.EigenSpan.inK_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:08.819688+00:00
 -- url     : https://prove2.me/theorems/6a752c1a-7cf2-5dde-ae36-11bf53293e67

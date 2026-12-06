@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b2.Thm_GlobalTheory_SphLabelOps_pairMult_le
 -- name    : GlobalTheory.SphLabelOps.pairMult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:51.517584+00:00
 -- url     : https://prove2.me/theorems/3fb26af6-261a-53b2-bdd5-b23324b2b11e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_68.Thm_GlobalTheory_FlagMod_LowRank_genIn_of
 -- name    : GlobalTheory.FlagMod.LowRank.genIn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:06.187426+00:00
 -- url     : https://prove2.me/theorems/8a686b7a-5a93-56ef-b025-a0f88c9846b8

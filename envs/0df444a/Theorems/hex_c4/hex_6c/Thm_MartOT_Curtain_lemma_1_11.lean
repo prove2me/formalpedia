@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6c.Thm_MartOT_Curtain_lemma_1_11
 -- name    : MartOT.Curtain.lemma_1_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:19:43.342854+00:00
 -- url     : https://prove2.me/theorems/c46c0469-0b7e-47b3-9dbc-2833eb04f78c

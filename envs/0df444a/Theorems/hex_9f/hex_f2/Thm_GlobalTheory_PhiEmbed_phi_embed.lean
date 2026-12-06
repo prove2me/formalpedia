@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f2.Thm_GlobalTheory_PhiEmbed_phi_embed
 -- name    : GlobalTheory.PhiEmbed.phi_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:59.216631+00:00
 -- url     : https://prove2.me/theorems/9ff28b4d-38d3-58ad-9592-a054160ca52a

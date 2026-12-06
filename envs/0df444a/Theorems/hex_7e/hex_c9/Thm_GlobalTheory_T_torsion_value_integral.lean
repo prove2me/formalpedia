@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c9.Thm_GlobalTheory_T_torsion_value_integral
 -- name    : GlobalTheory.T.torsion_value_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:35.380343+00:00
 -- url     : https://prove2.me/theorems/7ec9e29b-cd9f-5779-8dbf-ad061367404b

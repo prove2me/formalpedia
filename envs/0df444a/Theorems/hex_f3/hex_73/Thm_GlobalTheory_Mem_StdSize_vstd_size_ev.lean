@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_73.Thm_GlobalTheory_Mem_StdSize_vstd_size_ev
 -- name    : GlobalTheory.Mem.StdSize.vstd_size_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:39:06.768486+00:00
 -- url     : https://prove2.me/theorems/f3739538-c75f-5e48-bd28-ad0b7c9293e1

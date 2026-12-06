@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_04.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_integralElements
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.integralElements
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:18:13.807844+00:00
 -- url     : https://prove2.me/theorems/34049425-bb28-45dc-96f6-e5611cabba52

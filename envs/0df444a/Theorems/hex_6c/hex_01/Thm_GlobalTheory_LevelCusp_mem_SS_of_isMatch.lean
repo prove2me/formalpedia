@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_01.Thm_GlobalTheory_LevelCusp_mem_SS_of_isMatch
 -- name    : GlobalTheory.LevelCusp.mem_SS_of_isMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:06:04.985842+00:00
 -- url     : https://prove2.me/theorems/6c0146ca-9734-5c9e-9822-1d0433e21307

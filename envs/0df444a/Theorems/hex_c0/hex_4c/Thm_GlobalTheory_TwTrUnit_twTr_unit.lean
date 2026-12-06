@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4c.Thm_GlobalTheory_TwTrUnit_twTr_unit
 -- name    : GlobalTheory.TwTrUnit.twTr_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:39.902138+00:00
 -- url     : https://prove2.me/theorems/c04cc257-1483-502a-8be4-469da45688af

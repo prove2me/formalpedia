@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f4.Thm_GlobalTheory_CompanionTheory_TempRes_tempered_resRep
 -- name    : GlobalTheory.CompanionTheory.TempRes.tempered_resRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:38:39.74899+00:00
 -- url     : https://prove2.me/theorems/5bf4c60b-ace3-5a27-8281-e862e971fac6

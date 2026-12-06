@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ba.Thm_GlobalTheory_Mem_Df_mtHL_good_basis
 -- name    : GlobalTheory.Mem.Df.mtHL_good_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:06:44.73553+00:00
 -- url     : https://prove2.me/theorems/a6ba3784-e68e-5ee8-8028-68049e72cc59

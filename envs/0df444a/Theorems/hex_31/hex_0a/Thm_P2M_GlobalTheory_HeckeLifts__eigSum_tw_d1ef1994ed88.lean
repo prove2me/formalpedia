@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0a.Thm_P2M_GlobalTheory_HeckeLifts__eigSum_tw_d1ef1994ed88
 -- name    : P2M_GlobalTheory_HeckeLifts__eigSum_tw_d1ef1994ed88
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:23.402557+00:00
 -- url     : https://prove2.me/theorems/310a17e5-1fb2-5c37-8ad7-f4d63e87e210

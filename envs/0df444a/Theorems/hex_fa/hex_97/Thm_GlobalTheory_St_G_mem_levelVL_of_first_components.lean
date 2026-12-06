@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_97.Thm_GlobalTheory_St_G_mem_levelVL_of_first_components
 -- name    : GlobalTheory.St.G.mem_levelVL_of_first_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:59.955428+00:00
 -- url     : https://prove2.me/theorems/fa9778f7-6584-5a20-aad1-9dc21617f2cd

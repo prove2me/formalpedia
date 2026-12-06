@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9c.Thm_GlobalTheory_T_productDatumTheta_hasShape_adjoint_place
 -- name    : GlobalTheory.T.productDatumTheta_hasShape_adjoint_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:23.888775+00:00
 -- url     : https://prove2.me/theorems/3d9cedf7-5392-5f35-8121-0f995c8d3bbe

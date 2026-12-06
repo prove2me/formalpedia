@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f9.Thm_GlobalTheory_ThetaField_thetaValue_natural_field
 -- name    : GlobalTheory.ThetaField.thetaValue_natural_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:02.404206+00:00
 -- url     : https://prove2.me/theorems/84f9e053-6690-5544-b652-5a88e1822c6c

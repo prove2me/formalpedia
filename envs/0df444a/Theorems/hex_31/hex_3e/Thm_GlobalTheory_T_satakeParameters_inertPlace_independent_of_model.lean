@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3e.Thm_GlobalTheory_T_satakeParameters_inertPlace_independent_of_model
 -- name    : GlobalTheory.T.satakeParameters_inertPlace_independent_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:25.1931+00:00
 -- url     : https://prove2.me/theorems/313e44d2-bebe-531f-96e8-dde3fba1db11

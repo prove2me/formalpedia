@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b8.Thm_GlobalTheory_ChartGlue_glueMeas_add_of_compat_on
 -- name    : GlobalTheory.ChartGlue.glueMeas_add_of_compat_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:47:54.843668+00:00
 -- url     : https://prove2.me/theorems/6fb870ac-2242-54fa-856e-baeed0070b70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7d.Thm_GlobalTheory_FunObj_GridChoice_isCO_levRow
 -- name    : GlobalTheory.FunObj.GridChoice.isCO_levRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:18:52.001468+00:00
 -- url     : https://prove2.me/theorems/7a7d361d-e33d-50d0-a97e-424037497696

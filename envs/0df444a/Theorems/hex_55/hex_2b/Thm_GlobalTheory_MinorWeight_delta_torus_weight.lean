@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2b.Thm_GlobalTheory_MinorWeight_delta_torus_weight
 -- name    : GlobalTheory.MinorWeight.delta_torus_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:27.98707+00:00
 -- url     : https://prove2.me/theorems/552b031f-81e6-5982-9c41-f9fa4981a2d1

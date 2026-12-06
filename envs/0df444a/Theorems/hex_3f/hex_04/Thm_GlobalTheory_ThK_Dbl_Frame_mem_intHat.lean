@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_04.Thm_GlobalTheory_ThK_Dbl_Frame_mem_intHat
 -- name    : GlobalTheory.ThK.Dbl.Frame.mem_intHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:37.853431+00:00
 -- url     : https://prove2.me/theorems/3f04ceca-12aa-5891-98bf-57eb9a50df3a

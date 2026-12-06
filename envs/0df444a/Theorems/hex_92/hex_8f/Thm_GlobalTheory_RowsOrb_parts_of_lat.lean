@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8f.Thm_GlobalTheory_RowsOrb_parts_of_lat
 -- name    : GlobalTheory.RowsOrb.parts_of_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:32.706331+00:00
 -- url     : https://prove2.me/theorems/928f0d7f-b46e-5021-a99e-f4fbecde0a9d

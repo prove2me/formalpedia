@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_99.Thm_GlobalTheory_T_crystalline_characters_given_jumps_unramified_twists
 -- name    : GlobalTheory.T.crystalline_characters_given_jumps_unramified_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:12.113308+00:00
 -- url     : https://prove2.me/theorems/2899840a-9bb8-54dd-8a69-39dc3c89227c

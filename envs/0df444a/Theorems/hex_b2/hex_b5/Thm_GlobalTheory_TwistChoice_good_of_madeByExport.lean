@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b5.Thm_GlobalTheory_TwistChoice_good_of_madeByExport
 -- name    : GlobalTheory.TwistChoice.good_of_madeByExport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:06.497487+00:00
 -- url     : https://prove2.me/theorems/b2b58cda-5bb4-54a1-a908-db205f2a326f

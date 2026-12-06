@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_80.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityIndependence_of_remaining_e8ff9b64d5f0
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityIndependence_of_remaining_e8ff9b64d5f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:38:51.188503+00:00
 -- url     : https://prove2.me/theorems/148087fd-b502-590e-bea7-e0c03a4b62cc

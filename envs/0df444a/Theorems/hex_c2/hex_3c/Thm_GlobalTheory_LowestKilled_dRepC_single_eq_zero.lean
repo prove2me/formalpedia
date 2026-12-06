@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3c.Thm_GlobalTheory_LowestKilled_dRepC_single_eq_zero
 -- name    : GlobalTheory.LowestKilled.dRepC_single_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:47:43.818184+00:00
 -- url     : https://prove2.me/theorems/c23caa85-632a-5ec7-8c89-e1fab079c2b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_81.Thm_GlobalTheory_TwistedZeta_mem_dcell_mul_iff
 -- name    : GlobalTheory.TwistedZeta.mem_dcell_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:21.487757+00:00
 -- url     : https://prove2.me/theorems/6081c9a7-0101-5fa6-b746-afca379bec4d

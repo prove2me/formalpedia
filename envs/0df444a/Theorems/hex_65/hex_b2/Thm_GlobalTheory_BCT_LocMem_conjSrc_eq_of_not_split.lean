@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b2.Thm_GlobalTheory_BCT_LocMem_conjSrc_eq_of_not_split
 -- name    : GlobalTheory.BCT.LocMem.conjSrc_eq_of_not_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:17.305056+00:00
 -- url     : https://prove2.me/theorems/65b21f4f-5a2c-520b-876a-e1740503a694

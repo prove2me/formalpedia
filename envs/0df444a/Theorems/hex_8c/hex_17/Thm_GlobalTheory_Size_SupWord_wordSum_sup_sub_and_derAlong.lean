@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_17.Thm_GlobalTheory_Size_SupWord_wordSum_sup_sub_and_derAlong
 -- name    : GlobalTheory.Size.SupWord.wordSum_sup_sub_and_derAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:12:25.222328+00:00
 -- url     : https://prove2.me/theorems/8c17f137-bd12-5a46-b0f1-7c2717720973

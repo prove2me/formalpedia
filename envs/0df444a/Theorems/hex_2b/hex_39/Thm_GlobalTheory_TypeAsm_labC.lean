@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_GlobalTheory_TypeAsm_labC
 -- name    : GlobalTheory.TypeAsm.labC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:26.212861+00:00
 -- url     : https://prove2.me/theorems/2b39dd1e-faeb-5e9c-8b9d-89c23b9c5e4b

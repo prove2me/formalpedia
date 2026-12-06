@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_65.Thm_GlobalTheory_ShortValueLinear_formula_linear
 -- name    : GlobalTheory.ShortValueLinear.formula_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:30.869662+00:00
 -- url     : https://prove2.me/theorems/97658ae4-075c-5d42-990f-0a0f0841dfc3

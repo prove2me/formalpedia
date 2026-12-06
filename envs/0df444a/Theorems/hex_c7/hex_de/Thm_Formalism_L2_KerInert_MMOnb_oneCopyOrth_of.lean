@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_de.Thm_Formalism_L2_KerInert_MMOnb_oneCopyOrth_of
 -- name    : Formalism.L2.KerInert.MMOnb.oneCopyOrth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:34.479741+00:00
 -- url     : https://prove2.me/theorems/c7de4a55-a3e3-5ce2-a45c-8983cc67b65c

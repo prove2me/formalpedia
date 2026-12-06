@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c7.Thm_GlobalTheory_UnipRadUnit_RadCond_exp_mulVec
 -- name    : GlobalTheory.UnipRadUnit.RadCond.exp_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:46.261987+00:00
 -- url     : https://prove2.me/theorems/0ac719ac-ffbb-5fcc-b83f-5f2b2b30ab6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_79.Thm_GlobalTheory_T_exists_global_coordinates_rational_flagPair
 -- name    : GlobalTheory.T.exists_global_coordinates_rational_flagPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:07.807052+00:00
 -- url     : https://prove2.me/theorems/1c79b943-0d46-5ac9-ae6a-252a36c28e0f

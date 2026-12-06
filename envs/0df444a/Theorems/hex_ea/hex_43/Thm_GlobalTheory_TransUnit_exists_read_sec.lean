@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_43.Thm_GlobalTheory_TransUnit_exists_read_sec
 -- name    : GlobalTheory.TransUnit.exists_read_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:08.075133+00:00
 -- url     : https://prove2.me/theorems/ea43bd3e-32a4-5c63-8c17-16eac40230c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_7c.Thm_GlobalTheory_T_trueColumns_periodMapDatum_ok_and_over_levelPrime
 -- name    : GlobalTheory.T.trueColumns_periodMapDatum_ok_and_over_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:06.233941+00:00
 -- url     : https://prove2.me/theorems/ef7c49d3-48f6-5a10-9f8f-e66c82c85be3

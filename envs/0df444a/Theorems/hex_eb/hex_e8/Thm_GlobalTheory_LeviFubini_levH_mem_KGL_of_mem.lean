@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e8.Thm_GlobalTheory_LeviFubini_levH_mem_KGL_of_mem
 -- name    : GlobalTheory.LeviFubini.levH_mem_KGL_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:53.186427+00:00
 -- url     : https://prove2.me/theorems/ebe89833-b37c-5331-b098-7d884c05accb

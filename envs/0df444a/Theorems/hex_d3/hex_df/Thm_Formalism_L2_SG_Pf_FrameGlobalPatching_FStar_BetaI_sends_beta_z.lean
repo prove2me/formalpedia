@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_df.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BetaI_sends_beta_z
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BetaI.sends_beta_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:35.808808+00:00
 -- url     : https://prove2.me/theorems/d3dfb3a8-0113-5597-9fdf-9e26e9deda00

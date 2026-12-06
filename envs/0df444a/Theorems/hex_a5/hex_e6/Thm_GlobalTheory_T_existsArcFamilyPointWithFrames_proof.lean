@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e6.Thm_GlobalTheory_T_existsArcFamilyPointWithFrames_proof
 -- name    : GlobalTheory.T.existsArcFamilyPointWithFrames_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:28:23.98812+00:00
 -- url     : https://prove2.me/theorems/a5e697d7-e081-545a-b044-a759a41cef48

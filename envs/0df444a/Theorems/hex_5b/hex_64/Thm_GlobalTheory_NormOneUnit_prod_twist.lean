@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_64.Thm_GlobalTheory_NormOneUnit_prod_twist
 -- name    : GlobalTheory.NormOneUnit.prod_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:07.161772+00:00
 -- url     : https://prove2.me/theorems/5b64ce56-9cce-51e1-8e63-112288fd495c

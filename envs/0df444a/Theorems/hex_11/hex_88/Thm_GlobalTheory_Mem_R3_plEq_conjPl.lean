@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_88.Thm_GlobalTheory_Mem_R3_plEq_conjPl
 -- name    : GlobalTheory.Mem.R3.plEq_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:21.767611+00:00
 -- url     : https://prove2.me/theorems/1188bc92-a1f4-5330-ae95-a720b05d44c7

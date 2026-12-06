@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7b.Thm_GlobalTheory_ConstTermSmooth_isSm_of_isConstTermOn
 -- name    : GlobalTheory.ConstTermSmooth.isSm_of_isConstTermOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:07.227947+00:00
 -- url     : https://prove2.me/theorems/bb7b58b5-4026-5505-bf81-f8332bb5d3ed

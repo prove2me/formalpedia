@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e2.Thm_GlobalTheory_BigNZ_match_pure
 -- name    : GlobalTheory.BigNZ.match_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:04:17.684951+00:00
 -- url     : https://prove2.me/theorems/7fe2c7ba-88d3-527f-8d13-90162d929b4e

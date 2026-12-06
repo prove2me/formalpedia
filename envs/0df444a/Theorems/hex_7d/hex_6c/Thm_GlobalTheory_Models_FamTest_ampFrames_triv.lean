@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6c.Thm_GlobalTheory_Models_FamTest_ampFrames_triv
 -- name    : GlobalTheory.Models.FamTest.ampFrames_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:16:38.083814+00:00
 -- url     : https://prove2.me/theorems/7d6c0cfe-0dfe-5a16-af7a-b354c9e1a029

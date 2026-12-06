@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_04.Thm_GlobalTheory_T_twistIndexData_representative_dependsOnDoubleCoset
 -- name    : GlobalTheory.T.twistIndexData_representative_dependsOnDoubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:48.393698+00:00
 -- url     : https://prove2.me/theorems/8a048d3f-2ea5-514a-845d-a30a9c7b0e44

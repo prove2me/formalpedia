@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7c.Thm_GlobalTheory_CompanionTheory_UnipLevel_unip_level
 -- name    : GlobalTheory.CompanionTheory.UnipLevel.unip_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:35.581084+00:00
 -- url     : https://prove2.me/theorems/837c33e7-9ca2-55e0-943c-3d8b27af45ce

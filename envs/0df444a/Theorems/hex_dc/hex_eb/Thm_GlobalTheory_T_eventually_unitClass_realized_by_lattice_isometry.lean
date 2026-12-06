@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_eb.Thm_GlobalTheory_T_eventually_unitClass_realized_by_lattice_isometry
 -- name    : GlobalTheory.T.eventually_unitClass_realized_by_lattice_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:33.752479+00:00
 -- url     : https://prove2.me/theorems/dceb40d8-01e3-5726-9c34-a5905d3673fc

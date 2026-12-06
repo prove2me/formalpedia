@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_dd.Thm_GlobalTheory_ChainTheta_stepC_ok_deg
 -- name    : GlobalTheory.ChainTheta.stepC_ok_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:56:33.237337+00:00
 -- url     : https://prove2.me/theorems/dadd0915-5d38-530a-a0af-4ccea6efa053

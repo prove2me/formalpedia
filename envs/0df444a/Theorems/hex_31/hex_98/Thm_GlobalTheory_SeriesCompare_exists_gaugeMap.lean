@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_GlobalTheory_SeriesCompare_exists_gaugeMap
 -- name    : GlobalTheory.SeriesCompare.exists_gaugeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:09.128917+00:00
 -- url     : https://prove2.me/theorems/3198bc2b-c17e-5a0a-9e91-37f25ab94cda

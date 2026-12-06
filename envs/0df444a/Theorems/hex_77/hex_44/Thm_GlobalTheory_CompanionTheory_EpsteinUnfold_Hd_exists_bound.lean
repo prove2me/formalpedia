@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_44.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_exists_bound
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:53:27.584481+00:00
 -- url     : https://prove2.me/theorems/7744e1ec-ebac-58d8-b2d6-94d556618731

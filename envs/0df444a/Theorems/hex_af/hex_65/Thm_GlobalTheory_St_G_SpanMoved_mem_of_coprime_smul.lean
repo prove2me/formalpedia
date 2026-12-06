@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_65.Thm_GlobalTheory_St_G_SpanMoved_mem_of_coprime_smul
 -- name    : GlobalTheory.St.G.SpanMoved.mem_of_coprime_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:17:27.239928+00:00
 -- url     : https://prove2.me/theorems/af655b73-437e-59d5-9684-9b75d74c720c

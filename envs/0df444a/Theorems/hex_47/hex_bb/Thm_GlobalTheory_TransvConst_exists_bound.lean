@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bb.Thm_GlobalTheory_TransvConst_exists_bound
 -- name    : GlobalTheory.TransvConst.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:53:35.942345+00:00
 -- url     : https://prove2.me/theorems/47bba7bf-b39e-58e6-8674-255cbce976f4

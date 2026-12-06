@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f2.Thm_GlobalTheory_IdemModTwo_fj_mul_mem
 -- name    : GlobalTheory.IdemModTwo.fj_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:10:43.311133+00:00
 -- url     : https://prove2.me/theorems/41f2fb0e-52b1-59bb-b682-777d4d7f8376

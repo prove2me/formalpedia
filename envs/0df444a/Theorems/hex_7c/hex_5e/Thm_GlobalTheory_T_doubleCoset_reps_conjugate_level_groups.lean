@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5e.Thm_GlobalTheory_T_doubleCoset_reps_conjugate_level_groups
 -- name    : GlobalTheory.T.doubleCoset_reps_conjugate_level_groups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:57.57753+00:00
 -- url     : https://prove2.me/theorems/7c5e5007-4139-5bd5-9fb2-58f9b5ca4fce

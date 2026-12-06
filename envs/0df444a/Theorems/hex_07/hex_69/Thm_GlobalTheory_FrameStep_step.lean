@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_69.Thm_GlobalTheory_FrameStep_step
 -- name    : GlobalTheory.FrameStep.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:58:56.740516+00:00
 -- url     : https://prove2.me/theorems/07698938-1b9b-57d5-a642-e41cee6979d5

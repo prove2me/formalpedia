@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c1.Thm_PositivityTheory_ThKF0_exists_isEvS
 -- name    : PositivityTheory.ThKF0.exists_isEvS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:42.229685+00:00
 -- url     : https://prove2.me/theorems/4dc18670-d6c8-51d2-bb22-c468ef450ef5

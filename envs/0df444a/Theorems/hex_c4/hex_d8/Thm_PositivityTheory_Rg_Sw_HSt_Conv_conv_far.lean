@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d8.Thm_PositivityTheory_Rg_Sw_HSt_Conv_conv_far
 -- name    : PositivityTheory.Rg.Sw.HSt.Conv.conv_far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:01:33.708799+00:00
 -- url     : https://prove2.me/theorems/c4d85190-4f2b-52c0-a414-4f7213baa0e1

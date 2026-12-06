@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ba.Thm_GlobalTheory_SquareComm_dRho_mem_algF
 -- name    : GlobalTheory.SquareComm.dRho_mem_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:04:09.700497+00:00
 -- url     : https://prove2.me/theorems/68ba4550-d26d-5d6a-949f-ba64de0e5e88

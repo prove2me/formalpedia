@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_96.Thm_GlobalTheory_T_ambient_conditions_at_good
 -- name    : GlobalTheory.T.ambient_conditions_at_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:36.149479+00:00
 -- url     : https://prove2.me/theorems/25964293-9976-5767-87ce-e4f1c7a72532

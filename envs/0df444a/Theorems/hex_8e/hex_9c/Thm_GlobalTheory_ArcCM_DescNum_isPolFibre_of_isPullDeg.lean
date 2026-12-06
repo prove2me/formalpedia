@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9c.Thm_GlobalTheory_ArcCM_DescNum_isPolFibre_of_isPullDeg
 -- name    : GlobalTheory.ArcCM.DescNum.isPolFibre_of_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:56.843274+00:00
 -- url     : https://prove2.me/theorems/8e9c9da2-c464-5496-b957-602709bcb19c

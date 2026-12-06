@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_99.Thm_GlobalTheory_T_linearMapChainComposite_update_add
 -- name    : GlobalTheory.T.linearMapChainComposite_update_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:25.373059+00:00
 -- url     : https://prove2.me/theorems/db991508-35f0-52b3-b52b-ff79401142e1

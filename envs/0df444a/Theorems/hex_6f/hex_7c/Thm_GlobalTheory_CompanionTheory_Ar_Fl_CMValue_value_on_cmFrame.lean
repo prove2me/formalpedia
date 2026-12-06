@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_Fl_CMValue_value_on_cmFrame
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.CMValue.value_on_cmFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:05:20.941067+00:00
 -- url     : https://prove2.me/theorems/6f7ce634-bef6-5caa-90db-a2170c9664e9

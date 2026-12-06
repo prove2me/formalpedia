@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2e.Thm_GlobalTheory_T_twistCharacter_ramified_at_conductor_trivial_above_l
 -- name    : GlobalTheory.T.twistCharacter_ramified_at_conductor_trivial_above_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:07:20.429602+00:00
 -- url     : https://prove2.me/theorems/9d2e3a75-fca3-5c61-b34b-0b1846fc9dd6

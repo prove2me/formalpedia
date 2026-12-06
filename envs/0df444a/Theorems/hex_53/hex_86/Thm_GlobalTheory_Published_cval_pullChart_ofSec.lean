@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_86.Thm_GlobalTheory_Published_cval_pullChart_ofSec
 -- name    : GlobalTheory.Published.cval_pullChart_ofSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:42.685934+00:00
 -- url     : https://prove2.me/theorems/53865958-0660-5b75-9a99-19777cd5d32f

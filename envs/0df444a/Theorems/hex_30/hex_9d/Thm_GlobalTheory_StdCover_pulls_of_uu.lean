@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9d.Thm_GlobalTheory_StdCover_pulls_of_uu
 -- name    : GlobalTheory.StdCover.pulls_of_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:36.762708+00:00
 -- url     : https://prove2.me/theorems/309d2d5c-b9f3-52bc-a6fb-c1baf724c788

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_32.Thm_GlobalTheory_T_weil_formula_besselNormSq_bruhatProduct
 -- name    : GlobalTheory.T.weil_formula_besselNormSq_bruhatProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:23.041202+00:00
 -- url     : https://prove2.me/theorems/4532af31-f408-5585-97f6-7eadcb1307de

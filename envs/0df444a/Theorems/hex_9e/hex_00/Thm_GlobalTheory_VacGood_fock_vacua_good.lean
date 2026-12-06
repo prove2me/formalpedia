@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_00.Thm_GlobalTheory_VacGood_fock_vacua_good
 -- name    : GlobalTheory.VacGood.fock_vacua_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:44:53.040598+00:00
 -- url     : https://prove2.me/theorems/9e001c61-e941-5d00-99a9-f0d811ef1219

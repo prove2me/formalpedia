@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_UAut_isAutOn_add_smul
 -- name    : GlobalTheory.UAut.isAutOn_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:58:02.912244+00:00
 -- url     : https://prove2.me/theorems/00cb224c-656e-5a38-b105-a8008f4fdea0

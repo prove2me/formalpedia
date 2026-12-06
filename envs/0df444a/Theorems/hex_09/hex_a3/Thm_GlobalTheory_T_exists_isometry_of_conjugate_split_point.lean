@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a3.Thm_GlobalTheory_T_exists_isometry_of_conjugate_split_point
 -- name    : GlobalTheory.T.exists_isometry_of_conjugate_split_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:38.752846+00:00
 -- url     : https://prove2.me/theorems/09a30257-a5b9-5674-97d1-ece7b0f3f690

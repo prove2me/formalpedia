@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4e.Thm_GlobalTheory_AdSpan_BddForms_fg_of_mem_lats
 -- name    : GlobalTheory.AdSpan.BddForms.fg_of_mem_lats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:26.524628+00:00
 -- url     : https://prove2.me/theorems/5e4e4710-f141-5b52-adfb-30a1bf6352e8

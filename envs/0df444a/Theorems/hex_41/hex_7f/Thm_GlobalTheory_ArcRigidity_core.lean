@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_GlobalTheory_ArcRigidity_core
 -- name    : GlobalTheory.ArcRigidity.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:35:08.572177+00:00
 -- url     : https://prove2.me/theorems/417f3b6b-a0ec-50c5-9483-4d006201a0ce

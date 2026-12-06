@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ca.Thm_GlobalTheory_T_invariant_sphericalCoefficient_eq_zero_or_zonal
 -- name    : GlobalTheory.T.invariant_sphericalCoefficient_eq_zero_or_zonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:14:13.895439+00:00
 -- url     : https://prove2.me/theorems/5ccab451-c9eb-562f-8686-98565e8b62fb

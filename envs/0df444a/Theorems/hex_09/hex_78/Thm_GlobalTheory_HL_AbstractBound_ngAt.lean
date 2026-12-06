@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_78.Thm_GlobalTheory_HL_AbstractBound_ngAt
 -- name    : GlobalTheory.HL.AbstractBound.ngAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:04:44.703641+00:00
 -- url     : https://prove2.me/theorems/09781762-803d-42ad-9251-1481fe578bda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e9.Thm_GlobalTheory_T_symmetric_torsion_translate_section_nu_nonneg
 -- name    : GlobalTheory.T.symmetric_torsion_translate_section_nu_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:09.485235+00:00
 -- url     : https://prove2.me/theorems/33e90406-dd83-5b22-9b0a-058161e73383

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e9.Thm_GlobalTheory_SlopeRec_uOne_gap
 -- name    : GlobalTheory.SlopeRec.uOne_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:44.773014+00:00
 -- url     : https://prove2.me/theorems/b0e9b189-991e-558a-947d-9e9e5d4e9e03

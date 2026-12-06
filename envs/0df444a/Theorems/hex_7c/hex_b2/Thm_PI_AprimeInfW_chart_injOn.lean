@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b2.Thm_PI_AprimeInfW_chart_injOn
 -- name    : PI.AprimeInfW.chart_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:01:09.03053+00:00
 -- url     : https://prove2.me/theorems/7cb2fe63-cb2f-55ef-a44c-ba5dfd5046fb

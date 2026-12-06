@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_14.Thm_GlobalTheory_FormalPic_FLB_lb_iso_pull
 -- name    : GlobalTheory.FormalPic.FLB.lb_iso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:10.582418+00:00
 -- url     : https://prove2.me/theorems/af14d2da-fca6-5516-81a3-7e94b2c0a821

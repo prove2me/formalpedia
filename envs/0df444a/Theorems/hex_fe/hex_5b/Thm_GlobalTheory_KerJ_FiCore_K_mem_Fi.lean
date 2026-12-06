@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5b.Thm_GlobalTheory_KerJ_FiCore_K_mem_Fi
 -- name    : GlobalTheory.KerJ.FiCore.K_mem_Fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:50.919582+00:00
 -- url     : https://prove2.me/theorems/fe5bee90-bcd9-524b-9661-bee1c7e5860f

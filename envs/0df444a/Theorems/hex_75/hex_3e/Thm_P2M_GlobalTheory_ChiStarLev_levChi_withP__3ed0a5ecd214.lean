@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3e.Thm_P2M_GlobalTheory_ChiStarLev_levChi_withP__3ed0a5ecd214
 -- name    : P2M_GlobalTheory_ChiStarLev_levChi_withP__3ed0a5ecd214
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:37.0972+00:00
 -- url     : https://prove2.me/theorems/753e6c93-3d63-5aac-b1e3-6b9e127f034d

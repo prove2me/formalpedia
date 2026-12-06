@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ea.Thm_GlobalTheory_KapVal_norm_kappa_sq_mul_det
 -- name    : GlobalTheory.KapVal.norm_kappa_sq_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:21:16.123038+00:00
 -- url     : https://prove2.me/theorems/e0eae2a2-2b02-50f6-90c3-0da3c7cdc9ce

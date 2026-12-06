@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_17.Thm_GlobalTheory_RootExch_PosLinear_moveL_add
 -- name    : GlobalTheory.RootExch.PosLinear.moveL_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:21:12.044831+00:00
 -- url     : https://prove2.me/theorems/9417de4d-1045-5222-bbc9-83bd114336f0

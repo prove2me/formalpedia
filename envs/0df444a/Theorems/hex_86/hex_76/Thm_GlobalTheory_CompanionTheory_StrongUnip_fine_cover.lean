@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_76.Thm_GlobalTheory_CompanionTheory_StrongUnip_fine_cover
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.fine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:45.869436+00:00
 -- url     : https://prove2.me/theorems/8676660b-85dd-57ed-b5de-34f046015c4a

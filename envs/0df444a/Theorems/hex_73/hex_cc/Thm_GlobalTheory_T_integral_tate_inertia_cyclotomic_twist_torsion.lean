@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cc.Thm_GlobalTheory_T_integral_tate_inertia_cyclotomic_twist_torsion
 -- name    : GlobalTheory.T.integral_tate_inertia_cyclotomic_twist_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:44:36.830858+00:00
 -- url     : https://prove2.me/theorems/73cc9075-9034-50a0-8cf0-a3c5403cd13b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_66.Thm_GlobalTheory_T_wachSaturation_image_free_and_spans
 -- name    : GlobalTheory.T.wachSaturation_image_free_and_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:07.798086+00:00
 -- url     : https://prove2.me/theorems/e2668700-83a2-5c9f-accf-b8fc6959dee5

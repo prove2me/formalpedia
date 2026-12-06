@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fa.Thm_GlobalTheory_T_majorantLength_moments_amplitudes_largeGap
 -- name    : GlobalTheory.T.majorantLength_moments_amplitudes_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:20:05.365168+00:00
 -- url     : https://prove2.me/theorems/20fa98ca-570f-5f86-9392-c2cdf13225f8

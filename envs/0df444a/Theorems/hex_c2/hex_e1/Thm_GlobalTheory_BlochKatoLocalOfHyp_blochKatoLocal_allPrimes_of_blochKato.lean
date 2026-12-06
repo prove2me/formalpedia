@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e1.Thm_GlobalTheory_BlochKatoLocalOfHyp_blochKatoLocal_allPrimes_of_blochKato
 -- name    : GlobalTheory.BlochKatoLocalOfHyp.blochKatoLocal_allPrimes_of_blochKato
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:40.60121+00:00
 -- url     : https://prove2.me/theorems/c2e1079c-d874-5f95-9378-b8893fb1c593

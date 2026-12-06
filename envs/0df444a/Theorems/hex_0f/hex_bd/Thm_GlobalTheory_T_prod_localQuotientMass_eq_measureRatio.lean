@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bd.Thm_GlobalTheory_T_prod_localQuotientMass_eq_measureRatio
 -- name    : GlobalTheory.T.prod_localQuotientMass_eq_measureRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:56.890666+00:00
 -- url     : https://prove2.me/theorems/0fbda410-00be-5195-a823-42ff84c415ba

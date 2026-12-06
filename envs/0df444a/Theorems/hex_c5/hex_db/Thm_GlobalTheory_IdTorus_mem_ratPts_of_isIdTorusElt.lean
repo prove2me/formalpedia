@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_db.Thm_GlobalTheory_IdTorus_mem_ratPts_of_isIdTorusElt
 -- name    : GlobalTheory.IdTorus.mem_ratPts_of_isIdTorusElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:58.542858+00:00
 -- url     : https://prove2.me/theorems/c5db0eff-4328-5782-9ea3-3f3a427aaea7

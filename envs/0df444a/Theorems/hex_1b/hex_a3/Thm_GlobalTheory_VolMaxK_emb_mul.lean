@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a3.Thm_GlobalTheory_VolMaxK_emb_mul
 -- name    : GlobalTheory.VolMaxK.emb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:46.217782+00:00
 -- url     : https://prove2.me/theorems/1ba3eb3a-fd19-5d44-acbe-4cadccf5aae8

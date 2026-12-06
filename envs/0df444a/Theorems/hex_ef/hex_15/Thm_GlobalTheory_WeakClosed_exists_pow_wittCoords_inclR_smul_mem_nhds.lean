@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_15.Thm_GlobalTheory_WeakClosed_exists_pow_wittCoords_inclR_smul_mem_nhds
 -- name    : GlobalTheory.WeakClosed.exists_pow_wittCoords_inclR_smul_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:54:47.469048+00:00
 -- url     : https://prove2.me/theorems/ef157e8d-03f7-5c93-9138-35eb238b02cb

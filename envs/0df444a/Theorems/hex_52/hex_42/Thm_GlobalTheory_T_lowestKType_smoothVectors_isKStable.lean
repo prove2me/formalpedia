@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_42.Thm_GlobalTheory_T_lowestKType_smoothVectors_isKStable
 -- name    : GlobalTheory.T.lowestKType_smoothVectors_isKStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:00.657258+00:00
 -- url     : https://prove2.me/theorems/524277ef-1480-5468-92a0-267ead6b1cf0

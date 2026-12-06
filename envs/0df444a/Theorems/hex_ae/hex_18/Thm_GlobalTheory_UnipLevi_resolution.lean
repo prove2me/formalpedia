@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_18.Thm_GlobalTheory_UnipLevi_resolution
 -- name    : GlobalTheory.UnipLevi.resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:55:24.138513+00:00
 -- url     : https://prove2.me/theorems/ae18612b-04f6-55c3-aaa8-90c51a6ef39b

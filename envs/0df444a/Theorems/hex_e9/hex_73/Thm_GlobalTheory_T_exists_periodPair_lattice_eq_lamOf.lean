@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_73.Thm_GlobalTheory_T_exists_periodPair_lattice_eq_lamOf
 -- name    : GlobalTheory.T.exists_periodPair_lattice_eq_lamOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:10.072603+00:00
 -- url     : https://prove2.me/theorems/e97391a4-15a8-560a-8e00-cf8119609381

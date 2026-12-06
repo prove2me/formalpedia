@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_GlobalTheory_T_lower_bound_at_frames_family_with_scaled_thetaRules
 -- name    : GlobalTheory.T.lower_bound_at_frames_family_with_scaled_thetaRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:10.756772+00:00
 -- url     : https://prove2.me/theorems/588db06b-9fe7-5ea6-bdd4-f47269e52697

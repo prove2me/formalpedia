@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7f.Thm_GlobalTheory_CosToCoset_sub_mem_hatMx
 -- name    : GlobalTheory.CosToCoset.sub_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:05.611609+00:00
 -- url     : https://prove2.me/theorems/cc7f7298-7dfa-577b-8663-7b80a4184d19

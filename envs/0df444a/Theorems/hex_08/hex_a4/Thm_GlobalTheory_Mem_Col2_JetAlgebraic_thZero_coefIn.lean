@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a4.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_thZero_coefIn
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.thZero_coefIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:34.674726+00:00
 -- url     : https://prove2.me/theorems/08a4b5ee-6eb5-5931-9f22-d42558f7c8d5

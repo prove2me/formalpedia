@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a3.Thm_GlobalTheory_UU_OneDim_expF_one_dim
 -- name    : GlobalTheory.UU.OneDim.expF_one_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:50:09.484655+00:00
 -- url     : https://prove2.me/theorems/6fa3764c-149a-5e76-ac46-17ebee4ab669

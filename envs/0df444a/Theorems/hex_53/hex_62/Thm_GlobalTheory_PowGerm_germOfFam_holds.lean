@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_62.Thm_GlobalTheory_PowGerm_germOfFam_holds
 -- name    : GlobalTheory.PowGerm.germOfFam_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:50:39.694563+00:00
 -- url     : https://prove2.me/theorems/5362a6b5-c24b-5884-9fae-2b3038c6d5ff

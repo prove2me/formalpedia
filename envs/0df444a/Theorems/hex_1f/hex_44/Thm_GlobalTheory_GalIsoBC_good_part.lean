@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_44.Thm_GlobalTheory_GalIsoBC_good_part
 -- name    : GlobalTheory.GalIsoBC.good_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:25.441576+00:00
 -- url     : https://prove2.me/theorems/1f44892e-eafe-5f07-8601-1b618a78ee52

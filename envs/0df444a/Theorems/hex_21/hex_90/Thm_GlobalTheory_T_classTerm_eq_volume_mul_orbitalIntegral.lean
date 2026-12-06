@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_90.Thm_GlobalTheory_T_classTerm_eq_volume_mul_orbitalIntegral
 -- name    : GlobalTheory.T.classTerm_eq_volume_mul_orbitalIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:39:20.011456+00:00
 -- url     : https://prove2.me/theorems/219033ed-1c63-5aab-80d0-5e89d8707a1d

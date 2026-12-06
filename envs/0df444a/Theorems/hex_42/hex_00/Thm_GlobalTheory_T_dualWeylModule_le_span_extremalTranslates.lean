@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_00.Thm_GlobalTheory_T_dualWeylModule_le_span_extremalTranslates
 -- name    : GlobalTheory.T.dualWeylModule_le_span_extremalTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:16.692822+00:00
 -- url     : https://prove2.me/theorems/4200cc80-0805-576c-afb2-9a42e449629c

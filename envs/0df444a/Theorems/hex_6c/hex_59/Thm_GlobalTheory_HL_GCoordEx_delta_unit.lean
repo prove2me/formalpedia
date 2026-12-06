@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_59.Thm_GlobalTheory_HL_GCoordEx_delta_unit
 -- name    : GlobalTheory.HL.GCoordEx.delta_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:26.490694+00:00
 -- url     : https://prove2.me/theorems/6c599d81-ff45-5c50-b581-9ae6a8fbd089

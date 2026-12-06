@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d0.Thm_GlobalTheory_ConjAtPlace_lt_one_of_continuous
 -- name    : GlobalTheory.ConjAtPlace.lt_one_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:08.198668+00:00
 -- url     : https://prove2.me/theorems/87d0fdaa-02ea-57ec-8d4c-7a182ae1c7ec

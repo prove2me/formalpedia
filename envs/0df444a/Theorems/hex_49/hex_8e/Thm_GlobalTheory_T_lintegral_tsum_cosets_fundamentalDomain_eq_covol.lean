@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8e.Thm_GlobalTheory_T_lintegral_tsum_cosets_fundamentalDomain_eq_covol
 -- name    : GlobalTheory.T.lintegral_tsum_cosets_fundamentalDomain_eq_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:33.532633+00:00
 -- url     : https://prove2.me/theorems/498e03cd-5ada-55c5-824a-9fea868bd075

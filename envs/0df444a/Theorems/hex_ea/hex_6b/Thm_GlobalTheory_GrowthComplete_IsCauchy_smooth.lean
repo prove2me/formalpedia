@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6b.Thm_GlobalTheory_GrowthComplete_IsCauchy_smooth
 -- name    : GlobalTheory.GrowthComplete.IsCauchy.smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:09.739579+00:00
 -- url     : https://prove2.me/theorems/ea6bce3f-9d49-57af-a3b7-314933db8865

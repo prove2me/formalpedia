@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e0.Thm_GlobalTheory_LevelActAnyField_cong_of_princ
 -- name    : GlobalTheory.LevelActAnyField.cong_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:37.72731+00:00
 -- url     : https://prove2.me/theorems/8ce0b57a-af44-598f-9b0e-12759028768b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_21.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_exists_quad
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.exists_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:32.961969+00:00
 -- url     : https://prove2.me/theorems/c02130b1-1407-5b0a-9439-4324ae5f751c

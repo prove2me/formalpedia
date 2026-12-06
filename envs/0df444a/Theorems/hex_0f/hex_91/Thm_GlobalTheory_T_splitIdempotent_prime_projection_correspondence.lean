@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_91.Thm_GlobalTheory_T_splitIdempotent_prime_projection_correspondence
 -- name    : GlobalTheory.T.splitIdempotent_prime_projection_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:57.188986+00:00
 -- url     : https://prove2.me/theorems/0f91e1ab-a065-53c0-b50b-9931e6df02ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3b.Thm_GlobalTheory_CompanionTheory_GE_Krull_stalk_over_isoLocus
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.stalk_over_isoLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:05:47.185852+00:00
 -- url     : https://prove2.me/theorems/9b3b330a-b6da-5087-99a1-7be317037a75

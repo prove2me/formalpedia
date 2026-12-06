@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ac.Thm_GlobalTheory_energy_bound_gfPow_smul_comp_polyOp
 -- name    : GlobalTheory.energy_bound_gfPow_smul_comp_polyOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:11:03.642228+00:00
 -- url     : https://prove2.me/theorems/b9acfd7f-c5bd-58d8-bcd5-0b5787d83732

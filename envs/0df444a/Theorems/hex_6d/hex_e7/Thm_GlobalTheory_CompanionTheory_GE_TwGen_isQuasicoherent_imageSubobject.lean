@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e7.Thm_GlobalTheory_CompanionTheory_GE_TwGen_isQuasicoherent_imageSubobject
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.isQuasicoherent_imageSubobject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:47.482849+00:00
 -- url     : https://prove2.me/theorems/6de7dcb0-be76-57da-860b-cea5fd5ac737

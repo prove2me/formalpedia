@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_60.Thm_QAlgorithms_Papers_Independent_Intakethird100_P85_residue_ringHom
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P85.residue_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:19:38.768942+00:00
 -- url     : https://prove2.me/theorems/9360140a-d9c9-4429-aabe-25c59e260552

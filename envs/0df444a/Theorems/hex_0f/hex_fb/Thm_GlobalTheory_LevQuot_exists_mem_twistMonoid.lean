@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fb.Thm_GlobalTheory_LevQuot_exists_mem_twistMonoid
 -- name    : GlobalTheory.LevQuot.exists_mem_twistMonoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:29:27.753956+00:00
 -- url     : https://prove2.me/theorems/0ffbd600-53d6-5df9-8bb4-c7820a6a009f

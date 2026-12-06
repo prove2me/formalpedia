@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1d.Thm_GlobalTheory_ShellU_relIndex_anti_eq_fix
 -- name    : GlobalTheory.ShellU.relIndex_anti_eq_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:54:16.688141+00:00
 -- url     : https://prove2.me/theorems/911d2892-468d-57c9-8153-e6ae7f04ecd1

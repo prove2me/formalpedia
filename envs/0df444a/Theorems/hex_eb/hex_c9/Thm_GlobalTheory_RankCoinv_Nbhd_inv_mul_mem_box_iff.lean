@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c9.Thm_GlobalTheory_RankCoinv_Nbhd_inv_mul_mem_box_iff
 -- name    : GlobalTheory.RankCoinv.Nbhd.inv_mul_mem_box_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:05.044473+00:00
 -- url     : https://prove2.me/theorems/ebc95278-1ed9-540e-bada-9c383b107e37

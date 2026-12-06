@@ -3219,22 +3219,22 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.circuitGate_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.columnOperation_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.columnReduction", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.conjugation_norm_formulas", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.conjugation_norm_formulas", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.controlledGates_oneAncilla", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.determinantOne_noAncilla", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.exactSynthesis", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.integerNorm_weight", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.integralElements", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.leastExponent_irreducible", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.integerNorm_weight", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.integralElements", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.leastExponent_irreducible", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.matrixDecomposition", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.matrixOperation_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.operator_count", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.residue_divisibility", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.residue_divisibility", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.residue_reducibility", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.residue_ringHom", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.residue_ringHom", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.rowReduction", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.synthesisRings_equal", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.unitScalar_eighthRoot", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.synthesisRings_equal", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P85.unitScalar_eighthRoot", "child": "QAlgorithms_Papers_Independent_Intakethird100_P85", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P88.corollary3", "child": "QAlgorithms_Papers_Independent_Intakethird100_P88", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P88.lemma20", "child": "QAlgorithms_Papers_Independent_Intakethird100_P88", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P88.remark32", "child": "QAlgorithms_Papers_Independent_Intakethird100_P88", "via": ["statement"]}

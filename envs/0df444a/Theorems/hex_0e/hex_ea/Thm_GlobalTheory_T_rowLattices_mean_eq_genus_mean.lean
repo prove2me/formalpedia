@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ea.Thm_GlobalTheory_T_rowLattices_mean_eq_genus_mean
 -- name    : GlobalTheory.T.rowLattices_mean_eq_genus_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:16.025172+00:00
 -- url     : https://prove2.me/theorems/0eea291c-215e-5a86-8d85-5a8fed03faa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ad.Thm_GlobalTheory_Per_ThetaAut_theta_aut
 -- name    : GlobalTheory.Per.ThetaAut.theta_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:55.316739+00:00
 -- url     : https://prove2.me/theorems/00ad8131-5668-5742-bae8-d3e70a2df361

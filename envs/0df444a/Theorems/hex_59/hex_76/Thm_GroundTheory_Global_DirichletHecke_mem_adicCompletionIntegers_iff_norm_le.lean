@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_76.Thm_GroundTheory_Global_DirichletHecke_mem_adicCompletionIntegers_iff_norm_le
 -- name    : GroundTheory.Global.DirichletHecke.mem_adicCompletionIntegers_iff_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:45.577777+00:00
 -- url     : https://prove2.me/theorems/5976b138-8573-5b46-a82a-c29548288dba

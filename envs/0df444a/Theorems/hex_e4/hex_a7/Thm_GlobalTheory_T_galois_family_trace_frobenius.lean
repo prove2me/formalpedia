@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a7.Thm_GlobalTheory_T_galois_family_trace_frobenius
 -- name    : GlobalTheory.T.galois_family_trace_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:02.959708+00:00
 -- url     : https://prove2.me/theorems/e4a765f4-9415-56f2-9242-71ee6c5d9c7c

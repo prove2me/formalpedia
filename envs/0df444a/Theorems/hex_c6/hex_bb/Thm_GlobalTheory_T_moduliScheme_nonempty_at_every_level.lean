@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bb.Thm_GlobalTheory_T_moduliScheme_nonempty_at_every_level
 -- name    : GlobalTheory.T.moduliScheme_nonempty_at_every_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:10:27.466732+00:00
 -- url     : https://prove2.me/theorems/c6bb82d8-ccf6-5311-9e4f-cfa52f998122

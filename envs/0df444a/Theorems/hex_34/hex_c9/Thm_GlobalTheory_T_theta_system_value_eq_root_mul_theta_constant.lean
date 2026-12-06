@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c9.Thm_GlobalTheory_T_theta_system_value_eq_root_mul_theta_constant
 -- name    : GlobalTheory.T.theta_system_value_eq_root_mul_theta_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:59.985874+00:00
 -- url     : https://prove2.me/theorems/34c91b17-5970-5bb2-8df0-7f08fedb0963

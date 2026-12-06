@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c8.Thm_GlobalTheory_StdUnn_scalData_exists
 -- name    : GlobalTheory.StdUnn.scalData_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:07.763547+00:00
 -- url     : https://prove2.me/theorems/6cc8a2f2-af26-5429-9d63-aca9a31670c3

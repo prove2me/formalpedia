@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4e.Thm_GlobalTheory_T_eq_zero_of_sum_inc_eq_zero_of_sum_dil_eq_zero
 -- name    : GlobalTheory.T.eq_zero_of_sum_inc_eq_zero_of_sum_dil_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:57.523478+00:00
 -- url     : https://prove2.me/theorems/984ec955-7904-59bc-85a4-2a95c365b710

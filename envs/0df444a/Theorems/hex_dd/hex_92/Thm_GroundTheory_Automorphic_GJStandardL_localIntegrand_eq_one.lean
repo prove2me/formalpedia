@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_92.Thm_GroundTheory_Automorphic_GJStandardL_localIntegrand_eq_one
 -- name    : GroundTheory.Automorphic.GJStandardL.localIntegrand_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:45.675036+00:00
 -- url     : https://prove2.me/theorems/dd92eebc-4236-53d6-815d-043e1fec5d54

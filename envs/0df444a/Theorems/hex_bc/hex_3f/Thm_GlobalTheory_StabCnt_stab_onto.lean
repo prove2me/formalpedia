@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3f.Thm_GlobalTheory_StabCnt_stab_onto
 -- name    : GlobalTheory.StabCnt.stab_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:49.56597+00:00
 -- url     : https://prove2.me/theorems/bc3fa78b-db53-5a88-81b8-74f6475d3897

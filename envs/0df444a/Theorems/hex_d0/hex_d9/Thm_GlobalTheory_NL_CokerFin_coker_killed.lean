@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d9.Thm_GlobalTheory_NL_CokerFin_coker_killed
 -- name    : GlobalTheory.NL.CokerFin.coker_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:10:22.54701+00:00
 -- url     : https://prove2.me/theorems/d0d9df25-1192-5fed-8ec4-6c91e070a97a

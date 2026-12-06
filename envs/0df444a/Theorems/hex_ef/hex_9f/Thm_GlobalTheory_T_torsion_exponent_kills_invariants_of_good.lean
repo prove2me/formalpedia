@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9f.Thm_GlobalTheory_T_torsion_exponent_kills_invariants_of_good
 -- name    : GlobalTheory.T.torsion_exponent_kills_invariants_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:02:46.421621+00:00
 -- url     : https://prove2.me/theorems/ef9f065b-4b01-56af-b690-8ca771cb882e

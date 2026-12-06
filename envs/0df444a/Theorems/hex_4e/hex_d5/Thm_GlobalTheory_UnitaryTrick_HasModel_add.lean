@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d5.Thm_GlobalTheory_UnitaryTrick_HasModel_add
 -- name    : GlobalTheory.UnitaryTrick.HasModel.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:13:06.510637+00:00
 -- url     : https://prove2.me/theorems/4ed5b0ad-7149-5c15-b655-29f993ff83a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c9.Thm_GlobalTheory_ThetaDecay_dRho_heisO
 -- name    : GlobalTheory.ThetaDecay.dRho_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:33:43.504936+00:00
 -- url     : https://prove2.me/theorems/6ac99040-a9ae-5d66-975e-a605d5955332

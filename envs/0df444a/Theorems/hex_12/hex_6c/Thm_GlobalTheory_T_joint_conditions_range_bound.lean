@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6c.Thm_GlobalTheory_T_joint_conditions_range_bound
 -- name    : GlobalTheory.T.joint_conditions_range_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:54.638809+00:00
 -- url     : https://prove2.me/theorems/126c3846-7603-55c3-b7e6-192808795ae7

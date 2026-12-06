@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_21.Thm_GlobalTheory_DiffModProd_finprod_modK_localGen
 -- name    : GlobalTheory.DiffModProd.finprod_modK_localGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:14.293885+00:00
 -- url     : https://prove2.me/theorems/31214527-ef97-5700-b995-db35dd9d1972

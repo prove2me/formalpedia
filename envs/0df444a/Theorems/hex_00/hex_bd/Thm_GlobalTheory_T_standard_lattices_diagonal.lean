@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bd.Thm_GlobalTheory_T_standard_lattices_diagonal
 -- name    : GlobalTheory.T.standard_lattices_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:50.433499+00:00
 -- url     : https://prove2.me/theorems/00bd22aa-7f87-5f75-a422-2b927ff6e964

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d2.Thm_GlobalTheory_T_same_row_doubleCoset_inner_data_one_rational_class
 -- name    : GlobalTheory.T.same_row_doubleCoset_inner_data_one_rational_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:24.498855+00:00
 -- url     : https://prove2.me/theorems/e9d28a3c-cda6-5be3-9c13-e9ccca1a3f86

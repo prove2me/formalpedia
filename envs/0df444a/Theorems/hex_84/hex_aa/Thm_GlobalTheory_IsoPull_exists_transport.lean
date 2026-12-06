@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_aa.Thm_GlobalTheory_IsoPull_exists_transport
 -- name    : GlobalTheory.IsoPull.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:12.474948+00:00
 -- url     : https://prove2.me/theorems/84aaf8f0-f177-5d8b-905b-43e14990f8aa

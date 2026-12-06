@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1c.Thm_GlobalTheory_T_integralityFromMetric_of_160_le
 -- name    : GlobalTheory.T.integralityFromMetric_of_160_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:12.88786+00:00
 -- url     : https://prove2.me/theorems/201c1194-dcbf-56d1-9f46-e783b3614b28

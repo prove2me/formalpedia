@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_GlobalTheory_SmallRootCl_norm_one_add_pow_sub_one_le
 -- name    : GlobalTheory.SmallRootCl.norm_one_add_pow_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:24.42573+00:00
 -- url     : https://prove2.me/theorems/14f83e25-7a83-5923-a842-8c0cf7776106

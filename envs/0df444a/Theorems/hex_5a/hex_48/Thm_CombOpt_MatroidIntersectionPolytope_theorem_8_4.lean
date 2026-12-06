@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_48.Thm_CombOpt_MatroidIntersectionPolytope_theorem_8_4
 -- name    : CombOpt.MatroidIntersectionPolytope.theorem_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:42:28.257785+00:00
 -- url     : https://prove2.me/theorems/5a48803e-518f-437e-be95-0ed053431e1c

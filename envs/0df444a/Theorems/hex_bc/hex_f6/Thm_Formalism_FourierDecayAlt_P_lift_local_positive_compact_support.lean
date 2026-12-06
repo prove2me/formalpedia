@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f6.Thm_Formalism_FourierDecayAlt_P_lift_local_positive_compact_support
 -- name    : Formalism.FourierDecayAlt.P.lift_local_positive_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:05:25.817549+00:00
 -- url     : https://prove2.me/theorems/bcf664d2-f754-531f-94d0-0eca87fa14da

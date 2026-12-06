@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_04.Thm_GlobalTheory_HilbertSamuel_Data_IntegralBound_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Data.IntegralBound.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:45:05.571339+00:00
 -- url     : https://prove2.me/theorems/c8042898-9e36-5455-8b82-2dab61fcfcb2

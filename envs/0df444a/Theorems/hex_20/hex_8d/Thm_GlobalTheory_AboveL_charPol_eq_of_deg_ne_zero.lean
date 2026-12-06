@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8d.Thm_GlobalTheory_AboveL_charPol_eq_of_deg_ne_zero
 -- name    : GlobalTheory.AboveL.charPol_eq_of_deg_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:50:05.23873+00:00
 -- url     : https://prove2.me/theorems/208d9af4-107c-50df-aa1d-4f5ddfc6237e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_56.Thm_GlobalTheory_RegSch_Ibp_isFiniteMeasure_autMeasure
 -- name    : GlobalTheory.RegSch.Ibp.isFiniteMeasure_autMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:05:06.729833+00:00
 -- url     : https://prove2.me/theorems/f156aa98-b0be-5c35-8dfb-b325da74c277

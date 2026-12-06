@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5e.Thm_GlobalTheory_St_unitary_fix_acts_on_complement_frame
 -- name    : GlobalTheory.St.unitary_fix_acts_on_complement_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:18:58.345687+00:00
 -- url     : https://prove2.me/theorems/3f5e0c0b-33b1-5e2d-9f46-ba5bbd129ef4

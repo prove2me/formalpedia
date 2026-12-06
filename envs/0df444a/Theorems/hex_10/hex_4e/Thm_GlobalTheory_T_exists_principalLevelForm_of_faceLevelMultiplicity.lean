@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4e.Thm_GlobalTheory_T_exists_principalLevelForm_of_faceLevelMultiplicity
 -- name    : GlobalTheory.T.exists_principalLevelForm_of_faceLevelMultiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:34.870486+00:00
 -- url     : https://prove2.me/theorems/104e9c27-dc86-58a4-9e69-86821578b10f

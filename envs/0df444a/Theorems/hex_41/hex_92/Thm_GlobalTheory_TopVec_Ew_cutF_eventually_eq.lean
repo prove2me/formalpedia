@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_92.Thm_GlobalTheory_TopVec_Ew_cutF_eventually_eq
 -- name    : GlobalTheory.TopVec.Ew_cutF_eventually_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:47.603698+00:00
 -- url     : https://prove2.me/theorems/41927877-e628-5cf3-a04f-a74f34b4825e

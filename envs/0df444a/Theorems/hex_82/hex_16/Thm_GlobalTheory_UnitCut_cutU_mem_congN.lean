@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_16.Thm_GlobalTheory_UnitCut_cutU_mem_congN
 -- name    : GlobalTheory.UnitCut.cutU_mem_congN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:00.809025+00:00
 -- url     : https://prove2.me/theorems/82165ae2-2449-5d9f-a7e7-dd6b38e49356

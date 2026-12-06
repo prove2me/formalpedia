@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_11.Thm_LatentRobust_corollary_2_3
 -- name    : LatentRobust.corollary_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T03:21:48.287182+00:00
 -- url     : https://prove2.me/theorems/0811285f-711b-4c7a-b9a2-8f57cc11c97d

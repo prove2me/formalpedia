@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_18.hex_ee.Thm_GlobalTheory_partI_of_semistableReduction_of_arcFam
+-- name    : GlobalTheory.partI_of_semistableReduction_of_arcFam
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-05T17:49:42.387115+00:00
+-- url     : https://prove2.me/theorems/18eea9e0-612e-5914-b30c-0c12d63cc041
+-- title:
+--   Global Theory: part I of semistable Reduction of arc Fam
+-- statement:
+--   The Global Theory construction uses the part I of semistable Reduction of arc Fam property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ModuliProofs/PartIOfSemistableReductionOfArcFam.lean#L25-L31
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ModuliProofs/PartIOfSemistableReductionOfArcFam.lean#L25-L31
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_5e.hex_b6.Def_Development_AbelianVarietyTheory_Statements_SemistableTorsion_ArcFamSt
+import Definitions.hex_fa.hex_3f.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e
+import Definitions.hex_83.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_EgaHolds
+import Definitions.hex_6c.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModelsOfSemistableReduction
+import Definitions.hex_24.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_UniformisationCompleteDVR
+import Definitions.hex_6d.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelFamiliesExistStatement
+import Definitions.hex_26.hex_05.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LinearUniformisationTriplesTorsionStatement
+import Definitions.hex_64.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_HomExtensionSemiAbelianDiscreteValuationRingStatement
+import Definitions.hex_8b.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModelSystemsJointPropertiesOfLawsStatement
+import Definitions.hex_e2.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement
+import Definitions.hex_6a.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TwistedPrincipalPolarisationSectionsBaseChangeStatement
+import Definitions.hex_27.hex_08.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartIOfSemistableReductionOfArcFam
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory
+
+theorem GlobalTheory.partI_of_semistableReduction_of_arcFam :
+    GlobalTheory.Published.SemistableReductionSt → GlobalTheory.LN.ArcFamSt → PartI := by sorry

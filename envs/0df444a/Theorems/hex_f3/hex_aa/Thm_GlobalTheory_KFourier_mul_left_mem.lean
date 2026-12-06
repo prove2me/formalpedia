@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_aa.Thm_GlobalTheory_KFourier_mul_left_mem
 -- name    : GlobalTheory.KFourier.mul_left_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:38.415071+00:00
 -- url     : https://prove2.me/theorems/f3aa1f6c-7cd8-562b-8250-d756a007c28a

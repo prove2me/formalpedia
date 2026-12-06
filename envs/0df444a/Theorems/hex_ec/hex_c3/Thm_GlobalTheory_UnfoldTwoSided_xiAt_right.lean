@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c3.Thm_GlobalTheory_UnfoldTwoSided_xiAt_right
 -- name    : GlobalTheory.UnfoldTwoSided.xiAt_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:22.309675+00:00
 -- url     : https://prove2.me/theorems/ecc34bbd-3850-56a3-9219-6802ab334b11

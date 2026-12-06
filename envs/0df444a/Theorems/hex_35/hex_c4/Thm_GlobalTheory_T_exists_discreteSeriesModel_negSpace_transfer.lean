@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c4.Thm_GlobalTheory_T_exists_discreteSeriesModel_negSpace_transfer
 -- name    : GlobalTheory.T.exists_discreteSeriesModel_negSpace_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:55.522054+00:00
 -- url     : https://prove2.me/theorems/35c49826-963c-5912-9562-ec2608cf8e53

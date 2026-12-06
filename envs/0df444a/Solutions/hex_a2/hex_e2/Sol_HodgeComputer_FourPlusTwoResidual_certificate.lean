@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HodgeComputer.FourPlusTwoResidual.certificate
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @shivm
 -- created : 2026-11-07T03:58:35.427735+00:00
 -- url     : https://prove2.me/submissions/5e2ffc72-9006-4051-9ca4-177defca22f0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2c.hex_12.Thm_HodgeComputer_FourPlusTwoResidual_normalDerivative_relPrime
 import Theorems.hex_14.hex_e3.Thm_HodgeComputer_FourPlusTwoResidual_normalChart_residue_solvable

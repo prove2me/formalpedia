@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6a.Thm_GlobalTheory_AvgProd_avg_prod
 -- name    : GlobalTheory.AvgProd.avg_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:19.365213+00:00
 -- url     : https://prove2.me/theorems/ca6a26a9-a82a-5a78-b23b-72f69fb27fd6

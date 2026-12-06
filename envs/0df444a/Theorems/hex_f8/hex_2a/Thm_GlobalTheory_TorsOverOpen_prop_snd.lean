@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2a.Thm_GlobalTheory_TorsOverOpen_prop_snd
 -- name    : GlobalTheory.TorsOverOpen.prop_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:23.112342+00:00
 -- url     : https://prove2.me/theorems/f82a13cb-8006-5129-9ffe-07094ddf1838

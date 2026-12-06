@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1c.Thm_GlobalTheory_T_isGenericTerm_iff_no_localDefect_baseFrames
 -- name    : GlobalTheory.T.isGenericTerm_iff_no_localDefect_baseFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:08:13.941572+00:00
 -- url     : https://prove2.me/theorems/1a1cde17-9d74-5372-ac3a-f6ccbd1351b7

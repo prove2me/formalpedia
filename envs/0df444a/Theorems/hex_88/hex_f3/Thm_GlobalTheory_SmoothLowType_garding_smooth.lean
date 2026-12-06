@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f3.Thm_GlobalTheory_SmoothLowType_garding_smooth
 -- name    : GlobalTheory.SmoothLowType.garding_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:07.813499+00:00
 -- url     : https://prove2.me/theorems/88f36a44-ee85-5d25-ac5b-a68106fa8d90

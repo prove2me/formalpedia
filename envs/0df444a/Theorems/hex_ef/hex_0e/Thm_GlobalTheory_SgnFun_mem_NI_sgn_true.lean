@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0e.Thm_GlobalTheory_SgnFun_mem_NI_sgn_true
 -- name    : GlobalTheory.SgnFun.mem_NI_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:51.624414+00:00
 -- url     : https://prove2.me/theorems/ef0e24e6-0f47-5c1a-9182-92e3f89d335f

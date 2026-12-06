@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9c.Thm_GlobalTheory_UU_exists_degData_unif_unconditional
 -- name    : GlobalTheory.UU.exists_degData_unif_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:20:05.045222+00:00
 -- url     : https://prove2.me/theorems/959c9f73-dfa9-5cc2-a417-be8935989b44

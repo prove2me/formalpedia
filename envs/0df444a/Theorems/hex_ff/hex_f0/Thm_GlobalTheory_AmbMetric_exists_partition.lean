@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f0.Thm_GlobalTheory_AmbMetric_exists_partition
 -- name    : GlobalTheory.AmbMetric.exists_partition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:27.283074+00:00
 -- url     : https://prove2.me/theorems/fff075ae-4140-5209-bebc-ea6e49228dde

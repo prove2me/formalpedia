@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7f.Thm_FunctorialResolution_EmbeddedResolution_TransportedDivisor_strictTransform_eq_mul_iteratedComap
 -- name    : FunctorialResolution.EmbeddedResolution.TransportedDivisor.strictTransform_eq_mul_iteratedComap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:26.55755+00:00
 -- url     : https://prove2.me/theorems/4c7fece4-4170-5d0a-84e0-5593fd136cb1

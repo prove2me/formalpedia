@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a7.Thm_GlobalTheory_RawLift_Move_termMove
 -- name    : GlobalTheory.RawLift.Move.termMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:35:59.183318+00:00
 -- url     : https://prove2.me/theorems/55a7e73f-bf05-5012-a4c3-39d73272aa59

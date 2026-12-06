@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d4.Thm_GlobalTheory_SumTransIso_sumRt_finset_sum
 -- name    : GlobalTheory.SumTransIso.sumRt_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:22:04.398922+00:00
 -- url     : https://prove2.me/theorems/ced47511-7a1f-5ad3-ab34-11d4009781a3

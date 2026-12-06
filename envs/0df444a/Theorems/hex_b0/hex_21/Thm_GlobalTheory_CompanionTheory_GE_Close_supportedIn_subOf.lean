@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_21.Thm_GlobalTheory_CompanionTheory_GE_Close_supportedIn_subOf
 -- name    : GlobalTheory.CompanionTheory.GE.Close.supportedIn_subOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:42.082386+00:00
 -- url     : https://prove2.me/theorems/b021c411-568d-5574-92c1-e87cb50967d6

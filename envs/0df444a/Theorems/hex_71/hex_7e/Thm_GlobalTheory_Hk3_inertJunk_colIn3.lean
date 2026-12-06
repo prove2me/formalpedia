@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7e.Thm_GlobalTheory_Hk3_inertJunk_colIn3
 -- name    : GlobalTheory.Hk3.inertJunk_colIn3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:25:26.883436+00:00
 -- url     : https://prove2.me/theorems/717eafd2-0d3e-5c44-bb48-ac4b599ca413

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_77.Thm_GlobalTheory_ThK_Dbl_Off_Gen_det
 -- name    : GlobalTheory.ThK.Dbl.Off.Gen.det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:50.187885+00:00
 -- url     : https://prove2.me/theorems/227731c6-e675-55c5-a9e3-63b4545af078

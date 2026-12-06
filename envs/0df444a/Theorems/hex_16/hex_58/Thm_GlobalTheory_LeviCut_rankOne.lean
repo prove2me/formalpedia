@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_58.Thm_GlobalTheory_LeviCut_rankOne
 -- name    : GlobalTheory.LeviCut.rankOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:41.062008+00:00
 -- url     : https://prove2.me/theorems/16585c48-aff8-5519-8dc2-8e80c2857f19

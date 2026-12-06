@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_db.Thm_GlobalTheory_TypeAsm_StabRat_mem_NLam_iff
 -- name    : GlobalTheory.TypeAsm.StabRat.mem_NLam_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:47.283489+00:00
 -- url     : https://prove2.me/theorems/79db292d-9f7b-5cfa-b42a-f779e172f7e5

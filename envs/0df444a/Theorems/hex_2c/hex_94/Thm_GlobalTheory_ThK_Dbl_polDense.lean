@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_94.Thm_GlobalTheory_ThK_Dbl_polDense
 -- name    : GlobalTheory.ThK.Dbl.polDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:11:41.326568+00:00
 -- url     : https://prove2.me/theorems/2c949758-adfb-5c3d-9a13-0a4da3968ba2

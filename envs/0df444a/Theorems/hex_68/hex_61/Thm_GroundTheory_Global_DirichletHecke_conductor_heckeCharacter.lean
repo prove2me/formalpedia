@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_61.Thm_GroundTheory_Global_DirichletHecke_conductor_heckeCharacter
 -- name    : GroundTheory.Global.DirichletHecke.conductor_heckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:24.105995+00:00
 -- url     : https://prove2.me/theorems/6861d70e-9ef6-5080-ab63-eea6dbf88c9f

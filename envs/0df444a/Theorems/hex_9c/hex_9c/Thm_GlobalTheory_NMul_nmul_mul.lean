@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9c.Thm_GlobalTheory_NMul_nmul_mul
 -- name    : GlobalTheory.NMul.nmul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:33:55.070946+00:00
 -- url     : https://prove2.me/theorems/9c9c0fc5-1ba5-569f-805e-f730f6261236

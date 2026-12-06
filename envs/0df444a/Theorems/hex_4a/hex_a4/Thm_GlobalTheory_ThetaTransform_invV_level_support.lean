@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a4.Thm_GlobalTheory_ThetaTransform_invV_level_support
 -- name    : GlobalTheory.ThetaTransform.invV_level_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:00.610407+00:00
 -- url     : https://prove2.me/theorems/4aa48e2c-eee6-5cef-ab2a-b821fc561aa4

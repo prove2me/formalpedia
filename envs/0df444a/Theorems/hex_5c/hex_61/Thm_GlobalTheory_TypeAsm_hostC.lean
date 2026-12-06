@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_61.Thm_GlobalTheory_TypeAsm_hostC
 -- name    : GlobalTheory.TypeAsm.hostC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:39:47.764983+00:00
 -- url     : https://prove2.me/theorems/5c61c23c-2fd8-5ea6-8671-705c20d2ae94

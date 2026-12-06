@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fe.Thm_GlobalTheory_T_okH_inertRationalAdjoint_of_weakCharacterisation_inertJunk
 -- name    : GlobalTheory.T.okH_inertRationalAdjoint_of_weakCharacterisation_inertJunk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:53.871913+00:00
 -- url     : https://prove2.me/theorems/53fe9490-ed4c-5b23-8567-d1fbfe3114fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bb.Thm_GlobalTheory_HkSupComm_keeps_transport
 -- name    : GlobalTheory.HkSupComm.keeps_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:51:37.032251+00:00
 -- url     : https://prove2.me/theorems/ddbb6616-bb55-5e76-b764-5a9ddef27595

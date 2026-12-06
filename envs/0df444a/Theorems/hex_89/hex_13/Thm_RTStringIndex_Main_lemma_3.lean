@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_13.Thm_RTStringIndex_Main_lemma_3
 -- name    : RTStringIndex.Main.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:44:26.194001+00:00
 -- url     : https://prove2.me/theorems/8913009f-2156-4090-b49a-266b6df7f68a

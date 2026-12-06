@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5f.Thm_GlobalTheory_T_lintegral_amplitudeNormSq_bigCell_gap
 -- name    : GlobalTheory.T.lintegral_amplitudeNormSq_bigCell_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:41.308516+00:00
 -- url     : https://prove2.me/theorems/9c5f949a-acd0-5416-bfb2-2bca930e27f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e1.Thm_GlobalTheory_T_uniform_bessel_constant
 -- name    : GlobalTheory.T.uniform_bessel_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:37.352428+00:00
 -- url     : https://prove2.me/theorems/fde1fc86-0b15-50ac-a3e3-a712fabe2e69

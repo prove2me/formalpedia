@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3e.Thm_GlobalTheory_WeightSizes_chart_ball_sizes
 -- name    : GlobalTheory.WeightSizes.chart_ball_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:18.303597+00:00
 -- url     : https://prove2.me/theorems/db3e88ff-a1fb-517b-9b37-508817cc8fdd

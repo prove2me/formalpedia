@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_38.Thm_GlobalTheory_SheafCycle_interNumRed_eq_zero
 -- name    : GlobalTheory.SheafCycle.interNumRed_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:25.815507+00:00
 -- url     : https://prove2.me/theorems/4838c354-8da1-56c6-a5e9-9d7c7d58d1ef

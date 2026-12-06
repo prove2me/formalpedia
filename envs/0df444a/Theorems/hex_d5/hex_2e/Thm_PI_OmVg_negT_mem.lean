@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2e.Thm_PI_OmVg_negT_mem
 -- name    : PI.OmVg.negT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:58:19.233649+00:00
 -- url     : https://prove2.me/theorems/d52e848b-88f8-5bd8-b499-b47a98638cc8

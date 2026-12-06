@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_07.Thm_Formalism_FourierDecayAlt_P_radial_head
 -- name    : Formalism.FourierDecayAlt.P.radial_head
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:38:07.693814+00:00
 -- url     : https://prove2.me/theorems/a0072415-90a3-5c5c-9892-3ae60f6cc0ea

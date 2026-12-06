@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_74.Thm_GlobalTheory_CompanionTheory_GE_TwGen_genHom_map_app
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.genHom_map_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:50:14.634141+00:00
 -- url     : https://prove2.me/theorems/3f74e100-e422-503b-b7f5-1514b93d49ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e1.Thm_GlobalTheory_TorsionModel_exists_integral_points
 -- name    : GlobalTheory.TorsionModel.exists_integral_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:30.362533+00:00
 -- url     : https://prove2.me/theorems/5de1c58a-c8d9-53d4-8185-032aa05ce092

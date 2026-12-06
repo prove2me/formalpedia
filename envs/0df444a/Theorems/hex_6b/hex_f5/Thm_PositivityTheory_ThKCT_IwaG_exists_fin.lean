@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f5.Thm_PositivityTheory_ThKCT_IwaG_exists_fin
 -- name    : PositivityTheory.ThKCT.IwaG.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:56:41.755473+00:00
 -- url     : https://prove2.me/theorems/6bf52485-a171-5e34-9eed-512654b69a24

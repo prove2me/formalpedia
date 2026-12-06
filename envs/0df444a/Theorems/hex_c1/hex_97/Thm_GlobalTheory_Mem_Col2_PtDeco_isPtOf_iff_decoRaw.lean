@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_97.Thm_GlobalTheory_Mem_Col2_PtDeco_isPtOf_iff_decoRaw
 -- name    : GlobalTheory.Mem.Col2.PtDeco.isPtOf_iff_decoRaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:48.904481+00:00
 -- url     : https://prove2.me/theorems/c197ea95-2f82-5a7b-8e19-291e41be7ddc

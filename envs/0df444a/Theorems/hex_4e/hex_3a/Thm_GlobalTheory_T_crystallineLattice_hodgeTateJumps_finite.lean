@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3a.Thm_GlobalTheory_T_crystallineLattice_hodgeTateJumps_finite
 -- name    : GlobalTheory.T.crystallineLattice_hodgeTateJumps_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:32.711327+00:00
 -- url     : https://prove2.me/theorems/4e3a625e-dc0f-55bb-ac60-e4de0411af4e

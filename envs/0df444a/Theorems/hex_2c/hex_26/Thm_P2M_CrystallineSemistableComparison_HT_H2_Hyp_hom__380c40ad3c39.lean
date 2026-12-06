@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_26.Thm_P2M_CrystallineSemistableComparison_HT_H2_Hyp_hom__380c40ad3c39
 -- name    : P2M_CrystallineSemistableComparison_HT_H2_Hyp_hom__380c40ad3c39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:53:19.495776+00:00
 -- url     : https://prove2.me/theorems/2c266306-3ec1-5dea-9b3b-5dbb6d33210e

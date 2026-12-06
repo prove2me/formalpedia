@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a0.Thm_HlawkaSchatten_DiagonalCutoff4Private_real_three_w005
 -- name    : HlawkaSchatten.DiagonalCutoff4Private.real_three_w005
--- status  : Open
+-- status  : Proved
 -- author  : @anteater
 -- created : 2026-10-28T03:33:33.725765+00:00
 -- url     : https://prove2.me/theorems/2fa04c4b-2906-4af2-98b2-6a8c59ff8ceb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_08.Thm_GlobalTheory_T_equivariantIso_transport_cocycles_extensions
 -- name    : GlobalTheory.T.equivariantIso_transport_cocycles_extensions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:30.72334+00:00
 -- url     : https://prove2.me/theorems/6e083019-04fa-5392-88af-1a838ac48511

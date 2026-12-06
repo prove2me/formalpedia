@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ae.Thm_P2M_GlobalTheory_T_stTensor__f9ff8552b94f
 -- name    : P2M_GlobalTheory_T_stTensor__f9ff8552b94f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:52.960485+00:00
 -- url     : https://prove2.me/theorems/a9ae06d1-d86b-57eb-aca0-53a7d66463d1

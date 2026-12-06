@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_eb.Thm_P2M_GlobalTheory_MemLoc_FilSeed_mem_filtration_zero__62453ef02b79
 -- name    : P2M_GlobalTheory_MemLoc_FilSeed_mem_filtration_zero__62453ef02b79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:21.25694+00:00
 -- url     : https://prove2.me/theorems/38ebe895-5883-52fd-b5bb-f823e1d85671

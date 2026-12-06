@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d1.Thm_GlobalTheory_T_basicOperators_polynomialLift_no_inversePower
 -- name    : GlobalTheory.T.basicOperators_polynomialLift_no_inversePower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:09:12.812409+00:00
 -- url     : https://prove2.me/theorems/04d17b39-9f3b-5615-9906-ef6150e49021

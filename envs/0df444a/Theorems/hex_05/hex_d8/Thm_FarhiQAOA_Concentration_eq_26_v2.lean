@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d8.Thm_FarhiQAOA_Concentration_eq_26_v2
 -- name    : FarhiQAOA.Concentration.eq_26_v2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:33:13.964516+00:00
 -- url     : https://prove2.me/theorems/05d89b3e-9e1a-47d5-b94e-24dc488feb4f

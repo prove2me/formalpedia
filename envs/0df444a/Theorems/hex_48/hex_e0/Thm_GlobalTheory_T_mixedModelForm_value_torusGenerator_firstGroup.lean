@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e0.Thm_GlobalTheory_T_mixedModelForm_value_torusGenerator_firstGroup
 -- name    : GlobalTheory.T.mixedModelForm_value_torusGenerator_firstGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:00.539971+00:00
 -- url     : https://prove2.me/theorems/48e0b5b7-9269-57f7-84c7-f2b2194a73cd

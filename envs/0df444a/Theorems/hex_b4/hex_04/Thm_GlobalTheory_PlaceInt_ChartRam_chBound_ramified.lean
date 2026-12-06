@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_04.Thm_GlobalTheory_PlaceInt_ChartRam_chBound_ramified
 -- name    : GlobalTheory.PlaceInt.ChartRam.chBound_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:54.215379+00:00
 -- url     : https://prove2.me/theorems/b4041c6a-36b5-520d-b98f-28c3d3c55554

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_70.Thm_GlobalTheory_GrassModel_TopRead_topCoeff_prod
 -- name    : GlobalTheory.GrassModel.TopRead.topCoeff_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:15.962295+00:00
 -- url     : https://prove2.me/theorems/9c709246-ad1b-55bd-a4cd-279069c87121

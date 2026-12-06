@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_08.Thm_GlobalTheory_UnipMean_topology_NI
 -- name    : GlobalTheory.UnipMean.topology_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:53.756621+00:00
 -- url     : https://prove2.me/theorems/c9088f91-590e-5fd2-81e3-0c14b16c3507

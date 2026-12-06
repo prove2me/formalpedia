@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ee.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_lattice_hypotheses_small
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.lattice_hypotheses_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:41.816776+00:00
 -- url     : https://prove2.me/theorems/66eea268-1ee5-5577-b8c4-68475d762588

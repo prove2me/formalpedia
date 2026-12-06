@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7b.Thm_GlobalTheory_LineGlue_exists_idele_smul_of_local_lines
 -- name    : GlobalTheory.LineGlue.exists_idele_smul_of_local_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:39.821026+00:00
 -- url     : https://prove2.me/theorems/1c7b5f5d-a29c-59c9-881f-4d04150bada8

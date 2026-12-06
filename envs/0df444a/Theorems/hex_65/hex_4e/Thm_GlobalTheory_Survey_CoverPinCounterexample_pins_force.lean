@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4e.Thm_GlobalTheory_Survey_CoverPinCounterexample_pins_force
 -- name    : GlobalTheory.Survey.CoverPinCounterexample.pins_force
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:20:54.971696+00:00
 -- url     : https://prove2.me/theorems/654edd71-0321-561d-893c-b5d16e6a4733

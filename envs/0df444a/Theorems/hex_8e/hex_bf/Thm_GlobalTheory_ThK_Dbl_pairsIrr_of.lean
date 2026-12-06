@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bf.Thm_GlobalTheory_ThK_Dbl_pairsIrr_of
 -- name    : GlobalTheory.ThK.Dbl.pairsIrr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:23.042571+00:00
 -- url     : https://prove2.me/theorems/8ebf7537-6f2d-55b4-8a5a-c4830b1519a3

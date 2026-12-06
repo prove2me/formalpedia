@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_61.Thm_GlobalTheory_TowerCharRead_exists_thetaChrTied
 -- name    : GlobalTheory.TowerCharRead.exists_thetaChrTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:00:06.333349+00:00
 -- url     : https://prove2.me/theorems/24613af4-015a-5246-9908-65d5c3a1be7d

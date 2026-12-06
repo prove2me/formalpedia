@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3f.Thm_GlobalTheory_TameFinitePart_exists_local
 -- name    : GlobalTheory.TameFinitePart.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:13.941743+00:00
 -- url     : https://prove2.me/theorems/7d3fa6ea-505c-5b47-b7f4-6939e256181b

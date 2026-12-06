@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ed.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_infiniteEmbedding_neg_one
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_infiniteEmbedding_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:49.838523+00:00
 -- url     : https://prove2.me/theorems/f3ed31fe-f8fc-5c18-9764-08a40adda1bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8d.Thm_GlobalTheory_exists_eq_of_continuous_quotient_algHom
 -- name    : GlobalTheory.exists_eq_of_continuous_quotient_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:05.030507+00:00
 -- url     : https://prove2.me/theorems/378d6e8a-2a29-501b-8ac3-0e5c49ece000

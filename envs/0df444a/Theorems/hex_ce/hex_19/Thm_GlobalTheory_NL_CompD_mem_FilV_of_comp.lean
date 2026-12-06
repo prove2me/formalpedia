@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_19.Thm_GlobalTheory_NL_CompD_mem_FilV_of_comp
 -- name    : GlobalTheory.NL.CompD.mem_FilV_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:18.243781+00:00
 -- url     : https://prove2.me/theorems/ce192213-ba3c-51fb-8a60-4bc776f8b883

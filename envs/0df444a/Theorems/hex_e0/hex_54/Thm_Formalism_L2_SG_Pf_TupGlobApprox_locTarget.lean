@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_54.Thm_Formalism_L2_SG_Pf_TupGlobApprox_locTarget
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.locTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:28.523337+00:00
 -- url     : https://prove2.me/theorems/e05413c0-7a5d-5efd-a382-e5ff05a9fe23

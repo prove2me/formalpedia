@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a2.Thm_GlobalTheory_T_blochKatoDim_at_auxiliary_prime_places
 -- name    : GlobalTheory.T.blochKatoDim_at_auxiliary_prime_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:07.942486+00:00
 -- url     : https://prove2.me/theorems/1ea2478a-62b5-5eb0-a5f4-41a9e267066b

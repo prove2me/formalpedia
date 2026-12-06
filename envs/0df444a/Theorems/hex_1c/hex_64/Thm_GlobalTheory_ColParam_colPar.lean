@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_64.Thm_GlobalTheory_ColParam_colPar
 -- name    : GlobalTheory.ColParam.colPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:09:07.704023+00:00
 -- url     : https://prove2.me/theorems/1c64dc68-8cda-5880-ac69-24edd61669cc

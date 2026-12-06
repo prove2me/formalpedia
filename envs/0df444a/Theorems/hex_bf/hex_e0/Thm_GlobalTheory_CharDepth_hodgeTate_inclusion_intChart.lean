@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e0.Thm_GlobalTheory_CharDepth_hodgeTate_inclusion_intChart
 -- name    : GlobalTheory.CharDepth.hodgeTate_inclusion_intChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:23.526578+00:00
 -- url     : https://prove2.me/theorems/bfe040c0-e6bf-5141-b749-0023059aa1da

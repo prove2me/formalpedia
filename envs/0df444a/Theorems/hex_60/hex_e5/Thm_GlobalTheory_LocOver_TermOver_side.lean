@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e5.Thm_GlobalTheory_LocOver_TermOver_side
 -- name    : GlobalTheory.LocOver.TermOver.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:49.488138+00:00
 -- url     : https://prove2.me/theorems/60e54027-adb0-514a-b3fc-8a0ea7f99179

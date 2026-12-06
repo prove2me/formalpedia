@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8b.Thm_CompanionTheory_Groth_comm
 -- name    : CompanionTheory.Groth.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:11.030967+00:00
 -- url     : https://prove2.me/theorems/028b62b4-703a-5cf0-98f8-28ee5e3a7130

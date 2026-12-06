@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_51.Thm_GlobalTheory_T_proper_birational_prime_exists
 -- name    : GlobalTheory.T.proper_birational_prime_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:17:06.563142+00:00
 -- url     : https://prove2.me/theorems/a2514ccb-c1a8-5970-ae18-a78bbb0c24b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_84.Thm_GlobalTheory_StabCnt_corr_exists
 -- name    : GlobalTheory.StabCnt.corr_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:12.326614+00:00
 -- url     : https://prove2.me/theorems/30849ea6-31d9-5fee-a254-61ae9718e7bc

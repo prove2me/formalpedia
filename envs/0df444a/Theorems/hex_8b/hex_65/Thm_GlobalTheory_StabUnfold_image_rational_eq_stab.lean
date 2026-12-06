@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_65.Thm_GlobalTheory_StabUnfold_image_rational_eq_stab
 -- name    : GlobalTheory.StabUnfold.image_rational_eq_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:36.019336+00:00
 -- url     : https://prove2.me/theorems/8b654c73-aa6f-533d-9092-2b6b1b17100c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b1.Thm_GlobalTheory_ThK_Dbl_modu_norm
 -- name    : GlobalTheory.ThK.Dbl.modu_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:23.660297+00:00
 -- url     : https://prove2.me/theorems/09b11978-eb62-5b63-9841-219f0e5f93bc

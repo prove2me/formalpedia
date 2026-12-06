@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4d.Thm_GlobalTheory_ExportSeries_DeltaExtremal_harmFn_delta
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.harmFn_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:13:27.032178+00:00
 -- url     : https://prove2.me/theorems/fa4d186b-4007-52d1-8dbc-90c92d6f730b

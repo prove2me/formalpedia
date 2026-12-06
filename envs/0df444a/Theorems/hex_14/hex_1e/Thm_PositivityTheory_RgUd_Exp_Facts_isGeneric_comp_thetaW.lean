@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1e.Thm_PositivityTheory_RgUd_Exp_Facts_isGeneric_comp_thetaW
 -- name    : PositivityTheory.RgUd.Exp.Facts.isGeneric_comp_thetaW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:08.635523+00:00
 -- url     : https://prove2.me/theorems/141ed399-a006-5584-83a3-c18191849f8a

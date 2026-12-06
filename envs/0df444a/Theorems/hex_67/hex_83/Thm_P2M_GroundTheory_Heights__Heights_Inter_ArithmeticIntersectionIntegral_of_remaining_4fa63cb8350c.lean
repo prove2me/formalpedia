@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_83.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionIntegral_of_remaining_4fa63cb8350c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionIntegral_of_remaining_4fa63cb8350c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:36:50.052196+00:00
 -- url     : https://prove2.me/theorems/67835867-aec0-5b22-857c-be36d7106369

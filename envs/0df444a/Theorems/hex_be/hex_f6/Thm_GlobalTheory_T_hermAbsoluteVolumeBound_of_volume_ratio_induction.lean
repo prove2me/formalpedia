@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f6.Thm_GlobalTheory_T_hermAbsoluteVolumeBound_of_volume_ratio_induction
 -- name    : GlobalTheory.T.hermAbsoluteVolumeBound_of_volume_ratio_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:41.896199+00:00
 -- url     : https://prove2.me/theorems/bef61568-f155-58f8-8efd-f1c11c748d66

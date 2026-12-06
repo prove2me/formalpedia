@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_41.Thm_GlobalTheory_RowsOrbCard_conj_mem
 -- name    : GlobalTheory.RowsOrbCard.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:24.845962+00:00
 -- url     : https://prove2.me/theorems/df41bd1b-66a3-5c31-a56e-d58455c0dddd

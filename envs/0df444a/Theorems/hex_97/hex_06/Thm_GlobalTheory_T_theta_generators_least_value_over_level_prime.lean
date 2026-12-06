@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_06.Thm_GlobalTheory_T_theta_generators_least_value_over_level_prime
 -- name    : GlobalTheory.T.theta_generators_least_value_over_level_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:18:46.982547+00:00
 -- url     : https://prove2.me/theorems/9706783e-7c2c-5608-b25d-ed6f2d4d03a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e2.Thm_GlobalTheory_SphLoc_tendsto_pow_zero
 -- name    : GlobalTheory.SphLoc.tendsto_pow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:58.112057+00:00
 -- url     : https://prove2.me/theorems/ede2729b-0df2-508a-81ca-f4b1b49507bc

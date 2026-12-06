@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_77.Thm_GlobalTheory_T_gamma_sub_one_div_uniformiser_at_letter_of_conclusions
 -- name    : GlobalTheory.T.gamma_sub_one_div_uniformiser_at_letter_of_conclusions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:34.165703+00:00
 -- url     : https://prove2.me/theorems/797760bb-3dd8-5339-890d-93262e269667

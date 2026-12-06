@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_83.Thm_GlobalTheory_GridAtPlace_main
 -- name    : GlobalTheory.GridAtPlace.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:37:43.294747+00:00
 -- url     : https://prove2.me/theorems/a683cca9-bbef-5b5f-8c9d-cbce1d4503ee

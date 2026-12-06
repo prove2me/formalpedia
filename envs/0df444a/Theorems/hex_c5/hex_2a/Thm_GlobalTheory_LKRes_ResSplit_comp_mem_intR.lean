@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2a.Thm_GlobalTheory_LKRes_ResSplit_comp_mem_intR
 -- name    : GlobalTheory.LKRes.ResSplit.comp_mem_intR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:21.178874+00:00
 -- url     : https://prove2.me/theorems/c52ae9c6-c400-5a15-a1f9-a3d81e455073

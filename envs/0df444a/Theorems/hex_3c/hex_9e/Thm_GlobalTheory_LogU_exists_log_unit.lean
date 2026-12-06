@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9e.Thm_GlobalTheory_LogU_exists_log_unit
 -- name    : GlobalTheory.LogU.exists_log_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:25:01.705188+00:00
 -- url     : https://prove2.me/theorems/3c9efcb2-db40-566b-96d9-64878e8e73b8

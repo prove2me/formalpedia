@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_04.Thm_GlobalTheory_T_cm_localDensities_productFormula
 -- name    : GlobalTheory.T.cm_localDensities_productFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:29:56.810499+00:00
 -- url     : https://prove2.me/theorems/0504b2b7-8934-589d-9dab-71e0ace657f0

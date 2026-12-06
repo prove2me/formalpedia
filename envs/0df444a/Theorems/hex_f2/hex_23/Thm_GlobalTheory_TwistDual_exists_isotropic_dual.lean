@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_23.Thm_GlobalTheory_TwistDual_exists_isotropic_dual
 -- name    : GlobalTheory.TwistDual.exists_isotropic_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:10:15.814486+00:00
 -- url     : https://prove2.me/theorems/f223fa96-aa37-59fb-8f68-72d4a5346094

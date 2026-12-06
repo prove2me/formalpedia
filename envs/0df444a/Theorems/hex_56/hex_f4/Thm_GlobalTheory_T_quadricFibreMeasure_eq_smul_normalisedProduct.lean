@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f4.Thm_GlobalTheory_T_quadricFibreMeasure_eq_smul_normalisedProduct
 -- name    : GlobalTheory.T.quadricFibreMeasure_eq_smul_normalisedProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:49.589277+00:00
 -- url     : https://prove2.me/theorems/56f4f333-23ac-588b-9bd2-21b7e2014fa6

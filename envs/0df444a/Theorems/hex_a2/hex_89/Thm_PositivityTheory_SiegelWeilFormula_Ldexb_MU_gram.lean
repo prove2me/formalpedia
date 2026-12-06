@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_89.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_MU_gram
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.MU_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:18:43.708483+00:00
 -- url     : https://prove2.me/theorems/a289b1fb-1727-5078-beec-9d9c680f4bad

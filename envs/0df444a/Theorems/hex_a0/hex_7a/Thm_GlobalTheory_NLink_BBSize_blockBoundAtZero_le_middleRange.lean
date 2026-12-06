@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7a.Thm_GlobalTheory_NLink_BBSize_blockBoundAtZero_le_middleRange
 -- name    : GlobalTheory.NLink.BBSize.blockBoundAtZero_le_middleRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:21.222107+00:00
 -- url     : https://prove2.me/theorems/a07aff3a-be42-566d-8049-19991edf9f0f

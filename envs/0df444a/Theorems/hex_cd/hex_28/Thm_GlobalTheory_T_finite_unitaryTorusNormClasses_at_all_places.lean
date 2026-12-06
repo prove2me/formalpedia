@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_GlobalTheory_T_finite_unitaryTorusNormClasses_at_all_places
 -- name    : GlobalTheory.T.finite_unitaryTorusNormClasses_at_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:53.075825+00:00
 -- url     : https://prove2.me/theorems/cd28a5d0-f8c1-5232-b054-32a8ac24a241

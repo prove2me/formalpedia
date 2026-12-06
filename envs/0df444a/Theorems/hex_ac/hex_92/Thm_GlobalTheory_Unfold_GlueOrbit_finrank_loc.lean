@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_92.Thm_GlobalTheory_Unfold_GlueOrbit_finrank_loc
 -- name    : GlobalTheory.Unfold.GlueOrbit.finrank_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:49:38.301451+00:00
 -- url     : https://prove2.me/theorems/ac922faf-bfa1-5e6e-8d04-1ad0e37ac688

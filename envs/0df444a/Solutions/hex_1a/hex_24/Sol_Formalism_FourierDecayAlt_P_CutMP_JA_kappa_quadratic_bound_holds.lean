@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.JA.kappa_quadratic_bound_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-05T22:26:03.298734+00:00
+-- url     : https://prove2.me/submissions/71ee2fd3-66c2-43e9-997f-c1d6bd743be4
+
+import Definitions.hex_17.hex_f4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddKapShared
+import Definitions.hex_ae.hex_dc.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddSSnFinal
+import Definitions.hex_4e.hex_64.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddSSnChainPf
+import Definitions.hex_eb.hex_69.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeom
+import Definitions.hex_b3.hex_55.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnRepDatumUnit
+import Definitions.hex_6c.hex_de.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAGaugeLines
+import Definitions.hex_e8.hex_f5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRhoExists
+import Definitions.hex_72.hex_11.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddScalProof
+import Definitions.hex_d0.hex_8e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddOp
+import Definitions.hex_14.hex_8f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ModelPlaceBuilt2OfBdd
+import Definitions.hex_ea.hex_7a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddDone
+import Theorems.hex_be.hex_b7.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_datum_unit_norm_holds
+import Theorems.hex_9d.hex_e4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_gauge_lines_holds
+import Theorems.hex_7c.hex_ff.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jABddKapQQ_of_shared
+import Theorems.hex_e1.hex_79.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_rho_projection_existence
+import Theorems.hex_cf.hex_07.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_second_shift_geometry_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.JA
+namespace Formalism.FourierDecayAlt.P.CutMP.JA
+theorem _root_.solution : JABddKapQQ :=
+  jABddKapQQ_of_shared second_shift_geometry_holds rho_projection_existence gauge_lines_holds SSn.Rep.datum_unit_norm_holds
+end Formalism.FourierDecayAlt.P.CutMP.JA

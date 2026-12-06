@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5d.Thm_PositivityTheory_SiegelWeilFormula_KLI_four_diag
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.four_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:12:28.702968+00:00
 -- url     : https://prove2.me/theorems/325d0824-beed-5dd3-8551-6d7acecd43bc

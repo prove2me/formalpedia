@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_18.Thm_GlobalTheory_T_exists_finite_length_levi_quotient
 -- name    : GlobalTheory.T.exists_finite_length_levi_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:43:30.484165+00:00
 -- url     : https://prove2.me/theorems/48189cfc-22af-5ceb-ba89-469a29bd3c24

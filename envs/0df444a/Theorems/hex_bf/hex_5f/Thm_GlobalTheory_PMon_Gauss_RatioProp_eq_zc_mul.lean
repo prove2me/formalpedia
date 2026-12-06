@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5f.Thm_GlobalTheory_PMon_Gauss_RatioProp_eq_zc_mul
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.eq_zc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:36.046952+00:00
 -- url     : https://prove2.me/theorems/bf5f086f-645f-5fa0-8bda-27942271c5c7

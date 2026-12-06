@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a3.Thm_GlobalTheory_ChiGridModel_exists_stair
 -- name    : GlobalTheory.ChiGridModel.exists_stair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:10:31.515878+00:00
 -- url     : https://prove2.me/theorems/e3a31b80-73e3-5147-b3f4-338f7deaa573

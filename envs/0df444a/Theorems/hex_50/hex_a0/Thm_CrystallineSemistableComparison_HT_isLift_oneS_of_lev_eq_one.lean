@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a0.Thm_CrystallineSemistableComparison_HT_isLift_oneS_of_lev_eq_one
 -- name    : CrystallineSemistableComparison.HT.isLift_oneS_of_lev_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:54:00.588469+00:00
 -- url     : https://prove2.me/theorems/50a0383d-44a4-59db-874b-e06a5b599c53

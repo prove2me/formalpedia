@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1d.Thm_GlobalTheory_SelfDualDet_det_eq_of_matrix
 -- name    : GlobalTheory.SelfDualDet.det_eq_of_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:14.1035+00:00
 -- url     : https://prove2.me/theorems/ff1dc5b7-3b1d-5470-8377-91fc70c3f958

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_81.Thm_GlobalTheory_LevelRigid_pairing_nondeg
 -- name    : GlobalTheory.LevelRigid.pairing_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:43.487137+00:00
 -- url     : https://prove2.me/theorems/3881dfd2-8207-5352-af2b-6f937b31f980

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_40.Thm_GlobalTheory_StepLaw_exists_prime_mem_of_isTwistPlaces
 -- name    : GlobalTheory.StepLaw.exists_prime_mem_of_isTwistPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:39.287752+00:00
 -- url     : https://prove2.me/theorems/97406bb6-5e8b-5fdb-a854-2abd88a4d3ed

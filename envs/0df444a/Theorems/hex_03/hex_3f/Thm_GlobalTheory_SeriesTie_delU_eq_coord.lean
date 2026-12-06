@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3f.Thm_GlobalTheory_SeriesTie_delU_eq_coord
 -- name    : GlobalTheory.SeriesTie.delU_eq_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:23.305637+00:00
 -- url     : https://prove2.me/theorems/033ff1c3-7341-5c3e-8d5d-bcea12021728

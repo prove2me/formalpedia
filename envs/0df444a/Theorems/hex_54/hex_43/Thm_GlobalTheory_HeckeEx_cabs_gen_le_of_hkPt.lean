@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_43.Thm_GlobalTheory_HeckeEx_cabs_gen_le_of_hkPt
 -- name    : GlobalTheory.HeckeEx.cabs_gen_le_of_hkPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:43.914641+00:00
 -- url     : https://prove2.me/theorems/5443c15c-9089-53c6-af17-f0d3d7ca4201

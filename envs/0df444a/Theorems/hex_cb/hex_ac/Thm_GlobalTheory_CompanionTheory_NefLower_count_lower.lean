@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ac.Thm_GlobalTheory_CompanionTheory_NefLower_count_lower
 -- name    : GlobalTheory.CompanionTheory.NefLower.count_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T02:56:21.798423+00:00
 -- url     : https://prove2.me/theorems/cbac39f8-1965-5f84-96d2-14f2267f1a3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_GlobalTheory_DefiniteDense_eq_zero_of_finU
 -- name    : GlobalTheory.DefiniteDense.eq_zero_of_finU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:54.235331+00:00
 -- url     : https://prove2.me/theorems/c9a03b9e-d8cb-5ec4-b254-9b7980bdc0a9

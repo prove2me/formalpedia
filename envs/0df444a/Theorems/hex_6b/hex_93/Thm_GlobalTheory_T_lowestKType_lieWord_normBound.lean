@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_93.Thm_GlobalTheory_T_lowestKType_lieWord_normBound
 -- name    : GlobalTheory.T.lowestKType_lieWord_normBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:00.347105+00:00
 -- url     : https://prove2.me/theorems/6b93e93e-92ff-58e6-8cd3-25df3388663c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2f.Thm_GlobalTheory_ThetaMove_Step_isTransv_out
 -- name    : GlobalTheory.ThetaMove.Step.isTransv_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:30.96019+00:00
 -- url     : https://prove2.me/theorems/9f2f227a-3b31-571d-b3f3-06910cdaff3b

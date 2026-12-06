@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_72.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_exists_injective_fin
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.exists_injective_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:34.974465+00:00
 -- url     : https://prove2.me/theorems/ed72069f-7a21-551d-b9ae-3eca89af61df

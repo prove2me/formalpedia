@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_60.Thm_GlobalTheory_T_schrodingerFunction_invariant_typePrime
 -- name    : GlobalTheory.T.schrodingerFunction_invariant_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:11.615421+00:00
 -- url     : https://prove2.me/theorems/b7607e1c-046c-5c8a-8dbe-c03879f8d9b5

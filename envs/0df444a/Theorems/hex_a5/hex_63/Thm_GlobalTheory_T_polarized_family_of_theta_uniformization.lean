@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_63.Thm_GlobalTheory_T_polarized_family_of_theta_uniformization
 -- name    : GlobalTheory.T.polarized_family_of_theta_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:47:45.284659+00:00
 -- url     : https://prove2.me/theorems/a56318c6-4910-5012-b8dd-c418a34652bd

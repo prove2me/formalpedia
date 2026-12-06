@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b3.Thm_GlobalTheory_UnipMean_mem_NI_prop
 -- name    : GlobalTheory.UnipMean.mem_NI_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:52.844378+00:00
 -- url     : https://prove2.me/theorems/84b32af7-a7a8-5946-94a2-be6110a77140

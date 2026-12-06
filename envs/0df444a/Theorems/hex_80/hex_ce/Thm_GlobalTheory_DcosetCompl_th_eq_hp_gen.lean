@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ce.Thm_GlobalTheory_DcosetCompl_th_eq_hp_gen
 -- name    : GlobalTheory.DcosetCompl.th_eq_hp_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:45:37.641207+00:00
 -- url     : https://prove2.me/theorems/80ce51ff-f868-5ae2-8adb-85ac8b113d05

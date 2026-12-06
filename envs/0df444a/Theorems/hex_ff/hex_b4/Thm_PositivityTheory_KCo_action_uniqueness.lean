@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b4.Thm_PositivityTheory_KCo_action_uniqueness
 -- name    : PositivityTheory.KCo.action_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:48:52.863484+00:00
 -- url     : https://prove2.me/theorems/ffb4b54d-421b-57f4-b8ee-39d16f6e1de5

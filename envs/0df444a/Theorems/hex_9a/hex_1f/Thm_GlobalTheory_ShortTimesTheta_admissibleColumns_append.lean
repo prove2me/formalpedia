@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1f.Thm_GlobalTheory_ShortTimesTheta_admissibleColumns_append
 -- name    : GlobalTheory.ShortTimesTheta.admissibleColumns_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:54:00.271764+00:00
 -- url     : https://prove2.me/theorems/9a1f6575-623b-540d-adc5-3bba2dc8c624

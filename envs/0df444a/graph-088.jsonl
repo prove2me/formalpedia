@@ -50226,12 +50226,12 @@
 {"parent": "Auto.aux_whitney_psi_decay", "child": "LeanNct_Auto_Reduction_OnDiagonalMainArgument", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_whitney_psi_decay", "child": "LeanNct_Auto_Reduction_OnDiagonalOffDiagonal", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_whitney_psi_decay", "child": "LeanNct_Auto_Reduction_WindowsAndPairs", "via": ["solution", "statement"]}
-{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibStaticSphericalCoordinates", "via": ["statement"]}
-{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "scc_coordinate_framework", "via": ["statement"]}
-{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibCoordinateCurvatureExtensions", "via": ["statement"]}
-{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibSchwarzschildExteriorCoordinates", "via": ["statement"]}
-{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibCoordinateGeometry", "via": ["statement"]}
-{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibSchwarzschildCoordinates", "via": ["statement"]}
+{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibStaticSphericalCoordinates", "via": ["solution", "statement"]}
+{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "scc_coordinate_framework", "via": ["solution", "statement"]}
+{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibCoordinateCurvatureExtensions", "via": ["solution", "statement"]}
+{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibSchwarzschildExteriorCoordinates", "via": ["solution", "statement"]}
+{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibCoordinateGeometry", "via": ["solution", "statement"]}
+{"parent": "StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction", "child": "PhyslibSchwarzschildCoordinates", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.OneFanWindow.right_minor_pos_of_small", "child": "ColomboGeneralK2_OddTwoFanKnotOrder", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.OneFanWindow.right_minor_pos_of_small", "child": "ColomboGeneralK2_OddOneFanMinors", "via": ["solution", "statement"]}
 {"parent": "ColomboGeneralK2.Odd.OneFanWindow.right_minor_pos_of_small", "child": "ColomboGeneralK2_OddSlidingRootBasis", "via": ["solution", "statement"]}
@@ -74417,8 +74417,8 @@
 {"parent": "Scott1982.InfoSys.ProdCon_liftRight", "child": "Scott1982_Product", "via": ["solution", "statement"]}
 {"parent": "Scott1982.InfoSys.ProdCon_liftRight", "child": "Scott1982_Proposition55", "via": ["solution", "statement"]}
 {"parent": "Scott1982.InfoSys.ProdCon_liftRight", "child": "Scott1982_Proposition62", "via": ["solution", "statement"]}
-{"parent": "KerrBL.ricciOf_eq_physlib_boyer_lindquist_ricci", "child": "KerrBL_Kerr_Metric", "via": ["statement"]}
-{"parent": "KerrBL.ricciOf_eq_physlib_boyer_lindquist_ricci", "child": "PhyslibKerrCoordinates", "via": ["statement"]}
+{"parent": "KerrBL.ricciOf_eq_physlib_boyer_lindquist_ricci", "child": "KerrBL_Kerr_Metric", "via": ["solution", "statement"]}
+{"parent": "KerrBL.ricciOf_eq_physlib_boyer_lindquist_ricci", "child": "PhyslibKerrCoordinates", "via": ["solution", "statement"]}
 {"parent": "Spinor.HyperbolicPresentation.positiveChiralSpinRepresentation_not_factor_through_isometry_of_pos_finrank", "child": "Spinor_HyperbolicAction", "via": ["solution", "statement"]}
 {"parent": "Spinor.HyperbolicPresentation.positiveChiralSpinRepresentation_not_factor_through_isometry_of_pos_finrank", "child": "Spinor_Presentation", "via": ["solution", "statement"]}
 {"parent": "Spinor.HyperbolicPresentation.positiveChiralSpinRepresentation_not_factor_through_isometry_of_pos_finrank", "child": "Spinor_OrthogonalAction", "via": ["solution", "statement"]}

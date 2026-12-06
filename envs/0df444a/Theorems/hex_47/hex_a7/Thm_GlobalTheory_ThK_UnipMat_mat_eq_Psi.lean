@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a7.Thm_GlobalTheory_ThK_UnipMat_mat_eq_Psi
 -- name    : GlobalTheory.ThK.UnipMat.mat_eq_Psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:56.256427+00:00
 -- url     : https://prove2.me/theorems/47a7b10b-3991-5eba-bdb4-6f86d29bc166

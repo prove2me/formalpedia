@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7a.Thm_GlobalTheory_CompanionTheory_GE_Comb_secs_sys_univ
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.secs_sys_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:03:12.41978+00:00
 -- url     : https://prove2.me/theorems/fa7a461f-8c77-577e-b184-12067cce3b4a

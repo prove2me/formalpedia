@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_97.Thm_GlobalTheory_LamTie_TeichEx_exists_auxiliaryHeckeCharacter_trivial_tame_part
 -- name    : GlobalTheory.LamTie.TeichEx.exists_auxiliaryHeckeCharacter_trivial_tame_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:09.279056+00:00
 -- url     : https://prove2.me/theorems/cd9739cf-2693-5f1a-8b73-59427906147a

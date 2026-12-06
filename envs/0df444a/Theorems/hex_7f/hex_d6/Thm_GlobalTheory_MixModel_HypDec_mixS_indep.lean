@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_GlobalTheory_MixModel_HypDec_mixS_indep
 -- name    : GlobalTheory.MixModel.HypDec.mixS_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:31:27.107433+00:00
 -- url     : https://prove2.me/theorems/7fd6ebaf-2613-5833-88d1-9a769542df60

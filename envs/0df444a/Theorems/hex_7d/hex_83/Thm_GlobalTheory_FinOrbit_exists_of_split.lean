@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_83.Thm_GlobalTheory_FinOrbit_exists_of_split
 -- name    : GlobalTheory.FinOrbit.exists_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:50:13.882804+00:00
 -- url     : https://prove2.me/theorems/7d8345a6-02d3-5036-ae2e-153ae5fc93ad

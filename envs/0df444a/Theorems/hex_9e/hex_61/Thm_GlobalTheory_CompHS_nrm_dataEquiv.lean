@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_61.Thm_GlobalTheory_CompHS_nrm_dataEquiv
 -- name    : GlobalTheory.CompHS.nrm_dataEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:03:55.354705+00:00
 -- url     : https://prove2.me/theorems/9e612b88-c9b8-581e-a38f-9bc388e685ca

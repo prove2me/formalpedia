@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b1.Thm_GlobalTheory_evC_eq_zero_iff_rdU_eq_zero
 -- name    : GlobalTheory.evC_eq_zero_iff_rdU_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:40.772593+00:00
 -- url     : https://prove2.me/theorems/d8b17fee-9dd6-5e51-9e8c-48e05010ea16

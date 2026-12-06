@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b0.Thm_GlobalTheory_TwLatCoset_lat_coset
 -- name    : GlobalTheory.TwLatCoset.lat_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:41:20.824581+00:00
 -- url     : https://prove2.me/theorems/52b0daf0-9b78-5d0b-a325-d0d0ed6133ad

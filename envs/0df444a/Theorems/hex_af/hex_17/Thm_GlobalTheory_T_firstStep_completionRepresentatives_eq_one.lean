@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_17.Thm_GlobalTheory_T_firstStep_completionRepresentatives_eq_one
 -- name    : GlobalTheory.T.firstStep_completionRepresentatives_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:55.157055+00:00
 -- url     : https://prove2.me/theorems/af173e55-5cf7-51d2-8c7a-5cd015431b90

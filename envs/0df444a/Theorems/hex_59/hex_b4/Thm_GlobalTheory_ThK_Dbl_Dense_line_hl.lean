@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b4.Thm_GlobalTheory_ThK_Dbl_Dense_line_hl
 -- name    : GlobalTheory.ThK.Dbl.Dense.line_hl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:37.50148+00:00
 -- url     : https://prove2.me/theorems/59b46aac-b253-5a45-96c8-e798b4fe5cf4

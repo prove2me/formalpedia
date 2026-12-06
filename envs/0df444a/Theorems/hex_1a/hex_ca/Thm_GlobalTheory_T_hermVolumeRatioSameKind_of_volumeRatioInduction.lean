@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ca.Thm_GlobalTheory_T_hermVolumeRatioSameKind_of_volumeRatioInduction
 -- name    : GlobalTheory.T.hermVolumeRatioSameKind_of_volumeRatioInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:20.351399+00:00
 -- url     : https://prove2.me/theorems/1aca9902-ed50-5d89-bdef-c6078abd7d38

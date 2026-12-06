@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b5.Thm_PositivityTheory_ThKF_PC_polCount_of
 -- name    : PositivityTheory.ThKF.PC.polCount_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:13:10.036043+00:00
 -- url     : https://prove2.me/theorems/97b5c371-6ec6-5863-b15e-e70b945adcc0

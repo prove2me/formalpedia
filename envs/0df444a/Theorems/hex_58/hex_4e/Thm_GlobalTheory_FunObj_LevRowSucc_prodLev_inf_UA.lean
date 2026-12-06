@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4e.Thm_GlobalTheory_FunObj_LevRowSucc_prodLev_inf_UA
 -- name    : GlobalTheory.FunObj.LevRowSucc.prodLev_inf_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:22:16.814217+00:00
 -- url     : https://prove2.me/theorems/584ea38c-5fbf-523f-8457-bf391f1d380d

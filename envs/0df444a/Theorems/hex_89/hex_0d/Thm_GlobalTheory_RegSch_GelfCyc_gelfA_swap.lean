@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0d.Thm_GlobalTheory_RegSch_GelfCyc_gelfA_swap
 -- name    : GlobalTheory.RegSch.GelfCyc.gelfA_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:09.660319+00:00
 -- url     : https://prove2.me/theorems/890d2de8-edda-5508-b8ea-f3f98de34fe6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2c.Thm_GlobalTheory_TameFinitePart_exists_unit_ne_one
 -- name    : GlobalTheory.TameFinitePart.exists_unit_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:45.712378+00:00
 -- url     : https://prove2.me/theorems/642cf6c8-68cd-52c5-bf30-2bdb9704449b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_df.Thm_GlobalTheory_CompanionTheory_MirSides_sideOf
 -- name    : GlobalTheory.CompanionTheory.MirSides.sideOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:51.687584+00:00
 -- url     : https://prove2.me/theorems/97dfd540-2bc1-5dad-80d2-11abaa472b84

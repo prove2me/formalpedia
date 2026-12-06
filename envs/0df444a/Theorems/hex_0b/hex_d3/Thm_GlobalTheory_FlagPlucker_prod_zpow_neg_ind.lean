@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d3.Thm_GlobalTheory_FlagPlucker_prod_zpow_neg_ind
 -- name    : GlobalTheory.FlagPlucker.prod_zpow_neg_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:12.067162+00:00
 -- url     : https://prove2.me/theorems/0bd333f0-b54a-5162-be2c-b38a8f65806a

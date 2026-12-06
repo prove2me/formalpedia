@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_49.Thm_GlobalTheory_T_wildInertia_killed_by_additive_locallyConstant
 -- name    : GlobalTheory.T.wildInertia_killed_by_additive_locallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:51.5704+00:00
 -- url     : https://prove2.me/theorems/d1492acc-db58-532a-bcb2-3bbe4b6e1479

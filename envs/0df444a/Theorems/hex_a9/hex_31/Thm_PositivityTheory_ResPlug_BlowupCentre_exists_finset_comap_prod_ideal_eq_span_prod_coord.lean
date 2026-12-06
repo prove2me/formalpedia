@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_31.Thm_PositivityTheory_ResPlug_BlowupCentre_exists_finset_comap_prod_ideal_eq_span_prod_coord
 -- name    : PositivityTheory.ResPlug.BlowupCentre.exists_finset_comap_prod_ideal_eq_span_prod_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:59:48.787724+00:00
 -- url     : https://prove2.me/theorems/a9314889-1c2f-585d-a26e-42e40c9add4c

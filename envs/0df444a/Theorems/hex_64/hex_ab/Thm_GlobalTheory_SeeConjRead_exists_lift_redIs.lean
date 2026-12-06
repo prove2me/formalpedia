@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ab.Thm_GlobalTheory_SeeConjRead_exists_lift_redIs
 -- name    : GlobalTheory.SeeConjRead.exists_lift_redIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:01.957404+00:00
 -- url     : https://prove2.me/theorems/64ab8e65-d323-5898-b990-babc092e66b8

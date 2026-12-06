@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cc.Thm_GlobalTheory_TraceIncl_HidaSetting_clSum_equiv
 -- name    : GlobalTheory.TraceIncl.HidaSetting.clSum_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:31:47.333146+00:00
 -- url     : https://prove2.me/theorems/c9cc1349-c59b-586f-b49e-74d299e9e645

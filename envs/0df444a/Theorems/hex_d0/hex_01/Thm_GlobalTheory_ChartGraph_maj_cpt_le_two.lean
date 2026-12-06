@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_01.Thm_GlobalTheory_ChartGraph_maj_cpt_le_two
 -- name    : GlobalTheory.ChartGraph.maj_cpt_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:18:00.678356+00:00
 -- url     : https://prove2.me/theorems/d0019e7d-c5c9-5511-a182-16ba40a4f792

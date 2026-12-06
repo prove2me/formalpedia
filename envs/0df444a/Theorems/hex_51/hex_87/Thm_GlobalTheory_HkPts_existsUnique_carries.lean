@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_87.Thm_GlobalTheory_HkPts_existsUnique_carries
 -- name    : GlobalTheory.HkPts.existsUnique_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:26:03.543484+00:00
 -- url     : https://prove2.me/theorems/51873fcc-e6ca-52fc-a5fc-e37af7e4d9eb

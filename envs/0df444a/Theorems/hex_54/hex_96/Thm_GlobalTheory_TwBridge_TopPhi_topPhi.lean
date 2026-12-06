@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_96.Thm_GlobalTheory_TwBridge_TopPhi_topPhi
 -- name    : GlobalTheory.TwBridge.TopPhi.topPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:05.168789+00:00
 -- url     : https://prove2.me/theorems/54962050-dd4e-5332-8f7f-feba49a8ca67

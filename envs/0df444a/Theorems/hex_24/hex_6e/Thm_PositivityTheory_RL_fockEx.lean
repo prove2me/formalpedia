@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6e.Thm_PositivityTheory_RL_fockEx
 -- name    : PositivityTheory.RL.fockEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:30:05.723173+00:00
 -- url     : https://prove2.me/theorems/246e3dd3-47a3-5dd1-a81f-77d3c4d176d1

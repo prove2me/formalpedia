@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1a.Thm_GlobalTheory_InterpCompare_frequently_overlap
 -- name    : GlobalTheory.InterpCompare.frequently_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:22.537973+00:00
 -- url     : https://prove2.me/theorems/e51a3a98-d946-5109-a122-9e1449a64645

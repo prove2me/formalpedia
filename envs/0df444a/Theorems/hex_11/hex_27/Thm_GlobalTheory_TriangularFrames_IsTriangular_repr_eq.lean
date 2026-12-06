@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_27.Thm_GlobalTheory_TriangularFrames_IsTriangular_repr_eq
 -- name    : GlobalTheory.TriangularFrames.IsTriangular.repr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:58.805033+00:00
 -- url     : https://prove2.me/theorems/11275b16-9c11-5aca-89ec-4f512a51396f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_18.Thm_GlobalTheory_T_moderateGrowthSobolevSize_rightTranslate_polyBound
 -- name    : GlobalTheory.T.moderateGrowthSobolevSize_rightTranslate_polyBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:10:02.309483+00:00
 -- url     : https://prove2.me/theorems/2c1804f4-3f03-5485-8b88-2c6a78a42633

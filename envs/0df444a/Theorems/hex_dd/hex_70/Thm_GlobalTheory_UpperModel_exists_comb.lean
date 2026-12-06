@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_70.Thm_GlobalTheory_UpperModel_exists_comb
 -- name    : GlobalTheory.UpperModel.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:36.624628+00:00
 -- url     : https://prove2.me/theorems/dd7092bf-a9d8-572f-bde4-acf3e825fbc7

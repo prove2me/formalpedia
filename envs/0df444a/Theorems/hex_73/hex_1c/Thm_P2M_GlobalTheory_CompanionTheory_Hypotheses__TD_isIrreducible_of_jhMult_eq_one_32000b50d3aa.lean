@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_isIrreducible_of_jhMult_eq_one_32000b50d3aa
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_isIrreducible_of_jhMult_eq_one_32000b50d3aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:11.568584+00:00
 -- url     : https://prove2.me/theorems/731c598f-a13c-527a-9ab7-f79fada22928

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_75.Thm_GlobalTheory_XiTopCoef_coefLast_xi
 -- name    : GlobalTheory.XiTopCoef.coefLast_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:40.328233+00:00
 -- url     : https://prove2.me/theorems/6f7578b5-d054-5eee-ab58-f7398d73af6d

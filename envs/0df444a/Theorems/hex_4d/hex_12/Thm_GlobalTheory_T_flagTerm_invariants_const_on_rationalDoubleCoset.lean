@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_12.Thm_GlobalTheory_T_flagTerm_invariants_const_on_rationalDoubleCoset
 -- name    : GlobalTheory.T.flagTerm_invariants_const_on_rationalDoubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:16:51.181291+00:00
 -- url     : https://prove2.me/theorems/4d125d97-2cee-5ddf-9d22-91356bbd2e2a

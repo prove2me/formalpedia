@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_07.Thm_P2M_GlobalTheory_NL_LevInj_core__3590c17b182b
 -- name    : P2M_GlobalTheory_NL_LevInj_core__3590c17b182b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:54.612252+00:00
 -- url     : https://prove2.me/theorems/c7076a64-cb08-587c-955b-4fd8576db657

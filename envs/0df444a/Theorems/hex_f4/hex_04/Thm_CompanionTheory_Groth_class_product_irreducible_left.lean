@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_04.Thm_CompanionTheory_Groth_class_product_irreducible_left
 -- name    : CompanionTheory.Groth.class_product_irreducible_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:12.643479+00:00
 -- url     : https://prove2.me/theorems/f40418b7-caf5-52e4-a90b-af701b381033

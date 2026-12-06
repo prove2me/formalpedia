@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ea.Thm_GlobalTheory_PMon_Ram_pow_mem_upperRamificationGroup_real
 -- name    : GlobalTheory.PMon.Ram.pow_mem_upperRamificationGroup_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:15.653149+00:00
 -- url     : https://prove2.me/theorems/6bea726b-386d-520c-9d57-2466ee8fa10a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e6.Thm_GlobalTheory_T_norm_kappa_sq_mul_det_isometry_eq_one
 -- name    : GlobalTheory.T.norm_kappa_sq_mul_det_isometry_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:10.543089+00:00
 -- url     : https://prove2.me/theorems/98e676a6-7496-5197-b40a-b8dd0e1564e1

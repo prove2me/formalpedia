@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f3.Thm_GlobalTheory_LevelSums_exists_weights
 -- name    : GlobalTheory.LevelSums.exists_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:34.306081+00:00
 -- url     : https://prove2.me/theorems/1ef390e0-8a19-5881-b9a1-12576ef6fbd3

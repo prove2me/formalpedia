@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0d.Thm_GlobalTheory_UnipRead_mem_N1_iff_local_hom
 -- name    : GlobalTheory.UnipRead.mem_N1_iff_local_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:12.579914+00:00
 -- url     : https://prove2.me/theorems/730d6eb2-6321-5c6b-838e-f709bec1d114

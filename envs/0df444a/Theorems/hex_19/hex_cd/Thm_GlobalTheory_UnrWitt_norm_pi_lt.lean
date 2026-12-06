@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cd.Thm_GlobalTheory_UnrWitt_norm_pi_lt
 -- name    : GlobalTheory.UnrWitt.norm_pi_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:34.936588+00:00
 -- url     : https://prove2.me/theorems/19cd4622-9761-510e-8042-10c74f2e917e

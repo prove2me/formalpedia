@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_76.Thm_GlobalTheory_T_isPointOf_last_coordinate_dilation_one_prime
 -- name    : GlobalTheory.T.isPointOf_last_coordinate_dilation_one_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:27:48.865585+00:00
 -- url     : https://prove2.me/theorems/dc7614bd-27fa-5d09-8786-66226ab82276

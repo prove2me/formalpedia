@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2f.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionRegenerativePoissonLawV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalExcursionRegenerativePoissonLawV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:05:41.174168+00:00
 -- url     : https://prove2.me/theorems/0b2fefa5-ff91-5c9d-9b2f-0c2a793d117e

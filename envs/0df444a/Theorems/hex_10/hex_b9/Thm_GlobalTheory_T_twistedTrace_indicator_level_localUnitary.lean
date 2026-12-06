@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b9.Thm_GlobalTheory_T_twistedTrace_indicator_level_localUnitary
 -- name    : GlobalTheory.T.twistedTrace_indicator_level_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:59:03.706987+00:00
 -- url     : https://prove2.me/theorems/10b98440-5a23-5f64-b7d0-4fddbaf05d26

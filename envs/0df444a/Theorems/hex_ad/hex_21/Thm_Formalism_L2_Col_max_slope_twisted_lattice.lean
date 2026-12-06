@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_21.Thm_Formalism_L2_Col_max_slope_twisted_lattice
 -- name    : Formalism.L2.Col.max_slope_twisted_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:37.719157+00:00
 -- url     : https://prove2.me/theorems/ad218628-9590-5534-85de-1948f51d269b

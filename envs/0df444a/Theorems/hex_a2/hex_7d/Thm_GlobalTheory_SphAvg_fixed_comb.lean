@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7d.Thm_GlobalTheory_SphAvg_fixed_comb
 -- name    : GlobalTheory.SphAvg.fixed_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:33.769559+00:00
 -- url     : https://prove2.me/theorems/a27d684e-3f59-5294-abb0-da0ddf5a696b

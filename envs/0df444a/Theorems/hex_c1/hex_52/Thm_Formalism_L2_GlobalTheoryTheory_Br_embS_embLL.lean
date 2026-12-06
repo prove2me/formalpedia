@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_52.Thm_Formalism_L2_GlobalTheoryTheory_Br_embS_embLL
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.embS_embLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:38.820459+00:00
 -- url     : https://prove2.me/theorems/c152b357-812b-57a6-98b1-c92541cbbdaa

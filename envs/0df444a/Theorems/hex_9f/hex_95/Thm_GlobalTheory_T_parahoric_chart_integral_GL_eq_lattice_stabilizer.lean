@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_95.Thm_GlobalTheory_T_parahoric_chart_integral_GL_eq_lattice_stabilizer
 -- name    : GlobalTheory.T.parahoric_chart_integral_GL_eq_lattice_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:16:40.866829+00:00
 -- url     : https://prove2.me/theorems/9f950a34-2bdb-589a-8ada-8601851b43eb

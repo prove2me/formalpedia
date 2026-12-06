@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_GlobalTheory_Mass_RowMean_cyclic_of_genus
 -- name    : GlobalTheory.Mass.RowMean.cyclic_of_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:32.312641+00:00
 -- url     : https://prove2.me/theorems/2ef47163-34ab-5eda-978f-a4ea38b8a25c

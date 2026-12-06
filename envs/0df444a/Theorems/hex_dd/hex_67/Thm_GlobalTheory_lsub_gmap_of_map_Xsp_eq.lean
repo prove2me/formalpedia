@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_67.Thm_GlobalTheory_lsub_gmap_of_map_Xsp_eq
 -- name    : GlobalTheory.lsub_gmap_of_map_Xsp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:19.581832+00:00
 -- url     : https://prove2.me/theorems/dd6732dc-0593-5583-bd27-1341eb96fa3a

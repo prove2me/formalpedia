@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d8.Thm_GlobalTheory_T_local_siegel_weil_unramified_measure
 -- name    : GlobalTheory.T.local_siegel_weil_unramified_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:40.696877+00:00
 -- url     : https://prove2.me/theorems/65d80d83-bd4e-582e-9d26-35d4f1c2d935

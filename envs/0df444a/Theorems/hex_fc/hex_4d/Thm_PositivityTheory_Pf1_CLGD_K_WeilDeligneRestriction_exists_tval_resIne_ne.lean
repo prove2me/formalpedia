@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4d.Thm_PositivityTheory_Pf1_CLGD_K_WeilDeligneRestriction_exists_tval_resIne_ne
 -- name    : PositivityTheory.Pf1.CLGD.K.WeilDeligneRestriction.exists_tval_resIne_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:17:17.27405+00:00
 -- url     : https://prove2.me/theorems/fc4de36f-36a8-5ae4-83b7-cf5a5dc09046

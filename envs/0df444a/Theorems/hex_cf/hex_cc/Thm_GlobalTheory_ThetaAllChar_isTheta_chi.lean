@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cc.Thm_GlobalTheory_ThetaAllChar_isTheta_chi
 -- name    : GlobalTheory.ThetaAllChar.isTheta_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:19.047498+00:00
 -- url     : https://prove2.me/theorems/cfcce2aa-8c71-5979-b5de-f8f1a9d11f74

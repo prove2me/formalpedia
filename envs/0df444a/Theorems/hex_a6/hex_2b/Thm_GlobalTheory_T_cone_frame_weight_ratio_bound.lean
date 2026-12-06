@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2b.Thm_GlobalTheory_T_cone_frame_weight_ratio_bound
 -- name    : GlobalTheory.T.cone_frame_weight_ratio_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:04.931502+00:00
 -- url     : https://prove2.me/theorems/a62b2c2c-6194-5484-9577-d8ecd52f7a47

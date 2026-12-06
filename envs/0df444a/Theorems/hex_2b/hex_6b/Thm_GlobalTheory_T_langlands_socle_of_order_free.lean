@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6b.Thm_GlobalTheory_T_langlands_socle_of_order_free
 -- name    : GlobalTheory.T.langlands_socle_of_order_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:37:59.896466+00:00
 -- url     : https://prove2.me/theorems/2b6b52e8-c454-5941-965e-81ea4e8b1777

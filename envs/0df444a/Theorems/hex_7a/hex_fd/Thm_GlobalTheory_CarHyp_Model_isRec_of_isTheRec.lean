@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fd.Thm_GlobalTheory_CarHyp_Model_isRec_of_isTheRec
 -- name    : GlobalTheory.CarHyp.Model.isRec_of_isTheRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:32.859764+00:00
 -- url     : https://prove2.me/theorems/7afd7cf0-20c3-5992-a642-2f6dd6874e2a

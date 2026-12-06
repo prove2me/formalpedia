@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_eb.Thm_GlobalTheory_T_harishChandraSeriesWeight_lower_comparison
 -- name    : GlobalTheory.T.harishChandraSeriesWeight_lower_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:21.408078+00:00
 -- url     : https://prove2.me/theorems/7eebc671-8d5f-5fbc-9abb-f7403529dd1e

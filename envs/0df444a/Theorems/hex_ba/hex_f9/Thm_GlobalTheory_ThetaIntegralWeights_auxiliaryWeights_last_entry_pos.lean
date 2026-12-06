@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f9.Thm_GlobalTheory_ThetaIntegralWeights_auxiliaryWeights_last_entry_pos
 -- name    : GlobalTheory.ThetaIntegralWeights.auxiliaryWeights_last_entry_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:46.428163+00:00
 -- url     : https://prove2.me/theorems/baf9e77a-f5e6-58c4-bd60-af271aee8eda

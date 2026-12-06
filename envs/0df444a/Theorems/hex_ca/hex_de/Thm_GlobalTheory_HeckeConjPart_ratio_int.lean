@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_de.Thm_GlobalTheory_HeckeConjPart_ratio_int
 -- name    : GlobalTheory.HeckeConjPart.ratio_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:23.487663+00:00
 -- url     : https://prove2.me/theorems/cadedac1-bc4c-5fd0-ae06-6db41e4a95c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1f.Thm_GlobalTheory_InvolutionTraceUnit_exists_orthonormal
 -- name    : GlobalTheory.InvolutionTraceUnit.exists_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:41.68416+00:00
 -- url     : https://prove2.me/theorems/7d1f35e0-fa38-5774-8606-be73b4aac72c

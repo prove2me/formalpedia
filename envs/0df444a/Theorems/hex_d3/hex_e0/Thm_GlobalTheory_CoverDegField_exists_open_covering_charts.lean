@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e0.Thm_GlobalTheory_CoverDegField_exists_open_covering_charts
 -- name    : GlobalTheory.CoverDegField.exists_open_covering_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:36.147775+00:00
 -- url     : https://prove2.me/theorems/d3e0e0dd-0a55-503f-8b62-e2754eb4a3ec

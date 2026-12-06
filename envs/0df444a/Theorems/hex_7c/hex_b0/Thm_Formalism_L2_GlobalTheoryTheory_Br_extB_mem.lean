@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b0.Thm_Formalism_L2_GlobalTheoryTheory_Br_extB_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:45.715652+00:00
 -- url     : https://prove2.me/theorems/7cb0c78d-ac2e-53f8-907b-3094adf1fff3

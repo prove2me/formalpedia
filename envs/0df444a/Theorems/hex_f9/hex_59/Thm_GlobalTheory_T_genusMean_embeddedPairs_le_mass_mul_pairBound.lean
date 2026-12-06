@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_59.Thm_GlobalTheory_T_genusMean_embeddedPairs_le_mass_mul_pairBound
 -- name    : GlobalTheory.T.genusMean_embeddedPairs_le_mass_mul_pairBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:46.268364+00:00
 -- url     : https://prove2.me/theorems/f959e950-0320-54f0-b834-14f55f3f8b66

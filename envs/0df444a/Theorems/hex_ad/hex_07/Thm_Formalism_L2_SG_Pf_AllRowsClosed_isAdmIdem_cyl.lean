@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_07.Thm_Formalism_L2_SG_Pf_AllRowsClosed_isAdmIdem_cyl
 -- name    : Formalism.L2.SG.Pf.AllRowsClosed.isAdmIdem_cyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:54:59.455059+00:00
 -- url     : https://prove2.me/theorems/ad0707f1-2364-5c4a-ade8-72a5fc1e8aab

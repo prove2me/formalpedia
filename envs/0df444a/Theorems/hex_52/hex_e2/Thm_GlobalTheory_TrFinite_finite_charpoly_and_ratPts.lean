@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e2.Thm_GlobalTheory_TrFinite_finite_charpoly_and_ratPts
 -- name    : GlobalTheory.TrFinite.finite_charpoly_and_ratPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:17.146353+00:00
 -- url     : https://prove2.me/theorems/52e28611-710b-5f89-aef7-ef3631b4cc78

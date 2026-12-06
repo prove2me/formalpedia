@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8f.Thm_GlobalTheory_TrEll_RatClasses_exists_common
 -- name    : GlobalTheory.TrEll.RatClasses.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:33.92501+00:00
 -- url     : https://prove2.me/theorems/dc8f4102-f967-51d7-a0bb-1e157cb4c67d

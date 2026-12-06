@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7d.Thm_GlobalTheory_T_integral_depth_power_lastSimpleReflectionCell
 -- name    : GlobalTheory.T.integral_depth_power_lastSimpleReflectionCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:19.100047+00:00
 -- url     : https://prove2.me/theorems/e37dd1f6-181a-54ec-9561-f640eae7318d

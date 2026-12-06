@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_10.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_Asm_PS_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.Asm.PS.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:33.673951+00:00
 -- url     : https://prove2.me/theorems/2010cdfe-9d1a-55a2-8928-7987c2e92f4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_56.Thm_GlobalTheory_T_nonempty_thetaData_flagDomainModels
 -- name    : GlobalTheory.T.nonempty_thetaData_flagDomainModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:48:21.366368+00:00
 -- url     : https://prove2.me/theorems/d156f919-59db-5a2e-9f06-8c1d45a5b56c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f3.Thm_GlobalTheory_Mem_Fld_card_filter_le_log_classNumber
 -- name    : GlobalTheory.Mem.Fld.card_filter_le_log_classNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:27.283525+00:00
 -- url     : https://prove2.me/theorems/b1f39d44-f7af-55d1-b171-67fe1d1811e4

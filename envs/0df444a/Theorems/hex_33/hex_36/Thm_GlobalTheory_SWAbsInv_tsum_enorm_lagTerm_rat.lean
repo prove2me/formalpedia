@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_36.Thm_GlobalTheory_SWAbsInv_tsum_enorm_lagTerm_rat
 -- name    : GlobalTheory.SWAbsInv.tsum_enorm_lagTerm_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:59:19.332135+00:00
 -- url     : https://prove2.me/theorems/3336fa8a-0181-598f-ad21-a0c150e0ee14

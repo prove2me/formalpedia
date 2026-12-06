@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ef.Thm_GlobalTheory_T_level_form_compat_base_embedding
 -- name    : GlobalTheory.T.level_form_compat_base_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:26.560461+00:00
 -- url     : https://prove2.me/theorems/09efc1cf-1b59-5bed-a74c-3b972aa7e780

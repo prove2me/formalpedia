@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e6.Thm_HlawkaSchatten_DiagonalCutoff16_real_three_w000_s000_003
 -- name    : HlawkaSchatten.DiagonalCutoff16.real_three_w000_s000_003
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-10-25T22:18:21.765923+00:00
 -- url     : https://prove2.me/theorems/d2e6fec5-5de7-48aa-9cd0-a7149e3a9667

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5c.Thm_Formalism_L2_DIV_nb_loc
 -- name    : Formalism.L2.DIV.nb_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:39:21.702339+00:00
 -- url     : https://prove2.me/theorems/ea5cb2e7-995a-5e0a-9db1-7d379b19a2ef

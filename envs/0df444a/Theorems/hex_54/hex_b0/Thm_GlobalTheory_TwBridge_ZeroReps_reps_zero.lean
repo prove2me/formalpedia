@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b0.Thm_GlobalTheory_TwBridge_ZeroReps_reps_zero
 -- name    : GlobalTheory.TwBridge.ZeroReps.reps_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:35.340623+00:00
 -- url     : https://prove2.me/theorems/54b0c99c-9c88-5759-b9ff-6d728d9a9606

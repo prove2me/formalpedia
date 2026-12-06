@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_dc.Thm_GlobalTheory_MarkDict_dictIsUnif_of_markSpec
 -- name    : GlobalTheory.MarkDict.dictIsUnif_of_markSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:08.235704+00:00
 -- url     : https://prove2.me/theorems/07dc6187-7a46-576e-a6e1-90998339b9f4

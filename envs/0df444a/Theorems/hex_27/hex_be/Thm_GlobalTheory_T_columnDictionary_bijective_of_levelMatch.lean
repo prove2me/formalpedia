@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_be.Thm_GlobalTheory_T_columnDictionary_bijective_of_levelMatch
 -- name    : GlobalTheory.T.columnDictionary_bijective_of_levelMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:27:06.946319+00:00
 -- url     : https://prove2.me/theorems/27bea376-6f79-5657-ade0-56d6b250721f

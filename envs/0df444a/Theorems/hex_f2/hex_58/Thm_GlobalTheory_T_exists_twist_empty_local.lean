@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_58.Thm_GlobalTheory_T_exists_twist_empty_local
 -- name    : GlobalTheory.T.exists_twist_empty_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:29.453856+00:00
 -- url     : https://prove2.me/theorems/f258cf5b-9b1f-57d0-a24f-66fcac995bef

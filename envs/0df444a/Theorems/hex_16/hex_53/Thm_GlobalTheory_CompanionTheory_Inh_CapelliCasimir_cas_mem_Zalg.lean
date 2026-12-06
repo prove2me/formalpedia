@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_53.Thm_GlobalTheory_CompanionTheory_Inh_CapelliCasimir_cas_mem_Zalg
 -- name    : GlobalTheory.CompanionTheory.Inh.CapelliCasimir.cas_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:54.921067+00:00
 -- url     : https://prove2.me/theorems/1653aed4-543f-5d21-84f8-b36a93c4eb4a

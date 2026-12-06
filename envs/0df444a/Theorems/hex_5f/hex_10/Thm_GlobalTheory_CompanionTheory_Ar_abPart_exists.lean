@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_abPart_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.abPart_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:00.067472+00:00
 -- url     : https://prove2.me/theorems/5f101457-6e70-5e44-b3ca-521dd8761e16

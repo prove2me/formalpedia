@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_98.Thm_GlobalTheory_T_lift_quasiLogarithm_along_pdThickening
 -- name    : GlobalTheory.T.lift_quasiLogarithm_along_pdThickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:24.994903+00:00
 -- url     : https://prove2.me/theorems/32986be5-2aac-5e4d-9e0c-f5fb9b75307d

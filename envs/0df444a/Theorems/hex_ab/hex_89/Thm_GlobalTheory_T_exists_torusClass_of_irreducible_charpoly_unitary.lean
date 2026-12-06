@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_89.Thm_GlobalTheory_T_exists_torusClass_of_irreducible_charpoly_unitary
 -- name    : GlobalTheory.T.exists_torusClass_of_irreducible_charpoly_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:46:58.415037+00:00
 -- url     : https://prove2.me/theorems/ab89f8c7-35cb-57c6-acc1-537b7b4c1ec0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d7.Thm_GlobalTheory_T_scaledThetaLattice_generators_noCommonZero
 -- name    : GlobalTheory.T.scaledThetaLattice_generators_noCommonZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:41:48.792906+00:00
 -- url     : https://prove2.me/theorems/7dd749d7-9f6b-52a1-9826-5b46dd1cc271

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b3.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_exists_completion_tower
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.exists_completion_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:50.942994+00:00
 -- url     : https://prove2.me/theorems/7cb3ee22-39e4-5ecc-bb54-f57d88094280

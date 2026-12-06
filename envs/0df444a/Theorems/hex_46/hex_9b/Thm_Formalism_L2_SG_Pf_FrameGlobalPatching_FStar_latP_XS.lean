@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9b.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_latP_XS
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.latP_XS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:06.618597+00:00
 -- url     : https://prove2.me/theorems/469b706e-0e99-5ca3-8799-62961a086777

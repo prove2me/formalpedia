@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9c.Thm_GlobalTheory_T_symLevelTestFunctions_agree_rationalPoints
 -- name    : GlobalTheory.T.symLevelTestFunctions_agree_rationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:40:19.753894+00:00
 -- url     : https://prove2.me/theorems/419cf7ab-20b5-5e7f-9c14-a5ac83e141e0

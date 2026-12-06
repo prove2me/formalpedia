@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_79.Thm_P2M_GlobalTheory_NL_GamModX_gam_mod___mod_X_0dfa8e027e08
 -- name    : P2M_GlobalTheory_NL_GamModX_gam_mod___mod_X_0dfa8e027e08
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:50:54.220176+00:00
 -- url     : https://prove2.me/theorems/df795549-5c00-5604-adcf-c3046b1c92e6

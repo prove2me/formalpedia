@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_31.Thm_GlobalTheory_ThetaAllChar_star_char
 -- name    : GlobalTheory.ThetaAllChar.star_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:02:14.323477+00:00
 -- url     : https://prove2.me/theorems/9a31e0e3-d301-582f-8e01-c7c73a39de01

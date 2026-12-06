@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0b.Thm_GlobalTheory_ZonalCoeff_coeff_zero_or_zonal
 -- name    : GlobalTheory.ZonalCoeff.coeff_zero_or_zonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:22.663515+00:00
 -- url     : https://prove2.me/theorems/5c0b5a90-560f-567c-a32d-638bb9b2d929

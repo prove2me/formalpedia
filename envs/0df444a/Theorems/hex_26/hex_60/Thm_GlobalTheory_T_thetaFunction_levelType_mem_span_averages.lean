@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_60.Thm_GlobalTheory_T_thetaFunction_levelType_mem_span_averages
 -- name    : GlobalTheory.T.thetaFunction_levelType_mem_span_averages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:10.506692+00:00
 -- url     : https://prove2.me/theorems/26600c98-198f-53de-89ad-f69fc60c8358

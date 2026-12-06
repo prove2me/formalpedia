@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b3.Thm_GlobalTheory_T_exists_common_level_sobolev_bound_weil_compact
 -- name    : GlobalTheory.T.exists_common_level_sobolev_bound_weil_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:25:45.495856+00:00
 -- url     : https://prove2.me/theorems/66b3ffc1-fb57-55bd-8196-f88e43ff86fe

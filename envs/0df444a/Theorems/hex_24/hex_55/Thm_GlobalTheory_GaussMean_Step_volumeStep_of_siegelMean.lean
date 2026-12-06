@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_55.Thm_GlobalTheory_GaussMean_Step_volumeStep_of_siegelMean
 -- name    : GlobalTheory.GaussMean.Step.volumeStep_of_siegelMean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:16:12.183488+00:00
 -- url     : https://prove2.me/theorems/2455aa50-b851-5bc2-bb60-7200e618a57c

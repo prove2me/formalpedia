@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ef.Thm_GlobalTheory_WeilDeligne_TemperedCharPol_main
 -- name    : GlobalTheory.WeilDeligne.TemperedCharPol.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:53.862632+00:00
 -- url     : https://prove2.me/theorems/70efcdec-0a8d-52b0-a0aa-84443d30feaa

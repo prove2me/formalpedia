@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_aa.Thm_GlobalTheory_T_cuspForm_bounded_by_supNorm_at_good_embedding_all_embeddings
 -- name    : GlobalTheory.T.cuspForm_bounded_by_supNorm_at_good_embedding_all_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:43.040212+00:00
 -- url     : https://prove2.me/theorems/aaaa8073-8a8d-5e7c-9bf9-69f655801d5f

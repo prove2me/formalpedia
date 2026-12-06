@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_GlobalTheory_ChainOnto_coef_zero_of_heis_relations
 -- name    : GlobalTheory.ChainOnto.coef_zero_of_heis_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:44.009561+00:00
 -- url     : https://prove2.me/theorems/b4372d03-2ac0-5872-90d6-ba97c4ffc7cf

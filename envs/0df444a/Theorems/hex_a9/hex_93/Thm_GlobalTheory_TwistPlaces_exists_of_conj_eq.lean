@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_93.Thm_GlobalTheory_TwistPlaces_exists_of_conj_eq
 -- name    : GlobalTheory.TwistPlaces.exists_of_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:26.807823+00:00
 -- url     : https://prove2.me/theorems/a9936631-8c3f-5241-9053-50a8d6dcb089

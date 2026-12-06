@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_09.Thm_GlobalTheory_T_theta_movedCosetIndicator_vacuum_shape
 -- name    : GlobalTheory.T.theta_movedCosetIndicator_vacuum_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:18.148362+00:00
 -- url     : https://prove2.me/theorems/c109ccda-a438-59cb-bbe6-ccb8dd0eee9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e9.Thm_GlobalTheory_TiedUnif_exists_rhoIs_all
 -- name    : GlobalTheory.TiedUnif.exists_rhoIs_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:17.26266+00:00
 -- url     : https://prove2.me/theorems/d8e916fa-a014-5935-bddf-eae59692c452

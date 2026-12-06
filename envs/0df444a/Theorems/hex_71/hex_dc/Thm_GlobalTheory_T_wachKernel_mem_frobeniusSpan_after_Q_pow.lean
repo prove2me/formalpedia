@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_dc.Thm_GlobalTheory_T_wachKernel_mem_frobeniusSpan_after_Q_pow
 -- name    : GlobalTheory.T.wachKernel_mem_frobeniusSpan_after_Q_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:08.315453+00:00
 -- url     : https://prove2.me/theorems/71dcf1cc-5106-5ce0-a812-7e99901180c6

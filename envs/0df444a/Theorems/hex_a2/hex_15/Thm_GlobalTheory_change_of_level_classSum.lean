@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_GlobalTheory_change_of_level_classSum
 -- name    : GlobalTheory.change_of_level_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:44:59.643151+00:00
 -- url     : https://prove2.me/theorems/a2159518-fbe7-5173-81f0-224c17542292

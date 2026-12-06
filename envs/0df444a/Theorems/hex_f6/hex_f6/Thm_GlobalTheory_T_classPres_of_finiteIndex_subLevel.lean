@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f6.Thm_GlobalTheory_T_classPres_of_finiteIndex_subLevel
 -- name    : GlobalTheory.T.classPres_of_finiteIndex_subLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:43.613201+00:00
 -- url     : https://prove2.me/theorems/f6f6dafd-345d-5771-873c-7b79400913e3

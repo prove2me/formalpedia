@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6a.Thm_GlobalTheory_Chain_IoLift_UImg_exists_unitary_image
 -- name    : GlobalTheory.Chain.IoLift.UImg.exists_unitary_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:16:07.491479+00:00
 -- url     : https://prove2.me/theorems/596a1073-d9cd-5a96-8fbd-c8e895709e7c

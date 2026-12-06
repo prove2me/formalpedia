@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6c.Thm_GlobalTheory_T_stepZeroLevel_typePrimeOrientation_frames_functionals
 -- name    : GlobalTheory.T.stepZeroLevel_typePrimeOrientation_frames_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:15.426782+00:00
 -- url     : https://prove2.me/theorems/5d6c7d1b-30d1-5143-8a1d-f9e3cc1bfc2c

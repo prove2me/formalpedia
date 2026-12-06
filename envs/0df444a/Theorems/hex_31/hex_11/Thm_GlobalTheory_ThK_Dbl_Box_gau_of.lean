@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_11.Thm_GlobalTheory_ThK_Dbl_Box_gau_of
 -- name    : GlobalTheory.ThK.Dbl.Box.gau_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:42.984188+00:00
 -- url     : https://prove2.me/theorems/31114893-cbe0-51f9-af06-c7b20f7f569f

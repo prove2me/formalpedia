@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_15.Thm_GlobalTheory_SplitExist_split_exist
 -- name    : GlobalTheory.SplitExist.split_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:43.146666+00:00
 -- url     : https://prove2.me/theorems/18158815-c9dc-51a1-ad23-fdb4659876fc

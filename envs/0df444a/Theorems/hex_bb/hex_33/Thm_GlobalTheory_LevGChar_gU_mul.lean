@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_33.Thm_GlobalTheory_LevGChar_gU_mul
 -- name    : GlobalTheory.LevGChar.gU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:14.709591+00:00
 -- url     : https://prove2.me/theorems/bb33e107-7e52-5377-ab13-2ba4dbbc97b8

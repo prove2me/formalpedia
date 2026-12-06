@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b7.Thm_GlobalTheory_CompanionTheory_CellBij_jhMult_cell_bij
 -- name    : GlobalTheory.CompanionTheory.CellBij.jhMult_cell_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:21.876715+00:00
 -- url     : https://prove2.me/theorems/aab7a46d-4507-59d0-96ab-15f652eae346

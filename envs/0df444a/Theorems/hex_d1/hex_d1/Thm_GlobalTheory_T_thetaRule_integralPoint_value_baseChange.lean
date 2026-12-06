@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d1.Thm_GlobalTheory_T_thetaRule_integralPoint_value_baseChange
 -- name    : GlobalTheory.T.thetaRule_integralPoint_value_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:13:01.22974+00:00
 -- url     : https://prove2.me/theorems/d1d11c1e-b75f-5e41-aec1-e191b8110015

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_05.Thm_GlobalTheory_HilbertSamuel_Model_not_shortGenerators_geo
 -- name    : GlobalTheory.HilbertSamuel.Model.not_shortGenerators_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:22.240639+00:00
 -- url     : https://prove2.me/theorems/6e05f856-8c31-50df-b659-f801b743ec90

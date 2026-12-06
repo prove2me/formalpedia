@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e5.Thm_GlobalTheory_WeightZeroValue_keeps_only
 -- name    : GlobalTheory.WeightZeroValue.keeps_only
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:54:43.717104+00:00
 -- url     : https://prove2.me/theorems/fce5d614-a6cc-5465-bb55-5ecf396faeab

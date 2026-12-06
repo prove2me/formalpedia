@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_33.Thm_GlobalTheory_T_servedPrime_properties
 -- name    : GlobalTheory.T.servedPrime_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:30.101501+00:00
 -- url     : https://prove2.me/theorems/6d338cf5-241a-5789-9ddf-fac741668ad3

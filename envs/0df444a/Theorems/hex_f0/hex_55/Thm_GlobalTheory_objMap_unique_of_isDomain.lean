@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_55.Thm_GlobalTheory_objMap_unique_of_isDomain
 -- name    : GlobalTheory.objMap_unique_of_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:22:04.228437+00:00
 -- url     : https://prove2.me/theorems/f05598aa-2f5f-41a9-a431-dc6fb5548852

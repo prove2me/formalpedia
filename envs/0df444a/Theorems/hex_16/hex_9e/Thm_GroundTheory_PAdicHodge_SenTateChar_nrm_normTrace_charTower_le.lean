@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9e.Thm_GroundTheory_PAdicHodge_SenTateChar_nrm_normTrace_charTower_le
 -- name    : GroundTheory.PAdicHodge.SenTateChar.nrm_normTrace_charTower_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:47:10.130353+00:00
 -- url     : https://prove2.me/theorems/169eb1a5-4793-5476-b24e-7bcc3dc246aa

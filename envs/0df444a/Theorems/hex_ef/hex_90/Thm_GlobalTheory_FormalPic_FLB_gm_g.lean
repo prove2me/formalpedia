@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_90.Thm_GlobalTheory_FormalPic_FLB_gm_g
 -- name    : GlobalTheory.FormalPic.FLB.gm_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:16.202855+00:00
 -- url     : https://prove2.me/theorems/ef906b53-9896-5189-94a2-481e6292dd74

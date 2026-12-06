@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d5.Thm_GlobalTheory_SectionProduct_exists_equiv_pi
 -- name    : GlobalTheory.SectionProduct.exists_equiv_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:49.839076+00:00
 -- url     : https://prove2.me/theorems/add573ba-0253-50d6-839f-3e48016da846

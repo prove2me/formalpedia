@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a1.Thm_GlobalTheory_RadCov_radicalCovolume
 -- name    : GlobalTheory.RadCov.radicalCovolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:06:14.632512+00:00
 -- url     : https://prove2.me/theorems/6fa152c7-f37a-55b8-a227-7a0c488bccd3

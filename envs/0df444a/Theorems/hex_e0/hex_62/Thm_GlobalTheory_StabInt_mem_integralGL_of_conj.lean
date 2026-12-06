@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_62.Thm_GlobalTheory_StabInt_mem_integralGL_of_conj
 -- name    : GlobalTheory.StabInt.mem_integralGL_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:06.174295+00:00
 -- url     : https://prove2.me/theorems/e0627832-70f8-51b9-b457-94a7d13ea0ce

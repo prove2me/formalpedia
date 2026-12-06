@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_90.Thm_GlobalTheory_SplitIdealMax_exists_max_of_int
 -- name    : GlobalTheory.SplitIdealMax.exists_max_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:44.860886+00:00
 -- url     : https://prove2.me/theorems/d890f6f0-b09e-5572-a124-4a62c362bca1

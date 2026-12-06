@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3e.Thm_GlobalTheory_SiegelSet_lintegral_cone_modulus_lt_top
 -- name    : GlobalTheory.SiegelSet.lintegral_cone_modulus_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:37.270336+00:00
 -- url     : https://prove2.me/theorems/4c3ee033-384d-5f0b-b8b8-c21838d60b32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_07.Thm_GlobalTheory_Published_ArDegreeModel_mass_proj
 -- name    : GlobalTheory.Published.ArDegreeModel.mass_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:56.399981+00:00
 -- url     : https://prove2.me/theorems/e8076734-9258-5696-bca9-7154c87ffc08

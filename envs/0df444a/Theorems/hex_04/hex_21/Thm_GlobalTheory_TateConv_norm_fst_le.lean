@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_21.Thm_GlobalTheory_TateConv_norm_fst_le
 -- name    : GlobalTheory.TateConv.norm_fst_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:43.718272+00:00
 -- url     : https://prove2.me/theorems/0421ea6a-7b66-5d8a-beae-07c27024742b

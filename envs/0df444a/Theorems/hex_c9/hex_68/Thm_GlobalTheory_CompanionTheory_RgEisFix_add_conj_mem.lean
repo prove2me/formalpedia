@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_68.Thm_GlobalTheory_CompanionTheory_RgEisFix_add_conj_mem
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.add_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:44.765148+00:00
 -- url     : https://prove2.me/theorems/c968e00f-31f9-5ab3-82d7-ecc59081f80b

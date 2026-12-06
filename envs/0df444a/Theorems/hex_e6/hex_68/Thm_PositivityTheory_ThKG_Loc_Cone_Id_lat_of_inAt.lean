@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_68.Thm_PositivityTheory_ThKG_Loc_Cone_Id_lat_of_inAt
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.lat_of_inAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:22.012966+00:00
 -- url     : https://prove2.me/theorems/e668d041-e20b-508d-bddc-71069ad0e856

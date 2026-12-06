@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9c.Thm_GlobalTheory_CompanionTheory_HCRep_AdU_casimir
 -- name    : GlobalTheory.CompanionTheory.HCRep.AdU_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:34.863383+00:00
 -- url     : https://prove2.me/theorems/129cc3b1-b0b1-52ba-b520-3c563c889fd8

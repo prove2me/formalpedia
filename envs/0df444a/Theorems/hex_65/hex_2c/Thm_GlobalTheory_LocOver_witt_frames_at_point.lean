@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2c.Thm_GlobalTheory_LocOver_witt_frames_at_point
 -- name    : GlobalTheory.LocOver.witt_frames_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:17:44.51455+00:00
 -- url     : https://prove2.me/theorems/652cafad-7fd7-5476-bbf3-c5dfe010a6df

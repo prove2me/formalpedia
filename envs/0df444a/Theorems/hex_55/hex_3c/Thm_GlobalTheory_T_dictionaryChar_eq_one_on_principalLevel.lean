@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3c.Thm_GlobalTheory_T_dictionaryChar_eq_one_on_principalLevel
 -- name    : GlobalTheory.T.dictionaryChar_eq_one_on_principalLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:12.903751+00:00
 -- url     : https://prove2.me/theorems/553cffa6-1791-55bb-bf23-2f011afcd2a3

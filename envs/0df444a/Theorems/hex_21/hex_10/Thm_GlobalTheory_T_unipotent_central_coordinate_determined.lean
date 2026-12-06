@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_10.Thm_GlobalTheory_T_unipotent_central_coordinate_determined
 -- name    : GlobalTheory.T.unipotent_central_coordinate_determined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:01.534243+00:00
 -- url     : https://prove2.me/theorems/21102dbe-0d78-5211-bbe0-0befa15c208a

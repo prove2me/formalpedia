@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2c.Thm_GlobalTheory_GenMass_Fibre_termLat
 -- name    : GlobalTheory.GenMass.Fibre.termLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:03:10.463975+00:00
 -- url     : https://prove2.me/theorems/272cdd3e-0185-595d-8cf6-71d14ba0eddf

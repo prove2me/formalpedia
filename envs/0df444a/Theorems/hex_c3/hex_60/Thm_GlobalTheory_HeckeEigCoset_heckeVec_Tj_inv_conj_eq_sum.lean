@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_60.Thm_GlobalTheory_HeckeEigCoset_heckeVec_Tj_inv_conj_eq_sum
 -- name    : GlobalTheory.HeckeEigCoset.heckeVec_Tj_inv_conj_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:26:00.369622+00:00
 -- url     : https://prove2.me/theorems/c3605245-8428-5f10-b067-405adfde2a22

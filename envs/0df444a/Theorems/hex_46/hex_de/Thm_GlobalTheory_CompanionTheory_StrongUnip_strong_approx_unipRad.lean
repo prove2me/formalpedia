@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_de.Thm_GlobalTheory_CompanionTheory_StrongUnip_strong_approx_unipRad
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.strong_approx_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:06.917619+00:00
 -- url     : https://prove2.me/theorems/46de512c-7c49-5fbe-a952-c20ba42573da

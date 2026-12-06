@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b3.Thm_GlobalTheory_TransportCoef_rTensor_coefRep
 -- name    : GlobalTheory.TransportCoef.rTensor_coefRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:43.132089+00:00
 -- url     : https://prove2.me/theorems/c6b36009-4af9-51c8-bcf7-cc9bed6e6eaa

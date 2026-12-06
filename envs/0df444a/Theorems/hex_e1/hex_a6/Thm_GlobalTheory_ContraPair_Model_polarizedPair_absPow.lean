@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a6.Thm_GlobalTheory_ContraPair_Model_polarizedPair_absPow
 -- name    : GlobalTheory.ContraPair.Model.polarizedPair_absPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:44:28.716986+00:00
 -- url     : https://prove2.me/theorems/e1a60084-5b33-52a5-b1c6-2149d6447e76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bf.Thm_FunctorialResolution_EmbeddedResolution_DivisorReductionProperties_toDivisorReductionStepProperties
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReductionProperties.toDivisorReductionStepProperties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:22:16.282329+00:00
 -- url     : https://prove2.me/theorems/cabf1993-175b-5ff4-b2a9-2a0d7d319b99

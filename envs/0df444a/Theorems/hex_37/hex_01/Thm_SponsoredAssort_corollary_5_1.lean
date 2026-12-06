@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_01.Thm_SponsoredAssort_corollary_5_1
 -- name    : SponsoredAssort.corollary_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:53:06.641991+00:00
 -- url     : https://prove2.me/theorems/37018cd4-1810-4940-87be-0056adef9ee9

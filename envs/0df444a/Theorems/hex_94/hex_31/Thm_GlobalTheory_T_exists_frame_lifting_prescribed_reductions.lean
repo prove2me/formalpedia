@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_31.Thm_GlobalTheory_T_exists_frame_lifting_prescribed_reductions
 -- name    : GlobalTheory.T.exists_frame_lifting_prescribed_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:19.994221+00:00
 -- url     : https://prove2.me/theorems/94318418-83a5-5437-a211-d5bffe323a9b

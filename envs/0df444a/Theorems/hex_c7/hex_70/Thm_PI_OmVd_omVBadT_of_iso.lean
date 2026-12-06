@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_70.Thm_PI_OmVd_omVBadT_of_iso
 -- name    : PI.OmVd.omVBadT_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:18:51.308356+00:00
 -- url     : https://prove2.me/theorems/c77062f8-76be-44b3-967c-23b4a7ef5ae0

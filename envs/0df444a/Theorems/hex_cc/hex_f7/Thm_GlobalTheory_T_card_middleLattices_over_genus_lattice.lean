@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f7.Thm_GlobalTheory_T_card_middleLattices_over_genus_lattice
 -- name    : GlobalTheory.T.card_middleLattices_over_genus_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:40:29.583666+00:00
 -- url     : https://prove2.me/theorems/ccf79079-f93b-56f6-84f0-af44e532d0c7

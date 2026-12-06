@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fe.Thm_GlobalTheory_DefU_embRet_apply
 -- name    : GlobalTheory.DefU.embRet_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:25.344137+00:00
 -- url     : https://prove2.me/theorems/29fe80b0-1ed3-58be-9a21-c0301f1d357e

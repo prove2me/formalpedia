@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3d.Thm_GlobalTheory_T_symmetricPositionColumnCond_iff_congruence_conj
 -- name    : GlobalTheory.T.symmetricPositionColumnCond_iff_congruence_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:36:14.242981+00:00
 -- url     : https://prove2.me/theorems/dd3d2113-37e0-598f-9d82-fae8d3527dae

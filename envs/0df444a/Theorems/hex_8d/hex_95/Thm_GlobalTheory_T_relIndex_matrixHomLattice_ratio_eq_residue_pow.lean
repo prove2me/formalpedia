@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_95.Thm_GlobalTheory_T_relIndex_matrixHomLattice_ratio_eq_residue_pow
 -- name    : GlobalTheory.T.relIndex_matrixHomLattice_ratio_eq_residue_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:52.015084+00:00
 -- url     : https://prove2.me/theorems/8d954eff-176f-5e2c-abf1-37f8f32871d4

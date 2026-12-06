@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_53.Thm_GlobalTheory_ThK_Dbl_Ht_normFin_le
 -- name    : GlobalTheory.ThK.Dbl.Ht.normFin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:23.777861+00:00
 -- url     : https://prove2.me/theorems/d2533174-1cfc-57e5-a8d0-d23348682333

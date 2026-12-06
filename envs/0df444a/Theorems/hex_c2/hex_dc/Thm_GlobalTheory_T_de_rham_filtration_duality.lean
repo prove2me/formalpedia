@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_dc.Thm_GlobalTheory_T_de_rham_filtration_duality
 -- name    : GlobalTheory.T.de_rham_filtration_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:15.60268+00:00
 -- url     : https://prove2.me/theorems/c2dc74bb-76a0-597d-81ec-9affc5263b1a

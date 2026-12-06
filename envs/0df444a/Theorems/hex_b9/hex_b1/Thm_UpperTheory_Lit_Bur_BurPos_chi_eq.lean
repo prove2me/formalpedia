@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b1.Thm_UpperTheory_Lit_Bur_BurPos_chi_eq
 -- name    : UpperTheory.Lit.Bur.BurPos.chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:09.5232+00:00
 -- url     : https://prove2.me/theorems/b9b1d2dd-29bf-51c1-89cd-fe62a296ec9d

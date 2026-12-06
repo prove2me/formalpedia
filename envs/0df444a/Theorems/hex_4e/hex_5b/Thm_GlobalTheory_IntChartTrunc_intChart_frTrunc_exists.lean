@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5b.Thm_GlobalTheory_IntChartTrunc_intChart_frTrunc_exists
 -- name    : GlobalTheory.IntChartTrunc.intChart_frTrunc_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:38:41.974468+00:00
 -- url     : https://prove2.me/theorems/4e5b17dd-14da-5a02-805e-d55ad8418291

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fc.Thm_GlobalTheory_T_exists_levelJ_character_eq_member_off_places
 -- name    : GlobalTheory.T.exists_levelJ_character_eq_member_off_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:25:47.807525+00:00
 -- url     : https://prove2.me/theorems/5afc6f4f-1543-54aa-a6e7-91688d1cb73c

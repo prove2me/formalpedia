@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d8.Thm_GlobalTheory_TopSpan_jR_level
 -- name    : GlobalTheory.TopSpan.jR_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:48.033728+00:00
 -- url     : https://prove2.me/theorems/05d866da-b80a-50de-b936-9324ec5b7704

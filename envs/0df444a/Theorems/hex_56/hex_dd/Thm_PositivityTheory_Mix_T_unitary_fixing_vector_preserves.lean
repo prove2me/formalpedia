@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_dd.Thm_PositivityTheory_Mix_T_unitary_fixing_vector_preserves
 -- name    : PositivityTheory.Mix.T.unitary_fixing_vector_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:17.455534+00:00
 -- url     : https://prove2.me/theorems/56dd6b51-fa76-5cca-82b3-7ae04e3fa7a6

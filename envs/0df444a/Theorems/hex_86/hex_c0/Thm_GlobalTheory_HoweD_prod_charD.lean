@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c0.Thm_GlobalTheory_HoweD_prod_charD
 -- name    : GlobalTheory.HoweD.prod_charD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:42:58.741525+00:00
 -- url     : https://prove2.me/theorems/86c083c9-9c81-558f-a0bb-1e1b9dcfe88e

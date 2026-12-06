@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2d.Thm_CrystallineSemistableComparison_HT_Mul_lifts_cup
 -- name    : CrystallineSemistableComparison.HT.Mul.lifts_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:04.92648+00:00
 -- url     : https://prove2.me/theorems/a42d3070-9f73-5a55-8c7c-66d39eca66c9

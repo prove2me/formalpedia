@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_da.Thm_GlobalTheory_ThetaGLLayer_layer_bound
 -- name    : GlobalTheory.ThetaGLLayer.layer_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:28:23.177365+00:00
 -- url     : https://prove2.me/theorems/c3dade52-6eef-5e2e-9c06-402d76f37a2e

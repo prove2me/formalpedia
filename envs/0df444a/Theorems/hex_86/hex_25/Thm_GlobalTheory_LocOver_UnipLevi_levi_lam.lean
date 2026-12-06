@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_25.Thm_GlobalTheory_LocOver_UnipLevi_levi_lam
 -- name    : GlobalTheory.LocOver.UnipLevi.levi_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:21.76957+00:00
 -- url     : https://prove2.me/theorems/8625595e-5c50-5b24-8455-3d9403354a46

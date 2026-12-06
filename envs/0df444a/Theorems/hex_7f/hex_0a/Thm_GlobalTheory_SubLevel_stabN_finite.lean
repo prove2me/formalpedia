@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0a.Thm_GlobalTheory_SubLevel_stabN_finite
 -- name    : GlobalTheory.SubLevel.stabN_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:11.044597+00:00
 -- url     : https://prove2.me/theorems/7f0a06e2-1de6-5aef-bdd9-50df22059d10

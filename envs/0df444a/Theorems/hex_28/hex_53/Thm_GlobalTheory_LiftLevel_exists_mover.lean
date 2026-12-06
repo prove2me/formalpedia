@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_53.Thm_GlobalTheory_LiftLevel_exists_mover
 -- name    : GlobalTheory.LiftLevel.exists_mover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:34:12.094706+00:00
 -- url     : https://prove2.me/theorems/2853f942-e5fd-502e-9d9d-2e8f236a4a7f

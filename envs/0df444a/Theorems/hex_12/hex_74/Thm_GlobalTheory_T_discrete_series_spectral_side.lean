@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_74.Thm_GlobalTheory_T_discrete_series_spectral_side
 -- name    : GlobalTheory.T.discrete_series_spectral_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:59:00.005978+00:00
 -- url     : https://prove2.me/theorems/12747e3a-7ffb-5483-bec0-cffa93a32763

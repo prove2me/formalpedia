@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GlobalTheory_T_hasSum_unramifiedZetaSum_unitary_inert
 -- name    : GlobalTheory.T.hasSum_unramifiedZetaSum_unitary_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:37.557342+00:00
 -- url     : https://prove2.me/theorems/5d5acba4-fc14-5c18-8d49-450e0cff2568

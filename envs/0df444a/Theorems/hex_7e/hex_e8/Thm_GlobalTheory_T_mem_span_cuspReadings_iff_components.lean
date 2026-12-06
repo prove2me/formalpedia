@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e8.Thm_GlobalTheory_T_mem_span_cuspReadings_iff_components
 -- name    : GlobalTheory.T.mem_span_cuspReadings_iff_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:11.525727+00:00
 -- url     : https://prove2.me/theorems/7ee8d51c-4a66-51f5-9e39-53a94bb2d2bb

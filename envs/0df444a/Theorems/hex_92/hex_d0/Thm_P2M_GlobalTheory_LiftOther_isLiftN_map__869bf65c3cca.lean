@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d0.Thm_P2M_GlobalTheory_LiftOther_isLiftN_map__869bf65c3cca
 -- name    : P2M_GlobalTheory_LiftOther_isLiftN_map__869bf65c3cca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:19.564615+00:00
 -- url     : https://prove2.me/theorems/92d02952-b9c6-54ce-94d9-ab28df17deaa

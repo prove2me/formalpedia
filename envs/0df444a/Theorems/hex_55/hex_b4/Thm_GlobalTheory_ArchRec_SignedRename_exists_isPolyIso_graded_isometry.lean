@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b4.Thm_GlobalTheory_ArchRec_SignedRename_exists_isPolyIso_graded_isometry
 -- name    : GlobalTheory.ArchRec.SignedRename.exists_isPolyIso_graded_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:37.6659+00:00
 -- url     : https://prove2.me/theorems/55b4bf59-5193-54a3-a93a-e5152e917821

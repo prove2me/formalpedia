@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f1.Thm_GlobalTheory_SphTheta_IntTranslate_leftSum_eq_swap
 -- name    : GlobalTheory.SphTheta.IntTranslate.leftSum_eq_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:11.500724+00:00
 -- url     : https://prove2.me/theorems/ecf1246d-e71e-5484-a90b-98682538a7aa

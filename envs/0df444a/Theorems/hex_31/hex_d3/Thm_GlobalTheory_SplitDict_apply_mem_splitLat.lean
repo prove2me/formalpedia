@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d3.Thm_GlobalTheory_SplitDict_apply_mem_splitLat
 -- name    : GlobalTheory.SplitDict.apply_mem_splitLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:14.720967+00:00
 -- url     : https://prove2.me/theorems/31d35765-d1da-5eaf-80c1-72101fcdfd5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cd.Thm_GlobalTheory_T_grid_invariance_of_rank_one_two
 -- name    : GlobalTheory.T.grid_invariance_of_rank_one_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:38.402957+00:00
 -- url     : https://prove2.me/theorems/77cddd95-b854-5c8a-934e-dc884ad379e3

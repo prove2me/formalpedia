@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8c.Thm_GlobalTheory_T_induced_module_nontrivial
 -- name    : GlobalTheory.T.induced_module_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:36.987712+00:00
 -- url     : https://prove2.me/theorems/988cdd18-e73b-5872-b29c-a52791d56389

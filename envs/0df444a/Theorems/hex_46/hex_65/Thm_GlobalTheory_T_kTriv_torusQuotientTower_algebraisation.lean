@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_65.Thm_GlobalTheory_T_kTriv_torusQuotientTower_algebraisation
 -- name    : GlobalTheory.T.kTriv_torusQuotientTower_algebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:54.328045+00:00
 -- url     : https://prove2.me/theorems/4665d7c7-54e3-5b64-98b8-96b3c1c0d6f7

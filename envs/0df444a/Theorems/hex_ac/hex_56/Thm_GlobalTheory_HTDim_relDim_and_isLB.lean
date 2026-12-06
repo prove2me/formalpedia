@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_56.Thm_GlobalTheory_HTDim_relDim_and_isLB
 -- name    : GlobalTheory.HTDim.relDim_and_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:24:15.784923+00:00
 -- url     : https://prove2.me/theorems/ac56b70f-184f-5244-96c8-178d9b64eee2

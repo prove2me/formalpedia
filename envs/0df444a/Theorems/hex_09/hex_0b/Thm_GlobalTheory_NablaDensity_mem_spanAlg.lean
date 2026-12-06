@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_NablaDensity_mem_spanAlg
 -- name    : GlobalTheory.NablaDensity.mem_spanAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:45.616845+00:00
 -- url     : https://prove2.me/theorems/090b2895-c152-5b95-a65d-70c9fd5cef9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_fd.Thm_GlobalTheory_T_fullTorsionPolarizedCMObject_extends_algClosed
 -- name    : GlobalTheory.T.fullTorsionPolarizedCMObject_extends_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:07:16.908156+00:00
 -- url     : https://prove2.me/theorems/b1fdd6d9-3fa0-5b77-94b5-0fabff89bf03

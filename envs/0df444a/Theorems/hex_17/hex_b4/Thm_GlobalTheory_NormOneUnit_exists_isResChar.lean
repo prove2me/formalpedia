@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b4.Thm_GlobalTheory_NormOneUnit_exists_isResChar
 -- name    : GlobalTheory.NormOneUnit.exists_isResChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:48:56.690584+00:00
 -- url     : https://prove2.me/theorems/17b49b99-2a9c-5db9-84e4-667e7b257572

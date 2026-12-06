@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d3.Thm_GlobalTheory_OEndDegree_card_ker_le
 -- name    : GlobalTheory.OEndDegree.card_ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:09.580829+00:00
 -- url     : https://prove2.me/theorems/d8d39071-12a5-56da-9a32-3eea4eff4f78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d9.Thm_P2M_GlobalTheory_IndCap_lift_etr__b007b2f93b0b
 -- name    : P2M_GlobalTheory_IndCap_lift_etr__b007b2f93b0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:59.276603+00:00
 -- url     : https://prove2.me/theorems/33d94bb1-5e95-5c2e-ad68-6dbc84779192

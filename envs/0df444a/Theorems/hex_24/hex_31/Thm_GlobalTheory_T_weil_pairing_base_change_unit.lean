@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_31.Thm_GlobalTheory_T_weil_pairing_base_change_unit
 -- name    : GlobalTheory.T.weil_pairing_base_change_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:18:46.637677+00:00
 -- url     : https://prove2.me/theorems/2431fec9-67e4-5fb4-a1f9-edecd04bf19c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7a.Thm_GlobalTheory_DefiniteMult_map_adForms
 -- name    : GlobalTheory.DefiniteMult.map_adForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:36:53.504482+00:00
 -- url     : https://prove2.me/theorems/f57a583b-edf0-5e2d-ab44-c1bb7e9a1dca

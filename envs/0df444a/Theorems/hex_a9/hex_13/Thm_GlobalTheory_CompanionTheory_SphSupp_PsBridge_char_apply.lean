@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_13.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_char_apply
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.char_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:04:47.524825+00:00
 -- url     : https://prove2.me/theorems/a9136a91-2965-599f-a1dc-1b4f1dded5b5

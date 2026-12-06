@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a2.Thm_GlobalTheory_WildAdditive_main
 -- name    : GlobalTheory.WildAdditive.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:24:15.995382+00:00
 -- url     : https://prove2.me/theorems/93a2faff-6d5f-5df5-b8f7-fc07dc13c152

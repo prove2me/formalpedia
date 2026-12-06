@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b3.Thm_P2M_GlobalTheory_KerWt_psi__monomial_214d6024f053
 -- name    : P2M_GlobalTheory_KerWt_psi__monomial_214d6024f053
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.07772+00:00
 -- url     : https://prove2.me/theorems/3eb34480-7223-52c2-b623-bf8f7ad26d32

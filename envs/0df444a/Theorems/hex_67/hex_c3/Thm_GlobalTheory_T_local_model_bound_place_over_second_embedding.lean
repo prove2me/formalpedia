@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c3.Thm_GlobalTheory_T_local_model_bound_place_over_second_embedding
 -- name    : GlobalTheory.T.local_model_bound_place_over_second_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:48.702595+00:00
 -- url     : https://prove2.me/theorems/67c31069-4171-59a4-a8cc-c9b64341fae9

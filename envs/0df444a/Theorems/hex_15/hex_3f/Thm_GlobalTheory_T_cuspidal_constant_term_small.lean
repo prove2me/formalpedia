@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3f.Thm_GlobalTheory_T_cuspidal_constant_term_small
 -- name    : GlobalTheory.T.cuspidal_constant_term_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:05.083159+00:00
 -- url     : https://prove2.me/theorems/153fdebe-8616-527b-ae83-f17a20c300db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_GlobalTheory_T_flippedLocalTotalTensor_fixed_by_innerVertex_level
 -- name    : GlobalTheory.T.flippedLocalTotalTensor_fixed_by_innerVertex_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:23:53.603396+00:00
 -- url     : https://prove2.me/theorems/065a90f2-72ec-58ec-8ae3-420c8d8f12a2

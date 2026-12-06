@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cb.Thm_GlobalTheory_KerJ_lawAt_Kmap
 -- name    : GlobalTheory.KerJ.lawAt_Kmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:31.756488+00:00
 -- url     : https://prove2.me/theorems/28cbd06c-bc87-5f6d-b225-725517e977b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0a.Thm_GlobalTheory_NuPull_nuGe_zero_of_pulls
 -- name    : GlobalTheory.NuPull.nuGe_zero_of_pulls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:10.212352+00:00
 -- url     : https://prove2.me/theorems/d50a7b14-8777-5122-982c-4f20220ccc82

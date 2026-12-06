@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b2.Thm_GlobalTheory_T_tilt_uniformizer_pow_eq_mul_unit
 -- name    : GlobalTheory.T.tilt_uniformizer_pow_eq_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:18.750171+00:00
 -- url     : https://prove2.me/theorems/1cb212fd-6625-535c-8436-948d9bbeda6e

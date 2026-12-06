@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ec.Thm_GlobalTheory_ThK_Dbl_TC_mem_range_boxL
 -- name    : GlobalTheory.ThK.Dbl.TC.mem_range_boxL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:40.631211+00:00
 -- url     : https://prove2.me/theorems/95eca8aa-f5b6-5689-8f74-ef2ce10d49bf

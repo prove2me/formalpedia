@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_83.Thm_LPAllocRM_normalized_revenue_bounded
 -- name    : LPAllocRM.normalized_revenue_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:09:43.551246+00:00
 -- url     : https://prove2.me/theorems/3883a9e6-72ab-4011-a843-221b8c5222fb

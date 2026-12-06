@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_GlobalTheory_TrEll_exists_unit_of_comm
 -- name    : GlobalTheory.TrEll.exists_unit_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:00.045735+00:00
 -- url     : https://prove2.me/theorems/0d7aba58-1c11-57b6-be58-1a602699af99

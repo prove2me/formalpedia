@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9e.Thm_GlobalTheory_KerTie_intOff_xiEntry
 -- name    : GlobalTheory.KerTie.intOff_xiEntry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:40.521392+00:00
 -- url     : https://prove2.me/theorems/429efb8e-d60e-5e6c-9d6d-74348f676c77

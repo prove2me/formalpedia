@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_76.Thm_GlobalTheory_TwistFormsOrth_frame_pair
 -- name    : GlobalTheory.TwistFormsOrth.frame_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:17.744679+00:00
 -- url     : https://prove2.me/theorems/a376d887-def6-56c7-b7ec-a554c9806ec6

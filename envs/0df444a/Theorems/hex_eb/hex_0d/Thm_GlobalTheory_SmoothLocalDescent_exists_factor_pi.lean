@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0d.Thm_GlobalTheory_SmoothLocalDescent_exists_factor_pi
 -- name    : GlobalTheory.SmoothLocalDescent.exists_factor_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:59:09.749485+00:00
 -- url     : https://prove2.me/theorems/eb0db18a-2b00-598f-9492-2d062671f736

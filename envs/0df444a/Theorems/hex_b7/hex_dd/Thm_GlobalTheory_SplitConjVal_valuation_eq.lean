@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_dd.Thm_GlobalTheory_SplitConjVal_valuation_eq
 -- name    : GlobalTheory.SplitConjVal.valuation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:35.248211+00:00
 -- url     : https://prove2.me/theorems/b7ddba79-1d1b-5d7c-bbf7-d34b0befcfd8

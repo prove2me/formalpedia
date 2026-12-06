@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5f.Thm_GlobalTheory_TiePlace_iota_sigma_mem_range
 -- name    : GlobalTheory.TiePlace.iota_sigma_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:40.382532+00:00
 -- url     : https://prove2.me/theorems/6e5f217d-d3e7-5010-aa66-357387881877

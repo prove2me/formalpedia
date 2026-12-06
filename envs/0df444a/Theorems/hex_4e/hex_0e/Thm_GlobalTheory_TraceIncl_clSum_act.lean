@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0e.Thm_GlobalTheory_TraceIncl_clSum_act
 -- name    : GlobalTheory.TraceIncl.clSum_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:11.52991+00:00
 -- url     : https://prove2.me/theorems/4e0ea5aa-b9e5-56fd-91e5-b4051dd2c797

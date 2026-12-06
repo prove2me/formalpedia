@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d7.Thm_GlobalTheory_SphLabelOps_sum_single_of_dc
 -- name    : GlobalTheory.SphLabelOps.sum_single_of_dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:34.753482+00:00
 -- url     : https://prove2.me/theorems/6bd7166a-adba-5a14-848f-9ee98121cdf8

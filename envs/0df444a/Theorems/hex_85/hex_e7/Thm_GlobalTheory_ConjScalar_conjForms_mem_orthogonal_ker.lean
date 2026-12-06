@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e7.Thm_GlobalTheory_ConjScalar_conjForms_mem_orthogonal_ker
 -- name    : GlobalTheory.ConjScalar.conjForms_mem_orthogonal_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:14:18.150028+00:00
 -- url     : https://prove2.me/theorems/85e73c47-661d-51f9-9d6c-2fcf959ff249

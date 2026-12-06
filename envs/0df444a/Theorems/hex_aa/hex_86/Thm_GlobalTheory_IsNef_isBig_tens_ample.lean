@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_86.Thm_GlobalTheory_IsNef_isBig_tens_ample
 -- name    : GlobalTheory.IsNef.isBig_tens_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:41:53.171619+00:00
 -- url     : https://prove2.me/theorems/aa865b09-c640-51c3-95c6-cf03326a7da5

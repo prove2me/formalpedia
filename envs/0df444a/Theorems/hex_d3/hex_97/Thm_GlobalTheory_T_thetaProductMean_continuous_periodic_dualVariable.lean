@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_97.Thm_GlobalTheory_T_thetaProductMean_continuous_periodic_dualVariable
 -- name    : GlobalTheory.T.thetaProductMean_continuous_periodic_dualVariable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:03:58.593695+00:00
 -- url     : https://prove2.me/theorems/d397eda6-5286-51b4-89fe-c42103def448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8d.Thm_GlobalTheory_T_square_nu_twisted_tuple_isCMValueHeckeCharacter
 -- name    : GlobalTheory.T.square_nu_twisted_tuple_isCMValueHeckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:30:18.288228+00:00
 -- url     : https://prove2.me/theorems/f48df98d-5067-5431-bf86-0affb24cbbe7

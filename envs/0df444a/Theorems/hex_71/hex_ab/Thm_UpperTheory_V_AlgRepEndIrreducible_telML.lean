@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ab.Thm_UpperTheory_V_AlgRepEndIrreducible_telML
 -- name    : UpperTheory.V.AlgRepEndIrreducible.telML
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:58:21.767484+00:00
 -- url     : https://prove2.me/theorems/71ab7e1c-cc76-58d9-b171-d053cc832a40

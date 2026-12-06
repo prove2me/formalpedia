@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_eq_one_of_full_upper_block_eq_one
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.eq_one_of_full_upper_block_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:55.683299+00:00
 -- url     : https://prove2.me/theorems/12550e8e-aabc-5745-87bd-c90cdc2dae62

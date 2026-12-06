@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c8.Thm_GlobalTheory_Published_pullVal_injective
 -- name    : GlobalTheory.Published.pullVal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:09.064788+00:00
 -- url     : https://prove2.me/theorems/6dc80e09-07cd-58ad-adc9-368c2c6fb73f

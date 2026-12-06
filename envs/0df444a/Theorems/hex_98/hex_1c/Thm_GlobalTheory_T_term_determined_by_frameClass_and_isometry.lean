@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_GlobalTheory_T_term_determined_by_frameClass_and_isometry
 -- name    : GlobalTheory.T.term_determined_by_frameClass_and_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:44.388292+00:00
 -- url     : https://prove2.me/theorems/981cef17-9137-5c67-a0c6-f9f635246949

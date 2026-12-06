@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b7.Thm_GlobalTheory_CompanionTheory_RgEisJRat_sup_rat
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.sup_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:42.138936+00:00
 -- url     : https://prove2.me/theorems/a7b7ce2f-1302-5556-a5fc-471ef8bebfef

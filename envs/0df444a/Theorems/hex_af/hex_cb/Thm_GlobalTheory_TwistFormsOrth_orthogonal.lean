@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cb.Thm_GlobalTheory_TwistFormsOrth_orthogonal
 -- name    : GlobalTheory.TwistFormsOrth.orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:16.270622+00:00
 -- url     : https://prove2.me/theorems/afcb90a1-ac37-5737-b9bf-41e3ebfdc065

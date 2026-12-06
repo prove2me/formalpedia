@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_db.Thm_GlobalTheory_SplitMove_exists_move_matrix
 -- name    : GlobalTheory.SplitMove.exists_move_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:39.459839+00:00
 -- url     : https://prove2.me/theorems/57dba90a-5be9-5cfd-9b7f-c60779fed065

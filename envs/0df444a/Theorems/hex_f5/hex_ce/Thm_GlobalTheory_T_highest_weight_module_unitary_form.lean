@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ce.Thm_GlobalTheory_T_highest_weight_module_unitary_form
 -- name    : GlobalTheory.T.highest_weight_module_unitary_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:24.156907+00:00
 -- url     : https://prove2.me/theorems/f5ce5fcd-c72b-5820-b8b9-8621d2436adc

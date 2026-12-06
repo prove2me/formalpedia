@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_79.Thm_GlobalTheory_KumVal_exists_unit_of_inert_fixes
 -- name    : GlobalTheory.KumVal.exists_unit_of_inert_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:47.544588+00:00
 -- url     : https://prove2.me/theorems/6e790349-663a-5e5d-9a01-38f5ab51eb1d

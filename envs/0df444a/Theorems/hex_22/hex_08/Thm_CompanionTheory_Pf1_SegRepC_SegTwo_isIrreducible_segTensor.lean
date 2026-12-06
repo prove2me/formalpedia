@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_08.Thm_CompanionTheory_Pf1_SegRepC_SegTwo_isIrreducible_segTensor
 -- name    : CompanionTheory.Pf1.SegRepC.SegTwo.isIrreducible_segTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:39.562195+00:00
 -- url     : https://prove2.me/theorems/2208f6f8-1d6c-580e-bb52-eb10ad063aeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_97.Thm_GlobalTheory_SymBridge_matchAtType
 -- name    : GlobalTheory.SymBridge.matchAtType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:27:51.250223+00:00
 -- url     : https://prove2.me/theorems/e7970b4a-8617-574d-a02d-d802d1822bd6

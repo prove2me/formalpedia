@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_85.Thm_GlobalTheory_BrUnique_brPair_unique
 -- name    : GlobalTheory.BrUnique.brPair_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:24:01.168234+00:00
 -- url     : https://prove2.me/theorems/8485e50a-eb46-5a7b-b9be-2005684c524e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9a.Thm_GlobalTheory_RowPartner_exists_partner_rep
 -- name    : GlobalTheory.RowPartner.exists_partner_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:57.57664+00:00
 -- url     : https://prove2.me/theorems/f79aff1e-9876-5db5-a9ac-be10177a7eb0

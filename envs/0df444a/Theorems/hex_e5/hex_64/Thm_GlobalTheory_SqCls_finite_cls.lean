@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_64.Thm_GlobalTheory_SqCls_finite_cls
 -- name    : GlobalTheory.SqCls.finite_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:32.173645+00:00
 -- url     : https://prove2.me/theorems/e564d623-47d2-5003-9876-1dc1e43a67b7

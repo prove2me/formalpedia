@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4f.Thm_GlobalTheory_T_thetaValue_standardLattice_eq_classicalTheta
 -- name    : GlobalTheory.T.thetaValue_standardLattice_eq_classicalTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:17:56.825825+00:00
 -- url     : https://prove2.me/theorems/ee4f8a23-1d12-5400-a3c6-f71da89f2534

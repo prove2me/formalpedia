@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3b.Thm_GlobalTheory_T_genericRow_familyStep_of_leaves
 -- name    : GlobalTheory.T.genericRow_familyStep_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:18.115683+00:00
 -- url     : https://prove2.me/theorems/1e3b76be-f996-5396-ba70-e7464ce49a1a

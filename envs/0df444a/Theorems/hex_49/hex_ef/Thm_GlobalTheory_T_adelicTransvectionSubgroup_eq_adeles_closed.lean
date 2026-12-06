@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ef.Thm_GlobalTheory_T_adelicTransvectionSubgroup_eq_adeles_closed
 -- name    : GlobalTheory.T.adelicTransvectionSubgroup_eq_adeles_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:59:39.588443+00:00
 -- url     : https://prove2.me/theorems/49ef249b-4cea-58e3-a3b8-a2f3ae9256fe

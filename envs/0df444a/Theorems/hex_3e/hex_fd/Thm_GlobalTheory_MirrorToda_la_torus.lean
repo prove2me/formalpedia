@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fd.Thm_GlobalTheory_MirrorToda_la_torus
 -- name    : GlobalTheory.MirrorToda.la_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:58:09.225055+00:00
 -- url     : https://prove2.me/theorems/3efd4c84-8541-5582-b9a5-d3c28df9f1a7

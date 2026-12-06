@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8a.Thm_GroundTheory_Automorphic_GJStandardL_integralIndicator_entriesAt
 -- name    : GroundTheory.Automorphic.GJStandardL.integralIndicator_entriesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:54:51.272093+00:00
 -- url     : https://prove2.me/theorems/b98a475b-bcf8-52d3-9ef2-db0c4053282c

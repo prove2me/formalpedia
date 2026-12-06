@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c6.Thm_GlobalTheory_RowTieRead_inner_io_zero
 -- name    : GlobalTheory.RowTieRead.inner_io_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:24.848971+00:00
 -- url     : https://prove2.me/theorems/bbc688a3-360c-5f1c-bc9e-aa2b6abdf2b8

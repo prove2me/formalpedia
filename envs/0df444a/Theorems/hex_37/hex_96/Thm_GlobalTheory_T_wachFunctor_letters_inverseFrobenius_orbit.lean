@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_96.Thm_GlobalTheory_T_wachFunctor_letters_inverseFrobenius_orbit
 -- name    : GlobalTheory.T.wachFunctor_letters_inverseFrobenius_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:54.502065+00:00
 -- url     : https://prove2.me/theorems/3796d724-8309-5e53-ae44-32352d145cb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_54.Thm_GlobalTheory_CompanionTheory_GE_pushforward_map_smulHom_appTop
 -- name    : GlobalTheory.CompanionTheory.GE.pushforward_map_smulHom_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:56:12.64127+00:00
 -- url     : https://prove2.me/theorems/0d54f9c2-852e-55f0-bd7e-f1c2cd2a0f8a

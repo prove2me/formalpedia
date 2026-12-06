@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_78.Thm_GlobalTheory_FiLaw_xiEntry_stab
 -- name    : GlobalTheory.FiLaw.xiEntry_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:56:10.630845+00:00
 -- url     : https://prove2.me/theorems/1278a20f-c604-54a5-a668-86e504d52ec2

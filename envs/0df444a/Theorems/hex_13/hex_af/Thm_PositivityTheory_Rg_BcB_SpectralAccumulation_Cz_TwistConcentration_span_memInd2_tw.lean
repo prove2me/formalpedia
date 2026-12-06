@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_af.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_TwistConcentration_span_memInd2_tw
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.TwistConcentration.span_memInd2_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:29.025548+00:00
 -- url     : https://prove2.me/theorems/13afe168-aefc-50de-a734-1b3065aa4e6c

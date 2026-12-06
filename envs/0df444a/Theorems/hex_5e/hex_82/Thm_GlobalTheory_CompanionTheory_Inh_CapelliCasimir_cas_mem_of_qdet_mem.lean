@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_82.Thm_GlobalTheory_CompanionTheory_Inh_CapelliCasimir_cas_mem_of_qdet_mem
 -- name    : GlobalTheory.CompanionTheory.Inh.CapelliCasimir.cas_mem_of_qdet_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:01.49124+00:00
 -- url     : https://prove2.me/theorems/5e82dd6a-5cee-5992-95b9-46c861586d06

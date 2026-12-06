@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_77.Thm_GlobalTheory_T_character_sum_local_constant_twelfth
 -- name    : GlobalTheory.T.character_sum_local_constant_twelfth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:03.467482+00:00
 -- url     : https://prove2.me/theorems/c177f357-b058-57a3-a617-5e74a3363bc1

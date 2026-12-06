@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_GlobalTheory_TransportUnique_transport_unique
 -- name    : GlobalTheory.TransportUnique.transport_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:52.155905+00:00
 -- url     : https://prove2.me/theorems/d9e41dd6-7ae9-588e-83ce-dd5282d5d607

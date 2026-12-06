@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_21.Thm_GlobalTheory_ColFourier_fourierInt_eq_fourierSum
 -- name    : GlobalTheory.ColFourier.fourierInt_eq_fourierSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:59:37.173144+00:00
 -- url     : https://prove2.me/theorems/cb21f24a-3728-538c-9a9f-88d302870069

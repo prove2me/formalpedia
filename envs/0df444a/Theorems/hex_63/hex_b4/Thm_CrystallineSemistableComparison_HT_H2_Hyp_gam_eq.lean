@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b4.Thm_CrystallineSemistableComparison_HT_H2_Hyp_gam_eq
 -- name    : CrystallineSemistableComparison.HT.H2.Hyp.gam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:48:22.281557+00:00
 -- url     : https://prove2.me/theorems/63b4c02d-5468-5681-b305-73b9dff3714a

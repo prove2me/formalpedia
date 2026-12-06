@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1d.Thm_GlobalTheory_T_gaussNormAcris_sub_unit_le_digit
 -- name    : GlobalTheory.T.gaussNormAcris_sub_unit_le_digit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:42.249857+00:00
 -- url     : https://prove2.me/theorems/ba1da7bb-f2a9-5798-92c6-7877562322fe

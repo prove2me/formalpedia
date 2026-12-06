@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_28.Thm_GlobalTheory_T_exists_equiv_heckeKernelScheme_points_heckeKernels
 -- name    : GlobalTheory.T.exists_equiv_heckeKernelScheme_points_heckeKernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:25.657956+00:00
 -- url     : https://prove2.me/theorems/da28b981-257f-5f96-9bfe-d9dd8824e0a0

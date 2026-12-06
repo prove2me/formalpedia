@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dd.Thm_GlobalTheory_ThK_Dbl_sec_cont_law
 -- name    : GlobalTheory.ThK.Dbl.sec_cont_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:53.972956+00:00
 -- url     : https://prove2.me/theorems/03dd483b-3a18-59a1-8b39-2986376c099a

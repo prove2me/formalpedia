@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_63.Thm_GlobalTheory_ChartChange_chart_change
 -- name    : GlobalTheory.ChartChange.chart_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T02:08:56.895981+00:00
 -- url     : https://prove2.me/theorems/9a638567-50d7-4057-a462-9fd233e493a9

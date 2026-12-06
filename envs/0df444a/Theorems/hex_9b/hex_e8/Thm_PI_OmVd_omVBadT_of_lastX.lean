@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e8.Thm_PI_OmVd_omVBadT_of_lastX
 -- name    : PI.OmVd.omVBadT_of_lastX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:00:15.279853+00:00
 -- url     : https://prove2.me/theorems/9be8d266-dbcb-5d81-9e50-292f2a0903bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_36.Thm_GlobalTheory_CompanionTheory_CuspTransfer_memLp_resQ
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.memLp_resQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:00.086531+00:00
 -- url     : https://prove2.me/theorems/27367421-e7f3-5929-a277-160b3ebe4c00

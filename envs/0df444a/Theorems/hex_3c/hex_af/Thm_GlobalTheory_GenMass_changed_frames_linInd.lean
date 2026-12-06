@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_af.Thm_GlobalTheory_GenMass_changed_frames_linInd
 -- name    : GlobalTheory.GenMass.changed_frames_linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:37.857654+00:00
 -- url     : https://prove2.me/theorems/3caf0870-f620-5692-9f25-a2eeb2b2a07d

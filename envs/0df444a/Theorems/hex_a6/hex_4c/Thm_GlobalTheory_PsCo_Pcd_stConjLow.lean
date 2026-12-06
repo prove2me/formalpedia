@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4c.Thm_GlobalTheory_PsCo_Pcd_stConjLow
 -- name    : GlobalTheory.PsCo.Pcd.stConjLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:57.27148+00:00
 -- url     : https://prove2.me/theorems/a64c2cbf-3ce4-5821-b8fe-c5f77bdb474e

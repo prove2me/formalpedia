@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_GlobalTheory_exists_lift_translT
 -- name    : GlobalTheory.exists_lift_translT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:19.579657+00:00
 -- url     : https://prove2.me/theorems/d7661f93-6cab-5c6a-9241-a9f94ae2a041

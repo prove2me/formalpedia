@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_31.Thm_GlobalTheory_LevelProduct_cmp_triv
 -- name    : GlobalTheory.LevelProduct.cmp_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:06:49.474098+00:00
 -- url     : https://prove2.me/theorems/db310674-3c55-5a2e-b9fa-cdfd2651dfb3

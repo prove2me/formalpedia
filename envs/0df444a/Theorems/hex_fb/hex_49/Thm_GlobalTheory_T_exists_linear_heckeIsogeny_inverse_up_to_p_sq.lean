@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_49.Thm_GlobalTheory_T_exists_linear_heckeIsogeny_inverse_up_to_p_sq
 -- name    : GlobalTheory.T.exists_linear_heckeIsogeny_inverse_up_to_p_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:49.59666+00:00
 -- url     : https://prove2.me/theorems/fb49cf03-3b59-510f-bd80-d5f58b7434bd

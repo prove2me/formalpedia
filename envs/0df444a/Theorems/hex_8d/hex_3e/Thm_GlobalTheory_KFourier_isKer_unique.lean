@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3e.Thm_GlobalTheory_KFourier_isKer_unique
 -- name    : GlobalTheory.KFourier.isKer_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:59:58.832482+00:00
 -- url     : https://prove2.me/theorems/8d3eb8dd-c6d8-58fe-8c9f-175c731fa77a

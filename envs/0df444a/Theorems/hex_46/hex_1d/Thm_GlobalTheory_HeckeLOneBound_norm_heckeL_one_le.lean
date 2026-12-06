@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_GlobalTheory_HeckeLOneBound_norm_heckeL_one_le
 -- name    : GlobalTheory.HeckeLOneBound.norm_heckeL_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:38:14.074845+00:00
 -- url     : https://prove2.me/theorems/461dd511-569b-5b3b-a9c7-503c95a58462

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_86.Thm_GlobalTheory_SplitPlaceLat_exists_lift
 -- name    : GlobalTheory.SplitPlaceLat.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:26.857482+00:00
 -- url     : https://prove2.me/theorems/87862d00-1af3-519b-90e7-1b943cad2dba

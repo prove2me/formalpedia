@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3c.Thm_GlobalTheory_CarHyp_Model_concl_triv
 -- name    : GlobalTheory.CarHyp.Model.concl_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:19:14.771828+00:00
 -- url     : https://prove2.me/theorems/d33c4992-5770-5390-b72d-1490f54571be

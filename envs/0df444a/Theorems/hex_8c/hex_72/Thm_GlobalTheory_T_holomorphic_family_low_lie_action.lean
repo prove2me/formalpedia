@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_72.Thm_GlobalTheory_T_holomorphic_family_low_lie_action
 -- name    : GlobalTheory.T.holomorphic_family_low_lie_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:02:34.413519+00:00
 -- url     : https://prove2.me/theorems/8c72d998-3f42-52f7-9b3d-8da41ad6db6e

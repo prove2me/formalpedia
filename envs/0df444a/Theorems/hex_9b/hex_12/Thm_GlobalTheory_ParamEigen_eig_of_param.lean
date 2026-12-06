@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_12.Thm_GlobalTheory_ParamEigen_eig_of_param
 -- name    : GlobalTheory.ParamEigen.eig_of_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:15.887421+00:00
 -- url     : https://prove2.me/theorems/9b12a09a-72d3-58d6-9ed9-63ec2bd82a40

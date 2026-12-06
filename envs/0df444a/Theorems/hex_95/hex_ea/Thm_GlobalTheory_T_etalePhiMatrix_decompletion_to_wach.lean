@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ea.Thm_GlobalTheory_T_etalePhiMatrix_decompletion_to_wach
 -- name    : GlobalTheory.T.etalePhiMatrix_decompletion_to_wach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:19.1569+00:00
 -- url     : https://prove2.me/theorems/95ea5f9e-d071-517d-a74a-847eb2870190

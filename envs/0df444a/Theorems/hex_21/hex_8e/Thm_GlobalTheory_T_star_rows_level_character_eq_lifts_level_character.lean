@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8e.Thm_GlobalTheory_T_star_rows_level_character_eq_lifts_level_character
 -- name    : GlobalTheory.T.star_rows_level_character_eq_lifts_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:10.06466+00:00
 -- url     : https://prove2.me/theorems/218e7890-a601-5310-bc7f-a22d8453d7ca

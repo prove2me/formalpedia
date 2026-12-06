@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d3.Thm_GlobalTheory_Mem_Top_V4_Model_hasLetters_of_over
 -- name    : GlobalTheory.Mem.Top.V4.Model.hasLetters_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:14.088991+00:00
 -- url     : https://prove2.me/theorems/b4d30870-91c5-53a2-a15a-f3019647844e

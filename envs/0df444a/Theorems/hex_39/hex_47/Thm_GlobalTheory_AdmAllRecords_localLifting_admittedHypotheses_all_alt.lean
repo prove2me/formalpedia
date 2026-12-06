@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_47.Thm_GlobalTheory_AdmAllRecords_localLifting_admittedHypotheses_all_alt
 -- name    : GlobalTheory.AdmAllRecords.localLifting_admittedHypotheses_all_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:56.270484+00:00
 -- url     : https://prove2.me/theorems/39475086-43d0-5e3d-818e-d857ed20bfaf

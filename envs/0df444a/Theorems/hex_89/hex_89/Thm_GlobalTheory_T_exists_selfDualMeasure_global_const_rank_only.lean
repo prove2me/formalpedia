@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_GlobalTheory_T_exists_selfDualMeasure_global_const_rank_only
 -- name    : GlobalTheory.T.exists_selfDualMeasure_global_const_rank_only
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:46.994769+00:00
 -- url     : https://prove2.me/theorems/8989aa21-1f67-5316-be97-84d0e79c49db

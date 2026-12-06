@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b6.Thm_GlobalTheory_TameTau_char_eq_of_tameRep_congr
 -- name    : GlobalTheory.TameTau.char_eq_of_tameRep_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:34.244557+00:00
 -- url     : https://prove2.me/theorems/65b62103-8bb6-50ce-a28c-2898d3f40022

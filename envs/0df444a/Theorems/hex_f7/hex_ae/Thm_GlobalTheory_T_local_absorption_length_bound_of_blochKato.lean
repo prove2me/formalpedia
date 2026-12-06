@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ae.Thm_GlobalTheory_T_local_absorption_length_bound_of_blochKato
 -- name    : GlobalTheory.T.local_absorption_length_bound_of_blochKato
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:28.92248+00:00
 -- url     : https://prove2.me/theorems/f7aee105-12ec-5e4f-9891-8fede8eaefdf

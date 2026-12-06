@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2e.Thm_Formalism_FourierDecayAlt_P_built_bounds_compact_of_head_top
 -- name    : Formalism.FourierDecayAlt.P.built_bounds_compact_of_head_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:18:38.386488+00:00
 -- url     : https://prove2.me/theorems/f52e6893-73cf-5451-bd33-b7bc3b0b8a47

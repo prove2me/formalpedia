@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_85.Thm_GlobalTheory_ThK_Dbl_htEmb
 -- name    : GlobalTheory.ThK.Dbl.htEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:15.920514+00:00
 -- url     : https://prove2.me/theorems/7c85edad-b0f3-5e8b-a306-a5cb5d0eef26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_02.Thm_PositivityTheory_Rg_Sw_HSt_topHol
 -- name    : PositivityTheory.Rg.Sw.HSt.topHol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:36.349369+00:00
 -- url     : https://prove2.me/theorems/5a02fee1-a0e4-5f66-b12e-2e0be8139143

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_db.Thm_GlobalTheory_UU_card_and_nondeg_of_pullback
 -- name    : GlobalTheory.UU.card_and_nondeg_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:42:34.134457+00:00
 -- url     : https://prove2.me/theorems/7cdbae47-0e7f-5340-b23b-332eda8a643e

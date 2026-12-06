@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3f.Thm_GlobalTheory_T_fockVectors_chain_isVacuum_off_thetaLevels
 -- name    : GlobalTheory.T.fockVectors_chain_isVacuum_off_thetaLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:34:10.0374+00:00
 -- url     : https://prove2.me/theorems/c63ffed4-7172-59bf-b7fd-ca9de12d25a1

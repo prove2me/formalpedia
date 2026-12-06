@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9a.Thm_GlobalTheory_Mass_UnimodLoc_exists_unitary
 -- name    : GlobalTheory.Mass.UnimodLoc.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:04:01.693024+00:00
 -- url     : https://prove2.me/theorems/ec9a1eed-7135-500e-a535-85b5a2e853fa

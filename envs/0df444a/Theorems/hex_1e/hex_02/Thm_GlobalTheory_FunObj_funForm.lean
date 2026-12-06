@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_02.Thm_GlobalTheory_FunObj_funForm
 -- name    : GlobalTheory.FunObj.funForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:59:37.548036+00:00
 -- url     : https://prove2.me/theorems/1e0272ee-2565-59ea-9984-88bcfc6a36ca

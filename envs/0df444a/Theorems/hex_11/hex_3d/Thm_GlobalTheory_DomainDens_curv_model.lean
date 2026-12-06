@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3d.Thm_GlobalTheory_DomainDens_curv_model
 -- name    : GlobalTheory.DomainDens.curv_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:51.723904+00:00
 -- url     : https://prove2.me/theorems/113d2599-a3fc-5b53-8cb0-d71fbcc71e23

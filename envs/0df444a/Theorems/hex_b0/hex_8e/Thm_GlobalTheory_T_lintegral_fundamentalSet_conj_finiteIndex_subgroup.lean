@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8e.Thm_GlobalTheory_T_lintegral_fundamentalSet_conj_finiteIndex_subgroup
 -- name    : GlobalTheory.T.lintegral_fundamentalSet_conj_finiteIndex_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:22.214587+00:00
 -- url     : https://prove2.me/theorems/b08e6411-b533-5d9b-92a4-40214e856bd5

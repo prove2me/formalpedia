@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2b.Thm_GlobalTheory_T_finrank_domain_span_le_binomial
 -- name    : GlobalTheory.T.finrank_domain_span_le_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:08.611315+00:00
 -- url     : https://prove2.me/theorems/0a2b908a-7af2-5cd8-89ae-6db396bf6a4d

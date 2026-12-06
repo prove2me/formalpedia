@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_94.Thm_GlobalTheory_T_coefficientSpace_definiteForm_irreducibleAlgebraicWeight
 -- name    : GlobalTheory.T.coefficientSpace_definiteForm_irreducibleAlgebraicWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:28:18.449272+00:00
 -- url     : https://prove2.me/theorems/74949318-f098-586f-a900-7e087a0d91a8

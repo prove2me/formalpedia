@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6a.Thm_GlobalTheory_T_uniformisation_complete_dvr_of_laws
 -- name    : GlobalTheory.T.uniformisation_complete_dvr_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:41:11.849864+00:00
 -- url     : https://prove2.me/theorems/2e6a3011-7a0c-52ae-99d7-d429be3f97f8

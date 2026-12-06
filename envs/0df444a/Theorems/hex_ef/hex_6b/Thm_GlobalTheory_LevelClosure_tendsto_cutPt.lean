@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6b.Thm_GlobalTheory_LevelClosure_tendsto_cutPt
 -- name    : GlobalTheory.LevelClosure.tendsto_cutPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:39:01.702273+00:00
 -- url     : https://prove2.me/theorems/ef6be930-6f42-59c0-920e-b74991492371

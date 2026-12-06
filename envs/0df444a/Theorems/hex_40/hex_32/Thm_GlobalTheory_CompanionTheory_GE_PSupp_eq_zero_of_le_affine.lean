@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_32.Thm_GlobalTheory_CompanionTheory_GE_PSupp_eq_zero_of_le_affine
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.eq_zero_of_le_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:06.699436+00:00
 -- url     : https://prove2.me/theorems/4032a562-6869-5fc8-b734-8645c6b66505

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_94.Thm_GlobalTheory_CompanionTheory_FlatRes_all_flat
 -- name    : GlobalTheory.CompanionTheory.FlatRes.all_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:11.065717+00:00
 -- url     : https://prove2.me/theorems/8794a821-f836-54b6-b9fc-d92a2154f17c

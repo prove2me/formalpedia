@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_03.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationCertificate_comap_iso_of_eq_iso_hom_comp
 -- name    : FunctorialResolution.EmbeddedResolution.PrincipalizationCertificate.comap_iso_of_eq_iso_hom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:11:54.770487+00:00
 -- url     : https://prove2.me/theorems/3703fde5-60f1-57b3-b875-ec087e5af524

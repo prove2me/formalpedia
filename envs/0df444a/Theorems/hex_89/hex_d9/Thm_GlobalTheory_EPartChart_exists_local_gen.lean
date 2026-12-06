@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d9.Thm_GlobalTheory_EPartChart_exists_local_gen
 -- name    : GlobalTheory.EPartChart.exists_local_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:06.657789+00:00
 -- url     : https://prove2.me/theorems/89d94a7e-652d-517f-9818-8d145549cef7

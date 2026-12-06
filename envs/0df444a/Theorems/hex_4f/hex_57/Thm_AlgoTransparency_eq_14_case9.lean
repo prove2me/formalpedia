@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_57.Thm_AlgoTransparency_eq_14_case9
 -- name    : AlgoTransparency.eq_14_case9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:50:35.203227+00:00
 -- url     : https://prove2.me/theorems/4f577a07-15df-4612-b99e-cf33811611a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b8.Thm_GlobalTheory_FrameEq_cocycle_frob
 -- name    : GlobalTheory.FrameEq.cocycle_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:43.583071+00:00
 -- url     : https://prove2.me/theorems/74b856b0-0434-5227-a53f-1bee16fdce29

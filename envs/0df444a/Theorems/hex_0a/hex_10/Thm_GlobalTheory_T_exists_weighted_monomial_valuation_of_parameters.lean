@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_10.Thm_GlobalTheory_T_exists_weighted_monomial_valuation_of_parameters
 -- name    : GlobalTheory.T.exists_weighted_monomial_valuation_of_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:33:14.528087+00:00
 -- url     : https://prove2.me/theorems/0a10c2a6-8645-5fb1-8e9e-171ae0e0be51

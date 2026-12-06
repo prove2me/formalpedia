@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_57.Thm_GlobalTheory_LKRes_ResSplit_comp_inclQ
 -- name    : GlobalTheory.LKRes.ResSplit.comp_inclQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:15:55.780973+00:00
 -- url     : https://prove2.me/theorems/df57d865-80cc-5f0d-9df0-6cf340bfc5fc

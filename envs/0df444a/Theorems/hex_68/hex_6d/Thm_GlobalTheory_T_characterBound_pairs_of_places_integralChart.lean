@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6d.Thm_GlobalTheory_T_characterBound_pairs_of_places_integralChart
 -- name    : GlobalTheory.T.characterBound_pairs_of_places_integralChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:22:18.866763+00:00
 -- url     : https://prove2.me/theorems/686da7d5-846a-50c1-b88a-1ecbda295bf3

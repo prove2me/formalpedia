@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6c.Thm_GlobalTheory_InertNbr_quot_equiv_posPart
 -- name    : GlobalTheory.InertNbr.quot_equiv_posPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:35:30.462608+00:00
 -- url     : https://prove2.me/theorems/246cbbc6-e7c7-534c-99ae-1c99baba95b2

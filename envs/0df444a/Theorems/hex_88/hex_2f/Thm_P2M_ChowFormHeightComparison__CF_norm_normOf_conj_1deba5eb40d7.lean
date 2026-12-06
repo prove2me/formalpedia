@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2f.Thm_P2M_ChowFormHeightComparison__CF_norm_normOf_conj_1deba5eb40d7
 -- name    : P2M_ChowFormHeightComparison__CF_norm_normOf_conj_1deba5eb40d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:07:11.691131+00:00
 -- url     : https://prove2.me/theorems/882fec67-9652-5cc7-9487-8ebc456ef728

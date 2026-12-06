@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0a.Thm_GlobalTheory_RunWeightDom_row
 -- name    : GlobalTheory.RunWeightDom.row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:37.627254+00:00
 -- url     : https://prove2.me/theorems/f80a386e-ac3d-5c4f-9a98-b7dabea5785f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_35.Thm_GlobalTheory_Vert_VertDiv_IsIsom_cls_eq
 -- name    : GlobalTheory.Vert.VertDiv.IsIsom.cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:03.767585+00:00
 -- url     : https://prove2.me/theorems/32351188-c565-5a49-98d5-6c20df300809

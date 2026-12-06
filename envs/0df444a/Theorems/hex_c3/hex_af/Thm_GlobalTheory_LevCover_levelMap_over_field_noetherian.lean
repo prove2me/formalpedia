@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_af.Thm_GlobalTheory_LevCover_levelMap_over_field_noetherian
 -- name    : GlobalTheory.LevCover.levelMap_over_field_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:29:04.085781+00:00
 -- url     : https://prove2.me/theorems/c3af6982-3a3d-51c5-8ed0-0c3c91377c97

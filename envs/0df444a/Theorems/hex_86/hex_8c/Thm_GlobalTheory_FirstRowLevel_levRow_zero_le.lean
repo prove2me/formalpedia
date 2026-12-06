@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8c.Thm_GlobalTheory_FirstRowLevel_levRow_zero_le
 -- name    : GlobalTheory.FirstRowLevel.levRow_zero_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:28.323801+00:00
 -- url     : https://prove2.me/theorems/868c67bf-e938-5b71-8c98-ac8f2f758fdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d9.Thm_GlobalTheory_LvT_Built_Model_KerInh_nonzero
 -- name    : GlobalTheory.LvT.Built.Model.KerInh.nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:14:52.291264+00:00
 -- url     : https://prove2.me/theorems/32d91e8d-9195-557b-b23d-97b43bc95d98

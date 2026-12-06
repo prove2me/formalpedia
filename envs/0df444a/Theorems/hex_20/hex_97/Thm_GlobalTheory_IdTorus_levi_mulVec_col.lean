@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_97.Thm_GlobalTheory_IdTorus_levi_mulVec_col
 -- name    : GlobalTheory.IdTorus.levi_mulVec_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:17.897113+00:00
 -- url     : https://prove2.me/theorems/20975209-1fe2-5f5e-b31a-23faea9328e4

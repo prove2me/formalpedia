@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_88.Thm_GlobalTheory_StabUnfold_exists_finEmb
 -- name    : GlobalTheory.StabUnfold.exists_finEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:17:13.229483+00:00
 -- url     : https://prove2.me/theorems/8188056b-56e5-5ab9-af0f-5c257ee7a82c

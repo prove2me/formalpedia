@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9e.Thm_P2M_GlobalTheory_St_G_LevelConj_cmp__covBy_adee374e04a0
 -- name    : P2M_GlobalTheory_St_G_LevelConj_cmp__covBy_adee374e04a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:17.993324+00:00
 -- url     : https://prove2.me/theorems/b99ef5d5-b119-5d55-880c-cc5a80423d6f

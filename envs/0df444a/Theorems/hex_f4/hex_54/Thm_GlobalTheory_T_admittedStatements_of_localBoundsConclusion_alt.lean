@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_54.Thm_GlobalTheory_T_admittedStatements_of_localBoundsConclusion_alt
 -- name    : GlobalTheory.T.admittedStatements_of_localBoundsConclusion_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:23:58.888252+00:00
 -- url     : https://prove2.me/theorems/f4549f9d-3947-5600-bee0-619a49e097f0

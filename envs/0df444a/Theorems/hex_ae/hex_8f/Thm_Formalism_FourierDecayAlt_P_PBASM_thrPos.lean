@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8f.Thm_Formalism_FourierDecayAlt_P_PBASM_thrPos
 -- name    : Formalism.FourierDecayAlt.P.PBASM.thrPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:33.608269+00:00
 -- url     : https://prove2.me/theorems/ae8f38b3-d40f-5945-a45f-00f3431147f5

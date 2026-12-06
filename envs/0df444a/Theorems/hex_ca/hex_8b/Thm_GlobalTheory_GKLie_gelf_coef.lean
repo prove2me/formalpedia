@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8b.Thm_GlobalTheory_GKLie_gelf_coef
 -- name    : GlobalTheory.GKLie.gelf_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:05:53.761412+00:00
 -- url     : https://prove2.me/theorems/ca8bab58-f5bd-54ca-8146-bb539c0dc20d

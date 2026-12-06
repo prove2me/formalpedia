@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6b.Thm_GroundTheory_Arith_SchemeCoh_exists_cechK_eq_pow_smul
 -- name    : GroundTheory.Arith.SchemeCoh.exists_cechK_eq_pow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:06:46.397612+00:00
 -- url     : https://prove2.me/theorems/8f6b2c73-b4a6-5178-bf52-9d00b0fda36e

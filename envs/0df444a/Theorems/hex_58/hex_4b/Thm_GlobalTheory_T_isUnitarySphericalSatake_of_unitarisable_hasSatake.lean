@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4b.Thm_GlobalTheory_T_isUnitarySphericalSatake_of_unitarisable_hasSatake
 -- name    : GlobalTheory.T.isUnitarySphericalSatake_of_unitarisable_hasSatake
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:49.945625+00:00
 -- url     : https://prove2.me/theorems/584bb8cd-0495-5cf1-8dcb-96e8a7f9b7f2

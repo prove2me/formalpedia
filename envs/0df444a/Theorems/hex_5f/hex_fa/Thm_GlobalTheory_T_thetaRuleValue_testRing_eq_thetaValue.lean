@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fa.Thm_GlobalTheory_T_thetaRuleValue_testRing_eq_thetaValue
 -- name    : GlobalTheory.T.thetaRuleValue_testRing_eq_thetaValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:37.14561+00:00
 -- url     : https://prove2.me/theorems/5ffad0fb-0562-543b-898c-178bb35fcf89

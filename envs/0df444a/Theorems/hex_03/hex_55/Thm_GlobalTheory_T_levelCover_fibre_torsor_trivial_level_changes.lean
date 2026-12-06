@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_55.Thm_GlobalTheory_T_levelCover_fibre_torsor_trivial_level_changes
 -- name    : GlobalTheory.T.levelCover_fibre_torsor_trivial_level_changes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:56.702672+00:00
 -- url     : https://prove2.me/theorems/035594a2-b30f-55ae-a949-109c8358c488

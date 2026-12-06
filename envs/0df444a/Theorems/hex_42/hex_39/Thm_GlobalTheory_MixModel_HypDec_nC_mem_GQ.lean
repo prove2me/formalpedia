@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_39.Thm_GlobalTheory_MixModel_HypDec_nC_mem_GQ
 -- name    : GlobalTheory.MixModel.HypDec.nC_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:08:26.949832+00:00
 -- url     : https://prove2.me/theorems/42398fed-04b8-51c3-b1b0-a1472d18c8ad

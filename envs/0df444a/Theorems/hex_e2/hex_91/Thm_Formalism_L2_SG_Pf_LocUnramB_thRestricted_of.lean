@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_91.Thm_Formalism_L2_SG_Pf_LocUnramB_thRestricted_of
 -- name    : Formalism.L2.SG.Pf.LocUnramB.thRestricted_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:50:31.504672+00:00
 -- url     : https://prove2.me/theorems/e29166c8-efad-588c-aa1e-7122b0c2c10b

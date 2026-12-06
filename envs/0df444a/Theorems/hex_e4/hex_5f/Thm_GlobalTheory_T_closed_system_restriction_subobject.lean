@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5f.Thm_GlobalTheory_T_closed_system_restriction_subobject
 -- name    : GlobalTheory.T.closed_system_restriction_subobject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:20.254377+00:00
 -- url     : https://prove2.me/theorems/e45f32eb-949a-57a0-9400-9e825854e300

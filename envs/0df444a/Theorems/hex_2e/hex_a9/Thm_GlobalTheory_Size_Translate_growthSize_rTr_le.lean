@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a9.Thm_GlobalTheory_Size_Translate_growthSize_rTr_le
 -- name    : GlobalTheory.Size.Translate.growthSize_rTr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:11.610084+00:00
 -- url     : https://prove2.me/theorems/2ea9c3a1-da35-5c0e-9653-5f2b3e66a04e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_62.Thm_GlobalTheory_LevelClosure_ksph_le_of_isClosed
 -- name    : GlobalTheory.LevelClosure.ksph_le_of_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:49.684687+00:00
 -- url     : https://prove2.me/theorems/b962a689-af28-59d9-834f-22a7ebda95d2

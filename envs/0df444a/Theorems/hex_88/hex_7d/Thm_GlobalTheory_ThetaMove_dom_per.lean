@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7d.Thm_GlobalTheory_ThetaMove_dom_per
 -- name    : GlobalTheory.ThetaMove.dom_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:02.301843+00:00
 -- url     : https://prove2.me/theorems/887dd84c-465d-5604-bffa-805e0b1e20de

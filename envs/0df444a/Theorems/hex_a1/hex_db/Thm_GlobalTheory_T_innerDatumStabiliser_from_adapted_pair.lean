@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_db.Thm_GlobalTheory_T_innerDatumStabiliser_from_adapted_pair
 -- name    : GlobalTheory.T.innerDatumStabiliser_from_adapted_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:53.213427+00:00
 -- url     : https://prove2.me/theorems/a1db1514-47b4-5251-b954-cce9c53b4951

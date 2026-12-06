@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a7.Thm_P2M_GlobalTheory_BKLim_BetaBd____A_ev_512678b22449
 -- name    : P2M_GlobalTheory_BKLim_BetaBd____A_ev_512678b22449
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:15.345028+00:00
 -- url     : https://prove2.me/theorems/74a76547-2bf9-5c49-ac9f-450ac5911b2a

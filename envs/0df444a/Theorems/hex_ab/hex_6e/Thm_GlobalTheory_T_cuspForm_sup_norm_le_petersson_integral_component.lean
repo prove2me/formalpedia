@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6e.Thm_GlobalTheory_T_cuspForm_sup_norm_le_petersson_integral_component
 -- name    : GlobalTheory.T.cuspForm_sup_norm_le_petersson_integral_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:02.468338+00:00
 -- url     : https://prove2.me/theorems/ab6e0704-731c-5a82-8c2f-51cb4e7ae388

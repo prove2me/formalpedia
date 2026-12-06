@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_84.Thm_GlobalTheory_thValTot_of_chartIndep
 -- name    : GlobalTheory.thValTot_of_chartIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:46:37.860948+00:00
 -- url     : https://prove2.me/theorems/d484bf9f-3ddf-5d8b-87b2-9cf5a799657c

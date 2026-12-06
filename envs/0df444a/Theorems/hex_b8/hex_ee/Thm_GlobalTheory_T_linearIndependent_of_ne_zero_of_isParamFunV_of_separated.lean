@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ee.Thm_GlobalTheory_T_linearIndependent_of_ne_zero_of_isParamFunV_of_separated
 -- name    : GlobalTheory.T.linearIndependent_of_ne_zero_of_isParamFunV_of_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:28:58.020626+00:00
 -- url     : https://prove2.me/theorems/b8eeb4c8-a582-58ee-89f1-68beb05fe900

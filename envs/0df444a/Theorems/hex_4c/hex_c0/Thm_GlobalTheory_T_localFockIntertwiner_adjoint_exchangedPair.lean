@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c0.Thm_GlobalTheory_T_localFockIntertwiner_adjoint_exchangedPair
 -- name    : GlobalTheory.T.localFockIntertwiner_adjoint_exchangedPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:14:54.981695+00:00
 -- url     : https://prove2.me/theorems/4cc09b04-f0d3-5e6c-a040-1c7d08db62a6

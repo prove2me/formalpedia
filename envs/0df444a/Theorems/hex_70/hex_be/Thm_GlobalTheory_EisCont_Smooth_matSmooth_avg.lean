@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_be.Thm_GlobalTheory_EisCont_Smooth_matSmooth_avg
 -- name    : GlobalTheory.EisCont.Smooth.matSmooth_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:28.289104+00:00
 -- url     : https://prove2.me/theorems/70be5598-dc0f-5d19-89f3-276722716b14

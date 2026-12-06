@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_GlobalTheory_SquareFlipRows_squareFlip_one_rows
 -- name    : GlobalTheory.SquareFlipRows.squareFlip_one_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:38.115707+00:00
 -- url     : https://prove2.me/theorems/ec5ed1f5-1a9d-5d6a-b7a6-aac4f17ed8e5

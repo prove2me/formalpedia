@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b9.Thm_GlobalTheory_ThetaTransport_exists_sec_of_invariant
 -- name    : GlobalTheory.ThetaTransport.exists_sec_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:31.370637+00:00
 -- url     : https://prove2.me/theorems/5db965d2-bdf7-525b-8a58-cc4159f3e1bc

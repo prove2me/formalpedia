@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5d.Thm_GlobalTheory_T_exists_thetaFamily_over_thetaPointScheme
 -- name    : GlobalTheory.T.exists_thetaFamily_over_thetaPointScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:06.44624+00:00
 -- url     : https://prove2.me/theorems/415d8dad-7fe1-54f8-86be-b23dad1db1c0

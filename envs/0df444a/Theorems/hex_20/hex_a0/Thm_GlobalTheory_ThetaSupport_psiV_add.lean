@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a0.Thm_GlobalTheory_ThetaSupport_psiV_add
 -- name    : GlobalTheory.ThetaSupport.psiV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:47.02526+00:00
 -- url     : https://prove2.me/theorems/20a02c84-9f19-54dc-abf7-b4682b87fc1b

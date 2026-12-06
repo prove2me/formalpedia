@@ -1,0 +1,64 @@
+-- Prove2me | solution 1 for PositivityTheory.KRealA.onePlaceD
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T21:40:49.674416+00:00
+-- url     : https://prove2.me/submissions/eefaf1f6-804e-4abf-be85-87452a03e7e6
+
+import Definitions.hex_af.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNontrivialLiftModule
+import Definitions.hex_60.hex_c6.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLM
+import Definitions.hex_ed.hex_99.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_Tensor
+import Definitions.hex_fc.hex_1b.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_KRealAsmOne
+import Theorems.hex_12.hex_36.Thm_PositivityTheory_KReal_coreLM
+import Theorems.hex_31.hex_36.Thm_PositivityTheory_KRealA_fock_second_action_eq_derivation
+import Theorems.hex_68.hex_56.Thm_PositivityTheory_KRealA_rank_pol
+import Theorems.hex_c3.hex_21.Thm_PositivityTheory_KRealA_scalarEnd_of
+import Theorems.hex_cc.hex_59.Thm_PositivityTheory_KRealA_thetaMk_first_action_trace
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions.TH GlobalTheory.RealLift GlobalTheory.FockQuot ReciprocityTheory.ThetaSummability.Real ReciprocityTheory.ChartRestriction.G.ThK.Real
+open PositivityTheory PositivityTheory.KRealA
+theorem solution (D : RealData) (h : D.Hyp) :
+    ∃ (N : GKMod D.R D.S) (p : Pol D.P D.Q D.R D.S →ₗ[ℂ] N.V) (p' : Pol D.P' D.Q' D.R D.S →ₗ[ℂ] N.V),
+      IsLift ((D.κ : ℚ) / 2) 0 N p ∧ IsLift (-((D.κ : ℚ) / 2)) ((D.κ : ℚ) / 2) N p' ∧ Formalism.MainNotions.SchurIrreducible.IrrGK N ∧ ScalarEnd N := by
+  obtain ⟨Pi, _, _, act, π, π', hπ, hπ', h1, h2, hn, hirr⟩ := PositivityTheory.KReal.coreLM D h
+  have c1 : (((D.κ : ℚ) / 2 : ℚ) : ℂ) = (D.κ : ℂ) / 2 := by push_cast; rfl
+  have c2 : ((-((D.κ : ℚ) / 2) : ℚ) : ℂ) = -((D.κ : ℂ) / 2) := by push_cast; rfl
+  let p : Pol D.P D.Q D.R D.S →ₗ[ℂ] Pi := π ∘ₗ thMkC _ _ _ _ _
+  let p' : Pol D.P' D.Q' D.R D.S →ₗ[ℂ] Pi := π' ∘ₗ thMkC _ _ _ _ _
+  have hp : Function.Surjective p := hπ.comp (Submodule.mkQ_surjective _)
+  have hp' : Function.Surjective p' := hπ'.comp (Submodule.mkQ_surjective _)
+  have ha : ∀ W f, act W (p f) = p (fockAct2 _ _ _ _ W f) := fun W f => by
+    rw [← fock_second_action_eq_derivation]
+    exact (h1 W _).symm
+  have ha' : ∀ W f, act W (p' f) = p' (fockAct2 _ _ _ _ W f) + ((D.κ : ℂ) / 2 * W.trace) • p' f := fun W f => by
+    rw [← fock_second_action_eq_derivation]
+    refine (h2 W _).symm.trans ?_
+    have e : PositivityTheory.KReal.opV' D W (thMkC _ _ _ _ _ f) =
+        thMkC _ _ _ _ _ (FockH1Action.fockAct2 _ _ _ _ W f) + ((D.κ : ℂ) / 2 * W.trace) • thMkC _ _ _ _ _ f := rfl
+    rw [e, map_add, map_smul]
+    rfl
+  have hI : Formalism.MainNotions.SchurIrreducible.IrrGK (gkImage p hp act ha) := ⟨hn, hirr⟩
+  refine ⟨gkImage p hp act ha, p, p', ⟨hp, fun X f => ?_, fun Y f => ?_⟩, ⟨hp', fun X f => ?_, fun Y f => ?_⟩, hI,
+    scalarEnd_of _ hI ((LinearMap.rank_le_of_surjective p hp).trans (rank_pol _ _ _ _))⟩
+  · rw [c1]
+    exact (congrArg π (thetaMk_first_action_trace _ X f)).trans (map_smul π _ _)
+  · rw [Rat.cast_zero, zero_mul, zero_smul, add_zero]
+    exact ha Y f
+  · rw [c2]
+    exact (congrArg π' (thetaMk_first_action_trace _ X f)).trans (map_smul π' _ _)
+  · rw [c1]
+    exact ha' Y f

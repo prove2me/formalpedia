@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_96.Thm_P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_eI_X__35b1ce54f257
 -- name    : P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_eI_X__35b1ce54f257
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:48.533405+00:00
 -- url     : https://prove2.me/theorems/3a9650e5-94d6-5d77-9af1-d7d8ba06dbb7

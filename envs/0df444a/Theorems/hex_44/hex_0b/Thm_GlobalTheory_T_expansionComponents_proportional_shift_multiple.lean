@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0b.Thm_GlobalTheory_T_expansionComponents_proportional_shift_multiple
 -- name    : GlobalTheory.T.expansionComponents_proportional_shift_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:49:41.868534+00:00
 -- url     : https://prove2.me/theorems/440b09a7-b439-5d46-8aa4-4c7c16d67708

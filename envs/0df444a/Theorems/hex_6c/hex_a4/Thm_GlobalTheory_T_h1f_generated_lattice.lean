@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a4.Thm_GlobalTheory_T_h1f_generated_lattice
 -- name    : GlobalTheory.T.h1f_generated_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:06:09.330915+00:00
 -- url     : https://prove2.me/theorems/6ca4526d-5d7f-5a21-866f-0d70517a5a37

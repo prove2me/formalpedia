@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_73.Thm_GlobalTheory_T_dual_mod_class_lattice_equiv_quotient
 -- name    : GlobalTheory.T.dual_mod_class_lattice_equiv_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:10:10.91885+00:00
 -- url     : https://prove2.me/theorems/6373dfbb-4ae3-5197-afca-77ddfc24f8e8

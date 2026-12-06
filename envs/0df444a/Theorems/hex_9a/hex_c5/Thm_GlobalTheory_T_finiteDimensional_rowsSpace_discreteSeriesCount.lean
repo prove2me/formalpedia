@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c5.Thm_GlobalTheory_T_finiteDimensional_rowsSpace_discreteSeriesCount
 -- name    : GlobalTheory.T.finiteDimensional_rowsSpace_discreteSeriesCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:36.208871+00:00
 -- url     : https://prove2.me/theorems/9ac58c8f-19d5-5f16-abaf-ca7fb3a6c5d7

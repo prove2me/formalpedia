@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_78.Thm_GlobalTheory_SlopeRec_toWt_psiOf
 -- name    : GlobalTheory.SlopeRec.toWt_psiOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:34.295787+00:00
 -- url     : https://prove2.me/theorems/ce78853d-df96-5ca8-a57f-90b2b932a4be

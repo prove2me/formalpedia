@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5c.Thm_GlobalTheory_SiegUnram_tMap_constPt
 -- name    : GlobalTheory.SiegUnram.tMap_constPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:49.917534+00:00
 -- url     : https://prove2.me/theorems/085c78c7-5e9e-5e8a-bfca-05d3bbbac557

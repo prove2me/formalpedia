@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_89.Thm_GlobalTheory_T_shortThetaValue_bounded_goodReduction
 -- name    : GlobalTheory.T.shortThetaValue_bounded_goodReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:07.124575+00:00
 -- url     : https://prove2.me/theorems/24894c20-3a50-5bbb-a62a-f32eaa175856

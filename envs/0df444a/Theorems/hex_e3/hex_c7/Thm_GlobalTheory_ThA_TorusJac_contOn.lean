@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c7.Thm_GlobalTheory_ThA_TorusJac_contOn
 -- name    : GlobalTheory.ThA.TorusJac.contOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:48.141339+00:00
 -- url     : https://prove2.me/theorems/e3c76a6e-573f-5759-9b69-57c87741987c

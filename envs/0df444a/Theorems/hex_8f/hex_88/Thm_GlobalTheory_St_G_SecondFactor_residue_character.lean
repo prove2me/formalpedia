@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_GlobalTheory_St_G_SecondFactor_residue_character
 -- name    : GlobalTheory.St.G.SecondFactor.residue_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:34.19157+00:00
 -- url     : https://prove2.me/theorems/8f882f8b-a37d-513a-9f56-d629835d0637

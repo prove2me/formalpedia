@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_92.Thm_GlobalTheory_ColConv_thetaKO_mul_cusp_integrableOn_fst
 -- name    : GlobalTheory.ColConv.thetaKO_mul_cusp_integrableOn_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:50:24.419375+00:00
 -- url     : https://prove2.me/theorems/b792f5f8-99f2-5a83-8450-376acc331a26

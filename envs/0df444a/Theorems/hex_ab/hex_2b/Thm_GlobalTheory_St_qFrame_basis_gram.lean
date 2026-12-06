@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2b.Thm_GlobalTheory_St_qFrame_basis_gram
 -- name    : GlobalTheory.St.qFrame_basis_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:04:45.994283+00:00
 -- url     : https://prove2.me/theorems/ab2b2d37-facd-530c-8468-dcbbec4cb13f

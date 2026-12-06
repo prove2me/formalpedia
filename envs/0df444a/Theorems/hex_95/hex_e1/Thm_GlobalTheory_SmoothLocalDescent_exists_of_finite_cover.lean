@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e1.Thm_GlobalTheory_SmoothLocalDescent_exists_of_finite_cover
 -- name    : GlobalTheory.SmoothLocalDescent.exists_of_finite_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:44.210301+00:00
 -- url     : https://prove2.me/theorems/95e1c32c-f069-50de-85c2-90a16b61c272

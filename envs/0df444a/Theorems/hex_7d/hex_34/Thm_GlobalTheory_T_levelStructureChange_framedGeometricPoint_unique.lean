@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_34.Thm_GlobalTheory_T_levelStructureChange_framedGeometricPoint_unique
 -- name    : GlobalTheory.T.levelStructureChange_framedGeometricPoint_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:14.599489+00:00
 -- url     : https://prove2.me/theorems/7d34f5b7-5f7d-5ac5-8b60-bdd7e27be84a

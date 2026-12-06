@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_98.Thm_GlobalTheory_FlagZ_exists_X_eq_plVec
 -- name    : GlobalTheory.FlagZ.exists_X_eq_plVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:10.347998+00:00
 -- url     : https://prove2.me/theorems/f5988572-8bd9-5ce8-8e11-12e04d421df5

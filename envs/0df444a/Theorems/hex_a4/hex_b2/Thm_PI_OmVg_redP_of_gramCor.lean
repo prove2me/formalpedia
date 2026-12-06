@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_PI_OmVg_redP_of_gramCor
 -- name    : PI.OmVg.redP_of_gramCor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:17.645917+00:00
 -- url     : https://prove2.me/theorems/a4b2fbe3-4646-577f-a61a-2ea2c7fc6e31

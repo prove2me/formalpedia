@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_31.Thm_GlobalTheory_T_exists_level_thetaPt_of_polarisedIso
 -- name    : GlobalTheory.T.exists_level_thetaPt_of_polarisedIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:30:12.546743+00:00
 -- url     : https://prove2.me/theorems/24310d6a-b26b-5c8c-bdc8-a2ceccb015e6

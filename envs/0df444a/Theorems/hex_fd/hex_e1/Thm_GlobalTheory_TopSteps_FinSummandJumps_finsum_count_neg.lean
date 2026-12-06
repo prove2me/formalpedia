@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e1.Thm_GlobalTheory_TopSteps_FinSummandJumps_finsum_count_neg
 -- name    : GlobalTheory.TopSteps.FinSummandJumps.finsum_count_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:44.155194+00:00
 -- url     : https://prove2.me/theorems/fde1cdcd-ebf7-5b92-a4c5-04278bdb38ee

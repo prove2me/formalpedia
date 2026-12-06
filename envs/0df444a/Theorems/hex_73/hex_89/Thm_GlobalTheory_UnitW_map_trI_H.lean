@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_89.Thm_GlobalTheory_UnitW_map_trI_H
 -- name    : GlobalTheory.UnitW.map_trI_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:56.385632+00:00
 -- url     : https://prove2.me/theorems/73895d4a-a20f-5725-b624-9bbaa5688933

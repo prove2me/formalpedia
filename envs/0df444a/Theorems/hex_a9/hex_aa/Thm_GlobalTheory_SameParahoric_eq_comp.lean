@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_aa.Thm_GlobalTheory_SameParahoric_eq_comp
 -- name    : GlobalTheory.SameParahoric.eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:42.120485+00:00
 -- url     : https://prove2.me/theorems/a9aad455-8f68-5e53-80e3-dcbfaf35bed9

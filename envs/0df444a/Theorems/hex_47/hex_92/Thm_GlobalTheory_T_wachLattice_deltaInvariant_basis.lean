@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_92.Thm_GlobalTheory_T_wachLattice_deltaInvariant_basis
 -- name    : GlobalTheory.T.wachLattice_deltaInvariant_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:42.524917+00:00
 -- url     : https://prove2.me/theorems/4792cedd-6a3b-57b1-951b-280826f77c65

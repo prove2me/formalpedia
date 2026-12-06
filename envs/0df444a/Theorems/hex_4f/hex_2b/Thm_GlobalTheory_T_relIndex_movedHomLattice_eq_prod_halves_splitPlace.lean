@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2b.Thm_GlobalTheory_T_relIndex_movedHomLattice_eq_prod_halves_splitPlace
 -- name    : GlobalTheory.T.relIndex_movedHomLattice_eq_prod_halves_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:01.042962+00:00
 -- url     : https://prove2.me/theorems/4f2b6089-dc69-5b31-9472-65c51b6d62d0

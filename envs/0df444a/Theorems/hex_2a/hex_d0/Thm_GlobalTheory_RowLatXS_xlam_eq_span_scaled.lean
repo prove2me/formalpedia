@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d0.Thm_GlobalTheory_RowLatXS_xlam_eq_span_scaled
 -- name    : GlobalTheory.RowLatXS.xlam_eq_span_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:20.945771+00:00
 -- url     : https://prove2.me/theorems/2ad0d5cb-fc61-504a-b260-5d4884ca8477

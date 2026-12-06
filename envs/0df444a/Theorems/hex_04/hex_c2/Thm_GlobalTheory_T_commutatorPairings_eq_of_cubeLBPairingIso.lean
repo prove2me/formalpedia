@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c2.Thm_GlobalTheory_T_commutatorPairings_eq_of_cubeLBPairingIso
 -- name    : GlobalTheory.T.commutatorPairings_eq_of_cubeLBPairingIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:45:26.035293+00:00
 -- url     : https://prove2.me/theorems/04c2aec2-9836-5b55-a8ce-f2cd411f8c71

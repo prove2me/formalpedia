@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ea.Thm_GlobalTheory_T_galois_action_torsion_pairing_tame_fixedPoints
 -- name    : GlobalTheory.T.galois_action_torsion_pairing_tame_fixedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:03.84249+00:00
 -- url     : https://prove2.me/theorems/a1ea9c68-9b8e-53f9-a556-8fcc25418c9c

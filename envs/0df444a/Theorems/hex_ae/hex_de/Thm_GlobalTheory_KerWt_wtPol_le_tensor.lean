@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_de.Thm_GlobalTheory_KerWt_wtPol_le_tensor
 -- name    : GlobalTheory.KerWt.wtPol_le_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:26.654848+00:00
 -- url     : https://prove2.me/theorems/aede60f6-3636-5ad2-9080-792fb8b474de

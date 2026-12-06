@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_61.Thm_GlobalTheory_T_contragredientThetaParams_columnArrows
 -- name    : GlobalTheory.T.contragredientThetaParams_columnArrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:42.061344+00:00
 -- url     : https://prove2.me/theorems/68616506-c98f-5606-84c5-80d8e0259660

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_55.Thm_GlobalTheory_AbLaw_Perf_sec_add
 -- name    : GlobalTheory.AbLaw.Perf.sec_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:11:21.956148+00:00
 -- url     : https://prove2.me/theorems/00555af7-21e3-5045-a563-31a94a2787c2

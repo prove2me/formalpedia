@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_77.Thm_P2M_CrystallineSemistableComparison_Onto_RKillOf3_mul_assoc__d88be56034f5
 -- name    : P2M_CrystallineSemistableComparison_Onto_RKillOf3_mul_assoc__d88be56034f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:56.790541+00:00
 -- url     : https://prove2.me/theorems/4f77542e-bc7c-5b9d-aa8b-c048fd8b3fc3

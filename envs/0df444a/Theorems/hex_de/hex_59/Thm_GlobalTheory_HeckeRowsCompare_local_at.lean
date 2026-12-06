@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_59.Thm_GlobalTheory_HeckeRowsCompare_local_at
 -- name    : GlobalTheory.HeckeRowsCompare.local_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:30.247372+00:00
 -- url     : https://prove2.me/theorems/de59ff6b-e58b-5600-91b5-341016e41f3b

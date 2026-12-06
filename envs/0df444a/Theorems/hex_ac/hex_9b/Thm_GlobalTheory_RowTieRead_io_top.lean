@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9b.Thm_GlobalTheory_RowTieRead_io_top
 -- name    : GlobalTheory.RowTieRead.io_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:07.687599+00:00
 -- url     : https://prove2.me/theorems/ac9b638e-7ecc-5410-ada7-f8aa4125e606

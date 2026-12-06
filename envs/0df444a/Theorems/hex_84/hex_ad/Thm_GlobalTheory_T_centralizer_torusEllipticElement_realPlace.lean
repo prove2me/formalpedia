@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ad.Thm_GlobalTheory_T_centralizer_torusEllipticElement_realPlace
 -- name    : GlobalTheory.T.centralizer_torusEllipticElement_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:26:51.304265+00:00
 -- url     : https://prove2.me/theorems/84ad832e-a7f0-5cdf-9e5b-950201198b61

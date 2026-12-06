@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_54.Thm_GlobalTheory_T_fockHarmonicLattice_fg_and_spans_value_space
 -- name    : GlobalTheory.T.fockHarmonicLattice_fg_and_spans_value_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:01:54.010864+00:00
 -- url     : https://prove2.me/theorems/9654d456-6c6d-5c63-9ba9-bb5dd4962f0d

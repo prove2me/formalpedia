@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_16.Thm_GlobalTheory_BSP_exists_untilt_map
 -- name    : GlobalTheory.BSP.exists_untilt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:29:24.453859+00:00
 -- url     : https://prove2.me/theorems/841608fd-b555-51f9-8c6d-1cd6d6e89435

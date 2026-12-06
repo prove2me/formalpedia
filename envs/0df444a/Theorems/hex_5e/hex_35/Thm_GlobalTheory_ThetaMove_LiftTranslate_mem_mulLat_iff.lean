@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_35.Thm_GlobalTheory_ThetaMove_LiftTranslate_mem_mulLat_iff
 -- name    : GlobalTheory.ThetaMove.LiftTranslate.mem_mulLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:07:30.537283+00:00
 -- url     : https://prove2.me/theorems/5e351a87-466e-5695-bf96-acd3c8887fac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_96.Thm_GlobalTheory_T_window_lift_to_fontaineAinf_matrices
 -- name    : GlobalTheory.T.window_lift_to_fontaineAinf_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:54.306319+00:00
 -- url     : https://prove2.me/theorems/ea96b194-88b2-5b92-a35c-1018c5e68bb3

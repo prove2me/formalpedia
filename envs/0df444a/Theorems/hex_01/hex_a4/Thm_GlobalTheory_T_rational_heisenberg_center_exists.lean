@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a4.Thm_GlobalTheory_T_rational_heisenberg_center_exists
 -- name    : GlobalTheory.T.rational_heisenberg_center_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:27.288834+00:00
 -- url     : https://prove2.me/theorems/01a4c2d3-3d0a-56a6-8fd5-74d4ca0f1a87

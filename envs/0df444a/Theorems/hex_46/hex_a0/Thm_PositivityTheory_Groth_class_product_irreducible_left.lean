@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a0.Thm_PositivityTheory_Groth_class_product_irreducible_left
 -- name    : PositivityTheory.Groth.class_product_irreducible_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:05.891192+00:00
 -- url     : https://prove2.me/theorems/46a04d74-3473-5416-9290-5017568a9675

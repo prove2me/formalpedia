@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7d.Thm_GlobalTheory_PlaceOrbit_degree_eq
 -- name    : GlobalTheory.PlaceOrbit.degree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:13:48.647202+00:00
 -- url     : https://prove2.me/theorems/537dbd2f-bd18-5115-ad8d-c51eedc531b8

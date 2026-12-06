@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_63.Thm_GlobalTheory_T_right_translation_intertwines_lie
 -- name    : GlobalTheory.T.right_translation_intertwines_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:04.258793+00:00
 -- url     : https://prove2.me/theorems/41637180-817f-5bd8-bbbe-6613cee13d2b

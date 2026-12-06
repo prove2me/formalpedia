@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9b.Thm_GlobalTheory_InertHeckeLift_inert_lifts
 -- name    : GlobalTheory.InertHeckeLift.inert_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:04:25.283408+00:00
 -- url     : https://prove2.me/theorems/7b9b8e94-85d5-5569-a5ed-7555b75be99f

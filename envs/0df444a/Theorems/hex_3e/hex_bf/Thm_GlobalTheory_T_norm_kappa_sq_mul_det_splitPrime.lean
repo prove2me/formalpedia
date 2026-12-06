@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bf.Thm_GlobalTheory_T_norm_kappa_sq_mul_det_splitPrime
 -- name    : GlobalTheory.T.norm_kappa_sq_mul_det_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:37.532497+00:00
 -- url     : https://prove2.me/theorems/3ebfda9a-b139-5526-b41b-cc2530050ad8

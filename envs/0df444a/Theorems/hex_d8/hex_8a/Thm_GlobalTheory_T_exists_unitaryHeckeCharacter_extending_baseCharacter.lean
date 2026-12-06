@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8a.Thm_GlobalTheory_T_exists_unitaryHeckeCharacter_extending_baseCharacter
 -- name    : GlobalTheory.T.exists_unitaryHeckeCharacter_extending_baseCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:36.531108+00:00
 -- url     : https://prove2.me/theorems/d88ad55e-1477-5cb9-beac-c2dc0d3158ef

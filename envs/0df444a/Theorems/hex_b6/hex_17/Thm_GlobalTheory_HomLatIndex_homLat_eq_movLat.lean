@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_17.Thm_GlobalTheory_HomLatIndex_homLat_eq_movLat
 -- name    : GlobalTheory.HomLatIndex.homLat_eq_movLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:51.135062+00:00
 -- url     : https://prove2.me/theorems/b617d650-a7a1-5531-bb82-1a8bdf0fb502

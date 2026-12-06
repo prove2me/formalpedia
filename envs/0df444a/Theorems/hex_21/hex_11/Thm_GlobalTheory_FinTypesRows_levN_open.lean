@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_11.Thm_GlobalTheory_FinTypesRows_levN_open
 -- name    : GlobalTheory.FinTypesRows.levN_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:54:36.06218+00:00
 -- url     : https://prove2.me/theorems/2111191f-dfa0-5647-a9b7-4e0c4cd41a25

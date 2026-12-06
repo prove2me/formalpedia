@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a2.Thm_GlobalTheory_WeakClosedX_jD_aN_eq_range_gen
 -- name    : GlobalTheory.WeakClosedX.jD_aN_eq_range_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:30.049952+00:00
 -- url     : https://prove2.me/theorems/18a2d29b-ad92-5139-bbbd-d01ec1970414

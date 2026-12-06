@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a1.Thm_GlobalTheory_T_nonGeneric_term_classes_eq_rows_in_double_coset
 -- name    : GlobalTheory.T.nonGeneric_term_classes_eq_rows_in_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:11.139239+00:00
 -- url     : https://prove2.me/theorems/dfa1f553-3ff0-523f-b96f-0314375a4231

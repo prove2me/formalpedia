@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3a.Thm_GlobalTheory_T_unitaryTorus_unipotent_coset_transport_iff
 -- name    : GlobalTheory.T.unitaryTorus_unipotent_coset_transport_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:02:14.107686+00:00
 -- url     : https://prove2.me/theorems/d93a5ce6-c8b6-523b-8d07-c03fcee6ccc5

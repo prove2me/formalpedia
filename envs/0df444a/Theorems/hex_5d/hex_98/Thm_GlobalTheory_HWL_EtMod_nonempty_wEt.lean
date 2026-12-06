@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_98.Thm_GlobalTheory_HWL_EtMod_nonempty_wEt
 -- name    : GlobalTheory.HWL.EtMod.nonempty_wEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:50:44.565295+00:00
 -- url     : https://prove2.me/theorems/5d98101b-901b-5f13-b5f6-d67e4b9f86da

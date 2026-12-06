@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d1.Thm_GlobalTheory_T_fullFlagLift_genericPoint_specializes_residue
 -- name    : GlobalTheory.T.fullFlagLift_genericPoint_specializes_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:44:39.564229+00:00
 -- url     : https://prove2.me/theorems/e5d12c92-7ceb-5a0c-938e-b7aae5e43add

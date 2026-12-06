@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_df.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SuccessiveMinimaDual_of_open_25ef838c9164
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SuccessiveMinimaDual_of_open_25ef838c9164
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:49.282259+00:00
 -- url     : https://prove2.me/theorems/07dfeaa5-12cd-55fc-b0ae-aa6ea4dd1d52

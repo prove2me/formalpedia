@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_61.Thm_GlobalTheory_T_eigen_line_p_adic_frame
 -- name    : GlobalTheory.T.eigen_line_p_adic_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:50:17.104274+00:00
 -- url     : https://prove2.me/theorems/aa618a8e-25dc-513e-aa4d-2ac91245a3b4

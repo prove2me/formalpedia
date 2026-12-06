@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_61.Thm_GlobalTheory_T_weilDatum_split_place_reads_theta_classically
 -- name    : GlobalTheory.T.weilDatum_split_place_reads_theta_classically
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:34.027261+00:00
 -- url     : https://prove2.me/theorems/36616658-5d1c-55db-8faf-4a7a8842e994

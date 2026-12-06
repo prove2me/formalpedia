@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_82.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_esmooth_jetAlg
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.esmooth_jetAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:11.256569+00:00
 -- url     : https://prove2.me/theorems/e08240ce-5d39-5a25-a58e-421836e33995

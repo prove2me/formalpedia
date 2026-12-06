@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5a.Thm_GlobalTheory_ThetaTraceTest_isThetaTrace_mulT_iff
 -- name    : GlobalTheory.ThetaTraceTest.isThetaTrace_mulT_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:06.054229+00:00
 -- url     : https://prove2.me/theorems/645a4d79-28c5-576f-968a-c5b3d3e2d08b

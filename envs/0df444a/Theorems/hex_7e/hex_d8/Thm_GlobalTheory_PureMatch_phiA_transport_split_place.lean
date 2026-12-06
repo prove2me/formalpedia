@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d8.Thm_GlobalTheory_PureMatch_phiA_transport_split_place
 -- name    : GlobalTheory.PureMatch.phiA_transport_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:02:47.005046+00:00
 -- url     : https://prove2.me/theorems/7ed8caa1-e583-5b8c-83c4-1e4755ffb7eb

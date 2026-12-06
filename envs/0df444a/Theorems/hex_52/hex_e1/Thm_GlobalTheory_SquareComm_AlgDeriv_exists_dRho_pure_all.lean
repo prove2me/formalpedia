@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e1.Thm_GlobalTheory_SquareComm_AlgDeriv_exists_dRho_pure_all
 -- name    : GlobalTheory.SquareComm.AlgDeriv.exists_dRho_pure_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:04:10.28828+00:00
 -- url     : https://prove2.me/theorems/52e143fe-5c34-5c47-b8ff-39c0855b1b1f

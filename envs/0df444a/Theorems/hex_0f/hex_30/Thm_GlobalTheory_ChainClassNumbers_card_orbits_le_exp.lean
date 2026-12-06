@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_30.Thm_GlobalTheory_ChainClassNumbers_card_orbits_le_exp
 -- name    : GlobalTheory.ChainClassNumbers.card_orbits_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:23.548305+00:00
 -- url     : https://prove2.me/theorems/0f30f462-093f-5eb9-88c7-eb80025a4745

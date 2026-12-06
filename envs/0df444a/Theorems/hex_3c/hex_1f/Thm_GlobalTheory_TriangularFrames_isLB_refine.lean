@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1f.Thm_GlobalTheory_TriangularFrames_isLB_refine
 -- name    : GlobalTheory.TriangularFrames.isLB_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:33.70799+00:00
 -- url     : https://prove2.me/theorems/3c1faa5e-326d-531f-bfe1-12f46b334438

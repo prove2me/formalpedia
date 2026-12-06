@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fd.Thm_StochModelWC_StrongCvx_lemma_4_1
 -- name    : StochModelWC.StrongCvx.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:42:11.655882+00:00
 -- url     : https://prove2.me/theorems/0ffd71d5-a1d6-4778-97a7-c9297e6215a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ac.Thm_GlobalTheory_TorCompact_normBounded
 -- name    : GlobalTheory.TorCompact.normBounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:17.287201+00:00
 -- url     : https://prove2.me/theorems/30ac9492-b23c-5985-a705-5e0503a147dc

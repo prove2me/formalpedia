@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ef.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_nN_blk
 -- name    : Formalism.FourierDecayAlt.P.LevelPointCoordinates.nN_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:37:47.769498+00:00
 -- url     : https://prove2.me/theorems/16ef70bb-cd85-5b23-a7e8-7575d2efb8f0

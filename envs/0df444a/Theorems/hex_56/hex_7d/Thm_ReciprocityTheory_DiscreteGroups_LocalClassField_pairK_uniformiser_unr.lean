@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7d.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_uniformiser_unr
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_uniformiser_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:25:11.604369+00:00
 -- url     : https://prove2.me/theorems/567d8114-ac18-5bf3-9e89-47f0f0858b30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_eb.Thm_GlobalTheory_T_split_place_lattice_index_sum_le_zeta_sq_sub_one
 -- name    : GlobalTheory.T.split_place_lattice_index_sum_le_zeta_sq_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:10.829484+00:00
 -- url     : https://prove2.me/theorems/a8eb10d3-b51c-5203-86b5-7e62de45addb

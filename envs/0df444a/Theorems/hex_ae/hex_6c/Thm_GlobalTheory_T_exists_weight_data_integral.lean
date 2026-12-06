@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6c.Thm_GlobalTheory_T_exists_weight_data_integral
 -- name    : GlobalTheory.T.exists_weight_data_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:07.789551+00:00
 -- url     : https://prove2.me/theorems/ae6c638b-bf89-5db9-b0b3-aa978b7b5b57

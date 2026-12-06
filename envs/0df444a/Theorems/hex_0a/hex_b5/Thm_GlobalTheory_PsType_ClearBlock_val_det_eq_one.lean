@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b5.Thm_GlobalTheory_PsType_ClearBlock_val_det_eq_one
 -- name    : GlobalTheory.PsType.ClearBlock.val_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:40.440737+00:00
 -- url     : https://prove2.me/theorems/0ab5f135-1d77-5e30-81dc-22685e7f3242

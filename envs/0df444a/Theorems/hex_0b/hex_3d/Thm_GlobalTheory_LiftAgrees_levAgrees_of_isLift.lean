@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3d.Thm_GlobalTheory_LiftAgrees_levAgrees_of_isLift
 -- name    : GlobalTheory.LiftAgrees.levAgrees_of_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:21:49.991848+00:00
 -- url     : https://prove2.me/theorems/0b3d7755-01eb-5879-9385-019e74866d03

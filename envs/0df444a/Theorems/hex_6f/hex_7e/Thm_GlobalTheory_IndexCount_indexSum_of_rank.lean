@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7e.Thm_GlobalTheory_IndexCount_indexSum_of_rank
 -- name    : GlobalTheory.IndexCount.indexSum_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:55:26.863881+00:00
 -- url     : https://prove2.me/theorems/6f7ec09e-ae80-582b-85b8-8b14a1fa3bc5

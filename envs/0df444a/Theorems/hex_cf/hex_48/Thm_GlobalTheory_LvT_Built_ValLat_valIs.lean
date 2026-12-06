@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_48.Thm_GlobalTheory_LvT_Built_ValLat_valIs
 -- name    : GlobalTheory.LvT.Built.ValLat.valIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:21.908683+00:00
 -- url     : https://prove2.me/theorems/cf486437-9c04-5e0a-88cd-a16c889f50f0

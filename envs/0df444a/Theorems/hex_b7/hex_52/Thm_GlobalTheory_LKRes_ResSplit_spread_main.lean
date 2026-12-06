@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_52.Thm_GlobalTheory_LKRes_ResSplit_spread_main
 -- name    : GlobalTheory.LKRes.ResSplit.spread_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:36.950062+00:00
 -- url     : https://prove2.me/theorems/b7529ab6-8ee8-5a89-a92f-37b7c06099a7

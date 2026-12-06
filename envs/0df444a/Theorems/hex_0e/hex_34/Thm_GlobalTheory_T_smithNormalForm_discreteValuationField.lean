@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_34.Thm_GlobalTheory_T_smithNormalForm_discreteValuationField
 -- name    : GlobalTheory.T.smithNormalForm_discreteValuationField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:04.938726+00:00
 -- url     : https://prove2.me/theorems/0e34d548-c801-5bd3-a717-2a746b3b3c0c

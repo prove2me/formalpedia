@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_26.Thm_GlobalTheory_StabInv_wloc_n
 -- name    : GlobalTheory.StabInv.wloc_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:20.389971+00:00
 -- url     : https://prove2.me/theorems/7a266890-3a35-5bd9-9e8f-729fb0b2dce8

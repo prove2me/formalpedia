@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_GlobalTheory_T_boundary_chart_hodge_matrix
 -- name    : GlobalTheory.T.boundary_chart_hodge_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:16:04.478001+00:00
 -- url     : https://prove2.me/theorems/f715b779-9b78-5dcd-8fcf-40bc0119782b

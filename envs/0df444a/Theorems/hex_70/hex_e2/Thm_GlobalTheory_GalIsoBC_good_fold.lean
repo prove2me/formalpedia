@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e2.Thm_GlobalTheory_GalIsoBC_good_fold
 -- name    : GlobalTheory.GalIsoBC.good_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:55.520784+00:00
 -- url     : https://prove2.me/theorems/70e2cd1a-ed10-5fa7-9cca-7f1b6b1a8755

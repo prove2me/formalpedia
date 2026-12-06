@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_06.Thm_GlobalTheory_DefU_ClassFin_continuous_toFin
 -- name    : GlobalTheory.DefU.ClassFin.continuous_toFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:22.480666+00:00
 -- url     : https://prove2.me/theorems/4b06d18b-9d44-5453-a17d-5c62a085df1b

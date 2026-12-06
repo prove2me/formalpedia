@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_07.Thm_GlobalTheory_T_cmValueLine_length_conj_eq
 -- name    : GlobalTheory.T.cmValueLine_length_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:31:07.837627+00:00
 -- url     : https://prove2.me/theorems/fc07f784-70a0-5b79-a8fb-7479541ab1e0

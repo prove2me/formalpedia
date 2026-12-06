@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fd.Thm_GlobalTheory_T_splitPlace_completionIso_preserves_valuation
 -- name    : GlobalTheory.T.splitPlace_completionIso_preserves_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:40:01.252261+00:00
 -- url     : https://prove2.me/theorems/4ffdd110-a4eb-59af-b110-04a1ce3cc731

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_72.Thm_GlobalTheory_exists_equiv_normAt_eq_norm
 -- name    : GlobalTheory.exists_equiv_normAt_eq_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:10.217023+00:00
 -- url     : https://prove2.me/theorems/1672080c-595d-57ff-b7ae-0381df8182c5

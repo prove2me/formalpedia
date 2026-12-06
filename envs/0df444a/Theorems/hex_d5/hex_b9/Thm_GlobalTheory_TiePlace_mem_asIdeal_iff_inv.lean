@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b9.Thm_GlobalTheory_TiePlace_mem_asIdeal_iff_inv
 -- name    : GlobalTheory.TiePlace.mem_asIdeal_iff_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:51.592561+00:00
 -- url     : https://prove2.me/theorems/d5b95753-38e5-58e3-960b-30dcefae4a4b

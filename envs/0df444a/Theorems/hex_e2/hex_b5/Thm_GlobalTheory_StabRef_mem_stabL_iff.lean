@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b5.Thm_GlobalTheory_StabRef_mem_stabL_iff
 -- name    : GlobalTheory.StabRef.mem_stabL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:45.021671+00:00
 -- url     : https://prove2.me/theorems/e2b57664-1b6c-5981-a2f1-8e8661b14ed6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_20.Thm_GlobalTheory_ThK_Dbl_Off_Gen_conj
 -- name    : GlobalTheory.ThK.Dbl.Off.Gen.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:09.2698+00:00
 -- url     : https://prove2.me/theorems/8f20aaa4-d1d9-5928-8fb1-4cf5ecf5cd04

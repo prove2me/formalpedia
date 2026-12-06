@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6a.Thm_GlobalTheory_UT_ThetaAverage_txFrame_translate
 -- name    : GlobalTheory.UT.ThetaAverage.txFrame_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:43.58808+00:00
 -- url     : https://prove2.me/theorems/eb6a67e1-ef19-5740-a13e-4edecd140980

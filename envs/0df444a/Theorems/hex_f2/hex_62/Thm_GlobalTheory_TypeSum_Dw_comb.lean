@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_62.Thm_GlobalTheory_TypeSum_Dw_comb
 -- name    : GlobalTheory.TypeSum.Dw_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:27.108697+00:00
 -- url     : https://prove2.me/theorems/f262d916-2d53-52ec-963c-44ebfbe9a986

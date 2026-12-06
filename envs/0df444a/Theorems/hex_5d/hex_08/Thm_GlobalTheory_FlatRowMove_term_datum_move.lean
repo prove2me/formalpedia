@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_08.Thm_GlobalTheory_FlatRowMove_term_datum_move
 -- name    : GlobalTheory.FlatRowMove.term_datum_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:27:00.210689+00:00
 -- url     : https://prove2.me/theorems/5d08940e-b4a9-561f-bd16-b01555b1ac34

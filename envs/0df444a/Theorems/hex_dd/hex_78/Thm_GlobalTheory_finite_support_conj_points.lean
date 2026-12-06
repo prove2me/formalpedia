@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_78.Thm_GlobalTheory_finite_support_conj_points
 -- name    : GlobalTheory.finite_support_conj_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:20:44.022638+00:00
 -- url     : https://prove2.me/theorems/dd782a44-3155-5cde-9f6b-7a0a8a66760b

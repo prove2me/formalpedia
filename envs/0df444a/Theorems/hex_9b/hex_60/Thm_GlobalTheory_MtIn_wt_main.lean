@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_60.Thm_GlobalTheory_MtIn_wt_main
 -- name    : GlobalTheory.MtIn.wt_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:35:05.022484+00:00
 -- url     : https://prove2.me/theorems/9b600b63-e127-5ff3-babf-f3783cb859f0

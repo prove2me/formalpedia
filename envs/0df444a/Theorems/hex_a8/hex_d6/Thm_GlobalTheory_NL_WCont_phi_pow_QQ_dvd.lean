@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d6.Thm_GlobalTheory_NL_WCont_phi_pow_QQ_dvd
 -- name    : GlobalTheory.NL.WCont.phi_pow_QQ_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:43.083137+00:00
 -- url     : https://prove2.me/theorems/a8d652cd-45a1-55c5-8331-d3a1c83d2071

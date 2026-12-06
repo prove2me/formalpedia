@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f2.Thm_GlobalTheory_InertiaEigenvalues_DimAtQD_main
 -- name    : GlobalTheory.InertiaEigenvalues.DimAtQD.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:01:49.06468+00:00
 -- url     : https://prove2.me/theorems/faf2420c-3377-522e-9147-9ef0160d1ad5

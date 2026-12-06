@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3b.Thm_GlobalTheory_T_localCoeff_vanishes_offLevel_badPlaces
 -- name    : GlobalTheory.T.localCoeff_vanishes_offLevel_badPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:11.101478+00:00
 -- url     : https://prove2.me/theorems/6a3bae65-1c25-553e-b787-fc289afbffe0

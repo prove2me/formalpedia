@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ee.Thm_GlobalTheory_LevelActionOfLifts_actLev_of_lifts_of_eq_one
 -- name    : GlobalTheory.LevelActionOfLifts.actLev_of_lifts_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:44:24.293352+00:00
 -- url     : https://prove2.me/theorems/09ee20d0-3b19-56c3-ab62-e3b19b8a9d74

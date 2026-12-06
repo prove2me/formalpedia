@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_05.Thm_GlobalTheory_TransT_adapt_mat
 -- name    : GlobalTheory.TransT.adapt_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:19.216483+00:00
 -- url     : https://prove2.me/theorems/730580d4-d655-5cd2-8ac7-de83bcafdbbc

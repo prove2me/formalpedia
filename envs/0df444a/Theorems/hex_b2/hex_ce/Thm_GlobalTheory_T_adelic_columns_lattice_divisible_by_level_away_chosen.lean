@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ce.Thm_GlobalTheory_T_adelic_columns_lattice_divisible_by_level_away_chosen
 -- name    : GlobalTheory.T.adelic_columns_lattice_divisible_by_level_away_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:55.514489+00:00
 -- url     : https://prove2.me/theorems/b2cef49e-8445-56b3-848f-e5f1fb203d59

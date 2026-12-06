@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_55.Thm_GlobalTheory_T_lastStepIntegralForm_localCoords_mem_integralSpan
 -- name    : GlobalTheory.T.lastStepIntegralForm_localCoords_mem_integralSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:19:35.146867+00:00
 -- url     : https://prove2.me/theorems/4d55d6f9-3cbd-53e4-880d-297fe59742f4

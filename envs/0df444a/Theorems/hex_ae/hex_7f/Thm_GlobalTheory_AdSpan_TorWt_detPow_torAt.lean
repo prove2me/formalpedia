@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7f.Thm_GlobalTheory_AdSpan_TorWt_detPow_torAt
 -- name    : GlobalTheory.AdSpan.TorWt.detPow_torAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:12:11.821484+00:00
 -- url     : https://prove2.me/theorems/ae7f401f-03da-5639-9545-564caa9fd716

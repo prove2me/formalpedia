@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_29.Thm_GlobalTheory_LevRead_reading_pull
 -- name    : GlobalTheory.LevRead.reading_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:19.741483+00:00
 -- url     : https://prove2.me/theorems/e629aa85-7d7b-5ae7-9877-222b27badee9

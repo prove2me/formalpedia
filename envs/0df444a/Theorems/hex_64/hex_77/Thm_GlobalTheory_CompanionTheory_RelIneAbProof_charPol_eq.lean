@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_77.Thm_GlobalTheory_CompanionTheory_RelIneAbProof_charPol_eq
 -- name    : GlobalTheory.CompanionTheory.RelIneAbProof.charPol_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:14.954971+00:00
 -- url     : https://prove2.me/theorems/6477fa9b-0180-576a-9d1c-128267e14afa

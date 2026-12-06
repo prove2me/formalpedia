@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_13.Thm_GlobalTheory_CompanionTheory_LocalParam_trace_eq_of_pos
 -- name    : GlobalTheory.CompanionTheory.LocalParam.trace_eq_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:12:42.516342+00:00
 -- url     : https://prove2.me/theorems/dd13530f-2d1c-5c32-af91-7a9c3d9f01f4

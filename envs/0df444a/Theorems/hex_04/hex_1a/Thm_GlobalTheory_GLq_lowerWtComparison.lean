@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1a.Thm_GlobalTheory_GLq_lowerWtComparison
 -- name    : GlobalTheory.GLq.lowerWtComparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:32.260723+00:00
 -- url     : https://prove2.me/theorems/041ac384-329b-5ca3-b0b4-d6d98db9811a

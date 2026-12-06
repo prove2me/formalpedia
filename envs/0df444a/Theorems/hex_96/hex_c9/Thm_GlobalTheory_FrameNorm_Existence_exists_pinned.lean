@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c9.Thm_GlobalTheory_FrameNorm_Existence_exists_pinned
 -- name    : GlobalTheory.FrameNorm.Existence.exists_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:04.134473+00:00
 -- url     : https://prove2.me/theorems/96c92e62-c7fd-5aaa-a334-da0bcfb567b5

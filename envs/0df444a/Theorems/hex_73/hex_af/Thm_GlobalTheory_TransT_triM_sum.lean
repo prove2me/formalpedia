@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_af.Thm_GlobalTheory_TransT_triM_sum
 -- name    : GlobalTheory.TransT.triM_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:37.412984+00:00
 -- url     : https://prove2.me/theorems/73af8e23-a888-5676-ac2e-9e9950323234

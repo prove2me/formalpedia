@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0f.Thm_PositivityTheory_SiegelWeilFormula_KLI_four_mono
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.four_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:06:36.798987+00:00
 -- url     : https://prove2.me/theorems/aa0f90a9-30d8-5f6b-9704-a332567a64e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f8.Thm_Formalism_L2_GlobalTheoryTheory_curveLinks_of
 -- name    : Formalism.L2.GlobalTheoryTheory.curveLinks_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:26:14.531816+00:00
 -- url     : https://prove2.me/theorems/8bf8543f-d9f4-5064-9904-f45688fb363f

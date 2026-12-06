@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4f.Thm_GlobalTheory_FlagPlucker_iSup_nonzeroLocus_plk
 -- name    : GlobalTheory.FlagPlucker.iSup_nonzeroLocus_plk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:43.276753+00:00
 -- url     : https://prove2.me/theorems/e74f76ca-49c4-58cd-a36d-c4822a81a7c4

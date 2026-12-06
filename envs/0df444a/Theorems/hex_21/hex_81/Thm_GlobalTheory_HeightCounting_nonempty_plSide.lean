@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_81.Thm_GlobalTheory_HeightCounting_nonempty_plSide
 -- name    : GlobalTheory.HeightCounting.nonempty_plSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:23.242645+00:00
 -- url     : https://prove2.me/theorems/21815e08-48a0-5b85-92e1-edbe866b4327

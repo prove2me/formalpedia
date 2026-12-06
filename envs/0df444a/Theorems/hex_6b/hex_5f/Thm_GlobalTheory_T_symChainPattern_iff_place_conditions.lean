@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5f.Thm_GlobalTheory_T_symChainPattern_iff_place_conditions
 -- name    : GlobalTheory.T.symChainPattern_iff_place_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:07.292668+00:00
 -- url     : https://prove2.me/theorems/6b5fbe7c-575e-5fe6-bd88-dbde5ca0942f

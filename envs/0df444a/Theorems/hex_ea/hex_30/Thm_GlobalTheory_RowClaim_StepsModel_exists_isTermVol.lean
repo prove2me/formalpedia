@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_30.Thm_GlobalTheory_RowClaim_StepsModel_exists_isTermVol
 -- name    : GlobalTheory.RowClaim.StepsModel.exists_isTermVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:38:45.692406+00:00
 -- url     : https://prove2.me/theorems/ea30d0dd-f711-5bf5-9893-9ead7b79d421

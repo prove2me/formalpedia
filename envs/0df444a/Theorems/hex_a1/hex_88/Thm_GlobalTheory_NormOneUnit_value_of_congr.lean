@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_88.Thm_GlobalTheory_NormOneUnit_value_of_congr
 -- name    : GlobalTheory.NormOneUnit.value_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:40.625564+00:00
 -- url     : https://prove2.me/theorems/a18896c6-44ef-519b-b618-52e38cacfa59

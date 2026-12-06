@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1b.Thm_GlobalTheory_ThK_Dbl_Dense_hf_cs
 -- name    : GlobalTheory.ThK.Dbl.Dense.hf_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:41.696034+00:00
 -- url     : https://prove2.me/theorems/dd1b9256-563f-5a93-80da-a48922e79cae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3e.Thm_P2M_GlobalTheory_RowsOrbCard_frF_X__e66e9505bb22
 -- name    : P2M_GlobalTheory_RowsOrbCard_frF_X__e66e9505bb22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:11.674242+00:00
 -- url     : https://prove2.me/theorems/a03ed35b-bb9c-5c91-9ff6-ad57991a15c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_10.Thm_GlobalTheory_T_semistable_invariant_bdRPlus_basis_approx
 -- name    : GlobalTheory.T.semistable_invariant_bdRPlus_basis_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:50.781665+00:00
 -- url     : https://prove2.me/theorems/671054ec-3828-545a-8331-8a17ff9d531a

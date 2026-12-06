@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e5.Thm_GlobalTheory_Mem_TypePrimes_Red_psiG_of_loc
 -- name    : GlobalTheory.Mem.TypePrimes.Red.psiG_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:40.016574+00:00
 -- url     : https://prove2.me/theorems/a8e55798-356b-52e0-b933-70f2e163e49b

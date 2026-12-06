@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fa.Thm_GlobalTheory_FiltrationJumpMultiplicity_blochKato_dimension_saturation_unramified
 -- name    : GlobalTheory.FiltrationJumpMultiplicity.blochKato_dimension_saturation_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:49:10.082665+00:00
 -- url     : https://prove2.me/theorems/aefa140b-871c-5f8f-897d-ede1e88b3d88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4b.Thm_GlobalTheory_ExportSeries_HarmInj_harm_inj
 -- name    : GlobalTheory.ExportSeries.HarmInj.harm_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:33.820388+00:00
 -- url     : https://prove2.me/theorems/214bbfb7-0bbb-56ea-b348-a12b03703c38

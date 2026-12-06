@@ -58522,8 +58522,8 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.plane_boundaries_lift_s01", "child": "Q223SES007", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge0_C", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge0_C", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1_s01", "child": "Q223SES007", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge2", "child": "MaximalSeshadriConstants", "via": ["statement"]}
@@ -59283,8 +59283,8 @@
 {"parent": "OAI.MaximalSeshadri.ProjectiveBertini.exists_smooth_integral_cartier_section_of_local_coordinates_s01", "child": "Q223SES009", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.PullbackTensor.restrict_compatibility", "child": "MaximalSeshadriConstants", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.PullbackTensor.restrict_compatibility", "child": "SeshadriPrelim6", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.QuadraticJets.etale_ordinary_node_realization", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.QuadraticJets.etale_ordinary_node_realization", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.QuadraticJets.etale_ordinary_node_realization", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.QuadraticJets.etale_ordinary_node_realization", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.QuadraticJets.etale_ordinary_node_realization_s01", "child": "Q223SES008", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.ReesGrading.affineBlowup_universal", "child": "MaximalSeshadriConstants", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.ReesGrading.affineBlowup_universal", "child": "SeshadriPrelim6", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_27.Thm_GlobalTheory_ModuliInhabitant_moduli_inhabited
 -- name    : GlobalTheory.ModuliInhabitant.moduli_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:38:04.032416+00:00
 -- url     : https://prove2.me/theorems/30272d80-0663-576f-8240-c599d8c4dbca

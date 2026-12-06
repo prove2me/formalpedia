@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a8.Thm_GlobalTheory_TwistChoice_FamBuilt_twGood
 -- name    : GlobalTheory.TwistChoice.FamBuilt.twGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:35.111204+00:00
 -- url     : https://prove2.me/theorems/19a8c019-c0ca-59e6-b8b4-952abffe5357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e5.Thm_GlobalTheory_T_hermitian_isometry_base_change
 -- name    : GlobalTheory.T.hermitian_isometry_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:28.024058+00:00
 -- url     : https://prove2.me/theorems/82e5c7fe-ad9a-5ff2-a6d1-7ef86bffaec3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_20.Thm_GlobalTheory_ThetaSqInt_thetaO_norm_fin
 -- name    : GlobalTheory.ThetaSqInt.thetaO_norm_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:55.912028+00:00
 -- url     : https://prove2.me/theorems/13207ebc-b466-5933-9624-b68524a43ac5

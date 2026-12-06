@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f8.Thm_GlobalTheory_ThetaSupport_psiV_natCast
 -- name    : GlobalTheory.ThetaSupport.psiV_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:59.269139+00:00
 -- url     : https://prove2.me/theorems/11f88326-7c3d-5b6b-aecd-03f32399a3d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_df.Thm_GlobalTheory_St_G_latTransport
 -- name    : GlobalTheory.St.G.latTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:37.376536+00:00
 -- url     : https://prove2.me/theorems/4ddf04c3-bdf8-5c78-80d9-4862d0bc4653

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_00.Thm_GlobalTheory_TypeStep_fvec_mem
 -- name    : GlobalTheory.TypeStep.fvec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:58.991484+00:00
 -- url     : https://prove2.me/theorems/4f00a1a0-eb56-547e-8333-de721d1dacd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a1.Thm_P2M_GlobalTheory_ThK_Dbl_Law_diag__9055cc9b790f
 -- name    : P2M_GlobalTheory_ThK_Dbl_Law_diag__9055cc9b790f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:24.340052+00:00
 -- url     : https://prove2.me/theorems/a8a1207d-10b4-51e7-88b4-48bddcdc8ac5

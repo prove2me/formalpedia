@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4e.Thm_GlobalTheory_T_coefficientSpace_stable_eq_bot_or_top
 -- name    : GlobalTheory.T.coefficientSpace_stable_eq_bot_or_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:06.690573+00:00
 -- url     : https://prove2.me/theorems/1a4e5086-0fa1-5358-a8a1-27d5f2f2f2b3

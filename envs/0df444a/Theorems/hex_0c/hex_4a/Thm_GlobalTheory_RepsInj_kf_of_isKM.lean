@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4a.Thm_GlobalTheory_RepsInj_kf_of_isKM
 -- name    : GlobalTheory.RepsInj.kf_of_isKM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:08.23782+00:00
 -- url     : https://prove2.me/theorems/0c4a167e-5d95-5dcb-90c2-aaa035e6ffb6

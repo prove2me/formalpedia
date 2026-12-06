@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4e.Thm_GlobalTheory_St_G_Match_diag_lift
 -- name    : GlobalTheory.St.G.Match.diag_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:36.02025+00:00
 -- url     : https://prove2.me/theorems/4b4e1af9-2f47-5575-b4e4-1e2ec8c1bc26

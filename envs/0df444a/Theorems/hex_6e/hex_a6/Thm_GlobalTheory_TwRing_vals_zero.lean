@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a6.Thm_GlobalTheory_TwRing_vals_zero
 -- name    : GlobalTheory.TwRing.vals_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:00.156353+00:00
 -- url     : https://prove2.me/theorems/6ea6685e-a01b-59d6-8681-97b73fb13cbf

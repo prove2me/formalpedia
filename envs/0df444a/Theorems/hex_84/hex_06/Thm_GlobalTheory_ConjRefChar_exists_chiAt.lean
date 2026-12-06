@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_06.Thm_GlobalTheory_ConjRefChar_exists_chiAt
 -- name    : GlobalTheory.ConjRefChar.exists_chiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:59:21.326483+00:00
 -- url     : https://prove2.me/theorems/84065cb2-2836-5be3-823d-260a5ecbc02e

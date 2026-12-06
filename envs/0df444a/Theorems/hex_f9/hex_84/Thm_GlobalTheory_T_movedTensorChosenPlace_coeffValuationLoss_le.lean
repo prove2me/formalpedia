@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_84.Thm_GlobalTheory_T_movedTensorChosenPlace_coeffValuationLoss_le
 -- name    : GlobalTheory.T.movedTensorChosenPlace_coeffValuationLoss_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:12:52.500976+00:00
 -- url     : https://prove2.me/theorems/f984f2d8-6d2c-5e54-b188-52531a187bea

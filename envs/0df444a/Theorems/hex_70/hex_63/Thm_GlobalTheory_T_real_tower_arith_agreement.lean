@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_63.Thm_GlobalTheory_T_real_tower_arith_agreement
 -- name    : GlobalTheory.T.real_tower_arith_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:10.211244+00:00
 -- url     : https://prove2.me/theorems/706344b1-bfd1-58c8-b25f-b79aa4deeba3

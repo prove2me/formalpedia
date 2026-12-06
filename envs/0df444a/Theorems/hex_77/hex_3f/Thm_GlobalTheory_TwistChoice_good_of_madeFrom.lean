@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3f.Thm_GlobalTheory_TwistChoice_good_of_madeFrom
 -- name    : GlobalTheory.TwistChoice.good_of_madeFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:49:21.536325+00:00
 -- url     : https://prove2.me/theorems/773fa162-5bff-540e-b93a-b06b10f04f28

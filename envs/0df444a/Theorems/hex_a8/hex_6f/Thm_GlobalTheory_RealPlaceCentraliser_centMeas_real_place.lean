@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_GlobalTheory_RealPlaceCentraliser_centMeas_real_place
 -- name    : GlobalTheory.RealPlaceCentraliser.centMeas_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:40.816978+00:00
 -- url     : https://prove2.me/theorems/a86f8e52-de7c-5f71-95fb-4eab42161c16

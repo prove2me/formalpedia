@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_84.Thm_GlobalTheory_T_local_adaptedIsometry_frame_upperTriangular_expansion
 -- name    : GlobalTheory.T.local_adaptedIsometry_frame_upperTriangular_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:04.902331+00:00
 -- url     : https://prove2.me/theorems/2e841909-2bc9-59cd-a1f9-503606d0d42a

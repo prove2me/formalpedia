@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c2.Thm_GlobalTheory_SupFull_isMetric_of_isOrtho
 -- name    : GlobalTheory.SupFull.isMetric_of_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:06:25.069977+00:00
 -- url     : https://prove2.me/theorems/d1c2c06a-44c8-558f-819f-2ee67fa86736

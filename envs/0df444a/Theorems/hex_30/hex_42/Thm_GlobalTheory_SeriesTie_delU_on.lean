@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_42.Thm_GlobalTheory_SeriesTie_delU_on
 -- name    : GlobalTheory.SeriesTie.delU_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:52.878247+00:00
 -- url     : https://prove2.me/theorems/3042737a-f1f3-5092-824b-2ec2b0338966

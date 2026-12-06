@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9d.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_lenN_off
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.lenN_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:13:22.933054+00:00
 -- url     : https://prove2.me/theorems/2b9d0b99-6c3e-5f23-96db-60d4f5124c78

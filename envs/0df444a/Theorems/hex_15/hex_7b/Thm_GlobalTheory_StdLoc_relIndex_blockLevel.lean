@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7b.Thm_GlobalTheory_StdLoc_relIndex_blockLevel
 -- name    : GlobalTheory.StdLoc.relIndex_blockLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:15:15.397355+00:00
 -- url     : https://prove2.me/theorems/157b91cc-b2c2-5b96-8111-ea78fe3920ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_54.Thm_GlobalTheory_locBasisW_clear_den
 -- name    : GlobalTheory.locBasisW_clear_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:52.621344+00:00
 -- url     : https://prove2.me/theorems/a1547b9d-9dc3-55f9-b9e3-590f67429cf6

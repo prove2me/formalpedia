@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b6.Thm_GlobalTheory_Core_Rk_IP_isKFinVec_of_isFockVec
 -- name    : GlobalTheory.Core.Rk.IP.isKFinVec_of_isFockVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:24:16.629378+00:00
 -- url     : https://prove2.me/theorems/18b6bd94-f166-542c-8b8d-321ed35cd89e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_76.Thm_GlobalTheory_T_maximalCompact_acts_on_fockVectors_by_substitution
 -- name    : GlobalTheory.T.maximalCompact_acts_on_fockVectors_by_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:11.17967+00:00
 -- url     : https://prove2.me/theorems/02768f6a-496b-52ea-a633-cf07b1d38494

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ea.Thm_GlobalTheory_T_gridTopVertex_frame_point_transport_lattice
 -- name    : GlobalTheory.T.gridTopVertex_frame_point_transport_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:37.472741+00:00
 -- url     : https://prove2.me/theorems/a0eab5fb-227b-51b8-b1a0-3f343a12661d

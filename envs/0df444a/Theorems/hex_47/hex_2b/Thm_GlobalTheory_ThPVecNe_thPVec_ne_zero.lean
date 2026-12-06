@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2b.Thm_GlobalTheory_ThPVecNe_thPVec_ne_zero
 -- name    : GlobalTheory.ThPVecNe.thPVec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:40.578231+00:00
 -- url     : https://prove2.me/theorems/472bc756-bef1-58b7-8890-9ebf2ca7d5e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_68.Thm_PositivityTheory_RL_Fock_exists_schwartz_cexp
 -- name    : PositivityTheory.RL.Fock.exists_schwartz_cexp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:06:06.68008+00:00
 -- url     : https://prove2.me/theorems/a368e3fc-2728-532b-bc5c-65771779ffcf

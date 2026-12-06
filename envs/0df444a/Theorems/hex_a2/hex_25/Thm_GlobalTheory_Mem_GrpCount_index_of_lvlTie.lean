@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_25.Thm_GlobalTheory_Mem_GrpCount_index_of_lvlTie
 -- name    : GlobalTheory.Mem.GrpCount.index_of_lvlTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:55.588485+00:00
 -- url     : https://prove2.me/theorems/a2258a16-67ae-529b-bcfc-e59b2d9a811b

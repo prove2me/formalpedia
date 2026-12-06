@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_82.Thm_GlobalTheory_T_localLatticeStabilisers_commensurable_almostEverywhere
 -- name    : GlobalTheory.T.localLatticeStabilisers_commensurable_almostEverywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:52.894116+00:00
 -- url     : https://prove2.me/theorems/708259db-d4bc-5ae5-b783-9f4e9a7f534e

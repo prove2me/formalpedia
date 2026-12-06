@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Marking_family_hol
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Marking.family_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:36:28.156748+00:00
 -- url     : https://prove2.me/theorems/a0a02454-42ff-592a-9835-1ac6bd817cc6

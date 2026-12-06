@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_41.Thm_GlobalTheory_cocycle_dies_dR_of_dies_st
 -- name    : GlobalTheory.cocycle_dies_dR_of_dies_st
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:56:12.112371+00:00
 -- url     : https://prove2.me/theorems/1e416c87-21a1-539b-a8f5-5c0cec1d82a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4f.Thm_GlobalTheory_ToricRational_isCMValueHeckeCharacter_auxiliarySet_of_empty
 -- name    : GlobalTheory.ToricRational.isCMValueHeckeCharacter_auxiliarySet_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:49.227487+00:00
 -- url     : https://prove2.me/theorems/f14fceae-2b78-51be-8fef-fd9daa3bbf91

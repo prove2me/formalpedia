@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a7.Thm_GlobalTheory_T_localTerm_noDefect_primeTo_invariants
 -- name    : GlobalTheory.T.localTerm_noDefect_primeTo_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:40.814776+00:00
 -- url     : https://prove2.me/theorems/aba72c21-c3bd-5c8c-be2d-a57d0be9d84e

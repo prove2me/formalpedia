@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_80.Thm_GlobalTheory_LoopVol_pinned_ratCoord_le
 -- name    : GlobalTheory.LoopVol.pinned_ratCoord_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:42.78066+00:00
 -- url     : https://prove2.me/theorems/eb805191-65ff-5de5-9a7e-fc27c16b7ede

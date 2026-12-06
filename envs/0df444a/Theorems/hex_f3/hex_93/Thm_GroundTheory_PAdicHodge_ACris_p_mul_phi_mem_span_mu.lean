@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_93.Thm_GroundTheory_PAdicHodge_ACris_p_mul_phi_mem_span_mu
 -- name    : GroundTheory.PAdicHodge.ACris.p_mul_phi_mem_span_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:28:39.279694+00:00
 -- url     : https://prove2.me/theorems/f39340f1-731c-5bd7-bc96-c626c9bbc10d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d6.Thm_GlobalTheory_Mem_AwayChar_exists_psiTied
 -- name    : GlobalTheory.Mem.AwayChar.exists_psiTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:16.66958+00:00
 -- url     : https://prove2.me/theorems/eed62b2f-1b70-5e25-a4f5-309402071d29

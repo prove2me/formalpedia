@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b9.Thm_GlobalTheory_SeeConjIdem_resS_of_idem
 -- name    : GlobalTheory.SeeConjIdem.resS_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:43.522669+00:00
 -- url     : https://prove2.me/theorems/6cb9fc98-aadd-5624-a55a-983477038e2c

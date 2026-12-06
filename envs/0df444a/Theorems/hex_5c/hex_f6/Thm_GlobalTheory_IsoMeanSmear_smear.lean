@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f6.Thm_GlobalTheory_IsoMeanSmear_smear
 -- name    : GlobalTheory.IsoMeanSmear.smear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:35.933495+00:00
 -- url     : https://prove2.me/theorems/5cf66f28-f62e-5b43-b810-3b0e5936f906

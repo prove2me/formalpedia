@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c3.Thm_GlobalTheory_TwBridge_PhiProof_phi_steps
 -- name    : GlobalTheory.TwBridge.PhiProof.phi_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:15.6126+00:00
 -- url     : https://prove2.me/theorems/b5c3a469-84dd-50cb-8d13-9d26bd5379f8

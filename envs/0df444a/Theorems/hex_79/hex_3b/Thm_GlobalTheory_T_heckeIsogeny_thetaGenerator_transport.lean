@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3b.Thm_GlobalTheory_T_heckeIsogeny_thetaGenerator_transport
 -- name    : GlobalTheory.T.heckeIsogeny_thetaGenerator_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:19.714519+00:00
 -- url     : https://prove2.me/theorems/793bc33b-9033-5992-8b5c-c58e0e8a7b3b

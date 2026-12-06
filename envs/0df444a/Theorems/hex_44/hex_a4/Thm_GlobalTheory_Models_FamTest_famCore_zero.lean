@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a4.Thm_GlobalTheory_Models_FamTest_famCore_zero
 -- name    : GlobalTheory.Models.FamTest.famCore_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:17:42.087351+00:00
 -- url     : https://prove2.me/theorems/44a43317-57df-516d-99d6-0a6f96386889

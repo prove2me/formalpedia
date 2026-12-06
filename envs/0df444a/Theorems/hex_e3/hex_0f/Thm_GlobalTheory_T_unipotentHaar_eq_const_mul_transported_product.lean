@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0f.Thm_GlobalTheory_T_unipotentHaar_eq_const_mul_transported_product
 -- name    : GlobalTheory.T.unipotentHaar_eq_const_mul_transported_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:40.714227+00:00
 -- url     : https://prove2.me/theorems/e30f2ddc-284d-519e-8cb7-ae2ec3e5e1a5

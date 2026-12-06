@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_19.Thm_GlobalTheory_T_definiteSource_pair_centred_block_parameters
 -- name    : GlobalTheory.T.definiteSource_pair_centred_block_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:45:30.452607+00:00
 -- url     : https://prove2.me/theorems/3719ea30-c937-58f9-9cba-627ef67d7087

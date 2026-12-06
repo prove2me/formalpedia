@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6e.Thm_GlobalTheory_AbLaw_eq_zero_of_finSecPullId
 -- name    : GlobalTheory.AbLaw.eq_zero_of_finSecPullId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:12:04.122813+00:00
 -- url     : https://prove2.me/theorems/516e6ce7-0ec5-5d6a-8eac-b2be101a8132

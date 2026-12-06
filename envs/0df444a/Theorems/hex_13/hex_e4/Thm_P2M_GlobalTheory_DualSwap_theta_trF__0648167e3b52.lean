@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e4.Thm_P2M_GlobalTheory_DualSwap_theta_trF__0648167e3b52
 -- name    : P2M_GlobalTheory_DualSwap_theta_trF__0648167e3b52
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:34:53.533844+00:00
 -- url     : https://prove2.me/theorems/13e491cc-ea7f-5cec-a599-33ca8765655a

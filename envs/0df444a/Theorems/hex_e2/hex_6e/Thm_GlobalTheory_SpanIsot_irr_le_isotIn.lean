@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6e.Thm_GlobalTheory_SpanIsot_irr_le_isotIn
 -- name    : GlobalTheory.SpanIsot.irr_le_isotIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:26.304648+00:00
 -- url     : https://prove2.me/theorems/e26e3580-a048-57c3-b26f-5f9f7eb1eb9d

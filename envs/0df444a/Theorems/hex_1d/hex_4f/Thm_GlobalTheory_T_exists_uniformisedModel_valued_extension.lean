@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4f.Thm_GlobalTheory_T_exists_uniformisedModel_valued_extension
 -- name    : GlobalTheory.T.exists_uniformisedModel_valued_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:29.052352+00:00
 -- url     : https://prove2.me/theorems/1d4f835c-74a6-5fb5-85e5-4108efb4090f

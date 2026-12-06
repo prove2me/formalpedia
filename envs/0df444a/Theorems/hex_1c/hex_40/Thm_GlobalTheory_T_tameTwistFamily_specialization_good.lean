@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_40.Thm_GlobalTheory_T_tameTwistFamily_specialization_good
 -- name    : GlobalTheory.T.tameTwistFamily_specialization_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:16.74919+00:00
 -- url     : https://prove2.me/theorems/1c4015e0-6d47-549b-9488-a0de945c6eb3

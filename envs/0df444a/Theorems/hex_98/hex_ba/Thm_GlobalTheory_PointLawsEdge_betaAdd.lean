@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ba.Thm_GlobalTheory_PointLawsEdge_betaAdd
 -- name    : GlobalTheory.PointLawsEdge.betaAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:59:54.41716+00:00
 -- url     : https://prove2.me/theorems/98baf2f6-df57-58ab-b938-d798306d3aff

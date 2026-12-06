@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f5.Thm_GlobalTheory_T_liftRows_antitone_signature_rank
 -- name    : GlobalTheory.T.liftRows_antitone_signature_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:03:05.385204+00:00
 -- url     : https://prove2.me/theorems/6ff58012-16ea-5c6a-b44a-8cfc0cefaaee

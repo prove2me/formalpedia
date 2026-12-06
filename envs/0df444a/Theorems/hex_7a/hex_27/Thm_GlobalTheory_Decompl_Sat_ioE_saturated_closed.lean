@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_27.Thm_GlobalTheory_Decompl_Sat_ioE_saturated_closed
 -- name    : GlobalTheory.Decompl.Sat.ioE_saturated_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:34:49.587073+00:00
 -- url     : https://prove2.me/theorems/7a279e5e-7a35-504a-abfa-a9d2faa02a4f

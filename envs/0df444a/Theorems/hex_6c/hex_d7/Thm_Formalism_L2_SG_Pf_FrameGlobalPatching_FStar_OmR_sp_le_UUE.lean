@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d7.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmR_sp_le_UUE
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmR.sp_le_UUE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:45.645867+00:00
 -- url     : https://prove2.me/theorems/6cd7e029-cfa5-5731-a78d-a94683840573

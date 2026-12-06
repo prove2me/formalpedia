@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c1.Thm_GlobalTheory_Mem_Top_V4_Model_exists_stages_clauses
 -- name    : GlobalTheory.Mem.Top.V4.Model.exists_stages_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:22:34.693543+00:00
 -- url     : https://prove2.me/theorems/55c15132-763f-5874-a2af-f51fc124e3ac

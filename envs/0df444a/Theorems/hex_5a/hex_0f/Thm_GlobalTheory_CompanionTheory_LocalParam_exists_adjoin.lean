@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0f.Thm_GlobalTheory_CompanionTheory_LocalParam_exists_adjoin
 -- name    : GlobalTheory.CompanionTheory.LocalParam.exists_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:29.039466+00:00
 -- url     : https://prove2.me/theorems/5a0f90d3-9148-5de6-8db9-0394314d5ccf

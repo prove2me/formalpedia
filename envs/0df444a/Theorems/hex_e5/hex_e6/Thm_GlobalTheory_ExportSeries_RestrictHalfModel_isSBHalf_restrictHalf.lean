@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e6.Thm_GlobalTheory_ExportSeries_RestrictHalfModel_isSBHalf_restrictHalf
 -- name    : GlobalTheory.ExportSeries.RestrictHalfModel.isSBHalf_restrictHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:52:02.678889+00:00
 -- url     : https://prove2.me/theorems/e5e6fa92-4fca-5756-82bd-dd2551464c16

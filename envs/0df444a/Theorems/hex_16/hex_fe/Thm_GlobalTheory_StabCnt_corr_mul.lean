@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fe.Thm_GlobalTheory_StabCnt_corr_mul
 -- name    : GlobalTheory.StabCnt.corr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:41.799885+00:00
 -- url     : https://prove2.me/theorems/16fea168-8f36-5d80-a8f7-e2e5c13c6f0e

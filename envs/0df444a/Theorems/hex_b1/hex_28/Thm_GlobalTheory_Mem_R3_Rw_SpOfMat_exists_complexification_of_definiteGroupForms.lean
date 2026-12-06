@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_28.Thm_GlobalTheory_Mem_R3_Rw_SpOfMat_exists_complexification_of_definiteGroupForms
 -- name    : GlobalTheory.Mem.R3.Rw.SpOfMat.exists_complexification_of_definiteGroupForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:17.85698+00:00
 -- url     : https://prove2.me/theorems/b12881d3-43a3-5b3a-8d29-599cd9228cb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e1.Thm_GlobalTheory_SectionGrowth_global_bound
 -- name    : GlobalTheory.SectionGrowth.global_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:44.395409+00:00
 -- url     : https://prove2.me/theorems/14e13e0d-a0ad-5935-b490-68957e989bd0

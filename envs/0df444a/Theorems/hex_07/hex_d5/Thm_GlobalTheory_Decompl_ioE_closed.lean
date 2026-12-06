@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d5.Thm_GlobalTheory_Decompl_ioE_closed
 -- name    : GlobalTheory.Decompl.ioE_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:39:24.112781+00:00
 -- url     : https://prove2.me/theorems/07d5b99c-fbca-570d-92b7-20055dc18841

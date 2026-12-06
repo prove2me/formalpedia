@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cb.Thm_GlobalTheory_ThK_Dbl_Dense_actsD_unique
 -- name    : GlobalTheory.ThK.Dbl.Dense.actsD_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:59:50.867666+00:00
 -- url     : https://prove2.me/theorems/a2cb9944-0df4-5c5c-bb20-75ae448c4776

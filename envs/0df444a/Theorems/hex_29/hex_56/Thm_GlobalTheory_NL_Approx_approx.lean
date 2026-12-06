@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_56.Thm_GlobalTheory_NL_Approx_approx
 -- name    : GlobalTheory.NL.Approx.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:49:46.150249+00:00
 -- url     : https://prove2.me/theorems/2956e642-c500-5366-adf9-fbffff49b91a

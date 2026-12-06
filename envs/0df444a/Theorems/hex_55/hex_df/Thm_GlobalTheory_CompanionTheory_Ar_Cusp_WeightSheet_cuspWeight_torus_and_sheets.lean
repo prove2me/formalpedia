@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_df.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightSheet_cuspWeight_torus_and_sheets
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightSheet.cuspWeight_torus_and_sheets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:14.466483+00:00
 -- url     : https://prove2.me/theorems/55dfe4b0-b6fc-5550-89e1-3e1c4f71283d

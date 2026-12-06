@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_73.Thm_GlobalTheory_KFourier_sqrt_integral_normSq_le_integral_kernel_mul_translate
 -- name    : GlobalTheory.KFourier.sqrt_integral_normSq_le_integral_kernel_mul_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:52:14.034834+00:00
 -- url     : https://prove2.me/theorems/ed735acd-99ee-5995-a84a-9393f0d205a3

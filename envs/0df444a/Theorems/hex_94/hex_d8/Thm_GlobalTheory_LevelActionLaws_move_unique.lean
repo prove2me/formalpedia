@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d8.Thm_GlobalTheory_LevelActionLaws_move_unique
 -- name    : GlobalTheory.LevelActionLaws.move_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:03:58.801977+00:00
 -- url     : https://prove2.me/theorems/94d8a587-c6a6-5d7c-b80f-3f710722983f

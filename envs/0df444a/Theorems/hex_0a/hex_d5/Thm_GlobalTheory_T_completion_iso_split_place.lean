@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d5.Thm_GlobalTheory_T_completion_iso_split_place
 -- name    : GlobalTheory.T.completion_iso_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:35.907561+00:00
 -- url     : https://prove2.me/theorems/0ad5c3cb-6595-5a77-9a1e-940fd0e2ca88

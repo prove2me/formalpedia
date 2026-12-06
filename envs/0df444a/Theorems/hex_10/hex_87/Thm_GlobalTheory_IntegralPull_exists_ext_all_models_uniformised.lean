@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_87.Thm_GlobalTheory_IntegralPull_exists_ext_all_models_uniformised
 -- name    : GlobalTheory.IntegralPull.exists_ext_all_models_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:10:59.228244+00:00
 -- url     : https://prove2.me/theorems/1087326f-c423-59f6-a30c-2df4565b23b4

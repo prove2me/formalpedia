@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_79.Thm_UpperTheory_V_Z_Kato_Sym_pSymb
 -- name    : UpperTheory.V.Z.Kato.Sym.pSymb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:13:04.947405+00:00
 -- url     : https://prove2.me/theorems/98795317-07ba-5a2f-92a0-8f1bdb47f08c

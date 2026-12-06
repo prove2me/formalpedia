@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_16.Thm_GlobalTheory_T_inert_integral_twistedConjugates_twistedCentralizer_mul_maxCompact
 -- name    : GlobalTheory.T.inert_integral_twistedConjugates_twistedCentralizer_mul_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:30.285483+00:00
 -- url     : https://prove2.me/theorems/09163618-a8e0-5c5f-8402-db19ad57b994

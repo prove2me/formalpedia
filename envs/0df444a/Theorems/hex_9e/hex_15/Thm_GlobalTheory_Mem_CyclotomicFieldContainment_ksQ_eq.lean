@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_15.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_ksQ_eq
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.ksQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:09.375361+00:00
 -- url     : https://prove2.me/theorems/9e15f5e2-e8ae-5dd1-9457-5dfab8fd4869

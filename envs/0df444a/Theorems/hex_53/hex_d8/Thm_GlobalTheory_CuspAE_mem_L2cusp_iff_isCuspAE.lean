@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d8.Thm_GlobalTheory_CuspAE_mem_L2cusp_iff_isCuspAE
 -- name    : GlobalTheory.CuspAE.mem_L2cusp_iff_isCuspAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:42.347696+00:00
 -- url     : https://prove2.me/theorems/53d8d499-c33a-512c-a35c-6d11aa600d1c

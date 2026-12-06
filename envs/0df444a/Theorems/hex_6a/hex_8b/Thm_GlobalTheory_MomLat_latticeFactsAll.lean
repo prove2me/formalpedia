@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8b.Thm_GlobalTheory_MomLat_latticeFactsAll
 -- name    : GlobalTheory.MomLat.latticeFactsAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:13.338634+00:00
 -- url     : https://prove2.me/theorems/6a8b00d7-8347-57ef-9cf9-771dd6949202

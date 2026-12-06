@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5b.Thm_GlobalTheory_model_uniformisation_unconditional
 -- name    : GlobalTheory.model_uniformisation_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:52:09.610633+00:00
 -- url     : https://prove2.me/theorems/1e5bfc31-363e-5733-8842-b5fe2a7d4c9a

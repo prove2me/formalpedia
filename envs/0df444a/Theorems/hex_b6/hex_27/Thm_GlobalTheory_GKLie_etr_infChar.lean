@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_27.Thm_GlobalTheory_GKLie_etr_infChar
 -- name    : GlobalTheory.GKLie.etr_infChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:25.354684+00:00
 -- url     : https://prove2.me/theorems/b6273a2d-cb5b-5aab-be71-e7931d2bb709

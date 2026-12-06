@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_96.Thm_GlobalTheory_psiE_exists
 -- name    : GlobalTheory.psiE_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:50.72164+00:00
 -- url     : https://prove2.me/theorems/e19665a4-2482-5a24-a3a2-00a61b54266f

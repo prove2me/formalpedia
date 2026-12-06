@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_81.Thm_GlobalTheory_T_familySplitOperators_eq_labelOperators_models
 -- name    : GlobalTheory.T.familySplitOperators_eq_labelOperators_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:29.268645+00:00
 -- url     : https://prove2.me/theorems/d9816dbd-c098-55af-9033-ca69276241c4

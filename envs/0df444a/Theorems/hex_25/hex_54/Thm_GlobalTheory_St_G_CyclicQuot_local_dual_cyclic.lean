@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_54.Thm_GlobalTheory_St_G_CyclicQuot_local_dual_cyclic
 -- name    : GlobalTheory.St.G.CyclicQuot.local_dual_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:49.625406+00:00
 -- url     : https://prove2.me/theorems/25540bb9-9d75-5217-ac73-d579358da4ed

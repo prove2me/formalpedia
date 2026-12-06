@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7e.Thm_Formalism_L2_G_Model_gen_R
 -- name    : Formalism.L2.G.Model.gen_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:07:21.323444+00:00
 -- url     : https://prove2.me/theorems/787e677b-c249-5107-bd3a-5c72f87fb6c8

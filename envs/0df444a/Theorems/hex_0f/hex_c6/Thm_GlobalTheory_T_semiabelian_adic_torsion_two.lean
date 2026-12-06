@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c6.Thm_GlobalTheory_T_semiabelian_adic_torsion_two
 -- name    : GlobalTheory.T.semiabelian_adic_torsion_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:15:18.768935+00:00
 -- url     : https://prove2.me/theorems/0fc65121-0886-5d86-a084-af3b99397ca8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ad.Thm_GlobalTheory_T_levelAction_mem_thetaSeries
 -- name    : GlobalTheory.T.levelAction_mem_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:21.549604+00:00
 -- url     : https://prove2.me/theorems/56ad548c-d2ae-52eb-8e9f-802b191e693b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e2.Thm_GlobalTheory_T_hasSum_localSphericalZeta_unramified
 -- name    : GlobalTheory.T.hasSum_localSphericalZeta_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:48:49.325001+00:00
 -- url     : https://prove2.me/theorems/cce2a777-5ede-5fe2-aa15-744ef4b99033

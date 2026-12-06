@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_70.Thm_GlobalTheory_StabRef_bas_mem
 -- name    : GlobalTheory.StabRef.bas_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:27.370963+00:00
 -- url     : https://prove2.me/theorems/ad70903f-ab41-500e-8003-98a18d9e1e20

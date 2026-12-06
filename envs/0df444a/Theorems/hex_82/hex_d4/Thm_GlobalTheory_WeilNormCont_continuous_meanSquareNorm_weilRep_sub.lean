@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d4.Thm_GlobalTheory_WeilNormCont_continuous_meanSquareNorm_weilRep_sub
 -- name    : GlobalTheory.WeilNormCont.continuous_meanSquareNorm_weilRep_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:53:17.86748+00:00
 -- url     : https://prove2.me/theorems/82d47912-af0d-5e7f-a776-73c19f459958

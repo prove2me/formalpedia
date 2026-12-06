@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_36.Thm_GlobalTheory_T_levelAction_framedPoints_isAction
 -- name    : GlobalTheory.T.levelAction_framedPoints_isAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:53.846549+00:00
 -- url     : https://prove2.me/theorems/38366dc4-8e75-5269-8651-15a75cffafad

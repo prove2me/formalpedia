@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_38.Thm_P2M_GlobalTheory_PsCo_PcEF_PolynomialCoefficientDerivedAction_d__of_wt_97cb2731a3b7
 -- name    : P2M_GlobalTheory_PsCo_PcEF_PolynomialCoefficientDerivedAction_d__of_wt_97cb2731a3b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:23.301177+00:00
 -- url     : https://prove2.me/theorems/8c38fff1-399e-5313-b57f-2d086ba69d12

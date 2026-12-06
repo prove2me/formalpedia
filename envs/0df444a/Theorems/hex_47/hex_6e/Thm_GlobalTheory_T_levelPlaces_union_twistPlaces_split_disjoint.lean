@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_T_levelPlaces_union_twistPlaces_split_disjoint
 -- name    : GlobalTheory.T.levelPlaces_union_twistPlaces_split_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:23.484+00:00
 -- url     : https://prove2.me/theorems/476e3339-cf1e-538a-9d51-153e046f0305

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_21.Thm_GlobalTheory_T_local_stable_orbital_integrals_well_defined
 -- name    : GlobalTheory.T.local_stable_orbital_integrals_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:11.152056+00:00
 -- url     : https://prove2.me/theorems/7f21a254-dcc3-5fc6-b1cb-cc057ee7d921

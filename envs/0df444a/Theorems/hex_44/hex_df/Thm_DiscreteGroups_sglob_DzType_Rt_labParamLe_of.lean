@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_df.Thm_DiscreteGroups_sglob_DzType_Rt_labParamLe_of
 -- name    : DiscreteGroups.sglob.DzType.Rt.labParamLe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:11.679225+00:00
 -- url     : https://prove2.me/theorems/44df2f04-4594-558c-9503-05e3ba5df339

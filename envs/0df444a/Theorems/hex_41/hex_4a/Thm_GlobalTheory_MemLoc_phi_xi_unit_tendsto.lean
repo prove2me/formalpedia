@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4a.Thm_GlobalTheory_MemLoc_phi_xi_unit_tendsto
 -- name    : GlobalTheory.MemLoc.phi_xi_unit_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:06.014628+00:00
 -- url     : https://prove2.me/theorems/414a9880-13be-5ef9-9265-b351bb2b5eb5

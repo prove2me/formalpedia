@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7b.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_integral_tsum_Gc_eq
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.integral_tsum_Gc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:52:58.145469+00:00
 -- url     : https://prove2.me/theorems/c87bcbe9-b6e7-566e-91c6-5f7488931ea3

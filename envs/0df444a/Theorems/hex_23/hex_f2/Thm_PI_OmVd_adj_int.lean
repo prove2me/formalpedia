@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f2.Thm_PI_OmVd_adj_int
 -- name    : PI.OmVd.adj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:55:01.921886+00:00
 -- url     : https://prove2.me/theorems/23f28d51-c83d-5410-ac52-96b4feaad477

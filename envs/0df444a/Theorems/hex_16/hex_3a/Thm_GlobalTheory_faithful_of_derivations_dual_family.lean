@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3a.Thm_GlobalTheory_faithful_of_derivations_dual_family
 -- name    : GlobalTheory.faithful_of_derivations_dual_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:53.157419+00:00
 -- url     : https://prove2.me/theorems/163a9166-1044-50c2-b473-ea303656028e

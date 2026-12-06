@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2c.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_exists_isUnitDet
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.exists_isUnitDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:28:51.47718+00:00
 -- url     : https://prove2.me/theorems/a62cd5fd-0cf4-5fba-97b6-a684352a202e

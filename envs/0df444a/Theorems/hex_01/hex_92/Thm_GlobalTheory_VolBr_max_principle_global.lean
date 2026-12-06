@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_92.Thm_GlobalTheory_VolBr_max_principle_global
 -- name    : GlobalTheory.VolBr.max_principle_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:02.537286+00:00
 -- url     : https://prove2.me/theorems/01929d1d-2c1f-5fbb-93be-1ed85fd918ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_84.Thm_GlobalTheory_HL_NonzeroDefect_ampSq_nonzero_defect
 -- name    : GlobalTheory.HL.NonzeroDefect.ampSq_nonzero_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:01:18.22887+00:00
 -- url     : https://prove2.me/theorems/238480e9-cd58-4106-8ebb-d9acf4b9dcb3

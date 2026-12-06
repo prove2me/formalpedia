@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a1.Thm_GlobalTheory_T_splitPlaceTransvection_acts_positively_invariant_forms
 -- name    : GlobalTheory.T.splitPlaceTransvection_acts_positively_invariant_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:20:06.286202+00:00
 -- url     : https://prove2.me/theorems/88a1cb7c-a645-52f5-bc19-079e15d3f3ae

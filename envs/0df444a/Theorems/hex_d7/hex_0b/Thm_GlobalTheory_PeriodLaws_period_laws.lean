@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0b.Thm_GlobalTheory_PeriodLaws_period_laws
 -- name    : GlobalTheory.PeriodLaws.period_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:54:07.045485+00:00
 -- url     : https://prove2.me/theorems/d70b4d75-e0bf-5280-a5e1-ceb0fd76e5b9

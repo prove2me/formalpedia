@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_04.Thm_GlobalTheory_T_howeUnramified_all_vacua
 -- name    : GlobalTheory.T.howeUnramified_all_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:02.900115+00:00
 -- url     : https://prove2.me/theorems/52046e50-9f5a-57ba-8b2b-0d4e7f87d292

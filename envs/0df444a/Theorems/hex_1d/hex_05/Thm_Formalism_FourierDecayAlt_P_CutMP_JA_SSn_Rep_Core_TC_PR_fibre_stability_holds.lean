@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_05.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_fibre_stability_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.fibre_stability_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:24:30.354701+00:00
 -- url     : https://prove2.me/theorems/1d0562d9-5618-522e-935a-ba80d955d592

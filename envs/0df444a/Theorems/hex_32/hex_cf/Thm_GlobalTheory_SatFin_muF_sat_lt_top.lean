@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cf.Thm_GlobalTheory_SatFin_muF_sat_lt_top
 -- name    : GlobalTheory.SatFin.muF_sat_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:30:15.553052+00:00
 -- url     : https://prove2.me/theorems/32cfd890-2183-5cca-a567-bbe0c3f60d33

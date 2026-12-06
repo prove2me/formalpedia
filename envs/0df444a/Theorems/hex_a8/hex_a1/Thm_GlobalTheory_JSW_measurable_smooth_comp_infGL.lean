@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a1.Thm_GlobalTheory_JSW_measurable_smooth_comp_infGL
 -- name    : GlobalTheory.JSW.measurable_smooth_comp_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:04.453244+00:00
 -- url     : https://prove2.me/theorems/a8a12c82-ff11-5aa3-ac5c-f2c2c80f1bd0

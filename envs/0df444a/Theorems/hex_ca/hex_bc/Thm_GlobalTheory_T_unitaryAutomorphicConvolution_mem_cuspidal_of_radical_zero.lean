@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bc.Thm_GlobalTheory_T_unitaryAutomorphicConvolution_mem_cuspidal_of_radical_zero
 -- name    : GlobalTheory.T.unitaryAutomorphicConvolution_mem_cuspidal_of_radical_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:51:38.354822+00:00
 -- url     : https://prove2.me/theorems/cabc1cbd-2282-5dda-a3a0-a58de6962f97

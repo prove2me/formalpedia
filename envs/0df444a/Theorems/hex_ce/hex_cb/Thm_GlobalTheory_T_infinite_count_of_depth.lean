@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cb.Thm_GlobalTheory_T_infinite_count_of_depth
 -- name    : GlobalTheory.T.infinite_count_of_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:08.489341+00:00
 -- url     : https://prove2.me/theorems/cecbd3c6-a11d-5788-8312-5102c95307ee

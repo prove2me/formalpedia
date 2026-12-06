@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e3.Thm_GlobalTheory_T_real_point_term_and_lift_same_real_double_coset
 -- name    : GlobalTheory.T.real_point_term_and_lift_same_real_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:42.971489+00:00
 -- url     : https://prove2.me/theorems/33e3a043-95de-52a1-91ed-ed7648c15c2f

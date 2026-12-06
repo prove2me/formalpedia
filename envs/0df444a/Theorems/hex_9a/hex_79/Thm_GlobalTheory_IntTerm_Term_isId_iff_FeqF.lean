@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_79.Thm_GlobalTheory_IntTerm_Term_isId_iff_FeqF
 -- name    : GlobalTheory.IntTerm.Term.isId_iff_FeqF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:27.978496+00:00
 -- url     : https://prove2.me/theorems/9a797874-3ba8-5525-9ab3-50906cdc2aee

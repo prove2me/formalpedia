@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d3.Thm_GlobalTheory_FlagZ_det_updateRow_of_col_eq
 -- name    : GlobalTheory.FlagZ.det_updateRow_of_col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:27.429215+00:00
 -- url     : https://prove2.me/theorems/e0d3d10a-8f80-5f0d-9a82-8df3a9286bee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_18.Thm_PositivityTheory_SiegelWeilFormula_Avac_gauss_ext
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.gauss_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:06:42.69662+00:00
 -- url     : https://prove2.me/theorems/3118dcb8-0270-5185-9933-ade00978a19e

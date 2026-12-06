@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d5.Thm_GlobalTheory_T_integral_fundamentalDomain_eq_iterated_rationalSplitting
 -- name    : GlobalTheory.T.integral_fundamentalDomain_eq_iterated_rationalSplitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:55.868208+00:00
 -- url     : https://prove2.me/theorems/bfd54f80-e828-5cf3-bd31-12b34e6ee50f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4f.Thm_GlobalTheory_T_finite_closed_torus_subgroup_without_pi_torsion
 -- name    : GlobalTheory.T.finite_closed_torus_subgroup_without_pi_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:18.551717+00:00
 -- url     : https://prove2.me/theorems/4b4f2be2-af32-564c-b54d-3d7b55f34e18

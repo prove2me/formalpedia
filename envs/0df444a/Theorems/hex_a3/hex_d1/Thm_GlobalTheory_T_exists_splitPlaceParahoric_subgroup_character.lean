@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d1.Thm_GlobalTheory_T_exists_splitPlaceParahoric_subgroup_character
 -- name    : GlobalTheory.T.exists_splitPlaceParahoric_subgroup_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:41.250701+00:00
 -- url     : https://prove2.me/theorems/a3d1ae73-6f0d-5585-9e3e-7403e8f6f42d

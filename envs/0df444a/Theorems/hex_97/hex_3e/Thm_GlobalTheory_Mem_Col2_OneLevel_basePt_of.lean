@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3e.Thm_GlobalTheory_Mem_Col2_OneLevel_basePt_of
 -- name    : GlobalTheory.Mem.Col2.OneLevel.basePt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:42:06.016274+00:00
 -- url     : https://prove2.me/theorems/973eedeb-148d-52f2-ba01-98821cd7a4d2

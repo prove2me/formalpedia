@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_18.Thm_GlobalTheory_DefU_admitted_le_Y
 -- name    : GlobalTheory.DefU.admitted.le_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:01.097705+00:00
 -- url     : https://prove2.me/theorems/4b1825f4-ba78-530d-add5-2d7bc700134f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a8.Thm_GlobalTheory_T_fractional_ideal_eq_of_local_spans_eq
 -- name    : GlobalTheory.T.fractional_ideal_eq_of_local_spans_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:56.626487+00:00
 -- url     : https://prove2.me/theorems/b0a8a5f6-fa6e-530f-89dc-9e39ce99c799

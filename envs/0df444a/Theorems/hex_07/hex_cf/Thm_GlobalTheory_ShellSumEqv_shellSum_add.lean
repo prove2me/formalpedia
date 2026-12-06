@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cf.Thm_GlobalTheory_ShellSumEqv_shellSum_add
 -- name    : GlobalTheory.ShellSumEqv.shellSum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:41.392263+00:00
 -- url     : https://prove2.me/theorems/07cf32d7-effa-543b-b629-052356723eb6

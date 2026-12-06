@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_56.Thm_GlobalTheory_ZonalSum_sum_mul_eq
 -- name    : GlobalTheory.ZonalSum.sum_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:51.892219+00:00
 -- url     : https://prove2.me/theorems/f5567ecc-e0c8-53f9-af29-e827c4933603

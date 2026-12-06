@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a3.Thm_GlobalTheory_T_unramified_trivial_local
 -- name    : GlobalTheory.T.unramified_trivial_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:30:16.230178+00:00
 -- url     : https://prove2.me/theorems/a3a3cae6-767c-5c2b-bf60-ee757bb5168a

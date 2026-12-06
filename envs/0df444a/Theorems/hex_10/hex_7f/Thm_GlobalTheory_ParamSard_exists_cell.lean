@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7f.Thm_GlobalTheory_ParamSard_exists_cell
 -- name    : GlobalTheory.ParamSard.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:21.177211+00:00
 -- url     : https://prove2.me/theorems/107ff7fb-e1ca-5208-9e7e-d0a4c0278d76

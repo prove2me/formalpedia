@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b9.Thm_GlobalTheory_ThK_Dbl_Prs_fill
 -- name    : GlobalTheory.ThK.Dbl.Prs.fill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:22.673773+00:00
 -- url     : https://prove2.me/theorems/29b99332-9239-5e9d-87da-b3f3b0dcfcae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9f.Thm_P2M_GroundTheory_Automorphic_GJStandardL_detPow_ne_zero__5aee9457330f
 -- name    : P2M_GroundTheory_Automorphic_GJStandardL_detPow_ne_zero__5aee9457330f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:15.290869+00:00
 -- url     : https://prove2.me/theorems/829f85b7-44b4-548b-b4f1-6dbec5e5bf19

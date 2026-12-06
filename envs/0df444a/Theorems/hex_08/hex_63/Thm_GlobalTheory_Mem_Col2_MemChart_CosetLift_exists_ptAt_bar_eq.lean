@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_63.Thm_GlobalTheory_Mem_Col2_MemChart_CosetLift_exists_ptAt_bar_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.CosetLift.exists_ptAt_bar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:59.969483+00:00
 -- url     : https://prove2.me/theorems/08633966-ac74-54f2-979c-e58b705a88d7

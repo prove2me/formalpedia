@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_LieStalk_lat_eq_of_normal
 -- name    : GlobalTheory.CompanionTheory.Ar.LieStalk.lat_eq_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:24:26.304005+00:00
 -- url     : https://prove2.me/theorems/4bbdd578-5962-56bb-9d31-b26ce868f00b

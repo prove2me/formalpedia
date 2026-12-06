@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ee.Thm_GlobalTheory_PerpReduce_exists_sib
 -- name    : GlobalTheory.PerpReduce.exists_sib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:22.771591+00:00
 -- url     : https://prove2.me/theorems/dcee3192-bcdd-56f1-8226-c48a81eabae2

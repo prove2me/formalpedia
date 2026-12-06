@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d1.Thm_GlobalTheory_RankCoinv_Nbhd_exists_int_inv_one_add
 -- name    : GlobalTheory.RankCoinv.Nbhd.exists_int_inv_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:55.532487+00:00
 -- url     : https://prove2.me/theorems/94d13a1f-54d9-5477-8039-d1b0ee724583

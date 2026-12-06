@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e6.Thm_GlobalTheory_SplitInterDet_isElemDiv_dual
 -- name    : GlobalTheory.SplitInterDet.isElemDiv_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:55.825934+00:00
 -- url     : https://prove2.me/theorems/7fe60baa-ccdb-57a9-bd89-3671a77ad028

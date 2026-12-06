@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6a.Thm_GlobalTheory_KFourier_isKer_class
 -- name    : GlobalTheory.KFourier.isKer_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:59:37.772006+00:00
 -- url     : https://prove2.me/theorems/156a8158-a940-517f-8a36-ac039133587a

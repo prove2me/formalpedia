@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_33.Thm_GlobalTheory_FieldPair_RingEquivTransport_isFormOrd_place
 -- name    : GlobalTheory.FieldPair.RingEquivTransport.isFormOrd_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:42.853239+00:00
 -- url     : https://prove2.me/theorems/ec3396fe-2389-5992-96d7-08bfc6fa2150

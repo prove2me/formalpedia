@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d6.Thm_QiFixedDesign_Concentration_lemma_4
 -- name    : QiFixedDesign.Concentration.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T14:59:52.250027+00:00
 -- url     : https://prove2.me/theorems/51d6211c-ddf8-4f27-b33c-dd1fe2527fb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7d.Thm_GlobalTheory_T_flatTensor_moveArguments_lastRow_vertex
 -- name    : GlobalTheory.T.flatTensor_moveArguments_lastRow_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:28.187032+00:00
 -- url     : https://prove2.me/theorems/537ddb03-752f-5a0e-ada1-798f6db95a29

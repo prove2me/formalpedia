@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a7.Thm_GlobalTheory_levelQuot_represents
 -- name    : GlobalTheory.levelQuot_represents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:40.464348+00:00
 -- url     : https://prove2.me/theorems/9ca72259-3b64-5485-875d-6615d223a480

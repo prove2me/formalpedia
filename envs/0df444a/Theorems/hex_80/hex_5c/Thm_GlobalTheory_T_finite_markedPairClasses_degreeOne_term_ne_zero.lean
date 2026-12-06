@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5c.Thm_GlobalTheory_T_finite_markedPairClasses_degreeOne_term_ne_zero
 -- name    : GlobalTheory.T.finite_markedPairClasses_degreeOne_term_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:31.053928+00:00
 -- url     : https://prove2.me/theorems/805cd384-4acc-5b92-a755-5fee71faed8e

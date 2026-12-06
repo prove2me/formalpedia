@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_89.Thm_GlobalTheory_StdFrameModel_exists_stdPsi
 -- name    : GlobalTheory.StdFrameModel.exists_stdPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:20.679535+00:00
 -- url     : https://prove2.me/theorems/1689f4f3-8ae7-5cac-8d46-a2dd6a584254

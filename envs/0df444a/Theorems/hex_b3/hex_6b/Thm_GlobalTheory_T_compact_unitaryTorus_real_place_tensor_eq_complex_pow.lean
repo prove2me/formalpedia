@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6b.Thm_GlobalTheory_T_compact_unitaryTorus_real_place_tensor_eq_complex_pow
 -- name    : GlobalTheory.T.compact_unitaryTorus_real_place_tensor_eq_complex_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:30.603969+00:00
 -- url     : https://prove2.me/theorems/b36bd593-a967-5656-a12d-168f2a124798

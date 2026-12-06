@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e3.Thm_GlobalTheory_T_theta_kernel_invariance
 -- name    : GlobalTheory.T.theta_kernel_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:24.389114+00:00
 -- url     : https://prove2.me/theorems/b4e3e933-b42e-5a3b-a0e2-37951756024e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b1.Thm_GlobalTheory_CompanionTheory_GE_Close_exists_ideal_of_statement
 -- name    : GlobalTheory.CompanionTheory.GE.Close.exists_ideal_of_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:29.343566+00:00
 -- url     : https://prove2.me/theorems/7db1ea51-2e31-5220-aaa1-8c0a3192ff5f

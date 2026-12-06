@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_37.Thm_GlobalTheory_TwistValues_locK_int_mem
 -- name    : GlobalTheory.TwistValues.locK_int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:09.561132+00:00
 -- url     : https://prove2.me/theorems/7137b113-d661-5f07-83a9-c204c0f567ce

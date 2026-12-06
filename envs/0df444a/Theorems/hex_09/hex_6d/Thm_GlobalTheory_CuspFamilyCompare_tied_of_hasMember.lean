@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6d.Thm_GlobalTheory_CuspFamilyCompare_tied_of_hasMember
 -- name    : GlobalTheory.CuspFamilyCompare.tied_of_hasMember
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:06:55.769723+00:00
 -- url     : https://prove2.me/theorems/096d6069-60af-534d-ae3d-97e738a8e3cc

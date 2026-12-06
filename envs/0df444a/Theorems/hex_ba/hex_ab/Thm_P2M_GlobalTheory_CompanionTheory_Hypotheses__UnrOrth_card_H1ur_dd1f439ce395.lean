@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ab.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_card_H1ur_dd1f439ce395
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_card_H1ur_dd1f439ce395
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:11.309263+00:00
 -- url     : https://prove2.me/theorems/baabd773-a814-5c43-90d5-0f3b2693706c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dd.Thm_GlobalTheory_ShortBlock_totalDegree_rename_eq
 -- name    : GlobalTheory.ShortBlock.totalDegree_rename_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:05.380086+00:00
 -- url     : https://prove2.me/theorems/4bdd2cb8-289f-5e1e-9fee-2dab91d2f845

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a0.Thm_GlobalTheory_TransUnit_read_cub
 -- name    : GlobalTheory.TransUnit.read_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:25.870747+00:00
 -- url     : https://prove2.me/theorems/d4a00d2e-df6e-58ce-a35a-fb7a91659380

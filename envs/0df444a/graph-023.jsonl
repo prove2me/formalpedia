@@ -1539,9 +1539,9 @@
 {"parent": "MWMSLagrange.expected_excess_bound", "child": "MWMSLagrange_demandMeasure", "via": ["statement"]}
 {"parent": "MWMSLagrange.expected_excess_bound", "child": "MWMSLagrange_orderSum", "via": ["statement"]}
 {"parent": "MWMSLagrange.expected_excess_bound", "child": "MWMSLagrange_ubOnHand", "via": ["statement"]}
-{"parent": "MWMSLagrange.lemma_7", "child": "MWMSLagrange_Instance", "via": ["statement"]}
-{"parent": "MWMSLagrange.lemma_7", "child": "MWMSLagrange_Instance_Nset", "via": ["statement"]}
-{"parent": "MWMSLagrange.lemma_7", "child": "MWMSLagrange_ubOnHand", "via": ["statement"]}
+{"parent": "MWMSLagrange.lemma_7", "child": "MWMSLagrange_Instance", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.lemma_7", "child": "MWMSLagrange_Instance_Nset", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.lemma_7", "child": "MWMSLagrange_ubOnHand", "via": ["solution", "statement"]}
 {"parent": "MWMSLagrange.sum_sqrt_bound", "child": "MWMSLagrange_Instance", "via": ["solution", "statement"]}
 {"parent": "MWMSLagrange.sum_sqrt_bound", "child": "MWMSLagrange_Instance_Nset", "via": ["solution", "statement"]}
 {"parent": "MWMSLagrange.sum_sqrt_bound", "child": "MWMSLagrange_IsAllocation", "via": ["solution", "statement"]}
@@ -1557,18 +1557,18 @@
 {"parent": "MWMSLagrange.theorem_2", "child": "MWMSLagrange_bsShip", "via": ["statement"]}
 {"parent": "MWMSLagrange.theorem_2", "child": "MWMSLagrange_cost", "via": ["statement"]}
 {"parent": "MWMSLagrange.theorem_2", "child": "MWMSLagrange_relaxedCost", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_CompSlack", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Instance", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Instance_Valid", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_IsAllocation", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Vlam", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Vstar", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_bsShip", "via": ["statement"]}
-{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_ubCost", "via": ["statement"]}
-{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Instance", "via": ["statement"]}
-{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Instance_Valid", "via": ["statement"]}
-{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Vlam", "via": ["statement"]}
-{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Vstar", "via": ["statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_CompSlack", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Instance", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Instance_Valid", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_IsAllocation", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Vlam", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_Vstar", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_bsShip", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.ub_cost_eq_lagrangian", "child": "MWMSLagrange_ubCost", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Instance", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Instance_Valid", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Vlam", "via": ["solution", "statement"]}
+{"parent": "MWMSLagrange.weak_duality", "child": "MWMSLagrange_Vstar", "via": ["solution", "statement"]}
 {"parent": "MWMSLagrange_CompSlack", "child": "MWMSLagrange_Instance", "via": ["statement"]}
 {"parent": "MWMSLagrange_CompSlack", "child": "MWMSLagrange_Instance_Nset", "via": ["statement"]}
 {"parent": "MWMSLagrange_CompSlack", "child": "MWMSLagrange_demandMeasure", "via": ["statement"]}
@@ -9299,14 +9299,14 @@
 {"parent": "MarkdownReadjust.eq_EC_2", "child": "MarkdownReadjust_hatLaw", "via": ["statement"]}
 {"parent": "MarkdownReadjust.eq_EC_2", "child": "MarkdownReadjust_markdownRevenue", "via": ["statement"]}
 {"parent": "MarkdownReadjust.eq_EC_2", "child": "MarkdownReadjust_seqPoissonLaw", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_InSetting", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_Model", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_eta", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_goodEvent", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_hatLaw", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_rhoD", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_seqPoissonLaw", "via": ["statement"]}
-{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_tgrid", "via": ["statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_InSetting", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_Model", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_eta", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_goodEvent", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_hatLaw", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_rhoD", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_seqPoissonLaw", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.eq_EC_3", "child": "MarkdownReadjust_tgrid", "via": ["solution", "statement"]}
 {"parent": "MarkdownReadjust.first_term_bound", "child": "MarkdownReadjust_A1", "via": ["statement"]}
 {"parent": "MarkdownReadjust.first_term_bound", "child": "MarkdownReadjust_A2", "via": ["statement"]}
 {"parent": "MarkdownReadjust.first_term_bound", "child": "MarkdownReadjust_InSetting", "via": ["statement"]}
@@ -9326,12 +9326,12 @@
 {"parent": "MarkdownReadjust.lemma_EC_1", "child": "MarkdownReadjust_hatLaw", "via": ["statement"]}
 {"parent": "MarkdownReadjust.lemma_EC_1", "child": "MarkdownReadjust_rhoD", "via": ["statement"]}
 {"parent": "MarkdownReadjust.lemma_EC_1", "child": "MarkdownReadjust_tgrid", "via": ["statement"]}
-{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_InSetting", "via": ["statement"]}
-{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_Model", "via": ["statement"]}
-{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_goodEvent", "via": ["statement"]}
-{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_hatLaw", "via": ["statement"]}
-{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_rhoD", "via": ["statement"]}
-{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_seqPoissonLaw", "via": ["statement"]}
+{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_InSetting", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_Model", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_goodEvent", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_hatLaw", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_rhoD", "via": ["solution", "statement"]}
+{"parent": "MarkdownReadjust.lemma_EC_2", "child": "MarkdownReadjust_seqPoissonLaw", "via": ["solution", "statement"]}
 {"parent": "MarkdownReadjust.lemma_EC_3", "child": "MarkdownReadjust_InSetting", "via": ["statement"]}
 {"parent": "MarkdownReadjust.lemma_EC_3", "child": "MarkdownReadjust_Model", "via": ["statement"]}
 {"parent": "MarkdownReadjust.lemma_EC_3", "child": "MarkdownReadjust_goodEvent", "via": ["statement"]}
@@ -16151,8 +16151,8 @@
 {"parent": "MartOT.Abs.fibres_le_two", "child": "MartOT.HN.lemma_3_2", "via": ["solution"]}
 {"parent": "MartOT.Abs.fibres_le_two", "child": "MartOT.Opt.reroute_competitor", "via": ["solution"]}
 {"parent": "MartOT.Abs.fibres_le_two", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
-{"parent": "MartOT.Abs.lemma_1_11", "child": "MartOT_Var_Setting", "via": ["statement"]}
-{"parent": "MartOT.Abs.lemma_3_2", "child": "MartOT_Var_Setting", "via": ["statement"]}
+{"parent": "MartOT.Abs.lemma_1_11", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
+{"parent": "MartOT.Abs.lemma_3_2", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Abs.lemma_5_5", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Abs.lemma_5_6", "child": "MartOT.HN.lemma_5_5", "via": ["solution"]}
 {"parent": "MartOT.Abs.lemma_5_6", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
@@ -16189,7 +16189,7 @@
 {"parent": "MartOT.Card.theorem_7_1", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Curtain.curtain_measure_exists", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Curtain.curtain_minimizes_cst", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
-{"parent": "MartOT.Curtain.lemma_1_11", "child": "MartOT_Var_Setting", "via": ["statement"]}
+{"parent": "MartOT.Curtain.lemma_1_11", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Curtain.lemma_4_6", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Curtain.lemma_5_1", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Curtain.lemma_5_2", "child": "MartOT_Curtain_gUV", "via": ["solution", "statement"]}
@@ -16236,7 +16236,7 @@
 {"parent": "MartOT.HN.theorem_7_3", "child": "MartOT.Opt.optimizer_exists", "via": ["solution"]}
 {"parent": "MartOT.HN.theorem_7_3", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Opt.d_strictAnti", "child": "MartOT_Var_Setting", "via": ["statement"]}
-{"parent": "MartOT.Opt.lemma_1_11", "child": "MartOT_Var_Setting", "via": ["statement"]}
+{"parent": "MartOT.Opt.lemma_1_11", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Opt.optimizer_exists", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Opt.optimizer_monotone", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Opt.reroute_cheaper", "child": "MartOT_Var_Setting", "via": ["statement"]}
@@ -56299,7 +56299,7 @@
 {"parent": "MinOfBounds_Rename", "child": "VariableBound_Paper_Rename_Compact", "via": ["statement"]}
 {"parent": "MinOfBounds_Rename", "child": "VariableBound_Paper_Rename_Math", "via": ["statement"]}
 {"parent": "MinOfBounds_Rename", "child": "WidthK_Decode", "via": ["statement"]}
-{"parent": "MinRankRecovery.RandomRIP.eq_4_17", "child": "MinRankRecovery_RandomRIP_SubspaceDist", "via": ["statement"]}
+{"parent": "MinRankRecovery.RandomRIP.eq_4_17", "child": "MinRankRecovery_RandomRIP_SubspaceDist", "via": ["solution", "statement"]}
 {"parent": "MinRankRecovery.RandomRIP.lemma_4_3", "child": "HighDimStat_MatrixRank_Core", "via": ["statement"]}
 {"parent": "MinRankRecovery.RandomRIP.lemma_4_3", "child": "MinRankRecovery_RandomRIP_NearlyIsometric", "via": ["statement"]}
 {"parent": "MinRankRecovery.RandomRIP.lemma_4_3", "child": "MinRankRecovery_Recovery_ripConst", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_dd.Thm_GlobalTheory_T_ideleChar_restrict_localUnits_residueChar
 -- name    : GlobalTheory.T.ideleChar_restrict_localUnits_residueChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:59:46.529701+00:00
 -- url     : https://prove2.me/theorems/59dd266a-ee5e-552a-8d18-288272ac266b

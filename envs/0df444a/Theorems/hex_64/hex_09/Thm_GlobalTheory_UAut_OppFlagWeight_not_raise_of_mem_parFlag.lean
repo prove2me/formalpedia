@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_09.Thm_GlobalTheory_UAut_OppFlagWeight_not_raise_of_mem_parFlag
 -- name    : GlobalTheory.UAut.OppFlagWeight.not_raise_of_mem_parFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:06.655006+00:00
 -- url     : https://prove2.me/theorems/6409ae88-1a5a-50be-adf0-e090fc8c21b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6f.Thm_GlobalTheory_GenMass_local_pair_linInd
 -- name    : GlobalTheory.GenMass.local_pair_linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:07.728472+00:00
 -- url     : https://prove2.me/theorems/366f842a-c105-5037-85b9-ecf81ea131a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_18.Thm_GlobalTheory_AntiCycRead_read_anticyc
 -- name    : GlobalTheory.AntiCycRead.read_anticyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:12:33.59974+00:00
 -- url     : https://prove2.me/theorems/6718aaf5-8ddd-5c8f-9c79-0a85c23998e4

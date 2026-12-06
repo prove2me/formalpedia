@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4c.Thm_GlobalTheory_ColClass_classes_and_weight
 -- name    : GlobalTheory.ColClass.classes_and_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:17:57.317484+00:00
 -- url     : https://prove2.me/theorems/994c865f-bff7-5b96-8b42-7d15452803e1

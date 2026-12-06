@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_79.Thm_Formalism_L2_SG_Pf_FibQ_tupFun_holds
 -- name    : Formalism.L2.SG.Pf.FibQ.tupFun_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:32:57.206289+00:00
 -- url     : https://prove2.me/theorems/4379f71f-f115-525c-91d0-599d66b3847b

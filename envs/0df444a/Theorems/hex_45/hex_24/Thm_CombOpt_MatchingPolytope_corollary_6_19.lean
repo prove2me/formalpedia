@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_24.Thm_CombOpt_MatchingPolytope_corollary_6_19
 -- name    : CombOpt.MatchingPolytope.corollary_6_19
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:09:25.150548+00:00
 -- url     : https://prove2.me/theorems/4524032d-3418-437f-ab5d-0690cc900ddb

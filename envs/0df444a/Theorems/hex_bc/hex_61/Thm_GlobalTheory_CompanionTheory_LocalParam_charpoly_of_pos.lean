@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_61.Thm_GlobalTheory_CompanionTheory_LocalParam_charpoly_of_pos
 -- name    : GlobalTheory.CompanionTheory.LocalParam.charpoly_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:27.798487+00:00
 -- url     : https://prove2.me/theorems/bc61f520-8db8-5e5e-8a8e-89238ee05091

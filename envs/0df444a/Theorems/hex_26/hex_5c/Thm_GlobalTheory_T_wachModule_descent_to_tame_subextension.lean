@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5c.Thm_GlobalTheory_T_wachModule_descent_to_tame_subextension
 -- name    : GlobalTheory.T.wachModule_descent_to_tame_subextension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:57.95242+00:00
 -- url     : https://prove2.me/theorems/265ca362-cbff-53fc-9228-64125f4e5d41

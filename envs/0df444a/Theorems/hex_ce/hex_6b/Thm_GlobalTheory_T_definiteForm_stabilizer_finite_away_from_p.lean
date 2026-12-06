@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6b.Thm_GlobalTheory_T_definiteForm_stabilizer_finite_away_from_p
 -- name    : GlobalTheory.T.definiteForm_stabilizer_finite_away_from_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:58:28.537588+00:00
 -- url     : https://prove2.me/theorems/ce6b6bb0-fdbd-5fa7-947b-1b90a6921a0f

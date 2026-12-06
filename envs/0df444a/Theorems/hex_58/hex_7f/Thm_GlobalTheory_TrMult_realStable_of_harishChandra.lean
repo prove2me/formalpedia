@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7f.Thm_GlobalTheory_TrMult_realStable_of_harishChandra
 -- name    : GlobalTheory.TrMult.realStable_of_harishChandra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:38:43.746892+00:00
 -- url     : https://prove2.me/theorems/587fbb76-d662-53f2-9528-c261c763ff76

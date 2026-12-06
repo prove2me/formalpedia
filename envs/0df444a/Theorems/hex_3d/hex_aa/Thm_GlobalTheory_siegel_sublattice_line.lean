@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_aa.Thm_GlobalTheory_siegel_sublattice_line
 -- name    : GlobalTheory.siegel_sublattice_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:24.580845+00:00
 -- url     : https://prove2.me/theorems/3daa6082-1eae-5a49-a4b2-91252e8dc471

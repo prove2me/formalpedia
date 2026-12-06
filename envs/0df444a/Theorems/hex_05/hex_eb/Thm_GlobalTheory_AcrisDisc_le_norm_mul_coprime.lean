@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_eb.Thm_GlobalTheory_AcrisDisc_le_norm_mul_coprime
 -- name    : GlobalTheory.AcrisDisc.le_norm_mul_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:58.187404+00:00
 -- url     : https://prove2.me/theorems/05eb473d-c373-58c2-b043-7fdd749d5540

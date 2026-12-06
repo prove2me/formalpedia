@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutSE.rDIdentSpec_of_R
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-05T22:26:28.485605+00:00
+-- url     : https://prove2.me/submissions/f4579c05-01b4-45e8-8afd-0be2c726ba8a
+
+import Definitions.hex_16.hex_4e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDIdentSpecAsm
+import Definitions.hex_bd.hex_d8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSOpADone
+import Definitions.hex_df.hex_8f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSPAdj
+import Definitions.hex_37.hex_1e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSQQAdj
+import Definitions.hex_dd.hex_de.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSXiTest
+import Definitions.hex_d9.hex_3e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSPairDone
+import Definitions.hex_b3.hex_c3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSE_TopSpec
+import Definitions.hex_9c.hex_75.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSETopR
+import Theorems.hex_7c.hex_46.Thm_Formalism_FourierDecayAlt_P_CutSE_rDIdentSpec_of_open
+import Theorems.hex_8b.hex_b8.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_operator_A
+import Theorems.hex_b6.hex_a7.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_operator_A_adjoint
+import Theorems.hex_42.hex_cc.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_pairing_adjoint
+import Theorems.hex_f3.hex_2f.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_pairing_identity
+import Theorems.hex_a3.hex_4f.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_quadratic_adjoint
+import Theorems.hex_d6.hex_a3.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_xi_test
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutSE
+namespace Formalism.FourierDecayAlt.P.CutSE
+theorem _root_.solution (hR : RDSOpR) (hRv : RDSOpRv) : RDIdentSpec :=
+  rDIdentSpec_of_open spectral_operator_A_adjoint hR hRv spectral_operator_A spectral_pairing_adjoint spectral_quadratic_adjoint spectral_xi_test spectral_pairing_identity
+end Formalism.FourierDecayAlt.P.CutSE

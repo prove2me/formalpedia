@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_26.Thm_GlobalTheory_PointLawsEdge_exists_lower
 -- name    : GlobalTheory.PointLawsEdge.exists_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:59:58.269979+00:00
 -- url     : https://prove2.me/theorems/e6268e40-ef6f-5944-a757-1df07cc96e22

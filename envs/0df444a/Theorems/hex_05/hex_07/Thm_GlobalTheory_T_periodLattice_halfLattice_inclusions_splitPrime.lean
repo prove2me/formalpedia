@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_07.Thm_GlobalTheory_T_periodLattice_halfLattice_inclusions_splitPrime
 -- name    : GlobalTheory.T.periodLattice_halfLattice_inclusions_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:27.646152+00:00
 -- url     : https://prove2.me/theorems/05070ac2-6ce1-5c53-a098-2b9128f75b01

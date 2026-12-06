@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9c.Thm_GlobalTheory_NL_GamModX_sub_mem_X_of_val
 -- name    : GlobalTheory.NL.GamModX.sub_mem_X_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:52:45.621725+00:00
 -- url     : https://prove2.me/theorems/f89c9ddc-4616-58b5-aec5-a91d3a2ca655

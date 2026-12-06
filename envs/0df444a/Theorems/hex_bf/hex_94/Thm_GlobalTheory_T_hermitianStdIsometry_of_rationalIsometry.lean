@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_94.Thm_GlobalTheory_T_hermitianStdIsometry_of_rationalIsometry
 -- name    : GlobalTheory.T.hermitianStdIsometry_of_rationalIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:48.543386+00:00
 -- url     : https://prove2.me/theorems/bf94730f-26fc-54d8-b6bc-4dc84fe6785b

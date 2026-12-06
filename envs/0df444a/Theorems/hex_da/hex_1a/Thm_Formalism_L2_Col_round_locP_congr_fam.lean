@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1a.Thm_Formalism_L2_Col_round_locP_congr_fam
 -- name    : Formalism.L2.Col.round_locP_congr_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:41:38.627616+00:00
 -- url     : https://prove2.me/theorems/da1ae927-28fa-5ad9-9209-3ff5b909532f

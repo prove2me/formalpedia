@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a9.Thm_GlobalTheory_RunDepth_leafDepthRam_run
 -- name    : GlobalTheory.RunDepth.leafDepthRam_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:22.95617+00:00
 -- url     : https://prove2.me/theorems/79a9ade0-bd04-5ab3-821a-602d85f030c5

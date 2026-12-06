@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a6.Thm_GlobalTheory_FieldSize_sz_kummerField
 -- name    : GlobalTheory.FieldSize.sz_kummerField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:56:37.664834+00:00
 -- url     : https://prove2.me/theorems/17a608f7-b9fb-5688-b53c-a320b07a8a55

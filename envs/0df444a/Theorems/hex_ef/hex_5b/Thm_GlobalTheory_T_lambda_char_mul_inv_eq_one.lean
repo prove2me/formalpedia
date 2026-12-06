@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5b.Thm_GlobalTheory_T_lambda_char_mul_inv_eq_one
 -- name    : GlobalTheory.T.lambda_char_mul_inv_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:56.758068+00:00
 -- url     : https://prove2.me/theorems/ef5b9296-61df-55b4-af10-15163ed90f3f

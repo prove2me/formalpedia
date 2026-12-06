@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_35.Thm_GlobalTheory_ShellU_relIndex_ball
 -- name    : GlobalTheory.ShellU.relIndex_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:14.321424+00:00
 -- url     : https://prove2.me/theorems/9f352c97-dc06-5289-8bae-fbe82adea915

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_da.Thm_OpenProblems_QEDE018_claim
 -- name    : OpenProblems.QEDE018.claim
--- status  : Open
+-- status  : Proved
 -- author  : @floration
 -- created : 2026-11-28T10:55:42.914836+00:00
 -- url     : https://prove2.me/theorems/c7da843c-07c6-4809-8dc6-ee88409dad6e

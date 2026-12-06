@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_72.Thm_GlobalTheory_T_exists_rational_frames_prescribed_local_classes
 -- name    : GlobalTheory.T.exists_rational_frames_prescribed_local_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:06:07.15076+00:00
 -- url     : https://prove2.me/theorems/607287f8-ef36-5a7a-8cb8-7f5e5e3fbd9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b4.Thm_GlobalTheory_T_blockLift_action_on_principalCongruenceFixedVectors
 -- name    : GlobalTheory.T.blockLift_action_on_principalCongruenceFixedVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:51.896203+00:00
 -- url     : https://prove2.me/theorems/20b4097b-723e-55a6-a046-92e1b1274afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fb.Thm_GlobalTheory_PsCo_NonEll_stNonEll
 -- name    : GlobalTheory.PsCo.NonEll.stNonEll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:53.751301+00:00
 -- url     : https://prove2.me/theorems/0afb0af9-2288-5f9c-b62e-ffcdb5a6e0b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5b.Thm_GlobalTheory_T_wachExpansion_basis_divisibility
 -- name    : GlobalTheory.T.wachExpansion_basis_divisibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:49:50.137573+00:00
 -- url     : https://prove2.me/theorems/ef5bfd01-07f3-53f3-ac3f-1810f0bc5f1d

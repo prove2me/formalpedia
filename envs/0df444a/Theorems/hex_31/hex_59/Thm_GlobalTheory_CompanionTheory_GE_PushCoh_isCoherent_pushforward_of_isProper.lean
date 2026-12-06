@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_59.Thm_GlobalTheory_CompanionTheory_GE_PushCoh_isCoherent_pushforward_of_isProper
 -- name    : GlobalTheory.CompanionTheory.GE.PushCoh.isCoherent_pushforward_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:08:01.32686+00:00
 -- url     : https://prove2.me/theorems/315950a9-e00f-57cf-8115-9fdc9f1f970d

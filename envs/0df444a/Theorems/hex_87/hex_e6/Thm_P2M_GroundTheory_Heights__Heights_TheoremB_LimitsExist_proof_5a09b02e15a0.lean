@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e6.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_LimitsExist_proof_5a09b02e15a0
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_LimitsExist_proof_5a09b02e15a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:28:07.606533+00:00
 -- url     : https://prove2.me/theorems/87e68c87-2118-523e-a846-4055ac1a566a

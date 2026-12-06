@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_38.Thm_GlobalTheory_CoverUnif_exists_unf_dict
 -- name    : GlobalTheory.CoverUnif.exists_unf_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:43:44.359584+00:00
 -- url     : https://prove2.me/theorems/d13808d0-38c8-57fa-9b34-834c4a22d27a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_81.Thm_GlobalTheory_AbLaw_sec_eq_zero_of_local
 -- name    : GlobalTheory.AbLaw.sec_eq_zero_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:49.739797+00:00
 -- url     : https://prove2.me/theorems/20819ad8-e28c-5333-a1d5-8a36b3207501

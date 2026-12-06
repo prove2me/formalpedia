@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_97.Thm_GlobalTheory_HeckeEx_exists_equiv_carries
 -- name    : GlobalTheory.HeckeEx.exists_equiv_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:16:36.52425+00:00
 -- url     : https://prove2.me/theorems/cc970e4c-892f-5885-b00e-2e3106cdfd83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_02.Thm_GlobalTheory_CompHS_Extends_restr_equiv
 -- name    : GlobalTheory.CompHS.Extends.restr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:48:05.476765+00:00
 -- url     : https://prove2.me/theorems/6a0289c9-d864-596d-a263-5add5d65b3dd

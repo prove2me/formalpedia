@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_89.Thm_GlobalTheory_T_hodge_index_implies_height_bound
 -- name    : GlobalTheory.T.hodge_index_implies_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:33.810623+00:00
 -- url     : https://prove2.me/theorems/ea89d964-a99d-57da-8bc0-bfc31fb531cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7a.Thm_UpperTheory_Lit_Bur_Unitarize_continuousOn_of_dual
 -- name    : UpperTheory.Lit.Bur.Unitarize.continuousOn_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:21.693355+00:00
 -- url     : https://prove2.me/theorems/e97a67d3-28d7-51ec-a9b5-d3d687ae3538

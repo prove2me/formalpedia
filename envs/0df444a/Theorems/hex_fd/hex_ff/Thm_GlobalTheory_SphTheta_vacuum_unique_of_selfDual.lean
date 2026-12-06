@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ff.Thm_GlobalTheory_SphTheta_vacuum_unique_of_selfDual
 -- name    : GlobalTheory.SphTheta.vacuum_unique_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:16.438729+00:00
 -- url     : https://prove2.me/theorems/fdff5fda-0b6b-5023-9636-d1b16cf7689f

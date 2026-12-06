@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_00.Thm_UpperTheory_integersResidue_eq_theta_coeff_pow_of_teichmuller
 -- name    : UpperTheory.integersResidue_eq_theta_coeff_pow_of_teichmuller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:46.578003+00:00
 -- url     : https://prove2.me/theorems/9300e108-9175-514b-8101-5e54d3376247

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_06.Thm_GlobalTheory_TraceOrth_char_sum
 -- name    : GlobalTheory.TraceOrth.char_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:44.652799+00:00
 -- url     : https://prove2.me/theorems/3006e64b-6c47-5db9-83ab-e8b7971960fd

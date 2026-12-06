@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a4.Thm_GlobalTheory_T_theta_forms_bounded_by_generic_combinations
 -- name    : GlobalTheory.T.theta_forms_bounded_by_generic_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:40.685586+00:00
 -- url     : https://prove2.me/theorems/54a45c30-53ae-514b-a485-f53583934cb7

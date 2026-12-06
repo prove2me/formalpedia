@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_dc.Thm_GlobalTheory_NormSum_Term_Bd_sum
 -- name    : GlobalTheory.NormSum.Term.Bd.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:58.672081+00:00
 -- url     : https://prove2.me/theorems/83dc7e6f-b136-52ca-ad6f-54f61c6ae0b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_99.Thm_Formalism_MainNotions_TestSideCounting_tr_theta
 -- name    : Formalism.MainNotions.TestSideCounting.tr_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:53:03.03013+00:00
 -- url     : https://prove2.me/theorems/389954c0-ae77-5f61-b0c6-e2870e517b21

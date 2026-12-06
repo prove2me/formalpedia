@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_56.Thm_GlobalTheory_LocOver_UnipOnto_onto
 -- name    : GlobalTheory.LocOver.UnipOnto.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:41.156406+00:00
 -- url     : https://prove2.me/theorems/9f562f3c-dea8-59f3-a1b2-3f36f68de6bb

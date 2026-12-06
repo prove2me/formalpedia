@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_16.Thm_GlobalTheory_hubX_typePrime_conditions
 -- name    : GlobalTheory.hubX_typePrime_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:42.481777+00:00
 -- url     : https://prove2.me/theorems/b016fc52-30e0-54f3-a771-24b57e7b8077

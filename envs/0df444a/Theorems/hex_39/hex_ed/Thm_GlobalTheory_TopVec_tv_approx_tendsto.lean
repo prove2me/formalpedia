@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ed.Thm_GlobalTheory_TopVec_tv_approx_tendsto
 -- name    : GlobalTheory.TopVec.tv_approx_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:39.646862+00:00
 -- url     : https://prove2.me/theorems/39edfd62-6077-5e9a-8849-86a040deaca2

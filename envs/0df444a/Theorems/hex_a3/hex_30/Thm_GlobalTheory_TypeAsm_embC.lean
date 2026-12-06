@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_30.Thm_GlobalTheory_TypeAsm_embC
 -- name    : GlobalTheory.TypeAsm.embC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:05.648721+00:00
 -- url     : https://prove2.me/theorems/a3304c40-a494-586c-82d3-bad821305edd

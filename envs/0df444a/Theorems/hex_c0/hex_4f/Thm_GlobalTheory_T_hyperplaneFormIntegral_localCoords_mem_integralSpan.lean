@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4f.Thm_GlobalTheory_T_hyperplaneFormIntegral_localCoords_mem_integralSpan
 -- name    : GlobalTheory.T.hyperplaneFormIntegral_localCoords_mem_integralSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:21:18.632484+00:00
 -- url     : https://prove2.me/theorems/c04fcd1f-210e-5ec8-acbc-43e1d27534ec

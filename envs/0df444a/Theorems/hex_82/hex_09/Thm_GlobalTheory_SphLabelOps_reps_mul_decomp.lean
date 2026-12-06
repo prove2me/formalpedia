@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_09.Thm_GlobalTheory_SphLabelOps_reps_mul_decomp
 -- name    : GlobalTheory.SphLabelOps.reps_mul_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:04.11097+00:00
 -- url     : https://prove2.me/theorems/82091542-f487-5dd2-bd10-a9932bd7bd12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_67.Thm_GlobalTheory_LeviCut_resHw_holds
 -- name    : GlobalTheory.LeviCut.resHw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:41.395477+00:00
 -- url     : https://prove2.me/theorems/8667c249-89d1-529c-8146-f81111094a3a

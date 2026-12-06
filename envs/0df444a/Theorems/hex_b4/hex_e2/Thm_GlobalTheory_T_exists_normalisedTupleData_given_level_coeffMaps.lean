@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e2.Thm_GlobalTheory_T_exists_normalisedTupleData_given_level_coeffMaps
 -- name    : GlobalTheory.T.exists_normalisedTupleData_given_level_coeffMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:46.22208+00:00
 -- url     : https://prove2.me/theorems/b4e2f864-653a-5077-a4ca-d165c6b1f21c

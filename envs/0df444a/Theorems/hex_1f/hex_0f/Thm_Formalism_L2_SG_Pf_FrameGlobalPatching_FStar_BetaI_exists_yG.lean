@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0f.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BetaI_exists_yG
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BetaI.exists_yG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:08:22.527509+00:00
 -- url     : https://prove2.me/theorems/1f0f7cf7-2465-5319-aba8-93fb3fbdf9ff

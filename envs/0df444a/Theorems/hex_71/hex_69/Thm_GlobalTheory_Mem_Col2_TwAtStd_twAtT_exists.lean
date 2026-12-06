@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_69.Thm_GlobalTheory_Mem_Col2_TwAtStd_twAtT_exists
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.twAtT_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:07.416157+00:00
 -- url     : https://prove2.me/theorems/7169a623-5054-5b26-905d-fb35ab22257d

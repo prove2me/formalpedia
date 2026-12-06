@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fa.Thm_GlobalTheory_T_local_content_zeta_series
 -- name    : GlobalTheory.T.local_content_zeta_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:01:00.32119+00:00
 -- url     : https://prove2.me/theorems/94fa52c0-2228-5dc6-9b93-10ad7f70a0fa

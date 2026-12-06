@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ab.Thm_GlobalTheory_LevelRigid_fixesHalfTorsion
 -- name    : GlobalTheory.LevelRigid.fixesHalfTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:21.354597+00:00
 -- url     : https://prove2.me/theorems/3eab8e81-b872-58f1-b69a-4a9ce4c9ab16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7a.Thm_GlobalTheory_T_curveIdeal_baseThetaVector_normalised_every_place
 -- name    : GlobalTheory.T.curveIdeal_baseThetaVector_normalised_every_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:27.396639+00:00
 -- url     : https://prove2.me/theorems/b17abb21-24fb-5b6c-b637-f25f7384d242

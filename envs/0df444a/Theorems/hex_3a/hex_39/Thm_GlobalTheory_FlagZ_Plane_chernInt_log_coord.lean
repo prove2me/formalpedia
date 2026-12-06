@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_39.Thm_GlobalTheory_FlagZ_Plane_chernInt_log_coord
 -- name    : GlobalTheory.FlagZ.Plane.chernInt_log_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:17.442983+00:00
 -- url     : https://prove2.me/theorems/3a394449-58a6-5d1f-ab7b-8fd2a210d2d9

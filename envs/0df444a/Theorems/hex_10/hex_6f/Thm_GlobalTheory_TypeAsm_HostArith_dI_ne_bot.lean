@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6f.Thm_GlobalTheory_TypeAsm_HostArith_dI_ne_bot
 -- name    : GlobalTheory.TypeAsm.HostArith.dI_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:26.81338+00:00
 -- url     : https://prove2.me/theorems/106f9669-c838-5987-bb11-cfd0738a3ae3

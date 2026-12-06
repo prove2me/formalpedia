@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a2.Thm_P2M_GlobalTheory_Per_LangUnit_onto_of_cpl__bfa253d396d8
 -- name    : P2M_GlobalTheory_Per_LangUnit_onto_of_cpl__bfa253d396d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:25.716863+00:00
 -- url     : https://prove2.me/theorems/b8a2d656-98cd-5f42-9bcc-03191939c7cf

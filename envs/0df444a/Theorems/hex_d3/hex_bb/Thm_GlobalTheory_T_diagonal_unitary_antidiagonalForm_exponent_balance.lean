@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bb.Thm_GlobalTheory_T_diagonal_unitary_antidiagonalForm_exponent_balance
 -- name    : GlobalTheory.T.diagonal_unitary_antidiagonalForm_exponent_balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:56.148468+00:00
 -- url     : https://prove2.me/theorems/d3bb1507-c24c-57a1-a13f-f8718e01f477

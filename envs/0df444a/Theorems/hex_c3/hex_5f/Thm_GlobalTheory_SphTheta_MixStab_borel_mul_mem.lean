@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5f.Thm_GlobalTheory_SphTheta_MixStab_borel_mul_mem
 -- name    : GlobalTheory.SphTheta.MixStab.borel_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:38.73685+00:00
 -- url     : https://prove2.me/theorems/c35fad08-f9ab-5105-bf0d-91e3b74c505d

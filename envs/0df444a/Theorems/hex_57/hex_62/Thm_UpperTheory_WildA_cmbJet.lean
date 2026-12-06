@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_62.Thm_UpperTheory_WildA_cmbJet
 -- name    : UpperTheory.WildA.cmbJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:22.884637+00:00
 -- url     : https://prove2.me/theorems/57622b2b-6af4-54ea-acb2-20ce421fa271

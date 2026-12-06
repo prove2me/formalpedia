@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_cc.Thm_GlobalTheory_EisCont_CentreFinite_dop_mul_right
 -- name    : GlobalTheory.EisCont.CentreFinite.dop_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:09.910765+00:00
 -- url     : https://prove2.me/theorems/1ecccf6d-70d9-5ef2-97df-96c9fc5c6c7e

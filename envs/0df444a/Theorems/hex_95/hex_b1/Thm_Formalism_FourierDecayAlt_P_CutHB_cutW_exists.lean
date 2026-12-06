@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b1.Thm_Formalism_FourierDecayAlt_P_CutHB_cutW_exists
 -- name    : Formalism.FourierDecayAlt.P.CutHB.cutW_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:49:45.368484+00:00
 -- url     : https://prove2.me/theorems/95b13aed-e5c3-5a70-a28a-6f1e8ff5e3a3

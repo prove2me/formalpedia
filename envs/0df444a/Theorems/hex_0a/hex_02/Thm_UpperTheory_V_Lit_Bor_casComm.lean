@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_02.Thm_UpperTheory_V_Lit_Bor_casComm
 -- name    : UpperTheory.V.Lit.Bor.casComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:31:43.353657+00:00
 -- url     : https://prove2.me/theorems/0a02aa4c-59ce-5611-9fd1-81f7dbd7f7ae

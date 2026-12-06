@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_13.Thm_GlobalTheory_EnvCommLie_hasDerivAt_transl
 -- name    : GlobalTheory.EnvCommLie.hasDerivAt_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:33.425134+00:00
 -- url     : https://prove2.me/theorems/cf13ab6a-8506-5169-b0d4-ba3af074dd6d

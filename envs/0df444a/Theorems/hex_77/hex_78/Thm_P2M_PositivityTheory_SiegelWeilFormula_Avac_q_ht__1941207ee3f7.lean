@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_78.Thm_P2M_PositivityTheory_SiegelWeilFormula_Avac_q_ht__1941207ee3f7
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Avac_q_ht__1941207ee3f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:05.978364+00:00
 -- url     : https://prove2.me/theorems/77780cdd-0fdb-51fb-acee-7ae346e12276

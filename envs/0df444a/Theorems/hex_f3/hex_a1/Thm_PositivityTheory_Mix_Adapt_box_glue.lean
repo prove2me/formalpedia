@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a1.Thm_PositivityTheory_Mix_Adapt_box_glue
 -- name    : PositivityTheory.Mix.Adapt.box_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:43.245335+00:00
 -- url     : https://prove2.me/theorems/f3a178e0-bc9f-5ed0-8be9-9bed7cb58d6b

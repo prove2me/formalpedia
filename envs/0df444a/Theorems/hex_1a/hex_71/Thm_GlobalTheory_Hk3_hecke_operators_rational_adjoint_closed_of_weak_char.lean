@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_71.Thm_GlobalTheory_Hk3_hecke_operators_rational_adjoint_closed_of_weak_char
 -- name    : GlobalTheory.Hk3.hecke_operators_rational_adjoint_closed_of_weak_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:02.800765+00:00
 -- url     : https://prove2.me/theorems/1a718b10-3631-5e2b-9d24-132198d9694d

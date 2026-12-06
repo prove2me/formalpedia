@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c6.Thm_GlobalTheory_T_bounded_section_in_span_of_gap
 -- name    : GlobalTheory.T.bounded_section_in_span_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:17.653967+00:00
 -- url     : https://prove2.me/theorems/23c6f0f8-9f4a-563b-8966-13755aedd31f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_18.Thm_GlobalTheory_TypeAsm_finrank_frPerp
 -- name    : GlobalTheory.TypeAsm.finrank_frPerp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:51.77579+00:00
 -- url     : https://prove2.me/theorems/c818f17e-f89f-5e79-9d3c-2e89a60ed6b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3e.Thm_GlobalTheory_IdTorus_eq_of_frame
 -- name    : GlobalTheory.IdTorus.eq_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:35.502366+00:00
 -- url     : https://prove2.me/theorems/463e39ae-67a5-5e1c-a037-358769b089bf

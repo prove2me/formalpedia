@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Perturb_of_open_7bd42a58a7bd
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Perturb_of_open_7bd42a58a7bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:04.830486+00:00
 -- url     : https://prove2.me/theorems/961b8fb8-69b8-5f36-b3b6-fe042ed05d1b

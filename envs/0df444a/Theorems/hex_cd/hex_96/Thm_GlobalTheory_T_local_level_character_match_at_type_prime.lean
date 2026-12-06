@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_96.Thm_GlobalTheory_T_local_level_character_match_at_type_prime
 -- name    : GlobalTheory.T.local_level_character_match_at_type_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:38.376679+00:00
 -- url     : https://prove2.me/theorems/cd9686f7-66a2-4eaf-9e06-1615a43c50df

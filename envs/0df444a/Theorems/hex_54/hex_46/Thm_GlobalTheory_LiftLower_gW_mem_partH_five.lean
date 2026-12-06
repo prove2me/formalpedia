@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_46.Thm_GlobalTheory_LiftLower_gW_mem_partH_five
 -- name    : GlobalTheory.LiftLower.gW_mem_partH_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:57.18048+00:00
 -- url     : https://prove2.me/theorems/5446c462-7442-5f62-af2d-9f05822b84dc

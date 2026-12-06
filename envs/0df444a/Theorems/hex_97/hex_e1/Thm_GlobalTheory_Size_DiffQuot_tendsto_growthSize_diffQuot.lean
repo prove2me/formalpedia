@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e1.Thm_GlobalTheory_Size_DiffQuot_tendsto_growthSize_diffQuot
 -- name    : GlobalTheory.Size.DiffQuot.tendsto_growthSize_diffQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:26.555204+00:00
 -- url     : https://prove2.me/theorems/97e11943-8b0c-5bcb-ad86-e44fc1313ef7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_68.Thm_P2M_GlobalTheory_T_pow_mem_upperRamificationGroup_of_comm__bcf26bfb8145
 -- name    : P2M_GlobalTheory_T_pow_mem_upperRamificationGroup_of_comm__bcf26bfb8145
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:56.447048+00:00
 -- url     : https://prove2.me/theorems/7168e23d-9650-5606-945b-43f75819305d

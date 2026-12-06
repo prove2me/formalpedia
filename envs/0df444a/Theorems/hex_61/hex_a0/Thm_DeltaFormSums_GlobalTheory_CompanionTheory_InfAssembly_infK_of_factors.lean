@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a0.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_infK_of_factors
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.infK_of_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:35.070438+00:00
 -- url     : https://prove2.me/theorems/61a0238c-573c-52f9-a149-c8428f2ca713

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f9.Thm_PositivityTheory_KCo_exists_pow_eq_one
 -- name    : PositivityTheory.KCo.exists_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:58:53.651845+00:00
 -- url     : https://prove2.me/theorems/f1f96773-b991-5563-b9e0-25970640d65c

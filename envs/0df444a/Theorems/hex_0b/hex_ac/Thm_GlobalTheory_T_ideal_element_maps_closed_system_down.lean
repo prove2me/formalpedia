@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ac.Thm_GlobalTheory_T_ideal_element_maps_closed_system_down
 -- name    : GlobalTheory.T.ideal_element_maps_closed_system_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:27.589526+00:00
 -- url     : https://prove2.me/theorems/0bac4700-b02e-5eeb-b273-885f3004781d

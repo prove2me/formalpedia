@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f7.Thm_GlobalTheory_T_tsum_subgroupConjugacyClass_eq_tsum_weighted
 -- name    : GlobalTheory.T.tsum_subgroupConjugacyClass_eq_tsum_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:21.133773+00:00
 -- url     : https://prove2.me/theorems/45f744d5-44e9-570b-8272-086af711748a

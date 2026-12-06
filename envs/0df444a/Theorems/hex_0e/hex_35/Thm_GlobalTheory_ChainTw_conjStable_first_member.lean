@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_35.Thm_GlobalTheory_ChainTw_conjStable_first_member
 -- name    : GlobalTheory.ChainTw.conjStable_first_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:09.379948+00:00
 -- url     : https://prove2.me/theorems/0e35436f-9d41-5170-93af-5df21feab226

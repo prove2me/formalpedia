@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ef.Thm_GlobalTheory_T_test_polynomial_remainder_bound
 -- name    : GlobalTheory.T.test_polynomial_remainder_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T12:00:01.19134+00:00
 -- url     : https://prove2.me/theorems/f8efc3bf-5368-51a9-8752-392641236e59

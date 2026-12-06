@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fc.Thm_PositivityTheory_ThKF_Cart_conj_mat
 -- name    : PositivityTheory.ThKF.Cart.conj_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:02:18.819893+00:00
 -- url     : https://prove2.me/theorems/26fc5b6e-07c7-55d9-9dcf-a2b675ca627c

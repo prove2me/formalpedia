@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_9e.Thm_GlobalTheory_T_weightedOrbitalIntegral_typeTest_vanish
 -- name    : GlobalTheory.T.weightedOrbitalIntegral_typeTest_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:00:58.852122+00:00
 -- url     : https://prove2.me/theorems/e29e9256-c8d6-5b5e-82f0-f259dfedb0ec

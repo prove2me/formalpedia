@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2c.Thm_GlobalTheory_SphLoc_lt_one_of_map
 -- name    : GlobalTheory.SphLoc.lt_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:11.390028+00:00
 -- url     : https://prove2.me/theorems/7c2c4692-0e4e-58a6-ac54-92a2b6e7161b

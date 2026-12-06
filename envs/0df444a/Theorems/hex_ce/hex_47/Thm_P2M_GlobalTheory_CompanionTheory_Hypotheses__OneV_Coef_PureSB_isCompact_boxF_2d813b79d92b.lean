@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_47.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_PureSB_isCompact_boxF_2d813b79d92b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_PureSB_isCompact_boxF_2d813b79d92b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:58:51.259185+00:00
 -- url     : https://prove2.me/theorems/ce47da12-b79f-532e-a2bf-b72e1e525c0b

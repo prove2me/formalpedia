@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_df.Thm_GlobalTheory_ThetaAllChar_exists_theta_zero_ne
 -- name    : GlobalTheory.ThetaAllChar.exists_theta_zero_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:31.986871+00:00
 -- url     : https://prove2.me/theorems/99dfcbc1-f1ee-537c-9161-82ff159f2fee

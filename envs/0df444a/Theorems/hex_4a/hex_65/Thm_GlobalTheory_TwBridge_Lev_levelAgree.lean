@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_65.Thm_GlobalTheory_TwBridge_Lev_levelAgree
 -- name    : GlobalTheory.TwBridge.Lev.levelAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:47.825157+00:00
 -- url     : https://prove2.me/theorems/4a65eca0-1b0d-58d6-a5e0-f64922423ef6

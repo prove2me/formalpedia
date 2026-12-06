@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_21.Thm_GlobalTheory_SplitDict_mem_latAt_iff
 -- name    : GlobalTheory.SplitDict.mem_latAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:37.731996+00:00
 -- url     : https://prove2.me/theorems/9521caec-dcec-5cb3-a5a9-d803baaf8748

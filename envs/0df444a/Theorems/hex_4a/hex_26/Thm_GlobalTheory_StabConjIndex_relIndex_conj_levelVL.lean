@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_26.Thm_GlobalTheory_StabConjIndex_relIndex_conj_levelVL
 -- name    : GlobalTheory.StabConjIndex.relIndex_conj_levelVL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:17:03.188836+00:00
 -- url     : https://prove2.me/theorems/4a26185a-0f1a-5875-b9c6-7ec4ceae4aae

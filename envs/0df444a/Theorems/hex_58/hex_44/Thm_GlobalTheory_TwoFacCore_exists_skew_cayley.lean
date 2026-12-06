@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_44.Thm_GlobalTheory_TwoFacCore_exists_skew_cayley
 -- name    : GlobalTheory.TwoFacCore.exists_skew_cayley
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:17:32.108576+00:00
 -- url     : https://prove2.me/theorems/584443ba-fedc-544e-964b-25adbe92e662

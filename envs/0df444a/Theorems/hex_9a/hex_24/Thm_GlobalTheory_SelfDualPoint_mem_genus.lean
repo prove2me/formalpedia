@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_24.Thm_GlobalTheory_SelfDualPoint_mem_genus
 -- name    : GlobalTheory.SelfDualPoint.mem_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:43.954596+00:00
 -- url     : https://prove2.me/theorems/9a24c0d2-591f-552b-8f38-1bc24ecb1f2e

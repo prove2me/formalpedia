@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0d.Thm_GlobalTheory_LevQuot_over_of_fix
 -- name    : GlobalTheory.LevQuot.over_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:29:27.762372+00:00
 -- url     : https://prove2.me/theorems/9b0d9c12-f712-5914-9c91-2ff8b4272ffe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_44.Thm_GlobalTheory_T_span_coefficientIdeal_eq_span_frameScale
 -- name    : GlobalTheory.T.span_coefficientIdeal_eq_span_frameScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:21.915772+00:00
 -- url     : https://prove2.me/theorems/49442e50-c25d-577f-bae0-bb5b0c132169

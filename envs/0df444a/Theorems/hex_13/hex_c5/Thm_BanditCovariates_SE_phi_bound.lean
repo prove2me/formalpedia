@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c5.Thm_BanditCovariates_SE_phi_bound
 -- name    : BanditCovariates.SE.phi_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T15:10:22.300129+00:00
 -- url     : https://prove2.me/theorems/13c56d33-1010-4546-8691-7f536b0b7443

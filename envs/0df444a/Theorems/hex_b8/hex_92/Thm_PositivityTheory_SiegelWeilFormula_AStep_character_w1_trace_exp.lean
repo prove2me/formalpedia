@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_92.Thm_PositivityTheory_SiegelWeilFormula_AStep_character_w1_trace_exp
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.character_w1_trace_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:59:19.649855+00:00
 -- url     : https://prove2.me/theorems/b892aef2-8553-5311-8b3e-e0f56d2ef431

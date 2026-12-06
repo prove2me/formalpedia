@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3c.Thm_GlobalTheory_EisCont_Smooth_norm_det_archMat
 -- name    : GlobalTheory.EisCont.Smooth.norm_det_archMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:39.299053+00:00
 -- url     : https://prove2.me/theorems/b33cd566-2eb6-570d-86cc-6b340369cc03

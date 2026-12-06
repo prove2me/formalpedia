@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ed.Thm_GlobalTheory_SmoothLowKStable_isKStableOn_lowKSub_inf_sm
 -- name    : GlobalTheory.SmoothLowKStable.isKStableOn_lowKSub_inf_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:44.972895+00:00
 -- url     : https://prove2.me/theorems/d5ed9a64-6090-55e4-9b50-c672aa06f270

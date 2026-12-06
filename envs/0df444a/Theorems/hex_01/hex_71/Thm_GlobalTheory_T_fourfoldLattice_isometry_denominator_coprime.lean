@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_71.Thm_GlobalTheory_T_fourfoldLattice_isometry_denominator_coprime
 -- name    : GlobalTheory.T.fourfoldLattice_isometry_denominator_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:03.415991+00:00
 -- url     : https://prove2.me/theorems/01716427-194e-510c-9745-99a239231b4f

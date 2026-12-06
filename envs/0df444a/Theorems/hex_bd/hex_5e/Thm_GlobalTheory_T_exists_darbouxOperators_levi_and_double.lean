@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5e.Thm_GlobalTheory_T_exists_darbouxOperators_levi_and_double
 -- name    : GlobalTheory.T.exists_darbouxOperators_levi_and_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:38.003177+00:00
 -- url     : https://prove2.me/theorems/bd5e3e23-0fe7-5a3b-9fe1-d167797fb07b

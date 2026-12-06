@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_94.Thm_GlobalTheory_MatCoefDeriv_Eab_coef
 -- name    : GlobalTheory.MatCoefDeriv.Eab_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:39.487921+00:00
 -- url     : https://prove2.me/theorems/b7945e73-5513-5c04-b2d0-55dd3617c029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f2.Thm_GlobalTheory_OChoose_exists_wild_inertia_cyclotomic_generator
 -- name    : GlobalTheory.OChoose.exists_wild_inertia_cyclotomic_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:17:03.39089+00:00
 -- url     : https://prove2.me/theorems/ecf2be3b-dec6-55d8-a163-6434abb6a50f

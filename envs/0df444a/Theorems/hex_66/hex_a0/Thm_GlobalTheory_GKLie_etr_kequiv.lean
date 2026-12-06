@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a0.Thm_GlobalTheory_GKLie_etr_kequiv
 -- name    : GlobalTheory.GKLie.etr_kequiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:05:39.067483+00:00
 -- url     : https://prove2.me/theorems/66a0b78f-f746-5365-85fa-3c3bf267ae51

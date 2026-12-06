@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_23.Thm_GlobalTheory_T_exists_haarIntegral_eq_unitriangularChart
 -- name    : GlobalTheory.T.exists_haarIntegral_eq_unitriangularChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:35:16.991966+00:00
 -- url     : https://prove2.me/theorems/a7233fc1-15e3-5a92-8c61-e05fb9e30bc1

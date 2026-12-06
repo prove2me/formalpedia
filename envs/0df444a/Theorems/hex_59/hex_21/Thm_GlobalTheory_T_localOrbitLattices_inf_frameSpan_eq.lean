@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_21.Thm_GlobalTheory_T_localOrbitLattices_inf_frameSpan_eq
 -- name    : GlobalTheory.T.localOrbitLattices_inf_frameSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:54.999055+00:00
 -- url     : https://prove2.me/theorems/5921df3e-4160-586e-b491-393700c79d87

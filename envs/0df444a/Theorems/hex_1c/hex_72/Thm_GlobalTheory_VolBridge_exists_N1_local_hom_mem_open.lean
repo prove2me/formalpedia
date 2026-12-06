@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_72.Thm_GlobalTheory_VolBridge_exists_N1_local_hom_mem_open
 -- name    : GlobalTheory.VolBridge.exists_N1_local_hom_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:36.979026+00:00
 -- url     : https://prove2.me/theorems/1c725b3b-e0ce-54ad-a064-8380e8c80e9b

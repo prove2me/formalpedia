@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8e.Thm_GlobalTheory_T_discrete_series_bessel_gap
 -- name    : GlobalTheory.T.discrete_series_bessel_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:43:28.354457+00:00
 -- url     : https://prove2.me/theorems/6a8eac5d-0814-5fae-a032-b92604d7d4af

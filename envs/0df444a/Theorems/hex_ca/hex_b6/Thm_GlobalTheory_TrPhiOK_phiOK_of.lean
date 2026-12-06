@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b6.Thm_GlobalTheory_TrPhiOK_phiOK_of
 -- name    : GlobalTheory.TrPhiOK.phiOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:44.382692+00:00
 -- url     : https://prove2.me/theorems/cab6a27d-b6cd-5184-a8da-f28d27333ad4

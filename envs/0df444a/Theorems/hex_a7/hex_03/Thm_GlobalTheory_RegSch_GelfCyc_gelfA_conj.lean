@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_03.Thm_GlobalTheory_RegSch_GelfCyc_gelfA_conj
 -- name    : GlobalTheory.RegSch.GelfCyc.gelfA_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:05:09.937538+00:00
 -- url     : https://prove2.me/theorems/a7033d58-8e56-538c-b4b4-ae741fb5c52f

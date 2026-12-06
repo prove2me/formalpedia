@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_63.Thm_GlobalTheory_T_chernCurvature_inv_one_sub_conj_mul_transpose_at_zero
 -- name    : GlobalTheory.T.chernCurvature_inv_one_sub_conj_mul_transpose_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:21:42.795265+00:00
 -- url     : https://prove2.me/theorems/0f63193d-77a6-57f6-8054-6b316c73234d

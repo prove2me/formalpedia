@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a5.Thm_GlobalTheory_T_torsion_frame_abelian_part_torsion_frame
 -- name    : GlobalTheory.T.torsion_frame_abelian_part_torsion_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:22:03.253256+00:00
 -- url     : https://prove2.me/theorems/4ca5d64b-6294-56f2-a620-1a0fe33548c0

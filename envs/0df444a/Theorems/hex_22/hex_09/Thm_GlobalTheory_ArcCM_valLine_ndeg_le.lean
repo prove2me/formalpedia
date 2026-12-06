@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_09.Thm_GlobalTheory_ArcCM_valLine_ndeg_le
 -- name    : GlobalTheory.ArcCM.valLine_ndeg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:08:57.085867+00:00
 -- url     : https://prove2.me/theorems/2209b783-ebc0-56e7-8760-dab9fab9226d

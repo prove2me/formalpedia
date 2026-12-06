@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7c.Thm_GlobalTheory_T_charpoly_unitary_eq_conjugateReciprocal
 -- name    : GlobalTheory.T.charpoly_unitary_eq_conjugateReciprocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:57.345775+00:00
 -- url     : https://prove2.me/theorems/ff7c9d3b-1b36-5f5c-95b5-91eab0c3b2bd

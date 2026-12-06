@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_P2M_GlobalTheory_ThK_PolynomialMatching_I__sum_63329d5fec55
 -- name    : P2M_GlobalTheory_ThK_PolynomialMatching_I__sum_63329d5fec55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:43.672181+00:00
 -- url     : https://prove2.me/theorems/4a093fbd-a8b0-5200-884e-e3b17a305fa9

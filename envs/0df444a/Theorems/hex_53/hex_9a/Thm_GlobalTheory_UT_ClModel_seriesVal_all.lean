@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9a.Thm_GlobalTheory_UT_ClModel_seriesVal_all
 -- name    : GlobalTheory.UT.ClModel.seriesVal_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:30.244761+00:00
 -- url     : https://prove2.me/theorems/539a3ceb-625c-5605-aefc-f69b28cd065c

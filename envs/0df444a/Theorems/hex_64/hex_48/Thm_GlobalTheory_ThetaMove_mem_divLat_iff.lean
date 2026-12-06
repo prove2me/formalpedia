@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_48.Thm_GlobalTheory_ThetaMove_mem_divLat_iff
 -- name    : GlobalTheory.ThetaMove.mem_divLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:33.060947+00:00
 -- url     : https://prove2.me/theorems/6448f907-8452-5811-b320-b7b82fbcade3

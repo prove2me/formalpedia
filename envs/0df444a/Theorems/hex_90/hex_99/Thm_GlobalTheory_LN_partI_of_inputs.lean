@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_99.Thm_GlobalTheory_LN_partI_of_inputs
 -- name    : GlobalTheory.LN.partI_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:14:20.803894+00:00
 -- url     : https://prove2.me/theorems/9099e65a-f866-5b69-a838-b5002c0051d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e1.Thm_GlobalTheory_T_weilMatrixCoefficient_eq_zero_of_heisenberg_relations
 -- name    : GlobalTheory.T.weilMatrixCoefficient_eq_zero_of_heisenberg_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:18:04.275224+00:00
 -- url     : https://prove2.me/theorems/40e184e5-6951-5f94-8aaa-1e50d0b13a68

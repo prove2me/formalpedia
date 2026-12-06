@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_3d.Thm_P2M_GlobalTheory_ArcCM_lamDegSt_logOm__b77428783fc4
 -- name    : P2M_GlobalTheory_ArcCM_lamDegSt_logOm__b77428783fc4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:52:07.288557+00:00
 -- url     : https://prove2.me/theorems/a93d9aa8-6879-50ed-8e59-c5822bdd4f8a

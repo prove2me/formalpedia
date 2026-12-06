@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_29.Thm_GlobalTheory_IwRed_cptPart_map_sub
 -- name    : GlobalTheory.IwRed.cptPart_map_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:52.235919+00:00
 -- url     : https://prove2.me/theorems/8229fa1e-1671-5ede-a8bb-1907d8ee3ba0

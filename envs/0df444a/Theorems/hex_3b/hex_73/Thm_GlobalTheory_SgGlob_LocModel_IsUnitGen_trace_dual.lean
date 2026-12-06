@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_73.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_trace_dual
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.trace_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:41.168386+00:00
 -- url     : https://prove2.me/theorems/3b7300b8-1eca-5b5a-b817-eeb7cdc1497f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4d.Thm_GlobalTheory_T_kernel_join_on_V0_three
 -- name    : GlobalTheory.T.kernel_join_on_V0_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:13.715148+00:00
 -- url     : https://prove2.me/theorems/c34decf8-2858-52c4-b626-0d98659e99c8

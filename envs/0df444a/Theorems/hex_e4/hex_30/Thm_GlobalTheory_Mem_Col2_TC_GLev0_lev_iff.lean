@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_30.Thm_GlobalTheory_Mem_Col2_TC_GLev0_lev_iff
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.lev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:10.618261+00:00
 -- url     : https://prove2.me/theorems/e4306789-e710-5c24-9e9f-52f34bcb18e6

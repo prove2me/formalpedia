@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4e.Thm_NontruthfulPA_vcg_equilibrium_iff
 -- name    : NontruthfulPA.vcg_equilibrium_iff
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:17:19.764515+00:00
 -- url     : https://prove2.me/theorems/804ecea5-a5f8-41bd-8045-8eeb52f16e07

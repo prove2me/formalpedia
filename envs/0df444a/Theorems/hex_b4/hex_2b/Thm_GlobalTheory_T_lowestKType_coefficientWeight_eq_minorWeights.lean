@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2b.Thm_GlobalTheory_T_lowestKType_coefficientWeight_eq_minorWeights
 -- name    : GlobalTheory.T.lowestKType_coefficientWeight_eq_minorWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:40:26.7075+00:00
 -- url     : https://prove2.me/theorems/b42bde91-b0d6-5d88-9b46-18c2a936da43

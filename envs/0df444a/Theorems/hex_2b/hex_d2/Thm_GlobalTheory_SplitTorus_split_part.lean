@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d2.Thm_GlobalTheory_SplitTorus_split_part
 -- name    : GlobalTheory.SplitTorus.split_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:18:48.163523+00:00
 -- url     : https://prove2.me/theorems/2bd25e15-5d72-5190-af3d-92a029f95d32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bb.Thm_Formalism_L2_Col_latH_good
 -- name    : Formalism.L2.Col.latH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:58:13.62235+00:00
 -- url     : https://prove2.me/theorems/ccbb3309-3842-5f89-8b17-f27b193b9409

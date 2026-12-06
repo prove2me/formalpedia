@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_61.Thm_GlobalTheory_TrEll_RatClasses_isConj_of_diagH
 -- name    : GlobalTheory.TrEll.RatClasses.isConj_of_diagH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:10.700604+00:00
 -- url     : https://prove2.me/theorems/96611eeb-4b1e-5969-90f4-fb365eb53cd4

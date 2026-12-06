@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ea.Thm_GlobalTheory_TransvMeasure_exists_finite_projection
 -- name    : GlobalTheory.TransvMeasure.exists_finite_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:47.889641+00:00
 -- url     : https://prove2.me/theorems/9fea9a9e-37da-5b78-81a0-0758b8a7f968

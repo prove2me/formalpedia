@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ab.Thm_GlobalTheory_TeichPlace_exists_place_isTeich
 -- name    : GlobalTheory.TeichPlace.exists_place_isTeich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:21.770768+00:00
 -- url     : https://prove2.me/theorems/b1ab92e1-9f16-5dfe-b7be-e2c15e0e7f6f

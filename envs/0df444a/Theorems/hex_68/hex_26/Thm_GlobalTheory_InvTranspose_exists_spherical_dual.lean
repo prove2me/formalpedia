@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_26.Thm_GlobalTheory_InvTranspose_exists_spherical_dual
 -- name    : GlobalTheory.InvTranspose.exists_spherical_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:26.89122+00:00
 -- url     : https://prove2.me/theorems/68268ab3-b26a-5e7a-96ff-6a0e2528f539

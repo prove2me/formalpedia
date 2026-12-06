@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_db.Thm_GlobalTheory_LvT_Built_Model_KerInh_kk_eq
 -- name    : GlobalTheory.LvT.Built.Model.KerInh.kk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:49.408161+00:00
 -- url     : https://prove2.me/theorems/a2db3f44-9b0a-5ff2-b36d-236c935f0032

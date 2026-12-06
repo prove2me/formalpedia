@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_GlobalTheory_CompanionTheory_GE_twPow_subset_twSecs
 -- name    : GlobalTheory.CompanionTheory.GE.twPow_subset_twSecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:52.18189+00:00
 -- url     : https://prove2.me/theorems/91b33e81-b234-5538-b4b5-846b9e6c432b

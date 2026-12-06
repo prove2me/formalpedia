@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ee.Thm_GlobalTheory_ThK_Dbl_St_fin_bound
 -- name    : GlobalTheory.ThK.Dbl.St.fin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:25.015073+00:00
 -- url     : https://prove2.me/theorems/78ee4316-3027-5207-8e41-eaacaa847a15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0f.Thm_GlobalTheory_UT_ClModel_familyRing_all
 -- name    : GlobalTheory.UT.ClModel.familyRing_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:28.929258+00:00
 -- url     : https://prove2.me/theorems/b70fbea8-1f71-5e58-80bb-ea5ec1c32c6a

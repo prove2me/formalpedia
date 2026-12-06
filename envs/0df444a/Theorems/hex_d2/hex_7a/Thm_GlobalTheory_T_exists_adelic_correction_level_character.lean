@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7a.Thm_GlobalTheory_T_exists_adelic_correction_level_character
 -- name    : GlobalTheory.T.exists_adelic_correction_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:59.556237+00:00
 -- url     : https://prove2.me/theorems/d27a3304-1c7e-5b58-8904-ace1112f98f2

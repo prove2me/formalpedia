@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5b.Thm_GlobalTheory_NL_p9_statement
 -- name    : GlobalTheory.NL.p9_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:16.52149+00:00
 -- url     : https://prove2.me/theorems/ca5b4201-ac45-5b8c-a095-09f2e2f6b8c7

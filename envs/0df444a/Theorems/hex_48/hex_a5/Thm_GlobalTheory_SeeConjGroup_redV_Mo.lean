@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a5.Thm_GlobalTheory_SeeConjGroup_redV_Mo
 -- name    : GlobalTheory.SeeConjGroup.redV_Mo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:42:37.493476+00:00
 -- url     : https://prove2.me/theorems/48a513db-d32b-559a-837e-75c49785f408

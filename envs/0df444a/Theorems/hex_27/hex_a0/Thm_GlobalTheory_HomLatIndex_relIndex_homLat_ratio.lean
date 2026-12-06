@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a0.Thm_GlobalTheory_HomLatIndex_relIndex_homLat_ratio
 -- name    : GlobalTheory.HomLatIndex.relIndex_homLat_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:01:54.880143+00:00
 -- url     : https://prove2.me/theorems/27a0b676-02b4-53e7-84c5-7532196c825c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1e.Thm_GlobalTheory_GKPort_Closure_vAct_conj_etr
 -- name    : GlobalTheory.GKPort.Closure.vAct_conj_etr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:35.245588+00:00
 -- url     : https://prove2.me/theorems/c21ef814-b79c-59ab-9092-09a6c81e73dc

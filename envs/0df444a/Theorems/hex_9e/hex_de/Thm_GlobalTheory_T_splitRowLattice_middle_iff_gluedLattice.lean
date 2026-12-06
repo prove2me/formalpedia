@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_de.Thm_GlobalTheory_T_splitRowLattice_middle_iff_gluedLattice
 -- name    : GlobalTheory.T.splitRowLattice_middle_iff_gluedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:19.573799+00:00
 -- url     : https://prove2.me/theorems/9ede4273-8252-5217-a87f-1d82bffcf510

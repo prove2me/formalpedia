@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e9.Thm_GlobalTheory_BadPlaceExp_main
 -- name    : GlobalTheory.BadPlaceExp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:49:28.250307+00:00
 -- url     : https://prove2.me/theorems/8be9a6ca-e2fa-5163-a1a2-791d9232f130

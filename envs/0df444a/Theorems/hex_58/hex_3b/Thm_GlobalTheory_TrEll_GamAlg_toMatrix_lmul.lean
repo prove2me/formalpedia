@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3b.Thm_GlobalTheory_TrEll_GamAlg_toMatrix_lmul
 -- name    : GlobalTheory.TrEll.GamAlg.toMatrix_lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:58.306222+00:00
 -- url     : https://prove2.me/theorems/583b5f9e-a2ee-5964-b9ac-0cba34db2214

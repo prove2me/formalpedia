@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b0.Thm_GlobalTheory_ThK_Dbl_Prs_irr_inf
 -- name    : GlobalTheory.ThK.Dbl.Prs.irr_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:09.564707+00:00
 -- url     : https://prove2.me/theorems/6db0e332-04f5-51e5-89e6-b8a3c437e650

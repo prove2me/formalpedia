@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_87.Thm_GlobalTheory_LocalModelExists_exists_model_raises
 -- name    : GlobalTheory.LocalModelExists.exists_model_raises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:46:04.345781+00:00
 -- url     : https://prove2.me/theorems/aa875fe6-21f4-5cab-8c22-25f8c76269b8

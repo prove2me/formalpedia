@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_12.Thm_GlobalTheory_BigNZ_I_eq_of_p_eq
 -- name    : GlobalTheory.BigNZ.I_eq_of_p_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:04:36.377348+00:00
 -- url     : https://prove2.me/theorems/4112fcdb-0631-551b-b960-fabc346ba46d

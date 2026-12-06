@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_66.Thm_GlobalTheory_InertUnitOrb_LatOnto_exists_orthonormal_mem
 -- name    : GlobalTheory.InertUnitOrb.LatOnto.exists_orthonormal_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:42:35.383538+00:00
 -- url     : https://prove2.me/theorems/946625e2-30cd-5886-b871-a20d9f0dc17a

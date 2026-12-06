@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_01.Thm_GlobalTheory_HaarSum_hint_eq_integral
 -- name    : GlobalTheory.HaarSum.hint_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:41.457533+00:00
 -- url     : https://prove2.me/theorems/f701d58e-b354-5c59-a270-b836e71b091b

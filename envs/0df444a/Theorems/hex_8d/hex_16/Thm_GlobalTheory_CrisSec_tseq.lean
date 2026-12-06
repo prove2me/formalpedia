@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_16.Thm_GlobalTheory_CrisSec_tseq
 -- name    : GlobalTheory.CrisSec.tseq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:30.680669+00:00
 -- url     : https://prove2.me/theorems/8d16f3bf-d449-5438-9240-153bc707f639

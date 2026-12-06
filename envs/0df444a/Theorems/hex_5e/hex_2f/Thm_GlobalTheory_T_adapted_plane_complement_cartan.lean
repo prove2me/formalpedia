@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2f.Thm_GlobalTheory_T_adapted_plane_complement_cartan
 -- name    : GlobalTheory.T.adapted_plane_complement_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:39:47.099844+00:00
 -- url     : https://prove2.me/theorems/5e2fa864-bcb7-5cdc-b282-024b2e32c4c4

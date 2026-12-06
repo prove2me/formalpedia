@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ee.Thm_GlobalTheory_PolCharRes_val_below_of_degree_one
 -- name    : GlobalTheory.PolCharRes.val_below_of_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:14.119703+00:00
 -- url     : https://prove2.me/theorems/73ee843d-bff1-5f4b-a332-abaa87a4abc7

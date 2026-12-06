@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bb.Thm_FiniteEnergyPlane_hasLoopWind_xiCoordC_fderiv_charField
 -- name    : FiniteEnergyPlane.hasLoopWind_xiCoordC_fderiv_charField
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T11:47:19.324587+00:00
 -- url     : https://prove2.me/theorems/e8bb4e34-9a8b-51ba-a8cc-fb15e2bb12fc

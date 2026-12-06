@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_54.Thm_GlobalTheory_PMon_Ram_jumpSum_kernel_le_six_mul
 -- name    : GlobalTheory.PMon.Ram.jumpSum_kernel_le_six_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:44.522019+00:00
 -- url     : https://prove2.me/theorems/56540817-1f15-5e32-bec2-8559854101a6

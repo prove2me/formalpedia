@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0a.Thm_GlobalTheory_T_exists_int_gram_of_fixed_alt
 -- name    : GlobalTheory.T.exists_int_gram_of_fixed_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:32:06.881478+00:00
 -- url     : https://prove2.me/theorems/8f0a4811-0bce-5bc4-910b-d8b5882a95c9

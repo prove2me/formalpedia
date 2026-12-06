@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_47.Thm_P2M_GlobalTheory_TorusTorsion_isZero_iff__0ae350bdbe8a
 -- name    : P2M_GlobalTheory_TorusTorsion_isZero_iff__0ae350bdbe8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:40.407878+00:00
 -- url     : https://prove2.me/theorems/fb4747ff-b61f-5c43-958a-24c3f6c9bb79

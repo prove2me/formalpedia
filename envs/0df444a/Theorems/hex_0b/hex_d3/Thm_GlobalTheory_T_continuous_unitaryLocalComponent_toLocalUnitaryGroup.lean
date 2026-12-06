@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d3.Thm_GlobalTheory_T_continuous_unitaryLocalComponent_toLocalUnitaryGroup
 -- name    : GlobalTheory.T.continuous_unitaryLocalComponent_toLocalUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:07:00.569534+00:00
 -- url     : https://prove2.me/theorems/0bd37094-909c-5db1-8ba9-6d8cfeae3e17

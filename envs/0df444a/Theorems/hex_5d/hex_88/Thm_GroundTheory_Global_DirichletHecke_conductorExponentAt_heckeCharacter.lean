@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_88.Thm_GroundTheory_Global_DirichletHecke_conductorExponentAt_heckeCharacter
 -- name    : GroundTheory.Global.DirichletHecke.conductorExponentAt_heckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:04.404116+00:00
 -- url     : https://prove2.me/theorems/5d88a228-47b2-5d0d-a373-656209b5e8c6

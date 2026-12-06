@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4a.Thm_GlobalTheory_HilbertSamuel_Model_shortFamily
 -- name    : GlobalTheory.HilbertSamuel.Model.shortFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:07:10.424067+00:00
 -- url     : https://prove2.me/theorems/974a2660-8adf-5685-aff9-63c6d5d926d9

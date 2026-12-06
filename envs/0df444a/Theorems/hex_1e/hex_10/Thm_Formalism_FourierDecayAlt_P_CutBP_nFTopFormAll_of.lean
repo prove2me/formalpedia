@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_10.Thm_Formalism_FourierDecayAlt_P_CutBP_nFTopFormAll_of
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nFTopFormAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:20:49.260886+00:00
 -- url     : https://prove2.me/theorems/1e108dd7-f8cf-5ab5-ab31-353f9bfc6476

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2a.Thm_GlobalTheory_T_rational_central_unipotent_translate
 -- name    : GlobalTheory.T.rational_central_unipotent_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:25.705398+00:00
 -- url     : https://prove2.me/theorems/2c2ab7e0-7d94-59f7-9bc1-6fb03d4461bb

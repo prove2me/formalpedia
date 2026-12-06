@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_26.Thm_GlobalTheory_T_standardUnitaryChart_mem_rational_iff
 -- name    : GlobalTheory.T.standardUnitaryChart_mem_rational_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:26.242053+00:00
 -- url     : https://prove2.me/theorems/6326fe32-bdf5-5321-98e5-f824ab28348b

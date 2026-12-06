@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3e.Thm_GlobalTheory_WeilSplit_om_latVac_sum
 -- name    : GlobalTheory.WeilSplit.om_latVac_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:33.60366+00:00
 -- url     : https://prove2.me/theorems/e33ee9e3-fed1-5ac7-997b-11cd442144e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_59.Thm_GlobalTheory_T_symLevel_character_by_residueCharacter
 -- name    : GlobalTheory.T.symLevel_character_by_residueCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:26.103165+00:00
 -- url     : https://prove2.me/theorems/0159ab27-0807-5a63-8152-11be46ff6cc9

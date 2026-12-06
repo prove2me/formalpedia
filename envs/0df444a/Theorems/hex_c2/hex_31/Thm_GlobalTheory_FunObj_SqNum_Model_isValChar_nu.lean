@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_31.Thm_GlobalTheory_FunObj_SqNum_Model_isValChar_nu
 -- name    : GlobalTheory.FunObj.SqNum.Model.isValChar_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:16.423418+00:00
 -- url     : https://prove2.me/theorems/c2318d83-140e-5945-8830-a376e5a8f2cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a3.Thm_GlobalTheory_T_relation_symmetry
 -- name    : GlobalTheory.T.relation_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:58.106003+00:00
 -- url     : https://prove2.me/theorems/30a3cd76-3426-5262-8f67-b651b5f60ebd

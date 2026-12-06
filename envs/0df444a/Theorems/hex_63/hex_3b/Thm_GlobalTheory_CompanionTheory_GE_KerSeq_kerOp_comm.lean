@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3b.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_kerOp_comm
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.kerOp_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:25.23077+00:00
 -- url     : https://prove2.me/theorems/633b6e52-1b08-50df-86f0-be419895c2d3

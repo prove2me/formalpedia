@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ad.Thm_GlobalTheory_T_exists_adm_eq_thetaIntegral_of_conv
 -- name    : GlobalTheory.T.exists_adm_eq_thetaIntegral_of_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:14:41.696852+00:00
 -- url     : https://prove2.me/theorems/3ead2769-4ee3-53fb-a1a3-66a76e99a727

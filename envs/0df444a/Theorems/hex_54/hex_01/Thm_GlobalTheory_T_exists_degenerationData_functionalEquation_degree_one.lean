@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_01.Thm_GlobalTheory_T_exists_degenerationData_functionalEquation_degree_one
 -- name    : GlobalTheory.T.exists_degenerationData_functionalEquation_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:39:05.467348+00:00
 -- url     : https://prove2.me/theorems/54016478-b370-54d3-af69-da6b11b94450

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_51.Thm_GlobalTheory_CompanionTheory_RelSym_triv_mk_iff
 -- name    : GlobalTheory.CompanionTheory.RelSym.triv_mk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:04:03.824804+00:00
 -- url     : https://prove2.me/theorems/fc518f67-4f42-5e44-9a0e-53ed29210979

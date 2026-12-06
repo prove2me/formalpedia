@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5f.Thm_GlobalTheory_CompanionTheory_QredFlat_qred_bij
 -- name    : GlobalTheory.CompanionTheory.QredFlat.qred_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:01:42.569198+00:00
 -- url     : https://prove2.me/theorems/fc5fdaee-ddcf-5e94-8eaf-9676b06decf0

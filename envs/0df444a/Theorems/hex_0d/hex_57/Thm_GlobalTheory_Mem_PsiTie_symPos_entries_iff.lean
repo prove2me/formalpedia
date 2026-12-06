@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_57.Thm_GlobalTheory_Mem_PsiTie_symPos_entries_iff
 -- name    : GlobalTheory.Mem.PsiTie.symPos_entries_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:41.757491+00:00
 -- url     : https://prove2.me/theorems/0d573bf3-3d8d-547e-bc76-28b4c24e955e

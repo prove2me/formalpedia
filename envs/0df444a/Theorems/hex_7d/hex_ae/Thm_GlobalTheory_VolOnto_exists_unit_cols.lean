@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ae.Thm_GlobalTheory_VolOnto_exists_unit_cols
 -- name    : GlobalTheory.VolOnto.exists_unit_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:01.835641+00:00
 -- url     : https://prove2.me/theorems/7dae67d1-21fc-5b4b-bf92-d00b3f87c016

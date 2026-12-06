@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_7d.Thm_GlobalTheory_T_integralityBound_of_family_containing_scaled_thetaRules
 -- name    : GlobalTheory.T.integralityBound_of_family_containing_scaled_thetaRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:14.394831+00:00
 -- url     : https://prove2.me/theorems/957d77d8-a7df-55ff-9d20-dcee4ffaf67a

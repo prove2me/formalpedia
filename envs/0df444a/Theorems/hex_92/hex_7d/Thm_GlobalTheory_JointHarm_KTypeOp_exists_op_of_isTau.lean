@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7d.Thm_GlobalTheory_JointHarm_KTypeOp_exists_op_of_isTau
 -- name    : GlobalTheory.JointHarm.KTypeOp.exists_op_of_isTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:42.339496+00:00
 -- url     : https://prove2.me/theorems/927d68c4-385e-548f-a2d5-3453c0a0af83

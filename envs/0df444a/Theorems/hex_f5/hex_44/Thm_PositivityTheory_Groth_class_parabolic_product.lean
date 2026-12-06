@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_44.Thm_PositivityTheory_Groth_class_parabolic_product
 -- name    : PositivityTheory.Groth.class_parabolic_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:06.950508+00:00
 -- url     : https://prove2.me/theorems/f544c2ed-421e-5e15-a159-58e47975a57b

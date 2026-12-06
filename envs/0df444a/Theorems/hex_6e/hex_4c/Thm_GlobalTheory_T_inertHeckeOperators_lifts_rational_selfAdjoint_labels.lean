@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4c.Thm_GlobalTheory_T_inertHeckeOperators_lifts_rational_selfAdjoint_labels
 -- name    : GlobalTheory.T.inertHeckeOperators_lifts_rational_selfAdjoint_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:17:09.898399+00:00
 -- url     : https://prove2.me/theorems/6e4c0b18-b28c-56f6-a3d3-4b8377a0c9e8

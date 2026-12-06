@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5e.Thm_GlobalTheory_ZonalBound_exists_deg
 -- name    : GlobalTheory.ZonalBound.exists_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:35.707813+00:00
 -- url     : https://prove2.me/theorems/9e5e7c68-cb25-5d7b-b6c9-84ab729ad7db

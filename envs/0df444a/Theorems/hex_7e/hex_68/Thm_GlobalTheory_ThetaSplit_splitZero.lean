@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_68.Thm_GlobalTheory_ThetaSplit_splitZero
 -- name    : GlobalTheory.ThetaSplit.splitZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:56:26.389679+00:00
 -- url     : https://prove2.me/theorems/7e6870e6-60a8-5343-bf3f-158357ae369b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d0.Thm_GlobalTheory_LN_uDvrSt_holds
 -- name    : GlobalTheory.LN.uDvrSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:28:57.952575+00:00
 -- url     : https://prove2.me/theorems/7dd0b0d2-3933-5d0b-85a0-bf57835e87c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3a.Thm_GlobalTheory_T_sphericalParameterBound_nonsplit_places
 -- name    : GlobalTheory.T.sphericalParameterBound_nonsplit_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:58:17.145539+00:00
 -- url     : https://prove2.me/theorems/b53ad02a-12a3-5167-b9db-d9dcf5cca0ac

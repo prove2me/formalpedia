@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_00.Thm_GlobalTheory_T_exists_degeneration_data_algebraic_point_model
 -- name    : GlobalTheory.T.exists_degeneration_data_algebraic_point_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:27:57.194638+00:00
 -- url     : https://prove2.me/theorems/9a003ab5-9fb8-5ca7-8b8c-410a9567498c

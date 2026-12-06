@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c4.Thm_GlobalTheory_CompanionTheory_HCRep_sum_sq_map_eq
 -- name    : GlobalTheory.CompanionTheory.HCRep.sum_sq_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:34.530121+00:00
 -- url     : https://prove2.me/theorems/6cc4bd43-a92f-5996-97e8-579fd73847b2

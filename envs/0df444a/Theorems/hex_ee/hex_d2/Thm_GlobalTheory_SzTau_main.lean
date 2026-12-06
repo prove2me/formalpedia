@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d2.Thm_GlobalTheory_SzTau_main
 -- name    : GlobalTheory.SzTau.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:14.095245+00:00
 -- url     : https://prove2.me/theorems/eed2190d-d007-5b7a-8c64-7f6e7eb43fa4

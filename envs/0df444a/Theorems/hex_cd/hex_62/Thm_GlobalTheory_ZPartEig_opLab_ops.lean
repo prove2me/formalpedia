@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_62.Thm_GlobalTheory_ZPartEig_opLab_ops
 -- name    : GlobalTheory.ZPartEig.opLab_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:54.725822+00:00
 -- url     : https://prove2.me/theorems/cd62f93b-79a1-5be2-a754-3a4ec506b3b7

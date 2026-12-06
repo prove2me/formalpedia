@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e8.Thm_GlobalTheory_SmoothLocalDescent_exists_of_smooth_locally
 -- name    : GlobalTheory.SmoothLocalDescent.exists_of_smooth_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:25.805235+00:00
 -- url     : https://prove2.me/theorems/b7e89d38-c097-5562-8ebb-857faea9bfa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_40.Thm_GlobalTheory_UnimodMass_umax_relIndex_conj
 -- name    : GlobalTheory.UnimodMass.umax_relIndex_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:59:41.505013+00:00
 -- url     : https://prove2.me/theorems/6a40f163-9a04-56c1-8424-f803920f38dd

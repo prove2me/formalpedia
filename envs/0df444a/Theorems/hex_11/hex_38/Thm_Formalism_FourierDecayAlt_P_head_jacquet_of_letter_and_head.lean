@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_Formalism_FourierDecayAlt_P_head_jacquet_of_letter_and_head
 -- name    : Formalism.FourierDecayAlt.P.head_jacquet_of_letter_and_head
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:28:07.427896+00:00
 -- url     : https://prove2.me/theorems/1138896a-fe6a-45cf-8139-1e70faa30726

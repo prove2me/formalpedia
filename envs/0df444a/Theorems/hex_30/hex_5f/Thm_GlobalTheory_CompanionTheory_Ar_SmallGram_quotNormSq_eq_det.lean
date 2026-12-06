@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5f.Thm_GlobalTheory_CompanionTheory_Ar_SmallGram_quotNormSq_eq_det
 -- name    : GlobalTheory.CompanionTheory.Ar.SmallGram.quotNormSq_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:58.136192+00:00
 -- url     : https://prove2.me/theorems/305f34d4-67c5-560d-9652-6a1383cfbb4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0e.Thm_GlobalTheory_SWQ_FinAnnih_isCompact_annihilator
 -- name    : GlobalTheory.SWQ.FinAnnih.isCompact_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:49.62512+00:00
 -- url     : https://prove2.me/theorems/cd0e866d-47a7-5971-9969-2db6cb9de53a

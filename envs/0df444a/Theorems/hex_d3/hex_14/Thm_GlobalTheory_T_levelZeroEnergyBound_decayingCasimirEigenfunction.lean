@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_14.Thm_GlobalTheory_T_levelZeroEnergyBound_decayingCasimirEigenfunction
 -- name    : GlobalTheory.T.levelZeroEnergyBound_decayingCasimirEigenfunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:38:21.412532+00:00
 -- url     : https://prove2.me/theorems/d31450cb-2a55-5cb7-9d8e-3b510132bcab

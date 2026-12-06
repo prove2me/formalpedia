@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_Giv_kleimanNef_field_and_fibre
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.kleimanNef_field_and_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:27:38.259828+00:00
 -- url     : https://prove2.me/theorems/c8f48f91-b60f-5481-8fd5-45429792be94

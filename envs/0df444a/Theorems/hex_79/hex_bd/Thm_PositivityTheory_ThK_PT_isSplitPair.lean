@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bd.Thm_PositivityTheory_ThK_PT_isSplitPair
 -- name    : PositivityTheory.ThK.PT.isSplitPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:26:14.811696+00:00
 -- url     : https://prove2.me/theorems/79bd3b06-e3f9-5d0a-94e9-d08d93b25afc

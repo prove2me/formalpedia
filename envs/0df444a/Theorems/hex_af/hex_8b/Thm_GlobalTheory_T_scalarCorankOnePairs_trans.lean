@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8b.Thm_GlobalTheory_T_scalarCorankOnePairs_trans
 -- name    : GlobalTheory.T.scalarCorankOnePairs_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:34.954389+00:00
 -- url     : https://prove2.me/theorems/af8b5854-7392-58f7-966f-3ab27e5b9ed5

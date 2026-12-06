@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_05.Thm_GlobalTheory_T_polynomial_lift_dual_operator_combination
 -- name    : GlobalTheory.T.polynomial_lift_dual_operator_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:05.163153+00:00
 -- url     : https://prove2.me/theorems/28055368-d18b-53e5-a493-a7eb8d9e8db3

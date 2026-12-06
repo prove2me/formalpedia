@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b5.Thm_GlobalTheory_T_polarization_functional_vanishes_on_monomial
 -- name    : GlobalTheory.T.polarization_functional_vanishes_on_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:56.580069+00:00
 -- url     : https://prove2.me/theorems/b9b5e56d-d030-5e29-9038-b6e0992bea94

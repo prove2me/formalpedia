@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c0.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_isSchwartzBruhat_iff_bf07b0e3c729
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_isSchwartzBruhat_iff_bf07b0e3c729
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:16:41.410262+00:00
 -- url     : https://prove2.me/theorems/5ec08715-e151-5ebf-b93b-098e398a5679

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c8.Thm_GlobalTheory_LocCompSplit_main
 -- name    : GlobalTheory.LocCompSplit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:34.502018+00:00
 -- url     : https://prove2.me/theorems/afc847f7-c4f7-507f-bda6-85dff5b90d28

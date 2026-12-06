@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_87.Thm_GlobalTheory_DefRowsChain_rowsBody_of_framed
 -- name    : GlobalTheory.DefRowsChain.rowsBody_of_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:38:14.907958+00:00
 -- url     : https://prove2.me/theorems/f087f24f-dc4c-5d2b-a18e-5d34f1c75036

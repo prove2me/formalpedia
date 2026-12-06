@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_16.Thm_PositivityTheory_Rg_DzCount_B_st6
 -- name    : PositivityTheory.Rg.DzCount.B.st6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:03.552392+00:00
 -- url     : https://prove2.me/theorems/2c16eb97-cad6-5db2-b3cb-00bb4082f5f3

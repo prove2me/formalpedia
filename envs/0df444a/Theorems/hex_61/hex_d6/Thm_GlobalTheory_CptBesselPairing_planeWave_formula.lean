@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d6.Thm_GlobalTheory_CptBesselPairing_planeWave_formula
 -- name    : GlobalTheory.CptBesselPairing.planeWave_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:24.502001+00:00
 -- url     : https://prove2.me/theorems/61d6d270-8974-58f1-a0d4-d05ca7638009

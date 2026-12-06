@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_85.Thm_GlobalTheory_T_scaledTensorLattice_le_completedHomLattice_offPlaces
 -- name    : GlobalTheory.T.scaledTensorLattice_le_completedHomLattice_offPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:46.13147+00:00
 -- url     : https://prove2.me/theorems/c08512a5-6af3-52b4-91ef-ea0e5e36e351

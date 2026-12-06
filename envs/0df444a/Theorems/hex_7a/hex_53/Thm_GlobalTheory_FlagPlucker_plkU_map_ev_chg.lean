@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_53.Thm_GlobalTheory_FlagPlucker_plkU_map_ev_chg
 -- name    : GlobalTheory.FlagPlucker.plkU_map_ev_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:59.034738+00:00
 -- url     : https://prove2.me/theorems/7a536881-df7f-57f0-a858-0af9313ae61e

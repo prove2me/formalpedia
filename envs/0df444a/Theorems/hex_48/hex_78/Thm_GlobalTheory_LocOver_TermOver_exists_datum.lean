@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_78.Thm_GlobalTheory_LocOver_TermOver_exists_datum
 -- name    : GlobalTheory.LocOver.TermOver.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:55.086483+00:00
 -- url     : https://prove2.me/theorems/487842d8-4911-5d8f-8a0c-e319e33d931c

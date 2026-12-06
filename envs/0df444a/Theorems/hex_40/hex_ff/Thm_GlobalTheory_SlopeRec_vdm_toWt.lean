@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ff.Thm_GlobalTheory_SlopeRec_vdm_toWt
 -- name    : GlobalTheory.SlopeRec.vdm_toWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:28.847672+00:00
 -- url     : https://prove2.me/theorems/40ff60cb-acf6-5f5f-a5a7-cb5dcc375853

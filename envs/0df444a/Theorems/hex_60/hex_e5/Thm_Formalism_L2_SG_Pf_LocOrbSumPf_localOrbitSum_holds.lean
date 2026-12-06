@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e5.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_localOrbitSum_holds
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.localOrbitSum_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:29.928246+00:00
 -- url     : https://prove2.me/theorems/60e57c2e-0dfa-522d-8868-00f436c515b5

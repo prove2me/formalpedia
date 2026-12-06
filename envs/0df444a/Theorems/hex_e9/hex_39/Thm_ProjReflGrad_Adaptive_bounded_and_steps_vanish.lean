@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_39.Thm_ProjReflGrad_Adaptive_bounded_and_steps_vanish
 -- name    : ProjReflGrad.Adaptive.bounded_and_steps_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:15:35.208983+00:00
 -- url     : https://prove2.me/theorems/e939f52e-aeb4-45ca-91e2-2547dcbccc84

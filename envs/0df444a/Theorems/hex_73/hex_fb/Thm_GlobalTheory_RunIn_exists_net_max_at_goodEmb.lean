@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fb.Thm_GlobalTheory_RunIn_exists_net_max_at_goodEmb
 -- name    : GlobalTheory.RunIn.exists_net_max_at_goodEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:32.641712+00:00
 -- url     : https://prove2.me/theorems/73fb66fc-f8ae-57bc-9877-2d6354326e35

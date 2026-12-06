@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fa.Thm_GlobalTheory_SplitKernel_kills_of_matV
 -- name    : GlobalTheory.SplitKernel.kills_of_matV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:37.671404+00:00
 -- url     : https://prove2.me/theorems/7cfab7e6-6ccc-5ba3-a398-94c8dec0c354

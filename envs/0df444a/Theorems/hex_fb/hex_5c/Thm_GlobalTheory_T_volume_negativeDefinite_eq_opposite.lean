@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5c.Thm_GlobalTheory_T_volume_negativeDefinite_eq_opposite
 -- name    : GlobalTheory.T.volume_negativeDefinite_eq_opposite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:56.800814+00:00
 -- url     : https://prove2.me/theorems/fb5c1c11-6d7c-56ba-84e4-e5e752c43bed

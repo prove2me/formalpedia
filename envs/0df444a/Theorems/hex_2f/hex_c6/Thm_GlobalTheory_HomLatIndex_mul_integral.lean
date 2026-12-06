@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c6.Thm_GlobalTheory_HomLatIndex_mul_integral
 -- name    : GlobalTheory.HomLatIndex.mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:17.861802+00:00
 -- url     : https://prove2.me/theorems/2fc65fa8-74bc-5be1-ac76-dcec4a129db6

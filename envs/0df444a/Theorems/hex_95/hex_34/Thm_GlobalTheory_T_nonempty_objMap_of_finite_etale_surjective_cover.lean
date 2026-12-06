@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_34.Thm_GlobalTheory_T_nonempty_objMap_of_finite_etale_surjective_cover
 -- name    : GlobalTheory.T.nonempty_objMap_of_finite_etale_surjective_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:44:40.540137+00:00
 -- url     : https://prove2.me/theorems/953482c8-a78e-5218-837b-2340503ba37d

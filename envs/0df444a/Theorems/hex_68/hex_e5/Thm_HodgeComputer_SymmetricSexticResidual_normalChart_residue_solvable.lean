@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e5.Thm_HodgeComputer_SymmetricSexticResidual_normalChart_residue_solvable
 -- name    : HodgeComputer.SymmetricSexticResidual.normalChart_residue_solvable
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-11-07T03:51:38.523212+00:00
 -- url     : https://prove2.me/theorems/68e58e98-63ec-4af1-8bca-b66ef4f55b9f

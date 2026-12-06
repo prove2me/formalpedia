@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_43.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_neg_mem_mtSub
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.neg_mem_mtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:12.226559+00:00
 -- url     : https://prove2.me/theorems/b943dac6-9898-5c66-ae3e-ece5b037d48c

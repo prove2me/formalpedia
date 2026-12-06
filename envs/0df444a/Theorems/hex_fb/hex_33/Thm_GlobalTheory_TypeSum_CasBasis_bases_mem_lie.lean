@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_33.Thm_GlobalTheory_TypeSum_CasBasis_bases_mem_lie
 -- name    : GlobalTheory.TypeSum.CasBasis.bases_mem_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:49:39.751795+00:00
 -- url     : https://prove2.me/theorems/fb337dfa-fda0-51a3-83b3-fd9c54ac5f19

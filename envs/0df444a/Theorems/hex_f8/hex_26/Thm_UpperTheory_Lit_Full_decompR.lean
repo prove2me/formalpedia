@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_26.Thm_UpperTheory_Lit_Full_decompR
 -- name    : UpperTheory.Lit.Full.decompR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:19:51.278931+00:00
 -- url     : https://prove2.me/theorems/f8261fe1-520b-56e2-b1d5-fa963e617045

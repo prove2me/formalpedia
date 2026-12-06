@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_GlobalTheory_HolDict_IntoSec_exists_bddSec_adel_eq
 -- name    : GlobalTheory.HolDict.IntoSec.exists_bddSec_adel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:30.830422+00:00
 -- url     : https://prove2.me/theorems/4325e561-8147-5c49-a5e9-e8094a6cab26

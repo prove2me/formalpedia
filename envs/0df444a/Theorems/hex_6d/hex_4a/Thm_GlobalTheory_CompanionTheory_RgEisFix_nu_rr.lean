@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4a.Thm_GlobalTheory_CompanionTheory_RgEisFix_nu_rr
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.nu_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:14.176982+00:00
 -- url     : https://prove2.me/theorems/6d4a18e2-2889-5554-999b-17677bc8a9b0

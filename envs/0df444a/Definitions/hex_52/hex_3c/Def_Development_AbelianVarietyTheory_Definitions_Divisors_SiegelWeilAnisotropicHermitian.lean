@@ -1,0 +1,99 @@
+-- Prove2me | Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+-- name    : Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-05T19:54:21.518398+00:00
+-- url     : https://prove2.me/theorems/523c1ca7-557c-5218-807b-8566a32c173b
+-- title:
+--   Siegel Weil Anisotropic Hermitian
+-- statement:
+--   Definitions and structural lemmas for Siegel Weil Anisotropic Hermitian, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/SiegelWeilAnisotropicHermitian.lean
+
+import Mathlib
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_f3.hex_6b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityUnitary_04890ad4cb16f96d
+import Definitions.hex_27.hex_c3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18
+import Definitions.hex_7c.hex_fc.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__LanglandsSquareIntegrable_df33a606a46bb65f
+import Definitions.hex_f8.hex_58.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EisensteinIsotropicLine_53d38f19ac675ff1
+import Definitions.hex_99.hex_b9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsGenericIffIsGenericFor_8a4406ca3ef79c9c
+import Definitions.hex_56.hex_8a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ComplementaryThetaInert_f980e4d7288fd492
+import Definitions.hex_17.hex_9d.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsSmoothModerateOfIsAutFunSm_10e9c0855567bdca
+import Definitions.hex_95.hex_45.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HypothesesAbsDet_6833bb21ab80e2a5
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_57.hex_1e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsNormalisedOfIsDiscrete_4716b443fa233e01
+import Definitions.hex_41.hex_80.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HeckeTateFunctionalEquationCM_b5d8ee93a05fae49
+import Definitions.hex_a4.hex_09.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__AutomorphicFormsFiniteUnitaryIff_abc7d3351fe22086
+import Definitions.hex_eb.hex_85.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Definitions.hex_a0.hex_6b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsRationalDblCoord_fc0d7e7d8715338f
+import Definitions.hex_25.hex_34.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SiegelWeilAnisotropicHermitian_e6c9af4f652c6ec5
+import Definitions.hex_84.hex_44.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SiegelEisensteinDoubled_03f092312831c73b
+import Definitions.hex_44.hex_6b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__LeviBlockCentreFinite_d841507d59ef167d
+import Definitions.hex_ea.hex_d0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__LeviCentreFiniteUnitary_d04836d40ee313eb
+import Definitions.hex_7c.hex_cd.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__LeviCentreInducedUnitary_f8fe54213d4a79ad
+import Definitions.hex_86.hex_a3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EisensteinResidueLine_af037336095268b2
+import Definitions.hex_e8.hex_ce.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__RallisTowerUnitary_dcb872c4eac9ad40
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace GlobalTheory.ThK
+structure KP : Prop where
+
+  base : GlobalTheory.FunPr.Hypotheses₂
+
+  howeDualityUnitary : GlobalTheory.Published.HoweDualityUnitary
+
+  howeDualityReal : GlobalTheory.Published.HoweDualityReal
+
+  automorphicFormsUnitary : GlobalTheory.Published.AutomorphicFormsUnitary
+
+  eisensteinIsotropicLine : GlobalTheory.Published.EisensteinIsotropicLine
+
+  genericityGL : GlobalTheory.Published.GenericityGL
+
+  complementaryThetaInert : GlobalTheory.Published.ComplementaryThetaInert
+
+  siegelSetUnitary : GlobalTheory.Published.SiegelSetUnitary
+
+  minguezThetaGL : GlobalTheory.Published.MinguezThetaGL
+
+  jacquetShalika : GlobalTheory.Published.JacquetShalika
+
+  discreteSpectrumGL : GlobalTheory.Published.DiscreteSpectrumGL
+
+  heckeTateFunctionalEquation : GlobalTheory.Published.HeckeTateFunctionalEquation
+
+  automorphicFormsFiniteUnitary : GlobalTheory.Published.AutomorphicFormsFiniteUnitary
+
+  geometricLemmaFiltration : GlobalTheory.Published.GeometricLemmaFiltration
+
+  cuspidalSpectrumGL : GlobalTheory.Published.CuspidalSpectrumGL
+
+  siegelWeilAnisotropicCM : GlobalTheory.Published.SiegelWeilAnisotropicCM
+
+  siegelWeilAnisotropicHermitian : GlobalTheory.Published.SiegelWeilAnisotropicHermitian
+
+  siegelEisensteinDoubled : GlobalTheory.Published.SiegelEisensteinDoubled
+
+  leviCentreFiniteUnitary : GlobalTheory.Published.LeviCentreFiniteUnitary
+
+  leviBlockCentreFinite : GlobalTheory.Published.LeviBlockCentreFinite
+
+  leviCentreInducedUnitary : GlobalTheory.Published.LeviCentreInducedUnitary
+
+  eisensteinResidueLine : GlobalTheory.Published.EisensteinResidueLine
+
+  rallisTowerUnitary : GlobalTheory.Published.RallisTowerUnitary
+example (h : KP) : GlobalTheory.Published.HoweDualityUnitary := h.howeDualityUnitary
+example (h : KP) : GlobalTheory.Published.MinguezThetaGL := h.minguezThetaGL
+example (h : KP) : GlobalTheory.Published.StoneVonNeumann := h.base.stoneVonNeumann
+end GlobalTheory.ThK
+
+

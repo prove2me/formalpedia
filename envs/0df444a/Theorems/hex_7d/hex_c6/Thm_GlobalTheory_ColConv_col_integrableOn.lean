@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c6.Thm_GlobalTheory_ColConv_col_integrableOn
 -- name    : GlobalTheory.ColConv.col_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:19.604594+00:00
 -- url     : https://prove2.me/theorems/7dc68a25-b086-5a7c-984d-b524605b4878

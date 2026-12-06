@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_69.Thm_GlobalTheory_RegSch_Inhab_eq_one_of_rat
 -- name    : GlobalTheory.RegSch.Inhab.eq_one_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:27.304484+00:00
 -- url     : https://prove2.me/theorems/cc69284e-f4d7-5871-963b-ee6dddabc977

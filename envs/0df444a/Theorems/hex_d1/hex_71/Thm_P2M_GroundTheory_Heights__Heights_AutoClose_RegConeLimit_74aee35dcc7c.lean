@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_71.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RegConeLimit_74aee35dcc7c
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RegConeLimit_74aee35dcc7c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:40:01.620155+00:00
 -- url     : https://prove2.me/theorems/d1710665-4e82-5ac5-a6e7-f75a31a3387e

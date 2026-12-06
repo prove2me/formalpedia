@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_72.Thm_GlobalTheory_T_weightInfinitesimalCharacterParam_of_levelCompatible
 -- name    : GlobalTheory.T.weightInfinitesimalCharacterParam_of_levelCompatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:18:09.194983+00:00
 -- url     : https://prove2.me/theorems/977252cc-dab3-562f-8cee-9e5a9f253429

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1e.Thm_GlobalTheory_T_exists_closedEmbedding_orthogonalUnitary_realPlace
 -- name    : GlobalTheory.T.exists_closedEmbedding_orthogonalUnitary_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:09.686733+00:00
 -- url     : https://prove2.me/theorems/2f1ee22a-caf6-5e8b-804a-cc37b823b1d7

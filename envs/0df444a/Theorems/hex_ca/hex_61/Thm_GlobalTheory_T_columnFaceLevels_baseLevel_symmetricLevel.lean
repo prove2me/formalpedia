@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_61.Thm_GlobalTheory_T_columnFaceLevels_baseLevel_symmetricLevel
 -- name    : GlobalTheory.T.columnFaceLevels_baseLevel_symmetricLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:32.865891+00:00
 -- url     : https://prove2.me/theorems/ca61e1b6-a4fe-507b-97de-15e209ae5e47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_11.Thm_GlobalTheory_EulerTw_Fact_main
 -- name    : GlobalTheory.EulerTw.Fact.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:26:58.528492+00:00
 -- url     : https://prove2.me/theorems/3211e8e8-e4c2-553e-abaf-219eb35fbdc3

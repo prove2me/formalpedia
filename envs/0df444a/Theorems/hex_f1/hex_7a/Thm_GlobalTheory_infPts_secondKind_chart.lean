@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7a.Thm_GlobalTheory_infPts_secondKind_chart
 -- name    : GlobalTheory.infPts_secondKind_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:11.139402+00:00
 -- url     : https://prove2.me/theorems/f17aa075-872d-5c07-b2bf-29b4abf3d3d1

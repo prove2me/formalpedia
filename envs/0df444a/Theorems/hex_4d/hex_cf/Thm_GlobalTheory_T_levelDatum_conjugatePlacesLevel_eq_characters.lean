@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cf.Thm_GlobalTheory_T_levelDatum_conjugatePlacesLevel_eq_characters
 -- name    : GlobalTheory.T.levelDatum_conjugatePlacesLevel_eq_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:24.918285+00:00
 -- url     : https://prove2.me/theorems/4dcff6fd-5377-5ef3-9a6c-d5231c200fee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2e.Thm_GlobalTheory_T_nonempty_of_fourProperties_groupScheme
 -- name    : GlobalTheory.T.nonempty_of_fourProperties_groupScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:41:34.405628+00:00
 -- url     : https://prove2.me/theorems/af2ec336-b062-55c4-b3aa-1b39647f0149

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f8.Thm_PositivityTheory_Rg_BcB_E1_mahlerC_of_deg
 -- name    : PositivityTheory.Rg.BcB.E1.mahlerC_of_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:58.382433+00:00
 -- url     : https://prove2.me/theorems/27f87a4f-a014-58fe-82e3-18ef8c5fb70a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_38.Thm_GlobalTheory_SeeConjIdem_rank_pos
 -- name    : GlobalTheory.SeeConjIdem.rank_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:08.311276+00:00
 -- url     : https://prove2.me/theorems/5d386319-a3b7-5618-84e9-121aef44f4ab

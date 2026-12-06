@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d0.Thm_GlobalTheory_Mem_Col2_HAt_Stab_stabMap_tied
 -- name    : GlobalTheory.Mem.Col2.HAt.Stab.stabMap_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:53:18.089277+00:00
 -- url     : https://prove2.me/theorems/b9d07506-d4b0-5403-b141-60af1397fa91

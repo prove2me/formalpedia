@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_18.Thm_GlobalTheory_Mem_HostFrames_hostHyp_frames_ev
 -- name    : GlobalTheory.Mem.HostFrames.hostHyp_frames_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:18:53.544481+00:00
 -- url     : https://prove2.me/theorems/1218ae30-6380-531f-8ef8-cde92eb539f5

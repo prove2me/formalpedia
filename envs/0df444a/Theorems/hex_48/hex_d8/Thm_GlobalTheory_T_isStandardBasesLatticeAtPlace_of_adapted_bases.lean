@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d8.Thm_GlobalTheory_T_isStandardBasesLatticeAtPlace_of_adapted_bases
 -- name    : GlobalTheory.T.isStandardBasesLatticeAtPlace_of_adapted_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:46:47.052922+00:00
 -- url     : https://prove2.me/theorems/48d84e83-01c1-51fd-9959-4e740b5d8fe7

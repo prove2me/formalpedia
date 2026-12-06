@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2b.Thm_GlobalTheory_ShellSumEqv_shellSum_eqv
 -- name    : GlobalTheory.ShellSumEqv.shellSum_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:39.915345+00:00
 -- url     : https://prove2.me/theorems/1a2b09e3-96ae-5d65-9e09-598cd956cf0f

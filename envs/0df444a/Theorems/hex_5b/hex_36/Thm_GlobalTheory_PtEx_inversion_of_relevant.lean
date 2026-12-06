@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_36.Thm_GlobalTheory_PtEx_inversion_of_relevant
 -- name    : GlobalTheory.PtEx.inversion_of_relevant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:33.102685+00:00
 -- url     : https://prove2.me/theorems/5b36362b-cf4f-5ee8-ac5e-fd8c761340ca

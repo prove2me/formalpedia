@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e6.Thm_GlobalTheory_NL_CompD_indep
 -- name    : GlobalTheory.NL.CompD.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:27.82656+00:00
 -- url     : https://prove2.me/theorems/4ae6a57c-7691-5e4b-84c0-b1ab0fdf8927

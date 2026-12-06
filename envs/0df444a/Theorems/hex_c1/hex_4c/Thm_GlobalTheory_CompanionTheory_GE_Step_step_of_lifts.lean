@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4c.Thm_GlobalTheory_CompanionTheory_GE_Step_step_of_lifts
 -- name    : GlobalTheory.CompanionTheory.GE.Step.step_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:03.516418+00:00
 -- url     : https://prove2.me/theorems/c14c87cb-0ce9-5901-b95e-4a9e7deb63f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8b.Thm_GlobalTheory_T_parabolic_iff_frame_parabolic
 -- name    : GlobalTheory.T.parabolic_iff_frame_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:49:09.085139+00:00
 -- url     : https://prove2.me/theorems/9a8b638a-c90a-5350-b045-a8ff4d0d0359

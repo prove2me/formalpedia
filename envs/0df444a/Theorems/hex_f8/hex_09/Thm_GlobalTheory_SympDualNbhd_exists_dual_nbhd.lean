@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_09.Thm_GlobalTheory_SympDualNbhd_exists_dual_nbhd
 -- name    : GlobalTheory.SympDualNbhd.exists_dual_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:01.17049+00:00
 -- url     : https://prove2.me/theorems/f809194c-f0ff-566e-90a6-47b34ea29515

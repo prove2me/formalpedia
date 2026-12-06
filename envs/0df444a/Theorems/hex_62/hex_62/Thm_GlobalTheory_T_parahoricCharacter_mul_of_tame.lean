@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_62.Thm_GlobalTheory_T_parahoricCharacter_mul_of_tame
 -- name    : GlobalTheory.T.parahoricCharacter_mul_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:36.525985+00:00
 -- url     : https://prove2.me/theorems/6262f08a-7aa7-5a6b-866a-009cdd05a617

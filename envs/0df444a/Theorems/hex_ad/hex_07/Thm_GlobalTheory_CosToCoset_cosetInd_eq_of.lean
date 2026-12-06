@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_07.Thm_GlobalTheory_CosToCoset_cosetInd_eq_of
 -- name    : GlobalTheory.CosToCoset.cosetInd_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:58.169418+00:00
 -- url     : https://prove2.me/theorems/ad07f1cd-679c-5d5b-b619-f3604adc1721

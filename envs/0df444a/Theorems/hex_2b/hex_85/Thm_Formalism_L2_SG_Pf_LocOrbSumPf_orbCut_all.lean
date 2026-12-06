@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_85.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_orbCut_all
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.orbCut_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:21.796999+00:00
 -- url     : https://prove2.me/theorems/2b8554eb-4866-5ab2-ba3c-fdcd1292383d

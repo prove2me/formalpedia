@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b5.Thm_GlobalTheory_T_exists_rootOfUnity_lift_from_residueField
 -- name    : GlobalTheory.T.exists_rootOfUnity_lift_from_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:38.241576+00:00
 -- url     : https://prove2.me/theorems/89b5e495-c5f9-510e-8997-9c7815133ede

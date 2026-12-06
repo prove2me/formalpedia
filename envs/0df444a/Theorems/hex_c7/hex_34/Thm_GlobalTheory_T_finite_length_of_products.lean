@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_34.Thm_GlobalTheory_T_finite_length_of_products
 -- name    : GlobalTheory.T.finite_length_of_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:40:58.63112+00:00
 -- url     : https://prove2.me/theorems/c734241b-d7c7-5f41-a34e-16ce6f2aa062

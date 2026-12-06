@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2a.Thm_GlobalTheory_ThK_Dbl_nu_pow_ne_one
 -- name    : GlobalTheory.ThK.Dbl.nu_pow_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:12.904557+00:00
 -- url     : https://prove2.me/theorems/042a93da-2f7f-545a-9b1b-cfbd75aace6f

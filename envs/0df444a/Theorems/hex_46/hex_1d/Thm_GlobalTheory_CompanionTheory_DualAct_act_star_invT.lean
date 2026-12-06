@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_GlobalTheory_CompanionTheory_DualAct_act_star_invT
 -- name    : GlobalTheory.CompanionTheory.DualAct.act_star_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:04.331111+00:00
 -- url     : https://prove2.me/theorems/461db234-47d0-5a82-adbc-aa07885d14d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ad.Thm_CrystallineSemistableComparison_HT_H2_Hyp_cup
 -- name    : CrystallineSemistableComparison.HT.H2.Hyp.cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:31.796899+00:00
 -- url     : https://prove2.me/theorems/8ead96ff-40a7-5341-a111-7872390146c4

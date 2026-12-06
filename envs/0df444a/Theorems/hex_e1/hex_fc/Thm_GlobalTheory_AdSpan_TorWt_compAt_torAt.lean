@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fc.Thm_GlobalTheory_AdSpan_TorWt_compAt_torAt
 -- name    : GlobalTheory.AdSpan.TorWt.compAt_torAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:14.065591+00:00
 -- url     : https://prove2.me/theorems/e1fc8e53-1beb-5108-baf9-5256cfc80078

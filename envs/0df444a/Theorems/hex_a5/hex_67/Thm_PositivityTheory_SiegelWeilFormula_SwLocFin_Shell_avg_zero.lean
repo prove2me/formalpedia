@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_67.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_avg_zero
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.avg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:20.229811+00:00
 -- url     : https://prove2.me/theorems/a567a4ad-7e40-5b39-bc3b-25eed07d6b0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e0.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_dim_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TorsRat.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:13.173785+00:00
 -- url     : https://prove2.me/theorems/c4e051d9-f6de-5204-820d-41f3ffb85139

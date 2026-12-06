@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7e.Thm_GlobalTheory_MatLaw_kAt_equiv
 -- name    : GlobalTheory.MatLaw.kAt_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:41:58.366643+00:00
 -- url     : https://prove2.me/theorems/6f7ec99a-d366-5401-972b-75eded484836

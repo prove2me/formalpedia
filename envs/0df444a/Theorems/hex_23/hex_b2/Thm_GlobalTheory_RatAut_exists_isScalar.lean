@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b2.Thm_GlobalTheory_RatAut_exists_isScalar
 -- name    : GlobalTheory.RatAut.exists_isScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:34.492016+00:00
 -- url     : https://prove2.me/theorems/23b29cdf-01c7-5ef7-a105-c7751378b16e

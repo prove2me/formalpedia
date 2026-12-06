@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5e.Thm_GlobalTheory_T_mem_thetaPoints_of_closure_coset_condition
 -- name    : GlobalTheory.T.mem_thetaPoints_of_closure_coset_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:16.285186+00:00
 -- url     : https://prove2.me/theorems/565e1206-3a18-5983-a968-0b6d82321583

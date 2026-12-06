@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_02.Thm_NontruthfulPA_envy_free_iff
 -- name    : NontruthfulPA.envy_free_iff
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:17:16.087559+00:00
 -- url     : https://prove2.me/theorems/440202e9-57cd-47ed-862c-062216b85508

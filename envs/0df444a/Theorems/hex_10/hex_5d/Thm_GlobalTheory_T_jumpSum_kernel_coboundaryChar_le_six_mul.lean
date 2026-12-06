@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5d.Thm_GlobalTheory_T_jumpSum_kernel_coboundaryChar_le_six_mul
 -- name    : GlobalTheory.T.jumpSum_kernel_coboundaryChar_le_six_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:44.994627+00:00
 -- url     : https://prove2.me/theorems/105d7acc-3f6d-5ea4-9dd1-75e1c0d5cd4d

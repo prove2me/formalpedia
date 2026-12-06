@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_aa.Thm_GlobalTheory_VacFix_heisO_fix_of_isThetaAt
 -- name    : GlobalTheory.VacFix.heisO_fix_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:01.255368+00:00
 -- url     : https://prove2.me/theorems/4aaa6cfd-1371-5fc6-8635-eddbeec7c893

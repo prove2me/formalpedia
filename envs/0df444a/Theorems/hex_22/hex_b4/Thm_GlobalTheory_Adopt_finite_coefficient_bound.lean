@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b4.Thm_GlobalTheory_Adopt_finite_coefficient_bound
 -- name    : GlobalTheory.Adopt.finite_coefficient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:55:58.472487+00:00
 -- url     : https://prove2.me/theorems/22b4216a-c972-51a2-9382-c7457eff5bf7

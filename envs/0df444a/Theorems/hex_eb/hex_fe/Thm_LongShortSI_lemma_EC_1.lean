@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fe.Thm_LongShortSI_lemma_EC_1
 -- name    : LongShortSI.lemma_EC_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T04:26:41.409896+00:00
 -- url     : https://prove2.me/theorems/ebfef1ae-1461-4bdd-b2f0-686b8fff916c

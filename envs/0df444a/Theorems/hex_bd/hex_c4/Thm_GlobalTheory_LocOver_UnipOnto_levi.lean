@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c4.Thm_GlobalTheory_LocOver_UnipOnto_levi
 -- name    : GlobalTheory.LocOver.UnipOnto.levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:29.817913+00:00
 -- url     : https://prove2.me/theorems/bdc45054-c9c9-507c-bd23-e7a96285cfc9

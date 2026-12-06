@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c4.Thm_GlobalTheory_TransvConst_exists_eigen
 -- name    : GlobalTheory.TransvConst.exists_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:53:51.759559+00:00
 -- url     : https://prove2.me/theorems/2ac451a5-40da-534d-a968-e7bdaabb2037

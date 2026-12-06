@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e9.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_c_ne
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_c_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:18:00.673716+00:00
 -- url     : https://prove2.me/theorems/c4e96a7c-343e-5873-b355-0edbfe3732c6

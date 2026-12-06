@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fc.Thm_GlobalTheory_CompanionTheory_ClassBij_classBij
 -- name    : GlobalTheory.CompanionTheory.ClassBij.classBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:37:49.321895+00:00
 -- url     : https://prove2.me/theorems/d9fc2546-c733-5687-944c-c053925cfeda

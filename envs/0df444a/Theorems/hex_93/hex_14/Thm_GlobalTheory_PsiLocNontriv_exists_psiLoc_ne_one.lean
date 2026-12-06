@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_GlobalTheory_PsiLocNontriv_exists_psiLoc_ne_one
 -- name    : GlobalTheory.PsiLocNontriv.exists_psiLoc_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:54:34.928578+00:00
 -- url     : https://prove2.me/theorems/93145118-866b-5669-a7ab-61fc87319768

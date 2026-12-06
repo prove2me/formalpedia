@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_GlobalTheory_HeckeIso_placeSys
 -- name    : GlobalTheory.HeckeIso.placeSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:40:30.629655+00:00
 -- url     : https://prove2.me/theorems/4750a4ea-5617-55dc-8aa4-0fdc5eede9b4

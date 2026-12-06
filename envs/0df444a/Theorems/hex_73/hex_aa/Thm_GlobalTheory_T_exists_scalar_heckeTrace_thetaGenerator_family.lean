@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_aa.Thm_GlobalTheory_T_exists_scalar_heckeTrace_thetaGenerator_family
 -- name    : GlobalTheory.T.exists_scalar_heckeTrace_thetaGenerator_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:47.571793+00:00
 -- url     : https://prove2.me/theorems/73aad7fc-ea5f-5a22-88dd-0ed9659c09cb

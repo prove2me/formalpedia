@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e8.Thm_GlobalTheory_SS_potModel_semiAbelian_of_isogeny
 -- name    : GlobalTheory.SS.potModel_semiAbelian_of_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:40:01.595717+00:00
 -- url     : https://prove2.me/theorems/ece89587-7899-5ac1-8130-db004927f7a0

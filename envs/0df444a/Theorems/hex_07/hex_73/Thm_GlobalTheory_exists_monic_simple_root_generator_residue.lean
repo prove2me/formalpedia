@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_73.Thm_GlobalTheory_exists_monic_simple_root_generator_residue
 -- name    : GlobalTheory.exists_monic_simple_root_generator_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:14.128468+00:00
 -- url     : https://prove2.me/theorems/0773cd31-976c-5c31-86c1-e753d118418c

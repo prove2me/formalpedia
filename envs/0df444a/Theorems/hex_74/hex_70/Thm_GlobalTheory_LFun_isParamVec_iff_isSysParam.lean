@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_70.Thm_GlobalTheory_LFun_isParamVec_iff_isSysParam
 -- name    : GlobalTheory.LFun.isParamVec_iff_isSysParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:20.024336+00:00
 -- url     : https://prove2.me/theorems/747027bd-005d-55e9-934d-09dde8a68215

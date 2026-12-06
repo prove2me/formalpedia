@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_86.Thm_GlobalTheory_VB_CokerFrame_isFrame_of_injective_of_local
 -- name    : GlobalTheory.VB.CokerFrame.isFrame_of_injective_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:11:12.763176+00:00
 -- url     : https://prove2.me/theorems/b986ca01-fafe-5c15-92c4-61f51f21b9ac

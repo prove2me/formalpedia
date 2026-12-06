@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c8.Thm_GlobalTheory_ThLoc_KapNonSplit_norm_kappa
 -- name    : GlobalTheory.ThLoc.KapNonSplit.norm_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:07.475624+00:00
 -- url     : https://prove2.me/theorems/1dc868d0-45b5-5498-b72f-9769019a6bbe

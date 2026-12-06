@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7c.Thm_GlobalTheory_T_characterBound_selfConjugate_degreeTwo_integralChart
 -- name    : GlobalTheory.T.characterBound_selfConjugate_degreeTwo_integralChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:19:44.207602+00:00
 -- url     : https://prove2.me/theorems/da7c00ac-63ae-5e19-bd5f-ffcdb672f82f

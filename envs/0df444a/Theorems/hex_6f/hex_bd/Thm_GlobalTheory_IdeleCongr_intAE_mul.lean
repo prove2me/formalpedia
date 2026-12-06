@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bd.Thm_GlobalTheory_IdeleCongr_intAE_mul
 -- name    : GlobalTheory.IdeleCongr.intAE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:49.834194+00:00
 -- url     : https://prove2.me/theorems/6fbd8678-5b73-5f7f-ba75-13d520c0b4d9

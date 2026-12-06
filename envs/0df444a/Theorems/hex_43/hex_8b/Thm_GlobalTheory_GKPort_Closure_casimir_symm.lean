@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8b.Thm_GlobalTheory_GKPort_Closure_casimir_symm
 -- name    : GlobalTheory.GKPort.Closure.casimir_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:16.861404+00:00
 -- url     : https://prove2.me/theorems/438b4e2c-f3c0-5a5d-9c8f-e4de09443b0c

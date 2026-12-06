@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a0.Thm_GlobalTheory_T_h1fGeneratorBoundAll_loc
 -- name    : GlobalTheory.T.h1fGeneratorBoundAll_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:16.254317+00:00
 -- url     : https://prove2.me/theorems/04a0307c-372f-5b31-b273-2b1048837902

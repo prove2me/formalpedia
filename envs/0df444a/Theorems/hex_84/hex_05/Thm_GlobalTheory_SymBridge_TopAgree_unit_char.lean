@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_05.Thm_GlobalTheory_SymBridge_TopAgree_unit_char
 -- name    : GlobalTheory.SymBridge.TopAgree.unit_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:12.846487+00:00
 -- url     : https://prove2.me/theorems/8405f012-d0a0-5776-a1cc-4d4da038f8e1

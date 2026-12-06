@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_da.Thm_GlobalTheory_T_line_degree_le_under_embedding
 -- name    : GlobalTheory.T.line_degree_le_under_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:02.908245+00:00
 -- url     : https://prove2.me/theorems/5ddab31b-ea3f-541b-9827-556e6c9ed4e6

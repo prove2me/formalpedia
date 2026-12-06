@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_08.Thm_PositivityTheory_ThKF_PC_exists_fock
 -- name    : PositivityTheory.ThKF.PC.exists_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:47:59.860146+00:00
 -- url     : https://prove2.me/theorems/43082e1f-1f9e-5bd5-9fb6-f1b15093a54f

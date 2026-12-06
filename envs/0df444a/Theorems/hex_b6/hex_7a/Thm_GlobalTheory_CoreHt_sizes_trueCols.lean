@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7a.Thm_GlobalTheory_CoreHt_sizes_trueCols
 -- name    : GlobalTheory.CoreHt.sizes_trueCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:07:07.125686+00:00
 -- url     : https://prove2.me/theorems/b67aa2c0-8c15-550f-b10e-4b555baf66a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4c.Thm_MartOT_Abs_lemma_3_2
 -- name    : MartOT.Abs.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:20:14.777213+00:00
 -- url     : https://prove2.me/theorems/a84cf562-8b29-40cb-ac34-493a85fdb39b

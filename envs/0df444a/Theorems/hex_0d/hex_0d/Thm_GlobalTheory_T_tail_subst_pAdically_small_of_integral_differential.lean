@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0d.Thm_GlobalTheory_T_tail_subst_pAdically_small_of_integral_differential
 -- name    : GlobalTheory.T.tail_subst_pAdically_small_of_integral_differential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:04.582779+00:00
 -- url     : https://prove2.me/theorems/0d0d94cd-b523-5c58-8024-2322ac0d6b0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_df.Thm_GlobalTheory_T_rational_unitary_extend_by_identity_on_fixSet
 -- name    : GlobalTheory.T.rational_unitary_extend_by_identity_on_fixSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:29.45563+00:00
 -- url     : https://prove2.me/theorems/7bdfab25-08cc-556d-9ab4-f0d2aa25492f

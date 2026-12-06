@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cf.Thm_GlobalTheory_Mem_Col2_AmbEx_exists_atP
 -- name    : GlobalTheory.Mem.Col2.AmbEx.exists_atP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:45:30.463569+00:00
 -- url     : https://prove2.me/theorems/3acfed1f-e60e-50d1-8cda-7b05052f38d1

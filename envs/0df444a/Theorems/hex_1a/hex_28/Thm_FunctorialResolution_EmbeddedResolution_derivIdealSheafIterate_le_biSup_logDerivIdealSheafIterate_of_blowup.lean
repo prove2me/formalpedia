@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_28.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheafIterate_le_biSup_logDerivIdealSheafIterate_of_blowup
 -- name    : FunctorialResolution.EmbeddedResolution.derivIdealSheafIterate_le_biSup_logDerivIdealSheafIterate_of_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:13:33.448714+00:00
 -- url     : https://prove2.me/theorems/1a28915f-385b-5536-a2e9-e752749bee1f

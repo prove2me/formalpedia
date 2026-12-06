@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_88.Thm_GlobalTheory_T_highestWeight_doubleDual_coefficientSpace_unique
 -- name    : GlobalTheory.T.highestWeight_doubleDual_coefficientSpace_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:43.061486+00:00
 -- url     : https://prove2.me/theorems/7b882c4f-e3d7-582f-ae64-54fe5567626a

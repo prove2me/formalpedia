@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9f.Thm_GlobalTheory_T_finiteZetaIntegral_eulerProduct_of_partialL
 -- name    : GlobalTheory.T.finiteZetaIntegral_eulerProduct_of_partialL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:53:08.975534+00:00
 -- url     : https://prove2.me/theorems/969fafbe-1635-58a1-b80c-744c44100d3a

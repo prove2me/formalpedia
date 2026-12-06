@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_38.Thm_GlobalTheory_T_hodge_index_of_intersection
 -- name    : GlobalTheory.T.hodge_index_of_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:49.217359+00:00
 -- url     : https://prove2.me/theorems/5b383e81-0ece-5f95-81d9-1f670794be16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8a.Thm_PositivityTheory_SiegelWeilFormula_Gunr_locC
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.locC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:21.557996+00:00
 -- url     : https://prove2.me/theorems/e18af787-155c-5da6-9d8a-1d1384043b15

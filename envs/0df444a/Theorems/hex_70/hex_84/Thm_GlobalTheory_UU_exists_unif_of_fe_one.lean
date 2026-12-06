@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_84.Thm_GlobalTheory_UU_exists_unif_of_fe_one
 -- name    : GlobalTheory.UU.exists_unif_of_fe_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:17.327001+00:00
 -- url     : https://prove2.me/theorems/70842db3-8535-57b5-a2fa-ff3a1d1e134a

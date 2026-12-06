@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0a.Thm_FunctorialResolution_EmbeddedResolution_isSmoothDivisor_comap_of_isBlowupAlongIdealSheaf
 -- name    : FunctorialResolution.EmbeddedResolution.isSmoothDivisor_comap_of_isBlowupAlongIdealSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:22:07.565133+00:00
 -- url     : https://prove2.me/theorems/790ab0a7-f35a-5069-9cce-42c02e5b94b7

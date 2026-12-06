@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d6.Thm_GlobalTheory_FlagMeas_AbsVol_absoluteVolume_of_volumeStep
 -- name    : GlobalTheory.FlagMeas.AbsVol.absoluteVolume_of_volumeStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:53:07.79556+00:00
 -- url     : https://prove2.me/theorems/bbd61df0-f882-5870-9b53-f374e24cad3b

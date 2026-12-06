@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d0.Thm_WeilConjectures_Etale_exists_isPerfPair_frob_pairing
 -- name    : WeilConjectures.Etale.exists_isPerfPair_frob_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @Idealson
 -- created : 2026-11-25T12:48:37.274338+00:00
 -- url     : https://prove2.me/theorems/9bd03812-2124-5010-96ec-1c64a9dfb5bd

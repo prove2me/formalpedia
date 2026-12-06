@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_00.Thm_GlobalTheory_T_finiteDimensional_thetaFunctions_level_fockDegree
 -- name    : GlobalTheory.T.finiteDimensional_thetaFunctions_level_fockDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:15.671477+00:00
 -- url     : https://prove2.me/theorems/1f00a223-f5f2-5385-b856-662eebefd559

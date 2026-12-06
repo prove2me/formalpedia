@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_41.Thm_KelsoCrawford_Process_lemma1_every_worker_has_an_offer
 -- name    : KelsoCrawford.Process.lemma1_every_worker_has_an_offer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:46:09.264719+00:00
 -- url     : https://prove2.me/theorems/a4415873-16f2-4506-bb42-e3a20e35a377

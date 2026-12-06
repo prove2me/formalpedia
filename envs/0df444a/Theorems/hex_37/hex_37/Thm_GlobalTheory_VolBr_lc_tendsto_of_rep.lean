@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_37.Thm_GlobalTheory_VolBr_lc_tendsto_of_rep
 -- name    : GlobalTheory.VolBr.lc_tendsto_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:06:24.263937+00:00
 -- url     : https://prove2.me/theorems/3737440a-88ba-5888-ad7e-fb0f473b8002

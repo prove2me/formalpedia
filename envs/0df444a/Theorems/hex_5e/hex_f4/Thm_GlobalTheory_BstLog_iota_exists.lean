@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f4.Thm_GlobalTheory_BstLog_iota_exists
 -- name    : GlobalTheory.BstLog.iota_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:30.462609+00:00
 -- url     : https://prove2.me/theorems/5ef4be32-208f-52b2-9244-368fe8d15f64

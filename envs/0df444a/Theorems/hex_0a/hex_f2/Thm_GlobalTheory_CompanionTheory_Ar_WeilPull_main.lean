@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_WeilPull_main
 -- name    : GlobalTheory.CompanionTheory.Ar.WeilPull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:46:34.720152+00:00
 -- url     : https://prove2.me/theorems/0af2e30d-b83f-59e2-a3a4-f9cfa0fdd510

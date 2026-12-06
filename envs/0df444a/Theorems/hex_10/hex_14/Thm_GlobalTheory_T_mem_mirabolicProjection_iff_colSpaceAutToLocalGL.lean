@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_14.Thm_GlobalTheory_T_mem_mirabolicProjection_iff_colSpaceAutToLocalGL
 -- name    : GlobalTheory.T.mem_mirabolicProjection_iff_colSpaceAutToLocalGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:39.664547+00:00
 -- url     : https://prove2.me/theorems/1014a29b-f372-54cd-9689-790a3f152612

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0e.Thm_GlobalTheory_T_descended_bundle_ample_special_fibre
 -- name    : GlobalTheory.T.descended_bundle_ample_special_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:32.793307+00:00
 -- url     : https://prove2.me/theorems/b30e7eae-607e-5679-a816-b32e0237cf1b

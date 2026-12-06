@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8a.Thm_GlobalTheory_Mem_Col2_CurveLat_exists_periodPair_lamOf
 -- name    : GlobalTheory.Mem.Col2.CurveLat.exists_periodPair_lamOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:46.303545+00:00
 -- url     : https://prove2.me/theorems/9d8ae891-d71c-57bc-93ed-9c245a0611b4

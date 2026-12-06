@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6d.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_fix_of_mem_dec
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.fix_of_mem_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:41:25.43013+00:00
 -- url     : https://prove2.me/theorems/656d3807-99c9-5e72-aa47-4c790841ed95

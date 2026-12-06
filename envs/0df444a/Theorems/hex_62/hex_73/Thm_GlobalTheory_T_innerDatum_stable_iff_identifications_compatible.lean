@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_73.Thm_GlobalTheory_T_innerDatum_stable_iff_identifications_compatible
 -- name    : GlobalTheory.T.innerDatum_stable_iff_identifications_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:15:00.804833+00:00
 -- url     : https://prove2.me/theorems/6273e204-919c-538c-b62b-d74d1a71a356

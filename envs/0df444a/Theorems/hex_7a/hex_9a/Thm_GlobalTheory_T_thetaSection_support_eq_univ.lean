@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9a.Thm_GlobalTheory_T_thetaSection_support_eq_univ
 -- name    : GlobalTheory.T.thetaSection_support_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:34:35.791252+00:00
 -- url     : https://prove2.me/theorems/7a9a596d-ec42-5e90-8970-1624743aa748

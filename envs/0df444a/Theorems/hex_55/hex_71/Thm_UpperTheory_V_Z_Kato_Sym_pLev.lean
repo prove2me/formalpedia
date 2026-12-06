@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_71.Thm_UpperTheory_V_Z_Kato_Sym_pLev
 -- name    : UpperTheory.V.Z.Kato.Sym.pLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:10:47.845477+00:00
 -- url     : https://prove2.me/theorems/55710d58-d9a9-5134-83e9-2f22910a13a1

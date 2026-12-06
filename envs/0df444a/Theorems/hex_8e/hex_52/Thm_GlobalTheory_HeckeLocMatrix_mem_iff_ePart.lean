@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_52.Thm_GlobalTheory_HeckeLocMatrix_mem_iff_ePart
 -- name    : GlobalTheory.HeckeLocMatrix.mem_iff_ePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:20.665584+00:00
 -- url     : https://prove2.me/theorems/8e522e22-e7ad-5e1a-81f4-7961da4804c8

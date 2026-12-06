@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_51.Thm_Formalism_L2_Col_MramL_ne_bot
 -- name    : Formalism.L2.Col.MramL_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:52:53.536249+00:00
 -- url     : https://prove2.me/theorems/86514b77-e4fe-51a4-8285-136d21ae20a3

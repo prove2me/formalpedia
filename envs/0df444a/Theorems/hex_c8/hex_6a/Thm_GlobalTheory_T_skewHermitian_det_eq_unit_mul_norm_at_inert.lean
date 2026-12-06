@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6a.Thm_GlobalTheory_T_skewHermitian_det_eq_unit_mul_norm_at_inert
 -- name    : GlobalTheory.T.skewHermitian_det_eq_unit_mul_norm_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:20:58.368457+00:00
 -- url     : https://prove2.me/theorems/c86ac155-1cee-51ab-83ac-011404322d1e

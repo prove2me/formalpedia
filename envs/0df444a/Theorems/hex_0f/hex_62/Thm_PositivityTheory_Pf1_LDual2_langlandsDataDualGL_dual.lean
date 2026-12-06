@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_62.Thm_PositivityTheory_Pf1_LDual2_langlandsDataDualGL_dual
 -- name    : PositivityTheory.Pf1.LDual2.langlandsDataDualGL_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:02.55077+00:00
 -- url     : https://prove2.me/theorems/0f628b98-7ddd-52cf-85a4-8a8ea9a6cd8c

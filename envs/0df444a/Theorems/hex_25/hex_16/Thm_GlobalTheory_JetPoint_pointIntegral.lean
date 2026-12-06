@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_16.Thm_GlobalTheory_JetPoint_pointIntegral
 -- name    : GlobalTheory.JetPoint.pointIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:17.961052+00:00
 -- url     : https://prove2.me/theorems/25162c77-864d-5009-89d9-e9b7d0b0b7d9

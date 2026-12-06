@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_UpperTheory_Ru_crystallineComparison_injOf
 -- name    : UpperTheory.Ru.crystallineComparison.injOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:03.626674+00:00
 -- url     : https://prove2.me/theorems/a4b26198-492d-50ba-bd80-eab702e0b473

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a5.Thm_GlobalTheory_SmGL_RowOneCell_cell_equiv
 -- name    : GlobalTheory.SmGL.RowOneCell.cell_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:08:16.064701+00:00
 -- url     : https://prove2.me/theorems/fda515b1-53aa-51c4-80db-f462e1ac8c1a

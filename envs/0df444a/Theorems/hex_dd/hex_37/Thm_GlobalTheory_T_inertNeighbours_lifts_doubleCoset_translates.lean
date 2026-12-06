@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_37.Thm_GlobalTheory_T_inertNeighbours_lifts_doubleCoset_translates
 -- name    : GlobalTheory.T.inertNeighbours_lifts_doubleCoset_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:50:32.889485+00:00
 -- url     : https://prove2.me/theorems/dd37a176-4c5e-5f09-bd0e-b6985b2a19b1

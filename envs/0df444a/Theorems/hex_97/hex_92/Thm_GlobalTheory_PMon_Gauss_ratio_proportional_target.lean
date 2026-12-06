@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_92.Thm_GlobalTheory_PMon_Gauss_ratio_proportional_target
 -- name    : GlobalTheory.PMon.Gauss.ratio_proportional_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:48.372612+00:00
 -- url     : https://prove2.me/theorems/9792e911-927a-5ddb-b6d9-5d35472da899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8f.Thm_GlobalTheory_Mem_SymFrameRed_ew_not
 -- name    : GlobalTheory.Mem.SymFrameRed.ew_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:45.715568+00:00
 -- url     : https://prove2.me/theorems/278f6c8d-7d64-5a42-bb2c-cc7286ebfb58

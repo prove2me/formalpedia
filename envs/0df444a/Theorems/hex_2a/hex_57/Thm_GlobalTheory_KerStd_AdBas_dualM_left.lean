@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_57.Thm_GlobalTheory_KerStd_AdBas_dualM_left
 -- name    : GlobalTheory.KerStd.AdBas.dualM_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:49.423182+00:00
 -- url     : https://prove2.me/theorems/2a57cbaf-e67b-5e77-a575-bf300cb0b2f9

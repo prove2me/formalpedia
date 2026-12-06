@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_GlobalTheory_ThetaRule_isThRule_linear_and_congr
 -- name    : GlobalTheory.ThetaRule.isThRule_linear_and_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:51.883884+00:00
 -- url     : https://prove2.me/theorems/9d95ca86-c86f-502b-878d-6e3a20a17964

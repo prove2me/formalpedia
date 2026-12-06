@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_66.Thm_GlobalTheory_RealLift_CharTrace_charUpq
 -- name    : GlobalTheory.RealLift.CharTrace.charUpq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:08:04.74719+00:00
 -- url     : https://prove2.me/theorems/c5661dd7-0dc4-5c57-b61c-35929f82a13c

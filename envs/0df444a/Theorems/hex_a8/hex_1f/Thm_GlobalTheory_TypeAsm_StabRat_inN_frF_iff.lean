@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1f.Thm_GlobalTheory_TypeAsm_StabRat_inN_frF_iff
 -- name    : GlobalTheory.TypeAsm.StabRat.inN_frF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:14.685615+00:00
 -- url     : https://prove2.me/theorems/a81fd31f-74da-5884-aa9f-785e8c15dc14

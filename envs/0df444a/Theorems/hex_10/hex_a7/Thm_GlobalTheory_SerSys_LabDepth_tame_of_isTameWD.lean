@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a7.Thm_GlobalTheory_SerSys_LabDepth_tame_of_isTameWD
 -- name    : GlobalTheory.SerSys.LabDepth.tame_of_isTameWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:52.529365+00:00
 -- url     : https://prove2.me/theorems/10a79e04-e2d2-5f7a-8cf8-6e4e98e55225

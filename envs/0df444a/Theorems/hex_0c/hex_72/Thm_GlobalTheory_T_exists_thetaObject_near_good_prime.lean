@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_72.Thm_GlobalTheory_T_exists_thetaObject_near_good_prime
 -- name    : GlobalTheory.T.exists_thetaObject_near_good_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:43.665151+00:00
 -- url     : https://prove2.me/theorems/0c7226ae-9cd3-5959-a1a0-b41fb43b4af6

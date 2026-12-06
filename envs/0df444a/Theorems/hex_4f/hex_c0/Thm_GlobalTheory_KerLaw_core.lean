@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c0.Thm_GlobalTheory_KerLaw_core
 -- name    : GlobalTheory.KerLaw.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:51:12.489572+00:00
 -- url     : https://prove2.me/theorems/4fc0fb08-0798-5051-9f8a-2e6c52351d11

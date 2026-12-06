@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_bc.Thm_GlobalTheory_LocalHeckeLevel_heckeOn_mem_wall
 -- name    : GlobalTheory.LocalHeckeLevel.heckeOn_mem_wall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:14.011268+00:00
 -- url     : https://prove2.me/theorems/88bcaca8-8e5d-52a3-8606-0118f7909545

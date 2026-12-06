@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fb.Thm_GlobalTheory_CompanionTheory_GE_Step_isCoherent_gr
 -- name    : GlobalTheory.CompanionTheory.GE.Step.isCoherent_gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:16.180686+00:00
 -- url     : https://prove2.me/theorems/bafb9a01-8b4b-5122-8c0a-4df8c0df1bcb

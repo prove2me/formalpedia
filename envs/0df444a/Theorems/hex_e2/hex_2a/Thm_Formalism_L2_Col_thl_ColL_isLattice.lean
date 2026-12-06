@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2a.Thm_Formalism_L2_Col_thl_ColL_isLattice
 -- name    : Formalism.L2.Col.thl_ColL_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:50:41.422045+00:00
 -- url     : https://prove2.me/theorems/e22a4340-1bbd-55c0-9be7-aabc062fc9fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f8.Thm_GlobalTheory_SphPar_ParGL_dual
 -- name    : GlobalTheory.SphPar.ParGL.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:53.423989+00:00
 -- url     : https://prove2.me/theorems/d8f82e8f-3aed-5745-aa95-125cb31e39c2

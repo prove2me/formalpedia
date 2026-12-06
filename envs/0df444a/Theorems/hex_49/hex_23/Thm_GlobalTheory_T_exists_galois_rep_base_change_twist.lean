@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_23.Thm_GlobalTheory_T_exists_galois_rep_base_change_twist
 -- name    : GlobalTheory.T.exists_galois_rep_base_change_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:35.240958+00:00
 -- url     : https://prove2.me/theorems/4923f0a1-8e8d-5670-8476-ba3de5002ae8

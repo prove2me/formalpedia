@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c8.Thm_GlobalTheory_WeakHolFamily_word_holomorphic_and_uniform
 -- name    : GlobalTheory.WeakHolFamily.word_holomorphic_and_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:48:27.61948+00:00
 -- url     : https://prove2.me/theorems/2ac81f5c-e23b-5f11-9c26-d15bb13e3ed4

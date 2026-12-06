@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_GlobalTheory_T_movedReferenceFrame_congruent_unitriangular
 -- name    : GlobalTheory.T.movedReferenceFrame_congruent_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:36.436204+00:00
 -- url     : https://prove2.me/theorems/98c7c408-d288-5404-b97e-691fb3b99631

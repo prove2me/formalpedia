@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ec.Thm_GlobalTheory_TiedUnif_equivFun_eq_crd
 -- name    : GlobalTheory.TiedUnif.equivFun_eq_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:29.059937+00:00
 -- url     : https://prove2.me/theorems/1dec9f52-bcc2-5915-b499-15acafb0e7bc

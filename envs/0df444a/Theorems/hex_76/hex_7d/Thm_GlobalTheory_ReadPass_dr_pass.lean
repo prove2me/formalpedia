@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7d.Thm_GlobalTheory_ReadPass_dr_pass
 -- name    : GlobalTheory.ReadPass.dr_pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:36.005543+00:00
 -- url     : https://prove2.me/theorems/767d702f-37c5-595f-a558-e1aedbd29610

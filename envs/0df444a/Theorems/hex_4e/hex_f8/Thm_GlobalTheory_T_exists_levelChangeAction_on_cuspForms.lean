@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f8.Thm_GlobalTheory_T_exists_levelChangeAction_on_cuspForms
 -- name    : GlobalTheory.T.exists_levelChangeAction_on_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:25.928276+00:00
 -- url     : https://prove2.me/theorems/4ef8431d-20dc-5ee6-8f6a-24a60516076e

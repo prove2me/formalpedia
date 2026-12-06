@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f2.Thm_UpperTheory_V_AlgRepEndIrreducible_infAbs
 -- name    : UpperTheory.V.AlgRepEndIrreducible.infAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:57:19.682631+00:00
 -- url     : https://prove2.me/theorems/91f2b5a3-2bd0-57b0-aec0-36e3e6e25d3d

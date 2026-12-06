@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_09.Thm_GlobalTheory_LatticeDuality_diag_case
 -- name    : GlobalTheory.LatticeDuality.diag_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:10.837159+00:00
 -- url     : https://prove2.me/theorems/ce098db5-d467-556e-a4e9-2e513689f501

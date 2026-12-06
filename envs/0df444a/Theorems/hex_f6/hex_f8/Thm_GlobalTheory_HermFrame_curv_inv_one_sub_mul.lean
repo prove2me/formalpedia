@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f8.Thm_GlobalTheory_HermFrame_curv_inv_one_sub_mul
 -- name    : GlobalTheory.HermFrame.curv_inv_one_sub_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:15.127596+00:00
 -- url     : https://prove2.me/theorems/f6f84748-285a-5ec6-93a2-32daa7b23ea9

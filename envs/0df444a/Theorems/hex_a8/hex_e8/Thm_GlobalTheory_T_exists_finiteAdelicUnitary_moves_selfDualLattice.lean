@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e8.Thm_GlobalTheory_T_exists_finiteAdelicUnitary_moves_selfDualLattice
 -- name    : GlobalTheory.T.exists_finiteAdelicUnitary_moves_selfDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:33:56.690042+00:00
 -- url     : https://prove2.me/theorems/a8e8a529-e6eb-50d6-ab45-5360f50c379a

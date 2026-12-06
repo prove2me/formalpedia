@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_24.Thm_GlobalTheory_GLq_CuspMultisetCount_card_le
 -- name    : GlobalTheory.GLq.CuspMultisetCount.card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:35.857494+00:00
 -- url     : https://prove2.me/theorems/b7249d68-31f0-553a-a74e-1dbb0a759ecd

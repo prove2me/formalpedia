@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_78.Thm_Formalism_FourierDecayAlt_P_CutBP_nfPolFormAll_of_top
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nfPolFormAll_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:18.521851+00:00
 -- url     : https://prove2.me/theorems/7c78a5f8-847c-5694-b8b4-7f93cf4eee4d

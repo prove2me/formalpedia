@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8b.Thm_GlobalTheory_PsiProd_psi_prod
 -- name    : GlobalTheory.PsiProd.psi_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:23.010969+00:00
 -- url     : https://prove2.me/theorems/2d8bfc8e-2c23-56a6-8473-2c6401ebb2ec

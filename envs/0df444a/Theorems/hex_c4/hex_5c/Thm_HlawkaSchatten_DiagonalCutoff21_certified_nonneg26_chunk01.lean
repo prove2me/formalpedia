@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5c.Thm_HlawkaSchatten_DiagonalCutoff21_certified_nonneg26_chunk01
 -- name    : HlawkaSchatten.DiagonalCutoff21.certified_nonneg26_chunk01
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-10-17T12:50:35.883846+00:00
 -- url     : https://prove2.me/theorems/c45ca57b-3dd9-4b4a-b1c3-9ceb7d8778c7

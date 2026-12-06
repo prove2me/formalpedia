@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8a.Thm_GlobalTheory_PoinSumBound_locD
 -- name    : GlobalTheory.PoinSumBound.locD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:16:40.880288+00:00
 -- url     : https://prove2.me/theorems/978a5a70-2ab2-565c-bedd-e3435c7ceef2

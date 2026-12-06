@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f1.Thm_GlobalTheory_Mem_Fld_exists_kPsiField_generators
 -- name    : GlobalTheory.Mem.Fld.exists_kPsiField_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:01.574483+00:00
 -- url     : https://prove2.me/theorems/58f1d7eb-4c65-5fff-ad8b-d532dfa7f2bf

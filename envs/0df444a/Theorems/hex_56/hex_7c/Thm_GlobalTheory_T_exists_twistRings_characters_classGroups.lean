@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7c.Thm_GlobalTheory_T_exists_twistRings_characters_classGroups
 -- name    : GlobalTheory.T.exists_twistRings_characters_classGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:28.126391+00:00
 -- url     : https://prove2.me/theorems/567cba9e-c26b-564d-a966-4d16dd28daaa

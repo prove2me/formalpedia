@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_07.Thm_GlobalTheory_T_rationalFramePairs_differ_isometry_unitriangular
 -- name    : GlobalTheory.T.rationalFramePairs_differ_isometry_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:39:21.884153+00:00
 -- url     : https://prove2.me/theorems/4a074909-72c7-5909-a9c5-aa9e0a69b22a

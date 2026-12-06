@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_39.Thm_GlobalTheory_BoxPowerProbe_conclusion_can_fail
 -- name    : GlobalTheory.BoxPowerProbe.conclusion_can_fail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:14.846556+00:00
 -- url     : https://prove2.me/theorems/6f39aab1-a87d-585e-b61e-1c03a6492ec8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_21.Thm_GlobalTheory_BCT_SplitLevels_ctMu_inv_blocks
 -- name    : GlobalTheory.BCT.SplitLevels.ctMu_inv_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:08.010289+00:00
 -- url     : https://prove2.me/theorems/72210287-5cd7-5cf2-9d03-a1151408d758

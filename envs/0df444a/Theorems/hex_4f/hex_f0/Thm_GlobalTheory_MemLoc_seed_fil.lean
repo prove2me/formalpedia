@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f0.Thm_GlobalTheory_MemLoc_seed_fil
 -- name    : GlobalTheory.MemLoc.seed_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:09:57.067564+00:00
 -- url     : https://prove2.me/theorems/4ff0c441-f673-573f-a691-11161c503d25

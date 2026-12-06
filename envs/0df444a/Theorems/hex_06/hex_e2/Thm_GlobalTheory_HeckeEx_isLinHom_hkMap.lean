@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e2.Thm_GlobalTheory_HeckeEx_isLinHom_hkMap
 -- name    : GlobalTheory.HeckeEx.isLinHom_hkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:15:19.672241+00:00
 -- url     : https://prove2.me/theorems/06e2df50-068f-549e-bf22-d1ea75df6d9a

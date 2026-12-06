@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_41.Thm_GlobalTheory_SaturationClosed_eventually_not_mem_saturation
 -- name    : GlobalTheory.SaturationClosed.eventually_not_mem_saturation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:57.696057+00:00
 -- url     : https://prove2.me/theorems/7d417745-b44f-527f-ad71-73fdbf2f62ae

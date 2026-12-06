@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_98.Thm_GlobalTheory_DefU_ClassFin_classSet_finite
 -- name    : GlobalTheory.DefU.ClassFin.classSet_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:02.441543+00:00
 -- url     : https://prove2.me/theorems/0e98a6d5-d63d-50f8-b251-62fc6dc91c0a

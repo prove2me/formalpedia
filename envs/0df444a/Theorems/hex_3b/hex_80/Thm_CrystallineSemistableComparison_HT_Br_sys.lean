@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_80.Thm_CrystallineSemistableComparison_HT_Br_sys
 -- name    : CrystallineSemistableComparison.HT.Br.sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:06:15.350484+00:00
 -- url     : https://prove2.me/theorems/3b8028f2-2dd3-50c7-b430-015f40e1737b

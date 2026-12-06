@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_56.Thm_GlobalTheory_WeakClosed_TiltUnif_main
 -- name    : GlobalTheory.WeakClosed.TiltUnif.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:59.275415+00:00
 -- url     : https://prove2.me/theorems/d9566af9-717e-52c4-aaeb-a33eee1a345a

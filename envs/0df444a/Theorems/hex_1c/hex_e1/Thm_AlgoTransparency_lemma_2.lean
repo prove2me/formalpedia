@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e1.Thm_AlgoTransparency_lemma_2
 -- name    : AlgoTransparency.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:52:51.794189+00:00
 -- url     : https://prove2.me/theorems/1ce17395-e4ab-4327-a448-d73d081f229c

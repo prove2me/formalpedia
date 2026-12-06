@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_23.Thm_GlobalTheory_ThetaMove_idx_ne
 -- name    : GlobalTheory.ThetaMove.idx_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:18.109342+00:00
 -- url     : https://prove2.me/theorems/a0237ec7-3b97-5b48-8691-0d70b6587029

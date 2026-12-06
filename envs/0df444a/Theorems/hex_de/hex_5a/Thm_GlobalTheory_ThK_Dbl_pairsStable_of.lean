@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5a.Thm_GlobalTheory_ThK_Dbl_pairsStable_of
 -- name    : GlobalTheory.ThK.Dbl.pairsStable_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:21.308341+00:00
 -- url     : https://prove2.me/theorems/de5a6400-8eb1-564f-a2fe-af0cff63000d

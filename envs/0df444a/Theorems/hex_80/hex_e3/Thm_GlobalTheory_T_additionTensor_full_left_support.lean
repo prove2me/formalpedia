@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e3.Thm_GlobalTheory_T_additionTensor_full_left_support
 -- name    : GlobalTheory.T.additionTensor_full_left_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:20.827774+00:00
 -- url     : https://prove2.me/theorems/80e3d0c9-bda5-59ef-ae90-30b25c0904d7

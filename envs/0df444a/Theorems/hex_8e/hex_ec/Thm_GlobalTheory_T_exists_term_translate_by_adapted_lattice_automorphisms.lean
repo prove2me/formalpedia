@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_GlobalTheory_T_exists_term_translate_by_adapted_lattice_automorphisms
 -- name    : GlobalTheory.T.exists_term_translate_by_adapted_lattice_automorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:13.305222+00:00
 -- url     : https://prove2.me/theorems/8eec70fc-add4-50cc-add1-72d4e784a164

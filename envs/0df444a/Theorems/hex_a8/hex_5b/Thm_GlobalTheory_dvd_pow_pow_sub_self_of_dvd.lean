@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5b.Thm_GlobalTheory_dvd_pow_pow_sub_self_of_dvd
 -- name    : GlobalTheory.dvd_pow_pow_sub_self_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:27.707871+00:00
 -- url     : https://prove2.me/theorems/a85b6a42-a481-50ab-b69e-a2a6f9218bc4

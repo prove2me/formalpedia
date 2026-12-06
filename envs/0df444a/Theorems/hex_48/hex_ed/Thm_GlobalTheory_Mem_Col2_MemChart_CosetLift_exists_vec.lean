@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ed.Thm_GlobalTheory_Mem_Col2_MemChart_CosetLift_exists_vec
 -- name    : GlobalTheory.Mem.Col2.MemChart.CosetLift.exists_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:54:10.341937+00:00
 -- url     : https://prove2.me/theorems/48ed20fc-c890-5c78-9e95-926144b01a32

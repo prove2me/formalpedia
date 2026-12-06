@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_1e.Thm_GlobalTheory_SeeResAt_core
 -- name    : GlobalTheory.SeeResAt.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:36:47.370216+00:00
 -- url     : https://prove2.me/theorems/0a1ea7e0-9156-58a1-a616-e96ee903e712

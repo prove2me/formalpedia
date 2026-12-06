@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c2.Thm_GlobalTheory_T_ainf_closed_membership_limit
 -- name    : GlobalTheory.T.ainf_closed_membership_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:07:33.505422+00:00
 -- url     : https://prove2.me/theorems/e2c2dcc4-b6d4-5623-8a03-4020a7629d43

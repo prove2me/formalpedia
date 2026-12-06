@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a9.Thm_GlobalTheory_T_induced_intertwining_integral_nonzero
 -- name    : GlobalTheory.T.induced_intertwining_integral_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:31.900064+00:00
 -- url     : https://prove2.me/theorems/8fa92d30-269f-5b2c-a9f7-113f3887a0d0

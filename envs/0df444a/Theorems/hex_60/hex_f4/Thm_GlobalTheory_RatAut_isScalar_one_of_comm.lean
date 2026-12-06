@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f4.Thm_GlobalTheory_RatAut_isScalar_one_of_comm
 -- name    : GlobalTheory.RatAut.isScalar_one_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:13.291383+00:00
 -- url     : https://prove2.me/theorems/60f445a9-a27e-51f5-9f78-d7c403e25fd8

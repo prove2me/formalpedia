@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d8.Thm_GlobalTheory_T_fock_vectors_killed_heisenberg_average_isotropic
 -- name    : GlobalTheory.T.fock_vectors_killed_heisenberg_average_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:49:21.261838+00:00
 -- url     : https://prove2.me/theorems/b2d8b483-8dd3-5120-9057-fac916b71c03

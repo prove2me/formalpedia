@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_13.Thm_GlobalTheory_T_unramifiedLocalPair_acts_on_vacua_by_heisenberg_comb
 -- name    : GlobalTheory.T.unramifiedLocalPair_acts_on_vacua_by_heisenberg_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:34:53.690484+00:00
 -- url     : https://prove2.me/theorems/d013819d-a832-5b36-9763-b90dbc38d2f5

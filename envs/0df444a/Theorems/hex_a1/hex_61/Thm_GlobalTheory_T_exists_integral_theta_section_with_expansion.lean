@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_61.Thm_GlobalTheory_T_exists_integral_theta_section_with_expansion
 -- name    : GlobalTheory.T.exists_integral_theta_section_with_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:04.471397+00:00
 -- url     : https://prove2.me/theorems/a1615784-9d4f-5f34-97f2-d91d92d365c1

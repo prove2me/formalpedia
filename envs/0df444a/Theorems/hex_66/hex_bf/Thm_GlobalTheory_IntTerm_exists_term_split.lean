@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_bf.Thm_GlobalTheory_IntTerm_exists_term_split
 -- name    : GlobalTheory.IntTerm.exists_term_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:03.712218+00:00
 -- url     : https://prove2.me/theorems/66bfe2e7-afc0-5254-9d0e-2fad27c8e114

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b9.Thm_GlobalTheory_T_continuous_char_eq_of_inertia_condition
 -- name    : GlobalTheory.T.continuous_char_eq_of_inertia_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:22.038193+00:00
 -- url     : https://prove2.me/theorems/d7b9626b-0348-593a-b509-952da70f8e9b

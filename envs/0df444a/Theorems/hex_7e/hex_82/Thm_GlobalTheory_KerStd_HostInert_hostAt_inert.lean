@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_82.Thm_GlobalTheory_KerStd_HostInert_hostAt_inert
 -- name    : GlobalTheory.KerStd.HostInert.hostAt_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:59.200524+00:00
 -- url     : https://prove2.me/theorems/7e82847e-2e84-5997-afbd-d78e6f5c5530

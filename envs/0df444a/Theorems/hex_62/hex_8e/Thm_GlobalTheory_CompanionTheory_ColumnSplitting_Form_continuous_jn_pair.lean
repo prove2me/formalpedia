@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8e.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Form_continuous_jn_pair
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Form.continuous_jn_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:49.808302+00:00
 -- url     : https://prove2.me/theorems/628e39c4-1fcd-52e0-80be-3cf33b6f02a4

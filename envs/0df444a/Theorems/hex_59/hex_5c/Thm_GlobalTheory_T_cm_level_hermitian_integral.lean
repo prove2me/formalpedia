@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5c.Thm_GlobalTheory_T_cm_level_hermitian_integral
 -- name    : GlobalTheory.T.cm_level_hermitian_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:39.514003+00:00
 -- url     : https://prove2.me/theorems/595c3cf8-826f-5c85-a25b-619e720da114

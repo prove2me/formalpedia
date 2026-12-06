@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_50.Thm_GlobalTheory_Mem_Col2_TC_chart_base_sup_dual
 -- name    : GlobalTheory.Mem.Col2.TC.chart_base_sup_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:05.415464+00:00
 -- url     : https://prove2.me/theorems/b8504a0c-18dc-59d4-8740-9cf3741c1649

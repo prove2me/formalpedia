@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a0.Thm_GlobalTheory_LvT_Built_ValLat_delAtr_off
 -- name    : GlobalTheory.LvT.Built.ValLat.delAtr_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:24.232944+00:00
 -- url     : https://prove2.me/theorems/27a0b6b7-75c6-5be7-8f44-d40774c924ad

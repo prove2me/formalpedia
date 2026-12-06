@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_37.Thm_GlobalTheory_SameChrFin_sameChr_of_chrEq
 -- name    : GlobalTheory.SameChrFin.sameChr_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:40:19.934585+00:00
 -- url     : https://prove2.me/theorems/233731cf-cac8-5cc6-97bd-c4b665bfd818

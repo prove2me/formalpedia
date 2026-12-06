@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_23.Thm_GlobalTheory_OSplitCore_exists_splitting_set
 -- name    : GlobalTheory.OSplitCore.exists_splitting_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:05.810327+00:00
 -- url     : https://prove2.me/theorems/902371f4-7065-5596-8795-f1a3bbbd2e16

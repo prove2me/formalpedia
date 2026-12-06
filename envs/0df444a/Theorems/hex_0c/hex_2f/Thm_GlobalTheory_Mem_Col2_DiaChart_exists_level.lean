@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2f.Thm_GlobalTheory_Mem_Col2_DiaChart_exists_level
 -- name    : GlobalTheory.Mem.Col2.DiaChart.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:36:15.653562+00:00
 -- url     : https://prove2.me/theorems/0c2f865d-8c0d-5b9c-904c-33b076adc7e5

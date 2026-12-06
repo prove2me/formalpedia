@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_GlobalTheory_MarkLocal_dict_locally_continuous
 -- name    : GlobalTheory.MarkLocal.dict_locally_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:08:13.795586+00:00
 -- url     : https://prove2.me/theorems/6b5601fb-8b4f-52c7-aa7e-6aca7b91abe6

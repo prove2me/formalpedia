@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ea.Thm_GlobalTheory_TopSteps_FinSummand_codim_eq_card
 -- name    : GlobalTheory.TopSteps.FinSummand.codim_eq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:43.178054+00:00
 -- url     : https://prove2.me/theorems/8cea7bca-0d22-53d1-bbef-07b6f82c1c10

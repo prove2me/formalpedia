@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_71.Thm_GlobalTheory_Mem_Col2_LevRead_exists_pt
 -- name    : GlobalTheory.Mem.Col2.LevRead.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:56.820467+00:00
 -- url     : https://prove2.me/theorems/9d714d99-af23-52e9-ba8b-d795893a1b2c

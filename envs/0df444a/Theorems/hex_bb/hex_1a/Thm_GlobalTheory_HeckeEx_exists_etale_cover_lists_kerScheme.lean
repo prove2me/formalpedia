@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1a.Thm_GlobalTheory_HeckeEx_exists_etale_cover_lists_kerScheme
 -- name    : GlobalTheory.HeckeEx.exists_etale_cover_lists_kerScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:17.507934+00:00
 -- url     : https://prove2.me/theorems/bb1a12f2-a991-5b4f-91d3-313c17334b39

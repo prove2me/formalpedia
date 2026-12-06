@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_66.Thm_GlobalTheory_T_trivial_on_dual_quotient_iff_mem_localUnitary
 -- name    : GlobalTheory.T.trivial_on_dual_quotient_iff_mem_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:54.576281+00:00
 -- url     : https://prove2.me/theorems/4966539c-a6c5-5f01-ae67-61ff73b0d32f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e1.Thm_GlobalTheory_T_torus_archimedean_frame_action
 -- name    : GlobalTheory.T.torus_archimedean_frame_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:37.229078+00:00
 -- url     : https://prove2.me/theorems/71e1148d-4c96-50ed-8425-4d9197ac1db1

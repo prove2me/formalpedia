@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bd.Thm_GlobalTheory_Mem_GelfParts_unop_gelfA_mem
 -- name    : GlobalTheory.Mem.GelfParts.unop_gelfA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:23:47.206021+00:00
 -- url     : https://prove2.me/theorems/9fbdca26-2b30-5c1f-997d-b36b9d0d3025

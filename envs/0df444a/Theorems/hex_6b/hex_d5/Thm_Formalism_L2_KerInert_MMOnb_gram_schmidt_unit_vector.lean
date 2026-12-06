@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d5.Thm_Formalism_L2_KerInert_MMOnb_gram_schmidt_unit_vector
 -- name    : Formalism.L2.KerInert.MMOnb.gram_schmidt_unit_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:08.975717+00:00
 -- url     : https://prove2.me/theorems/6bd51328-7326-52ce-8d3a-1d0867af5580

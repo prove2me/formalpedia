@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_66.Thm_GlobalTheory_CompanionTheory_Ar_Flat_isConnected_zeroSet_of_isProper
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.isConnected_zeroSet_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:33:35.412472+00:00
 -- url     : https://prove2.me/theorems/26662b01-290b-5cfc-891e-735ab65b2830

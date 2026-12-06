@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b9.Thm_HlawkaSchatten_LpThreshold_critical_budget_thin_weight_interior_strip_ray95_group_12_r1
 -- name    : HlawkaSchatten.LpThreshold.critical_budget_thin_weight_interior_strip_ray95_group_12_r1
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-28T20:56:02.634467+00:00
 -- url     : https://prove2.me/theorems/92b9418e-280d-58a2-b6c9-491828ade309

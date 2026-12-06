@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e5.Thm_GlobalTheory_Shares_LeadDeep_coeff_eq_zero
 -- name    : GlobalTheory.Shares.LeadDeep.coeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:49.234481+00:00
 -- url     : https://prove2.me/theorems/79e50bed-dedf-5676-b15d-ba068b70ae05

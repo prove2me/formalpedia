@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_32.Thm_GlobalTheory_T_standardTraceAdelicAddChar_localComponent_ne_one
 -- name    : GlobalTheory.T.standardTraceAdelicAddChar_localComponent_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:28.753343+00:00
 -- url     : https://prove2.me/theorems/22324b2a-4355-542b-919e-334f3044bd6d

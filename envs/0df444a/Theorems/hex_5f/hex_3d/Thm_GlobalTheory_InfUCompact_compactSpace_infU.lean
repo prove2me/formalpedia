@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3d.Thm_GlobalTheory_InfUCompact_compactSpace_infU
 -- name    : GlobalTheory.InfUCompact.compactSpace_infU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:58.995058+00:00
 -- url     : https://prove2.me/theorems/5f3dc0c2-ed3c-52c5-8aab-4a7d3f39e149

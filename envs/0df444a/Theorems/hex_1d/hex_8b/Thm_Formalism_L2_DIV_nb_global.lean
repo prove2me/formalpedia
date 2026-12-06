@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8b.Thm_Formalism_L2_DIV_nb_global
 -- name    : Formalism.L2.DIV.nb_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:43:04.513366+00:00
 -- url     : https://prove2.me/theorems/1d8be00f-81d1-542a-9c38-c825a54b138b

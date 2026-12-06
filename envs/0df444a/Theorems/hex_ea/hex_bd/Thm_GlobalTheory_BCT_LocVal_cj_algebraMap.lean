@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_bd.Thm_GlobalTheory_BCT_LocVal_cj_algebraMap
 -- name    : GlobalTheory.BCT.LocVal.cj_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:32.8685+00:00
 -- url     : https://prove2.me/theorems/eabd5a9c-0461-553d-a1fb-d082b227470f

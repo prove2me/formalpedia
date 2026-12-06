@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_39.Thm_GlobalTheory_T_exists_tensorDecomposition_commutingFamilies
 -- name    : GlobalTheory.T.exists_tensorDecomposition_commutingFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:37:01.29599+00:00
 -- url     : https://prove2.me/theorems/96392e00-d93b-527a-aee9-ff51f127f0dd

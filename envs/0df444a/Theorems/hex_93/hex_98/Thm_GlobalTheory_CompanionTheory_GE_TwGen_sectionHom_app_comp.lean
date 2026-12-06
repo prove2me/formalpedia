@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_98.Thm_GlobalTheory_CompanionTheory_GE_TwGen_sectionHom_app_comp
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.sectionHom_app_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:19.200671+00:00
 -- url     : https://prove2.me/theorems/93989896-125c-59df-a28d-f580b925618c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a4.Thm_GlobalTheory_EisCont_CentreFinite_isRealLine_conj
 -- name    : GlobalTheory.EisCont.CentreFinite.isRealLine_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:33.495071+00:00
 -- url     : https://prove2.me/theorems/6ea4c11f-2fee-52cc-8dba-0852b29b5a71

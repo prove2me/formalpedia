@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ee.Thm_GlobalTheory_Vert_VertDiv_Extends_cls_eq
 -- name    : GlobalTheory.Vert.VertDiv.Extends.cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:16.88473+00:00
 -- url     : https://prove2.me/theorems/a4eedba1-ba7c-56e2-9270-7eb5823ae8f9

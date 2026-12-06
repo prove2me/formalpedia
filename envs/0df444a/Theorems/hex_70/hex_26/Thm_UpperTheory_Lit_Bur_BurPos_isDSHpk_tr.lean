@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_26.Thm_UpperTheory_Lit_Bur_BurPos_isDSHpk_tr
 -- name    : UpperTheory.Lit.Bur.BurPos.isDSHpk_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:59.658105+00:00
 -- url     : https://prove2.me/theorems/7026d604-2cc8-5377-9b30-1815725d45de

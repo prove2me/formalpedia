@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f8.Thm_Formalism_L2_SG_Pf_PCount_sameBlock_iff
 -- name    : Formalism.L2.SG.Pf.PCount.sameBlock_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:49.356065+00:00
 -- url     : https://prove2.me/theorems/c3f87a72-0411-5c1e-bb16-74008c4160e1

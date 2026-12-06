@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fc.Thm_GlobalTheory_DefiniteVolume_gaugeVol_le
 -- name    : GlobalTheory.DefiniteVolume.gaugeVol_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:36:30.898178+00:00
 -- url     : https://prove2.me/theorems/87fc20a6-bf2e-5b1d-ab75-096e84ecb35d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_88.Thm_P2M_GroundTheory_Automorphic_GL2Classical__c_weightSpan_0dc144a09062
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical__c_weightSpan_0dc144a09062
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:13:19.319481+00:00
 -- url     : https://prove2.me/theorems/338876c8-d8de-513c-9b13-146fb3b83538

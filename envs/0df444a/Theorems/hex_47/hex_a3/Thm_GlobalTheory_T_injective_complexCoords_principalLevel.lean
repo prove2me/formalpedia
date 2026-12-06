@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a3.Thm_GlobalTheory_T_injective_complexCoords_principalLevel
 -- name    : GlobalTheory.T.injective_complexCoords_principalLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:29.601969+00:00
 -- url     : https://prove2.me/theorems/47a3664a-7253-531b-874d-671b2943febf

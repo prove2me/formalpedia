@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1b.Thm_GlobalTheory_T_columns_character_eq_linked_frame_character
 -- name    : GlobalTheory.T.columns_character_eq_linked_frame_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:22.908003+00:00
 -- url     : https://prove2.me/theorems/761bf1c6-7a86-58ae-9354-6715060ef3a3

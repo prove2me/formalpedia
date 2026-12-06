@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b1.Thm_GlobalTheory_T_nonempty_cmModuli_of_deeper_level
 -- name    : GlobalTheory.T.nonempty_cmModuli_of_deeper_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:42.490534+00:00
 -- url     : https://prove2.me/theorems/deb15ea4-a2f1-580d-8d9c-10e9b1fa3cd1

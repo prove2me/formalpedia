@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_59.Thm_FiniteEnergyPlane_exists_deriv_dbarJ_eq_of_isEmbeddedHoloDisk
 -- name    : FiniteEnergyPlane.exists_deriv_dbarJ_eq_of_isEmbeddedHoloDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:04:17.826253+00:00
 -- url     : https://prove2.me/theorems/8659c16c-1dde-5952-8dc2-b7ff95e75432

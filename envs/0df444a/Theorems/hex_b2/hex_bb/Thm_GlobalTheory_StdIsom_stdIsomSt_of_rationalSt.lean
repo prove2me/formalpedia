@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bb.Thm_GlobalTheory_StdIsom_stdIsomSt_of_rationalSt
 -- name    : GlobalTheory.StdIsom.stdIsomSt_of_rationalSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:57.416329+00:00
 -- url     : https://prove2.me/theorems/b2bb81d2-7a34-5560-a8eb-9770460232fd

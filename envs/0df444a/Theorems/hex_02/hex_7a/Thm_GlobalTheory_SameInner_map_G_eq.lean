@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7a.Thm_GlobalTheory_SameInner_map_G_eq
 -- name    : GlobalTheory.SameInner.map_G_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:41.342422+00:00
 -- url     : https://prove2.me/theorems/027aa01a-d801-5d0b-9dd1-a4069383eee2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_de.Thm_GlobalTheory_T_exists_equiv_hermitianFrameNorm_at_complexPlace
 -- name    : GlobalTheory.T.exists_equiv_hermitianFrameNorm_at_complexPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:56.234314+00:00
 -- url     : https://prove2.me/theorems/b7de2aa7-6035-5de4-809a-9dbbf85d8fb3

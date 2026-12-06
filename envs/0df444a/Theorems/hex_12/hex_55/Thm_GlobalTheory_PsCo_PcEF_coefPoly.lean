@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_GlobalTheory_PsCo_PcEF_coefPoly
 -- name    : GlobalTheory.PsCo.PcEF.coefPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:46.404482+00:00
 -- url     : https://prove2.me/theorems/1255b1ee-a210-5c20-9e92-ec54d1f487c7

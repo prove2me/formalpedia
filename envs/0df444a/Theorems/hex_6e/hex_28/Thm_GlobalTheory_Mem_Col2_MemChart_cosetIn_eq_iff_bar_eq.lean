@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_28.Thm_GlobalTheory_Mem_Col2_MemChart_cosetIn_eq_iff_bar_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.cosetIn_eq_iff_bar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:34.798601+00:00
 -- url     : https://prove2.me/theorems/6e28cbf7-0f6f-55db-8076-fcbe4d5cfcfc

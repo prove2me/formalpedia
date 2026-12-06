@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b4.Thm_CombOpt_Circulation_theorem_3_6
 -- name    : CombOpt.Circulation.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:05:19.200326+00:00
 -- url     : https://prove2.me/theorems/1fb40ef1-205f-4c44-ba20-92ea48bf458b

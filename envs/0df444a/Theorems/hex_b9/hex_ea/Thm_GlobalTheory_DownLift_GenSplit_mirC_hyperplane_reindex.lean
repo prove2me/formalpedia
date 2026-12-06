@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ea.Thm_GlobalTheory_DownLift_GenSplit_mirC_hyperplane_reindex
 -- name    : GlobalTheory.DownLift.GenSplit.mirC_hyperplane_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:36.104704+00:00
 -- url     : https://prove2.me/theorems/b9ea2d1b-517d-57d2-9901-1b114ffca7df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d0.Thm_GlobalTheory_T_rational_unitary_fixing_acts_on_complement_frame
 -- name    : GlobalTheory.T.rational_unitary_fixing_acts_on_complement_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:40.658655+00:00
 -- url     : https://prove2.me/theorems/32d0fd3e-8c97-5674-a127-9712c919f43c

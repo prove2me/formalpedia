@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9a.Thm_GlobalTheory_FormalPic_fcls_surj
 -- name    : GlobalTheory.FormalPic.fcls_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:12.805124+00:00
 -- url     : https://prove2.me/theorems/ad9a8594-d464-5402-b6af-66e6ec780ecc

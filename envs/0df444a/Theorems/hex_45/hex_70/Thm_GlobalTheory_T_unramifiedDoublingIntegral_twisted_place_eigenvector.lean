@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_70.Thm_GlobalTheory_T_unramifiedDoublingIntegral_twisted_place_eigenvector
 -- name    : GlobalTheory.T.unramifiedDoublingIntegral_twisted_place_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:06.705409+00:00
 -- url     : https://prove2.me/theorems/45709002-da6f-5fd9-ae0d-997380717ed9

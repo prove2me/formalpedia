@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_03.Thm_GlobalTheory_T_exists_thetaZeroMeanLogLeConstMul
 -- name    : GlobalTheory.T.exists_thetaZeroMeanLogLeConstMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:44.57478+00:00
 -- url     : https://prove2.me/theorems/ce0376e1-e6e6-5d4a-bef8-f496966143be

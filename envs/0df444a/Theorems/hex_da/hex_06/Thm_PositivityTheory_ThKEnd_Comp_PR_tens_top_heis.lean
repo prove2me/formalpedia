@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_06.Thm_PositivityTheory_ThKEnd_Comp_PR_tens_top_heis
 -- name    : PositivityTheory.ThKEnd.Comp.PR.tens_top_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:04.117499+00:00
 -- url     : https://prove2.me/theorems/da069f27-3ef1-5e75-85ff-6d1df816bed8

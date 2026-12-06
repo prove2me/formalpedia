@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9c.Thm_GlobalTheory_PerfectCompl_exists_dual_complement
 -- name    : GlobalTheory.PerfectCompl.exists_dual_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:41.374488+00:00
 -- url     : https://prove2.me/theorems/629cb206-5d09-5a6d-99ee-f517690a72de

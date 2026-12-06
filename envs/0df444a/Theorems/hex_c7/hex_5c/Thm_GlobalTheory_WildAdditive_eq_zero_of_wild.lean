@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5c.Thm_GlobalTheory_WildAdditive_eq_zero_of_wild
 -- name    : GlobalTheory.WildAdditive.eq_zero_of_wild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:59.177641+00:00
 -- url     : https://prove2.me/theorems/c75c4958-b651-5dac-b5eb-59db9c487ff5

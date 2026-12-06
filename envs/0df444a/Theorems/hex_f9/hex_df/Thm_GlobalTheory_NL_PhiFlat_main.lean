@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_df.Thm_GlobalTheory_NL_PhiFlat_main
 -- name    : GlobalTheory.NL.PhiFlat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:52:49.505644+00:00
 -- url     : https://prove2.me/theorems/f9df2a75-1d42-50dc-9ccd-bd1779f13aa1

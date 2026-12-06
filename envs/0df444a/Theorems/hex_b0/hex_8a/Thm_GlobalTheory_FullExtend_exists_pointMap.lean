@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8a.Thm_GlobalTheory_FullExtend_exists_pointMap
 -- name    : GlobalTheory.FullExtend.exists_pointMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:38:14.102067+00:00
 -- url     : https://prove2.me/theorems/b08af82b-d595-579f-aaaa-85c8f3c3a62b

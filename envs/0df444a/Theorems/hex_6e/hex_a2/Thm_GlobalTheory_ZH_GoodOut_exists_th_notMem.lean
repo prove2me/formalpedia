@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a2.Thm_GlobalTheory_ZH_GoodOut_exists_th_notMem
 -- name    : GlobalTheory.ZH.GoodOut.exists_th_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:36:57.98327+00:00
 -- url     : https://prove2.me/theorems/6ea23af3-5d57-5ba3-8ae8-dd5177e0c04d

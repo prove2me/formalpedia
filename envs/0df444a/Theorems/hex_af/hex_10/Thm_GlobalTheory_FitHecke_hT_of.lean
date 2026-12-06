@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_10.Thm_GlobalTheory_FitHecke_hT_of
 -- name    : GlobalTheory.FitHecke.hT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:23:59.840492+00:00
 -- url     : https://prove2.me/theorems/af10fcc3-5da1-5de9-ae50-31e0f5bb151f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_74.Thm_GlobalTheory_BranchFormula_brOne_xi
 -- name    : GlobalTheory.BranchFormula.brOne_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:09:18.759151+00:00
 -- url     : https://prove2.me/theorems/6374175e-6882-5727-bb81-40f6ee6dcf46

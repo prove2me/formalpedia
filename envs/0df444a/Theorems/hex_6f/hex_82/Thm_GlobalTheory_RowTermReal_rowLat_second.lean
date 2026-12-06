@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_82.Thm_GlobalTheory_RowTermReal_rowLat_second
 -- name    : GlobalTheory.RowTermReal.rowLat_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:56:37.085722+00:00
 -- url     : https://prove2.me/theorems/6f826def-ee88-50e5-8084-f585d1b6c595

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f1.Thm_GlobalTheory_GLq_lemmaL_series_weights_of_greenCuspidalParametrisation
 -- name    : GlobalTheory.GLq.lemmaL_series_weights_of_greenCuspidalParametrisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:43:08.741132+00:00
 -- url     : https://prove2.me/theorems/1bf1313f-5fdf-52f4-bd6b-576f99ea874c

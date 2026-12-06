@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d9.Thm_CrystallineSemistableComparison_Onto_RKillOf3_null_of_B
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.null_of_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:38.731565+00:00
 -- url     : https://prove2.me/theorems/edd9d417-7d32-5f23-a097-de4465d74b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c6.Thm_PI_OmVd_omVBadT_of_primDual_cls
 -- name    : PI.OmVd.omVBadT_of_primDual_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:42:08.916967+00:00
 -- url     : https://prove2.me/theorems/89c61aae-ef33-5794-9189-0f37a263036f

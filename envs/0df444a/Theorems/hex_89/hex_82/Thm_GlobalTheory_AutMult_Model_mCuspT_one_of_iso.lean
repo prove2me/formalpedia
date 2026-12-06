@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_82.Thm_GlobalTheory_AutMult_Model_mCuspT_one_of_iso
 -- name    : GlobalTheory.AutMult.Model.mCuspT_one_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:01:13.895352+00:00
 -- url     : https://prove2.me/theorems/8982c33f-3c47-5922-8549-0373063fedef

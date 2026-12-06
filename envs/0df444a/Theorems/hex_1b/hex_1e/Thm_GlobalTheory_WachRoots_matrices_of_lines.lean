@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1e.Thm_GlobalTheory_WachRoots_matrices_of_lines
 -- name    : GlobalTheory.WachRoots.matrices_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:33.643738+00:00
 -- url     : https://prove2.me/theorems/1b1eb2c1-5e82-5b7e-96b4-758a3c493c36

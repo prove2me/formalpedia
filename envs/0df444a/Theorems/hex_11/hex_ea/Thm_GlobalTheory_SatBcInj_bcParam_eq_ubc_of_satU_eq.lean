@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ea.Thm_GlobalTheory_SatBcInj_bcParam_eq_ubc_of_satU_eq
 -- name    : GlobalTheory.SatBcInj.bcParam_eq_ubc_of_satU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:52.52421+00:00
 -- url     : https://prove2.me/theorems/11ea5952-fe71-543d-adae-63a653e2e35e

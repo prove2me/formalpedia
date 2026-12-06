@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_93.Thm_GlobalTheory_StdFrameModel_single_mem
 -- name    : GlobalTheory.StdFrameModel.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:08:59.968515+00:00
 -- url     : https://prove2.me/theorems/b793d9d8-50ce-508f-9009-75fa9cb7812d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ba.Thm_GlobalTheory_FlagMod_LowRank_idem_low
 -- name    : GlobalTheory.FlagMod.LowRank.idem_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:50.956193+00:00
 -- url     : https://prove2.me/theorems/c0ba444e-1a0b-5cab-9415-6003de9b0120

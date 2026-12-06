@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a0.Thm_GlobalTheory_LeviDesc_twCent_blk_le_parP
 -- name    : GlobalTheory.LeviDesc.twCent_blk_le_parP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:46:49.969037+00:00
 -- url     : https://prove2.me/theorems/88a02563-6ecb-545d-90fb-a3563d5c0335

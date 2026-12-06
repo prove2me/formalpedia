@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_97.Thm_GlobalTheory_FrameSpanLat_le_of_loc
 -- name    : GlobalTheory.FrameSpanLat.le_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:23.897643+00:00
 -- url     : https://prove2.me/theorems/b297c00f-8a00-58d1-941b-eebe3effb027

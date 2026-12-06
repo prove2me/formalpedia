@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_11.Thm_GlobalTheory_Mem_Top_V4_Model_mem_of_ramD
 -- name    : GlobalTheory.Mem.Top.V4.Model.mem_of_ramD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:35.697639+00:00
 -- url     : https://prove2.me/theorems/7d11d731-d395-5e4e-83be-79dd8f7ec00d

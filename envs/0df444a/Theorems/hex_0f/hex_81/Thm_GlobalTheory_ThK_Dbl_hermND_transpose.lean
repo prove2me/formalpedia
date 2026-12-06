@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_81.Thm_GlobalTheory_ThK_Dbl_hermND_transpose
 -- name    : GlobalTheory.ThK.Dbl.hermND_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:54.888155+00:00
 -- url     : https://prove2.me/theorems/0f816b07-6d98-58b3-9554-5846fc14987a

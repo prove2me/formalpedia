@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c1.Thm_PositivityTheory_Mix_Adapt_exists_slice
 -- name    : PositivityTheory.Mix.Adapt.exists_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:05.392627+00:00
 -- url     : https://prove2.me/theorems/56c1a912-a641-538c-a544-e6cccbeba576

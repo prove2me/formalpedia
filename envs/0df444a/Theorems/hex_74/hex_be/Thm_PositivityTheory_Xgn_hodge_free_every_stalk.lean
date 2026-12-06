@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_be.Thm_PositivityTheory_Xgn_hodge_free_every_stalk
 -- name    : PositivityTheory.Xgn.hodge_free_every_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:18:07.858875+00:00
 -- url     : https://prove2.me/theorems/74be13aa-10f9-5a09-9bcf-a77c19a283d4

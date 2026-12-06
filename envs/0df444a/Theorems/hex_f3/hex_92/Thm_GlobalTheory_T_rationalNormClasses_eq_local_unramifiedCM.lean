@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_92.Thm_GlobalTheory_T_rationalNormClasses_eq_local_unramifiedCM
 -- name    : GlobalTheory.T.rationalNormClasses_eq_local_unramifiedCM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:34:58.359722+00:00
 -- url     : https://prove2.me/theorems/f392692f-fe88-5a30-a391-29058d656321

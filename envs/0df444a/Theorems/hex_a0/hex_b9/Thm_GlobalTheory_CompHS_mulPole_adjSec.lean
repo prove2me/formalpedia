@@ -1,0 +1,50 @@
+-- Prove2me | Theorems.hex_a0.hex_b9.Thm_GlobalTheory_CompHS_mulPole_adjSec
+-- name    : GlobalTheory.CompHS.mulPole_adjSec
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-05T21:06:14.530818+00:00
+-- url     : https://prove2.me/theorems/a0b91800-0bf8-5076-97e4-a1d95e95252f
+-- title:
+--   Comp HS: mul Pole adj Sec
+-- statement:
+--   The Comp HS construction uses the mul Pole adj Sec property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/NonemptyCuspFrame.lean#L96-L98
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/NonemptyCuspFrame.lean#L96-L98
+
+import Mathlib
+import Definitions.hex_a7.hex_e9.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BarCompSubsetClosure
+import Definitions.hex_7a.hex_71.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NonemptyCuspFrame
+import Theorems.hex_09.hex_50.Thm_GlobalTheory_CompHS_WtPar_kap_add
+import Theorems.hex_5b.hex_cf.Thm_GlobalTheory_IsGradedMap_id
+import Theorems.hex_0b.hex_a9.Thm_GlobalTheory_Serre_IsLinearPullback_id
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CompHS
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory Formalism.L2.Pj
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory.CechPic GlobalTheory.TangentOrigin GlobalTheory.Vanishing GlobalTheory.Vanishing.H0 GlobalTheory.HermTools GlobalTheory.HilbertSamuel
+open GlobalTheory.AllWt (Psi secZ exOf wtOf cuspOn latOn normOn petOn GoodOn suppOn LiesOn LiesOff)
+open GlobalTheory.FlagMod (FlagCover FlagModel Frames frX ev)
+open GlobalTheory.FlagTan (dimFlag psiSet TIx IsTanFrame)
+open GlobalTheory.CompHt (hodgeWt uPrime)
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : Host E} {Dw : Datum H} {l : Level H}
+  {Xo : Moduli Dw l} {c : Coeff l}
+variable {Y : Model Xo c (RingHom.id c.F)} (X : FlagCover Y) (Z : Comp Xo c)
+variable {X Z} (M : Modif (str₀ X Z) (U₀ X Z) (dimFlag Dw))
+variable {r : ℕ} (U : ∀ σ : c.F →+* ℂ, Unf Xo c σ r) (P : WtPar Dw)
+variable {U P} (R : Choice X Z U P) (ω : CanId R.toModif)
+
+theorem GlobalTheory.CompHS.mulPole_adjSec (h₁ : FreeOnOpen X Z U P.u₁) (j : ℕ) (f : Cusp Z U (P.wt j)) :
+    R.mulPole j R.off (adjSec R ω h₁ j f) = R.mulCan ω.ω (P.kap_add j) (R.pullOff (cuspSec X Z U _ f)) := by sorry

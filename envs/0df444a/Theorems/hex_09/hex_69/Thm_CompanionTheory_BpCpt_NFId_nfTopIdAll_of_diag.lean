@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_CompanionTheory_BpCpt_NFId_nfTopIdAll_of_diag
 -- name    : CompanionTheory.BpCpt.NFId.nfTopIdAll_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:20:36.96693+00:00
 -- url     : https://prove2.me/theorems/096984e2-4cdd-5068-bd79-492677c02d75

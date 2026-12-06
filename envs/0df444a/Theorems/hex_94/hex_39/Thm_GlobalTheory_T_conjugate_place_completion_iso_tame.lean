@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_39.Thm_GlobalTheory_T_conjugate_place_completion_iso_tame
 -- name    : GlobalTheory.T.conjugate_place_completion_iso_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:43:59.989637+00:00
 -- url     : https://prove2.me/theorems/94392661-1479-5b0d-ac88-234483537af2

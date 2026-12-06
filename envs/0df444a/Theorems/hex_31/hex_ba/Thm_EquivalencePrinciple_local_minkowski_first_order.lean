@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ba.Thm_EquivalencePrinciple_local_minkowski_first_order
 -- name    : EquivalencePrinciple.local_minkowski_first_order
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T00:58:16.788027+00:00
 -- url     : https://prove2.me/theorems/31ba68cd-d182-40c3-b41d-c15854a66c30

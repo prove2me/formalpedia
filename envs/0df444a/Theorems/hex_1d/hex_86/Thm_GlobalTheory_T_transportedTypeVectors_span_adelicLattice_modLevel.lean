@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_86.Thm_GlobalTheory_T_transportedTypeVectors_span_adelicLattice_modLevel
 -- name    : GlobalTheory.T.transportedTypeVectors_span_adelicLattice_modLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:05.661242+00:00
 -- url     : https://prove2.me/theorems/1d86f6c7-46aa-56b3-a25c-a3a76971482c

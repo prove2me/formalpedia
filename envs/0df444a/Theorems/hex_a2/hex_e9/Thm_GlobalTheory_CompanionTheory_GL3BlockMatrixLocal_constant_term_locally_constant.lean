@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e9.Thm_GlobalTheory_CompanionTheory_GL3BlockMatrixLocal_constant_term_locally_constant
 -- name    : GlobalTheory.CompanionTheory.GL3BlockMatrixLocal.constant_term_locally_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:37:36.367386+00:00
 -- url     : https://prove2.me/theorems/a2e94dfb-f3be-56a1-84ee-e2abedcfbe1e

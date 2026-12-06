@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_16.Thm_GlobalTheory_RunIn_log_card_comp_le
 -- name    : GlobalTheory.RunIn.log_card_comp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:51.391901+00:00
 -- url     : https://prove2.me/theorems/2c16d156-8081-52ce-88bc-65e5752bd04b

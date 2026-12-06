@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cb.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_epi_sumMap_of_opSeq
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.epi_sumMap_of_opSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:07.455555+00:00
 -- url     : https://prove2.me/theorems/fbcb106f-f569-59d8-88f1-934fe73095d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_84.Thm_GlobalTheory_T_existsUnique_chern_class_nilpotent_base
 -- name    : GlobalTheory.T.existsUnique_chern_class_nilpotent_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:26.315116+00:00
 -- url     : https://prove2.me/theorems/2c843f6e-62fa-5be0-b1c3-08849203728b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2f.Thm_GlobalTheory_CompanionTheory_GE_Step_Maps_exists_smulHom_eq
 -- name    : GlobalTheory.CompanionTheory.GE.Step.Maps.exists_smulHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:44.022847+00:00
 -- url     : https://prove2.me/theorems/5a2f2d0b-0b19-5d47-b653-ff4a9109bc8e

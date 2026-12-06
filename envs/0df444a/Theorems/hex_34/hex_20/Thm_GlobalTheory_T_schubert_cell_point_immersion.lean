@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_20.Thm_GlobalTheory_T_schubert_cell_point_immersion
 -- name    : GlobalTheory.T.schubert_cell_point_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:20:58.353831+00:00
 -- url     : https://prove2.me/theorems/34204ae3-4de7-5f2b-bd84-2bb83d3d8c9b

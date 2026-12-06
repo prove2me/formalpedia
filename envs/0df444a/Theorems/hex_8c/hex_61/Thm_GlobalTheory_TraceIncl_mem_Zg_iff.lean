@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_61.Thm_GlobalTheory_TraceIncl_mem_Zg_iff
 -- name    : GlobalTheory.TraceIncl.mem_Zg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:16.030497+00:00
 -- url     : https://prove2.me/theorems/8c61a9f1-a9f3-5eb7-be01-9e015fe7bdf4

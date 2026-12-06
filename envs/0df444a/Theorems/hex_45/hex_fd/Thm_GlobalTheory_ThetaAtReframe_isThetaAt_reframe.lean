@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fd.Thm_GlobalTheory_ThetaAtReframe_isThetaAt_reframe
 -- name    : GlobalTheory.ThetaAtReframe.isThetaAt_reframe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:37.950258+00:00
 -- url     : https://prove2.me/theorems/45fd27d6-7b65-52cf-908c-bfb2889880f3

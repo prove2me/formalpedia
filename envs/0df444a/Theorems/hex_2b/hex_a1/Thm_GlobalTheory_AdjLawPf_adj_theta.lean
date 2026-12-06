@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a1.Thm_GlobalTheory_AdjLawPf_adj_theta
 -- name    : GlobalTheory.AdjLawPf.adj_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:03.567873+00:00
 -- url     : https://prove2.me/theorems/2ba15608-4aea-5a6a-b8a5-08b7f9666eba

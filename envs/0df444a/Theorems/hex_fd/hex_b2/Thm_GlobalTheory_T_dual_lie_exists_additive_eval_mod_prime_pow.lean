@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b2.Thm_GlobalTheory_T_dual_lie_exists_additive_eval_mod_prime_pow
 -- name    : GlobalTheory.T.dual_lie_exists_additive_eval_mod_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:06.928581+00:00
 -- url     : https://prove2.me/theorems/fdb236a4-90cf-5999-a6fd-f491c954ec0a

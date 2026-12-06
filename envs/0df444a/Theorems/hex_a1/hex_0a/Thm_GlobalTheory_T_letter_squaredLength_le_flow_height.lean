@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0a.Thm_GlobalTheory_T_letter_squaredLength_le_flow_height
 -- name    : GlobalTheory.T.letter_squaredLength_le_flow_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:31.181144+00:00
 -- url     : https://prove2.me/theorems/a10a52c2-7b33-5290-bb16-1975bbf2bd4a

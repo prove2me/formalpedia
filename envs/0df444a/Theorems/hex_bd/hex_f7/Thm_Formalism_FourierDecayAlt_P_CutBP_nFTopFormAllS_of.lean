@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f7.Thm_Formalism_FourierDecayAlt_P_CutBP_nFTopFormAllS_of
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nFTopFormAllS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:55:57.830574+00:00
 -- url     : https://prove2.me/theorems/bdf7db95-0250-5a0f-a279-55bade33ec1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_30.Thm_GlobalTheory_EtaAn_log_card_comp_le_of_rows
 -- name    : GlobalTheory.EtaAn.log_card_comp_le_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:02:12.336889+00:00
 -- url     : https://prove2.me/theorems/1230760e-8b90-5c96-8973-e77ed9d76253

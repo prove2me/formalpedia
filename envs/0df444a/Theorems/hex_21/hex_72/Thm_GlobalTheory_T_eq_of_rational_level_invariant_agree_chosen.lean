@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_72.Thm_GlobalTheory_T_eq_of_rational_level_invariant_agree_chosen
 -- name    : GlobalTheory.T.eq_of_rational_level_invariant_agree_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:27:18.664804+00:00
 -- url     : https://prove2.me/theorems/2172d573-9a18-5541-bca9-9479415a8779

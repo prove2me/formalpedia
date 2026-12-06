@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2f.Thm_GlobalTheory_T_conjugateDatum_fockVectors_isVacuum_off_level
 -- name    : GlobalTheory.T.conjugateDatum_fockVectors_isVacuum_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:43.45705+00:00
 -- url     : https://prove2.me/theorems/072fdc7c-78fa-511b-b2c8-2e61abc60147

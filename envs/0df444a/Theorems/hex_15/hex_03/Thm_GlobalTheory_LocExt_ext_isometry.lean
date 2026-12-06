@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_03.Thm_GlobalTheory_LocExt_ext_isometry
 -- name    : GlobalTheory.LocExt.ext_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:27:46.291996+00:00
 -- url     : https://prove2.me/theorems/15031a81-86df-5361-be8a-766058607eef

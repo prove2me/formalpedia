@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e2.Thm_Formalism_L2_SG_Pf_PCount_frCount_ctx
 -- name    : Formalism.L2.SG.Pf.PCount.frCount_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:29.562592+00:00
 -- url     : https://prove2.me/theorems/77e2ae88-ee44-53c1-8324-1b7e1db7e347

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6a.Thm_GlobalTheory_SerSys_Bridge_labelsCusp
 -- name    : GlobalTheory.SerSys.Bridge.labelsCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:51.487718+00:00
 -- url     : https://prove2.me/theorems/e86a1a40-6e46-5301-9a69-7ddefc85ef1d

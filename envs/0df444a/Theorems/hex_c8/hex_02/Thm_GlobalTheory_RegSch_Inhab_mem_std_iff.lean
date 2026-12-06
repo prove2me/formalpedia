@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_02.Thm_GlobalTheory_RegSch_Inhab_mem_std_iff
 -- name    : GlobalTheory.RegSch.Inhab.mem_std_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:09.611755+00:00
 -- url     : https://prove2.me/theorems/c802ebbc-8526-51a8-a180-c2f9499ed69a

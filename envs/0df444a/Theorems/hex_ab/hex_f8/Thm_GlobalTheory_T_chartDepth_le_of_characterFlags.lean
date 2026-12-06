@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f8.Thm_GlobalTheory_T_chartDepth_le_of_characterFlags
 -- name    : GlobalTheory.T.chartDepth_le_of_characterFlags
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:20.956672+00:00
 -- url     : https://prove2.me/theorems/abf833a2-8e4d-5ec1-8264-865e3d552de9

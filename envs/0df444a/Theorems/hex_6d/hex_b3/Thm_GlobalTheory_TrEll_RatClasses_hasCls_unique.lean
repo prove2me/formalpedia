@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b3.Thm_GlobalTheory_TrEll_RatClasses_hasCls_unique
 -- name    : GlobalTheory.TrEll.RatClasses.hasCls_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:12.777809+00:00
 -- url     : https://prove2.me/theorems/6db33a7b-e101-5bab-937f-32ca9b39bf6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_10.Thm_GlobalTheory_T_exists_adicTopologicalBasis_of_span_of_strict
 -- name    : GlobalTheory.T.exists_adicTopologicalBasis_of_span_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:14.057273+00:00
 -- url     : https://prove2.me/theorems/831042a6-4b19-5bf7-90b2-230cc5b1eba5

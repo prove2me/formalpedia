@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c7.Thm_UpperTheory_Lit_Bur_Unitarize_unitarize
 -- name    : UpperTheory.Lit.Bur.Unitarize.unitarize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:39.504585+00:00
 -- url     : https://prove2.me/theorems/93c77d63-7a27-5a2a-9e90-bbe6fed17a34

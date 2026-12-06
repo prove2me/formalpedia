@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6c.Thm_GlobalTheory_T_evenRankChain_params_trivialBound_rapidDecay
 -- name    : GlobalTheory.T.evenRankChain_params_trivialBound_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:45:36.173201+00:00
 -- url     : https://prove2.me/theorems/416c04cd-5c54-5cdb-9bec-a74f9b5d2472

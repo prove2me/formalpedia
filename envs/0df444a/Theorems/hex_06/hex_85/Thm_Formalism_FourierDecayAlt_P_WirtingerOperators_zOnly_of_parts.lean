@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_85.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_zOnly_of_parts
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.zOnly_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:16:40.555639+00:00
 -- url     : https://prove2.me/theorems/0685d4df-c243-58ab-a4a0-9ae747281d2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f3.Thm_Formalism_FourierDecayAlt_P_CutSE_measurableSet_glueMapS_DomR
 -- name    : Formalism.FourierDecayAlt.P.CutSE.measurableSet_glueMapS_DomR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:32.486189+00:00
 -- url     : https://prove2.me/theorems/d6f32b50-9dbe-522b-bbb4-ac7ca56bc4ab

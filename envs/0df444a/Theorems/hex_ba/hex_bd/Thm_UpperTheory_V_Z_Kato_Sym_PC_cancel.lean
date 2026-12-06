@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bd.Thm_UpperTheory_V_Z_Kato_Sym_PC_cancel
 -- name    : UpperTheory.V.Z.Kato.Sym.PC.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:14:21.623737+00:00
 -- url     : https://prove2.me/theorems/babd6577-7341-5bfa-a0c9-c81929495089

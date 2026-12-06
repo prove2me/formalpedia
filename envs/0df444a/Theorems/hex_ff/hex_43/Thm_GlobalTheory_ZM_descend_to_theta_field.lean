@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_43.Thm_GlobalTheory_ZM_descend_to_theta_field
 -- name    : GlobalTheory.ZM.descend_to_theta_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:46.186951+00:00
 -- url     : https://prove2.me/theorems/ff43d9d3-2fe7-5b61-b143-c79add5d1dc5

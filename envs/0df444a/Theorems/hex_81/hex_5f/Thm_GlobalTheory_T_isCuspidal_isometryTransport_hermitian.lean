@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5f.Thm_GlobalTheory_T_isCuspidal_isometryTransport_hermitian
 -- name    : GlobalTheory.T.isCuspidal_isometryTransport_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:51.299608+00:00
 -- url     : https://prove2.me/theorems/815fbd64-9ae1-5962-80fc-6384c1decf56

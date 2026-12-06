@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dc.Thm_GroundTheory_Automorphic_MultiplicityOne_eq_zero_of_forall_whittakerOne_rconv_eq_zero
 -- name    : GroundTheory.Automorphic.MultiplicityOne.eq_zero_of_forall_whittakerOne_rconv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:13.068867+00:00
 -- url     : https://prove2.me/theorems/cfdce06e-1507-574d-8eda-d48ea36ff5fe

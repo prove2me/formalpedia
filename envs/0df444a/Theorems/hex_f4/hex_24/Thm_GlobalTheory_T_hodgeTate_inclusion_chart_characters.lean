@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_24.Thm_GlobalTheory_T_hodgeTate_inclusion_chart_characters
 -- name    : GlobalTheory.T.hodgeTate_inclusion_chart_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:22.743397+00:00
 -- url     : https://prove2.me/theorems/f4249c0d-8331-537c-a92c-6403f6a5458f

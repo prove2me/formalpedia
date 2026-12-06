@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fb.Thm_GlobalTheory_T_standard_pair_second_eq_moved_bottom_datum
 -- name    : GlobalTheory.T.standard_pair_second_eq_moved_bottom_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:33:03.855641+00:00
 -- url     : https://prove2.me/theorems/43fbf9ee-794e-569a-9fd3-50546b1b0437

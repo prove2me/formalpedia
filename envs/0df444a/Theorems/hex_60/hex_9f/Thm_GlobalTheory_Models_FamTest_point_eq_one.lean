@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9f.Thm_GlobalTheory_Models_FamTest_point_eq_one
 -- name    : GlobalTheory.Models.FamTest.point_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:52.904259+00:00
 -- url     : https://prove2.me/theorems/609f41fe-703c-5a53-996c-31ac6ce5a943

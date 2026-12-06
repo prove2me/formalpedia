@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_de.Thm_GlobalTheory_SeedSec_exists_sec
 -- name    : GlobalTheory.SeedSec.exists_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:49.061+00:00
 -- url     : https://prove2.me/theorems/73deb18a-3d3c-52e8-9ce3-0fec3b1c9463

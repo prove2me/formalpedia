@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_78.Thm_GlobalTheory_ChernIso_hess_ofIso
 -- name    : GlobalTheory.ChernIso.hess_ofIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:45.700797+00:00
 -- url     : https://prove2.me/theorems/5978693c-f609-5ad2-90d7-aa2466a13307

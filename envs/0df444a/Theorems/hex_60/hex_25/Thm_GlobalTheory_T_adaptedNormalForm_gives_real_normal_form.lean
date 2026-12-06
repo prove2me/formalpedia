@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_25.Thm_GlobalTheory_T_adaptedNormalForm_gives_real_normal_form
 -- name    : GlobalTheory.T.adaptedNormalForm_gives_real_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:05:10.237275+00:00
 -- url     : https://prove2.me/theorems/6025bc8d-2132-5a5a-86b3-035e671a71b8

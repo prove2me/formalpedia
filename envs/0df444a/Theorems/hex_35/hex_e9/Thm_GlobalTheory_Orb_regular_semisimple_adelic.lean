@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e9.Thm_GlobalTheory_Orb_regular_semisimple_adelic
 -- name    : GlobalTheory.Orb.regular_semisimple_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:13:01.262939+00:00
 -- url     : https://prove2.me/theorems/35e9c883-7b97-59d8-bf97-6ce0f6cc02c5

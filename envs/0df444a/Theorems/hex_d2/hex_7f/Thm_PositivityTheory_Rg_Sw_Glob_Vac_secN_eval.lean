@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7f.Thm_PositivityTheory_Rg_Sw_Glob_Vac_secN_eval
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.secN_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:38.188811+00:00
 -- url     : https://prove2.me/theorems/d27fb46b-e474-54a7-ab99-749179599e4c

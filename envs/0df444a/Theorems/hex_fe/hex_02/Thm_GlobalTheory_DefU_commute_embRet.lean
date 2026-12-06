@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_02.Thm_GlobalTheory_DefU_commute_embRet
 -- name    : GlobalTheory.DefU.commute_embRet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:20.380772+00:00
 -- url     : https://prove2.me/theorems/fe025826-bda2-559a-8092-715fb681e6a2

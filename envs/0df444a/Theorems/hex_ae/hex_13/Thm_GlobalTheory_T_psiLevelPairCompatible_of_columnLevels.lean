@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_13.Thm_GlobalTheory_T_psiLevelPairCompatible_of_columnLevels
 -- name    : GlobalTheory.T.psiLevelPairCompatible_of_columnLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:45.589439+00:00
 -- url     : https://prove2.me/theorems/ae137b5a-1f10-5379-b75a-de65d0511d21

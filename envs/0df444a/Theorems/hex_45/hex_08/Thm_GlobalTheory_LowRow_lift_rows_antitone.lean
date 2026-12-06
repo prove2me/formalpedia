@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_08.Thm_GlobalTheory_LowRow_lift_rows_antitone
 -- name    : GlobalTheory.LowRow.lift_rows_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:16.507482+00:00
 -- url     : https://prove2.me/theorems/45088f75-9eb3-557f-b146-4ddbd724e605

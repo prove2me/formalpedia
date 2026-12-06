@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7c.Thm_GlobalTheory_BSP_frob_matrix_bk
 -- name    : GlobalTheory.BSP.frob_matrix_bk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:57:29.937753+00:00
 -- url     : https://prove2.me/theorems/d57cd5f2-2bbc-51a0-a5ab-433cbf33501b

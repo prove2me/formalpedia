@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_da.Thm_GlobalTheory_T_curvatureFormMatrix_boundedDomainModelMetric_at_zero
 -- name    : GlobalTheory.T.curvatureFormMatrix_boundedDomainModelMetric_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:39.365+00:00
 -- url     : https://prove2.me/theorems/11da5e1d-1095-5190-bd93-125201d067e2

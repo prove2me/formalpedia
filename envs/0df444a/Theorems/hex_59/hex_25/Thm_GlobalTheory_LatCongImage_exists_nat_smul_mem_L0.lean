@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_25.Thm_GlobalTheory_LatCongImage_exists_nat_smul_mem_L0
 -- name    : GlobalTheory.LatCongImage.exists_nat_smul_mem_L0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:50.705557+00:00
 -- url     : https://prove2.me/theorems/5925a2f6-fa7a-5392-bbdb-7bdcf3ecfd07

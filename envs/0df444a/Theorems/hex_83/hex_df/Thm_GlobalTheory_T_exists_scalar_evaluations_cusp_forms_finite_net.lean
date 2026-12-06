@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_df.Thm_GlobalTheory_T_exists_scalar_evaluations_cusp_forms_finite_net
 -- name    : GlobalTheory.T.exists_scalar_evaluations_cusp_forms_finite_net
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:41.379632+00:00
 -- url     : https://prove2.me/theorems/83df2bee-d9c1-5c7f-9741-e84291b82d4a

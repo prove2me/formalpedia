@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c1.Thm_GlobalTheory_KumVal_exists_unit_of_inert_fixes_dedekind
 -- name    : GlobalTheory.KumVal.exists_unit_of_inert_fixes_dedekind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:21:49.858968+00:00
 -- url     : https://prove2.me/theorems/98c1b9ae-9ef4-5800-932d-92f9b23c6a77

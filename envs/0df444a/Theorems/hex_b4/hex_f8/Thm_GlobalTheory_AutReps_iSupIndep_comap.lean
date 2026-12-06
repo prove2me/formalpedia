@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f8.Thm_GlobalTheory_AutReps_iSupIndep_comap
 -- name    : GlobalTheory.AutReps.iSupIndep_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:01.800992+00:00
 -- url     : https://prove2.me/theorems/b4f872fc-ddb7-5747-b275-5b0aaa9f6733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_46.Thm_GlobalTheory_OriginBox_flatTensor_moved_box_apow
 -- name    : GlobalTheory.OriginBox.flatTensor_moved_box_apow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:53:31.116527+00:00
 -- url     : https://prove2.me/theorems/6046b912-2e87-5555-96dc-7ec0d5b8c5b2

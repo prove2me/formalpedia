@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b6.Thm_GlobalTheory_T_normalisedFamily_nonzeroThetaVectors_numberField
 -- name    : GlobalTheory.T.normalisedFamily_nonzeroThetaVectors_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:56.085366+00:00
 -- url     : https://prove2.me/theorems/77b659ca-02ee-5ea2-953a-b916f5fa3255

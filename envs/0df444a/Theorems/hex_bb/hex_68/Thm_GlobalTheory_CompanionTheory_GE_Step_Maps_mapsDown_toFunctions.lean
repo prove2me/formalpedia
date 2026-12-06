@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_68.Thm_GlobalTheory_CompanionTheory_GE_Step_Maps_mapsDown_toFunctions
 -- name    : GlobalTheory.CompanionTheory.GE.Step.Maps.mapsDown_toFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:39.624702+00:00
 -- url     : https://prove2.me/theorems/bb688a02-43f0-5479-8ef8-9d00a34b3121

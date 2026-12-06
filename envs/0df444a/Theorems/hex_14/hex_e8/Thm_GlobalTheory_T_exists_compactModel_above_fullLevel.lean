@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e8.Thm_GlobalTheory_T_exists_compactModel_above_fullLevel
 -- name    : GlobalTheory.T.exists_compactModel_above_fullLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:12.623825+00:00
 -- url     : https://prove2.me/theorems/14e85378-e917-598c-a771-834ce59518e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4a.Thm_GlobalTheory_Orb_isProperOrbit_ratEmb
 -- name    : GlobalTheory.Orb.isProperOrbit_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:12:57.543839+00:00
 -- url     : https://prove2.me/theorems/164a61d4-3224-5076-b962-b8eaa8674df2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_29.Thm_GlobalTheory_AdeleCharProd_psi_eq_inf_mul_finprod
 -- name    : GlobalTheory.AdeleCharProd.psi_eq_inf_mul_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:27.402575+00:00
 -- url     : https://prove2.me/theorems/bb29e15d-066b-578e-bb8e-36078cd8a9fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e4.Thm_GlobalTheory_UnipMean_unit_aux
 -- name    : GlobalTheory.UnipMean.unit_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:27.70813+00:00
 -- url     : https://prove2.me/theorems/65e4de6d-f808-5f2a-80f7-cd4ecbe582ed

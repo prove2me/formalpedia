@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_23.Thm_GlobalTheory_Hk3_HoweDuality_exists_int_gram_of_fixed
 -- name    : GlobalTheory.Hk3.HoweDuality.exists_int_gram_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:46.698481+00:00
 -- url     : https://prove2.me/theorems/7623f969-699c-5533-9c08-724857fb3b3c

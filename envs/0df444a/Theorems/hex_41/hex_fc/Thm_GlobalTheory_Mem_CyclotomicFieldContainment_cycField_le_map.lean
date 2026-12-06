@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fc.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_cycField_le_map
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.cycField_le_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:31.462487+00:00
 -- url     : https://prove2.me/theorems/41fcc4ab-595f-574f-97cb-ba178e8b5389

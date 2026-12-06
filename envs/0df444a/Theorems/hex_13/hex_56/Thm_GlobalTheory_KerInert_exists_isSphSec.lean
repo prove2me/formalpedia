@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_56.Thm_GlobalTheory_KerInert_exists_isSphSec
 -- name    : GlobalTheory.KerInert.exists_isSphSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:29:02.223478+00:00
 -- url     : https://prove2.me/theorems/13566083-99ff-5a57-8487-b9ad5218ae4d

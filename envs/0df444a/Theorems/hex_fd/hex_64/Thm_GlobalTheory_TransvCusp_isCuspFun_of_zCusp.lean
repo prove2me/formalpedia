@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_64.Thm_GlobalTheory_TransvCusp_isCuspFun_of_zCusp
 -- name    : GlobalTheory.TransvCusp.isCuspFun_of_zCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:40:06.960578+00:00
 -- url     : https://prove2.me/theorems/fd64d867-5e4e-50f0-923b-5c1702dd0402

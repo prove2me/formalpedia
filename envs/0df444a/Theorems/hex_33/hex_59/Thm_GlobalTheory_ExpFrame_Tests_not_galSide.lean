@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_59.Thm_GlobalTheory_ExpFrame_Tests_not_galSide
 -- name    : GlobalTheory.ExpFrame.Tests.not_galSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:44.001759+00:00
 -- url     : https://prove2.me/theorems/33596129-a466-50cc-a953-13e77de3e84d

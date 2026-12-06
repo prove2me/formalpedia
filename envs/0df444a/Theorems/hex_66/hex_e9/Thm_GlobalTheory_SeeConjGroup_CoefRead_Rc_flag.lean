@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e9.Thm_GlobalTheory_SeeConjGroup_CoefRead_Rc_flag
 -- name    : GlobalTheory.SeeConjGroup.CoefRead.Rc_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:17.981913+00:00
 -- url     : https://prove2.me/theorems/66e91625-cd8f-5570-a114-44c4c7547123

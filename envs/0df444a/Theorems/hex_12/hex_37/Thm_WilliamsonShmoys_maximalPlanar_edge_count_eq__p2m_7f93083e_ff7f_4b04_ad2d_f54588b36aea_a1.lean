@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_37.Thm_WilliamsonShmoys_maximalPlanar_edge_count_eq__p2m_7f93083e_ff7f_4b04_ad2d_f54588b36aea_a1
 -- name    : WilliamsonShmoys.maximalPlanar_edge_count_eq__p2m_7f93083e_ff7f_4b04_ad2d_f54588b36aea_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T04:38:38.481807+00:00
 -- url     : https://prove2.me/theorems/12371c70-d6b7-41aa-8516-3639658d867c

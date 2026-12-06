@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7c.Thm_GlobalTheory_GenericFlat_ae_exists_flat
 -- name    : GlobalTheory.GenericFlat.ae_exists_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:01:07.839586+00:00
 -- url     : https://prove2.me/theorems/6b7ccd04-f0f2-5b05-ac5e-004b6ace9522

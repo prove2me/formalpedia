@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a8.Thm_GlobalTheory_RealLift_CharTrace_prod_char
 -- name    : GlobalTheory.RealLift.CharTrace.prod_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:08:56.655983+00:00
 -- url     : https://prove2.me/theorems/3da88275-0de0-5d8f-b11e-cd1b7a50018e

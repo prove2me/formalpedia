@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e0.Thm_GlobalTheory_T_weilRep_theta_datum_half_eq_smul
 -- name    : GlobalTheory.T.weilRep_theta_datum_half_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:22:13.138231+00:00
 -- url     : https://prove2.me/theorems/e8e09d60-dd71-5e86-a7ec-5a13edce2601

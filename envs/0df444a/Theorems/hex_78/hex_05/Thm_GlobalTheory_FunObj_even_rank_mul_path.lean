@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_05.Thm_GlobalTheory_FunObj_even_rank_mul_path
 -- name    : GlobalTheory.FunObj.even_rank_mul_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:17.304274+00:00
 -- url     : https://prove2.me/theorems/7805d88e-7378-5c30-b30c-6aba47f58ff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_63.Thm_GlobalTheory_Mem_R3_additiveValuation_conjugatePlace_eq_star
 -- name    : GlobalTheory.Mem.R3.additiveValuation_conjugatePlace_eq_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:58.592083+00:00
 -- url     : https://prove2.me/theorems/a96307dd-0bcf-5f76-bd7e-919c70dbc666

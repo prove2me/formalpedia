@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d5.Thm_GlobalTheory_T_mem_congruence_level_iff_orthEmbedding
 -- name    : GlobalTheory.T.mem_congruence_level_iff_orthEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:15.777118+00:00
 -- url     : https://prove2.me/theorems/4bd59dc2-7090-5766-ba8c-5e13de215006

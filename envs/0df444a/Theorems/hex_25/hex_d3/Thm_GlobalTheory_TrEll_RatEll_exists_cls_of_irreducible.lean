@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d3.Thm_GlobalTheory_TrEll_RatEll_exists_cls_of_irreducible
 -- name    : GlobalTheory.TrEll.RatEll.exists_cls_of_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:55.456488+00:00
 -- url     : https://prove2.me/theorems/25d3279e-4ee5-55d2-834e-adc8c660c340

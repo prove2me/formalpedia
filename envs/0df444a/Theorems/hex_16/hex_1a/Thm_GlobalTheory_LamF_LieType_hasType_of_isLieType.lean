@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1a.Thm_GlobalTheory_LamF_LieType_hasType_of_isLieType
 -- name    : GlobalTheory.LamF.LieType.hasType_of_isLieType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:26:35.037483+00:00
 -- url     : https://prove2.me/theorems/161aaf6c-0ed7-5711-b6ab-0b33689c36cd

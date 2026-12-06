@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_05.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_wt_const
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.wt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:29.256188+00:00
 -- url     : https://prove2.me/theorems/5e05b199-a4a4-5330-8ba1-18e0c13b1bdc

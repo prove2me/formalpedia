@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1d.Thm_GlobalTheory_DualSwap_swap_inf
 -- name    : GlobalTheory.DualSwap.swap_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:35:29.432576+00:00
 -- url     : https://prove2.me/theorems/b91d1da5-92dc-5516-8028-4a1feeee0ee5

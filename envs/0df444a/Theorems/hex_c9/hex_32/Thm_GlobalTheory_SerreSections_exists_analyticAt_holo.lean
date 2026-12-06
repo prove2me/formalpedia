@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_32.Thm_GlobalTheory_SerreSections_exists_analyticAt_holo
 -- name    : GlobalTheory.SerreSections.exists_analyticAt_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:08.121786+00:00
 -- url     : https://prove2.me/theorems/c932236d-1d27-5c87-afad-c99bc14eadfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5d.Thm_ApproxVI_claim_1
 -- name    : ApproxVI.claim_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:16:09.293218+00:00
 -- url     : https://prove2.me/theorems/af5df1e0-d756-4e50-896c-fc03bfd54bad

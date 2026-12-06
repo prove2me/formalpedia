@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a4.Thm_GlobalTheory_T_fockJets_unitVacuum_eq_unit_mul_periodJets
 -- name    : GlobalTheory.T.fockJets_unitVacuum_eq_unit_mul_periodJets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:14:01.506436+00:00
 -- url     : https://prove2.me/theorems/a3a467c4-ca62-5c57-9d84-d25dde1a3a2c

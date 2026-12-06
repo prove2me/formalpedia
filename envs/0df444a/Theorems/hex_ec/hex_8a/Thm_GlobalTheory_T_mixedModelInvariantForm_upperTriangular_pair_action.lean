@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8a.Thm_GlobalTheory_T_mixedModelInvariantForm_upperTriangular_pair_action
 -- name    : GlobalTheory.T.mixedModelInvariantForm_upperTriangular_pair_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:01.161545+00:00
 -- url     : https://prove2.me/theorems/ec8a0d93-812f-533a-9005-bb98eca02352

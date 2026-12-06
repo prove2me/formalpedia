@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8b.Thm_GlobalTheory_CompanionTheory_DualAct_chart_star_invT
 -- name    : GlobalTheory.CompanionTheory.DualAct.chart_star_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:25.987425+00:00
 -- url     : https://prove2.me/theorems/c28be162-2880-5067-b3f3-fcf806a26770

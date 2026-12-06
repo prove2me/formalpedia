@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_73.Thm_GlobalTheory_Unfold_RatCls_ext_mul
 -- name    : GlobalTheory.Unfold.RatCls.ext_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:26.754065+00:00
 -- url     : https://prove2.me/theorems/1c73c719-fc3c-5adc-9a3d-d1a2060f2ee5

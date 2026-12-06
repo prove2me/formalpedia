@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6f.Thm_GlobalTheory_KZ_UnRoot_core
 -- name    : GlobalTheory.KZ.UnRoot.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:32:41.869146+00:00
 -- url     : https://prove2.me/theorems/306fbe18-fb9c-5334-9669-a3bd7ca215c7

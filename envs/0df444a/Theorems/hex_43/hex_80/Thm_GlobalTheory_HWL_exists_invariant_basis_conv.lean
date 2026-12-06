@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_80.Thm_GlobalTheory_HWL_exists_invariant_basis_conv
 -- name    : GlobalTheory.HWL.exists_invariant_basis_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:32.061766+00:00
 -- url     : https://prove2.me/theorems/4380ee8c-a615-52ef-9e85-f146cacd754e

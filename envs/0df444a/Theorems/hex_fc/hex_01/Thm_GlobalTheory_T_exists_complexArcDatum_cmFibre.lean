@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_01.Thm_GlobalTheory_T_exists_complexArcDatum_cmFibre
 -- name    : GlobalTheory.T.exists_complexArcDatum_cmFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:56.157214+00:00
 -- url     : https://prove2.me/theorems/fc01a1db-07f7-50ba-a845-c7d82956522b

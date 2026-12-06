@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_90.Thm_GlobalTheory_TiePlace_inv_int_iff
 -- name    : GlobalTheory.TiePlace.inv_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:22.158971+00:00
 -- url     : https://prove2.me/theorems/a79051dc-a52f-506b-a26f-9c9907126626

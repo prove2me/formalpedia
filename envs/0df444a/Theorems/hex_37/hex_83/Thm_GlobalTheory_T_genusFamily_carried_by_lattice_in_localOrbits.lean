@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_83.Thm_GlobalTheory_T_genusFamily_carried_by_lattice_in_localOrbits
 -- name    : GlobalTheory.T.genusFamily_carried_by_lattice_in_localOrbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:14.078799+00:00
 -- url     : https://prove2.me/theorems/3783b609-ee70-52c2-bee1-cff62739ac53

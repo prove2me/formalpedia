@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9a.Thm_GlobalTheory_TwistValues_locK_mem
 -- name    : GlobalTheory.TwistValues.locK_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:15:42.869874+00:00
 -- url     : https://prove2.me/theorems/6e9a5936-5dc4-527e-b2f2-e1965da9e260

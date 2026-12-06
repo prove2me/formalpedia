@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_47.Thm_GlobalTheory_TwBridge_idxProd_twIdx
 -- name    : GlobalTheory.TwBridge.idxProd_twIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:11.458229+00:00
 -- url     : https://prove2.me/theorems/2147572e-eaa9-527e-b134-ffa05cf7387d

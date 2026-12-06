@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_dd.Thm_GlobalTheory_Mem_PsiTie_sym_tie
 -- name    : GlobalTheory.Mem.PsiTie.sym_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:07.70148+00:00
 -- url     : https://prove2.me/theorems/7cdd0941-d60a-5c53-a850-96e05a3dea88

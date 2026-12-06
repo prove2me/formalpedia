@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_04.Thm_GlobalTheory_CompanionTheory_GE_Chart_chartIn_of_pullback_app_eq_zero
 -- name    : GlobalTheory.CompanionTheory.GE.Chart.chartIn_of_pullback_app_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:17.76764+00:00
 -- url     : https://prove2.me/theorems/5a04e1de-557a-5e2a-a540-99d7b60f1d13

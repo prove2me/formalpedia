@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_38.Thm_UpperTheory_V_Cj_S_hasCap_oneFn
 -- name    : UpperTheory.V.Cj.S.hasCap_oneFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:19:32.255326+00:00
 -- url     : https://prove2.me/theorems/93385661-b72c-5680-97db-84135bc372b9

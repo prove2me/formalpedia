@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e0.Thm_GlobalTheory_Hk3_FamModel_inertJunk_col
 -- name    : GlobalTheory.Hk3.FamModel.inertJunk_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:32.000503+00:00
 -- url     : https://prove2.me/theorems/48e0bbee-789f-54ce-9aef-cd57737187ef

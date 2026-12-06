@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a1.Thm_GlobalTheory_PSer_series_acris
 -- name    : GlobalTheory.PSer.series_acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:31.582579+00:00
 -- url     : https://prove2.me/theorems/b8a1f2af-72bf-5a16-a384-8ef0cfd981a8

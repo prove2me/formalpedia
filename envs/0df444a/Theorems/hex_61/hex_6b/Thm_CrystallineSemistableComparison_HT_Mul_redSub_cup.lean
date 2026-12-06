@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6b.Thm_CrystallineSemistableComparison_HT_Mul_redSub_cup
 -- name    : CrystallineSemistableComparison.HT.Mul.redSub_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:30.836372+00:00
 -- url     : https://prove2.me/theorems/616b7f7c-a185-5d30-b73f-838f59f9f980

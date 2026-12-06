@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c9.Thm_GlobalTheory_StdReps_exists_unitary_carries
 -- name    : GlobalTheory.StdReps.exists_unitary_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:06.691634+00:00
 -- url     : https://prove2.me/theorems/6cc9a6f0-8b96-5287-8b48-cf2463b9a538

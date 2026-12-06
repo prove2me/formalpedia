@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cb.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_omVZ_holdsX
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.omVZ_holdsX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:58.020588+00:00
 -- url     : https://prove2.me/theorems/74cb011c-62e3-5390-a59a-65aa1246c98a

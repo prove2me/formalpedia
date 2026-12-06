@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ec.Thm_GlobalTheory_WeightRealExt_continuous_polyMat
 -- name    : GlobalTheory.WeightRealExt.continuous_polyMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:46.607883+00:00
 -- url     : https://prove2.me/theorems/4cec05c4-86af-5324-a06d-e08dbbeaff90

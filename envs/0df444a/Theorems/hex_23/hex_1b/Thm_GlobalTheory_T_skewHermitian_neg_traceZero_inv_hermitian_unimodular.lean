@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1b.Thm_GlobalTheory_T_skewHermitian_neg_traceZero_inv_hermitian_unimodular
 -- name    : GlobalTheory.T.skewHermitian_neg_traceZero_inv_hermitian_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:34:18.308145+00:00
 -- url     : https://prove2.me/theorems/231bb986-44bd-53b2-8ccf-17451c8062dc

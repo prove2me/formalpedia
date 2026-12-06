@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e2.Thm_GlobalTheory_T_exists_coprime_projection_adelic_lattice_into_columns
 -- name    : GlobalTheory.T.exists_coprime_projection_adelic_lattice_into_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:52.957648+00:00
 -- url     : https://prove2.me/theorems/b9e2df2f-b608-5422-bab4-ebca7e2fdc7d

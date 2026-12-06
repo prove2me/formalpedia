@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_99.Thm_GlobalTheory_LKCx_ClsReg_classes_finite
 -- name    : GlobalTheory.LKCx.ClsReg.classes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:09.90397+00:00
 -- url     : https://prove2.me/theorems/9f99bacd-fe4c-578d-b5a4-3815ec02211a

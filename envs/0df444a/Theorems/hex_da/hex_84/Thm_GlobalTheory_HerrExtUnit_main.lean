@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_84.Thm_GlobalTheory_HerrExtUnit_main
 -- name    : GlobalTheory.HerrExtUnit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:34.366009+00:00
 -- url     : https://prove2.me/theorems/da844aee-d594-5d2d-8cdc-3e772e599e21

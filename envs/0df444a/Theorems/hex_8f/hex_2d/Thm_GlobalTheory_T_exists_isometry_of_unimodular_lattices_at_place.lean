@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2d.Thm_GlobalTheory_T_exists_isometry_of_unimodular_lattices_at_place
 -- name    : GlobalTheory.T.exists_isometry_of_unimodular_lattices_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:56.668799+00:00
 -- url     : https://prove2.me/theorems/8f2d590d-59f9-5288-8ddb-9ff2b19b9ff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a6.Thm_GlobalTheory_RealSigns_signs_real
 -- name    : GlobalTheory.RealSigns.signs_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:32:44.485976+00:00
 -- url     : https://prove2.me/theorems/c4a6378e-1185-5b5a-b688-632a223e0aff

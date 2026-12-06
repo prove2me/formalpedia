@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_5e.Thm_GlobalTheory_SgGlob_LocModel_mem_R_split
 -- name    : GlobalTheory.SgGlob.LocModel.mem_R_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:45.956821+00:00
 -- url     : https://prove2.me/theorems/225e256e-a63a-52c0-a61a-2464d3bd7784

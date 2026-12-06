@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_37.Thm_PositivityTheory_RL_frameEx
 -- name    : PositivityTheory.RL.frameEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:39.371931+00:00
 -- url     : https://prove2.me/theorems/2237abff-f381-52bc-8dda-35d15cad4cb8

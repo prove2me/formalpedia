@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ae.Thm_GlobalTheory_LevelMapsAnyRank_levelMaps
 -- name    : GlobalTheory.LevelMapsAnyRank.levelMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:46.442997+00:00
 -- url     : https://prove2.me/theorems/66ae27b6-172e-5d7a-9213-1fdb5837cbfb

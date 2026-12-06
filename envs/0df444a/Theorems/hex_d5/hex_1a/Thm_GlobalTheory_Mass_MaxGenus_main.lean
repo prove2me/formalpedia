@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1a.Thm_GlobalTheory_Mass_MaxGenus_main
 -- name    : GlobalTheory.Mass.MaxGenus.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:44:42.023667+00:00
 -- url     : https://prove2.me/theorems/d51a77da-bb0a-52a9-afce-e48dc8d64d4f

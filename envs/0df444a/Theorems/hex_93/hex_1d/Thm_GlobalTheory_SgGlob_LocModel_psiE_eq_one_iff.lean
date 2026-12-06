@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1d.Thm_GlobalTheory_SgGlob_LocModel_psiE_eq_one_iff
 -- name    : GlobalTheory.SgGlob.LocModel.psiE_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:46.269152+00:00
 -- url     : https://prove2.me/theorems/931da27e-7c0a-52d3-b08f-b4c19819e71f

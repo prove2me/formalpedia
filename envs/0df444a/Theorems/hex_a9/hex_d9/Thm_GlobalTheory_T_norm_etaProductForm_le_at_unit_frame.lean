@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d9.Thm_GlobalTheory_T_norm_etaProductForm_le_at_unit_frame
 -- name    : GlobalTheory.T.norm_etaProductForm_le_at_unit_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:51.565685+00:00
 -- url     : https://prove2.me/theorems/a9d9d29e-0a63-55b5-bb41-4f3efd1c531a

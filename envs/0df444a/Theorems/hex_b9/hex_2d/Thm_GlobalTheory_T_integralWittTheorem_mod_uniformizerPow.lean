@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2d.Thm_GlobalTheory_T_integralWittTheorem_mod_uniformizerPow
 -- name    : GlobalTheory.T.integralWittTheorem_mod_uniformizerPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:26.066927+00:00
 -- url     : https://prove2.me/theorems/b92d87f0-ceff-53fc-8c97-58a94ecae5e1

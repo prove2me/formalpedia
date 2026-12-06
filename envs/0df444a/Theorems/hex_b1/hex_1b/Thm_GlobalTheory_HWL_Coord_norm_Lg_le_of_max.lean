@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1b.Thm_GlobalTheory_HWL_Coord_norm_Lg_le_of_max
 -- name    : GlobalTheory.HWL.Coord.norm_Lg_le_of_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:10:34.446086+00:00
 -- url     : https://prove2.me/theorems/b11b4238-3ee2-507e-b017-34d436c1b5ac

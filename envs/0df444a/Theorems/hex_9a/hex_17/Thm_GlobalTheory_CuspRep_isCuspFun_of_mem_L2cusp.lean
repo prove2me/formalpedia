@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_17.Thm_GlobalTheory_CuspRep_isCuspFun_of_mem_L2cusp
 -- name    : GlobalTheory.CuspRep.isCuspFun_of_mem_L2cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:09:39.303411+00:00
 -- url     : https://prove2.me/theorems/9a17f2f5-b174-52ec-836e-3de89c439ec0

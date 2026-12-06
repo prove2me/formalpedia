@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fe.Thm_GlobalTheory_T_weightZeroSection_value_conj_point
 -- name    : GlobalTheory.T.weightZeroSection_value_conj_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:16.731146+00:00
 -- url     : https://prove2.me/theorems/82fe3fef-7a07-50c7-a0b9-bbd972e6725f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_24.Thm_GlobalTheory_VolRatioFromSecondClause_volumeRatio
 -- name    : GlobalTheory.VolRatioFromSecondClause.volumeRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:02:18.532195+00:00
 -- url     : https://prove2.me/theorems/ea246e46-1ca2-5258-b4d0-3cba181d753d

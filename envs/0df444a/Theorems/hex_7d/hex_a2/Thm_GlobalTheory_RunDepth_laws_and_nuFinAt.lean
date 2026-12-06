@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a2.Thm_GlobalTheory_RunDepth_laws_and_nuFinAt
 -- name    : GlobalTheory.RunDepth.laws_and_nuFinAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:20.497539+00:00
 -- url     : https://prove2.me/theorems/7da2e3ad-5b60-5081-b640-6b37f5c35689

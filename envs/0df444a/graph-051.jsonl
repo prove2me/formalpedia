@@ -40757,7 +40757,7 @@
 {"parent": "WassTwoStage_LP1_Supplement_PNorm", "child": "WassTwoStage_LP1_Setting", "via": ["statement"]}
 {"parent": "WassTwoStage_LP1_Supplement_PNorm", "child": "WassersteinDRO_Duality_empiricalDistribution", "via": ["statement"]}
 {"parent": "WassTwoStage_LP1_Supplement_PNorm", "child": "WassersteinDRO_Duality_erealExpectation", "via": ["statement"]}
-{"parent": "WassVarReg.Boundary.assumption3_bound", "child": "WassVarReg_Boundary_Setting", "via": ["statement"]}
+{"parent": "WassVarReg.Boundary.assumption3_bound", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
 {"parent": "WassVarReg.Boundary.boundaryGap_le", "child": "WassVarReg_Boundary_Setting", "via": ["solution", "statement"]}
 {"parent": "WassVarReg.Boundary.lemma_EC_11", "child": "WassVarReg_Boundary_Setting", "via": ["statement"]}
 {"parent": "WassVarReg.Boundary.lemma_EC_5", "child": "WassVarReg_Boundary_Setting", "via": ["statement"]}

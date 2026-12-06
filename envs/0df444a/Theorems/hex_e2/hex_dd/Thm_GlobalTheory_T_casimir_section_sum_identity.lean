@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_dd.Thm_GlobalTheory_T_casimir_section_sum_identity
 -- name    : GlobalTheory.T.casimir_section_sum_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:27:54.356472+00:00
 -- url     : https://prove2.me/theorems/e2ddfedf-0671-51e8-b562-f259d6727d82

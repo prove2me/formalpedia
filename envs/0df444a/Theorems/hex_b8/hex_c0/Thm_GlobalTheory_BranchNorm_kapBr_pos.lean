@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c0.Thm_GlobalTheory_BranchNorm_kapBr_pos
 -- name    : GlobalTheory.BranchNorm.kapBr_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:33:27.183302+00:00
 -- url     : https://prove2.me/theorems/b8c078b6-9ff1-556b-8748-1a37eec00c58

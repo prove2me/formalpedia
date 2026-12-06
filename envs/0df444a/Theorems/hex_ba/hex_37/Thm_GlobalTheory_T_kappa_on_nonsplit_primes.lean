@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_T_kappa_on_nonsplit_primes
 -- name    : GlobalTheory.T.kappa_on_nonsplit_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:38.476636+00:00
 -- url     : https://prove2.me/theorems/ba37a8b0-2f6a-5312-b07c-a6c940424f1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a5.Thm_GlobalTheory_CompanionTheory_GE_Comb_restrict_succ
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.restrict_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:49.807394+00:00
 -- url     : https://prove2.me/theorems/4ea51072-4bff-5b5b-a11c-0aafbcea4904

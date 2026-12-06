@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e1.Thm_GlobalTheory_SteepMult_Equivariance_bracket_eNC
 -- name    : GlobalTheory.SteepMult.Equivariance.bracket_eNC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:51.943565+00:00
 -- url     : https://prove2.me/theorems/f0e13fa5-adf2-5472-afbf-631d7ced6fdb

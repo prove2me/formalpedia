@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8b.Thm_GlobalTheory_ThK_Dbl_Dense_posDef_cartan
 -- name    : GlobalTheory.ThK.Dbl.Dense.posDef_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:36.925799+00:00
 -- url     : https://prove2.me/theorems/158b7270-864a-5a1d-a145-0d70d1f603e4

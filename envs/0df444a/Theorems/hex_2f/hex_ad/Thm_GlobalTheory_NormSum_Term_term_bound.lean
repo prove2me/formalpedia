@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ad.Thm_GlobalTheory_NormSum_Term_term_bound
 -- name    : GlobalTheory.NormSum.Term.term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:32.009844+00:00
 -- url     : https://prove2.me/theorems/2fadf0bf-124e-51da-835b-ad1a6455d9e1

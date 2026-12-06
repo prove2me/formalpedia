@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ed.Thm_GlobalTheory_LvT_BuiltChain_exists_image
 -- name    : GlobalTheory.LvT.BuiltChain.exists_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:58:03.085409+00:00
 -- url     : https://prove2.me/theorems/2ded7caa-39ea-50cf-970c-20211ce53aec

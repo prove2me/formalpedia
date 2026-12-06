@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_GlobalTheory_Mem_TorsionRam_inertia_fixes
 -- name    : GlobalTheory.Mem.TorsionRam.inertia_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:40.045098+00:00
 -- url     : https://prove2.me/theorems/c24fd973-d6dd-5605-8d5b-98302d37b95d

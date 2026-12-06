@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_74.Thm_GlobalTheory_ResFirstCont_continuous_res_left
 -- name    : GlobalTheory.ResFirstCont.continuous_res_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:34:51.747998+00:00
 -- url     : https://prove2.me/theorems/fe74a81c-4159-5cd4-ad3c-3dd7ed4a4ba8

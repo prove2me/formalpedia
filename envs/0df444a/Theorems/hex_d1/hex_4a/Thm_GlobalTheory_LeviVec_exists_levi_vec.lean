@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4a.Thm_GlobalTheory_LeviVec_exists_levi_vec
 -- name    : GlobalTheory.LeviVec.exists_levi_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:48:46.980488+00:00
 -- url     : https://prove2.me/theorems/d14aae3e-ee8a-58bf-bbea-395ec475d24e

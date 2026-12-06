@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1d.Thm_Formalism_L2_Col_MramH_good
 -- name    : Formalism.L2.Col.MramH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:49:42.236153+00:00
 -- url     : https://prove2.me/theorems/851d94ad-9f73-5d77-92b8-e65769a482bf

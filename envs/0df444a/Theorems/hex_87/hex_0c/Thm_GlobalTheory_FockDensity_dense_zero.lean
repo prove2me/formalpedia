@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0c.Thm_GlobalTheory_FockDensity_dense_zero
 -- name    : GlobalTheory.FockDensity.dense_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:47.760625+00:00
 -- url     : https://prove2.me/theorems/870c03aa-d4fe-5d8d-b58c-39ad7c08492d

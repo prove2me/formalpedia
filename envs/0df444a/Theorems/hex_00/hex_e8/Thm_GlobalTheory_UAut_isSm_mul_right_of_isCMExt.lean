@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e8.Thm_GlobalTheory_UAut_isSm_mul_right_of_isCMExt
 -- name    : GlobalTheory.UAut.isSm_mul_right_of_isCMExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:47.620613+00:00
 -- url     : https://prove2.me/theorems/00e8dd2e-a525-5399-ac9d-2c5b15171a0b

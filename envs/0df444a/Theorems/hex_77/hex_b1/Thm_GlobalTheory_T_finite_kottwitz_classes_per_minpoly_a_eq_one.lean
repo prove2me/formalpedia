@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b1.Thm_GlobalTheory_T_finite_kottwitz_classes_per_minpoly_a_eq_one
 -- name    : GlobalTheory.T.finite_kottwitz_classes_per_minpoly_a_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:04:12.63191+00:00
 -- url     : https://prove2.me/theorems/77b17b1a-04b9-5d14-b037-6052196fa099

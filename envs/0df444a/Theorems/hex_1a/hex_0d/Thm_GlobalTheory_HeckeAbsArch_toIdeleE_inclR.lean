@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0d.Thm_GlobalTheory_HeckeAbsArch_toIdeleE_inclR
 -- name    : GlobalTheory.HeckeAbsArch.toIdeleE_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:47.235225+00:00
 -- url     : https://prove2.me/theorems/1a0da829-3d61-57dd-97f9-348cbc7f4ab4

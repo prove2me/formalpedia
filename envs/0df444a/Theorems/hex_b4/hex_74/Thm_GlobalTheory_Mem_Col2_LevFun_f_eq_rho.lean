@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_74.Thm_GlobalTheory_Mem_Col2_LevFun_f_eq_rho
 -- name    : GlobalTheory.Mem.Col2.LevFun.f_eq_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:18.270813+00:00
 -- url     : https://prove2.me/theorems/b474efcc-f6f0-5c07-8413-8754d7a86846

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_89.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_isAdmissible_restrictTwistedToDivisor
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.isAdmissible_restrictTwistedToDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:33:15.367963+00:00
 -- url     : https://prove2.me/theorems/5d8932a4-1a84-56e2-8895-56a3e333953f

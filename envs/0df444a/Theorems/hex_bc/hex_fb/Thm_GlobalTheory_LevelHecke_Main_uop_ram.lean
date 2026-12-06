@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fb.Thm_GlobalTheory_LevelHecke_Main_uop_ram
 -- name    : GlobalTheory.LevelHecke.Main.uop_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:07:08.124435+00:00
 -- url     : https://prove2.me/theorems/bcfb6454-6498-5a63-87fa-1c350b5734d5

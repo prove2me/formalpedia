@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c6.Thm_GlobalTheory_PtEx_exists_lo_mono_up
 -- name    : GlobalTheory.PtEx.exists_lo_mono_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:26.229589+00:00
 -- url     : https://prove2.me/theorems/20c605a1-1af6-584c-9298-d465637399ca

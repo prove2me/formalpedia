@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f5.Thm_GlobalTheory_MomT_PtMoments_brk_per
 -- name    : GlobalTheory.MomT.PtMoments.brk_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:51:27.116538+00:00
 -- url     : https://prove2.me/theorems/50f5d7e1-cfa9-5f32-bcc8-b40bab165f11

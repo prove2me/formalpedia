@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_93.Thm_GlobalTheory_T_exists_int_weights_compatibleRootsOfUnity_levels
 -- name    : GlobalTheory.T.exists_int_weights_compatibleRootsOfUnity_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:20:31.410396+00:00
 -- url     : https://prove2.me/theorems/9993554c-e747-5f6d-a925-a3526a06d08f

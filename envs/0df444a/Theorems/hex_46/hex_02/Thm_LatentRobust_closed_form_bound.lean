@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_02.Thm_LatentRobust_closed_form_bound
 -- name    : LatentRobust.closed_form_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T03:21:31.757314+00:00
 -- url     : https://prove2.me/theorems/4602c4da-27a6-40d6-9718-042ce936269e

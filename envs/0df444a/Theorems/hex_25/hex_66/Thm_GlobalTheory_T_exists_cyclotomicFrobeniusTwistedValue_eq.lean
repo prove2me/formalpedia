@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_66.Thm_GlobalTheory_T_exists_cyclotomicFrobeniusTwistedValue_eq
 -- name    : GlobalTheory.T.exists_cyclotomicFrobeniusTwistedValue_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:23.937489+00:00
 -- url     : https://prove2.me/theorems/25668986-af92-55f6-8b27-3063443f4e32

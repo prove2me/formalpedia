@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0f.Thm_ErrBoundQG_ProxGrad_theorem_3_3_qg_to_eb
 -- name    : ErrBoundQG.ProxGrad.theorem_3_3_qg_to_eb
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:12:09.072361+00:00
 -- url     : https://prove2.me/theorems/0a0fb091-ab6d-43c7-acf8-3ccbcd1ffb92

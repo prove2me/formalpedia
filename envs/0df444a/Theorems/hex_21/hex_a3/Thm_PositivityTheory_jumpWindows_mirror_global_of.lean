@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a3.Thm_PositivityTheory_jumpWindows_mirror_global_of
 -- name    : PositivityTheory.jumpWindows.mirror_global_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:22:03.396805+00:00
 -- url     : https://prove2.me/theorems/21a36667-ad37-50e9-a4f3-15aa0ab7e77d

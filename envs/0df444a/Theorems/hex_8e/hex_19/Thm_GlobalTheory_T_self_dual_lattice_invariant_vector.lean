@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_GlobalTheory_T_self_dual_lattice_invariant_vector
 -- name    : GlobalTheory.T.self_dual_lattice_invariant_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:53.151156+00:00
 -- url     : https://prove2.me/theorems/8e19fe87-1d36-523a-8b7c-89c6c234bd9e

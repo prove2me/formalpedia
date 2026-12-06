@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_77.Thm_GlobalTheory_HeckeModel_heckeOn_mem_goodPart
 -- name    : GlobalTheory.HeckeModel.heckeOn_mem_goodPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:11.76053+00:00
 -- url     : https://prove2.me/theorems/b777b2f4-d5d0-5761-8370-4bb8b8d59948

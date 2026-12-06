@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2c.Thm_GlobalTheory_RowTieRead_rowChain_intertwiner_top_second
 -- name    : GlobalTheory.RowTieRead.rowChain_intertwiner_top_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:48:13.222511+00:00
 -- url     : https://prove2.me/theorems/5d2cfe3c-c657-5f12-9f47-b38849ab4141

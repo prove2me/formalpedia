@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c4.Thm_GlobalTheory_CompanionTheory_MoveCell_move_of_unitCrit
 -- name    : GlobalTheory.CompanionTheory.MoveCell.move_of_unitCrit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:00:36.702581+00:00
 -- url     : https://prove2.me/theorems/72c4ea89-cd53-5ac3-b796-69183b9e73c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_79.Thm_GlobalTheory_T_sphericalDoublingSection_graph_diagonal_eq
 -- name    : GlobalTheory.T.sphericalDoublingSection_graph_diagonal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:58:11.474767+00:00
 -- url     : https://prove2.me/theorems/ff79d52b-88ad-5b63-9e28-e05a9dc8b530

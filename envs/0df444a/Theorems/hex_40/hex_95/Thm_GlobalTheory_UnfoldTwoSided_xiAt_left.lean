@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_95.Thm_GlobalTheory_UnfoldTwoSided_xiAt_left
 -- name    : GlobalTheory.UnfoldTwoSided.xiAt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:19.426183+00:00
 -- url     : https://prove2.me/theorems/409588cb-6521-56ce-b474-cef228dd906e

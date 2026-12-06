@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2e.Thm_GlobalTheory_PrimIn_principalLevel_rows_bijective_of_parts
 -- name    : GlobalTheory.PrimIn.principalLevel_rows_bijective_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:27:36.110613+00:00
 -- url     : https://prove2.me/theorems/892ea81f-1a3b-56c2-a9c7-617a293d1495

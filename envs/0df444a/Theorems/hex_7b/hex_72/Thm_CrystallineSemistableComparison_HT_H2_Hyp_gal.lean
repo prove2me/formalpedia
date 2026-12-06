@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_72.Thm_CrystallineSemistableComparison_HT_H2_Hyp_gal
 -- name    : CrystallineSemistableComparison.HT.H2.Hyp.gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:49:49.361698+00:00
 -- url     : https://prove2.me/theorems/7b724fd8-6a51-57a6-8d6e-596a0870a588

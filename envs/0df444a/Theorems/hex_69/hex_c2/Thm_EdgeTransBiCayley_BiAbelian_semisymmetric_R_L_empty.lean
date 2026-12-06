@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c2.Thm_EdgeTransBiCayley_BiAbelian_semisymmetric_R_L_empty
 -- name    : EdgeTransBiCayley.BiAbelian.semisymmetric_R_L_empty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:36:38.191775+00:00
 -- url     : https://prove2.me/theorems/69c278c8-d59b-46be-84a7-ac27e23e3e22

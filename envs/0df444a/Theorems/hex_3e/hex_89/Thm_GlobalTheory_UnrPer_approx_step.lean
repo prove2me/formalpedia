@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_89.Thm_GlobalTheory_UnrPer_approx_step
 -- name    : GlobalTheory.UnrPer.approx_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:15.126485+00:00
 -- url     : https://prove2.me/theorems/3e8994f1-ef8d-5129-914f-f06c5685b5fb

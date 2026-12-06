@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_GlobalTheory_CompanionTheory_GE_FormalShift_algebraMap_overPre
 -- name    : GlobalTheory.CompanionTheory.GE.FormalShift.algebraMap_overPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:53.404289+00:00
 -- url     : https://prove2.me/theorems/341984a7-1a25-5691-b2e0-a26935195890

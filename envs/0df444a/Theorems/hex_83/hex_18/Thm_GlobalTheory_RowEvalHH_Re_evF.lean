@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_18.Thm_GlobalTheory_RowEvalHH_Re_evF
 -- name    : GlobalTheory.RowEvalHH.Re_evF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:53.677307+00:00
 -- url     : https://prove2.me/theorems/8318e462-0dd0-5c85-bd6c-584b83c99ae6

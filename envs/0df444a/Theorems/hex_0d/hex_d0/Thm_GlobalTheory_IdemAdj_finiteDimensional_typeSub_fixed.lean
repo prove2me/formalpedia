@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d0.Thm_GlobalTheory_IdemAdj_finiteDimensional_typeSub_fixed
 -- name    : GlobalTheory.IdemAdj.finiteDimensional_typeSub_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:45.432766+00:00
 -- url     : https://prove2.me/theorems/0dd0936b-3522-50b5-a130-da1ad6196164

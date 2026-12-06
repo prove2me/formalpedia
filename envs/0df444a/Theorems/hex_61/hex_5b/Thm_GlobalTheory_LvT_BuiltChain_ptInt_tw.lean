@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5b.Thm_GlobalTheory_LvT_BuiltChain_ptInt_tw
 -- name    : GlobalTheory.LvT.BuiltChain.ptInt_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:16:20.118654+00:00
 -- url     : https://prove2.me/theorems/615bfd1a-08cc-55c2-8790-60aa01a40037

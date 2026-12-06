@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a1.Thm_GlobalTheory_T_exists_coeff_bound_of_linearIndependent_sections
 -- name    : GlobalTheory.T.exists_coeff_bound_of_linearIndependent_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:37.63579+00:00
 -- url     : https://prove2.me/theorems/25a119a1-6718-5583-b9cd-56023701b55a

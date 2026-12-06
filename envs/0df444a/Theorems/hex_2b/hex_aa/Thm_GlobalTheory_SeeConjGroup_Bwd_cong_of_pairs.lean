@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_aa.Thm_GlobalTheory_SeeConjGroup_Bwd_cong_of_pairs
 -- name    : GlobalTheory.SeeConjGroup.Bwd.cong_of_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:30.227554+00:00
 -- url     : https://prove2.me/theorems/2baaa4b1-5447-5f8e-b670-13f3eca71441

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_14.Thm_GlobalTheory_T_transvectionSubgroup_cocompact_haar_fundamentalDomain
 -- name    : GlobalTheory.T.transvectionSubgroup_cocompact_haar_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:42.616832+00:00
 -- url     : https://prove2.me/theorems/37147e6e-55be-59b9-97e9-511cc788f437

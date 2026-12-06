@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_34.Thm_PI_OmVd_omVBadT_of_stepsX
 -- name    : PI.OmVd.omVBadT_of_stepsX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:31.139757+00:00
 -- url     : https://prove2.me/theorems/35345cb6-0178-5536-acf5-0bfb2a2f24aa

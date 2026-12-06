@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c3.Thm_RootFieldNumerics_Un_unif_of
 -- name    : RootFieldNumerics.Un.unif_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:40.095055+00:00
 -- url     : https://prove2.me/theorems/d6c3a3ef-4931-5ab7-bffc-65e080358732

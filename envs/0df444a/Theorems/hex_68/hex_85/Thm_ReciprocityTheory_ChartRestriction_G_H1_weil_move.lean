@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_85.Thm_ReciprocityTheory_ChartRestriction_G_H1_weil_move
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.weil_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:31:06.044991+00:00
 -- url     : https://prove2.me/theorems/6885ce88-0623-4907-8390-2c049beea621

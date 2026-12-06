@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d1.Thm_GlobalTheory_NL_HerrClassUniq_class_of_values
 -- name    : GlobalTheory.NL.HerrClassUniq.class_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:37:40.289723+00:00
 -- url     : https://prove2.me/theorems/e3d12303-d108-5d22-be42-5cf1e71a3525

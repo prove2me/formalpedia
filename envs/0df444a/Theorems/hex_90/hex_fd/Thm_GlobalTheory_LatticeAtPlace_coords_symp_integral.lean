@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fd.Thm_GlobalTheory_LatticeAtPlace_coords_symp_integral
 -- name    : GlobalTheory.LatticeAtPlace.coords_symp_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:14.645268+00:00
 -- url     : https://prove2.me/theorems/90fdca1b-edee-5890-a8d5-01d08a25d558

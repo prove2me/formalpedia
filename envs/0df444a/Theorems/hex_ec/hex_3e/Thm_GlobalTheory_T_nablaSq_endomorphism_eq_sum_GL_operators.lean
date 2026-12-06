@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3e.Thm_GlobalTheory_T_nablaSq_endomorphism_eq_sum_GL_operators
 -- name    : GlobalTheory.T.nablaSq_endomorphism_eq_sum_GL_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:23.526742+00:00
 -- url     : https://prove2.me/theorems/ec3e51a0-e878-53b5-aee4-194ba31a72de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_76.Thm_GlobalTheory_T_exists_goodThetaObjectEmbeddingData
 -- name    : GlobalTheory.T.exists_goodThetaObjectEmbeddingData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:26.429857+00:00
 -- url     : https://prove2.me/theorems/3f769c6b-df0a-5acb-b0a8-e089e0de872a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_81.Thm_GlobalTheory_PDivGroup_dual_lie_exists_eval_mod_pow
 -- name    : GlobalTheory.PDivGroup.dual_lie_exists_eval_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:59.072794+00:00
 -- url     : https://prove2.me/theorems/698103ac-be8b-51d6-b975-0903dfb9d229

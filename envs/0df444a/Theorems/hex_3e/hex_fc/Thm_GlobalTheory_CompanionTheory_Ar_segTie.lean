@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_segTie
 -- name    : GlobalTheory.CompanionTheory.Ar.segTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:18.433369+00:00
 -- url     : https://prove2.me/theorems/3efc2eef-0397-595b-b44e-ecdd89993d11

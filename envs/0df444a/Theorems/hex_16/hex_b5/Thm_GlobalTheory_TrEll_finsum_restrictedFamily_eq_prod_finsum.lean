@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b5.Thm_GlobalTheory_TrEll_finsum_restrictedFamily_eq_prod_finsum
 -- name    : GlobalTheory.TrEll.finsum_restrictedFamily_eq_prod_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:15.305218+00:00
 -- url     : https://prove2.me/theorems/16b522fc-69da-5d38-ad51-023ea28a0080

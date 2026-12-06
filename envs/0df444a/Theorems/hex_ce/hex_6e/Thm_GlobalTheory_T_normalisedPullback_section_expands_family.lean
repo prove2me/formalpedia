@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6e.Thm_GlobalTheory_T_normalisedPullback_section_expands_family
 -- name    : GlobalTheory.T.normalisedPullback_section_expands_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:14:28.478233+00:00
 -- url     : https://prove2.me/theorems/ce6ed310-f08c-52c0-9881-35a9adb6f512

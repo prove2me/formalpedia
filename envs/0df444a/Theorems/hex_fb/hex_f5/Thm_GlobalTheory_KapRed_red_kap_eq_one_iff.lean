@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f5.Thm_GlobalTheory_KapRed_red_kap_eq_one_iff
 -- name    : GlobalTheory.KapRed.red_kap_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:51.612178+00:00
 -- url     : https://prove2.me/theorems/fbf535f4-fe9a-5882-94ee-919b79991731

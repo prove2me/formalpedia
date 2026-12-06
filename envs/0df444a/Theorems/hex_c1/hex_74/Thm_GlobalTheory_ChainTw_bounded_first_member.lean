@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_74.Thm_GlobalTheory_ChainTw_bounded_first_member
 -- name    : GlobalTheory.ChainTw.bounded_first_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:24.860717+00:00
 -- url     : https://prove2.me/theorems/c1749713-33fb-5651-8f88-20829b7b2bd2

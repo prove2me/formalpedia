@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8c.Thm_GlobalTheory_ExpFrame_Tests_not_crysWith_cyc
 -- name    : GlobalTheory.ExpFrame.Tests.not_crysWith_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:49.354324+00:00
 -- url     : https://prove2.me/theorems/c18cafbe-45b0-510e-bfd7-32b1d28b35b3

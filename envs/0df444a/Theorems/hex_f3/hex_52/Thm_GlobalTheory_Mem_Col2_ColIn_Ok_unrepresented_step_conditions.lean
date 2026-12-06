@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_52.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_unrepresented_step_conditions
 -- name    : GlobalTheory.Mem.Col2.ColIn.Ok.unrepresented_step_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:59:00.134105+00:00
 -- url     : https://prove2.me/theorems/f3521fba-8986-57b8-9834-978aec7d815c

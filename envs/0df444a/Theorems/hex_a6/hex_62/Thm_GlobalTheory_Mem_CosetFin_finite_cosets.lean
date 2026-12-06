@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_62.Thm_GlobalTheory_Mem_CosetFin_finite_cosets
 -- name    : GlobalTheory.Mem.CosetFin.finite_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:00.711811+00:00
 -- url     : https://prove2.me/theorems/a66296f2-2fe2-5205-9780-f78d157df3e8

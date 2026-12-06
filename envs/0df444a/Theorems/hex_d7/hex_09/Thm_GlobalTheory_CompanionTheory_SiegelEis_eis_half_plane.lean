@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_09.Thm_GlobalTheory_CompanionTheory_SiegelEis_eis_half_plane
 -- name    : GlobalTheory.CompanionTheory.SiegelEis.eis_half_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:43:24.858346+00:00
 -- url     : https://prove2.me/theorems/d709cf71-27d2-5c3f-bee9-866b430afc51

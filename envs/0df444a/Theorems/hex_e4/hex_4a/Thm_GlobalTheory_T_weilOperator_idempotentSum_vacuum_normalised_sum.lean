@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4a.Thm_GlobalTheory_T_weilOperator_idempotentSum_vacuum_normalised_sum
 -- name    : GlobalTheory.T.weilOperator_idempotentSum_vacuum_normalised_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:52:47.241201+00:00
 -- url     : https://prove2.me/theorems/e44a8bee-1216-52ed-aa36-ccf8514bf42c

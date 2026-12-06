@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6a.Thm_GlobalTheory_T_hermitian_lattice_invariant_under_level
 -- name    : GlobalTheory.T.hermitian_lattice_invariant_under_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:45.29883+00:00
 -- url     : https://prove2.me/theorems/c06aec7c-0b2d-599d-8165-3add5dd59d83

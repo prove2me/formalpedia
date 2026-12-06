@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_80.Thm_GlobalTheory_EulerTw_Comm_prjG_prjG
 -- name    : GlobalTheory.EulerTw.Comm.prjG_prjG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:30.209313+00:00
 -- url     : https://prove2.me/theorems/da80a041-3605-5e8f-8e06-4736d7c89606

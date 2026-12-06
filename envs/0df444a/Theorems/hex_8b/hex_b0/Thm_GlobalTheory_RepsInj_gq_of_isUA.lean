@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b0.Thm_GlobalTheory_RepsInj_gq_of_isUA
 -- name    : GlobalTheory.RepsInj.gq_of_isUA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:56:50.165565+00:00
 -- url     : https://prove2.me/theorems/8bb0b969-4e27-59c3-958a-9dabfaf651f2

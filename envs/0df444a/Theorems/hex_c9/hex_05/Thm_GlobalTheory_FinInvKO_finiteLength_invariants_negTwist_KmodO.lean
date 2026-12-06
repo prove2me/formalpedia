@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_05.Thm_GlobalTheory_FinInvKO_finiteLength_invariants_negTwist_KmodO
 -- name    : GlobalTheory.FinInvKO.finiteLength_invariants_negTwist_KmodO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:08:42.58966+00:00
 -- url     : https://prove2.me/theorems/c9057464-3f5d-52a1-9b75-dc456c71531a

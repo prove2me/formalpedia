@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_81.Thm_GlobalTheory_T_hermitian_orbit_unique_lattice_integral_frames
 -- name    : GlobalTheory.T.hermitian_orbit_unique_lattice_integral_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:04:33.672434+00:00
 -- url     : https://prove2.me/theorems/468195da-d662-53ab-9045-d4512d621f29

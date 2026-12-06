@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_28.Thm_GlobalTheory_T_exists_metricData_cmPoint_complexEmbedding
 -- name    : GlobalTheory.T.exists_metricData_cmPoint_complexEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:54.888081+00:00
 -- url     : https://prove2.me/theorems/3c28a064-4766-5612-aac2-27e903132176

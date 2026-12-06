@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9b.Thm_GlobalTheory_SmallRootCl_not_root
 -- name    : GlobalTheory.SmallRootCl.not_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:25.31517+00:00
 -- url     : https://prove2.me/theorems/969b7f2a-f3ed-55b3-8203-d9fb403ff7d1

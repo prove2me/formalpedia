@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_26.Thm_GlobalTheory_modelsSt_of_semistableReduction
 -- name    : GlobalTheory.modelsSt_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:46.232851+00:00
 -- url     : https://prove2.me/theorems/8926a999-40f0-506a-b195-adee5302e52f

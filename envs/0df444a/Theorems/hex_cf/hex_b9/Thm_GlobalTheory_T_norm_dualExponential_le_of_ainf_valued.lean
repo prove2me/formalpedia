@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b9.Thm_GlobalTheory_T_norm_dualExponential_le_of_ainf_valued
 -- name    : GlobalTheory.T.norm_dualExponential_le_of_ainf_valued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:34.290104+00:00
 -- url     : https://prove2.me/theorems/cfb99496-cd03-5421-9e14-887bcacbd2f3

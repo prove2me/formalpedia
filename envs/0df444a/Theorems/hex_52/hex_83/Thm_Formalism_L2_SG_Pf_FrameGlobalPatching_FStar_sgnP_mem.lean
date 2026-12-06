@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_83.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_sgnP_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.sgnP_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:00.548029+00:00
 -- url     : https://prove2.me/theorems/5283d673-4b2b-5dcf-a210-d42f354338e1

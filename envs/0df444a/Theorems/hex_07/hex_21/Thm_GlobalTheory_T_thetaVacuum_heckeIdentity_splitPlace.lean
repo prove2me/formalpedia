@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_21.Thm_GlobalTheory_T_thetaVacuum_heckeIdentity_splitPlace
 -- name    : GlobalTheory.T.thetaVacuum_heckeIdentity_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:02:50.148619+00:00
 -- url     : https://prove2.me/theorems/07216d2e-f519-5236-a611-a87fc0c775e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d7.Thm_GlobalTheory_DownLift_Params_exists_param_part
 -- name    : GlobalTheory.DownLift.Params.exists_param_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:43:05.835633+00:00
 -- url     : https://prove2.me/theorems/28d7a5fb-1e52-5c7d-bca4-cec75abdcce7

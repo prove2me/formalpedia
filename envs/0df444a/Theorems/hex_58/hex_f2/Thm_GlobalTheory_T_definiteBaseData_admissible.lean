@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f2.Thm_GlobalTheory_T_definiteBaseData_admissible
 -- name    : GlobalTheory.T.definiteBaseData_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:14:57.804697+00:00
 -- url     : https://prove2.me/theorems/58f29ef5-955c-5b15-bc55-8e20f72f3441

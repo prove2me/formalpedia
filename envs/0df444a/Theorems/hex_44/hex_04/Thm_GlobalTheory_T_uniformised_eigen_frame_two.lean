@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_04.Thm_GlobalTheory_T_uniformised_eigen_frame_two
 -- name    : GlobalTheory.T.uniformised_eigen_frame_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:05.392827+00:00
 -- url     : https://prove2.me/theorems/4404d327-40b6-5baa-b8c4-018c407ca4d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_97.Thm_GroundTheory_Arith_SchemeCoh_finite_H_of_isProper
 -- name    : GroundTheory.Arith.SchemeCoh.finite_H_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:20:12.720516+00:00
 -- url     : https://prove2.me/theorems/98974c0a-6427-5727-8ea5-3c00da69a77c

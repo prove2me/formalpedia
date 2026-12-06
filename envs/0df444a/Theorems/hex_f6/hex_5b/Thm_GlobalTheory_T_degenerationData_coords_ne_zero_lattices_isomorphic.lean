@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5b.Thm_GlobalTheory_T_degenerationData_coords_ne_zero_lattices_isomorphic
 -- name    : GlobalTheory.T.degenerationData_coords_ne_zero_lattices_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:36:27.810493+00:00
 -- url     : https://prove2.me/theorems/f65be858-cfb1-5958-adf9-b4f1370716c0

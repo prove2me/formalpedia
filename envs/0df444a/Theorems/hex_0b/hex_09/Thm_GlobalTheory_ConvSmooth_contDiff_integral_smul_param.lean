@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_09.Thm_GlobalTheory_ConvSmooth_contDiff_integral_smul_param
 -- name    : GlobalTheory.ConvSmooth.contDiff_integral_smul_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:18.625181+00:00
 -- url     : https://prove2.me/theorems/0b09b5de-e13d-5cc0-905d-7b2400c5213c

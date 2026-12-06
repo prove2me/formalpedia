@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0a.Thm_GlobalTheory_T_exists_moduli_prime_power_fullLevel
 -- name    : GlobalTheory.T.exists_moduli_prime_power_fullLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:44:59.128298+00:00
 -- url     : https://prove2.me/theorems/000a56a2-7618-5257-aa33-7cd989d966a3

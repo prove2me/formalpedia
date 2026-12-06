@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_76.Thm_GlobalTheory_Shares_DivOne_inAt_iffG
 -- name    : GlobalTheory.Shares.DivOne.inAt_iffG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:36.352159+00:00
 -- url     : https://prove2.me/theorems/83766c47-30ac-5904-9b59-30ef390a3cfb

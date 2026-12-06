@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a2.Thm_GlobalTheory_Mem_Col2_OneLevel_pt_exists
 -- name    : GlobalTheory.Mem.Col2.OneLevel.pt_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:43:10.101674+00:00
 -- url     : https://prove2.me/theorems/a4a29ef6-242c-58fa-9c34-c98a02474a78

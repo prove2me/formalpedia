@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_bd.Thm_GlobalTheory_HolDict_ZDecay_holFn_eq_zero
 -- name    : GlobalTheory.HolDict.ZDecay.holFn_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:20.584315+00:00
 -- url     : https://prove2.me/theorems/18bde4fb-9973-549f-98b7-21b865d4523d

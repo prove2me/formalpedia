@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d2.Thm_GlobalTheory_ThK_Dbl_Dense_cont_evI
 -- name    : GlobalTheory.ThK.Dbl.Dense.cont_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:57.466503+00:00
 -- url     : https://prove2.me/theorems/b8d2139f-8a53-5c4c-9d5e-a0cca20cf305

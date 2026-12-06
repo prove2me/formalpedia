@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b5.Thm_GlobalTheory_T_elliptic_estimate_word_le_onePlusLaplacian_pow
 -- name    : GlobalTheory.T.elliptic_estimate_word_le_onePlusLaplacian_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:07:35.004597+00:00
 -- url     : https://prove2.me/theorems/8fb5cdb7-fc8b-5122-ad69-0a236417f144

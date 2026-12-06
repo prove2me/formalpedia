@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_79.Thm_GlobalTheory_AlgWtF_DDHw_dd_hw_unique
 -- name    : GlobalTheory.AlgWtF.DDHw.dd_hw_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:07.720187+00:00
 -- url     : https://prove2.me/theorems/1e793824-359d-5b47-986a-c2547bf824e6

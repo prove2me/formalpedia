@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8c.Thm_Gp91_GlobalTheory_be_apply_isBes
 -- name    : Gp91.GlobalTheory.be_apply_isBes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:15.995192+00:00
 -- url     : https://prove2.me/theorems/1e8c97c7-84ec-5555-891b-16e0396bbbb2

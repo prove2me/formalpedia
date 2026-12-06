@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ce.Thm_GlobalTheory_SmulMemOfSpan_exists_smul_mem_lattice
 -- name    : GlobalTheory.SmulMemOfSpan.exists_smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:59:16.402207+00:00
 -- url     : https://prove2.me/theorems/5cce05dd-a46e-53c9-86c9-950e1cbc7ca0

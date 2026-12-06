@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d9.Thm_GlobalTheory_ConjRefChar_exists_conj
 -- name    : GlobalTheory.ConjRefChar.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:08.031165+00:00
 -- url     : https://prove2.me/theorems/c8d9c4ba-93a8-54c2-a271-18966404b9cc

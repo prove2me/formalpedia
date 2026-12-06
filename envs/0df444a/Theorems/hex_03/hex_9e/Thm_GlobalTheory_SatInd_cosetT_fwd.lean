@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9e.Thm_GlobalTheory_SatInd_cosetT_fwd
 -- name    : GlobalTheory.SatInd.cosetT_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:42.983959+00:00
 -- url     : https://prove2.me/theorems/039e0636-0a06-5861-935c-29a37cc2f575

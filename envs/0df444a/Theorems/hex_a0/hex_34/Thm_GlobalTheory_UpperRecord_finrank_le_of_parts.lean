@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_34.Thm_GlobalTheory_UpperRecord_finrank_le_of_parts
 -- name    : GlobalTheory.UpperRecord.finrank_le_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:59.525414+00:00
 -- url     : https://prove2.me/theorems/a034f3b6-348e-5108-9fcf-2e3e20c76653

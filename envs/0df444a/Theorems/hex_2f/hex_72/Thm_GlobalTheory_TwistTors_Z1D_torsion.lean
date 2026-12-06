@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_72.Thm_GlobalTheory_TwistTors_Z1D_torsion
 -- name    : GlobalTheory.TwistTors.Z1D_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:29.418216+00:00
 -- url     : https://prove2.me/theorems/2f72dd7b-dc08-59d6-ad7b-f4dd7d7090fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dc.Thm_LatentRobust_pinv_sqrt_opNorm
 -- name    : LatentRobust.pinv_sqrt_opNorm
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T03:19:53.516759+00:00
 -- url     : https://prove2.me/theorems/dedcd477-e965-4fd6-a8f6-56061552a7be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_eb.Thm_CrystallineSemistableComparison_HT_firstChern_cocycle_all_levels
 -- name    : CrystallineSemistableComparison.HT.firstChern_cocycle_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:55:14.063643+00:00
 -- url     : https://prove2.me/theorems/0eeb137c-98d3-5dc6-8b7c-03e2f8f4b596

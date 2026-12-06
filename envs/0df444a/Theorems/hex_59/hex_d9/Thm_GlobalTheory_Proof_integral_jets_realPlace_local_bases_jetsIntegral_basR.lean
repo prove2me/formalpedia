@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d9.Thm_GlobalTheory_Proof_integral_jets_realPlace_local_bases_jetsIntegral_basR
 -- name    : GlobalTheory.Proof.integral_jets_realPlace_local_bases.jetsIntegral_basR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:54.793544+00:00
 -- url     : https://prove2.me/theorems/59d993b9-9148-5bb2-a73c-d3e4afeb5d55

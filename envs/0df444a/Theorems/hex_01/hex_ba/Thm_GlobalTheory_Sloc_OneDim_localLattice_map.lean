@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ba.Thm_GlobalTheory_Sloc_OneDim_localLattice_map
 -- name    : GlobalTheory.Sloc.OneDim.localLattice_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:43.287292+00:00
 -- url     : https://prove2.me/theorems/01ba1cb9-ae68-55f5-9b17-6115e8b80fc1

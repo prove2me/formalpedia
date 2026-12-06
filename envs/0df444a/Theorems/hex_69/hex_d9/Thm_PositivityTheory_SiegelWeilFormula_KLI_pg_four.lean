@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d9.Thm_PositivityTheory_SiegelWeilFormula_KLI_pg_four
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.pg_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:00:33.599478+00:00
 -- url     : https://prove2.me/theorems/69d932bf-3d14-526e-8020-e459774b5f01

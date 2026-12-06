@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2d.Thm_GlobalTheory_SymBridge_PsiStep_reduction_natCast_eq_zero
 -- name    : GlobalTheory.SymBridge.PsiStep.reduction_natCast_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:12.507849+00:00
 -- url     : https://prove2.me/theorems/682d759b-1075-5a07-b15b-3aa327127c92

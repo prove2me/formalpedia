@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2b.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_ramified_lattice_of_free_model
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:27:49.70438+00:00
 -- url     : https://prove2.me/theorems/002b8333-4302-5e6c-905d-fd115d2bb453

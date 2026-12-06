@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8a.Thm_GlobalTheory_RowPar_parOf_tame
 -- name    : GlobalTheory.RowPar.parOf_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:57.316271+00:00
 -- url     : https://prove2.me/theorems/f68a048c-84f7-5fcb-8d6c-1db3097056fb

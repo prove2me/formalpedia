@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b4.Thm_Formalism_FourierDecayAlt_P_PartialBesselProperness_uwG_locSupp
 -- name    : Formalism.FourierDecayAlt.P.PartialBesselProperness.uwG_locSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:52:09.973038+00:00
 -- url     : https://prove2.me/theorems/11b45e5e-16ac-52a2-b3d0-ee3ce932f858

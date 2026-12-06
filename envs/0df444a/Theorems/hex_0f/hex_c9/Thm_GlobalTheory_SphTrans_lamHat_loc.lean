@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c9.Thm_GlobalTheory_SphTrans_lamHat_loc
 -- name    : GlobalTheory.SphTrans.lamHat_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:55.435389+00:00
 -- url     : https://prove2.me/theorems/0fc9895d-fb85-5bc2-a30e-1ed57bc7337a

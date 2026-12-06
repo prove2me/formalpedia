@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e5.Thm_GlobalTheory_FlatTors_TorsMapExists_exists_isTorsMap
 -- name    : GlobalTheory.FlatTors.TorsMapExists.exists_isTorsMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:04:08.077296+00:00
 -- url     : https://prove2.me/theorems/bce57ac5-84b2-5238-9abf-d581cda8959b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_16.Thm_GlobalTheory_AnRead_topInt_baseChange
 -- name    : GlobalTheory.AnRead.topInt_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:22.793092+00:00
 -- url     : https://prove2.me/theorems/cb16e285-554b-51b7-9175-c543ccc682b4

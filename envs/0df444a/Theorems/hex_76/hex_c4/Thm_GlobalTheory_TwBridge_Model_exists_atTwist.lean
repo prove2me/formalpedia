@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c4.Thm_GlobalTheory_TwBridge_Model_exists_atTwist
 -- name    : GlobalTheory.TwBridge.Model.exists_atTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:20:02.39621+00:00
 -- url     : https://prove2.me/theorems/76c481b2-09e7-5ed4-b761-7529bb87c62a

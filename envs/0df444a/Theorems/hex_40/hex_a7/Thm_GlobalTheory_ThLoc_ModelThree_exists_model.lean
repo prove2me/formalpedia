@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a7.Thm_GlobalTheory_ThLoc_ModelThree_exists_model
 -- name    : GlobalTheory.ThLoc.ModelThree.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:17.849811+00:00
 -- url     : https://prove2.me/theorems/40a75379-76e6-5d40-a607-f47d943bd7f8

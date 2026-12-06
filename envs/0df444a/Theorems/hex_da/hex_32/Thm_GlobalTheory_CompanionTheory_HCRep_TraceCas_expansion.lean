@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_32.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_expansion
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:45.352805+00:00
 -- url     : https://prove2.me/theorems/da32c1fc-79b1-5735-8bb3-a156ba986b88

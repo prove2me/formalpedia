@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_95.Thm_GlobalTheory_IdTorus_exists_continuous_isIdTorusElt
 -- name    : GlobalTheory.IdTorus.exists_continuous_isIdTorusElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:43.675493+00:00
 -- url     : https://prove2.me/theorems/5d958c54-da76-579c-b351-fb3aa2782179

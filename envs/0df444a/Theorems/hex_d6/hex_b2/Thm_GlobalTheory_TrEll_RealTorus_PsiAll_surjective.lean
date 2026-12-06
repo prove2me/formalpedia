@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b2.Thm_GlobalTheory_TrEll_RealTorus_PsiAll_surjective
 -- name    : GlobalTheory.TrEll.RealTorus.PsiAll_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:52.49525+00:00
 -- url     : https://prove2.me/theorems/d6b2f788-f9bf-5e0f-8fec-a74ee3e79cc5

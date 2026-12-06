@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_aa.Thm_GlobalTheory_SplitHeckeLabel_split_ops
 -- name    : GlobalTheory.SplitHeckeLabel.split_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:35:17.089222+00:00
 -- url     : https://prove2.me/theorems/f0aa3be0-a255-5304-b217-199b11b3ce06

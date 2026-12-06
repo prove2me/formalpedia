@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3c.Thm_GlobalTheory_CompanionTheory_GE_TwGen_le_of_genSub_le
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.le_of_genSub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:00.442383+00:00
 -- url     : https://prove2.me/theorems/b13ce475-c247-57d7-b343-4ab6cee1a34a

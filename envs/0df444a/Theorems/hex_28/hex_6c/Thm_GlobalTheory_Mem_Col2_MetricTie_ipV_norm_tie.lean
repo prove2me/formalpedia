@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6c.Thm_GlobalTheory_Mem_Col2_MetricTie_ipV_norm_tie
 -- name    : GlobalTheory.Mem.Col2.MetricTie.ipV_norm_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:12.873667+00:00
 -- url     : https://prove2.me/theorems/286c8812-c670-59af-ad22-ea76d4715f7d

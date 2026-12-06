@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ae.Thm_GlobalTheory_InertExchange_exists_pow_smul_le_of_localization_eq
 -- name    : GlobalTheory.InertExchange.exists_pow_smul_le_of_localization_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:09:44.894092+00:00
 -- url     : https://prove2.me/theorems/b8ae4659-c85f-534d-9281-0a20e784ee28

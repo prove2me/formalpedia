@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_44.Thm_GlobalTheory_T_theta_rank_submodule_chain_bounded
 -- name    : GlobalTheory.T.theta_rank_submodule_chain_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:05:27.604971+00:00
 -- url     : https://prove2.me/theorems/c1441bba-e43c-5e57-9480-43aaf459aece

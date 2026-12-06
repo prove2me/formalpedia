@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a3.Thm_GlobalTheory_EnvCommLie_comm_of_transl
 -- name    : GlobalTheory.EnvCommLie.comm_of_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:00.057488+00:00
 -- url     : https://prove2.me/theorems/42a3433f-a10c-5037-a0b2-5aa887b4e2b1

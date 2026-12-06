@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3b.Thm_GlobalTheory_T_harrisTaylor_relDim_and_diagonal_isLineBundle
 -- name    : GlobalTheory.T.harrisTaylor_relDim_and_diagonal_isLineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:57:06.043682+00:00
 -- url     : https://prove2.me/theorems/4a3ba835-5bf5-5f6c-9a3b-8e46fa6857a7

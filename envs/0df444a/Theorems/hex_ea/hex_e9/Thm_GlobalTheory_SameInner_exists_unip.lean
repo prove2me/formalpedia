@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e9.Thm_GlobalTheory_SameInner_exists_unip
 -- name    : GlobalTheory.SameInner.exists_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:19.706982+00:00
 -- url     : https://prove2.me/theorems/eae9e022-3b16-5d1c-bc4e-7df36ab9ec4d

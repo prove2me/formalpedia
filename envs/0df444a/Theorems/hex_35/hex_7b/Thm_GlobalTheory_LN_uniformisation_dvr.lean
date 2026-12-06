@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7b.Thm_GlobalTheory_LN_uniformisation_dvr
 -- name    : GlobalTheory.LN.uniformisation_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:51.29508+00:00
 -- url     : https://prove2.me/theorems/357b462e-4c02-5d4b-97ff-da04b1c1d43e

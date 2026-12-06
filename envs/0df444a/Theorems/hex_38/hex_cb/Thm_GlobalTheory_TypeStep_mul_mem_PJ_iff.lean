@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cb.Thm_GlobalTheory_TypeStep_mul_mem_PJ_iff
 -- name    : GlobalTheory.TypeStep.mul_mem_PJ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:28.409707+00:00
 -- url     : https://prove2.me/theorems/38cbc672-eeda-5a84-8679-76ab666be536

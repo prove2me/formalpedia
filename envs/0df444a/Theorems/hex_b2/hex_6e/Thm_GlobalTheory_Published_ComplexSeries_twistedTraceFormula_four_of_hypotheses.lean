@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6e.Thm_GlobalTheory_Published_ComplexSeries_twistedTraceFormula_four_of_hypotheses
 -- name    : GlobalTheory.Published.ComplexSeries.twistedTraceFormula_four_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:18:46.475007+00:00
 -- url     : https://prove2.me/theorems/b26ebc8f-bace-538d-a833-946d5417aff6

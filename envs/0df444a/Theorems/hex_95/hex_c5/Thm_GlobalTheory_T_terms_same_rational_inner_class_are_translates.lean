@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c5.Thm_GlobalTheory_T_terms_same_rational_inner_class_are_translates
 -- name    : GlobalTheory.T.terms_same_rational_inner_class_are_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:28:39.857423+00:00
 -- url     : https://prove2.me/theorems/95c5bbbd-71be-55c9-8512-d2057d42e6ff

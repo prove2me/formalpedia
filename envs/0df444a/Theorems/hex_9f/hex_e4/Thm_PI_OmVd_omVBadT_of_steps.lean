@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e4.Thm_PI_OmVd_omVBadT_of_steps
 -- name    : PI.OmVd.omVBadT_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:28:52.371315+00:00
 -- url     : https://prove2.me/theorems/9fe4d9b8-443a-5033-9859-08f55c8f1781

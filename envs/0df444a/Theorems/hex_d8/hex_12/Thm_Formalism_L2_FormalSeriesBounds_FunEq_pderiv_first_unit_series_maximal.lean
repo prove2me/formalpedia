@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_12.Thm_Formalism_L2_FormalSeriesBounds_FunEq_pderiv_first_unit_series_maximal
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:35:32.010131+00:00
 -- url     : https://prove2.me/theorems/d81289b8-4017-502f-867e-d2f79c119d94

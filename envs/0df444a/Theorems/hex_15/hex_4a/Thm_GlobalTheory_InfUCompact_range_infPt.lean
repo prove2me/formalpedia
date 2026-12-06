@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4a.Thm_GlobalTheory_InfUCompact_range_infPt
 -- name    : GlobalTheory.InfUCompact.range_infPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:30.679535+00:00
 -- url     : https://prove2.me/theorems/154a3e8c-0570-54c8-a67f-d2c7db1c19d7

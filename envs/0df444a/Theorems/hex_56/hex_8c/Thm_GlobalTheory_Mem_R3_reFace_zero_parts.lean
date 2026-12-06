@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8c.Thm_GlobalTheory_Mem_R3_reFace_zero_parts
 -- name    : GlobalTheory.Mem.R3.reFace_zero_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:21:58.609909+00:00
 -- url     : https://prove2.me/theorems/568c936a-f4ba-5cf3-afc0-a87bb1333647

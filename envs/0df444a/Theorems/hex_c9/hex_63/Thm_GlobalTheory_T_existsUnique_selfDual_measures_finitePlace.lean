@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_63.Thm_GlobalTheory_T_existsUnique_selfDual_measures_finitePlace
 -- name    : GlobalTheory.T.existsUnique_selfDual_measures_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:14:54.879692+00:00
 -- url     : https://prove2.me/theorems/c9634af6-8648-54d4-8262-2b5ed1d2a222

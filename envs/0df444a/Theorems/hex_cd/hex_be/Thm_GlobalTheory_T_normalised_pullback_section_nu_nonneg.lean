@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_be.Thm_GlobalTheory_T_normalised_pullback_section_nu_nonneg
 -- name    : GlobalTheory.T.normalised_pullback_section_nu_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:38.122312+00:00
 -- url     : https://prove2.me/theorems/cdbe0238-1c46-55c4-822b-a82125caa7ce

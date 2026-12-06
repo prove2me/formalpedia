@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d9.Thm_GlobalTheory_VacFixInert_fixAll_inert
 -- name    : GlobalTheory.VacFixInert.fixAll_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:52:24.914021+00:00
 -- url     : https://prove2.me/theorems/b7d9b229-9253-55de-8b91-69a32e6ae577

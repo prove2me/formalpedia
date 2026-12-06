@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_45.Thm_GlobalTheory_T_downwardLevelMove_reaches_kernelLattice
 -- name    : GlobalTheory.T.downwardLevelMove_reaches_kernelLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:30.920575+00:00
 -- url     : https://prove2.me/theorems/4845b278-5c1e-5987-9ecc-be7a8bddf118

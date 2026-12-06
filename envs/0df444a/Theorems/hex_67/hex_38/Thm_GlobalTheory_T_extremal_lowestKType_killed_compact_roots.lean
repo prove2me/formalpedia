@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_38.Thm_GlobalTheory_T_extremal_lowestKType_killed_compact_roots
 -- name    : GlobalTheory.T.extremal_lowestKType_killed_compact_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:51.884205+00:00
 -- url     : https://prove2.me/theorems/67387414-7b31-57a2-9645-66e9481a899d

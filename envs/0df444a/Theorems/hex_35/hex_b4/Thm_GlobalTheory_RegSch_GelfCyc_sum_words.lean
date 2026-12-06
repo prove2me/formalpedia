@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b4.Thm_GlobalTheory_RegSch_GelfCyc_sum_words
 -- name    : GlobalTheory.RegSch.GelfCyc.sum_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:11.049052+00:00
 -- url     : https://prove2.me/theorems/35b41685-0c59-5fb5-90d2-2a1457e90d22

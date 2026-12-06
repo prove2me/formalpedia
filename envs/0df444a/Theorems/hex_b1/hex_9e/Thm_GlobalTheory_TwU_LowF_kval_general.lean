@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9e.Thm_GlobalTheory_TwU_LowF_kval_general
 -- name    : GlobalTheory.TwU.LowF.kval_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:00.628165+00:00
 -- url     : https://prove2.me/theorems/b19ed877-18b7-529a-a23f-7a2dc6d36e97

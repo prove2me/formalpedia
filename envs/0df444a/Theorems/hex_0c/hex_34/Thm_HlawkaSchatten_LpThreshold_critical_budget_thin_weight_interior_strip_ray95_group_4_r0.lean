@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_34.Thm_HlawkaSchatten_LpThreshold_critical_budget_thin_weight_interior_strip_ray95_group_4_r0
 -- name    : HlawkaSchatten.LpThreshold.critical_budget_thin_weight_interior_strip_ray95_group_4_r0
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-28T20:42:24.533858+00:00
 -- url     : https://prove2.me/theorems/0c34f755-aedb-59d7-99ad-afc65f50cab3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5a.Thm_GlobalTheory_T_primitiveSublattice_mean_count_bound
 -- name    : GlobalTheory.T.primitiveSublattice_mean_count_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:53.417159+00:00
 -- url     : https://prove2.me/theorems/c85a8d67-53ff-59d7-b76f-47e21afcb8a8

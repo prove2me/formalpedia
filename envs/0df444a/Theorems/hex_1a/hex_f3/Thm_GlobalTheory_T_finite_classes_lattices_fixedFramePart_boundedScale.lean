@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f3.Thm_GlobalTheory_T_finite_classes_lattices_fixedFramePart_boundedScale
 -- name    : GlobalTheory.T.finite_classes_lattices_fixedFramePart_boundedScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:31.648082+00:00
 -- url     : https://prove2.me/theorems/1af3ff30-5d69-57ef-94fb-90c9f811da27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6f.Thm_GlobalTheory_LKRes_ResSplit_Qr_span_pow
 -- name    : GlobalTheory.LKRes.ResSplit.Qr_span_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:47:21.353699+00:00
 -- url     : https://prove2.me/theorems/266f4943-b4fd-5546-9c34-174cb865fee4

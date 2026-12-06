@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cd.Thm_GlobalTheory_T_val_resultant_charpoly_shifted_unit_adjoinRoot
 -- name    : GlobalTheory.T.val_resultant_charpoly_shifted_unit_adjoinRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:03:40.216234+00:00
 -- url     : https://prove2.me/theorems/90cd082f-2b05-5f57-8af8-5255ef0c0649

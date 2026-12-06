@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5a.Thm_GlobalTheory_T_eisenstein_series_continuation
 -- name    : GlobalTheory.T.eisenstein_series_continuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:44.167104+00:00
 -- url     : https://prove2.me/theorems/055aa41d-c98b-5129-b177-7ab10f0644bd

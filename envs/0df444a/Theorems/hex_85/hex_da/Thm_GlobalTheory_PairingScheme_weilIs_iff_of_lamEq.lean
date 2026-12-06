@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_da.Thm_GlobalTheory_PairingScheme_weilIs_iff_of_lamEq
 -- name    : GlobalTheory.PairingScheme.weilIs_iff_of_lamEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:30:50.077517+00:00
 -- url     : https://prove2.me/theorems/85da4b41-5beb-52db-a697-33857c771cf5

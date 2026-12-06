@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_32.Thm_GlobalTheory_LevelHecke_UpDia_upAd_dia
 -- name    : GlobalTheory.LevelHecke.UpDia.upAd_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:52.040753+00:00
 -- url     : https://prove2.me/theorems/4232271f-c23c-5117-9998-1108ab9c2a20

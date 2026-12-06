@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_80.Thm_GlobalTheory_IntTerm_Term_Rep_generic_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.generic_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:10.431338+00:00
 -- url     : https://prove2.me/theorems/3f80655f-44da-58d1-b24f-77acae0f7e77

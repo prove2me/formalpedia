@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f2.Thm_GlobalTheory_T_exists_one_add_primePow_mul_not_rootOfUnity
 -- name    : GlobalTheory.T.exists_one_add_primePow_mul_not_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:24:51.272883+00:00
 -- url     : https://prove2.me/theorems/29f2d7ec-fad9-5e7d-85f8-2d01603abe17

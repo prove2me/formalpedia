@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_75.Thm_GlobalTheory_T_semiabelian_generic_fibre_polarization_iso
 -- name    : GlobalTheory.T.semiabelian_generic_fibre_polarization_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:30:53.762071+00:00
 -- url     : https://prove2.me/theorems/9675db03-40bd-5fef-ace5-791d6eea7c91

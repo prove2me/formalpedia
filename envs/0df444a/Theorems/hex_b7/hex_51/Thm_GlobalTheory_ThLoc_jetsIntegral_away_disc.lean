@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_51.Thm_GlobalTheory_ThLoc_jetsIntegral_away_disc
 -- name    : GlobalTheory.ThLoc.jetsIntegral_away_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:55:30.94547+00:00
 -- url     : https://prove2.me/theorems/b7512376-2e90-5fcd-a85f-988295eb57b6

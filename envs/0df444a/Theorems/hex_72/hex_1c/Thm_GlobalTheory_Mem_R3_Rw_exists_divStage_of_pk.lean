@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1c.Thm_GlobalTheory_Mem_R3_Rw_exists_divStage_of_pk
 -- name    : GlobalTheory.Mem.R3.Rw.exists_divStage_of_pk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:37:36.710321+00:00
 -- url     : https://prove2.me/theorems/721c2e95-e733-524e-85bc-5ff9107b39b4

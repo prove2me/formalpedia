@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d8.Thm_CrystallineSemistableComparison_Onto_surj_of_core
 -- name    : CrystallineSemistableComparison.Onto.surj_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:48:01.157394+00:00
 -- url     : https://prove2.me/theorems/ead8b102-c4e1-59c2-84a2-8f3f7645d832

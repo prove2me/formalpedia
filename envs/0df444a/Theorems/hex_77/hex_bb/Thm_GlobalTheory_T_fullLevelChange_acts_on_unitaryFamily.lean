@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bb.Thm_GlobalTheory_T_fullLevelChange_acts_on_unitaryFamily
 -- name    : GlobalTheory.T.fullLevelChange_acts_on_unitaryFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:35.662344+00:00
 -- url     : https://prove2.me/theorems/77bb5dbc-1557-5973-bafc-d97841b77827

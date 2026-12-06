@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_99.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_real_maj
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.real_maj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:45.174126+00:00
 -- url     : https://prove2.me/theorems/f9991aca-d931-5c1a-b5d8-ed1191db4ef1

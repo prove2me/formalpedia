@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_42.Thm_GlobalTheory_PeakWeightSmooth_local_form
 -- name    : GlobalTheory.PeakWeightSmooth.local_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:56.625936+00:00
 -- url     : https://prove2.me/theorems/1e42ffc5-9843-573d-9604-9534b3cf0156

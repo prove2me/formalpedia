@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_bf.Thm_GlobalTheory_T_theta_function_zero_of_invariant_functionals
 -- name    : GlobalTheory.T.theta_function_zero_of_invariant_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:20.535678+00:00
 -- url     : https://prove2.me/theorems/83bf5c02-1aac-5981-857b-7e565c7ec4a2

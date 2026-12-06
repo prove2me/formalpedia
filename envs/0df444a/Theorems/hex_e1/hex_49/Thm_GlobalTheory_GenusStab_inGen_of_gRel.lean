@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_49.Thm_GlobalTheory_GenusStab_inGen_of_gRel
 -- name    : GlobalTheory.GenusStab.inGen_of_gRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:00:43.882146+00:00
 -- url     : https://prove2.me/theorems/e149ef56-64bd-54bc-9bb7-d737cbd1a63b

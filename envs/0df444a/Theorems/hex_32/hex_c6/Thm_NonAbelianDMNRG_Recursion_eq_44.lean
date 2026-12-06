@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c6.Thm_NonAbelianDMNRG_Recursion_eq_44
 -- name    : NonAbelianDMNRG.Recursion.eq_44
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T09:29:09.702869+00:00
 -- url     : https://prove2.me/theorems/32c6c759-00bc-412f-8eb0-b830587a12f0

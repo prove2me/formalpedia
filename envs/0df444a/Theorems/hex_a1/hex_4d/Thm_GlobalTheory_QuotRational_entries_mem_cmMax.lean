@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4d.Thm_GlobalTheory_QuotRational_entries_mem_cmMax
 -- name    : GlobalTheory.QuotRational.entries_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:36.501427+00:00
 -- url     : https://prove2.me/theorems/a14d43a4-2d16-5b5e-816c-b5466bffbaa6

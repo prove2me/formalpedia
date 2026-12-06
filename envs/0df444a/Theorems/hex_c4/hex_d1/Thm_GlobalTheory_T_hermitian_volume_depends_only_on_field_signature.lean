@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d1.Thm_GlobalTheory_T_hermitian_volume_depends_only_on_field_signature
 -- name    : GlobalTheory.T.hermitian_volume_depends_only_on_field_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:21.333884+00:00
 -- url     : https://prove2.me/theorems/c4d148e2-55cc-5e41-9d88-847705de8be4

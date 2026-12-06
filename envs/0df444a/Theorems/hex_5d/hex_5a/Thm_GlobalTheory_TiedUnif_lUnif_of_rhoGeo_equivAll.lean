@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GlobalTheory_TiedUnif_lUnif_of_rhoGeo_equivAll
 -- name    : GlobalTheory.TiedUnif.lUnif_of_rhoGeo_equivAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:18.063414+00:00
 -- url     : https://prove2.me/theorems/5d5a4ffd-4e23-5461-9a8a-65cbc770911b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_13.Thm_GlobalTheory_SymChain_RowShift_exists_add_row
 -- name    : GlobalTheory.SymChain.RowShift.exists_add_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:22:00.405162+00:00
 -- url     : https://prove2.me/theorems/6f132399-1207-55bb-b0da-3c52d354baf6

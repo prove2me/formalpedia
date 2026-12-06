@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_73.Thm_GlobalTheory_HolDict_PrincLev_principal_level
 -- name    : GlobalTheory.HolDict.PrincLev.principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:16.62691+00:00
 -- url     : https://prove2.me/theorems/a2732b4f-11cb-5417-b2e3-06dfd5ac86ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b5.Thm_GlobalTheory_TateUnif_rank_add_dim
 -- name    : GlobalTheory.TateUnif.rank_add_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:53:14.495625+00:00
 -- url     : https://prove2.me/theorems/62b5b724-d57e-50f4-acdd-6ca8adbcff7c

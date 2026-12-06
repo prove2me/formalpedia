@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e4.Thm_GlobalTheory_T_levelQuotient_unramified_dualNumberPoints
 -- name    : GlobalTheory.T.levelQuotient_unramified_dualNumberPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:43:04.768269+00:00
 -- url     : https://prove2.me/theorems/a9e47baa-fb9c-5eba-8848-8354a6342e99

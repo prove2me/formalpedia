@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ca.Thm_CompanionTheory_Rg_Fl_B_unitaryIrreducibleAdmissible
 -- name    : CompanionTheory.Rg.Fl.B.unitaryIrreducibleAdmissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:25:22.695763+00:00
 -- url     : https://prove2.me/theorems/abcacd51-1af8-5fcc-9f85-8aee323ed8e2

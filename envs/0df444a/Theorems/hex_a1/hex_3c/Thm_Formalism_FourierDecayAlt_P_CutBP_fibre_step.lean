@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3c.Thm_Formalism_FourierDecayAlt_P_CutBP_fibre_step
 -- name    : Formalism.FourierDecayAlt.P.CutBP.fibre_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:21:18.035703+00:00
 -- url     : https://prove2.me/theorems/a13c45b9-672c-578f-9798-e2b06ff233e1

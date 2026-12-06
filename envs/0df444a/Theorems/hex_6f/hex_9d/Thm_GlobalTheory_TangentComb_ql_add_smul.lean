@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9d.Thm_GlobalTheory_TangentComb_ql_add_smul
 -- name    : GlobalTheory.TangentComb.ql_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:58:18.617518+00:00
 -- url     : https://prove2.me/theorems/6f9d6921-2926-5777-84d5-1ff7b6fc5892

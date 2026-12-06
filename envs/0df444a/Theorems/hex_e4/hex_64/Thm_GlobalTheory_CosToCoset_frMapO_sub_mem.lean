@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_64.Thm_GlobalTheory_CosToCoset_frMapO_sub_mem
 -- name    : GlobalTheory.CosToCoset.frMapO_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:31.261124+00:00
 -- url     : https://prove2.me/theorems/e464180b-581a-575c-8c28-f784b636db79

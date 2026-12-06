@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3d.Thm_GlobalTheory_MomT_ThShape_two_lifts
 -- name    : GlobalTheory.MomT.ThShape.two_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:36.52619+00:00
 -- url     : https://prove2.me/theorems/553d8fca-f812-5d47-9c79-fe89a1c4030d

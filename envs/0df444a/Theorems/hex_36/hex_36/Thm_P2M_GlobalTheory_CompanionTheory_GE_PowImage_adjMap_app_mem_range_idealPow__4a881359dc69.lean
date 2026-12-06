@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_36.Thm_P2M_GlobalTheory_CompanionTheory_GE_PowImage_adjMap_app_mem_range_idealPow__4a881359dc69
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_PowImage_adjMap_app_mem_range_idealPow__4a881359dc69
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:56.076369+00:00
 -- url     : https://prove2.me/theorems/3636188d-7380-500d-b591-396795ef179d

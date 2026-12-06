@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_26.Thm_GlobalTheory_GalSup_intAt_galois
 -- name    : GlobalTheory.GalSup.intAt_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:18:06.088068+00:00
 -- url     : https://prove2.me/theorems/f9261a3a-4f7f-5ea1-b00a-f97fb3c3be37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d1.Thm_GlobalTheory_SchwartzGaussDense_dense_of_stdGaussian_mem
 -- name    : GlobalTheory.SchwartzGaussDense.dense_of_stdGaussian_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:45.05184+00:00
 -- url     : https://prove2.me/theorems/a4d19b3a-e82f-5bac-884d-c741cdebd506

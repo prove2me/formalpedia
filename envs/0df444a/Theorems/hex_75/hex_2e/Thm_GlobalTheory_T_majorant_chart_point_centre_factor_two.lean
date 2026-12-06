@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2e.Thm_GlobalTheory_T_majorant_chart_point_centre_factor_two
 -- name    : GlobalTheory.T.majorant_chart_point_centre_factor_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:35.970298+00:00
 -- url     : https://prove2.me/theorems/752e9746-886b-57a2-9e2c-d36859d37428

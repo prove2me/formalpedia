@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_73.Thm_GlobalTheory_ThLoc_ModelThree_norm_le_one_of_disc
 -- name    : GlobalTheory.ThLoc.ModelThree.norm_le_one_of_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:13.235105+00:00
 -- url     : https://prove2.me/theorems/0673c3a2-e430-5e8c-98b6-821b28372ffd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_8a.Thm_GlobalTheory_T_unitaryMassLowerBound_of_orthonormalLatticeFrames
 -- name    : GlobalTheory.T.unitaryMassLowerBound_of_orthonormalLatticeFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:49:00.550149+00:00
 -- url     : https://prove2.me/theorems/148aae10-b9a7-58ef-ab4f-35a70b49122f

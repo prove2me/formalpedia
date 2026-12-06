@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9d.Thm_GlobalTheory_T_hyperspecialFixesAllChainVacua_at_inert_prime
 -- name    : GlobalTheory.T.hyperspecialFixesAllChainVacua_at_inert_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:11:08.988385+00:00
 -- url     : https://prove2.me/theorems/519d2984-50b7-51c6-8be5-b0d18f0c5127

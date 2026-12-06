@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3d.Thm_GlobalTheory_LevelCompare_fil_iff
 -- name    : GlobalTheory.LevelCompare.fil_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:06.337744+00:00
 -- url     : https://prove2.me/theorems/a53d8223-ebf6-5a08-9ae9-e8417f63bbb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_56.Thm_GlobalTheory_SymCob_exists_sumElim
 -- name    : GlobalTheory.SymCob.exists_sumElim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:40.185232+00:00
 -- url     : https://prove2.me/theorems/a856bbf4-b84a-5dbc-9aeb-34386ccaa005

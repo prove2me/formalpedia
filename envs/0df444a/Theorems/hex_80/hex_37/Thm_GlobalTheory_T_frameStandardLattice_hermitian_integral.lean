@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_37.Thm_GlobalTheory_T_frameStandardLattice_hermitian_integral
 -- name    : GlobalTheory.T.frameStandardLattice_hermitian_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:37.697554+00:00
 -- url     : https://prove2.me/theorems/80377c80-d459-5b75-89c8-b61ef1c38b9d

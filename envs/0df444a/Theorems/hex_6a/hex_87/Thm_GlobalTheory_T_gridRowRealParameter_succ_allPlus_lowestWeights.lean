@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_87.Thm_GlobalTheory_T_gridRowRealParameter_succ_allPlus_lowestWeights
 -- name    : GlobalTheory.T.gridRowRealParameter_succ_allPlus_lowestWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:37.331406+00:00
 -- url     : https://prove2.me/theorems/6a87d214-043c-50d5-9577-dd56fc675fb1

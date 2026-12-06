@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9d.Thm_GlobalTheory_T_exists_highest_weight_vector_alt
 -- name    : GlobalTheory.T.exists_highest_weight_vector_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:17.263076+00:00
 -- url     : https://prove2.me/theorems/839dacb4-76f7-583f-b06f-bc4c8508ce87

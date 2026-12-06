@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c8.Thm_GlobalTheory_SmoothLowType_exists_lowK_le_sm
 -- name    : GlobalTheory.SmoothLowType.exists_lowK_le_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:46:33.335825+00:00
 -- url     : https://prove2.me/theorems/54c83967-4c3d-502a-b2ac-7ff2967f0e25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8e.Thm_GlobalTheory_AdjBlock_side_le
 -- name    : GlobalTheory.AdjBlock.side_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:50.193782+00:00
 -- url     : https://prove2.me/theorems/248ed0ba-4c81-5f74-b7d7-4237c1e8d6ff

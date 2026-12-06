@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Conj_m2Model_of_m2Curve
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.m2Model_of_m2Curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:20.035924+00:00
 -- url     : https://prove2.me/theorems/eb8a1422-8dca-549c-99a0-be0f6400323d

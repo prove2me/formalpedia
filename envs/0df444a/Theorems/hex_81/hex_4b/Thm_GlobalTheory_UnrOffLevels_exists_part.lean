@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4b.Thm_GlobalTheory_UnrOffLevels_exists_part
 -- name    : GlobalTheory.UnrOffLevels.exists_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:00.768966+00:00
 -- url     : https://prove2.me/theorems/814bcfae-d6c6-5560-9871-cc4a8ed87479

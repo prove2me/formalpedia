@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_23.Thm_GlobalTheory_GoodTypeNoChi_p_lifts
 -- name    : GlobalTheory.GoodTypeNoChi.p_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:32.177375+00:00
 -- url     : https://prove2.me/theorems/8c231181-e5ca-5309-9592-afcfbe0c406c

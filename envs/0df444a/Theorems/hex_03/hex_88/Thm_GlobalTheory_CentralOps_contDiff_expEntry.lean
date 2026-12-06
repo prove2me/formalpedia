@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_88.Thm_GlobalTheory_CentralOps_contDiff_expEntry
 -- name    : GlobalTheory.CentralOps.contDiff_expEntry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:57.359359+00:00
 -- url     : https://prove2.me/theorems/03887770-2e14-59e8-a442-ac76c0e4d58e

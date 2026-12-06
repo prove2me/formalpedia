@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_57.Thm_GlobalTheory_BCT_CtLevel_ctMu_hecke
 -- name    : GlobalTheory.BCT.CtLevel.ctMu_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:35.110145+00:00
 -- url     : https://prove2.me/theorems/2657a0da-9be7-529a-ba63-1dd466d02524

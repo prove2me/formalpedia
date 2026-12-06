@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_30.Thm_GlobalTheory_NL_RightExactKs_lift_rational
 -- name    : GlobalTheory.NL.RightExactKs.lift_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:01.854597+00:00
 -- url     : https://prove2.me/theorems/b430b5b5-061a-5a67-bc5d-2059bba2edf3

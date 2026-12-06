@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fd.Thm_GlobalTheory_HatNF_BoundedFactors_ptB_of_mem_bmon
 -- name    : GlobalTheory.HatNF.BoundedFactors.ptB_of_mem_bmon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:21.032491+00:00
 -- url     : https://prove2.me/theorems/aefdf0d5-693f-549b-96df-5ebac3b6fe1c

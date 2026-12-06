@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7e.Thm_GlobalTheory_ThK_Dbl_Dense_schA_le
 -- name    : GlobalTheory.ThK.Dbl.Dense.schA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:06.645651+00:00
 -- url     : https://prove2.me/theorems/077ebd49-1bf5-5d70-9c77-b449bd567c25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a3.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_iwa_transport
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.iwa_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:03.098358+00:00
 -- url     : https://prove2.me/theorems/74a35bdf-855d-5c09-aa36-6b036996b2e7

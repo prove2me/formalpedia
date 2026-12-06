@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_62.Thm_GlobalTheory_TypeAsm_CovTrans_measEmb_trI
 -- name    : GlobalTheory.TypeAsm.CovTrans.measEmb_trI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:45.22596+00:00
 -- url     : https://prove2.me/theorems/f56237c7-ceac-5e35-89bc-23f2e87a121c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6d.Thm_GlobalTheory_FockCompact_om_pureTensorO_compact
 -- name    : GlobalTheory.FockCompact.om_pureTensorO_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:10.800273+00:00
 -- url     : https://prove2.me/theorems/956deb3e-3960-593d-847b-53c1e14bfddf

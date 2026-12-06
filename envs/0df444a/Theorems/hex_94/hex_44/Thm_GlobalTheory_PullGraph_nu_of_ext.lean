@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_44.Thm_GlobalTheory_PullGraph_nu_of_ext
 -- name    : GlobalTheory.PullGraph.nu_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:01.949482+00:00
 -- url     : https://prove2.me/theorems/9444f6f8-3d0d-528c-a216-a0966169ce7a

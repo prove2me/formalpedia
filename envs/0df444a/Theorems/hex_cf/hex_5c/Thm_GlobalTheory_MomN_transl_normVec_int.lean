@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5c.Thm_GlobalTheory_MomN_transl_normVec_int
 -- name    : GlobalTheory.MomN.transl_normVec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:30.367988+00:00
 -- url     : https://prove2.me/theorems/cf5ce1de-daf2-5f9a-aeb3-a0b3b322ced1

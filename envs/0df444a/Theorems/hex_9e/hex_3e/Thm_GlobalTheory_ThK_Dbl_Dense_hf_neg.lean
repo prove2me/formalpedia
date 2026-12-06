@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3e.Thm_GlobalTheory_ThK_Dbl_Dense_hf_neg
 -- name    : GlobalTheory.ThK.Dbl.Dense.hf_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:49.153697+00:00
 -- url     : https://prove2.me/theorems/9e3e0e0e-2ec3-54d3-ab79-b2462d397ddf

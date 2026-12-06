@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1f.Thm_GlobalTheory_T_zariskiDense_rationalPoints_definiteUnitary_charZero
 -- name    : GlobalTheory.T.zariskiDense_rationalPoints_definiteUnitary_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:05:34.414298+00:00
 -- url     : https://prove2.me/theorems/351f7785-ff95-5e96-9dff-a5590a71bc52

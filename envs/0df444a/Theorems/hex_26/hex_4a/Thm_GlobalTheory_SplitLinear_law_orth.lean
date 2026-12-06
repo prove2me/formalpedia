@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4a.Thm_GlobalTheory_SplitLinear_law_orth
 -- name    : GlobalTheory.SplitLinear.law_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:34:16.056214+00:00
 -- url     : https://prove2.me/theorems/264ab6b4-661d-508e-b09e-8eaa0f14ad01

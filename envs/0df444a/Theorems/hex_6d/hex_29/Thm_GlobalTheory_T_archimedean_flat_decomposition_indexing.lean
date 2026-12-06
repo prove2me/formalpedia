@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_GlobalTheory_T_archimedean_flat_decomposition_indexing
 -- name    : GlobalTheory.T.archimedean_flat_decomposition_indexing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:23:46.331647+00:00
 -- url     : https://prove2.me/theorems/6d29f3d8-4f82-5e8f-9fe5-c3d0817623cd

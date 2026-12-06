@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9c.Thm_GlobalTheory_T_moments_translate_rationalPoint_unitDenominator
 -- name    : GlobalTheory.T.moments_translate_rationalPoint_unitDenominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:12.809005+00:00
 -- url     : https://prove2.me/theorems/379c72b0-763c-5688-97be-1e97cd9447e8

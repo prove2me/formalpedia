@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ab.Thm_LabelConnected_Treewidth_phi_factorization
 -- name    : LabelConnected.Treewidth.phi_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:27:17.010435+00:00
 -- url     : https://prove2.me/theorems/87abb98f-21af-421f-b384-b1451a688f58

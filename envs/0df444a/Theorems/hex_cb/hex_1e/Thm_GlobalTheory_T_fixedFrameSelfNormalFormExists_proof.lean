@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1e.Thm_GlobalTheory_T_fixedFrameSelfNormalFormExists_proof
 -- name    : GlobalTheory.T.fixedFrameSelfNormalFormExists_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:13:47.145764+00:00
 -- url     : https://prove2.me/theorems/cb1e9004-b3bf-5354-a35a-b4e36f789c0d

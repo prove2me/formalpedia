@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b7.Thm_GlobalTheory_T_integral_witt_unitary_mod_uniformizer
 -- name    : GlobalTheory.T.integral_witt_unitary_mod_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:44.289235+00:00
 -- url     : https://prove2.me/theorems/14b76634-8894-51c5-8d6a-6452f1ab78f8

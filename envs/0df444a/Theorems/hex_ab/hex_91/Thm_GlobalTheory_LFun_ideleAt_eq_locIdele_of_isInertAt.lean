@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_91.Thm_GlobalTheory_LFun_ideleAt_eq_locIdele_of_isInertAt
 -- name    : GlobalTheory.LFun.ideleAt_eq_locIdele_of_isInertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:56:38.685191+00:00
 -- url     : https://prove2.me/theorems/ab910527-bedf-5ec7-ab77-246b4b9955da

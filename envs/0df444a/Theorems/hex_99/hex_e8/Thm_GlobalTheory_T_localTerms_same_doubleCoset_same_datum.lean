@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e8.Thm_GlobalTheory_T_localTerms_same_doubleCoset_same_datum
 -- name    : GlobalTheory.T.localTerms_same_doubleCoset_same_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:40.939753+00:00
 -- url     : https://prove2.me/theorems/99e8ec77-1d7b-5f93-8b21-106be4d56570

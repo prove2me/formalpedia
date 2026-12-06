@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_63.Thm_GlobalTheory_T_exists_congruence_level_maps_into_lattice_congruence
 -- name    : GlobalTheory.T.exists_congruence_level_maps_into_lattice_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:18.404585+00:00
 -- url     : https://prove2.me/theorems/42632d03-389c-5c45-add0-979de7124ce2

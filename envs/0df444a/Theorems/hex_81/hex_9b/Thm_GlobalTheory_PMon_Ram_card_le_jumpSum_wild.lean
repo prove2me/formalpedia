@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9b.Thm_GlobalTheory_PMon_Ram_card_le_jumpSum_wild
 -- name    : GlobalTheory.PMon.Ram.card_le_jumpSum_wild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:59.179937+00:00
 -- url     : https://prove2.me/theorems/819b8d1b-1c8b-5c2e-a34b-68fe05d73b6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_80.Thm_GlobalTheory_T_semistableReduction_ppav_padicField
 -- name    : GlobalTheory.T.semistableReduction_ppav_padicField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:58:09.098819+00:00
 -- url     : https://prove2.me/theorems/5480217d-3522-51b6-a375-9ec43f277e6f

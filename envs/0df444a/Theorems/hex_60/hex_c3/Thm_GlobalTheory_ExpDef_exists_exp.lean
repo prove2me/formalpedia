@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c3.Thm_GlobalTheory_ExpDef_exists_exp
 -- name    : GlobalTheory.ExpDef.exists_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:04.05574+00:00
 -- url     : https://prove2.me/theorems/60c3a8f2-1de7-5ec8-bdd8-fccb35c45e18

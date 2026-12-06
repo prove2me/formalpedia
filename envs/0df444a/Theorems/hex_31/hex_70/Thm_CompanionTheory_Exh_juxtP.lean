@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_70.Thm_CompanionTheory_Exh_juxtP
 -- name    : CompanionTheory.Exh.juxtP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:17:22.177226+00:00
 -- url     : https://prove2.me/theorems/3170a457-0c18-56db-b06a-0b318ec4c44e

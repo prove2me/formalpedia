@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_15.Thm_GlobalTheory_RowsMean_mass_le_orbMass
 -- name    : GlobalTheory.RowsMean.mass_le_orbMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:46:48.454456+00:00
 -- url     : https://prove2.me/theorems/61157ccb-fdae-554d-9e53-cb09c23a7237

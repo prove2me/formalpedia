@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c6.Thm_GlobalTheory_TwistFactorCompare_constRel_iff_twistFactorAt
 -- name    : GlobalTheory.TwistFactorCompare.constRel_iff_twistFactorAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:28.810668+00:00
 -- url     : https://prove2.me/theorems/b2c6a0b9-1719-5b9b-9362-0076bd743f4e

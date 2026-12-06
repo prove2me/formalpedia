@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ba.Thm_GlobalTheory_PsiProd_exists_finset_trivial
 -- name    : GlobalTheory.PsiProd.exists_finset_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:37:23.399054+00:00
 -- url     : https://prove2.me/theorems/b1baa4fa-8aaf-53a0-ad33-7b4f8c5728e2

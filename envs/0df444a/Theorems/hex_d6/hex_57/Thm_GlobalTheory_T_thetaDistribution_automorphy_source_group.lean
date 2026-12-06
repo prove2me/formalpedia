@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_57.Thm_GlobalTheory_T_thetaDistribution_automorphy_source_group
 -- name    : GlobalTheory.T.thetaDistribution_automorphy_source_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:07.728787+00:00
 -- url     : https://prove2.me/theorems/d6575529-dfef-5318-9062-adfb1cd15a3a

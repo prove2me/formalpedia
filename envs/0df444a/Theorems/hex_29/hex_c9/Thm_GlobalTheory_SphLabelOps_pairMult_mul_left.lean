@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c9.Thm_GlobalTheory_SphLabelOps_pairMult_mul_left
 -- name    : GlobalTheory.SphLabelOps.pairMult_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:59.591236+00:00
 -- url     : https://prove2.me/theorems/29c99655-bf02-5088-94fd-9e8d5a8d90fa

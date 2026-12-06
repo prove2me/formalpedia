@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c9.Thm_GlobalTheory_T_lattice_index_split_place_eq_product_local
 -- name    : GlobalTheory.T.lattice_index_split_place_eq_product_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:46.884863+00:00
 -- url     : https://prove2.me/theorems/48c90a19-1881-5bd8-b4f1-96298f20f04f

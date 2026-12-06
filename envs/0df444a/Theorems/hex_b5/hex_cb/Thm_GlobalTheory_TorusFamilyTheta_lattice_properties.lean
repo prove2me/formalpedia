@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cb.Thm_GlobalTheory_TorusFamilyTheta_lattice_properties
 -- name    : GlobalTheory.TorusFamilyTheta.lattice_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:08.199714+00:00
 -- url     : https://prove2.me/theorems/b5cbe8aa-7430-57ec-b4e0-9c423fcd8985

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_GlobalTheory_CompanionTheory_GE_Krull_fPow_torsion_of_chartIn
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.fPow_torsion_of_chartIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:25.373517+00:00
 -- url     : https://prove2.me/theorems/e8e17863-7e78-5ae0-a2db-fee0292b4dd1

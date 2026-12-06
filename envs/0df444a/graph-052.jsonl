@@ -89617,8 +89617,8 @@
 {"parent": "WeightedCoordGames.lemma_10", "child": "WeightedCoordGames_Model", "via": ["statement"]}
 {"parent": "WeightedCoordGames.lemma_11", "child": "WeightedCoordGames_Algorithm", "via": ["statement"]}
 {"parent": "WeightedCoordGames.lemma_11", "child": "WeightedCoordGames_Model", "via": ["statement"]}
-{"parent": "WeightedCoordGames.mu_range", "child": "WeightedCoordGames_Algorithm", "via": ["statement"]}
-{"parent": "WeightedCoordGames.mu_range", "child": "WeightedCoordGames_Model", "via": ["statement"]}
+{"parent": "WeightedCoordGames.mu_range", "child": "WeightedCoordGames_Algorithm", "via": ["solution", "statement"]}
+{"parent": "WeightedCoordGames.mu_range", "child": "WeightedCoordGames_Model", "via": ["solution", "statement"]}
 {"parent": "WeightedCoordGames.theorem_15", "child": "WeightedCoordGames_Model", "via": ["statement"]}
 {"parent": "WeightedCoordGames.theorem_3", "child": "WeightedCoordGames_Model", "via": ["statement"]}
 {"parent": "WeightedCoordGames.theorem_7", "child": "WeightedCoordGames_Model", "via": ["statement"]}
@@ -90059,10 +90059,10 @@
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "FiniteFields_Etale_Functoriality", "via": ["statement"]}
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "FiniteFields_Etale_Sites", "via": ["statement"]}
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "FiniteFields_Schemes_GeneralFrobenius", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_BaseChange", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_Coefficients", "via": ["statement"]}
+{"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_BaseChange", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_Coefficients", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_Pullback", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_WeilData", "via": ["statement"]}
+{"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_WeilData", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Cohomology", "via": ["statement"]}
 {"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_ConstantPullback", "via": ["statement"]}
 {"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_ExactPullback", "via": ["statement"]}
@@ -94402,8 +94402,8 @@
 {"parent": "WildeQIT.Feedback.eq_21_123", "child": "WildeQIT_channelCode", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_2_1", "child": "WildeQIT_condEntropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_2_1", "child": "WildeQIT_entropy", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Feedback.theorem_10_7_2", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}
-{"parent": "WildeQIT.Feedback.theorem_10_7_2", "child": "WildeQIT_mutualInfo", "via": ["statement"]}
+{"parent": "WildeQIT.Feedback.theorem_10_7_2", "child": "WildeQIT_IsMarkovChain", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Feedback.theorem_10_7_2", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_ZhangAudenaert_probNe", "via": ["statement"]}
 {"parent": "WildeQIT.Feedback.theorem_10_7_3", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
@@ -99103,7 +99103,7 @@
 {"parent": "WilliamsonShmoys.maximalPlanar_edge_count_eq__p2m_7f93083e_ff7f_4b04_ad2d_f54588b36aea_a1", "child": "WilliamsonShmoys.maximalPlanar_edge_count_lower_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximalPlanar_edge_count_eq__p2m_7f93083e_ff7f_4b04_ad2d_f54588b36aea_a1", "child": "WilliamsonShmoys.maximalPlanar_edge_count_upper_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximalPlanar_edge_count_eq__p2m_7f93083e_ff7f_4b04_ad2d_f54588b36aea_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximalPlanar_edge_count_lower_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximalPlanar_edge_count_lower_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximalPlanar_edge_count_upper_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "child": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_a595b85c_5da3_46e8_9a77_e700dfc19e4d_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximalPlanar_edge_count_upper_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "child": "WilliamsonShmoys.planar_drawing_maximal_supergraph__p2m_a595b85c_5da3_46e8_9a77_e700dfc19e4d_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximalPlanar_edge_count_upper_bound__p2m_12371c70_d6b7_41aa_8516_3639658d867c_a2", "child": "WilliamsonShmoys.planar_edge_upper_bound__p2m_ec135dca_b35f_4690_a88a_60012f6a0abd_a1", "via": ["solution"]}

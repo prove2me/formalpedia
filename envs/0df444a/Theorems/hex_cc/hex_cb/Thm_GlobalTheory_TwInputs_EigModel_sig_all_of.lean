@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_cb.Thm_GlobalTheory_TwInputs_EigModel_sig_all_of
 -- name    : GlobalTheory.TwInputs.EigModel.sig_all_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:10.135311+00:00
 -- url     : https://prove2.me/theorems/cccbbd0e-52b3-5817-a7a0-342270d34d64

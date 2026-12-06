@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_00.Thm_GlobalTheory_ScalTrans_scalar_pair_trans
 -- name    : GlobalTheory.ScalTrans.scalar_pair_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:50:32.961348+00:00
 -- url     : https://prove2.me/theorems/3500703f-8c91-57ab-a267-5c9c31d8317d

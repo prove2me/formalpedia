@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2f.Thm_LeblSCV_Levi_removable_point
 -- name    : LeblSCV.Levi.removable_point
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T03:07:35.938899+00:00
 -- url     : https://prove2.me/theorems/882fa123-b05c-44b6-9030-7728019385e0

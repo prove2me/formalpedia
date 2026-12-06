@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_78.Thm_GlobalTheory_IsoPull_hasSatGL_of_ringEquiv
 -- name    : GlobalTheory.IsoPull.hasSatGL_of_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:48:06.34015+00:00
 -- url     : https://prove2.me/theorems/b5787838-fd27-537a-995a-645de1e815e8

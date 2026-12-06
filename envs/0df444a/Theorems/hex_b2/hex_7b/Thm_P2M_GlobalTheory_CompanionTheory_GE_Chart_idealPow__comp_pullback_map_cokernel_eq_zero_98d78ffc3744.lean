@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7b.Thm_P2M_GlobalTheory_CompanionTheory_GE_Chart_idealPow__comp_pullback_map_cokernel_eq_zero_98d78ffc3744
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_Chart_idealPow__comp_pullback_map_cokernel_eq_zero_98d78ffc3744
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:18.035004+00:00
 -- url     : https://prove2.me/theorems/b27bc23f-0f6e-588b-9f92-754d1361d035

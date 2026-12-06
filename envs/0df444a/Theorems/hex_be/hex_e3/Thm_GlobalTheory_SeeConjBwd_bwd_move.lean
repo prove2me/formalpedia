@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e3.Thm_GlobalTheory_SeeConjBwd_bwd_move
 -- name    : GlobalTheory.SeeConjBwd.bwd_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:57.142867+00:00
 -- url     : https://prove2.me/theorems/bee304df-d319-5df0-83d4-86e560334b31

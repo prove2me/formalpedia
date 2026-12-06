@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ba.Thm_GlobalTheory_MajorantConj_card_neg_le
 -- name    : GlobalTheory.MajorantConj.card_neg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:16.933365+00:00
 -- url     : https://prove2.me/theorems/b4ba53e1-a6fb-5f92-92a0-607f4dd78ac1

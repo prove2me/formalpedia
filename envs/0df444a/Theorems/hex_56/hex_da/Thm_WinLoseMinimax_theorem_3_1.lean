@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_da.Thm_WinLoseMinimax_theorem_3_1
 -- name    : WinLoseMinimax.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:24:58.11126+00:00
 -- url     : https://prove2.me/theorems/56da4a51-88b8-4728-bfac-86e0adda33ad

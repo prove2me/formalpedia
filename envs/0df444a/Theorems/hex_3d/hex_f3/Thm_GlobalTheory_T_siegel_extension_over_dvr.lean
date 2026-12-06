@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f3.Thm_GlobalTheory_T_siegel_extension_over_dvr
 -- name    : GlobalTheory.T.siegel_extension_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:09.579539+00:00
 -- url     : https://prove2.me/theorems/3df33fec-526c-59ae-a3cc-d4a1a6c0d23e

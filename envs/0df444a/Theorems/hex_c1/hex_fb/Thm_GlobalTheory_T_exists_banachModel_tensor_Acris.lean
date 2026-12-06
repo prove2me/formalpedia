@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fb.Thm_GlobalTheory_T_exists_banachModel_tensor_Acris
 -- name    : GlobalTheory.T.exists_banachModel_tensor_Acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:38.033389+00:00
 -- url     : https://prove2.me/theorems/c1fbb12a-7dda-562e-b13c-75852cb06cbf

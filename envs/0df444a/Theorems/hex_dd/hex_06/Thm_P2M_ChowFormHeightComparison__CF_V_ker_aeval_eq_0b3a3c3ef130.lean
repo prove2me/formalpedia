@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_06.Thm_P2M_ChowFormHeightComparison__CF_V_ker_aeval_eq_0b3a3c3ef130
 -- name    : P2M_ChowFormHeightComparison__CF_V_ker_aeval_eq_0b3a3c3ef130
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:08.034399+00:00
 -- url     : https://prove2.me/theorems/dd06c746-f49a-55a0-8801-9d77ed097db3

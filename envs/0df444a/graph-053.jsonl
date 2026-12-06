@@ -5012,7 +5012,7 @@
 {"parent": "WilliamsonShmoys.planarDrawingOn_mono__p2m_693a0634_6764_414a_b500_9400969f72a3_a1", "child": "WilliamsonShmoys.hasPlanarDrawingOn_of_edgeSet_subset", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_mono__p2m_693a0634_6764_414a_b500_9400969f72a3_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_mono__p2m_8d3bb3a6_84b9_4586_bfa0_16ea8c3cae04_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planarDrawingOn_nonacyclic_face_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planarDrawingOn_nonacyclic_face_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_of_edgeSet_subset__p2m_f10e52ed_7e34_4f15_bfd4_3ce6b850e38c_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_of_edgeSet_subset__p2m_f10e52ed_7e34_4f15_bfd4_3ce6b850e38c_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawingOn_of_le", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -13503,8 +13503,8 @@
 {"parent": "WilliamsonShmoys.triangular_map_indexed_face_counts__p2m_ebf5989a_e833_400a_bb03_e76531d49638_a4", "child": "WilliamsonShmoys_TriangularMap", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.triangular_map_indexed_face_data__p2m_ebf5989a_e833_400a_bb03_e76531d49638_a4", "child": "WilliamsonShmoys_TriangularMap", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.triangular_map_of_face_data__p2m_07b0b241_0607_4571_843b_5c51ce74fc50_a6", "child": "WilliamsonShmoys_TriangularMap", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3", "child": "WilliamsonShmoys_TriangularMap", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3", "child": "WilliamsonShmoys_TriangularMap", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3__p2m_2101673b_57bc_4880_b328_955a83448419_a4", "child": "WilliamsonShmoys.planar_drawing_face_data__p2m_07b0b241_0607_4571_843b_5c51ce74fc50_a6", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3__p2m_2101673b_57bc_4880_b328_955a83448419_a4", "child": "WilliamsonShmoys.triangular_map_of_face_data__p2m_07b0b241_0607_4571_843b_5c51ce74fc50_a6", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.triangular_map_of_planar_maximal_edge_count__p2m_2101673b_57bc_4880_b328_955a83448419_a3__p2m_2101673b_57bc_4880_b328_955a83448419_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -13835,28 +13835,28 @@
 {"parent": "WilliamsonShmoys_triangulation_supergraph_of_planar_drawing__p2m_02efd696_96fe_4670_9021_ba912a848fde_a2", "child": "WilliamsonShmoys_edge_count_of_maximal_planar_supergraph__p2m_a21b9daf_96c0_42bf_b053_e1966758807a_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_triangulation_supergraph_of_planar_drawing__p2m_02efd696_96fe_4670_9021_ba912a848fde_a2", "child": "WilliamsonShmoys_exists_maximal_planar_supergraph__p2m_a21b9daf_96c0_42bf_b053_e1966758807a_a1", "via": ["solution"]}
 {"parent": "Williamson_of_sequences", "child": "Williamson_array", "via": ["solution"]}
-{"parent": "WinLoseMinimax.corollary_2_10", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.corollary_2_10", "child": "WinLoseMinimax_Game", "via": ["statement"]}
-{"parent": "WinLoseMinimax.corollary_2_12", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.corollary_2_12", "child": "WinLoseMinimax_Game", "via": ["statement"]}
+{"parent": "WinLoseMinimax.corollary_2_10", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.corollary_2_10", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.corollary_2_12", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.corollary_2_12", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
 {"parent": "WinLoseMinimax.example_1_3", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
-{"parent": "WinLoseMinimax.proposition_2_9", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.proposition_2_9", "child": "WinLoseMinimax_Game", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_2_11", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_2_11", "child": "WinLoseMinimax_Game", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_2_2", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_2_2", "child": "WinLoseMinimax_Game", "via": ["statement"]}
+{"parent": "WinLoseMinimax.proposition_2_9", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.proposition_2_9", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_2_11", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_2_11", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_2_2", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_2_2", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
 {"parent": "WinLoseMinimax.theorem_2_2_step_1", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
 {"parent": "WinLoseMinimax.theorem_2_2_step_1", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
-{"parent": "WinLoseMinimax.theorem_2_2_step_2", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_2_2_step_2", "child": "WinLoseMinimax_Game", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_3_1", "child": "WinLoseMinimax_Game", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_3_1_step_1", "child": "WinLoseMinimax_Game", "via": ["statement"]}
+{"parent": "WinLoseMinimax.theorem_2_2_step_2", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_2_2_step_2", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_3_1", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_3_1_step_1", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
 {"parent": "WinLoseMinimax.theorem_3_1_step_3", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
 {"parent": "WinLoseMinimax.theorem_3_1_step_3", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
-{"parent": "WinLoseMinimax.theorem_3_1_step_4", "child": "WinLoseMinimax_Families", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_3_1_step_4", "child": "WinLoseMinimax_Game", "via": ["statement"]}
-{"parent": "WinLoseMinimax.theorem_3_1_step_5", "child": "WinLoseMinimax_Game", "via": ["statement"]}
+{"parent": "WinLoseMinimax.theorem_3_1_step_4", "child": "WinLoseMinimax_Families", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_3_1_step_4", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
+{"parent": "WinLoseMinimax.theorem_3_1_step_5", "child": "WinLoseMinimax_Game", "via": ["solution", "statement"]}
 {"parent": "WinLoseMinimax_Families", "child": "WinLoseMinimax_Game", "via": ["statement"]}
 {"parent": "WindowMultiplicity.exists_forall_finite_and_le_pow_mul_ncard_stripRows", "child": "NumberField_AdelicTraceProducer", "via": ["solution"]}
 {"parent": "WindowMultiplicity.exists_forall_finite_and_le_pow_mul_ncard_stripRows", "child": "P2M_Util", "via": ["solution"]}
@@ -92391,11 +92391,11 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_SW_EulerDens_trace_one_tmul__68109c6ba6a3", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_SW_EulerDens_trace_one_tmul__68109c6ba6a3", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompletionIsLocalRingStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_SW_EulerDens_trace_one_tmul__68109c6ba6a3", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_ExistsIntegerSmulMemOfSpanTop", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticePropsOfModel", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_EqOneOfCoprimeTorsionTwoPrimes", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_ExistsIntegerSmulMemOfSpanTop", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticePropsOfModel", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_EqOneOfCoprimeTorsionTwoPrimes", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedRankEqFinrank", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedRankEqFinrank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovGraph.BStep.isValueAt_valAt", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CoordinateRatioValueAtPointStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovGraph.BStep.isValueAt_valAt", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_TransPtBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovGraph.BStep.isValueAt_valAt", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverFramesPullbackStatement", "via": ["solution", "statement"]}
@@ -93450,8 +93450,8 @@
 {"parent": "GlobalTheory.HalfIntChars.embPsi_ne_conj", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfIntChars.embPsi_ne_conj", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfIntChars.embPsi_ne_conj", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsRationalUnitaryDeterminantMapRationalUnitaryTo", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.restRep", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OnePosOf", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.restRep", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_ThetaInjHd", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.restRep", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OnePosOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.restRep", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_ThetaInjHd", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.KernelLevelTransform.qJ_aut", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.KernelLevelTransform.qJ_aut", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_AutomorphyFactorScalarMatrix", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TruncatedEnvelopeFiltrationQuotient", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EtaleLiftingOfNilIdealStatement", "via": ["statement"]}

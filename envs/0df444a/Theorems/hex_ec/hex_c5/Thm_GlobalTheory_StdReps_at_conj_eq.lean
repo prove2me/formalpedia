@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c5.Thm_GlobalTheory_StdReps_at_conj_eq
 -- name    : GlobalTheory.StdReps.at_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:42.319729+00:00
 -- url     : https://prove2.me/theorems/ecc514c0-a382-56a6-9ba3-8165d1b36c93

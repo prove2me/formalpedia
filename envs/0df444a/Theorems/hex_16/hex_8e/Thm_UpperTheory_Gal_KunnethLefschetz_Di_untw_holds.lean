@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8e.Thm_UpperTheory_Gal_KunnethLefschetz_Di_untw_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.untw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:35.639538+00:00
 -- url     : https://prove2.me/theorems/168e8b0c-638d-5fde-abea-7c4732a10f72

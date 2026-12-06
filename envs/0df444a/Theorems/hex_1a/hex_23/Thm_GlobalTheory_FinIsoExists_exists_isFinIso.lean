@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_23.Thm_GlobalTheory_FinIsoExists_exists_isFinIso
 -- name    : GlobalTheory.FinIsoExists.exists_isFinIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:36:42.110305+00:00
 -- url     : https://prove2.me/theorems/1a23dbac-653c-548a-a75f-158041b8600b

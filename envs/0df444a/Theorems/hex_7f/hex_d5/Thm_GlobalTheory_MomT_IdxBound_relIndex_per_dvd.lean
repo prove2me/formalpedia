@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d5.Thm_GlobalTheory_MomT_IdxBound_relIndex_per_dvd
 -- name    : GlobalTheory.MomT.IdxBound.relIndex_per_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:55.702375+00:00
 -- url     : https://prove2.me/theorems/7fd56bbd-692c-55fe-8ed2-ddbd787fdb0a

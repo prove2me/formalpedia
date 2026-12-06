@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_GlobalTheory_T_thetaVacua_matching_conjugatePrime
 -- name    : GlobalTheory.T.thetaVacua_matching_conjugatePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:16.548094+00:00
 -- url     : https://prove2.me/theorems/4325b365-ae7b-5178-ac36-235f82464512

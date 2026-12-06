@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9a.Thm_PI_OmVf_omVBadT_of_restX
 -- name    : PI.OmVf.omVBadT_of_restX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:36.830623+00:00
 -- url     : https://prove2.me/theorems/609acd5f-3293-5d3a-ace3-5c43c33053e0

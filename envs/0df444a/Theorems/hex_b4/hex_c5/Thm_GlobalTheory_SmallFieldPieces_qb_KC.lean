@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c5.Thm_GlobalTheory_SmallFieldPieces_qb_KC
 -- name    : GlobalTheory.SmallFieldPieces.qb_KC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:52.474096+00:00
 -- url     : https://prove2.me/theorems/b4c5fe62-10ef-5400-a632-0e009ca9488b

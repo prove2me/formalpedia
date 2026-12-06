@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3e.Thm_GlobalTheory_cutF_approximants_ccle
 -- name    : GlobalTheory.cutF_approximants_ccle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:02.358191+00:00
 -- url     : https://prove2.me/theorems/bc3ef295-594a-59c7-8fe3-289d4705f3e4

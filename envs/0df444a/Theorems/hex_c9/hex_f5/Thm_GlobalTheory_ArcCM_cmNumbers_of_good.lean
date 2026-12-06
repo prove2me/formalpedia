@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f5.Thm_GlobalTheory_ArcCM_cmNumbers_of_good
 -- name    : GlobalTheory.ArcCM.cmNumbers_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:53:29.187538+00:00
 -- url     : https://prove2.me/theorems/c9f57cfb-e6c2-5be8-883e-ce9a2e719608

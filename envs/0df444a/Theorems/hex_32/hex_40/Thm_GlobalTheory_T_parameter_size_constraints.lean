@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_40.Thm_GlobalTheory_T_parameter_size_constraints
 -- name    : GlobalTheory.T.parameter_size_constraints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:16.254104+00:00
 -- url     : https://prove2.me/theorems/3240b432-bc49-5aa8-ac3a-265d2804abcb

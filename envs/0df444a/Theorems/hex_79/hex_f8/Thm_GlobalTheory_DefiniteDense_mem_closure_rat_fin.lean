@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f8.Thm_GlobalTheory_DefiniteDense_mem_closure_rat_fin
 -- name    : GlobalTheory.DefiniteDense.mem_closure_rat_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:00.541524+00:00
 -- url     : https://prove2.me/theorems/79f8926f-8b7f-5e4d-85e4-5ed54c87d5b8

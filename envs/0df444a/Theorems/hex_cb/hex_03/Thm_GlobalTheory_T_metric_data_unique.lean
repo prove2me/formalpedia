@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_03.Thm_GlobalTheory_T_metric_data_unique
 -- name    : GlobalTheory.T.metric_data_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:55:39.821338+00:00
 -- url     : https://prove2.me/theorems/cb033a08-47ab-5c11-91ff-a47336991e51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0b.Thm_GlobalTheory_ThK_Dbl_Off_det_ne
 -- name    : GlobalTheory.ThK.Dbl.Off.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:52.781063+00:00
 -- url     : https://prove2.me/theorems/6f0babbd-5c33-57c6-a473-d3e396f24c70

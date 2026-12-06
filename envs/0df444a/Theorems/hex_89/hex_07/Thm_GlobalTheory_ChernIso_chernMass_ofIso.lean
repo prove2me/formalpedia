@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_07.Thm_GlobalTheory_ChernIso_chernMass_ofIso
 -- name    : GlobalTheory.ChernIso.chernMass_ofIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:32.730622+00:00
 -- url     : https://prove2.me/theorems/89073504-e58b-5fa9-a454-0d9f8bf45530

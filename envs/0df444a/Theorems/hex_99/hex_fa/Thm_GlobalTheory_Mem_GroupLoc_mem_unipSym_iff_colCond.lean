@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fa.Thm_GlobalTheory_Mem_GroupLoc_mem_unipSym_iff_colCond
 -- name    : GlobalTheory.Mem.GroupLoc.mem_unipSym_iff_colCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:42.814819+00:00
 -- url     : https://prove2.me/theorems/99fa694f-0793-5ba2-8a1b-aec3bbb5be2a

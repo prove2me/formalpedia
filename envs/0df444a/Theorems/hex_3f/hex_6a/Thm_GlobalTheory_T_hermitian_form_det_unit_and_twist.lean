@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6a.Thm_GlobalTheory_T_hermitian_form_det_unit_and_twist
 -- name    : GlobalTheory.T.hermitian_form_det_unit_and_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:33.229429+00:00
 -- url     : https://prove2.me/theorems/3f6a6038-8dec-53cd-80da-e93bfff08e9e

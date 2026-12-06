@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_19.Thm_GlobalTheory_NLink_admittedStatements_of_localBoundsConclusion
 -- name    : GlobalTheory.NLink.admittedStatements_of_localBoundsConclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:29.158323+00:00
 -- url     : https://prove2.me/theorems/d0197f08-2b2b-589e-9756-393f26159cce

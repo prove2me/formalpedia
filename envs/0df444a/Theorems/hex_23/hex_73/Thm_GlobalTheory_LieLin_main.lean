@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_73.Thm_GlobalTheory_LieLin_main
 -- name    : GlobalTheory.LieLin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:45:46.279535+00:00
 -- url     : https://prove2.me/theorems/237358a4-2780-5f36-9d79-72f54b7d8851

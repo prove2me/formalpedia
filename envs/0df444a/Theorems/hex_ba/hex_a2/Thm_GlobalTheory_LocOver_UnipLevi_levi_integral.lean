@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a2.Thm_GlobalTheory_LocOver_UnipLevi_levi_integral
 -- name    : GlobalTheory.LocOver.UnipLevi.levi_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:59.443675+00:00
 -- url     : https://prove2.me/theorems/baa2ef19-3d0c-5bfc-9ca9-c676d0c6d753

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bd.Thm_GlobalTheory_HkSupComm_supHk_commG
 -- name    : GlobalTheory.HkSupComm.supHk_commG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:49:10.489686+00:00
 -- url     : https://prove2.me/theorems/b6bdb774-fe2d-59a1-a252-64850bb69d51

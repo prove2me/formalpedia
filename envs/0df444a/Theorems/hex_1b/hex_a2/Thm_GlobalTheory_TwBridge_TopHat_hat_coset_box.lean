@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a2.Thm_GlobalTheory_TwBridge_TopHat_hat_coset_box
 -- name    : GlobalTheory.TwBridge.TopHat.hat_coset_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:20.96742+00:00
 -- url     : https://prove2.me/theorems/1ba219e8-0281-5cdf-8d89-e380cacf6991

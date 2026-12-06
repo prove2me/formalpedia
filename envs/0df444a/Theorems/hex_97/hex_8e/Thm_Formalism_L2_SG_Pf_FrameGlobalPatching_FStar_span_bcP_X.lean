@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8e.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_span_bcP_X
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.span_bcP_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:32.16205+00:00
 -- url     : https://prove2.me/theorems/978e7210-f0d4-526d-8e16-5e8c382d08f9

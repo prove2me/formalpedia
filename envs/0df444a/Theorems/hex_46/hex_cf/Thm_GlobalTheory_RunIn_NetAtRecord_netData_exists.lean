@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cf.Thm_GlobalTheory_RunIn_NetAtRecord_netData_exists
 -- name    : GlobalTheory.RunIn.NetAtRecord.netData_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:42.509599+00:00
 -- url     : https://prove2.me/theorems/46cfdffe-7657-560f-bb43-272a774ede38

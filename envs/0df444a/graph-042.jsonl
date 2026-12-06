@@ -20903,7 +20903,7 @@
 {"parent": "QiFixedDesign.Concentration.lemma_1", "child": "QiFixedDesign_Concentration_IntegralDifference", "via": ["solution", "statement"]}
 {"parent": "QiFixedDesign.Concentration.lemma_1", "child": "WassersteinLinOpt_Ball_wassersteinDist", "via": ["solution", "statement"]}
 {"parent": "QiFixedDesign.Concentration.lemma_3", "child": "QiFixedDesign_Concentration_Hat", "via": ["solution", "statement"]}
-{"parent": "QiFixedDesign.Concentration.lemma_4", "child": "QiFixedDesign_Concentration_LightTail", "via": ["statement"]}
+{"parent": "QiFixedDesign.Concentration.lemma_4", "child": "QiFixedDesign_Concentration_LightTail", "via": ["solution", "statement"]}
 {"parent": "QiFixedDesign.Concentration.lemma_6", "child": "QiFixedDesign_Concentration_Radii", "via": ["statement"]}
 {"parent": "QiFixedDesign.Concentration.lemma_6", "child": "QiFixedDesign_Concentration_ResidualLaw", "via": ["statement"]}
 {"parent": "QiFixedDesign.Concentration.lemma_6", "child": "WassersteinDRO_Duality_wassersteinDistance", "via": ["statement"]}

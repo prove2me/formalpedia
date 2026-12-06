@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_22.Thm_GlobalTheory_WeilSchrodingerSkew_mem_Dinv_iff
 -- name    : GlobalTheory.WeilSchrodingerSkew.mem_Dinv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:16.215315+00:00
 -- url     : https://prove2.me/theorems/9d227d61-05da-504d-898d-e5c52cbdd0be

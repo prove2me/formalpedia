@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8a.Thm_GlobalTheory_SgnFun_rderC_sgn_true
 -- name    : GlobalTheory.SgnFun.rderC_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:51.748675+00:00
 -- url     : https://prove2.me/theorems/248a8235-4749-57d3-9736-d826c10052d8

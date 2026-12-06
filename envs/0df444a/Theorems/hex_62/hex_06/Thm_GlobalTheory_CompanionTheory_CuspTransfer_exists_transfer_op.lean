@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_06.Thm_GlobalTheory_CompanionTheory_CuspTransfer_exists_transfer_op
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.exists_transfer_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:11.532406+00:00
 -- url     : https://prove2.me/theorems/62060fa8-6fb8-55c8-b6f0-766754434a32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3f.Thm_PositivityTheory_Mix_Adapt_adapted_frame_mul_vecMulVec
 -- name    : PositivityTheory.Mix.Adapt.adapted_frame_mul_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:07.215611+00:00
 -- url     : https://prove2.me/theorems/ec3f6a35-68f3-5ffe-af95-b15c87754bdb

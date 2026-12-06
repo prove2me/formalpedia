@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b4.Thm_GlobalTheory_T_isLanglandsData_transport_localFieldIso
 -- name    : GlobalTheory.T.isLanglandsData_transport_localFieldIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:49.283097+00:00
 -- url     : https://prove2.me/theorems/00b4b43a-daf6-5809-97d2-649da221ec8d

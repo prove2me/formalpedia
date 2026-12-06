@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4a.Thm_GlobalTheory_T_jets_on_copies_of_compatible_frames
 -- name    : GlobalTheory.T.jets_on_copies_of_compatible_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:35.032677+00:00
 -- url     : https://prove2.me/theorems/bc4a1d77-9956-545a-bcd7-915e483aaf9d

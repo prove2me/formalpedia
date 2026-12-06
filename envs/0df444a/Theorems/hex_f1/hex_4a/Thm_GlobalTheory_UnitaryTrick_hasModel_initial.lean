@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4a.Thm_GlobalTheory_UnitaryTrick_hasModel_initial
 -- name    : GlobalTheory.UnitaryTrick.hasModel_initial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:31.314395+00:00
 -- url     : https://prove2.me/theorems/f14a0d99-87df-5179-99e3-1174d0fafbfe

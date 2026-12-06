@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_48.Thm_GlobalTheory_TangentIndep_coeff_powerSeriesEvalTwoGroups_mem_ideal
 -- name    : GlobalTheory.TangentIndep.coeff_powerSeriesEvalTwoGroups_mem_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:12.325556+00:00
 -- url     : https://prove2.me/theorems/82488f74-9aaa-5123-901b-55dba33908fb

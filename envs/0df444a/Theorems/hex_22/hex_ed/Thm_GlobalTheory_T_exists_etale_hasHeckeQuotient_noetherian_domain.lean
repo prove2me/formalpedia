@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ed.Thm_GlobalTheory_T_exists_etale_hasHeckeQuotient_noetherian_domain
 -- name    : GlobalTheory.T.exists_etale_hasHeckeQuotient_noetherian_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:08.510093+00:00
 -- url     : https://prove2.me/theorems/22ed081b-a7bf-5974-8ce5-b010981bc059

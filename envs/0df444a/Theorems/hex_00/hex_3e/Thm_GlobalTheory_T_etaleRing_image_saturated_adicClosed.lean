@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3e.Thm_GlobalTheory_T_etaleRing_image_saturated_adicClosed
 -- name    : GlobalTheory.T.etaleRing_image_saturated_adicClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:30.513208+00:00
 -- url     : https://prove2.me/theorems/003e4a43-fd9b-54bc-b788-a45be07955af

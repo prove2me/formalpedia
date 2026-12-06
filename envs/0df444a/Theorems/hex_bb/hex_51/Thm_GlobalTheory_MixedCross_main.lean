@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_51.Thm_GlobalTheory_MixedCross_main
 -- name    : GlobalTheory.MixedCross.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T07:46:47.599788+00:00
 -- url     : https://prove2.me/theorems/bb51e1a0-f23a-5024-b467-db68d04a56d4

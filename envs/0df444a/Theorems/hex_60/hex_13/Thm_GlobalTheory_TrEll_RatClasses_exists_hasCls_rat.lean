@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_13.Thm_GlobalTheory_TrEll_RatClasses_exists_hasCls_rat
 -- name    : GlobalTheory.TrEll.RatClasses.exists_hasCls_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:57.234502+00:00
 -- url     : https://prove2.me/theorems/60131650-a5d4-5704-a5a5-aaf21816d9b9

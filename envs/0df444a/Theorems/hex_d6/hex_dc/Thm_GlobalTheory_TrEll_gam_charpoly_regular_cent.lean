@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_dc.Thm_GlobalTheory_TrEll_gam_charpoly_regular_cent
 -- name    : GlobalTheory.TrEll.gam_charpoly_regular_cent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:10.83283+00:00
 -- url     : https://prove2.me/theorems/d6dcaa4a-9f01-5ae5-bd96-a023442b3230

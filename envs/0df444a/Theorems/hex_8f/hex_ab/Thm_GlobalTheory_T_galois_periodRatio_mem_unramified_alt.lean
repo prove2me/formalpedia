@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ab.Thm_GlobalTheory_T_galois_periodRatio_mem_unramified_alt
 -- name    : GlobalTheory.T.galois_periodRatio_mem_unramified_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:59.027012+00:00
 -- url     : https://prove2.me/theorems/8fab1ca1-a56a-5f5c-a0f2-21cb20560d15

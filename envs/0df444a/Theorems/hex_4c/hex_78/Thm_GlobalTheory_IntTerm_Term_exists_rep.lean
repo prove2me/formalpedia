@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_78.Thm_GlobalTheory_IntTerm_Term_exists_rep
 -- name    : GlobalTheory.IntTerm.Term.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:35.22476+00:00
 -- url     : https://prove2.me/theorems/4c781c68-36dd-58f3-8efb-c4ddc95fe46d

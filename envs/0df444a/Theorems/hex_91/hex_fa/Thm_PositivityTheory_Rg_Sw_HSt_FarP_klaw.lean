@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fa.Thm_PositivityTheory_Rg_Sw_HSt_FarP_klaw
 -- name    : PositivityTheory.Rg.Sw.HSt.FarP.klaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:01:21.860574+00:00
 -- url     : https://prove2.me/theorems/91fa859d-d27d-596b-908a-8191b8c09ed4

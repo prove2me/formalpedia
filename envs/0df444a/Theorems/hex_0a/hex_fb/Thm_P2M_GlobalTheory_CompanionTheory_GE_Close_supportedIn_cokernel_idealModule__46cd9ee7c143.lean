@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fb.Thm_P2M_GlobalTheory_CompanionTheory_GE_Close_supportedIn_cokernel_idealModule__46cd9ee7c143
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_Close_supportedIn_cokernel_idealModule__46cd9ee7c143
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:46.701603+00:00
 -- url     : https://prove2.me/theorems/0afb6584-c7af-5875-a189-e1cf8bb5d77f

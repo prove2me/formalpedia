@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ae.Thm_OAI_MaximalSeshadri_Geometry_BaseSections_relationCycles_edge1
 -- name    : OAI.MaximalSeshadri.Geometry.BaseSections.relationCycles_edge1
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:07:33.68263+00:00
 -- url     : https://prove2.me/theorems/f5aec597-fa33-44d6-8230-e0fcdb16ba94

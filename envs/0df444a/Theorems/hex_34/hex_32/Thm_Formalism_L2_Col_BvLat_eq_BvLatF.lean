@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_32.Thm_Formalism_L2_Col_BvLat_eq_BvLatF
 -- name    : Formalism.L2.Col.BvLat_eq_BvLatF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:43:17.442306+00:00
 -- url     : https://prove2.me/theorems/34328189-d9e6-5307-98a1-cdec25cbc101

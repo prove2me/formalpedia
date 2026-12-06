@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_be.Thm_GlobalTheory_SpecialFibreExt_exists_fib
 -- name    : GlobalTheory.SpecialFibreExt.exists_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:45:14.035422+00:00
 -- url     : https://prove2.me/theorems/09bec0d0-7e5f-528f-973a-5083fac2ccc0

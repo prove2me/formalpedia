@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_df.Thm_GlobalTheory_T_schwartzBruhat_finiteAdeles_mem_span_restrictedProducts
 -- name    : GlobalTheory.T.schwartzBruhat_finiteAdeles_mem_span_restrictedProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:37:18.804801+00:00
 -- url     : https://prove2.me/theorems/dbdf8fb2-0c02-51ef-a235-8b300ce679b0

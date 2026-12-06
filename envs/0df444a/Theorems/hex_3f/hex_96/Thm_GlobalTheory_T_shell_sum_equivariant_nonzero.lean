@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_96.Thm_GlobalTheory_T_shell_sum_equivariant_nonzero
 -- name    : GlobalTheory.T.shell_sum_equivariant_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:57:31.671598+00:00
 -- url     : https://prove2.me/theorems/3f96de66-3dc1-50a2-9b81-fde134030bf0

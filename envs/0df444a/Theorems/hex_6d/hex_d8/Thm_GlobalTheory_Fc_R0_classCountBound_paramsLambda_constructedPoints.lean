@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d8.Thm_GlobalTheory_Fc_R0_classCountBound_paramsLambda_constructedPoints
 -- name    : GlobalTheory.Fc.R0.classCountBound_paramsLambda_constructedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:19:04.203566+00:00
 -- url     : https://prove2.me/theorems/6dd8f894-84ac-5de5-bba4-795afa438bb0

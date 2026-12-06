@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_43.Thm_GlobalTheory_TopSpan_proj_span
 -- name    : GlobalTheory.TopSpan.proj_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:02.159899+00:00
 -- url     : https://prove2.me/theorems/27431875-b34a-5b47-bfc3-ce87db934931

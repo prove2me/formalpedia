@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c6.Thm_GlobalTheory_ShortRuleLinear_eq_sum_of_isShortRule
 -- name    : GlobalTheory.ShortRuleLinear.eq_sum_of_isShortRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:39.586491+00:00
 -- url     : https://prove2.me/theorems/dbc6eef2-3a7e-50d3-8853-5f945a832080

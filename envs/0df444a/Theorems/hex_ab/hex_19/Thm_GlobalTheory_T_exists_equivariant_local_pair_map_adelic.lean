@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_19.Thm_GlobalTheory_T_exists_equivariant_local_pair_map_adelic
 -- name    : GlobalTheory.T.exists_equivariant_local_pair_map_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:41.829305+00:00
 -- url     : https://prove2.me/theorems/ab19ef69-8bad-589e-b698-ae3831ee2766

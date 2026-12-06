@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ad.Thm_GlobalTheory_FlagZ_Plane_integral_log_dens
 -- name    : GlobalTheory.FlagZ.Plane.integral_log_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:25.283527+00:00
 -- url     : https://prove2.me/theorems/30ad0ccd-ec18-522a-a090-4e1b4d36fb9e

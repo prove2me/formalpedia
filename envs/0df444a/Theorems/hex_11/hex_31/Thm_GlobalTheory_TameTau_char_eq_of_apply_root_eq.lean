@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_31.Thm_GlobalTheory_TameTau_char_eq_of_apply_root_eq
 -- name    : GlobalTheory.TameTau.char_eq_of_apply_root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:18.176345+00:00
 -- url     : https://prove2.me/theorems/1131cbc4-f84d-53fe-ad16-1f7488699d6b

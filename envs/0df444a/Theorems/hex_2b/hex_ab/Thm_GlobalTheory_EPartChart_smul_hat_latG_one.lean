@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ab.Thm_GlobalTheory_EPartChart_smul_hat_latG_one
 -- name    : GlobalTheory.EPartChart.smul_hat_latG_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:49.170228+00:00
 -- url     : https://prove2.me/theorems/2bab7775-af52-52a3-bf32-048e09662b8a

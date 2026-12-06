@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ce.Thm_GlobalTheory_CompanionTheory_CMMirror_mirData_map
 -- name    : GlobalTheory.CompanionTheory.CMMirror.mirData_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:41.79663+00:00
 -- url     : https://prove2.me/theorems/4dce1c14-6ed4-5ace-bb31-e2d029e4a0fa

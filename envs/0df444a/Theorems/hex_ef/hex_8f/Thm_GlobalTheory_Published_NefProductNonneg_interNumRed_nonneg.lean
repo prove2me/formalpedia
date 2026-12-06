@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8f.Thm_GlobalTheory_Published_NefProductNonneg_interNumRed_nonneg
 -- name    : GlobalTheory.Published.NefProductNonneg.interNumRed_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:26:43.420083+00:00
 -- url     : https://prove2.me/theorems/ef8f7e03-76af-5583-987c-c853af5ac95f

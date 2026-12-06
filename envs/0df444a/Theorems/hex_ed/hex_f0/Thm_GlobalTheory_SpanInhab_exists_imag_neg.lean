@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f0.Thm_GlobalTheory_SpanInhab_exists_imag_neg
 -- name    : GlobalTheory.SpanInhab.exists_imag_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:10.479197+00:00
 -- url     : https://prove2.me/theorems/edf08f56-e21c-5b9a-8d33-5535aeee5f27

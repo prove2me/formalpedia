@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ee.Thm_GlobalTheory_SteepMult_CasDom_diff_eq
 -- name    : GlobalTheory.SteepMult.CasDom.diff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:25:15.151209+00:00
 -- url     : https://prove2.me/theorems/e0ee8f3c-2e0f-59dc-abb0-e508c512f824

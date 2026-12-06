@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e7.Thm_GlobalTheory_T_finite_heckeDoubleCoset_cosets_at_splitPlace
 -- name    : GlobalTheory.T.finite_heckeDoubleCoset_cosets_at_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:04.893568+00:00
 -- url     : https://prove2.me/theorems/61e7ee7b-fc67-557e-8add-3730c998dc82

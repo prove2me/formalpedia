@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_T_tangent_coords_nonunit_alt
 -- name    : GlobalTheory.T.tangent_coords_nonunit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:00.723552+00:00
 -- url     : https://prove2.me/theorems/31bfdd10-6b79-5897-8f77-4bd5fe3feebe

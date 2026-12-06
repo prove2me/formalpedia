@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_87.Thm_GlobalTheory_RowPartner_exists_smul_mem_lat
 -- name    : GlobalTheory.RowPartner.exists_smul_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:56.463473+00:00
 -- url     : https://prove2.me/theorems/1887de97-bdf5-5e31-8337-0527e97a8037

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ae.Thm_GlobalTheory_CarHyp_Model_isLocComp_contra
 -- name    : GlobalTheory.CarHyp.Model.isLocComp_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:56:56.098613+00:00
 -- url     : https://prove2.me/theorems/7eaebe25-e86f-547c-946d-ac732ad3997a

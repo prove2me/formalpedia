@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_df.Thm_GlobalTheory_FunIsom_pairK_funEquiv
 -- name    : GlobalTheory.FunIsom.pairK_funEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:25:01.197765+00:00
 -- url     : https://prove2.me/theorems/30dfdc17-0ec6-583b-a222-1d75570f3797

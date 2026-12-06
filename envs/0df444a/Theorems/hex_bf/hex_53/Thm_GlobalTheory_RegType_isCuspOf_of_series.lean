@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_53.Thm_GlobalTheory_RegType_isCuspOf_of_series
 -- name    : GlobalTheory.RegType.isCuspOf_of_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:49.766504+00:00
 -- url     : https://prove2.me/theorems/bf538eaa-0074-5095-9806-2b7405f6c1f2

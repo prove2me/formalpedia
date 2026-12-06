@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_56.Thm_GlobalTheory_T_even_psi_of_thetaExpansionPsiRelation
 -- name    : GlobalTheory.T.even_psi_of_thetaExpansionPsiRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:26:04.203848+00:00
 -- url     : https://prove2.me/theorems/0a567273-a3ff-5b57-91d1-f27ad4a5ead0

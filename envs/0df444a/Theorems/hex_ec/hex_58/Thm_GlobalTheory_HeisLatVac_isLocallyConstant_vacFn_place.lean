@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_58.Thm_GlobalTheory_HeisLatVac_isLocallyConstant_vacFn_place
 -- name    : GlobalTheory.HeisLatVac.isLocallyConstant_vacFn_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:42.256937+00:00
 -- url     : https://prove2.me/theorems/ec58c69b-d589-5ad4-a407-5ec94c922de0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fb.Thm_GlobalTheory_T_algebraic_modular_forms_strong_multiplicity_one
 -- name    : GlobalTheory.T.algebraic_modular_forms_strong_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:20:06.841144+00:00
 -- url     : https://prove2.me/theorems/38fb93b3-14c0-5780-a976-9635c3b74d6a

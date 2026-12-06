@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_98.Thm_GlobalTheory_SymChain_RowShift_exists_mem_iter
 -- name    : GlobalTheory.SymChain.RowShift.exists_mem_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:23:41.430614+00:00
 -- url     : https://prove2.me/theorems/5d98f48f-5e76-56b6-bc8c-302e381e1807

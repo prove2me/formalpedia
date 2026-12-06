@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b2.Thm_GlobalTheory_T_standardAddChar_symplectic_local_lattice_eq_one
 -- name    : GlobalTheory.T.standardAddChar_symplectic_local_lattice_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:36:43.094836+00:00
 -- url     : https://prove2.me/theorems/5eb27ef0-e9ed-5d56-b25b-b93a209e8ceb

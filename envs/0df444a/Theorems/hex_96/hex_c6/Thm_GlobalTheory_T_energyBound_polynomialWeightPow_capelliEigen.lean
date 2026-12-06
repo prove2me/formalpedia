@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c6.Thm_GlobalTheory_T_energyBound_polynomialWeightPow_capelliEigen
 -- name    : GlobalTheory.T.energyBound_polynomialWeightPow_capelliEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:29:53.522322+00:00
 -- url     : https://prove2.me/theorems/96c69d93-ad74-54b8-b7ce-e5e2eb8dd0bf

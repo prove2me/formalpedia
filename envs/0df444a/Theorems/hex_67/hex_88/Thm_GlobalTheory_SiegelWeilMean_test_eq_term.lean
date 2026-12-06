@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_88.Thm_GlobalTheory_SiegelWeilMean_test_eq_term
 -- name    : GlobalTheory.SiegelWeilMean.test_eq_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:55.944329+00:00
 -- url     : https://prove2.me/theorems/6788440f-a441-5c11-bd8f-a48283f89528

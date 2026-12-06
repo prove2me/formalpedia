@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_05.Thm_GlobalTheory_T_kernelDatum_periodLatticeIdeal_fg_of_heckeCharacters
 -- name    : GlobalTheory.T.kernelDatum_periodLatticeIdeal_fg_of_heckeCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:47:08.207341+00:00
 -- url     : https://prove2.me/theorems/84059a2d-ad02-5881-98d6-1144f3a633a9

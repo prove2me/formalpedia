@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_01.Thm_GlobalTheory_CompanionTheory_RapidDecay_torus_mul_frameIdem
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.torus_mul_frameIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:38.289574+00:00
 -- url     : https://prove2.me/theorems/0e01f130-c020-54bd-bece-abf5f531942c

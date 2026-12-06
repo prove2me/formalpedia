@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d1.Thm_GlobalTheory_T_evenRankChain_eigenPart_has_parameters
 -- name    : GlobalTheory.T.evenRankChain_eigenPart_has_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:36.948994+00:00
 -- url     : https://prove2.me/theorems/2fd1135c-ae7a-5a0b-a696-dea97d7090f3

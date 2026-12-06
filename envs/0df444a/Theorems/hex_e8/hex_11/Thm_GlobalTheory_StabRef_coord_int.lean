@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_11.Thm_GlobalTheory_StabRef_coord_int
 -- name    : GlobalTheory.StabRef.coord_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:33.796988+00:00
 -- url     : https://prove2.me/theorems/e811972f-bafc-509e-bfe6-e800f5c028b9

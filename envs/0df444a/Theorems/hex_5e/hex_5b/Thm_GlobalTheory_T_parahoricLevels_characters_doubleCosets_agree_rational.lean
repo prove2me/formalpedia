@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5b.Thm_GlobalTheory_T_parahoricLevels_characters_doubleCosets_agree_rational
 -- name    : GlobalTheory.T.parahoricLevels_characters_doubleCosets_agree_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:06:16.204682+00:00
 -- url     : https://prove2.me/theorems/5e5b602e-d8e5-5ba1-ace9-df02a00e6c3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c2.Thm_GlobalTheory_ArchGramFibre_exists_fibreFamily
 -- name    : GlobalTheory.ArchGramFibre.exists_fibreFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:10.273685+00:00
 -- url     : https://prove2.me/theorems/bac29a21-4007-5c5e-9e58-04c4a8b6300c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e2.Thm_GlobalTheory_bigCell_vector_aestronglyMeasurable
 -- name    : GlobalTheory.bigCell_vector_aestronglyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:52:17.142787+00:00
 -- url     : https://prove2.me/theorems/05e24c78-adc4-5a14-8f6a-c65e0c024233

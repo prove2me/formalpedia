@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_13.Thm_GlobalTheory_Unfold_FixFin_localLattice_fg_span
 -- name    : GlobalTheory.Unfold.FixFin.localLattice_fg_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:37.443399+00:00
 -- url     : https://prove2.me/theorems/9613b6d8-d0d6-5e34-a44a-485732d5e32e

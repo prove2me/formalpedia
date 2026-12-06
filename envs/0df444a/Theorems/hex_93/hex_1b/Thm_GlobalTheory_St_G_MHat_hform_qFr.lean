@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1b.Thm_GlobalTheory_St_G_MHat_hform_qFr
 -- name    : GlobalTheory.St.G.MHat.hform_qFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:08.594106+00:00
 -- url     : https://prove2.me/theorems/931bed66-010d-554d-943a-163629a16d5d

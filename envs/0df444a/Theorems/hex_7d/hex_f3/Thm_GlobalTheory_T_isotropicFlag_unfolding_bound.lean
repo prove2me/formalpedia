@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f3.Thm_GlobalTheory_T_isotropicFlag_unfolding_bound
 -- name    : GlobalTheory.T.isotropicFlag_unfolding_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:39.365477+00:00
 -- url     : https://prove2.me/theorems/7df386b3-3aa3-58d5-9eb2-f6cca128bc1b

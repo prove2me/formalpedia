@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_02.Thm_GlobalTheory_DetIdlValue_finprod_group
 -- name    : GlobalTheory.DetIdlValue.finprod_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:52.932822+00:00
 -- url     : https://prove2.me/theorems/6a021fcd-1aa8-54a0-b69a-6b34d4a7fe1d

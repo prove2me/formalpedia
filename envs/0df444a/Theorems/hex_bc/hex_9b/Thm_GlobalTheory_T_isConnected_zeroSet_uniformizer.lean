@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9b.Thm_GlobalTheory_T_isConnected_zeroSet_uniformizer
 -- name    : GlobalTheory.T.isConnected_zeroSet_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:57.085806+00:00
 -- url     : https://prove2.me/theorems/bc9bf570-112c-5ff3-a87a-c21bdccfa141

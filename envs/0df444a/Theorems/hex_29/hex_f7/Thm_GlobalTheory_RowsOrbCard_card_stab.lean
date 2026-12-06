@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f7.Thm_GlobalTheory_RowsOrbCard_card_stab
 -- name    : GlobalTheory.RowsOrbCard.card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:14.770636+00:00
 -- url     : https://prove2.me/theorems/29f75ffb-e3d9-584c-9664-ab020f08881d

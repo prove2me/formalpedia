@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d4.Thm_GlobalTheory_NablaDensity_weightLine
 -- name    : GlobalTheory.NablaDensity.weightLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:49.815939+00:00
 -- url     : https://prove2.me/theorems/11d4c3aa-3826-54cb-81e9-0d7fa7c9da3e

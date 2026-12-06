@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cb.Thm_GlobalTheory_RootExch_Mirror_fix_of_ExGe
 -- name    : GlobalTheory.RootExch.Mirror.fix_of_ExGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:16:46.172478+00:00
 -- url     : https://prove2.me/theorems/15cbd67d-1899-5d66-8e40-0343a3af1bdd

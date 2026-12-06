@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_74.Thm_GlobalTheory_T_baseNormalForm_realFrames_at_realPlaces
 -- name    : GlobalTheory.T.baseNormalForm_realFrames_at_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:22.543153+00:00
 -- url     : https://prove2.me/theorems/cb74efad-6b26-5a39-8a33-10145525fddd

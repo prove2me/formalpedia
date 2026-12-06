@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d9.Thm_GlobalTheory_Unfold_IotaGlob_graph_eq_of_local_iota
 -- name    : GlobalTheory.Unfold.IotaGlob.graph_eq_of_local_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:53:35.961741+00:00
 -- url     : https://prove2.me/theorems/5ed9d328-9934-5f67-aab7-18632f9edf23

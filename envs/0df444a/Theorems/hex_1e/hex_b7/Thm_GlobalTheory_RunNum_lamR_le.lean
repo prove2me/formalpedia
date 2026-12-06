@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b7.Thm_GlobalTheory_RunNum_lamR_le
 -- name    : GlobalTheory.RunNum.lamR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:44.008476+00:00
 -- url     : https://prove2.me/theorems/1eb7cf2b-ace7-5f79-82d5-fc8e73f29771

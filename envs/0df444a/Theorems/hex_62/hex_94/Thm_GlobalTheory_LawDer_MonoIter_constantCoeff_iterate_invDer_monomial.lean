@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_94.Thm_GlobalTheory_LawDer_MonoIter_constantCoeff_iterate_invDer_monomial
 -- name    : GlobalTheory.LawDer.MonoIter.constantCoeff_iterate_invDer_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:25.100003+00:00
 -- url     : https://prove2.me/theorems/6294ac4a-8919-52b2-8ee2-59c62dc951a0

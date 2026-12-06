@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dd.Thm_PositivityTheory_ThKEnd_Two_ae_facts
 -- name    : PositivityTheory.ThKEnd.Two.ae_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:53.403554+00:00
 -- url     : https://prove2.me/theorems/cfddf094-c9e4-5dba-825c-054c269f9ea8

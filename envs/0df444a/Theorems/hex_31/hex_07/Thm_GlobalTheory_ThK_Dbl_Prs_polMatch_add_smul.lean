@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_07.Thm_GlobalTheory_ThK_Dbl_Prs_polMatch_add_smul
 -- name    : GlobalTheory.ThK.Dbl.Prs.polMatch_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:04.923209+00:00
 -- url     : https://prove2.me/theorems/31073b1a-42f1-555a-8890-918d9ac240ee

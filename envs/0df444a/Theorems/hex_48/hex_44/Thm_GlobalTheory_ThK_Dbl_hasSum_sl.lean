@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_44.Thm_GlobalTheory_ThK_Dbl_hasSum_sl
 -- name    : GlobalTheory.ThK.Dbl.hasSum_sl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:34.425461+00:00
 -- url     : https://prove2.me/theorems/4844d73b-0e82-59ef-a07b-96255102127b

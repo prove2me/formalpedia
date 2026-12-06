@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c7.Thm_GlobalTheory_CompanionTheory_HintLevel_hint_eq_level
 -- name    : GlobalTheory.CompanionTheory.HintLevel.hint_eq_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:01.221222+00:00
 -- url     : https://prove2.me/theorems/a0c76d60-f0d3-5f73-8d94-60d6ed0a4963

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a6.Thm_GlobalTheory_T_restriction_at_good_points
 -- name    : GlobalTheory.T.restriction_at_good_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:31.137476+00:00
 -- url     : https://prove2.me/theorems/7fa63283-a3a9-5a4e-b326-fb2bb4346c69

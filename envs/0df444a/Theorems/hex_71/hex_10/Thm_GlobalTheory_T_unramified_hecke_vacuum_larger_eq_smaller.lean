@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_10.Thm_GlobalTheory_T_unramified_hecke_vacuum_larger_eq_smaller
 -- name    : GlobalTheory.T.unramified_hecke_vacuum_larger_eq_smaller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:46:20.49678+00:00
 -- url     : https://prove2.me/theorems/7110e206-914b-530e-8a95-bb61ec18cf3a

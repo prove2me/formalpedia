@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_15.Thm_GlobalTheory_LiftCentral_exists_rat_heis_center
 -- name    : GlobalTheory.LiftCentral.exists_rat_heis_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:26.587353+00:00
 -- url     : https://prove2.me/theorems/b815cfdc-e9c2-5cc7-ae7f-108274fac0e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_bf.Thm_GlobalTheory_T_schwartzBruhat_span_box_indicator_schrodinger
 -- name    : GlobalTheory.T.schwartzBruhat_span_box_indicator_schrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:48.384864+00:00
 -- url     : https://prove2.me/theorems/e5bfeb30-7922-54e0-9292-bd5b4022fcd9

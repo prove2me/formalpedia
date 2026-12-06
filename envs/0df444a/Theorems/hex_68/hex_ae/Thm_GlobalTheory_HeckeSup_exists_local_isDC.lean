@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ae.Thm_GlobalTheory_HeckeSup_exists_local_isDC
 -- name    : GlobalTheory.HeckeSup.exists_local_isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:06.32707+00:00
 -- url     : https://prove2.me/theorems/68ae9d43-b39d-5b9e-a4d5-8c492bd48cd0

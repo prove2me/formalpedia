@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ec.Thm_GlobalTheory_TraceIncl_LatSys_exists_trace
 -- name    : GlobalTheory.TraceIncl.LatSys.exists_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:24.495441+00:00
 -- url     : https://prove2.me/theorems/22ec10bf-c4c1-5a52-b7e1-e1d4df14f7cd

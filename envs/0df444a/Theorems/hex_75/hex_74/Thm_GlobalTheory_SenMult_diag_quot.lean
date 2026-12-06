@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_74.Thm_GlobalTheory_SenMult_diag_quot
 -- name    : GlobalTheory.SenMult.diag_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:00.543637+00:00
 -- url     : https://prove2.me/theorems/757405b8-ca49-5bfa-9900-f8dcc00a938f

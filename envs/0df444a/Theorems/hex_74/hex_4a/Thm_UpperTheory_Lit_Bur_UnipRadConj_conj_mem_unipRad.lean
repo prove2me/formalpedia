@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4a.Thm_UpperTheory_Lit_Bur_UnipRadConj_conj_mem_unipRad
 -- name    : UpperTheory.Lit.Bur.UnipRadConj.conj_mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:34.501403+00:00
 -- url     : https://prove2.me/theorems/744a54e6-7a88-5720-a474-4ac7d058d739

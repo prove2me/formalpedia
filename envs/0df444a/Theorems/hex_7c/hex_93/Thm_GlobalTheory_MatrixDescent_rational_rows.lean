@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_MatrixDescent_rational_rows
 -- name    : GlobalTheory.MatrixDescent.rational_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:58.932484+00:00
 -- url     : https://prove2.me/theorems/7c93258f-8dcb-5b1f-9e19-30f43d2bd342

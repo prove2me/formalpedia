@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_af.Thm_P2M_GlobalTheory_LKCx_FiniteClassIntegralRoots_root_norm_le__627a1e9946d1
 -- name    : P2M_GlobalTheory_LKCx_FiniteClassIntegralRoots_root_norm_le__627a1e9946d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:58.14916+00:00
 -- url     : https://prove2.me/theorems/6daf6bb9-154f-5ab9-a97e-5c9773785c9b

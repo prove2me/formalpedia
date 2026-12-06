@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fb.Thm_GlobalTheory_AtTypeExists_exists_atType
 -- name    : GlobalTheory.AtTypeExists.exists_atType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:55:38.563338+00:00
 -- url     : https://prove2.me/theorems/0bfb9842-d447-50ea-8695-054c44278cbc

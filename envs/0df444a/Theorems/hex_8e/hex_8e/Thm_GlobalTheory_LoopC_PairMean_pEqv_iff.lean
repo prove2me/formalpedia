@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_GlobalTheory_LoopC_PairMean_pEqv_iff
 -- name    : GlobalTheory.LoopC.PairMean.pEqv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:38.834049+00:00
 -- url     : https://prove2.me/theorems/8e8e1f63-8bcd-51a4-b628-a098da3a4127

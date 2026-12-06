@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3f.Thm_GlobalTheory_TwistRatBij_diagH_bijective
 -- name    : GlobalTheory.TwistRatBij.diagH_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:50.068324+00:00
 -- url     : https://prove2.me/theorems/e93f7cdc-75a2-53bf-b6fa-88975ba5e357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_68.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_exists_nat_mul_mem_span_101d16f2b263
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotientFinite_exists_nat_mul_mem_span_101d16f2b263
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:31:42.755157+00:00
 -- url     : https://prove2.me/theorems/d568b8ea-fe3f-581d-b1df-69cb5fcd1ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_36.Thm_GlobalTheory_UnramDict_mem_ALint
 -- name    : GlobalTheory.UnramDict.mem_ALint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:18.637231+00:00
 -- url     : https://prove2.me/theorems/73364c29-1d7b-5e31-b600-e21f859be1c4

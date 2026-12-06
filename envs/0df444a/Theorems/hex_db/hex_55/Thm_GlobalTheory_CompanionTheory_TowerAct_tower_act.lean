@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_55.Thm_GlobalTheory_CompanionTheory_TowerAct_tower_act
 -- name    : GlobalTheory.CompanionTheory.TowerAct.tower_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:47:57.464485+00:00
 -- url     : https://prove2.me/theorems/db55d5b8-5421-53d1-ad42-e13c98cfea12

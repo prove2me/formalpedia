@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_82.Thm_GlobalTheory_T_isThetaAtSplitPlace_reframe
 -- name    : GlobalTheory.T.isThetaAtSplitPlace_reframe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:52.56978+00:00
 -- url     : https://prove2.me/theorems/cf8284fd-45ea-5d86-9c2f-4ab4a4cff365

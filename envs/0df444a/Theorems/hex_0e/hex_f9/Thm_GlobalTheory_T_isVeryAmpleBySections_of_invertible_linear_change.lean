@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f9.Thm_GlobalTheory_T_isVeryAmpleBySections_of_invertible_linear_change
 -- name    : GlobalTheory.T.isVeryAmpleBySections_of_invertible_linear_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:25:18.207208+00:00
 -- url     : https://prove2.me/theorems/0ef9a930-4c11-5816-8f7b-8c6199acaa04

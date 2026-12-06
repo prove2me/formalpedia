@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_70.Thm_Formalism_L2_SG_Pf_AllRowsClosed_admissibleCount_allRows_level
 -- name    : Formalism.L2.SG.Pf.AllRowsClosed.admissibleCount_allRows_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:55:58.888661+00:00
 -- url     : https://prove2.me/theorems/55705ef6-dd40-5c9e-a317-16f4583d65a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1d.Thm_GlobalTheory_SphAvg_finiteIndex_stab
 -- name    : GlobalTheory.SphAvg.finiteIndex_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:07.182611+00:00
 -- url     : https://prove2.me/theorems/281d89fd-eab3-54dc-ae4b-6a30ecae24ec

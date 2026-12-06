@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_74.Thm_GlobalTheory_BlochKatoTied_blochKatoDim_of_tied
 -- name    : GlobalTheory.BlochKatoTied.blochKatoDim_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:10.455834+00:00
 -- url     : https://prove2.me/theorems/d474ed6d-cb81-5886-b12b-494ab0f780f1

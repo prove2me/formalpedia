@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_13.Thm_GlobalTheory_ArchLineCont_continuous_apply
 -- name    : GlobalTheory.ArchLineCont.continuous_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:45.356837+00:00
 -- url     : https://prove2.me/theorems/c513f67c-4eb4-5eec-8c2d-1f367ad32b58

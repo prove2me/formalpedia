@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c4.Thm_GlobalTheory_T_exists_algebraicInteger_point_of_finiteExtension
 -- name    : GlobalTheory.T.exists_algebraicInteger_point_of_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:44.845754+00:00
 -- url     : https://prove2.me/theorems/b1c4f352-da51-59e3-9150-fc2c4f957cd3

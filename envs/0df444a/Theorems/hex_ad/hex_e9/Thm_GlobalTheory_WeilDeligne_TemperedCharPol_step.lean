@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e9.Thm_GlobalTheory_WeilDeligne_TemperedCharPol_step
 -- name    : GlobalTheory.WeilDeligne.TemperedCharPol.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:59.689722+00:00
 -- url     : https://prove2.me/theorems/ade9207c-c7ee-533d-816b-56a73c9374f6

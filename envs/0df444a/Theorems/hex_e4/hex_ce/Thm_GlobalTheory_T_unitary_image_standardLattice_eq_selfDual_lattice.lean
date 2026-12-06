@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ce.Thm_GlobalTheory_T_unitary_image_standardLattice_eq_selfDual_lattice
 -- name    : GlobalTheory.T.unitary_image_standardLattice_eq_selfDual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:26.301609+00:00
 -- url     : https://prove2.me/theorems/e4ceb9e0-1ae1-51d7-8a1f-7b739a41f7d0

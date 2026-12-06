@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3e.Thm_GlobalTheory_formOrd_dForm_cons_of_ord_eq_one
 -- name    : GlobalTheory.formOrd_dForm_cons_of_ord_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:01:58.339028+00:00
 -- url     : https://prove2.me/theorems/783e22ed-a858-5dd5-8d89-2ec9ba0cfdfd

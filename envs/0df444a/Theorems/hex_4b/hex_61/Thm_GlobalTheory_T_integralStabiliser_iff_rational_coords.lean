@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_61.Thm_GlobalTheory_T_integralStabiliser_iff_rational_coords
 -- name    : GlobalTheory.T.integralStabiliser_iff_rational_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:11.478898+00:00
 -- url     : https://prove2.me/theorems/4b61da8f-b056-5e14-bca1-4ab43a3670f5

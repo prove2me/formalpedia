@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3a.Thm_GlobalTheory_T_exists_unitary_orthogonal_embedding_stabilizer
 -- name    : GlobalTheory.T.exists_unitary_orthogonal_embedding_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:26.517657+00:00
 -- url     : https://prove2.me/theorems/113ab350-4dea-5fe1-bad1-fdd525d23c1f

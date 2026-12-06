@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_83.Thm_GlobalTheory_SmoothAverage_SmoothFamily_form
 -- name    : GlobalTheory.SmoothAverage.SmoothFamily.form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:38.157218+00:00
 -- url     : https://prove2.me/theorems/3b83b964-d09d-56f5-9168-e253fc97ae7e

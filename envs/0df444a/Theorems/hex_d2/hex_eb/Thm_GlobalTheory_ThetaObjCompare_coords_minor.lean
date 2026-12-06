@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_eb.Thm_GlobalTheory_ThetaObjCompare_coords_minor
 -- name    : GlobalTheory.ThetaObjCompare.coords_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:34.495517+00:00
 -- url     : https://prove2.me/theorems/d2eb1367-f1e2-5dfe-bdd1-40898ae014bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_18.Thm_GlobalTheory_StdReps_tendsto_comb
 -- name    : GlobalTheory.StdReps.tendsto_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:33.86449+00:00
 -- url     : https://prove2.me/theorems/4418ffc8-4da5-5e60-a124-ec719d004626

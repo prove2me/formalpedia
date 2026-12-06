@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2f.Thm_PositivityTheory_SA_isInducing_mat
 -- name    : PositivityTheory.SA.isInducing_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:13.936036+00:00
 -- url     : https://prove2.me/theorems/932f659a-6cce-5597-826b-0b3c7896d65e

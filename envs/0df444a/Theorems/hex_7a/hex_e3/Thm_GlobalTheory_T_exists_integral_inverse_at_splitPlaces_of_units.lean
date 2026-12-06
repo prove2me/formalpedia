@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e3.Thm_GlobalTheory_T_exists_integral_inverse_at_splitPlaces_of_units
 -- name    : GlobalTheory.T.exists_integral_inverse_at_splitPlaces_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:00.738769+00:00
 -- url     : https://prove2.me/theorems/7ae3366f-6349-5b70-8b9d-0fcdf15ebe63

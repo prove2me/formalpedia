@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9b.Thm_GlobalTheory_NL_LowLevel_expansions_low_and_pullback_record
 -- name    : GlobalTheory.NL.LowLevel.expansions_low_and_pullback_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:25:22.78542+00:00
 -- url     : https://prove2.me/theorems/059bec8d-13f7-5306-8424-20b8017db601

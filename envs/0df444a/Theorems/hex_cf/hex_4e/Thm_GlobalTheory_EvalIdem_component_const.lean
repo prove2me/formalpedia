@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4e.Thm_GlobalTheory_EvalIdem_component_const
 -- name    : GlobalTheory.EvalIdem.component_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:41:51.833718+00:00
 -- url     : https://prove2.me/theorems/cf4efdec-472d-5dd5-bcbb-3437eab501bf

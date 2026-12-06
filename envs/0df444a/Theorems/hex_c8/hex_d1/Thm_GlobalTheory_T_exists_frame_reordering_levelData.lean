@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d1.Thm_GlobalTheory_T_exists_frame_reordering_levelData
 -- name    : GlobalTheory.T.exists_frame_reordering_levelData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:47.852259+00:00
 -- url     : https://prove2.me/theorems/c8d1f4ec-9988-522f-bfe5-693ba1148699

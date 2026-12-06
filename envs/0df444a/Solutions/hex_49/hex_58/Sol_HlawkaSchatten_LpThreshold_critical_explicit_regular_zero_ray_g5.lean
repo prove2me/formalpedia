@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HlawkaSchatten.LpThreshold.critical_explicit_regular_zero_ray_g5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @DavidDenisov
 -- created : 2026-11-28T20:05:33.820916+00:00
 -- url     : https://prove2.me/submissions/4574cd01-3d9f-403e-8c37-87ab4938e2a3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7b.hex_69.Thm_HlawkaSchatten_LpThreshold_critical_explicit_regular_zero_ray_g5_packKeep75_0
 import Theorems.hex_0c.hex_4d.Thm_HlawkaSchatten_LpThreshold_critical_explicit_regular_zero_ray_g5_packKeep75_1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_03.Thm_GlobalTheory_LevelActionPinned_actLev_of_levIs
 -- name    : GlobalTheory.LevelActionPinned.actLev_of_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:39:04.838414+00:00
 -- url     : https://prove2.me/theorems/c303277c-222b-51cd-aaaf-9ea0b6c4f19b

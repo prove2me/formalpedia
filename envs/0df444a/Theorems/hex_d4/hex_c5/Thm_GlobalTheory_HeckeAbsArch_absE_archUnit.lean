@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c5.Thm_GlobalTheory_HeckeAbsArch_absE_archUnit
 -- name    : GlobalTheory.HeckeAbsArch.absE_archUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:47.236807+00:00
 -- url     : https://prove2.me/theorems/d4c5f811-2dd3-5ce3-909e-d2b408b9aacc

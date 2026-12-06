@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ab.Thm_GlobalTheory_GeoLevel_exists_induces
 -- name    : GlobalTheory.GeoLevel.exists_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:44:44.606057+00:00
 -- url     : https://prove2.me/theorems/e7abbaeb-155c-5404-8711-d4212cd32d24

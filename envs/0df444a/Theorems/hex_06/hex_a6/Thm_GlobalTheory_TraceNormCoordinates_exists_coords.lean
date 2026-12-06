@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a6.Thm_GlobalTheory_TraceNormCoordinates_exists_coords
 -- name    : GlobalTheory.TraceNormCoordinates.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:51.61918+00:00
 -- url     : https://prove2.me/theorems/06a6a590-47dc-5b75-bb16-ffb8cbd69042

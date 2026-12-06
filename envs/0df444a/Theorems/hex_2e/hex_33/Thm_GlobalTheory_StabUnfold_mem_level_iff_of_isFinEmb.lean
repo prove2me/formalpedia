@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_33.Thm_GlobalTheory_StabUnfold_mem_level_iff_of_isFinEmb
 -- name    : GlobalTheory.StabUnfold.mem_level_iff_of_isFinEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:59.87206+00:00
 -- url     : https://prove2.me/theorems/2e332e8b-bb04-5df5-b6bb-0e4fb9fb96e2

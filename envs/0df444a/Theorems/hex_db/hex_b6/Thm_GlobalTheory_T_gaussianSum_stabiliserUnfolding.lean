@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b6.Thm_GlobalTheory_T_gaussianSum_stabiliserUnfolding
 -- name    : GlobalTheory.T.gaussianSum_stabiliserUnfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:58.116663+00:00
 -- url     : https://prove2.me/theorems/dbb6e51a-11c2-5375-9136-dc897face1d9

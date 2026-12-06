@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_74.Thm_GlobalTheory_Mem_HFld_exists_finite_cfg
 -- name    : GlobalTheory.Mem.HFld.exists_finite_cfg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:36.660546+00:00
 -- url     : https://prove2.me/theorems/4e746c1b-3eb0-5895-a9aa-17e0dbee803d

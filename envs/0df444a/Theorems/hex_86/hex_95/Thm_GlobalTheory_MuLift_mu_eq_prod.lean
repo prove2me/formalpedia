@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_95.Thm_GlobalTheory_MuLift_mu_eq_prod
 -- name    : GlobalTheory.MuLift.mu_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:28.830695+00:00
 -- url     : https://prove2.me/theorems/86958159-cdb8-5a6d-ae98-50a6d081b258

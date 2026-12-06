@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7e.Thm_GlobalTheory_DefU_ClassFin_toFin_surjective
 -- name    : GlobalTheory.DefU.ClassFin.toFin_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:12.371643+00:00
 -- url     : https://prove2.me/theorems/1f7e681e-4173-5c11-bdc2-ac50810bdf3d

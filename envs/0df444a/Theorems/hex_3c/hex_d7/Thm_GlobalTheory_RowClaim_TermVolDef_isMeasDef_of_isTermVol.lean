@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d7.Thm_GlobalTheory_RowClaim_TermVolDef_isMeasDef_of_isTermVol
 -- name    : GlobalTheory.RowClaim.TermVolDef.isMeasDef_of_isTermVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:33:05.776169+00:00
 -- url     : https://prove2.me/theorems/3cd7c220-8785-5808-a3b1-4e7af997c0b8

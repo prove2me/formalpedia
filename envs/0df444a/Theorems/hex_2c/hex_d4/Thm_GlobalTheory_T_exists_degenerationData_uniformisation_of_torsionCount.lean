@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d4.Thm_GlobalTheory_T_exists_degenerationData_uniformisation_of_torsionCount
 -- name    : GlobalTheory.T.exists_degenerationData_uniformisation_of_torsionCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:39.58424+00:00
 -- url     : https://prove2.me/theorems/2cd48a9d-efb5-5110-8748-2aa6ae03889b

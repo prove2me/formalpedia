@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ab.Thm_UpperTheory_Gal_KunnethLefschetz_Di_powRoot_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.powRoot_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:06.493567+00:00
 -- url     : https://prove2.me/theorems/d4ab418f-2edf-5995-910b-79b0da39ac66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_43.Thm_GlobalTheory_SenLines_AllRoots_exists_isPt
 -- name    : GlobalTheory.SenLines.AllRoots.exists_isPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:58.288535+00:00
 -- url     : https://prove2.me/theorems/41435c8a-e9e7-58e5-afb1-2c17255abed9

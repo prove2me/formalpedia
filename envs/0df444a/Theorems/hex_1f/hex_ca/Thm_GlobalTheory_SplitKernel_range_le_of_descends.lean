@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_GlobalTheory_SplitKernel_range_le_of_descends
 -- name    : GlobalTheory.SplitKernel.range_le_of_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:00.218192+00:00
 -- url     : https://prove2.me/theorems/1fcaaed7-4fa8-5c3b-887b-3e39eb4665a5

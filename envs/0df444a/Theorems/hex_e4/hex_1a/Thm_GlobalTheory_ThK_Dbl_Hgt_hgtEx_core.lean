@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1a.Thm_GlobalTheory_ThK_Dbl_Hgt_hgtEx_core
 -- name    : GlobalTheory.ThK.Dbl.Hgt.hgtEx_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:03:29.02934+00:00
 -- url     : https://prove2.me/theorems/e41a5dfa-a86f-5428-9370-df11d452c9d3

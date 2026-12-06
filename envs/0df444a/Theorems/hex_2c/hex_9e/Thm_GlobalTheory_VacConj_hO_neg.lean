@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9e.Thm_GlobalTheory_VacConj_hO_neg
 -- name    : GlobalTheory.VacConj.hO_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:13.785638+00:00
 -- url     : https://prove2.me/theorems/2c9ebf12-326f-5eab-a7ea-19154f5e590e

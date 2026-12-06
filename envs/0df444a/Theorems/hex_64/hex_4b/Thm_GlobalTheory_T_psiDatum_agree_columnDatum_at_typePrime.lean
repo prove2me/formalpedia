@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4b.Thm_GlobalTheory_T_psiDatum_agree_columnDatum_at_typePrime
 -- name    : GlobalTheory.T.psiDatum_agree_columnDatum_at_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:42.525536+00:00
 -- url     : https://prove2.me/theorems/644bad37-091a-5480-af64-81380b172cef

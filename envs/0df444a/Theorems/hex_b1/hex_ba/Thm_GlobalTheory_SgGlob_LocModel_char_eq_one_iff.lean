@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ba.Thm_GlobalTheory_SgGlob_LocModel_char_eq_one_iff
 -- name    : GlobalTheory.SgGlob.LocModel.char_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:52:40.911666+00:00
 -- url     : https://prove2.me/theorems/b1ba04f6-0a0c-5626-80aa-bab107e41596

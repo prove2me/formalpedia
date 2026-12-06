@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b2.Thm_GlobalTheory_T_raised_model_level_one_descends
 -- name    : GlobalTheory.T.raised_model_level_one_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:46.640633+00:00
 -- url     : https://prove2.me/theorems/44b22643-e60e-5734-87cc-adcee9e36a51

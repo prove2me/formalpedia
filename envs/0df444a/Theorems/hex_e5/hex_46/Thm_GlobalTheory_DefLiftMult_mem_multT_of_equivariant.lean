@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_46.Thm_GlobalTheory_DefLiftMult_mem_multT_of_equivariant
 -- name    : GlobalTheory.DefLiftMult.mem_multT_of_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:36:37.203058+00:00
 -- url     : https://prove2.me/theorems/e546d7f8-9650-5777-9452-5b0973796b18

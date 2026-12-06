@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_75.Thm_GlobalTheory_TotRam_coeff_eq_zero_of_sum
 -- name    : GlobalTheory.TotRam.coeff_eq_zero_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:43.68884+00:00
 -- url     : https://prove2.me/theorems/9a757827-eaf9-5a27-95bb-034d925e345b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ac.Thm_GlobalTheory_T_symplectic_datum_torsion_level_ext
 -- name    : GlobalTheory.T.symplectic_datum_torsion_level_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:09.697926+00:00
 -- url     : https://prove2.me/theorems/74ace507-f3cc-528c-b543-d5dd5b9d1078

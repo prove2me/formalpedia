@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_46.Thm_GlobalTheory_OriginBox_aaElt_elt_col
 -- name    : GlobalTheory.OriginBox.aaElt_elt_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:52:58.939435+00:00
 -- url     : https://prove2.me/theorems/5d463264-a662-5a06-a6b3-cc0ca06d1614

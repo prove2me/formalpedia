@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_62.Thm_GlobalTheory_T_stepSplittingCharacters_tame_levelResidue
 -- name    : GlobalTheory.T.stepSplittingCharacters_tame_levelResidue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:15.098002+00:00
 -- url     : https://prove2.me/theorems/a462bd5a-7576-54e2-af9d-38f555a1ad23

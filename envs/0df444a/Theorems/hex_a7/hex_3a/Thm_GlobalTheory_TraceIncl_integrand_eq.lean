@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3a.Thm_GlobalTheory_TraceIncl_integrand_eq
 -- name    : GlobalTheory.TraceIncl.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:13.160134+00:00
 -- url     : https://prove2.me/theorems/a73a39fb-9098-599a-b886-588ef99e63a1

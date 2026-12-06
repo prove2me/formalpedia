@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ff.Thm_GlobalTheory_PtEx_exists_blocks
 -- name    : GlobalTheory.PtEx.exists_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:15.385003+00:00
 -- url     : https://prove2.me/theorems/1bffc538-85c9-54e2-afa9-498352b398d3

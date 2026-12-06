@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_51.Thm_GlobalTheory_IntTerm_RecTerm_algebraMap_GF
 -- name    : GlobalTheory.IntTerm.RecTerm.algebraMap_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:50:45.399787+00:00
 -- url     : https://prove2.me/theorems/7151b318-f08a-5077-847d-f76da465748b

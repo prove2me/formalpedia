@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_78.Thm_GlobalTheory_CompanionTheory_GE_eq_of_le_of_secs_subset
 -- name    : GlobalTheory.CompanionTheory.GE.eq_of_le_of_secs_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:05.843366+00:00
 -- url     : https://prove2.me/theorems/0b782bfd-8891-5dc5-a44c-21acb69568ab

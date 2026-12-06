@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5c.Thm_GlobalTheory_Cusp_SmoothParam_contDiff_param
 -- name    : GlobalTheory.Cusp.SmoothParam.contDiff_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:41.413204+00:00
 -- url     : https://prove2.me/theorems/955c9e32-ceea-53dd-84fb-f04d32fa23ed

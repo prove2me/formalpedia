@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_47.Thm_GlobalTheory_FramePrim_coef_mem_O
 -- name    : GlobalTheory.FramePrim.coef_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:23.025941+00:00
 -- url     : https://prove2.me/theorems/6f477ac8-1a11-54b2-9d15-e2237d75d151

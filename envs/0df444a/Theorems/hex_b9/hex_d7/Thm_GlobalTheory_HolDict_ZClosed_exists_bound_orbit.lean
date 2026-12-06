@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d7.Thm_GlobalTheory_HolDict_ZClosed_exists_bound_orbit
 -- name    : GlobalTheory.HolDict.ZClosed.exists_bound_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:29.495344+00:00
 -- url     : https://prove2.me/theorems/b9d77b03-0056-526d-bef8-88a088c7276d

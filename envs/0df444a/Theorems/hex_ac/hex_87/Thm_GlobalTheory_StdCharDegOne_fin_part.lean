@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_87.Thm_GlobalTheory_StdCharDegOne_fin_part
 -- name    : GlobalTheory.StdCharDegOne.fin_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:40.071432+00:00
 -- url     : https://prove2.me/theorems/ac87fdf2-edb8-5002-a07f-733a1228bfb4

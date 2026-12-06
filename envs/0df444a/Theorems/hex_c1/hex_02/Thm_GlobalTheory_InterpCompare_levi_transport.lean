@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_02.Thm_GlobalTheory_InterpCompare_levi_transport
 -- name    : GlobalTheory.InterpCompare.levi_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:04:15.061964+00:00
 -- url     : https://prove2.me/theorems/c102d61e-72f8-5de8-91a7-7cfce2317454

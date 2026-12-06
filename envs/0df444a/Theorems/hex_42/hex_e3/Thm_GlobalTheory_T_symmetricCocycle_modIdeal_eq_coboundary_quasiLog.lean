@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e3.Thm_GlobalTheory_T_symmetricCocycle_modIdeal_eq_coboundary_quasiLog
 -- name    : GlobalTheory.T.symmetricCocycle_modIdeal_eq_coboundary_quasiLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:22:56.559804+00:00
 -- url     : https://prove2.me/theorems/42e36f8d-0a75-51a3-b001-a8523f920838

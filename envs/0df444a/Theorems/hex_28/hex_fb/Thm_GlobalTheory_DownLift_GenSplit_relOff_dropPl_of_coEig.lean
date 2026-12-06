@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fb.Thm_GlobalTheory_DownLift_GenSplit_relOff_dropPl_of_coEig
 -- name    : GlobalTheory.DownLift.GenSplit.relOff_dropPl_of_coEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:27.115797+00:00
 -- url     : https://prove2.me/theorems/28fb9cad-1aeb-5fb1-8d04-dd917c487ec6

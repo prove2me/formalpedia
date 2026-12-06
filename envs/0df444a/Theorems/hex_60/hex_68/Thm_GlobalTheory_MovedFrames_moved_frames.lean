@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_68.Thm_GlobalTheory_MovedFrames_moved_frames
 -- name    : GlobalTheory.MovedFrames.moved_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:18.502024+00:00
 -- url     : https://prove2.me/theorems/6068ae71-f513-5fd7-b75c-b1ef74f45f93

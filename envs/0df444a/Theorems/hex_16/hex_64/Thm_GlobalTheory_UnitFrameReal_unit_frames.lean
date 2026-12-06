@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_64.Thm_GlobalTheory_UnitFrameReal_unit_frames
 -- name    : GlobalTheory.UnitFrameReal.unit_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:54:39.173265+00:00
 -- url     : https://prove2.me/theorems/1664ddfe-254b-58d6-8fea-91740a088fc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d4.Thm_GlobalTheory_SepReal_lieBound
 -- name    : GlobalTheory.SepReal.lieBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:49.404229+00:00
 -- url     : https://prove2.me/theorems/81d4c09b-2799-5eff-a1d0-d572ab6122e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_98.Thm_GlobalTheory_T_conjugatedThetaCharacters_restriction_ramification
 -- name    : GlobalTheory.T.conjugatedThetaCharacters_restriction_ramification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:16:18.53472+00:00
 -- url     : https://prove2.me/theorems/7c981141-42b1-5f78-98ed-c79214fea74f

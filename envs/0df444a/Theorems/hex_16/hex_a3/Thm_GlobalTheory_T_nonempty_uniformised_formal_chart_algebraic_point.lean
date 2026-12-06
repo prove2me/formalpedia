@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a3.Thm_GlobalTheory_T_nonempty_uniformised_formal_chart_algebraic_point
 -- name    : GlobalTheory.T.nonempty_uniformised_formal_chart_algebraic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:56.163467+00:00
 -- url     : https://prove2.me/theorems/16a35541-93f6-5a17-b13e-b055ab2531e2

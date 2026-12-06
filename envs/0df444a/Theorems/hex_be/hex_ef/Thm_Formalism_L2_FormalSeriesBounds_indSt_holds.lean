@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ef.Thm_Formalism_L2_FormalSeriesBounds_indSt_holds
 -- name    : Formalism.L2.FormalSeriesBounds.indSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:14:51.623383+00:00
 -- url     : https://prove2.me/theorems/beef524a-7a78-5be9-a741-fed535f0f5f9

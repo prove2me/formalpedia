@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_20.Thm_PositivityTheory_KAmp_generated_of_nef
 -- name    : PositivityTheory.KAmp.generated_of_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:01:28.984978+00:00
 -- url     : https://prove2.me/theorems/d7207459-7bab-5f9a-b99a-10a242f810c1

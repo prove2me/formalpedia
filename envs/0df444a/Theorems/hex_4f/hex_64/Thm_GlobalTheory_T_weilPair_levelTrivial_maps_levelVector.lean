@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_64.Thm_GlobalTheory_T_weilPair_levelTrivial_maps_levelVector
 -- name    : GlobalTheory.T.weilPair_levelTrivial_maps_levelVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:27:10.885973+00:00
 -- url     : https://prove2.me/theorems/4f6452da-6fb6-5b45-bb6e-4f0aca2c0a81

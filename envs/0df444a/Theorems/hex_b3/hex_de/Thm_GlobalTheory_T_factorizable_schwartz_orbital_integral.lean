@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_de.Thm_GlobalTheory_T_factorizable_schwartz_orbital_integral
 -- name    : GlobalTheory.T.factorizable_schwartz_orbital_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:24:26.412359+00:00
 -- url     : https://prove2.me/theorems/b3deb8ab-1a6d-510e-960b-61a0eab60d8d

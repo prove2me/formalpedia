@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9c.Thm_GlobalTheory_T_latticeTransport_of_polarisationIdealTimesLattice
 -- name    : GlobalTheory.T.latticeTransport_of_polarisationIdealTimesLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:33.179593+00:00
 -- url     : https://prove2.me/theorems/c39c1165-419c-5264-a546-c8b782620977

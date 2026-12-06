@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5d.Thm_GlobalTheory_Mem_Col2_Lv_uloc_T_iff
 -- name    : GlobalTheory.Mem.Col2.Lv.uloc_T_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:52:07.639554+00:00
 -- url     : https://prove2.me/theorems/d15d0b31-09aa-50df-ba1f-52c5a0c39b95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_79.Thm_GlobalTheory_T_heisenbergQuotientOpSum_vacuum_commensurable_selfDualLattice
 -- name    : GlobalTheory.T.heisenbergQuotientOpSum_vacuum_commensurable_selfDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:56.423118+00:00
 -- url     : https://prove2.me/theorems/17795b1a-4680-5d97-902e-975bc6c7b28a

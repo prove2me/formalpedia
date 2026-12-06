@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0b.Thm_CrystallineSemistableComparison_HT_levSys_ex
 -- name    : CrystallineSemistableComparison.HT.levSys_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:59:40.811581+00:00
 -- url     : https://prove2.me/theorems/890b3dea-c075-5177-a608-5133a7076a56

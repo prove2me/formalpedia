@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_bd.Thm_GlobalTheory_T_exists_finite_unramified_approximation_padic
 -- name    : GlobalTheory.T.exists_finite_unramified_approximation_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:16.745512+00:00
 -- url     : https://prove2.me/theorems/c2bd4e7f-e021-5442-b362-3015ab1a20f0

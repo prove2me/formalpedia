@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_40.Thm_GlobalTheory_TrUnitLat_gramOne_herm_nd
 -- name    : GlobalTheory.TrUnitLat.gramOne_herm_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:28.038716+00:00
 -- url     : https://prove2.me/theorems/114009dc-b1d9-5451-82d3-d122c4e6be9f

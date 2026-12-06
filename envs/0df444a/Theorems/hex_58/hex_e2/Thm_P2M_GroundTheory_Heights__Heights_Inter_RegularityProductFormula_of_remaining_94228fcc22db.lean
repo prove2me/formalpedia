@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e2.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityProductFormula_of_remaining_94228fcc22db
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityProductFormula_of_remaining_94228fcc22db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:37:15.441355+00:00
 -- url     : https://prove2.me/theorems/58e20a9a-4d80-528d-b8be-edf28e5d164d

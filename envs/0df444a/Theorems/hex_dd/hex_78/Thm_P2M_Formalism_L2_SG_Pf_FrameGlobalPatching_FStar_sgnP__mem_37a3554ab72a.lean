@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_78.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_sgnP__mem_37a3554ab72a
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_sgnP__mem_37a3554ab72a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:56.247928+00:00
 -- url     : https://prove2.me/theorems/dd788a9b-05ba-5b48-b062-a13d2694979f

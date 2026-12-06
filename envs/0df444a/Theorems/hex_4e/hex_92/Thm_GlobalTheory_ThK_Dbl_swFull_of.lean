@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_92.Thm_GlobalTheory_ThK_Dbl_swFull_of
 -- name    : GlobalTheory.ThK.Dbl.swFull_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:44.765151+00:00
 -- url     : https://prove2.me/theorems/4e921f78-7768-57aa-894c-ce6f80668cd0

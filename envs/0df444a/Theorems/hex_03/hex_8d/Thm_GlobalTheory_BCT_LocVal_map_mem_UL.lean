@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8d.Thm_GlobalTheory_BCT_LocVal_map_mem_UL
 -- name    : GlobalTheory.BCT.LocVal.map_mem_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:41:15.857923+00:00
 -- url     : https://prove2.me/theorems/038dc4bb-3834-5fd5-a908-06b91d9d63b4

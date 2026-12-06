@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6e.Thm_GlobalTheory_T_inertia_wild_of_trivial_tame_characters
 -- name    : GlobalTheory.T.inertia_wild_of_trivial_tame_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:53.939131+00:00
 -- url     : https://prove2.me/theorems/a06e089d-8765-59d5-ae10-6fd0301022f4

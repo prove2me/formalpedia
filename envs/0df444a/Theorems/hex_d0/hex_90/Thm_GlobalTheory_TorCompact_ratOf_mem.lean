@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_90.Thm_GlobalTheory_TorCompact_ratOf_mem
 -- name    : GlobalTheory.TorCompact.ratOf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:40.601485+00:00
 -- url     : https://prove2.me/theorems/d0900345-ad7a-58a6-b298-2564ac9e9485

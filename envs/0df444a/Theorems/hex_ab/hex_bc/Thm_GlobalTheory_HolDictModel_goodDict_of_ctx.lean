@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bc.Thm_GlobalTheory_HolDictModel_goodDict_of_ctx
 -- name    : GlobalTheory.HolDictModel.goodDict_of_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:55.719565+00:00
 -- url     : https://prove2.me/theorems/abbc9844-c6b6-54f9-a3bc-7aa9c95ccb22

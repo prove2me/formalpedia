@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f6.Thm_GlobalTheory_InertChars_beta_eq_alpha_of_inert
 -- name    : GlobalTheory.InertChars.beta_eq_alpha_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:59.241715+00:00
 -- url     : https://prove2.me/theorems/0bf6ee49-992d-52f9-9f4b-def99771baa6

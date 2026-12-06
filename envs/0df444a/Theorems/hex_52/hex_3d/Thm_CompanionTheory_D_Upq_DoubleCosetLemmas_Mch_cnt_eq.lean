@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3d.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_cnt_eq
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.cnt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:26.568228+00:00
 -- url     : https://prove2.me/theorems/523d5ddd-f882-5736-8a87-7b70dd667b33

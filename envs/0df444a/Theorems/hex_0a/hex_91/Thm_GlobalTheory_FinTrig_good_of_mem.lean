@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_91.Thm_GlobalTheory_FinTrig_good_of_mem
 -- name    : GlobalTheory.FinTrig.good_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:07:36.147173+00:00
 -- url     : https://prove2.me/theorems/0a91bed3-7cec-5a15-b27e-d33ce1fa8663

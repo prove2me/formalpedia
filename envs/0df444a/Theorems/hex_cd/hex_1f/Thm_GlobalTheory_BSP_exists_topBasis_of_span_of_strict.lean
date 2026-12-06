@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1f.Thm_GlobalTheory_BSP_exists_topBasis_of_span_of_strict
 -- name    : GlobalTheory.BSP.exists_topBasis_of_span_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:13.276683+00:00
 -- url     : https://prove2.me/theorems/cd1f9d7b-eaa2-5861-a723-c9b692b616b3

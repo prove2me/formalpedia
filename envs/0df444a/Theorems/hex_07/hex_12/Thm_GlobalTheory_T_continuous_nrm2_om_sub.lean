@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_12.Thm_GlobalTheory_T_continuous_nrm2_om_sub
 -- name    : GlobalTheory.T.continuous_nrm2_om_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:22.174723+00:00
 -- url     : https://prove2.me/theorems/0712ad3f-7346-5b41-94d1-9832353a13c9

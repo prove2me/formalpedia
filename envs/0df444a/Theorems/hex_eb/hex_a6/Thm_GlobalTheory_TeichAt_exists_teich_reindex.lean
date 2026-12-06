@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a6.Thm_GlobalTheory_TeichAt_exists_teich_reindex
 -- name    : GlobalTheory.TeichAt.exists_teich_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:07.013663+00:00
 -- url     : https://prove2.me/theorems/eba63f79-e3e3-53ff-98b4-22f118223064

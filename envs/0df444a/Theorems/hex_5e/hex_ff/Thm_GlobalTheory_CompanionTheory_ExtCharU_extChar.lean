@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ff.Thm_GlobalTheory_CompanionTheory_ExtCharU_extChar
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.extChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:55.125228+00:00
 -- url     : https://prove2.me/theorems/5effbc7f-adf8-5142-aeac-ff23a9b82cb1

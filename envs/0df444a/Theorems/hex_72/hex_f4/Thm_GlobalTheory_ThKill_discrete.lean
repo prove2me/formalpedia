@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f4.Thm_GlobalTheory_ThKill_discrete
 -- name    : GlobalTheory.ThKill.discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:51:36.516716+00:00
 -- url     : https://prove2.me/theorems/72f4aade-9cc4-5aee-b8cf-b4be619fbec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1e.Thm_GlobalTheory_T_exists_subquotient_jacquetModule_of_supercuspidalSupport
 -- name    : GlobalTheory.T.exists_subquotient_jacquetModule_of_supercuspidalSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:38.934282+00:00
 -- url     : https://prove2.me/theorems/861ef440-5ffc-5e4e-93d2-c03bf6af946e

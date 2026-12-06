@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4e.Thm_GlobalTheory_MonoJet_exists_comb
 -- name    : GlobalTheory.MonoJet.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:45.237578+00:00
 -- url     : https://prove2.me/theorems/9a4e5662-cf33-5122-8999-46ff8167e756

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a1.Thm_GlobalTheory_ThLoc_kappaNonSplit
 -- name    : GlobalTheory.ThLoc.kappaNonSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:18.048823+00:00
 -- url     : https://prove2.me/theorems/67a14200-78cd-5f46-856d-00901199de16

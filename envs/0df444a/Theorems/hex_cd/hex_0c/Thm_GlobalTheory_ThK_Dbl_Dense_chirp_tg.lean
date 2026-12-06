@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0c.Thm_GlobalTheory_ThK_Dbl_Dense_chirp_tg
 -- name    : GlobalTheory.ThK.Dbl.Dense.chirp_tg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:07.370286+00:00
 -- url     : https://prove2.me/theorems/cd0c9d6e-80b5-5cae-b22a-99ee5a1bf3f1

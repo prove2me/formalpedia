@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_91.Thm_GlobalTheory_T_exists_coordinates_valueLattices_eq_weylLattices
 -- name    : GlobalTheory.T.exists_coordinates_valueLattices_eq_weylLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:32:21.222485+00:00
 -- url     : https://prove2.me/theorems/1691d5fc-264b-5805-ac6f-0e53cfed3929

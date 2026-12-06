@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_dc.Thm_GlobalTheory_QLog_cobOne_ev_defect_dvd
 -- name    : GlobalTheory.QLog.cobOne_ev_defect_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:57.615788+00:00
 -- url     : https://prove2.me/theorems/fadc4180-e8d4-50af-ab19-3473b2bdc1f3

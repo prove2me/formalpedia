@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_71.Thm_GlobalTheory_PsiNontriv_psiV_ne_one
 -- name    : GlobalTheory.PsiNontriv.psiV_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:28:51.239694+00:00
 -- url     : https://prove2.me/theorems/9d710762-c533-5f4e-bc01-15f00055a02b

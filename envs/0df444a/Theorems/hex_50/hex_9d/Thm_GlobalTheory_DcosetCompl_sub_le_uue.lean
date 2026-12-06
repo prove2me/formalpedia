@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9d.Thm_GlobalTheory_DcosetCompl_sub_le_uue
 -- name    : GlobalTheory.DcosetCompl.sub_le_uue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:45:56.796583+00:00
 -- url     : https://prove2.me/theorems/509dcf47-5fc8-57a4-9ad5-e304647679b1

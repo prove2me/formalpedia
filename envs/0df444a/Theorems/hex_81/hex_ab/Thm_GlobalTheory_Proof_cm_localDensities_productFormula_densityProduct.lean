@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ab.Thm_GlobalTheory_Proof_cm_localDensities_productFormula_densityProduct
 -- name    : GlobalTheory.Proof.cm_localDensities_productFormula.densityProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:07:33.734077+00:00
 -- url     : https://prove2.me/theorems/81ab1746-fe29-5b26-a629-7e69085549cd

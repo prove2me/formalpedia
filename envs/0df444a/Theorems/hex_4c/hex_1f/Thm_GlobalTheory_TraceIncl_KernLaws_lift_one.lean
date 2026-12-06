@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1f.Thm_GlobalTheory_TraceIncl_KernLaws_lift_one
 -- name    : GlobalTheory.TraceIncl.KernLaws.lift_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:13.090216+00:00
 -- url     : https://prove2.me/theorems/4c1f1a0d-ad6e-5257-9290-6cab4306593a

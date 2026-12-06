@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2b.Thm_GlobalTheory_T_exists_haar_specialUnitary_lying_over_flagDomain
 -- name    : GlobalTheory.T.exists_haar_specialUnitary_lying_over_flagDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T13:24:51.208166+00:00
 -- url     : https://prove2.me/theorems/062b5101-68b7-569f-8939-c1e0c56e2161

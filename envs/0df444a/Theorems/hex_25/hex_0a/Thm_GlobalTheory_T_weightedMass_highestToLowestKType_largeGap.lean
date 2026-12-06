@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_0a.Thm_GlobalTheory_T_weightedMass_highestToLowestKType_largeGap
 -- name    : GlobalTheory.T.weightedMass_highestToLowestKType_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:25.291107+00:00
 -- url     : https://prove2.me/theorems/250affcc-8892-51f1-9f86-d2b3f8d0c009

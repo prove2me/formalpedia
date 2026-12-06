@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b6.Thm_GlobalTheory_SlopeRec_toWt_deW
 -- name    : GlobalTheory.SlopeRec.toWt_deW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:56.299993+00:00
 -- url     : https://prove2.me/theorems/17b6839e-ff33-5e67-9323-14c611c4ecc2

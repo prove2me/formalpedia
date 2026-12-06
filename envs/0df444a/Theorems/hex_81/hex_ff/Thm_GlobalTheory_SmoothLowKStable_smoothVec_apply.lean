@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ff.Thm_GlobalTheory_SmoothLowKStable_smoothVec_apply
 -- name    : GlobalTheory.SmoothLowKStable.smoothVec_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:24.268757+00:00
 -- url     : https://prove2.me/theorems/81ff2bee-ab45-5287-87f2-2d358393ed64

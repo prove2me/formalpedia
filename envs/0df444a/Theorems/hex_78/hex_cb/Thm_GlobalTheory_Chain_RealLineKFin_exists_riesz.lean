@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_cb.Thm_GlobalTheory_Chain_RealLineKFin_exists_riesz
 -- name    : GlobalTheory.Chain.RealLineKFin.exists_riesz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:19.645383+00:00
 -- url     : https://prove2.me/theorems/78cbc224-3c19-5c72-af3e-6fb88a4afe70

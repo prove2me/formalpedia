@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f6.Thm_GlobalTheory_T_flagQuotientIntegral_eq_universal_const_mul
 -- name    : GlobalTheory.T.flagQuotientIntegral_eq_universal_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:15:53.231554+00:00
 -- url     : https://prove2.me/theorems/d9f61187-262d-5ea6-b619-7af9f1c5ca10

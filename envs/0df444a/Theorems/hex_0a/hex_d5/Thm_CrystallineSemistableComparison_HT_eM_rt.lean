@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d5.Thm_CrystallineSemistableComparison_HT_eM_rt
 -- name    : CrystallineSemistableComparison.HT.eM_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:54:44.946376+00:00
 -- url     : https://prove2.me/theorems/0ad56a67-a06f-5c57-bcc0-499e360ec2e5

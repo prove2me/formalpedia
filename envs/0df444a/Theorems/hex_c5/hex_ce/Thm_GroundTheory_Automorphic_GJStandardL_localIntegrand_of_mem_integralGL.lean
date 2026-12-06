@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ce.Thm_GroundTheory_Automorphic_GJStandardL_localIntegrand_of_mem_integralGL
 -- name    : GroundTheory.Automorphic.GJStandardL.localIntegrand_of_mem_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:03.709046+00:00
 -- url     : https://prove2.me/theorems/c5ce881b-4a9a-558f-96ec-1aaf220b741f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_79.Thm_GlobalTheory_T_generic_fibre_card_torsion_cubical_pairing_perfect
 -- name    : GlobalTheory.T.generic_fibre_card_torsion_cubical_pairing_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:23.638679+00:00
 -- url     : https://prove2.me/theorems/107978b2-08e0-56d4-a82d-4e9a34a76ceb

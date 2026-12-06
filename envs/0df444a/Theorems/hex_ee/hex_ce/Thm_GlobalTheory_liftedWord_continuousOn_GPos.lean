@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ce.Thm_GlobalTheory_liftedWord_continuousOn_GPos
 -- name    : GlobalTheory.liftedWord_continuousOn_GPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:17.498499+00:00
 -- url     : https://prove2.me/theorems/eece7bdd-58bc-5222-8a24-dd330e8bbb54

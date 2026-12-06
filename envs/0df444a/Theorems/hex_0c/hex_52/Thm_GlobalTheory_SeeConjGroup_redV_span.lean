@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_52.Thm_GlobalTheory_SeeConjGroup_redV_span
 -- name    : GlobalTheory.SeeConjGroup.redV_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:42:44.833488+00:00
 -- url     : https://prove2.me/theorems/0c52ded5-0aff-56ba-876a-8eef59c6fc8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3e.Thm_GlobalTheory_log_card_comp_unf_le
 -- name    : GlobalTheory.log_card_comp_unf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:47:10.156999+00:00
 -- url     : https://prove2.me/theorems/ad3eacd1-116c-5e55-9b55-fe800f2f1bac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ef.Thm_GlobalTheory_T_hodge_tate_free_flag_lattice_upper
 -- name    : GlobalTheory.T.hodge_tate_free_flag_lattice_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:31.231317+00:00
 -- url     : https://prove2.me/theorems/46efaf80-9b5b-5f2a-af61-1cf94a51b190

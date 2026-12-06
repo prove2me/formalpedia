@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_02.Thm_Formalism_FourierDecayAlt_P_radial_head_of_letter_and_head
 -- name    : Formalism.FourierDecayAlt.P.radial_head_of_letter_and_head
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:27:53.872484+00:00
 -- url     : https://prove2.me/theorems/3502cb8f-d7da-4698-a874-d612f8ba7b81

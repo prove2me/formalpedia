@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fd.Thm_GlobalTheory_EisCont_Smooth_integrable_avg
 -- name    : GlobalTheory.EisCont.Smooth.integrable_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:02.157696+00:00
 -- url     : https://prove2.me/theorems/83fd20d5-8039-5bca-814e-a431754f1cee

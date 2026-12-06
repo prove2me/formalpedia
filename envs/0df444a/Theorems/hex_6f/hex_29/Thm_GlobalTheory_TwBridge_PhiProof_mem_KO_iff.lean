@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_29.Thm_GlobalTheory_TwBridge_PhiProof_mem_KO_iff
 -- name    : GlobalTheory.TwBridge.PhiProof.mem_KO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:22.114723+00:00
 -- url     : https://prove2.me/theorems/6f29bc2d-cadc-50b7-b636-31b8af05a3a9

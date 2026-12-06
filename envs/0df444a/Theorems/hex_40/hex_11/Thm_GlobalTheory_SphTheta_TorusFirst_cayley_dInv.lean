@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_11.Thm_GlobalTheory_SphTheta_TorusFirst_cayley_dInv
 -- name    : GlobalTheory.SphTheta.TorusFirst.cayley_dInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:20.826864+00:00
 -- url     : https://prove2.me/theorems/40110a7e-5f59-558e-862c-fce09070791b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_69.Thm_GlobalTheory_UU_exists_degData_unif
 -- name    : GlobalTheory.UU.exists_degData_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:44:25.703486+00:00
 -- url     : https://prove2.me/theorems/d869b883-dee0-5657-ba94-159cff50bbf7

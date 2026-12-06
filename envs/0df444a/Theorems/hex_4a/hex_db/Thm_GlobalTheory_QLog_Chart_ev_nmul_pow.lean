@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_db.Thm_GlobalTheory_QLog_Chart_ev_nmul_pow
 -- name    : GlobalTheory.QLog.Chart.ev_nmul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:15.719483+00:00
 -- url     : https://prove2.me/theorems/4adba896-53d9-588f-a0a3-8526ca34462e

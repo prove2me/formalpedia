@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fb.Thm_GlobalTheory_T_exists_rational_dual_complement_sandwich
 -- name    : GlobalTheory.T.exists_rational_dual_complement_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:08:03.216488+00:00
 -- url     : https://prove2.me/theorems/68fb9a57-4793-577b-be4d-1f0936f2eff4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_42.Thm_GlobalTheory_SplitStabFrame_int_of_split
 -- name    : GlobalTheory.SplitStabFrame.int_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:03.602952+00:00
 -- url     : https://prove2.me/theorems/5d4255d3-f392-594b-8151-353b7080d92b

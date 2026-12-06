@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_47.Thm_GlobalTheory_ThK_Dbl_Prs_enlarge
 -- name    : GlobalTheory.ThK.Dbl.Prs.enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:00.47923+00:00
 -- url     : https://prove2.me/theorems/ef47483d-f81a-575a-b81f-5e89365dd643

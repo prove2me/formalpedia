@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b5.Thm_FunctorialResolution_EmbeddedResolution_exists_opens_orderCertificate_of_isLocalIsomorphism
 -- name    : FunctorialResolution.EmbeddedResolution.exists_opens_orderCertificate_of_isLocalIsomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:08:19.66487+00:00
 -- url     : https://prove2.me/theorems/acb56ee7-5046-5639-bbe3-3059892ca3e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c9.Thm_GlobalTheory_Mem_Col2_HAt_Stab_gam_ext
 -- name    : GlobalTheory.Mem.Col2.HAt.Stab.gam_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:53:35.204097+00:00
 -- url     : https://prove2.me/theorems/2dc9ddfe-12a7-5d2f-9d14-2be171890cab

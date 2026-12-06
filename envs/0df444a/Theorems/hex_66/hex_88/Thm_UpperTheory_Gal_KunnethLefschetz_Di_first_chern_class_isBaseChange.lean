@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_88.Thm_UpperTheory_Gal_KunnethLefschetz_Di_first_chern_class_isBaseChange
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.first_chern_class_isBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:36.304586+00:00
 -- url     : https://prove2.me/theorems/66881aa1-2512-5fd2-b808-85d933950996

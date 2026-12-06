@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_30.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_resF_mem_pow
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.resF_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:16.226522+00:00
 -- url     : https://prove2.me/theorems/0c30c244-af23-597c-8367-fd3ad9abd517

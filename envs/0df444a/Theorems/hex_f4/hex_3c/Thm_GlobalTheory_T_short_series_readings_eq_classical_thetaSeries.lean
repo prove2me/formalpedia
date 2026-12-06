@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_GlobalTheory_T_short_series_readings_eq_classical_thetaSeries
 -- name    : GlobalTheory.T.short_series_readings_eq_classical_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:57:59.545693+00:00
 -- url     : https://prove2.me/theorems/f43cddeb-ab1a-5a6e-ad1d-ef47e884621d

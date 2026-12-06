@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d8.Thm_GlobalTheory_T_thetaKernel_translateSum_eq_classicalShortSeries
 -- name    : GlobalTheory.T.thetaKernel_translateSum_eq_classicalShortSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:06:51.514482+00:00
 -- url     : https://prove2.me/theorems/60d838e1-8f0e-5905-8515-5e29f29f5879

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2d.Thm_GlobalTheory_StdCover_hv_push
 -- name    : GlobalTheory.StdCover.hv_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:25.108617+00:00
 -- url     : https://prove2.me/theorems/972dbade-38cc-51f0-bf69-639df5f0f239

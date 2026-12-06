@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e9.Thm_GlobalTheory_HilbertSamuel_Model_exists_mulBound
 -- name    : GlobalTheory.HilbertSamuel.Model.exists_mulBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:51.718717+00:00
 -- url     : https://prove2.me/theorems/3fe9692c-1e55-521e-96dc-97a4ffe47249

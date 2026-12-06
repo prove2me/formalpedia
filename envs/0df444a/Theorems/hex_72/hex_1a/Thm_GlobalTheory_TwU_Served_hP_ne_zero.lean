@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1a.Thm_GlobalTheory_TwU_Served_hP_ne_zero
 -- name    : GlobalTheory.TwU.Served.hP_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:45.467774+00:00
 -- url     : https://prove2.me/theorems/721acf78-bd78-550d-ba7a-6995e3e8e216

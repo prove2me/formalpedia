@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4d.Thm_GlobalTheory_SmallerLevelHecke_isDC_smaller_level
 -- name    : GlobalTheory.SmallerLevelHecke.isDC_smaller_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:15.753988+00:00
 -- url     : https://prove2.me/theorems/ae4dcac7-b5c8-5bac-8d3c-133bda7c5214

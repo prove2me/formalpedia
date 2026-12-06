@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ff.Thm_GlobalTheory_CompanionTheory_GE_Globalize_exists_uniform_pow_kills
 -- name    : GlobalTheory.CompanionTheory.GE.Globalize.exists_uniform_pow_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:12.294838+00:00
 -- url     : https://prove2.me/theorems/aefff046-309d-5a8a-92ca-5e5f76779b64

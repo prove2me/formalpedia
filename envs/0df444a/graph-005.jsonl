@@ -31261,9 +31261,9 @@
 {"parent": "DPDeconstructed.g_greedy_exists", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed.proposition_2_3", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed.theorem_3_1", "child": "DPDeconstructed_Policy", "via": ["solution", "statement"]}
-{"parent": "DPDeconstructed.theorem_3_2", "child": "DPDeconstructed_PlanFactorization", "via": ["statement"]}
-{"parent": "DPDeconstructed.theorem_3_3_refactored_optimality", "child": "DPDeconstructed_AsympStable", "via": ["statement"]}
-{"parent": "DPDeconstructed.theorem_3_3_refactored_optimality", "child": "DPDeconstructed_PlanFactorization", "via": ["statement"]}
+{"parent": "DPDeconstructed.theorem_3_2", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
+{"parent": "DPDeconstructed.theorem_3_3_refactored_optimality", "child": "DPDeconstructed_AsympStable", "via": ["solution", "statement"]}
+{"parent": "DPDeconstructed.theorem_3_3_refactored_optimality", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed_PlanFactorization", "child": "DPDeconstructed_Policy", "via": ["statement"]}
 {"parent": "DPDeconstructed_Policy", "child": "DPDeconstructed_DynProg", "via": ["statement"]}
 {"parent": "DPVerify.Supplement.theorem_5_1", "child": "DPVerify_Supplement_Instr", "via": ["statement"]}
@@ -32871,11 +32871,11 @@
 {"parent": "DataTrackComp_Surplus_ReducedGame", "child": "CarbonDoubleCount_Planner_PureGame", "via": ["statement"]}
 {"parent": "DataTrackComp_Surplus_ReducedGame", "child": "DataTrackComp_Surplus_Game", "via": ["statement"]}
 {"parent": "DataValidation.claim_7", "child": "DataValidation_transReduction", "via": ["solution", "statement"]}
-{"parent": "DataValidation.lemma_8", "child": "DataValidation_Obtainable", "via": ["statement"]}
-{"parent": "DataValidation.lemma_8", "child": "DataValidation_Policy", "via": ["statement"]}
-{"parent": "DataValidation.lemma_9", "child": "DataValidation_Obtainable", "via": ["statement"]}
-{"parent": "DataValidation.value_eq_max_obtainable", "child": "DataValidation_Obtainable", "via": ["statement"]}
-{"parent": "DataValidation.value_eq_max_obtainable", "child": "DataValidation_value", "via": ["statement"]}
+{"parent": "DataValidation.lemma_8", "child": "DataValidation_Obtainable", "via": ["solution", "statement"]}
+{"parent": "DataValidation.lemma_8", "child": "DataValidation_Policy", "via": ["solution", "statement"]}
+{"parent": "DataValidation.lemma_9", "child": "DataValidation_Obtainable", "via": ["solution", "statement"]}
+{"parent": "DataValidation.value_eq_max_obtainable", "child": "DataValidation_Obtainable", "via": ["solution", "statement"]}
+{"parent": "DataValidation.value_eq_max_obtainable", "child": "DataValidation_value", "via": ["solution", "statement"]}
 {"parent": "DataValidation_Instance", "child": "DataValidation_transReduction", "via": ["statement"]}
 {"parent": "DataValidation_Obtainable", "child": "DataValidation_transReduction", "via": ["statement"]}
 {"parent": "DataValidation_Policy", "child": "DataValidation_Instance", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_69.Thm_GlobalTheory_Mem_Col2_stepY_fin_orb
 -- name    : GlobalTheory.Mem.Col2.stepY_fin_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:21.082495+00:00
 -- url     : https://prove2.me/theorems/e969af62-5c5a-50a4-bbfb-9ac1b2e848d2

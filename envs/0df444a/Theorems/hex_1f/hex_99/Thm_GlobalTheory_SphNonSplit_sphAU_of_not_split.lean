@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_99.Thm_GlobalTheory_SphNonSplit_sphAU_of_not_split
 -- name    : GlobalTheory.SphNonSplit.sphAU_of_not_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:01.434579+00:00
 -- url     : https://prove2.me/theorems/1f994e8d-489b-5b85-99e6-cf291d0102f0

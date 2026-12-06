@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_42.Thm_GlobalTheory_GapUAmp_abs_all_along_family_gap
 -- name    : GlobalTheory.GapUAmp.abs_all_along_family_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:27.890594+00:00
 -- url     : https://prove2.me/theorems/8c428a48-0819-55b8-a3c7-c6d3f4ded2d8

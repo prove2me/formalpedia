@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ce.Thm_GlobalTheory_T_side_multiplicity_cusp
 -- name    : GlobalTheory.T.side_multiplicity_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:51.409771+00:00
 -- url     : https://prove2.me/theorems/b4ce8573-0c73-56c2-94f2-63b806a7d37c

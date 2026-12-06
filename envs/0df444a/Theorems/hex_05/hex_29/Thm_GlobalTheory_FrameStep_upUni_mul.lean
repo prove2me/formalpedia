@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_29.Thm_GlobalTheory_FrameStep_upUni_mul
 -- name    : GlobalTheory.FrameStep.upUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:59:26.363512+00:00
 -- url     : https://prove2.me/theorems/05290150-fc99-5b9a-83e1-191aa6ddfb09

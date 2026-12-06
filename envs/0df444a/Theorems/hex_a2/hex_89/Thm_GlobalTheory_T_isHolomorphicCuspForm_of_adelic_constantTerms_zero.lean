@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_89.Thm_GlobalTheory_T_isHolomorphicCuspForm_of_adelic_constantTerms_zero
 -- name    : GlobalTheory.T.isHolomorphicCuspForm_of_adelic_constantTerms_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:15:46.41422+00:00
 -- url     : https://prove2.me/theorems/a289a496-15d6-54ba-a4bd-02a6e47ac936

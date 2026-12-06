@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5d.Thm_GlobalTheory_SplitTorus_central
 -- name    : GlobalTheory.SplitTorus.central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:53.361342+00:00
 -- url     : https://prove2.me/theorems/ee5df4b4-fb97-5048-8d5c-9d8e14d06a45

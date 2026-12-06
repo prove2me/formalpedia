@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e7.Thm_GlobalTheory_T_relIndex_half_action_splitPlace_frames
 -- name    : GlobalTheory.T.relIndex_half_action_splitPlace_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:42.747617+00:00
 -- url     : https://prove2.me/theorems/34e7231d-285d-5a08-8a24-70e73caebc5e

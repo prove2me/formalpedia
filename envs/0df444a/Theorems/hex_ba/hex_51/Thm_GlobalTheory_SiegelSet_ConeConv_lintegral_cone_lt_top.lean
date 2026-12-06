@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_51.Thm_GlobalTheory_SiegelSet_ConeConv_lintegral_cone_lt_top
 -- name    : GlobalTheory.SiegelSet.ConeConv.lintegral_cone_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:12.463073+00:00
 -- url     : https://prove2.me/theorems/ba519fc6-3f31-5af2-be11-c960b74a658a

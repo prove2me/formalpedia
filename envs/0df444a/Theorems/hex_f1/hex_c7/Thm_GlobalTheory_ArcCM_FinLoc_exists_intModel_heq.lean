@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c7.Thm_GlobalTheory_ArcCM_FinLoc_exists_intModel_heq
 -- name    : GlobalTheory.ArcCM.FinLoc.exists_intModel_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:55.003759+00:00
 -- url     : https://prove2.me/theorems/f1c74df6-cb3e-5c41-8f11-d99fcb057249

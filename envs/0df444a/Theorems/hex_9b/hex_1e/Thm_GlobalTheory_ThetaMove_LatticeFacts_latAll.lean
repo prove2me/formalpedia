@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_1e.Thm_GlobalTheory_ThetaMove_LatticeFacts_latAll
 -- name    : GlobalTheory.ThetaMove.LatticeFacts.latAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:34.095582+00:00
 -- url     : https://prove2.me/theorems/9b1e82f0-8abf-5899-bed2-c81ffe3cd7ee

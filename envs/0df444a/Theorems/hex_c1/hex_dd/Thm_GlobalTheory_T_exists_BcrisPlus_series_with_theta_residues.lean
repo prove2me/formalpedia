@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dd.Thm_GlobalTheory_T_exists_BcrisPlus_series_with_theta_residues
 -- name    : GlobalTheory.T.exists_BcrisPlus_series_with_theta_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:25.797574+00:00
 -- url     : https://prove2.me/theorems/c1dd283b-dd89-58b8-a6c3-09fd3ee016e5

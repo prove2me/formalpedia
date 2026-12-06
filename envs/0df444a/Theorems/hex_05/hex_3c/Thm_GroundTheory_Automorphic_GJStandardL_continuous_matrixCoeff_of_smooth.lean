@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3c.Thm_GroundTheory_Automorphic_GJStandardL_continuous_matrixCoeff_of_smooth
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_matrixCoeff_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:53.427401+00:00
 -- url     : https://prove2.me/theorems/053cd2b8-9c70-590c-945c-67e94b3146b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ea.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_inner_eq
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:53:23.508359+00:00
 -- url     : https://prove2.me/theorems/85ea3273-c9a6-556c-8b64-a71ff339251c

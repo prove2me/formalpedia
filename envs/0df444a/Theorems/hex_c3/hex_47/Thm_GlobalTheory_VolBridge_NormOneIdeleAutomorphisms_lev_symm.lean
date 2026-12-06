@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_47.Thm_GlobalTheory_VolBridge_NormOneIdeleAutomorphisms_lev_symm
 -- name    : GlobalTheory.VolBridge.NormOneIdeleAutomorphisms.lev_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:54.735181+00:00
 -- url     : https://prove2.me/theorems/c3471229-91cc-588e-8039-9ebe16952abe

@@ -9141,17 +9141,17 @@
 {"parent": "NoisyPrototyping.ReservationPolicy.theorem_1", "child": "NoisyPrototyping_ReservationPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NoisyPrototyping.ReservationPolicy.weitzman_pandora_rule", "child": "NoisyPrototyping_ReservationPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NoisyPrototyping_ReservationPolicy_Supplement_Gaussian", "child": "NoisyPrototyping_ReservationPolicy_Model", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.cg_sum_rule", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.cg_sum_rule", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.eq_21", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.eq_21", "child": "WildeQIT_partialTrace", "via": ["statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.cg_sum_rule", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["solution", "statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.cg_sum_rule", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.eq_21", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["solution", "statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.eq_21", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
 {"parent": "NonAbelianDMNRG.Recursion.eq_39_41_42", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["solution", "statement"]}
 {"parent": "NonAbelianDMNRG.Recursion.eq_39_41_42", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
 {"parent": "NonAbelianDMNRG.Recursion.eq_40", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.eq_43", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.eq_43", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.eq_44", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["statement"]}
-{"parent": "NonAbelianDMNRG.Recursion.eq_44", "child": "WildeQIT_partialTrace", "via": ["statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.eq_43", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["solution", "statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.eq_43", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.eq_44", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["solution", "statement"]}
+{"parent": "NonAbelianDMNRG.Recursion.eq_44", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
 {"parent": "NonAbelianDMNRG.Recursion.reduced_density_recursion", "child": "NonAbelianDMNRG_Recursion_Multiplets", "via": ["statement"]}
 {"parent": "NonAbelianDMNRG.Recursion.reduced_density_recursion", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "NonAbelianDMNRG_Recursion_Multiplets", "child": "WildeQIT_partialTrace", "via": ["statement"]}
@@ -10744,19 +10744,19 @@
 {"parent": "NonstatRL_Oracle_Trajectory", "child": "NonstatRL_Oracle_Model", "via": ["statement"]}
 {"parent": "NonstatRL_PerStep_EVIOutput", "child": "NonstatRL_PerStep_Window", "via": ["statement"]}
 {"parent": "NonstatRL_PerStep_Window", "child": "NonstatRL_Oracle_Model", "via": ["statement"]}
-{"parent": "NontruthfulPA.envy_free_iff", "child": "NontruthfulPA_Model", "via": ["statement"]}
-{"parent": "NontruthfulPA.envy_free_imp_equilibrium", "child": "NontruthfulPA_Model", "via": ["statement"]}
+{"parent": "NontruthfulPA.envy_free_iff", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
+{"parent": "NontruthfulPA.envy_free_imp_equilibrium", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.gsp_image_le", "child": "NontruthfulPA_GSPImage", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.gsp_image_le", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.lemma_1", "child": "NontruthfulPA_Model", "via": ["statement"]}
 {"parent": "NontruthfulPA.lemma_2", "child": "NontruthfulPA_GSPImage", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.lemma_2", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
-{"parent": "NontruthfulPA.local_downward_imp_24", "child": "NontruthfulPA_Model", "via": ["statement"]}
-{"parent": "NontruthfulPA.local_envy_free_imp_25", "child": "NontruthfulPA_Model", "via": ["statement"]}
+{"parent": "NontruthfulPA.local_downward_imp_24", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
+{"parent": "NontruthfulPA.local_envy_free_imp_25", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.pessimal_profile", "child": "NontruthfulPA_Model", "via": ["statement"]}
 {"parent": "NontruthfulPA.pessimal_profile", "child": "NontruthfulPA_PessimalProfile", "via": ["statement"]}
 {"parent": "NontruthfulPA.theorem_1", "child": "NontruthfulPA_Model", "via": ["statement"]}
-{"parent": "NontruthfulPA.vcg_equilibrium_iff", "child": "NontruthfulPA_Model", "via": ["statement"]}
+{"parent": "NontruthfulPA.vcg_equilibrium_iff", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA_GSPImage", "child": "NontruthfulPA_Model", "via": ["statement"]}
 {"parent": "NontruthfulPA_PessimalProfile", "child": "NontruthfulPA_Model", "via": ["statement"]}
 {"parent": "NonuniformCompetitive.Isosceles.lp_attained", "child": "NonuniformCompetitive_Isosceles_isoscelesRatio", "via": ["solution", "statement"]}

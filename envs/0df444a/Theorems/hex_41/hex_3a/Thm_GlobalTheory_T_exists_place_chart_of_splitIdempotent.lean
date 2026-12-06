@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3a.Thm_GlobalTheory_T_exists_place_chart_of_splitIdempotent
 -- name    : GlobalTheory.T.exists_place_chart_of_splitIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:02:46.499208+00:00
 -- url     : https://prove2.me/theorems/413a1b2a-ff53-5d95-b0d4-b4f2165d7935

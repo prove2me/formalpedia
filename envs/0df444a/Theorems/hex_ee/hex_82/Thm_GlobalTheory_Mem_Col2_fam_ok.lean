@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_82.Thm_GlobalTheory_Mem_Col2_fam_ok
 -- name    : GlobalTheory.Mem.Col2.fam_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:41.504096+00:00
 -- url     : https://prove2.me/theorems/ee824e45-a4ad-52f6-9e23-dbea7fae2b80

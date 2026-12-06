@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4c.Thm_PI_OmVg_redP_holds
 -- name    : PI.OmVg.redP_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:04:34.05156+00:00
 -- url     : https://prove2.me/theorems/f84cd0cc-f94b-5808-9170-00e4b7d65f80

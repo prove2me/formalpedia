@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d2.Thm_GlobalTheory_BCT_kapSign_conj
 -- name    : GlobalTheory.BCT.kapSign_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:48:15.954203+00:00
 -- url     : https://prove2.me/theorems/bcd2173c-2a5f-523f-baad-7baaf7557213

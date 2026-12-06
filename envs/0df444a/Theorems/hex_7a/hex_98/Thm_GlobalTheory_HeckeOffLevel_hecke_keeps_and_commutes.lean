@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_98.Thm_GlobalTheory_HeckeOffLevel_hecke_keeps_and_commutes
 -- name    : GlobalTheory.HeckeOffLevel.hecke_keeps_and_commutes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:55.56351+00:00
 -- url     : https://prove2.me/theorems/7a9871b8-109f-59a7-abbe-b56fc5f0a6d0

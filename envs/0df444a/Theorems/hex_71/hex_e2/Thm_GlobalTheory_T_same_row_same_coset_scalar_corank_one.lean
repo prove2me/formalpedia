@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e2.Thm_GlobalTheory_T_same_row_same_coset_scalar_corank_one
 -- name    : GlobalTheory.T.same_row_same_coset_scalar_corank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:46:57.266158+00:00
 -- url     : https://prove2.me/theorems/71e2ed31-0f72-52e7-9300-cbfca18ad7c0

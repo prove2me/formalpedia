@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_12.Thm_GlobalTheory_UnramDict_cLoc_entry_mem
 -- name    : GlobalTheory.UnramDict.cLoc_entry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:46:49.549981+00:00
 -- url     : https://prove2.me/theorems/ae12f754-1dd8-522c-b7db-da264669c38f

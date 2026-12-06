@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f2.Thm_GlobalTheory_T_unitary_adelic_quotient_volume_pos_lt_top
 -- name    : GlobalTheory.T.unitary_adelic_quotient_volume_pos_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:21.976636+00:00
 -- url     : https://prove2.me/theorems/37f29442-6028-56da-96fb-ef388849819f

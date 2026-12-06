@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9c.Thm_GlobalTheory_TwistFormsOrth_hO_mul_rat_eq_zero
 -- name    : GlobalTheory.TwistFormsOrth.hO_mul_rat_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:40.703074+00:00
 -- url     : https://prove2.me/theorems/a99c7b0a-bd08-5287-bd1c-acb24c501c65

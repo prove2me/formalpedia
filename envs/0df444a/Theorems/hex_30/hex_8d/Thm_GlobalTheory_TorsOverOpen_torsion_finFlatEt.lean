@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8d.Thm_GlobalTheory_TorsOverOpen_torsion_finFlatEt
 -- name    : GlobalTheory.TorsOverOpen.torsion_finFlatEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:47.985254+00:00
 -- url     : https://prove2.me/theorems/308def42-471a-5ebe-a169-ece5cd9f5887

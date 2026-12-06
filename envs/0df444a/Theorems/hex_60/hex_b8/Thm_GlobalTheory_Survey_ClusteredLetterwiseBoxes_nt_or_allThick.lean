@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b8.Thm_GlobalTheory_Survey_ClusteredLetterwiseBoxes_nt_or_allThick
 -- name    : GlobalTheory.Survey.ClusteredLetterwiseBoxes.nt_or_allThick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:36.648458+00:00
 -- url     : https://prove2.me/theorems/60b81c7a-0235-5562-afa7-79de718375e4

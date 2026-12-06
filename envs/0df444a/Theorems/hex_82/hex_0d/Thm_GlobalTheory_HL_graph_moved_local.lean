@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0d.Thm_GlobalTheory_HL_graph_moved_local
 -- name    : GlobalTheory.HL.graph_moved_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:07:58.479606+00:00
 -- url     : https://prove2.me/theorems/820dc7ae-c59d-5007-b147-1f9e9797f645

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_55.Thm_Formalism_L2_Col_ramified_slope_nonvacuous
 -- name    : Formalism.L2.Col.ramified_slope_nonvacuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:57:56.18533+00:00
 -- url     : https://prove2.me/theorems/ac55a793-b5bd-54a0-aaa4-548fd739e5f2

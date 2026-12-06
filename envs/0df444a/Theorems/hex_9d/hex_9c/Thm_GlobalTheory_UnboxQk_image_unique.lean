@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9c.Thm_GlobalTheory_UnboxQk_image_unique
 -- name    : GlobalTheory.UnboxQk.image_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:38.013676+00:00
 -- url     : https://prove2.me/theorems/9d9c98e8-b9e2-5f76-b78f-41f2314c58bf

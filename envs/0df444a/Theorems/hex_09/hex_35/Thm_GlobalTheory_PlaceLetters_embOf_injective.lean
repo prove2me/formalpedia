@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_35.Thm_GlobalTheory_PlaceLetters_embOf_injective
 -- name    : GlobalTheory.PlaceLetters.embOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:31.068487+00:00
 -- url     : https://prove2.me/theorems/09357156-3ce3-5493-89ab-cf89524bbb6e

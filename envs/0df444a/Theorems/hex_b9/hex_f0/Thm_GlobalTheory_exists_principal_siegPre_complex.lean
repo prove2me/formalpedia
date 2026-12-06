@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f0.Thm_GlobalTheory_exists_principal_siegPre_complex
 -- name    : GlobalTheory.exists_principal_siegPre_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:30.815548+00:00
 -- url     : https://prove2.me/theorems/b9f0357d-2154-521d-9abf-d6c595ff3215

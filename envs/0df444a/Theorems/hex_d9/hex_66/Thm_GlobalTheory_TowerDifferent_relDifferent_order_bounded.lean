@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_66.Thm_GlobalTheory_TowerDifferent_relDifferent_order_bounded
 -- name    : GlobalTheory.TowerDifferent.relDifferent_order_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:27.300498+00:00
 -- url     : https://prove2.me/theorems/d9660b7a-8d43-5d7f-b874-5af05b20b4b2

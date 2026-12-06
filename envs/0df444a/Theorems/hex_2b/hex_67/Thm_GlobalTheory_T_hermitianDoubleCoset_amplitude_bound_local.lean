@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_67.Thm_GlobalTheory_T_hermitianDoubleCoset_amplitude_bound_local
 -- name    : GlobalTheory.T.hermitianDoubleCoset_amplitude_bound_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:56.107233+00:00
 -- url     : https://prove2.me/theorems/2b673e7d-35c4-586c-b8d1-02a39c6b3f02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c1.Thm_GlobalTheory_TwistChoice_exists_apart_choice
 -- name    : GlobalTheory.TwistChoice.exists_apart_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:32.979059+00:00
 -- url     : https://prove2.me/theorems/f0c18cb9-0d07-5946-b06d-2d0e0dec4466

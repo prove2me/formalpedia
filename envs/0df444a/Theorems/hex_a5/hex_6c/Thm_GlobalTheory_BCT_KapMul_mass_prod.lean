@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_GlobalTheory_BCT_KapMul_mass_prod
 -- name    : GlobalTheory.BCT.KapMul.mass_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:04.563582+00:00
 -- url     : https://prove2.me/theorems/a56c96b4-0575-53ae-86c9-57f8b1a51507

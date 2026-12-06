@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b4.Thm_GlobalTheory_FlagZ_Plane_recursion_self
 -- name    : GlobalTheory.FlagZ.Plane.recursion_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:12:31.535271+00:00
 -- url     : https://prove2.me/theorems/b5b416be-8ff0-5261-88f4-fb468d92dcaa

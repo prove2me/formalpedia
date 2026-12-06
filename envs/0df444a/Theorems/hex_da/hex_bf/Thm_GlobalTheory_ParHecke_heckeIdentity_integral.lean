@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_bf.Thm_GlobalTheory_ParHecke_heckeIdentity_integral
 -- name    : GlobalTheory.ParHecke.heckeIdentity_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:14.814484+00:00
 -- url     : https://prove2.me/theorems/dabf0b57-7b4b-5702-8cbc-b7206e3c0ccd

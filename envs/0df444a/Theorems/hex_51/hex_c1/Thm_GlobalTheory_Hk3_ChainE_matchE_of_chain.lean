@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c1.Thm_GlobalTheory_Hk3_ChainE_matchE_of_chain
 -- name    : GlobalTheory.Hk3.ChainE.matchE_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:21:06.542483+00:00
 -- url     : https://prove2.me/theorems/51c173a7-3d51-5182-a3d6-98fcbe05c350

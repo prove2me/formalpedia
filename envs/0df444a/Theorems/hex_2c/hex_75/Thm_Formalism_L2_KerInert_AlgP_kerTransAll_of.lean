@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_75.Thm_Formalism_L2_KerInert_AlgP_kerTransAll_of
 -- name    : Formalism.L2.KerInert.AlgP.kerTransAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:10.183134+00:00
 -- url     : https://prove2.me/theorems/2c75d2c3-6c2f-5952-a017-811eb76f4905

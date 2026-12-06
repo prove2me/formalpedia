@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_93.Thm_CompanionTheory_Groth_mulCls
 -- name    : CompanionTheory.Groth.mulCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:53:31.174902+00:00
 -- url     : https://prove2.me/theorems/de939f90-b7b7-53b5-b865-9f132d26a539

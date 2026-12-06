@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5c.Thm_GlobalTheory_T_splitPlace_thetaLattice_halves_selfDual_frames
 -- name    : GlobalTheory.T.splitPlace_thetaLattice_halves_selfDual_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:48.809105+00:00
 -- url     : https://prove2.me/theorems/3e5c0e0c-5806-5059-87d0-92a37adbd021

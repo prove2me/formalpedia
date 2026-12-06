@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_24.Thm_Formalism_FourierDecayAlt_P_z_only
 -- name    : Formalism.FourierDecayAlt.P.z_only
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:23:56.851812+00:00
 -- url     : https://prove2.me/theorems/bb24af93-2ea2-569d-bd1a-89ee140dc249

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7d.Thm_GlobalTheory_T_eisenstein_minpoly_uniformizer_witt_totallyRamified
 -- name    : GlobalTheory.T.eisenstein_minpoly_uniformizer_witt_totallyRamified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:45.201888+00:00
 -- url     : https://prove2.me/theorems/717d4145-2729-5f18-9954-99180c622706

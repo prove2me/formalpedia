@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7b.Thm_GlobalTheory_StdLatInner_exists_inner
 -- name    : GlobalTheory.StdLatInner.exists_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:48.734481+00:00
 -- url     : https://prove2.me/theorems/5f7bc029-0aaf-5efa-b704-af772ef350fd

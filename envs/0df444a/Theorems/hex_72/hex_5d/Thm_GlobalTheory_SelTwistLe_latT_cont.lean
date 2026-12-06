@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5d.Thm_GlobalTheory_SelTwistLe_latT_cont
 -- name    : GlobalTheory.SelTwistLe.latT_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:26.104231+00:00
 -- url     : https://prove2.me/theorems/725db474-0f55-5301-a7ea-d173756e224e

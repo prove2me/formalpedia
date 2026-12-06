@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e8.Thm_GlobalTheory_ThetaMove_relIndex_eq_prod_locP
 -- name    : GlobalTheory.ThetaMove.relIndex_eq_prod_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:53.853495+00:00
 -- url     : https://prove2.me/theorems/e9e8da5d-52db-5678-85f3-bb424866b0be

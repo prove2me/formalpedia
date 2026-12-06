@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_53.Thm_GlobalTheory_T_formalDegreeRealPlaceUpperBound_of_harishChandra
 -- name    : GlobalTheory.T.formalDegreeRealPlaceUpperBound_of_harishChandra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:26.739453+00:00
 -- url     : https://prove2.me/theorems/8453b414-7224-5c89-86aa-401dde5bcae4

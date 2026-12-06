@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b2.Thm_GlobalTheory_FunObj_isLocallyConstant_aaVac
 -- name    : GlobalTheory.FunObj.isLocallyConstant_aaVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:26.955449+00:00
 -- url     : https://prove2.me/theorems/92b2081d-143c-5de8-bd24-4a6d3c7c4959

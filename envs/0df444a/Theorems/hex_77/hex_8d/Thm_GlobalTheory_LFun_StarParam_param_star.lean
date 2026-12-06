@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8d.Thm_GlobalTheory_LFun_StarParam_param_star
 -- name    : GlobalTheory.LFun.StarParam.param_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:48:55.343716+00:00
 -- url     : https://prove2.me/theorems/778d6d24-6082-599a-921d-1666d30b831d

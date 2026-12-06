@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f3.Thm_GlobalTheory_LamF_lamDegSt_logOm
 -- name    : GlobalTheory.LamF.lamDegSt_logOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:18:34.098491+00:00
 -- url     : https://prove2.me/theorems/d3f3276e-70ed-5b2f-8238-4afde5823089

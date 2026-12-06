@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_70.Thm_GlobalTheory_T_equal_gaussNorm_teichmuller_cancel
 -- name    : GlobalTheory.T.equal_gaussNorm_teichmuller_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:51.149819+00:00
 -- url     : https://prove2.me/theorems/f3709ee5-0bb8-52fe-9472-ed16aaf7245a

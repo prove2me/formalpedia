@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a3.Thm_GlobalTheory_T_realPlaceFlagUnipotentRadical_isUnipotent
 -- name    : GlobalTheory.T.realPlaceFlagUnipotentRadical_isUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:08.161154+00:00
 -- url     : https://prove2.me/theorems/93a3eb9a-258e-5315-9b3f-f50b77b9a7c2

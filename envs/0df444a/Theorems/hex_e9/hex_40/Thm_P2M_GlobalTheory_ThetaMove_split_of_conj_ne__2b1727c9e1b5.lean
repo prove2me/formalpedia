@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_40.Thm_P2M_GlobalTheory_ThetaMove_split_of_conj_ne__2b1727c9e1b5
 -- name    : P2M_GlobalTheory_ThetaMove_split_of_conj_ne__2b1727c9e1b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:29:57.831444+00:00
 -- url     : https://prove2.me/theorems/e94064bf-5f6b-52cc-af23-783bda6662e9

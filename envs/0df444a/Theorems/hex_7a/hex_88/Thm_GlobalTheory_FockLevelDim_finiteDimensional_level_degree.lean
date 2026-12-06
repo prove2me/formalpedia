@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_88.Thm_GlobalTheory_FockLevelDim_finiteDimensional_level_degree
 -- name    : GlobalTheory.FockLevelDim.finiteDimensional_level_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:21.065816+00:00
 -- url     : https://prove2.me/theorems/7a88bbf1-71b1-58fd-b221-77235d5eee7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2d.Thm_GlobalTheory_T_columnPoint_eq_of_deco_and_cosetReduction
 -- name    : GlobalTheory.T.columnPoint_eq_of_deco_and_cosetReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:58.923024+00:00
 -- url     : https://prove2.me/theorems/862d23b8-eb34-52ac-be40-ad34654f56b7

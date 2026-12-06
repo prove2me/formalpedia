@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f1.Thm_GlobalTheory_LeviShift_CptTriv_continuous_detU
 -- name    : GlobalTheory.LeviShift.CptTriv.continuous_detU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:46.343264+00:00
 -- url     : https://prove2.me/theorems/21f1b382-c964-5fea-b247-d4e2b5c8e229

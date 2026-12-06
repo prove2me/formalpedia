@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_72.Thm_Formalism_FourierDecayAlt_P_CutBP_ptBound_dec_all
 -- name    : Formalism.FourierDecayAlt.P.CutBP.ptBound_dec_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:00:01.146696+00:00
 -- url     : https://prove2.me/theorems/637234b5-fbe7-5006-b214-e97d3bb40c73

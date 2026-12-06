@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e7.Thm_GlobalTheory_T_thetaLiftPoints_part_eigenforms_coefficientField
 -- name    : GlobalTheory.T.thetaLiftPoints_part_eigenforms_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:04.277006+00:00
 -- url     : https://prove2.me/theorems/7ce7ff83-ebfc-5e78-a8c4-59f6242a74f9

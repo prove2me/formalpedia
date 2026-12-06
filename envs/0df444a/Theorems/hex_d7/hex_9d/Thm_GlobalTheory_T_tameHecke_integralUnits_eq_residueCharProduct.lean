@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9d.Thm_GlobalTheory_T_tameHecke_integralUnits_eq_residueCharProduct
 -- name    : GlobalTheory.T.tameHecke_integralUnits_eq_residueCharProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:48.268689+00:00
 -- url     : https://prove2.me/theorems/d79d0e6e-e8e7-580a-8378-5907e6c27bb3

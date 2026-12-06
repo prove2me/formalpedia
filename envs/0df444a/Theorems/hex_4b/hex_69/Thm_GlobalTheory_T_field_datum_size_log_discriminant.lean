@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_69.Thm_GlobalTheory_T_field_datum_size_log_discriminant
 -- name    : GlobalTheory.T.field_datum_size_log_discriminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:43.190078+00:00
 -- url     : https://prove2.me/theorems/4b69e92c-9566-54c2-b4c1-2897bac3a90c

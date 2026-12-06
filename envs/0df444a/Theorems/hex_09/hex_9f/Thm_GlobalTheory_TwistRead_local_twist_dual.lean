@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_GlobalTheory_TwistRead_local_twist_dual
 -- name    : GlobalTheory.TwistRead.local_twist_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:08.355933+00:00
 -- url     : https://prove2.me/theorems/099fc908-45dd-5de7-9852-17d1e867a80d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ea.Thm_GlobalTheory_FunObj_LocTensor_isNatDatum_flipAt
 -- name    : GlobalTheory.FunObj.LocTensor.isNatDatum_flipAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:00:25.889517+00:00
 -- url     : https://prove2.me/theorems/adea49b5-0d3e-5273-8f67-6c1091fcb158

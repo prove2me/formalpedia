@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_00.Thm_PI_OmVd_omVBadT_of_red
 -- name    : PI.OmVd.omVBadT_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:13:30.743216+00:00
 -- url     : https://prove2.me/theorems/8500bb7f-fbcf-53ad-b2f0-f3b6bb82f175

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_15.Thm_GlobalTheory_TateChiQ_exists_gamma
 -- name    : GlobalTheory.TateChiQ.exists_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:37.851015+00:00
 -- url     : https://prove2.me/theorems/ce15f34f-f16b-51e0-9a4a-7bd4924be851

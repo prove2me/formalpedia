@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_57.Thm_GlobalTheory_T_exists_thetaFamily_pel_smooth_generic_fibre
 -- name    : GlobalTheory.T.exists_thetaFamily_pel_smooth_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:00:12.802268+00:00
 -- url     : https://prove2.me/theorems/fa574f82-c077-5028-91be-5cc5ee0089c6

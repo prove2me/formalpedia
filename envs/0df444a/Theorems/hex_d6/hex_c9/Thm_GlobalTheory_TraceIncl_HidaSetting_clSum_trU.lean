@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c9.Thm_GlobalTheory_TraceIncl_HidaSetting_clSum_trU
 -- name    : GlobalTheory.TraceIncl.HidaSetting.clSum_trU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:34.81408+00:00
 -- url     : https://prove2.me/theorems/d6c9edf1-037f-5371-bf77-5035593e85da

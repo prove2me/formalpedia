@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5a.Thm_GlobalTheory_Mem_Col2_KerRat_exists_lower_embF
 -- name    : GlobalTheory.Mem.Col2.KerRat.exists_lower_embF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:45:12.583372+00:00
 -- url     : https://prove2.me/theorems/6a5a8770-cfc6-5b2c-b528-2e5a4bbbc414

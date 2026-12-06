@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_be.Thm_GlobalTheory_SphAvg_exists_fixed_of_sum
 -- name    : GlobalTheory.SphAvg.exists_fixed_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:41.231955+00:00
 -- url     : https://prove2.me/theorems/99beb352-3a17-5f5d-b7c6-36461f398856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_10.Thm_GroundTheory_PAdicHodge_ACris_galB_iterate_phiB
 -- name    : GroundTheory.PAdicHodge.ACris.galB_iterate_phiB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:33:21.154601+00:00
 -- url     : https://prove2.me/theorems/04106e97-7bba-5e2a-a98c-d6ba15a4419f

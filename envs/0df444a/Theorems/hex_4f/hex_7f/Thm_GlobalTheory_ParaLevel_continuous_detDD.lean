@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7f.Thm_GlobalTheory_ParaLevel_continuous_detDD
 -- name    : GlobalTheory.ParaLevel.continuous_detDD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:13:11.623401+00:00
 -- url     : https://prove2.me/theorems/4f7f0f9f-4b34-504e-b842-ac682ba2352f

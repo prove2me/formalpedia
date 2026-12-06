@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_99.Thm_GlobalTheory_T_branchingMap_hermitianNorm_le_prod_bounds
 -- name    : GlobalTheory.T.branchingMap_hermitianNorm_le_prod_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:42:24.030688+00:00
 -- url     : https://prove2.me/theorems/b79938d9-adff-52f8-81f6-85747f08b0a4

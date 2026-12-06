@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e0.Thm_GlobalTheory_T_scaledProductSpanLattice_stable_galoisRepTuple
 -- name    : GlobalTheory.T.scaledProductSpanLattice_stable_galoisRepTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:26:32.864913+00:00
 -- url     : https://prove2.me/theorems/53e0779d-6e57-5483-839c-fb784e9a884f

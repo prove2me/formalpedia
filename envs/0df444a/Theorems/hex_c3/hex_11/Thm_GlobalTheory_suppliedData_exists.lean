@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_11.Thm_GlobalTheory_suppliedData_exists
 -- name    : GlobalTheory.suppliedData_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:06:32.512245+00:00
 -- url     : https://prove2.me/theorems/c3110836-6863-5585-b162-d2aac11ed497

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_68.Thm_GlobalTheory_PlaceTensorHeis_symplO_split
 -- name    : GlobalTheory.PlaceTensorHeis.symplO_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:11.871708+00:00
 -- url     : https://prove2.me/theorems/1a68c3b3-8427-5db1-9e0e-069cca87d677

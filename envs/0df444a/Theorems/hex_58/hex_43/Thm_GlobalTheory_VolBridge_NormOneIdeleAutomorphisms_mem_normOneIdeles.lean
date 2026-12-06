@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_43.Thm_GlobalTheory_VolBridge_NormOneIdeleAutomorphisms_mem_normOneIdeles
 -- name    : GlobalTheory.VolBridge.NormOneIdeleAutomorphisms.mem_normOneIdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:57:42.835847+00:00
 -- url     : https://prove2.me/theorems/5843fdde-50cc-50c8-8886-f88343b1ccef

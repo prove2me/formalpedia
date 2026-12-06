@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_48.Thm_GlobalTheory_T_inv_integral_sq_discreteSeries_coefficient_compactDual
 -- name    : GlobalTheory.T.inv_integral_sq_discreteSeries_coefficient_compactDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:30.778495+00:00
 -- url     : https://prove2.me/theorems/88483811-d5e1-576c-ae27-49292ddb9cd9

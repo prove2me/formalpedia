@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a7.Thm_GlobalTheory_T_exists_cuspForm_nonzero_everyComponent
 -- name    : GlobalTheory.T.exists_cuspForm_nonzero_everyComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:14:44.368601+00:00
 -- url     : https://prove2.me/theorems/18a75b80-3d7c-54e8-8eb6-0eb5cf24368c

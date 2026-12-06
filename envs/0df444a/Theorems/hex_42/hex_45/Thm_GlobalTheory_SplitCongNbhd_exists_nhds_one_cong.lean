@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_45.Thm_GlobalTheory_SplitCongNbhd_exists_nhds_one_cong
 -- name    : GlobalTheory.SplitCongNbhd.exists_nhds_one_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:37.037469+00:00
 -- url     : https://prove2.me/theorems/42452d50-1bf4-5fef-85a0-6dd654e3d95b

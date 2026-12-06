@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fc.Thm_GlobalTheory_OChoose_oChoose
 -- name    : GlobalTheory.OChoose.oChoose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:01.047215+00:00
 -- url     : https://prove2.me/theorems/b5fc029f-bc6a-520d-8a19-593c121fc192

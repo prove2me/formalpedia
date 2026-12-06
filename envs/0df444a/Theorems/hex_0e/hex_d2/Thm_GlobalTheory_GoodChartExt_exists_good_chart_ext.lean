@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d2.Thm_GlobalTheory_GoodChartExt_exists_good_chart_ext
 -- name    : GlobalTheory.GoodChartExt.exists_good_chart_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:52:48.80907+00:00
 -- url     : https://prove2.me/theorems/0ed28858-e066-500c-a750-c4f34e38fff0

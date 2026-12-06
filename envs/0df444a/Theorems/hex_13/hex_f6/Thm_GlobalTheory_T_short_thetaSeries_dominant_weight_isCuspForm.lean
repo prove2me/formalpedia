@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f6.Thm_GlobalTheory_T_short_thetaSeries_dominant_weight_isCuspForm
 -- name    : GlobalTheory.T.short_thetaSeries_dominant_weight_isCuspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:12:59.161584+00:00
 -- url     : https://prove2.me/theorems/13f633ec-7a49-5b0f-b486-81e534bf373e

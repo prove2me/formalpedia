@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_75.Thm_MWMSLagrange_weak_duality
 -- name    : MWMSLagrange.weak_duality
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:07:20.792367+00:00
 -- url     : https://prove2.me/theorems/087559e4-f6bb-417b-9ebf-33c1dda75aab

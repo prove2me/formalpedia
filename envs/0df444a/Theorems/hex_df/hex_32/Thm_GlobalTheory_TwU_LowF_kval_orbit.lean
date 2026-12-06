@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_32.Thm_GlobalTheory_TwU_LowF_kval_orbit
 -- name    : GlobalTheory.TwU.LowF.kval_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:09.726373+00:00
 -- url     : https://prove2.me/theorems/df320659-310f-50b7-b6bb-4a70ddac7088

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1c.Thm_GlobalTheory_DefU_ClassFin_continuous_finAdEquiv
 -- name    : GlobalTheory.DefU.ClassFin.continuous_finAdEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:51.210338+00:00
 -- url     : https://prove2.me/theorems/6a1c9a30-cb02-5b9e-bd57-934fbf0cd011

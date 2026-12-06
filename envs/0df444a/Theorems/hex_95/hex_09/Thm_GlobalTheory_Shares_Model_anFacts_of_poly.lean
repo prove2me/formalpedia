@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_09.Thm_GlobalTheory_Shares_Model_anFacts_of_poly
 -- name    : GlobalTheory.Shares.Model.anFacts_of_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:32:46.35338+00:00
 -- url     : https://prove2.me/theorems/9509e1ed-29e9-5fa6-8db0-f5ea89910849

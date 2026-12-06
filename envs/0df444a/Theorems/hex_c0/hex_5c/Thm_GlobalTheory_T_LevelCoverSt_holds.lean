@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5c.Thm_GlobalTheory_T_LevelCoverSt_holds
 -- name    : GlobalTheory.T.LevelCoverSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:37:05.177201+00:00
 -- url     : https://prove2.me/theorems/c05cd4f0-e3aa-57c5-9fa3-31ccfd895ee6

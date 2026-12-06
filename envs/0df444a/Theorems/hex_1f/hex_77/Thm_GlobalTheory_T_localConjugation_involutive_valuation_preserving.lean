@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_77.Thm_GlobalTheory_T_localConjugation_involutive_valuation_preserving
 -- name    : GlobalTheory.T.localConjugation_involutive_valuation_preserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:07.615236+00:00
 -- url     : https://prove2.me/theorems/1f774d91-f5cb-553d-97f2-f5ffeb416414

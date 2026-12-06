@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_15.Thm_GlobalTheory_T_cuspForm_vanishing_low_coeff_mem_leading_add_deep_span
 -- name    : GlobalTheory.T.cuspForm_vanishing_low_coeff_mem_leading_add_deep_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:59.774585+00:00
 -- url     : https://prove2.me/theorems/4815f733-0bcf-582b-bcd2-c764b2234c2c

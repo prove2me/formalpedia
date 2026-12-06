@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3f.Thm_GlobalTheory_GridParDCount_parD_regular_card
 -- name    : GlobalTheory.GridParDCount.parD_regular_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:02:44.606502+00:00
 -- url     : https://prove2.me/theorems/813fc9d5-fefb-5c23-a98e-304b8d59842d

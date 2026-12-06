@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cb.Thm_GlobalTheory_T_majorant_eq_of_firstColumns_change
 -- name    : GlobalTheory.T.majorant_eq_of_firstColumns_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:46.931366+00:00
 -- url     : https://prove2.me/theorems/1dcbae21-1d57-52b2-8d77-ea64702e938f

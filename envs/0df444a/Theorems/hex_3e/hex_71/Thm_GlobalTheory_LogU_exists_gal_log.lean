@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_71.Thm_GlobalTheory_LogU_exists_gal_log
 -- name    : GlobalTheory.LogU.exists_gal_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:58.28992+00:00
 -- url     : https://prove2.me/theorems/3e71ddf8-f5c6-5f86-8704-ac4dd56484b4

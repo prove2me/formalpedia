@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_55.Thm_PI_OmVf_isoW_holds
 -- name    : PI.OmVf.isoW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:57.05121+00:00
 -- url     : https://prove2.me/theorems/90554f7f-68f4-50ea-8bda-85bbe8074531

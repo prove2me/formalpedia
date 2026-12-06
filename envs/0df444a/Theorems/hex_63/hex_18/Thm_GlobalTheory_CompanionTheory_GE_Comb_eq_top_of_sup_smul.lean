@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_18.Thm_GlobalTheory_CompanionTheory_GE_Comb_eq_top_of_sup_smul
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.eq_top_of_sup_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:12.224646+00:00
 -- url     : https://prove2.me/theorems/63188ef4-8e51-5e99-9aa1-00b9af1f2a2d

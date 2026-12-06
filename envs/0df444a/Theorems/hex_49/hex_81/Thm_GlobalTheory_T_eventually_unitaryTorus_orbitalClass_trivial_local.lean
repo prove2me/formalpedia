@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_81.Thm_GlobalTheory_T_eventually_unitaryTorus_orbitalClass_trivial_local
 -- name    : GlobalTheory.T.eventually_unitaryTorus_orbitalClass_trivial_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:05.077776+00:00
 -- url     : https://prove2.me/theorems/49815cce-18cc-5fb0-b30e-44683c09becc

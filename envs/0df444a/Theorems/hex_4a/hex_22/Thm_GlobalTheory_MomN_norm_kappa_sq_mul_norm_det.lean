@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_22.Thm_GlobalTheory_MomN_norm_kappa_sq_mul_norm_det
 -- name    : GlobalTheory.MomN.norm_kappa_sq_mul_norm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:24.587703+00:00
 -- url     : https://prove2.me/theorems/4a223f39-b6e9-54d1-98a1-e7077068cb8f

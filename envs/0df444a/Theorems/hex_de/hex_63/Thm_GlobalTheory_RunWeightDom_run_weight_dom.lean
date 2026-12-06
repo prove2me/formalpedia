@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_63.Thm_GlobalTheory_RunWeightDom_run_weight_dom
 -- name    : GlobalTheory.RunWeightDom.run_weight_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:19.763313+00:00
 -- url     : https://prove2.me/theorems/de63adf0-71aa-5b70-934f-41d54edc4bdf

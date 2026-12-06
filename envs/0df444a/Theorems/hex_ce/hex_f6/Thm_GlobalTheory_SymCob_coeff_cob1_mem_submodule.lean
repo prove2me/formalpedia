@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f6.Thm_GlobalTheory_SymCob_coeff_cob1_mem_submodule
 -- name    : GlobalTheory.SymCob.coeff_cob1_mem_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:22.740343+00:00
 -- url     : https://prove2.me/theorems/cef6058c-1648-5839-b93b-22468f806df0

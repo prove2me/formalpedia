@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9d.Thm_GlobalTheory_MoveUpLat_lattices_at_up
 -- name    : GlobalTheory.MoveUpLat.lattices_at_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:12:09.597481+00:00
 -- url     : https://prove2.me/theorems/1c9da798-056a-571e-8a78-bf5a07c91085

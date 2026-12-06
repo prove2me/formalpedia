@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c5.Thm_GlobalTheory_T_lowerBlockCoefficient_isSphericalHeckeEigen
 -- name    : GlobalTheory.T.lowerBlockCoefficient_isSphericalHeckeEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:53.196999+00:00
 -- url     : https://prove2.me/theorems/6ac5b247-4539-5651-9111-0e1c8b7567cd

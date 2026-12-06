@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bd.Thm_GlobalTheory_ConjCoh_dCo_tr
 -- name    : GlobalTheory.ConjCoh.dCo_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:17.62283+00:00
 -- url     : https://prove2.me/theorems/79bdd19a-5d90-53e9-a7b2-bf7caee41a70

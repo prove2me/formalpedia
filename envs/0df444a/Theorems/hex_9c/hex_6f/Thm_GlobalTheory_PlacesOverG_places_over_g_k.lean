@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6f.Thm_GlobalTheory_PlacesOverG_places_over_g_k
 -- name    : GlobalTheory.PlacesOverG.places_over_g_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:16:06.407931+00:00
 -- url     : https://prove2.me/theorems/9c6fbfd7-e40a-5c44-9c57-b88c4ddcd25a

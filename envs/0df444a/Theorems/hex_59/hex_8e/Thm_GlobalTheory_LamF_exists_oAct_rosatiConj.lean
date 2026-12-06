@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8e.Thm_GlobalTheory_LamF_exists_oAct_rosatiConj
 -- name    : GlobalTheory.LamF.exists_oAct_rosatiConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:48.969568+00:00
 -- url     : https://prove2.me/theorems/598e7772-0d4c-556d-8f45-ed033ea4dbe2

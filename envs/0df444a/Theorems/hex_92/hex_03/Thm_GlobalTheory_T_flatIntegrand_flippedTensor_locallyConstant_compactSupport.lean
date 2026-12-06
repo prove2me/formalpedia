@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_03.Thm_GlobalTheory_T_flatIntegrand_flippedTensor_locallyConstant_compactSupport
 -- name    : GlobalTheory.T.flatIntegrand_flippedTensor_locallyConstant_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:19:03.305568+00:00
 -- url     : https://prove2.me/theorems/92031725-7ec8-5839-99c1-bc6e2fd3e4b9

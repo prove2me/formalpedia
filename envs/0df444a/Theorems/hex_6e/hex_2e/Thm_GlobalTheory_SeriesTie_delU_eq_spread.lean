@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2e.Thm_GlobalTheory_SeriesTie_delU_eq_spread
 -- name    : GlobalTheory.SeriesTie.delU_eq_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:09.540282+00:00
 -- url     : https://prove2.me/theorems/6e2e4345-e737-5f38-b6a6-b2f5b1aeaa6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0d.Thm_GlobalTheory_T_delta_block_series_zeta_bound
 -- name    : GlobalTheory.T.delta_block_series_zeta_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:26:05.374485+00:00
 -- url     : https://prove2.me/theorems/6c0de3e8-11d8-5eb7-a580-a7c33f932ec7

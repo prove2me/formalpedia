@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_64.Thm_GlobalTheory_T_raised_model_finite_cover_ample_frames
 -- name    : GlobalTheory.T.raised_model_finite_cover_ample_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:00.543735+00:00
 -- url     : https://prove2.me/theorems/df64097e-56ef-5c96-ab19-b06f682d1b00

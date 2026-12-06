@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_dd.Thm_GlobalTheory_Mem_Col2_ChiFinTop_exists_isPtOf_of_mem
 -- name    : GlobalTheory.Mem.Col2.ChiFinTop.exists_isPtOf_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:23:31.568014+00:00
 -- url     : https://prove2.me/theorems/ebdde35b-05ed-5e91-acf2-6ce65a0244a6

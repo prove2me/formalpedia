@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a1.Thm_GlobalTheory_LeviShift_CptTriv_absA_detU_eq_one
 -- name    : GlobalTheory.LeviShift.CptTriv.absA_detU_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:32.620788+00:00
 -- url     : https://prove2.me/theorems/b0a186c6-c1b4-5d25-b437-97a4811e7d44

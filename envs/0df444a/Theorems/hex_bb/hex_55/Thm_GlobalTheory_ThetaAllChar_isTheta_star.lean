@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_55.Thm_GlobalTheory_ThetaAllChar_isTheta_star
 -- name    : GlobalTheory.ThetaAllChar.isTheta_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:01:59.646075+00:00
 -- url     : https://prove2.me/theorems/bb5564ac-2c49-54ec-b277-682ffd63d64c

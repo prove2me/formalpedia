@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_GlobalTheory_LowRow_formalDegreeUpperC_of_hypotheses
 -- name    : GlobalTheory.LowRow.formalDegreeUpperC_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:49.084675+00:00
 -- url     : https://prove2.me/theorems/078e7a02-8746-5221-bc84-c72cfd434b6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_61.Thm_GlobalTheory_T_conjPart_mem_completedSelfDualLattice_iff_splitPlace
 -- name    : GlobalTheory.T.conjPart_mem_completedSelfDualLattice_iff_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:04:57.156389+00:00
 -- url     : https://prove2.me/theorems/b061fea0-e88c-57be-a875-174432333bba

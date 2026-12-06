@@ -1,0 +1,3719 @@
+-- Prove2me | solution 1 for Tile.Construction.Orientation.SelectHeader.next_nonblank
+-- status  : ACCEPTED   (prove)
+-- author  : @FormallyCorrect
+-- created : 2026-11-25T21:12:14.032215+00:00
+-- url     : https://prove2.me/submissions/b653cc36-0601-486f-b398-4cc8d5b636e5
+
+import Theorems.hex_c8.hex_8b.Thm_Tile_Construction_Orientation_CertSelNativeProved_H2
+import Theorems.hex_e0.hex_4c.Thm_Tile_Construction_Orientation_CertSelNativeProved_H4
+import Theorems.hex_c3.hex_db.Thm_Tile_Construction_Orientation_CertSelNativeProved_H3
+import Definitions.hex_3b.hex_c3.Def_Tile_Construction_Orientation_SelectHeader
+import Theorems.hex_bf.hex_ce.Thm_Tile_Construction_Select_StaticProved_h0
+import Theorems.hex_3a.hex_b2.Thm_Tile_Construction_Select_SpellInj_spellInjU
+import Theorems.hex_33.hex_23.Thm_Tile_Construction_FrameZero_ApexSeamRepair_oldFork_mem_r5Inventory
+import Batteries.Tactic.OpenPrivate
+
+open private IsValidSearchFrom.splitFromSteps_eq_extend_split from Init.Data.String.Lemmas.Pattern.Split.Basic
+
+open private splitFromSteps from Init.Data.String.Lemmas.Pattern.Split.Basic
+
+set_option autoImplicit false
+set_option relaxedAutoImplicit false
+
+-- source: Tile.Construction.Family.DecimalOrderWeight
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.DecimalOrderWeight
+
+theorem wcount_append (f : Nat → Nat) :
+    ∀ l l' : List Nat, wcount f (l ++ l') = wcount f l + wcount f l'
+  | [], _ => by simp only [List.nil_append, wcount, Nat.zero_add]
+  | _ :: l, l' => by
+      simp only [List.cons_append, wcount, wcount_append f l l', Nat.add_assoc]
+
+/-- The weighted count of a concatenation over `0, …, m - 1`. -/
+theorem wcount_flatMap_range (f : Nat → Nat) (g : Nat → List Nat) :
+    ∀ m, wcount f ((List.range m).flatMap g) = rsum (fun d => wcount f (g d)) m
+  | 0 => by simp only [List.range_zero, List.flatMap_nil, wcount, rsum]
+  | m + 1 => by
+      rw [List.range_succ, List.flatMap_append, wcount_append, wcount_flatMap_range f g m]
+      simp only [List.flatMap_cons, List.flatMap_nil, List.append_nil, rsum]
+
+/-- Telescoping, in additive form. -/
+theorem rsum_telescope (S A : Nat → Nat) (h : ∀ d, S d + A d = A (d + 1)) :
+    ∀ m, rsum S m + A 0 = A m
+  | 0 => by simp only [rsum, Nat.zero_add]
+  | m + 1 => by
+      have ih := rsum_telescope S A h m
+      have hm := h m
+      simp only [rsum]
+      omega
+
+theorem rsum_succ' (g : Nat → Nat) :
+    ∀ m, rsum g (m + 1) = g 0 + rsum (fun k => g (k + 1)) m
+  | 0 => by simp only [rsum, Nat.zero_add, Nat.add_zero]
+  | m + 1 => by
+      have ih := rsum_succ' g m
+      simp only [rsum] at ih ⊢
+      omega
+
+theorem rsum_four (g : Nat → Nat) : rsum g 4 = 0 + g 0 + g 1 + g 2 + g 3 := rfl
+
+theorem rsum_one (g : Nat → Nat) : rsum g 1 = 0 + g 0 := rfl
+
+theorem prefixW_succ (f : Nat → Nat) {N n : Nat} (h : n ≤ N) :
+    prefixW f N (n + 1) = prefixW f N n + f n := by
+  simp only [prefixW, Nat.min_eq_left (show n + 1 ≤ N + 1 by omega),
+    Nat.min_eq_left (show n ≤ N + 1 by omega), rsum]
+
+theorem prefixW_top (f : Nat → Nat) {N x : Nat} (h : N < x) :
+    prefixW f N x = rsum f (N + 1) := by
+  simp only [prefixW, Nat.min_eq_right (show N + 1 ≤ x by omega)]
+
+theorem mul_ten_pow (a k : Nat) : a * 10 ^ (k + 1) = 10 * a * 10 ^ k := by
+  rw [Nat.pow_succ, Nat.mul_comm (10 ^ k) 10, ← Nat.mul_assoc, Nat.mul_comm a 10]
+
+theorem ten_mul_succ (n : Nat) : 10 * (n + 1) = 10 * n + 10 := by omega
+
+theorem one_le_ten_pow : ∀ k : Nat, 1 ≤ 10 ^ k
+  | 0 => Nat.le_of_eq (Nat.pow_zero 10).symm
+  | k + 1 => by
+      have ih := one_le_ten_pow k
+      rw [Nat.pow_succ]
+      omega
+
+theorem lt_mul_ten_pow {N n : Nat} (h : N < n) (k : Nat) : N < n * 10 ^ k := by
+  have hm := Nat.mul_le_mul_left n (one_le_ten_pow k)
+  rw [Nat.mul_one] at hm
+  exact Nat.lt_of_lt_of_le h hm
+
+section Order
+
+variable (F : Nat → Nat → Nat → List Nat)
+
+/-- **The weighted count of the order started at `n`**: the weights of the intervals
+`[n 10^k, (n + 1) 10^k)`, `k < fuel`, cut at `N`. -/
+theorem wcount_from (hF0 : ∀ N n, F N 0 n = [])
+    (hFs : ∀ N fuel n, F N (fuel + 1) n =
+      if n ≤ N then n :: (List.range 10).flatMap (fun d => F N fuel (10 * n + d)) else [])
+    (f : Nat → Nat) (N : Nat) :
+    ∀ fuel n, wcount f (F N fuel n) + rsum (fun k => prefixW f N (n * 10 ^ k)) fuel =
+      rsum (fun k => prefixW f N ((n + 1) * 10 ^ k)) fuel
+  | 0, _ => by simp only [hF0, wcount, rsum, Nat.zero_add]
+  | fuel + 1, n => by
+      by_cases h : n ≤ N
+      · rw [hFs, if_pos h]
+        simp only [wcount]
+        rw [wcount_flatMap_range]
+        have htel : rsum (fun d => wcount f (F N fuel (10 * n + d))) 10 +
+            rsum (fun k => prefixW f N ((10 * n + 0) * 10 ^ k)) fuel =
+              rsum (fun k => prefixW f N ((10 * n + 10) * 10 ^ k)) fuel :=
+          rsum_telescope (fun d => wcount f (F N fuel (10 * n + d)))
+            (fun d => rsum (fun k => prefixW f N ((10 * n + d) * 10 ^ k)) fuel)
+            (fun d => by
+              have hd := wcount_from hF0 hFs f N fuel (10 * n + d)
+              rw [show 10 * n + d + 1 = 10 * n + (d + 1) by omega] at hd
+              exact hd) 10
+        have h0 : rsum (fun k => prefixW f N (n * 10 ^ k)) (fuel + 1) =
+            prefixW f N n + rsum (fun k => prefixW f N ((10 * n + 0) * 10 ^ k)) fuel := by
+          rw [rsum_succ', Nat.pow_zero, Nat.mul_one, Nat.add_zero]
+          simp only [mul_ten_pow]
+        have h1 : rsum (fun k => prefixW f N ((n + 1) * 10 ^ k)) (fuel + 1) =
+            prefixW f N (n + 1) + rsum (fun k => prefixW f N ((10 * n + 10) * 10 ^ k)) fuel := by
+          rw [rsum_succ', Nat.pow_zero, Nat.mul_one]
+          simp only [mul_ten_pow, ten_mul_succ]
+        rw [h0, h1, prefixW_succ f h]
+        omega
+      · rw [hFs, if_neg h]
+        simp only [wcount, Nat.zero_add]
+        congr 1
+        funext k
+        rw [prefixW_top f (lt_mul_ten_pow (Nat.lt_of_not_le h) k),
+          prefixW_top f (lt_mul_ten_pow (show N < n + 1 by omega) k)]
+
+/-- **The weighted count of the whole order**: every number `1, …, N` once, for `N < 10000`. -/
+theorem wcount_order (hF0 : ∀ N n, F N 0 n = [])
+    (hFs : ∀ N fuel n, F N (fuel + 1) n =
+      if n ≤ N then n :: (List.range 10).flatMap (fun d => F N fuel (10 * n + d)) else [])
+    (f : Nat → Nat) (N : Nat) (hN : N < 10000) :
+    wcount f ((List.range 9).flatMap (fun d => F N 4 (d + 1))) + f 0 = rsum f (N + 1) := by
+  rw [wcount_flatMap_range]
+  have htel : rsum (fun d => wcount f (F N 4 (d + 1))) 9 +
+      rsum (fun k => prefixW f N ((0 + 1) * 10 ^ k)) 4 =
+        rsum (fun k => prefixW f N ((9 + 1) * 10 ^ k)) 4 :=
+    rsum_telescope (fun d => wcount f (F N 4 (d + 1)))
+      (fun d => rsum (fun k => prefixW f N ((d + 1) * 10 ^ k)) 4)
+      (fun d => wcount_from F hF0 hFs f N 4 (d + 1)) 9
+  rw [rsum_four, rsum_four] at htel
+  simp only [Nat.reducePow, Nat.reduceMul, Nat.reduceAdd] at htel
+  have hp1 : prefixW f N 1 = 0 + f 0 := by
+    rw [prefixW, Nat.min_eq_left (show 1 ≤ N + 1 by omega), rsum_one]
+  have hpT : prefixW f N 10000 = rsum f (N + 1) := prefixW_top f hN
+  omega
+
+end Order
+
+theorem gapW_eq_one {us : List Nat} {m : Nat} (h : us.contains m = false) : gapW us m = 1 := by
+  unfold gapW
+  rw [h]
+  exact if_pos rfl
+
+theorem gapW_eq_zero {us : List Nat} {m : Nat} (h : us.contains m = true) : gapW us m = 0 := by
+  unfold gapW
+  rw [h]
+  exact if_neg Bool.false_ne_true
+
+theorem length_filter_gap (us : List Nat) :
+    ∀ l : List Nat, (l.filter (fun n => !us.contains n)).length = wcount (gapW us) l
+  | [] => by simp only [List.filter_nil, List.length_nil, wcount]
+  | m :: l => by
+      have ih := length_filter_gap us l
+      cases hc : us.contains m
+      · have hp : (!us.contains m) = true := by simp only [hc, Bool.not_false]
+        rw [List.filter_cons, if_pos hp, List.length_cons, ih, wcount, gapW_eq_one hc]
+        omega
+      · have hp : ¬ (!us.contains m) = true := by
+          simp only [hc, Bool.not_true, Bool.false_eq_true, not_false_eq_true]
+        rw [List.filter_cons, if_neg hp, ih, wcount, gapW_eq_zero hc, Nat.zero_add]
+
+theorem gapW_off {u₁ u₂ u₃ u₄ m : Nat} (h₁ : m ≠ u₁) (h₂ : m ≠ u₂) (h₃ : m ≠ u₃)
+    (h₄ : m ≠ u₄) : gapW [u₁, u₂, u₃, u₄] m = 1 := by
+  apply gapW_eq_one
+  rw [Bool.eq_false_iff]
+  intro hc
+  have hm := List.contains_iff_mem.mp hc
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hm
+  omega
+
+theorem gapW_on {u₁ u₂ u₃ u₄ m : Nat} (h : m = u₁ ∨ m = u₂ ∨ m = u₃ ∨ m = u₄) :
+    gapW [u₁, u₂, u₃, u₄] m = 0 := by
+  apply gapW_eq_zero
+  apply List.contains_iff_mem.mpr
+  simp only [List.mem_cons, List.not_mem_nil, or_false]
+  exact h
+
+theorem rsum_ones (g : Nat → Nat) (a : Nat) :
+    ∀ b, (∀ k, k < b → g (a + k) = 1) → rsum g (a + b) = rsum g a + b
+  | 0, _ => by simp only [Nat.add_zero]
+  | b + 1, h => by
+      have ih := rsum_ones g a b (fun k hk => h k (by omega))
+      have hb := h b (by omega)
+      rw [show a + (b + 1) = a + b + 1 from (Nat.add_assoc a b 1).symm]
+      simp only [rsum]
+      omega
+
+theorem rsum_zero_step (g : Nat → Nat) (a : Nat) (h : g a = 0) : rsum g (a + 1) = rsum g a := by
+  simp only [rsum, h, Nat.add_zero]
+
+/-- The numbers below `M` off four numbers `0 < u₁ < u₂ < u₃ < u₄ < M`. -/
+theorem rsum_gaps (u₁ u₂ u₃ u₄ M : Nat) (h₀ : 0 < u₁) (h₁₂ : u₁ < u₂) (h₂₃ : u₂ < u₃)
+    (h₃₄ : u₃ < u₄) (h₄ : u₄ < M) : rsum (gapW [u₁, u₂, u₃, u₄]) M = M - 4 := by
+  have r0 : rsum (gapW [u₁, u₂, u₃, u₄]) 0 = 0 := by simp only [rsum]
+  have s0 := rsum_ones (gapW [u₁, u₂, u₃, u₄]) 0 u₁
+    (fun k hk => gapW_off (by omega) (by omega) (by omega) (by omega))
+  have z1 := rsum_zero_step (gapW [u₁, u₂, u₃, u₄]) u₁ (gapW_on (Or.inl rfl))
+  have s1 := rsum_ones (gapW [u₁, u₂, u₃, u₄]) (u₁ + 1) (u₂ - u₁ - 1)
+    (fun k hk => gapW_off (by omega) (by omega) (by omega) (by omega))
+  have z2 := rsum_zero_step (gapW [u₁, u₂, u₃, u₄]) u₂ (gapW_on (Or.inr (Or.inl rfl)))
+  have s2 := rsum_ones (gapW [u₁, u₂, u₃, u₄]) (u₂ + 1) (u₃ - u₂ - 1)
+    (fun k hk => gapW_off (by omega) (by omega) (by omega) (by omega))
+  have z3 := rsum_zero_step (gapW [u₁, u₂, u₃, u₄]) u₃ (gapW_on (Or.inr (Or.inr (Or.inl rfl))))
+  have s3 := rsum_ones (gapW [u₁, u₂, u₃, u₄]) (u₃ + 1) (u₄ - u₃ - 1)
+    (fun k hk => gapW_off (by omega) (by omega) (by omega) (by omega))
+  have z4 := rsum_zero_step (gapW [u₁, u₂, u₃, u₄]) u₄ (gapW_on (Or.inr (Or.inr (Or.inr rfl))))
+  have s4 := rsum_ones (gapW [u₁, u₂, u₃, u₄]) (u₄ + 1) (M - u₄ - 1)
+    (fun k hk => gapW_off (by omega) (by omega) (by omega) (by omega))
+  rw [Nat.zero_add] at s0
+  rw [show u₁ + 1 + (u₂ - u₁ - 1) = u₂ by omega] at s1
+  rw [show u₂ + 1 + (u₃ - u₂ - 1) = u₃ by omega] at s2
+  rw [show u₃ + 1 + (u₄ - u₃ - 1) = u₄ by omega] at s3
+  rw [show u₄ + 1 + (M - u₄ - 1) = M by omega] at s4
+  omega
+
+/-- **The order with four numbers removed** has `N - 4` entries. -/
+theorem filter_length (F : Nat → Nat → Nat → List Nat) (hF0 : ∀ N n, F N 0 n = [])
+    (hFs : ∀ N fuel n, F N (fuel + 1) n =
+      if n ≤ N then n :: (List.range 10).flatMap (fun d => F N fuel (10 * n + d)) else [])
+    (N : Nat) (hN : N < 10000) (u₁ u₂ u₃ u₄ : Nat) (h₀ : 0 < u₁) (h₁₂ : u₁ < u₂)
+    (h₂₃ : u₂ < u₃) (h₃₄ : u₃ < u₄) (h₄ : u₄ ≤ N) :
+    (((List.range 9).flatMap (fun d => F N 4 (d + 1))).filter
+      (fun n => !([u₁, u₂, u₃, u₄].contains n))).length = N - 4 := by
+  rw [length_filter_gap]
+  have h1 := wcount_order F hF0 hFs (gapW [u₁, u₂, u₃, u₄]) N hN
+  have h2 := rsum_gaps u₁ u₂ u₃ u₄ (N + 1) h₀ h₁₂ h₂₃ h₃₄ (by omega)
+  have h3 : gapW [u₁, u₂, u₃, u₄] 0 = 1 := gapW_off (by omega) (by omega) (by omega) (by omega)
+  omega
+
+end Tile.Construction.Family.DecimalOrderWeight
+
+
+
+end
+
+-- source: Tile.Construction.Labels.StringReplaceCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.StringReplaceCertificate
+
+open String String.Slice String.Slice.Pattern String.Slice.Pattern.Model
+
+theorem slice_concat {s : Slice} (p q r : s.Pos) (hpq : p ≤ q) (hqr : q ≤ r) :
+    (s.slice p q hpq).copy ++ (s.slice q r hqr).copy =
+      (s.slice p r (Std.le_trans hpq hqr)).copy := by
+  apply String.toByteArray_inj.mp
+  simp only [String.toByteArray_append, Slice.toByteArray_copy_slice]
+  exact (ByteArray.extract_eq_extract_append_extract q.offset.byteIdx hpq hqr).symm
+
+theorem split_ne_nil {s : Slice} (p : s.Pos) (steps : List (SearchStep s)) :
+    splitFromSteps p steps ≠ [] := by
+  induction steps generalizing p with
+  | nil => simp [splitFromSteps]
+  | cons step steps ih => cases step <;> simp [splitFromSteps, ih]
+
+/-- The rendered split list agrees with the certificate output, with an
+initial unchanged interval retained explicitly. -/
+theorem intercalate_split {s : Slice} {pattern : String} {p : s.Pos}
+    {steps : List (SearchStep s)} (valid : IsValidSearchFrom pattern p steps)
+    (replacement : String) (first : s.Pos) (hle : first ≤ p) :
+    String.intercalate replacement ((splitFromSteps first steps).map (fun x => x.toSlice.copy)) =
+      (s.slice first p hle).copy ++ output replacement steps := by
+  induction valid generalizing first with
+  | endPos => simp [splitFromSteps, output]
+  | @matched steps p q hm hv ih =>
+    simp only [splitFromSteps, List.map_cons]
+    rw [String.intercalate_cons_of_ne_nil (by simpa using split_ne_nil q steps)]
+    rw [ih q (Std.le_refl _)]
+    simp [output, chunk, String.append_assoc, Slice.subslice!_eq_subslice hle]
+  | @mismatched steps p q hpq hn hv ih =>
+    rw [show splitFromSteps first (.rejected p q :: steps) = splitFromSteps first steps from rfl]
+    rw [ih first (Std.le_trans hle (Std.le_of_lt hpq))]
+    simp only [output, List.map_cons, List.foldr_cons, chunk]
+    rw [← Slice.slice_eq_slice! (h := Std.le_of_lt hpq), ← String.append_assoc,
+      slice_concat first p q hle (Std.le_of_lt hpq)]
+
+theorem fold_chunks {s : Slice} (replacement acc : String) (steps : List (SearchStep s)) :
+    steps.foldl (fun a step => a ++ chunk replacement step) acc = acc ++
+        output replacement steps := by
+  induction steps generalizing acc with
+  | nil => simp [output]
+  | cons step steps ih => simp [List.foldl_cons, ih, output, String.append_assoc]
+
+/-- Any valid grouped-interval search certificate computes the actual library
+replacement. This uses the searcher's semantic contract, not its implementation. -/
+theorem replace_of_certificate (s pattern replacement : String) (hp : pattern ≠ "")
+    (steps : List (SearchStep s.toSlice))
+    (valid : IsValidSearchFrom pattern s.toSlice.startPos steps) :
+    s.replace pattern replacement = output replacement steps := by
+  letI := ForwardStringSearcher.lawfulToForwardSearcherModel hp
+  letI := ForwardStringSearcher.strictPatternModel hp
+  have actual : IsValidSearchFrom pattern s.toSlice.startPos
+      (ToForwardSearcher.toSearcher pattern s.toSlice).toList :=
+    LawfulToForwardSearcherModel.isValidSearchFrom_toList s.toSlice
+  have same : splitFromSteps s.toSlice.startPos
+      (ToForwardSearcher.toSearcher pattern s.toSlice).toList =
+      splitFromSteps s.toSlice.startPos steps := by
+    rw [IsValidSearchFrom.splitFromSteps_eq_extend_split pattern _ _ _ (Std.le_refl _)
+        (by intro p h h'; exact False.elim ((Std.not_lt_of_ge h) h')) actual,
+      IsValidSearchFrom.splitFromSteps_eq_extend_split pattern _ _ _ (Std.le_refl _)
+        (by intro p h h'; exact False.elim ((Std.not_lt_of_ge h) h')) valid]
+  have houtput := congrArg
+    (fun xs => String.intercalate replacement (xs.map (fun x => x.toSlice.copy))) same
+  rw [intercalate_split actual replacement _ (Std.le_refl _),
+    intercalate_split valid replacement _ (Std.le_refl _)] at houtput
+  simp only [Slice.copy_slice_self, String.empty_append] at houtput
+  unfold String.replace String.Slice.replace
+  rw [← Std.Iter.foldl_toList]
+  change _ = output replacement steps
+  trans (ToForwardSearcher.toSearcher pattern s.toSlice).toList.foldl
+    (fun a step => a ++ chunk replacement step) ""
+  · congr 1
+    funext a step
+    cases step <;> simp [chunk, String.ToSlice.toSlice]
+  · rw [fold_chunks, String.empty_append, houtput]
+
+end Tile.Construction.Labels.StringReplaceCertificate
+
+
+
+end
+
+-- source: Tile.Checker.LocatedTree
+section
+
+set_option autoImplicit false
+
+namespace Tile.Checker
+
+namespace LocatedTree
+
+variable {D : Nat → Type} {α : Type}
+
+/-- Every rendered subtree has its intrinsic interval length. -/
+@[simp] theorem render_size (f : (i : Nat) → D i → α)
+    {lo n : Nat} (t : LocatedTree D lo n) : (render f t).size = n := by
+  cases t <;> rfl
+
+/-- Well-formed numeric sizes require no generated certificate: they follow
+by structural induction from the interval-indexed constructors. -/
+theorem render_wf (f : (i : Nat) → D i → α)
+    {lo n : Nat} (t : LocatedTree D lo n) : (render f t).wfB = true := by
+  induction t with
+  | leaf => rfl
+  | node l v r hl hr =>
+      simp [render, IndexTree.T.wfB, hl, hr]
+
+/-- A property proved for arbitrary descriptor constructors holds at the
+actual absolute lookup index. This gives exact preimage bounds when a
+distinguished descriptor constructor exists only at its prescribed index. -/
+theorem lookup_property (f : (i : Nat) → D i → α)
+    (P : Nat → α → Prop) (hf : ∀ i d, P i (f i d))
+    {lo n : Nat} (t : LocatedTree D lo n) {i : Nat} {x : α}
+    (h : (render f t).get? i = some x) : P (lo + i) x := by
+  induction t generalizing i with
+  | leaf => simp [render, IndexTree.T.get?] at h
+  | @node lo nl nr l v r hl hr =>
+      simp only [render, IndexTree.T.get?, render_size] at h
+      split_ifs at h with hlt heq
+      · exact hl h
+      · have hx : f (lo + nl) v = x := Option.some.inj h
+        subst x
+        simpa only [heq] using hf (lo + nl) v
+      · have hp := hr h
+        have hi : lo + nl + 1 + (i - nl - 1) = lo + i := by omega
+        simpa only [hi] using hp
+
+/-- Public arrays can be defined from the same rendered tree. This equation
+connects their actual Lean lookup to the structural lookup; no comparison
+with a historical literal array or external regression is a premise. -/
+theorem array_lookup_eq (f : (i : Nat) → D i → α)
+    {lo n : Nat} (t : LocatedTree D lo n) (i : Nat) :
+    (render f t).toList.toArray[i]? = (render f t).get? i := by
+  rw [List.getElem?_toArray]
+  exact ((render f t).get?_eq (render_wf f t) i).symm
+
+/-- Transfer a constructor property through the actual public array
+representation, retaining the absolute ordinal of the lookup. -/
+theorem array_lookup_property (f : (i : Nat) → D i → α)
+    (P : Nat → α → Prop) (hf : ∀ i d, P i (f i d))
+    {lo n : Nat} (t : LocatedTree D lo n) {i : Nat} {x : α}
+    (h : (render f t).toList.toArray[i]? = some x) : P (lo + i) x := by
+  rw [array_lookup_eq] at h
+  exact lookup_property f P hf t h
+
+end LocatedTree
+
+end Tile.Checker
+
+
+
+end
+
+-- source: Tile.Checker.CBPDescriptor
+section
+
+set_option autoImplicit false
+
+namespace Tile.Checker.CBPDescriptor
+
+/-- The CBP template namespace premise follows from the same constructors
+that establish the store-class alternatives. -/
+theorem Template.namespaced {odd : Bool} {i : Nat} (d : Template odd i) :
+    ∃ rest, (Template.render i d).2.2 = "c43-r1-BF0:" ++ rest := by
+  cases d with
+  | nonStore ar km h body =>
+      refine ⟨h.suffix ++ body, ?_⟩
+      simp only [Template.render, Head.text, String.append_assoc]
+      exact String.append_assoc.symm
+  | store role => exact ⟨role.body, rfl⟩
+
+/-- Namespace preservation also applies directly to the public arrays. -/
+theorem template_array_namespaced {odd : Bool} {n : Nat}
+    (t : LocatedTree (Template odd) 0 n) {i : Nat} {value : Nat × Bool × String}
+    (h : (t.render Template.render).toList.toArray[i]? = some value) :
+    ∃ rest, value.2.2 = "c43-r1-BF0:" ++ rest := by
+  exact LocatedTree.array_lookup_property Template.render
+    (fun _ value => ∃ rest, value.2.2 = "c43-r1-BF0:" ++ rest)
+    (fun _ d => d.namespaced) t h
+
+/-- Every private spelling is generated by one of the original allowed
+namespace forms. This theorem does not traverse a generated private array. -/
+theorem Private.namespaced (d : Private) :
+    (∃ rest, d.render = "c43-r1-BF0:" ++ rest) ∨
+    (∃ rest, d.render = "c43-r1-FUP0:" ++ rest) ∨
+    d.render = lftText false ∨ d.render = lftText true := by
+  cases d with
+  | nonStore h body =>
+      refine Or.inl ⟨h.suffix ++ body, ?_⟩
+      simp only [Private.render, Head.text, String.append_assoc]
+      exact String.append_assoc.symm
+  | fup body => exact Or.inr (Or.inl ⟨body, rfl⟩)
+  | lft odd => cases odd <;> simp [Private.render]
+
+/-- A public private-array lookup has an actual descriptor preimage. The
+consumer may eliminate its three constructors to recover both namespace and
+non-store-head alternatives, without ASCII assumptions on its payload. -/
+theorem private_array_descriptor {n : Nat}
+    (t : LocatedTree (fun _ => Private) 0 n) {i : Nat} {value : String}
+    (h : (t.render (fun _ d => d.render)).toList.toArray[i]? = some value) :
+    ∃ d : Private, value = d.render := by
+  exact LocatedTree.array_lookup_property (fun _ d => d.render)
+    (fun _ value => ∃ d : Private, value = d.render)
+    (fun _ d => ⟨d, rfl⟩) t h
+
+end Tile.Checker.CBPDescriptor
+
+
+
+end
+
+-- source: Tile.ATAM.Frontier
+section
+
+namespace Tile
+
+namespace ATAM
+
+variable {d : ℕ} {Label : Type*} [DecidableEq Label]
+
+variable [DecidableEq (Geometry.Position d)]
+
+omit [DecidableEq (Geometry.Position d)] in
+theorem mem_incomingTiles {S : System d Label} {u t : TileType d (GluePort Label)}
+    {e : Geometry.Direction d} :
+    t ∈ incomingTiles S u e ↔
+      t ∈ S.tileSet ∧ 0 < S.glue.interactionLaw.strength (t e.opposite) (u e) := by
+  simp [incomingTiles]
+
+variable [DecidableEq (TileType d (GluePort Label))]
+
+end ATAM
+
+end Tile
+
+
+
+end
+
+-- source: Tile.Checker.FiniteSingletonTraceCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Checker.FiniteSingletonTrace
+
+open Tile.ATAM
+
+open Tile.Checker.FiniteSeed
+
+variable {d : ℕ} {Label : Type*} [DecidableEq Label]
+
+namespace PortIndex
+
+variable (index : PortIndex d Label)
+
+end PortIndex
+
+namespace ExactSupport
+
+variable {S : System d Label} {st : S.State}
+
+variable {occupied : Finset (Geometry.Position d)}
+
+end ExactSupport
+
+namespace KernelSnapshot
+
+@[simp] theorem replay_nil (snapshot : KernelSnapshot d Label) :
+    replay snapshot [] = snapshot := rfl
+
+@[simp] theorem replay_cons (snapshot : KernelSnapshot d Label)
+    (row : SingletonRow d Label) (rest : List (SingletonRow d Label)) :
+    replay snapshot (row :: rest) = replay (advance snapshot row) rest := rfl
+
+end KernelSnapshot
+
+@[simp]
+theorem mem_directions (direction : Geometry.Direction d) :
+    direction ∈ directions d := by
+  rcases direction with ⟨axis, sign⟩
+  cases sign <;> simp [directions]
+
+namespace Move
+
+end Move
+
+namespace CertifiedTrace
+
+variable {S : System d Label} {start : S.State}
+
+variable {snapshot : KernelSnapshot d Label}
+
+variable {rows : List (SingletonRow d Label)}
+
+end CertifiedTrace
+
+end Tile.Checker.FiniteSingletonTrace
+
+
+
+end
+
+-- source: Tile.Construction.Family.Inventory
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Simulation
+
+attribute [instance] Tile.Construction.Family.Family.fintype
+
+namespace Family
+
+variable {Label : Type} [DecidableEq Label]
+
+set_option backward.isDefEq.respectTransparency false in
+theorem stock_ofFinset (T : Finset (PhysicalTile 3 Label)) : (ofFinset T).stock = T := by
+  ext t
+  simp only [stock, ofFinset, Finset.mem_image, Finset.mem_univ, true_and]
+  exact ⟨fun ⟨s, hs⟩ => hs ▸ s.2, fun ht => ⟨⟨t, ht⟩, rfl⟩⟩
+
+theorem stock_lift {Label₀ : Type} [DecidableEq Label₀] (ι : Label₀ → Label)
+    (F : Family Label₀) : (F.lift ι).stock = F.stock.image (GlueLift.liftTile ι) :=
+  stock_map _ F
+
+end Family
+
+attribute [instance] Tile.Construction.Family.Inventory.fintype
+
+end Tile.Construction.Family
+
+namespace Tile.Construction.Family.Inventory
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Simulation
+
+variable {Label : Type} [DecidableEq Label]
+
+theorem mem_fibre {I : Tile.Construction.Family.Inventory Label} {e : Direction 3}
+    {p : GluePort Label}
+    {t : PhysicalTile 3 Label} :
+    t ∈ I.fibre e p ↔ t ∈ I.stock ∧ t e = p :=
+  Finset.mem_filter
+
+/-- **Receivers are fibres**: in a system programmed on the inventory with positive
+strengths, the tiles admitted by the face `e` of `u` carrying label `l` are exactly the
+inventory's fibre at the opposite face and the same label. -/
+theorem incomingTiles_eq_fibre (I : Tile.Construction.Family.Inventory Label) (S : System 3 Label)
+    (hS : S.tileSet = I.stock) (hpos : ∀ g, 0 < S.glue.strength g)
+    (u : PhysicalTile 3 Label) (e : Direction 3) (l : Label) (hu : u e = some l) :
+    incomingTiles S u e = I.fibre e.opposite (some l) := by
+  ext t
+  rw [mem_incomingTiles, mem_fibre, hS, hu]
+  constructor
+  · rintro ⟨ht, hb⟩
+    have hb' : 0 < S.glue.bond (t e.opposite) (some l) := hb
+    obtain ⟨g, hg, hl, -⟩ := (GluePhysics.bond_pos_iff S.glue _ _).1 hb'
+    exact ⟨ht, by rw [hg, Option.some.inj hl]⟩
+  · rintro ⟨ht, he⟩
+    refine ⟨ht, ?_⟩
+    show 0 < S.glue.bond (t e.opposite) (some l)
+    exact (GluePhysics.bond_pos_iff S.glue _ _).2 ⟨l, he, rfl, hpos l⟩
+
+end Tile.Construction.Family.Inventory
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Choice
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Choice
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+variable {d : ℕ} {Label : Type*} [DecidableEq Label]
+
+namespace DeclRun
+
+variable {S : System d Label}
+
+end DeclRun
+
+namespace Driver
+
+variable (D : Driver d Label)
+
+set_option linter.unusedSectionVars false
+
+theorem origin_one : D.origin 1 = D.shift := by
+  funext i
+  simp [origin, Position.translate]
+
+theorem origin_apply (k : ℕ) (a : Fin d) : D.origin k a = (k : ℤ) * D.shift a := by
+  induction k with
+  | zero => simp [origin]
+  | succ k ih =>
+      simp only [origin, Position.translate_apply, ih]
+      push_cast
+      ring
+
+@[simp] theorem stations_cons (s : D.State) (σ : D.Sym) (w : List D.Sym) :
+    D.stations s (σ :: w) = (s, σ, w) :: D.stations (D.step s σ) w := rfl
+
+theorem Extent.hit (E : D.Extent) (j : ℕ) (hj : 1 ≤ j) (p q : Position d)
+    (hq : E.lo ≤ q E.axis ∧ q E.axis ≤ E.hi)
+    (hp : E.lo ≤ p E.axis ∧ p E.axis ≤ E.hi)
+    (heq : Position.translate (D.origin j) q = p) :
+    j = 1 ∧ q E.axis = E.hi ∧ p E.axis = E.lo := by
+  have hax := congrFun heq E.axis
+  rw [Position.translate_apply, D.origin_apply, E.shift_axis] at hax
+  obtain ⟨hlo, hhi⟩ := hq
+  obtain ⟨hp1, hp2⟩ := hp
+  have hpos := E.lo_lt_hi
+  rcases Nat.lt_or_ge j 2 with h2 | h2
+  · have hj1 : j = 1 := by omega
+    subst hj1
+    simp only [Nat.cast_one, one_mul] at hax
+    exact ⟨rfl, by omega, by omega⟩
+  · exfalso
+    have hmul : (2 : ℤ) * (E.hi - E.lo) ≤ (j : ℤ) * (E.hi - E.lo) := by
+      apply mul_le_mul_of_nonneg_right _ (by omega)
+      exact_mod_cast h2
+    have hneg : (j : ℤ) * (E.lo - E.hi) = -((j : ℤ) * (E.hi - E.lo)) := by ring
+    linarith [hmul, hax, hlo, hhi, hp1, hp2, hpos, hneg]
+
+theorem Extent.separated (E : D.Extent) :
+    ∀ j, 1 ≤ j → ∀ s σ s' σ', ∀ q ∈ D.template s σ, ∀ q' ∈ D.template s' σ',
+      Position.translate (D.origin j) q.1.1 ≠ q'.1.1 := by
+  intro j hj s σ s' σ' q hq q' hq' heq
+  obtain ⟨rfl, hqhi, hq'lo⟩ := Extent.hit D E j hj q'.1.1 q.1.1 (E.extent s σ q hq)
+    (E.extent s' σ' q' hq') heq
+  apply E.faces_apart _ (E.hi_face s σ q hq hqhi)
+  rw [← D.origin_one, heq]
+  exact E.lo_face s' σ' q' hq' hq'lo
+
+theorem Extent.exit_separated (E : D.Extent) :
+    ∀ j, 1 ≤ j → ∀ s σ s' σ', D.live s' σ' = true →
+      ∀ q ∈ D.template s σ, Position.translate (D.origin j) q.1.1 ≠ (D.exit s' σ' true).1 := by
+  intro j hj s σ s' σ' hlive q hq heq
+  obtain ⟨rfl, hqhi, hlo⟩ := Extent.hit D E j hj (D.exit s' σ' true).1 q.1.1 (E.extent s σ q hq)
+    (E.exit_extent s' σ' hlive) heq
+  apply E.faces_apart _ (E.hi_face s σ q hq hqhi)
+  rw [← D.origin_one, heq]
+  exact E.exit_lo s' σ' hlive hlo
+
+end Driver
+
+end Tile.Construction.Passes.Choice
+
+
+
+end
+
+-- source: Tile.Construction.Select.Base
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Choice
+
+namespace Data
+
+variable (D : Data)
+
+theorem complete_of_completeB (h : D.completeB = true) : D.Complete := by
+  unfold completeB at h
+  simp only [Bool.and_eq_true, List.all_eq_true] at h
+  obtain ⟨hs, he⟩ := h
+  constructor
+  · intro b bp x hx q c hc
+    have hbb : (b, bp) ∈ ([(false, false), (false, true), (true, false), (true, true)] :
+        List (Bool × Bool)) := by cases b <;> cases bp <;> simp
+    have := hs _ hbb x hx q (mem_directions q)
+    rw [hc] at this
+    simpa using this
+  · intro v hv q L hL
+    have := he v hv q (mem_directions q)
+    rw [hL] at this
+    simpa using this
+
+end Data
+
+theorem mem_selIndex_lookup (S : System 3 Label) (key : PortKey 3 Label) (v : PTile) :
+    v ∈ (selIndex S).lookup key ↔ v ∈ S.tileSet ∧ v key.1 = key.2 := by
+  unfold PortIndex.lookup
+  split_ifs with hk
+  · simp [selIndex]
+  · simp only [Finset.notMem_empty, false_iff, not_and]
+    intro hv hvk
+    apply hk
+    simp only [selIndex, Finset.mem_biUnion, Finset.mem_image, Finset.mem_univ, true_and]
+    exact ⟨v, hv, key.1, by rw [hvk]⟩
+
+/-- The receivers through `selIndex` of a labelled face. -/
+theorem mem_indexedIncoming (S : System 3 Label) (hS : S.glue = physics) (u : PTile)
+    (o : Direction 3) (L : Label) (hu : u o = some L) (v : PTile) :
+    v ∈ indexedIncoming S (selIndex S) u o ↔ v ∈ S.tileSet ∧ v o.opposite = some L := by
+  unfold indexedIncoming
+  rw [hu]
+  simp only [hS, physics, Nat.lt_irrefl, zero_lt_one, if_true]
+  exact mem_selIndex_lookup S _ v
+
+/-- `selIndex` is exact at every tile. -/
+theorem exactAt_selIndex (S : System 3 Label) (hS : S.glue = physics) (u : PTile) :
+    ExactAt S (selIndex S) u := by
+  intro o
+  ext v
+  rw [mem_incomingTiles]
+  cases hu : u o with
+  | none =>
+      simp [indexedIncoming, hu, GluePhysics.interactionLaw, GluePhysics.bond]
+  | some L =>
+      rw [mem_indexedIncoming S hS u o L hu]
+      simp only [hS, GluePhysics.interactionLaw, GluePhysics.bond_pos_iff, physics]
+      constructor
+      · rintro ⟨hv, hvo⟩
+        exact ⟨hv, L, hvo, rfl, zero_lt_one⟩
+      · rintro ⟨hv, L', h1, h2, -⟩
+        cases h2
+        exact ⟨hv, h1⟩
+
+namespace Data
+
+variable (D : Data)
+
+/-- **Who can receive a stock-class face.**  A tile of the system carrying a
+stock class `c` at `q` (not a launch label at `+z`) is a shape tile at some
+row whose slot is a site of `c`, or an extra tile with `q` an extra direction
+of `c`. -/
+theorem fibre_cases (S : System 3 Label) (hfor : D.Foreign S) (hC : D.Complete)
+    (v : PTile) (hv : v ∈ S.tileSet) (q : Direction 3) (c : ℕ) (vals : List ℕ)
+    (hq : v q = some (c, vals)) (hc : c < D.nClasses) (hnl : ¬ (q = zp ∧ c = D.launchClass)) :
+    (∃ r' ∈ D.rows, ∃ x ∈ D.slots r'.b r'.bp, v = D.tile x.2.1 r' ∧
+      ((r'.b, r'.bp, q, x.2.1, x.2.2) : Site) ∈ D.sitesOf c ∧
+      ∃ A', x.2.1.face q = some (c, A') ∧ A'.map (evalSel D.keyOf r') = vals) ∨
+    (v ∈ D.extras ∧ q ∈ D.extraDirs c) := by
+  rcases hfor v hv with hs | hf
+  · rcases (D.mem_stock v).1 hs with ⟨r', hr', x, hx, rfl⟩ | he
+    · left
+      rw [tile_apply] at hq
+      cases hface : x.2.1.face q with
+      | none => rw [hface] at hq; simp at hq
+      | some f =>
+          obtain ⟨c', A'⟩ := f
+          rw [hface] at hq
+          simp only [Option.map_some, Option.some.injEq, Prod.mk.injEq] at hq
+          obtain ⟨rfl, hvals⟩ := hq
+          have hcl : x.2.1.classAt q = some c' := by simp [Kind.classAt, hface]
+          exact ⟨r', hr', x, hx, rfl, (hC.slots _ _ x hx q c' hcl).2, A', hface, hvals⟩
+    · right
+      exact ⟨he, (hC.extras v he q (c, vals) hq).2⟩
+  · exact absurd (hf q (c, vals) hq hc) hnl
+
+theorem uniqueB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (o : Direction 3) (κ κ' : Kind) (h : D.uniqueB o κ κ' = true)
+    (r : Row) (hmem : D.tile κ' r ∈ S.tileSet) :
+    indexedIncoming S (selIndex S) (D.tile κ r) o = {D.tile κ' r} := by
+  unfold uniqueB at h
+  cases hf : κ.face o with
+  | none => rw [hf] at h; simp at h
+  | some f =>
+      obtain ⟨c, A⟩ := f
+      rw [hf] at h
+      simp only [Bool.and_eq_true, Bool.not_eq_true', Bool.and_eq_false_iff,
+        decide_eq_false_iff_not, decide_eq_true_eq, List.all_eq_true, Bool.or_eq_true ] at h
+      obtain ⟨⟨⟨⟨⟨hc, hnl⟩, hface'⟩, hsites⟩, hextra⟩, hclosed⟩ := h
+      have hu : D.tile κ r o = some (c, A.map (evalSel D.keyOf r)) := by
+        rw [tile_apply, hf]; rfl
+      ext v
+      rw [mem_indexedIncoming S hS _ o _ hu, Finset.mem_singleton]
+      constructor
+      · rintro ⟨hv, hvo⟩
+        have hnl' : ¬ (o.opposite = zp ∧ c = D.launchClass) := by
+          rintro ⟨h1, h2⟩; rcases hnl with h | h <;> exact h (by assumption)
+        rcases D.fibre_cases S hfor hC v hv o.opposite c _ hvo hc hnl' with
+          ⟨r', hr', x, hx, rfl, hsite, A', hA', hvals⟩ | ⟨-, hdir⟩
+        · have hk : x.2.1 = κ' := by simpa using hsites _ hsite
+          rw [hk] at hA' ⊢
+          rw [hface'] at hA'
+          simp only [Option.some.injEq, Prod.mk.injEq, true_and] at hA'
+          subst hA'
+          exact D.closedB_sound κ' A hclosed r r' hvals
+        · exact absurd hdir hextra
+      · rintro rfl
+        refine ⟨hmem, ?_⟩
+        rw [tile_apply, hface']
+        rfl
+
+/-- A row of the table is determined by `(s, b, bp)` when the options are told
+apart by the written bit. -/
+theorem row_eq_of_opts (hfun : D.OptsFun) (r r' : Row) (hr : r ∈ D.rows) (hr' : r' ∈ D.rows)
+    (hs : r'.s = r.s) (hb : r'.b = r.b) (hbp : r'.bp = r.bp) : r' = r := by
+  have h1 := ((D.mem_rows r).1 hr).2
+  have h2 := ((D.mem_rows r').1 hr').2
+  rw [hs, hb] at h2
+  have := List.inj_on_of_nodup_map (hfun r.s r.b) h2 h1 (by simpa using hbp)
+  simp only [Prod.mk.injEq] at this
+  cases r; cases r'
+  simp_all
+
+theorem uniqueRowB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (hfun : D.OptsFun) (b bp : Bool) (o : Direction 3) (κ κ' : Kind)
+    (h : D.uniqueRowB b bp o κ κ' = true) (r : Row) (hr : r ∈ D.rows) (hb : r.b = b)
+    (hbp : r.bp = bp) (hmem : D.tile κ' r ∈ S.tileSet) :
+    indexedIncoming S (selIndex S) (D.tile κ r) o = {D.tile κ' r} := by
+  unfold uniqueRowB at h
+  cases hf : κ.face o with
+  | none => rw [hf] at h; simp at h
+  | some f =>
+      obtain ⟨c, A⟩ := f
+      rw [hf] at h
+      simp only [Bool.and_eq_true, Bool.not_eq_true', Bool.and_eq_false_iff,
+        decide_eq_false_iff_not, decide_eq_true_eq, List.all_eq_true, Bool.or_eq_true] at h
+      obtain ⟨⟨⟨⟨⟨hc, hnl⟩, hface'⟩, hsA⟩, hsites⟩, hextra⟩ := h
+      have hu : D.tile κ r o = some (c, A.map (evalSel D.keyOf r)) := by
+        rw [tile_apply, hf]; rfl
+      ext v
+      rw [mem_indexedIncoming S hS _ o _ hu, Finset.mem_singleton]
+      constructor
+      · rintro ⟨hv, hvo⟩
+        have hnl' : ¬ (o.opposite = zp ∧ c = D.launchClass) := by
+          rintro ⟨h1, h2⟩; rcases hnl with h | h <;> exact h (by assumption)
+        rcases D.fibre_cases S hfor hC v hv o.opposite c _ hvo hc hnl' with
+          ⟨r', hr', x, hx, rfl, hsite, A', hA', hvals⟩ | ⟨-, hdir⟩
+        · rcases hsites _ hsite with hz | ⟨⟨hzb0, hzbp0⟩, hk0⟩
+          · exact absurd rfl hz
+          have hzb : r'.b = b := hzb0
+          have hzbp : r'.bp = bp := hzbp0
+          have hk : x.2.1 = κ' := hk0
+          rw [hk] at hA' ⊢
+          rw [hface'] at hA'
+          simp only [Option.some.injEq, Prod.mk.injEq, true_and] at hA'
+          subst hA'
+          have hsv : evalSel D.keyOf r' Sel.s = evalSel D.keyOf r Sel.s :=
+            (List.map_inj_left.mp hvals) Sel.s hsA
+          have := D.row_eq_of_opts hfun r r' hr hr' hsv (hzb.trans hb.symm)
+            (hzbp.trans hbp.symm)
+          rw [this]
+        · exact absurd hdir hextra
+      · rintro rfl
+        refine ⟨hmem, ?_⟩
+        rw [tile_apply, hface']
+        rfl
+
+theorem emptyB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (d : Direction 3) (κ : Kind) (h : D.emptyB d κ = true) (r : Row) :
+    indexedIncoming S (selIndex S) (D.tile κ r) d = ∅ := by
+  unfold emptyB at h
+  cases hf : κ.face d with
+  | none =>
+      have hu : D.tile κ r d = none := by rw [tile_apply, hf]; rfl
+      simp [indexedIncoming, hu]
+  | some f =>
+      obtain ⟨c, A⟩ := f
+      rw [hf] at h
+      simp only [Bool.and_eq_true, Bool.not_eq_true', Bool.and_eq_false_iff,
+        decide_eq_false_iff_not, decide_eq_true_eq, List.all_eq_true ] at h
+      obtain ⟨⟨⟨hc, hnl⟩, hsites⟩, hextra⟩ := h
+      have hu : D.tile κ r d = some (c, A.map (evalSel D.keyOf r)) := by
+        rw [tile_apply, hf]; rfl
+      ext v
+      rw [mem_indexedIncoming S hS _ d _ hu]
+      simp only [Finset.notMem_empty, iff_false, not_and]
+      intro hv hvo
+      have hnl' : ¬ (d.opposite = zp ∧ c = D.launchClass) := by
+        rintro ⟨h1, h2⟩; rcases hnl with h | h <;> exact h (by assumption)
+      rcases D.fibre_cases S hfor hC v hv d.opposite c _ hvo hc hnl' with
+        ⟨r', -, x, -, -, hsite, -⟩ | ⟨-, hdir⟩
+      · have hk := hsites _ hsite
+        simp at hk
+      · exact hextra hdir
+
+theorem othersB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (occ : List (Position 3)) (p : Position 3) (κ : Kind) (o : Direction 3)
+    (h : D.othersB occ p κ o = true) (r : Row) :
+    ∀ e, e ≠ o → nbr p e ∈ occ.toFinset ∨
+      indexedIncoming S (selIndex S) (D.tile κ r) e = ∅ := by
+  intro e he
+  have hh := List.all_eq_true.mp h e (mem_directions e)
+  simp only [Bool.or_eq_true, decide_eq_true_eq] at hh
+  rcases hh with (hh | hh) | hh
+  · exact absurd hh he
+  · exact Or.inl (List.mem_toFinset.mpr hh)
+  · exact Or.inr (D.emptyB_sound S hS hfor hC e κ hh r)
+
+theorem choiceB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (b : Bool) (o : Direction 3) (κ : Kind) (h : D.choiceB b o κ = true)
+    (r : Row) (hr : r ∈ D.rows)
+    (hmem : ∀ o' ∈ D.opts r.s b,
+      D.tile (D.choiceKind b o'.1) ⟨r.s, b, o'.1, o'.2⟩ ∈ S.tileSet) :
+    indexedIncoming S (selIndex S) (D.tile κ r) o = D.choiceTiles r.s b := by
+  unfold choiceB at h
+  cases hf : κ.face o with
+  | none => rw [hf] at h; simp at h
+  | some f =>
+      obtain ⟨c, A⟩ := f
+      rw [hf] at h
+      simp only [Bool.and_eq_true, Bool.not_eq_true', Bool.and_eq_false_iff,
+        decide_eq_false_iff_not, decide_eq_true_eq, List.all_eq_true, Bool.or_eq_true ] at h
+      obtain ⟨⟨⟨⟨⟨⟨hA, hc⟩, hnl⟩, hsites⟩, hextra⟩, hf0⟩, hf1⟩ := h
+      subst hA
+      have hu : D.tile κ r o = some (c, [r.s]) := by
+        rw [tile_apply, hf]; rfl
+      ext v
+      rw [mem_indexedIncoming S hS _ o _ hu]
+      simp only [choiceTiles, List.mem_toFinset, List.mem_map]
+      constructor
+      · rintro ⟨hv, hvo⟩
+        have hnl' : ¬ (o.opposite = zp ∧ c = D.launchClass) := by
+          rintro ⟨h1, h2⟩; rcases hnl with h | h <;> exact h (by assumption)
+        rcases D.fibre_cases S hfor hC v hv o.opposite c _ hvo hc hnl' with
+          ⟨r', hr', x, hx, rfl, hsite, A', hA', hvals⟩ | ⟨-, hdir⟩
+        · have hk : r'.b = b ∧ x.2.1 = D.choiceKind r'.b r'.bp := by
+            simpa using hsites _ hsite
+          obtain ⟨hb, hkind⟩ := hk
+          subst hb
+          have hface := hA'
+          rw [hkind] at hface
+          have hcases : A' = [Sel.s] := by
+            cases hbp : r'.bp
+            · rw [hbp, hf0] at hface
+              simp only [Option.some.injEq, Prod.mk.injEq, true_and] at hface
+              exact hface.symm
+            · rw [hbp, hf1] at hface
+              simp only [Option.some.injEq, Prod.mk.injEq, true_and] at hface
+              exact hface.symm
+          subst hcases
+          simp only [List.map_cons, List.map_nil, evalSel, List.cons.injEq, and_true] at hvals
+          have hopt := ((D.mem_rows r').1 hr').2
+          refine ⟨(r'.bp, r'.t), ?_, ?_⟩
+          · rw [← hvals]; exact hopt
+          · rw [hkind]
+            obtain ⟨s', b', bp', t'⟩ := r'
+            simp only at hvals ⊢
+            subst hvals
+            rfl
+        · exact absurd hdir hextra
+      · rintro ⟨o', ho', rfl⟩
+        refine ⟨hmem o' ho', ?_⟩
+        rw [tile_apply]
+        cases hbp : o'.1
+        · rw [hf0]; rfl
+        · rw [hf1]; rfl
+
+theorem zm_eq_opposite_zp : zp.opposite = zm := rfl
+
+theorem ym_eq_opposite_yp : yp.opposite = ym := rfl
+
+theorem exitLUB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (κ : Kind) (h : D.exitLUB κ = true) (r : Row)
+    (hmem : D.luTile r.t ∈ S.tileSet) :
+    indexedIncoming S (selIndex S) (D.tile κ r) zp = {D.luTile r.t} := by
+  unfold exitLUB at h
+  simp only [Bool.and_eq_true, Bool.not_eq_true', decide_eq_true_eq, List.all_eq_true,
+    Bool.or_eq_true, decide_eq_false_iff_not] at h
+  obtain ⟨⟨⟨⟨⟨hf, hc⟩, hsites⟩, hextra⟩, hlu⟩, hclosed⟩ := h
+  have hu : D.tile κ r zp = some (D.launchClass, [r.t]) := by
+    rw [tile_apply, hf]; rfl
+  ext v
+  rw [mem_indexedIncoming S hS _ zp _ hu, Finset.mem_singleton, zm_eq_opposite_zp]
+  constructor
+  · rintro ⟨hv, hvo⟩
+    have hnl : ¬ (zm = zp ∧ D.launchClass = D.launchClass) := by
+      rintro ⟨h1, -⟩; exact absurd h1 (by decide)
+    rcases D.fibre_cases S hfor hC v hv zm D.launchClass _ hvo hc hnl with
+      ⟨r', hr', x, hx, rfl, hsite, A', hA', hvals⟩ | ⟨-, hdir⟩
+    · have hk : x.2.1 = D.luKind := by simpa using hsites _ hsite
+      rw [hk] at hA' ⊢
+      rw [hlu] at hA'
+      simp only [Option.some.injEq, Prod.mk.injEq, true_and] at hA'
+      subst hA'
+      unfold luTile
+      apply D.closedB_sound D.luKind [Sel.s] hclosed
+      simpa [evalSel] using hvals
+    · exact absurd hdir hextra
+  · rintro rfl
+    refine ⟨hmem, ?_⟩
+    unfold luTile
+    rw [tile_apply, hlu]
+    rfl
+
+theorem exitHeadB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (κ : Kind) (h : D.exitHeadB κ = true) (r : Row)
+    (hlive : D.keyOf r.t ∈ D.liveKeys) (hextras : ∀ v ∈ D.extras, v ∈ S.tileSet) :
+    indexedIncoming S (selIndex S) (D.tile κ r) yp = {D.head (D.keyOf r.t)} := by
+  unfold exitHeadB at h
+  simp only [Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true, Bool.not_eq_true',
+    decide_eq_false_iff_not] at h
+  obtain ⟨⟨⟨hf, hc⟩, hsites⟩, hheads⟩ := h
+  have hk := hheads _ hlive
+  have hu : D.tile κ r yp = some (D.resetClass, [D.keyOf r.t]) := by
+    rw [tile_apply, hf]; rfl
+  ext v
+  rw [mem_indexedIncoming S hS _ yp _ hu, Finset.mem_singleton, ym_eq_opposite_yp]
+  constructor
+  · rintro ⟨hv, hvo⟩
+    have hnl : ¬ (ym = zp ∧ D.resetClass = D.launchClass) := by
+      rintro ⟨h1, -⟩; exact absurd h1 (by decide)
+    rcases D.fibre_cases S hfor hC v hv ym D.resetClass _ hvo hc hnl with
+      ⟨r', -, x, -, -, hsite, -⟩ | ⟨hve, -⟩
+    · exact absurd rfl (hsites _ hsite)
+    · have hmemf : v ∈ D.extras.filter
+          fun v => decide (v ym = some (D.resetClass, [D.keyOf r.t])) :=
+        List.mem_filter.mpr ⟨hve, by simpa using hvo⟩
+      rw [hk] at hmemf
+      simpa using hmemf
+  · rintro rfl
+    have hmemf : D.head (D.keyOf r.t) ∈
+        D.extras.filter fun v => decide (v ym = some (D.resetClass, [D.keyOf r.t])) := by
+      rw [hk]; simp
+    obtain ⟨hve, hvo⟩ := List.mem_filter.mp hmemf
+    exact ⟨hextras _ hve, by simpa using hvo⟩
+
+theorem routeB_sound (S : System 3 Label) (hS : S.glue = physics) (hfor : D.Foreign S)
+    (hC : D.Complete) (hfun : D.OptsFun) (b bp final : Bool) (r : Row) (hr : r ∈ D.rows)
+    (hb : r.b = b) (hbp : r.bp = bp) (alt : Option PTile)
+    (hstock : D.stock ⊆ S.tileSet)
+    (hmemc : ∀ o' ∈ D.opts r.s b,
+      D.tile (D.choiceKind b o'.1) ⟨r.s, b, o'.1, o'.2⟩ ∈ S.tileSet)
+    (hexit : final = true → D.keyOf r.t ∈ D.liveKeys)
+    (hlu : final = false → D.luTile r.t ∈ S.tileSet) :
+    ∀ (l : List Slot) (occ : List (Position 3)),
+      (∀ x ∈ l, D.tile x.2.1 r ∈ S.tileSet) →
+      (∀ x ∈ l, x.2.2 = Mode.choice →
+        Entry.tiles ((x.1, D.tile x.2.1 r), alt) = D.choiceTiles r.s b) →
+      D.routeB b bp final occ l = true → ∀ last, l.getLast? = some last →
+      RouteOKC S (selIndex S) occ.toFinset
+        (l.map (D.slotEntry r alt) ++ [(D.exitMove final last.1 r, none)]) := by
+  intro l
+  induction l with
+  | nil => intro occ _ _ h; simp [routeB] at h
+  | cons x rest ih =>
+      intro occ hmem hopt h last hlast
+      cases rest with
+      | nil =>
+          simp only [List.getLast?_singleton, Option.some.injEq] at hlast
+          subst hlast
+          simp only [routeB, Bool.and_eq_true, decide_eq_true_eq] at h
+          obtain ⟨⟨hfresh, hexitB⟩, hothers⟩ := h
+          simp only [List.map_cons, List.map_nil, List.cons_append, List.nil_append, RouteOKC,
+            and_true]
+          refine ⟨if final then yp else zp, ?_⟩
+          refine ⟨?_, ?_, ?_, ?_⟩
+          · cases final <;> rfl
+          · cases final <;> simpa [exitMove, slotEntry] using hfresh
+          · cases final with
+            | false =>
+                rw [if_neg (by decide)] at hexitB
+                exact D.exitLUB_sound S hS hfor hC x.2.1 hexitB r (hlu rfl)
+            | true =>
+                rw [if_pos rfl] at hexitB
+                exact D.exitHeadB_sound S hS hfor hC x.2.1 hexitB r (hexit rfl)
+                  (fun v hv => hstock ((D.mem_stock v).2 (Or.inr hv)))
+          · exact D.othersB_sound S hS hfor hC occ x.1 x.2.1 _ hothers r
+      | cons y rest' =>
+          have hlast' : (y :: rest').getLast? = some last := by
+            simpa [List.getLast?_cons_cons] using hlast
+          simp only [routeB, Bool.and_eq_true, decide_eq_true_eq] at h
+          obtain ⟨⟨⟨⟨hpos, hfresh⟩, hrecv⟩, hothers⟩, hrest⟩ := h
+          simp only [List.map_cons, List.cons_append, RouteOKC]
+          refine ⟨⟨routeDirection x.1 y.1, hpos, ?_, ?_, ?_⟩, ?_⟩
+          · simpa [slotEntry] using hfresh
+          · show indexedIncoming S (selIndex S) (D.tile x.2.1 r) _ =
+              Entry.tiles (D.slotEntry r alt y)
+            cases hm : y.2.2 with
+            | plain =>
+                rw [hm, Bool.or_eq_true] at hrecv
+                have hy := hmem y (by simp)
+                rcases hrecv with hrecv | hrecv
+                · rw [D.uniqueB_sound S hS hfor hC _ x.2.1 y.2.1 hrecv r hy]
+                  simp [slotEntry, hm, Entry.tiles]
+                · rw [D.uniqueRowB_sound S hS hfor hC hfun b bp _ x.2.1 y.2.1 hrecv r hr hb hbp hy]
+                  simp [slotEntry, hm, Entry.tiles]
+            | choice =>
+                rw [hm] at hrecv
+                rw [D.choiceB_sound S hS hfor hC b _ x.2.1 hrecv r hr hmemc]
+                have := hopt y (by simp) hm
+                rw [show D.slotEntry r alt y = ((y.1, D.tile y.2.1 r), alt) by
+                  simp [slotEntry, hm]]
+                exact this.symm
+          · exact D.othersB_sound S hS hfor hC occ x.1 x.2.1 _ hothers r
+          · have := ih (x.1 :: occ) (fun z hz => hmem z (List.mem_cons_of_mem _ hz))
+              (fun z hz => hopt z (List.mem_cons_of_mem _ hz)) hrest last hlast'
+            simpa [List.toFinset_cons, slotEntry] using this
+
+end Data
+
+end Tile.Construction.Select.Select
+
+
+
+end
+
+-- source: Tile.Construction.Family.SelectKeyedRoute
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.SelectKeyedRoute
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+/-- Nonblank faces of a serial cell have one of its two endpoint provenances. -/
+theorem serial_elim (a b : Direction 3 × Port) (d : Direction 3) (p : Port)
+    (h : serial a b d = some p) :
+    (d = a.1 ∧ p = a.2) ∨ (d = b.1 ∧ p = b.2) := by
+  unfold serial at h
+  split_ifs at h with ha hb
+  · exact Or.inl ⟨ha, (Option.some.inj h).symm⟩
+  · exact Or.inr ⟨hb, (Option.some.inj h).symm⟩
+
+/-- Source faces obey the grammar by endpoint provenance, without a stock scan. -/
+theorem sourceFaces_portFace (r : Role) (d : Direction 3) (p : Port)
+    (h : sourceFaces r d = some p) : PortFace d p := by
+  cases r with
+  | tailRest i =>
+    rcases serial_elim _ _ _ _ h with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩
+    · simp [PortFace]
+    · unfold outgoing
+      split_ifs <;> simp [PortFace]
+  | lower ph i =>
+    rcases serial_elim _ _ _ _ h with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩
+    · unfold incoming
+      split_ifs <;> simp [PortFace]
+    · unfold outgoing
+      split_ifs <;> simp [PortFace]
+  | west i =>
+    rcases serial_elim _ _ _ _ h with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩
+    · unfold incoming
+      split_ifs <;> simp [PortFace, Direction.opposite, AxisSign.opposite]
+    · unfold outgoing
+      split_ifs <;> simp [PortFace]
+  | head i =>
+    rcases serial_elim _ _ _ _ h with ⟨rfl, rfl⟩ | ⟨rfl, rfl⟩
+    · unfold incoming
+      split_ifs <;> simp [PortFace]
+    · unfold outgoing
+      split_ifs <;> simp [PortFace]
+  | tailFork | middleFork =>
+    simp only [sourceFaces] at h
+    split_ifs at h <;> simp only [Option.some.injEq] at h
+    all_goals subst p; simp_all [PortFace]
+
+/-- All source-family faces satisfy the direct grammar. -/
+theorem stringFamily_faceLabelsIn (side : Fin 4) :
+    (stringFamily side).FaceLabelsIn (baseAllows side) := by
+  intro i d s h
+  obtain ⟨p, hp, hs⟩ := Option.map_eq_some_iff.mp h
+  exact ⟨i.parity, i.key, p, sourceFaces_portFace i.role d p hp, hs⟩
+
+end Tile.Construction.Family.SelectKeyedRoute
+
+
+
+end
+
+-- source: Tile.Construction.Select.Select
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Choice
+
+namespace Data
+
+variable (D : Data)
+
+variable {D}
+
+/-- The options of every source are told apart by the written bit. -/
+theorem WF.optsFun_prop (hW : D.WF) : D.OptsFun := by
+  intro s b
+  unfold Data.opts
+  rw [List.getD_eq_getElem?_getD]
+  cases h : D.optTable[2 * s + b.toNat]? with
+  | none => simp
+  | some l =>
+      obtain ⟨hi, hl⟩ := List.getElem?_eq_some_iff.mp h
+      have hmem : l ∈ D.optTable := hl ▸ List.getElem_mem hi
+      have := List.all_eq_true.mp hW.optsFun l hmem
+      simpa using this
+
+theorem WF.pick_lt (hW : D.WF) (s : ℕ) (hs : s < D.n) (b a : Bool) :
+    (D.pick s b a).2 < D.n :=
+  (hW.opts_prop s hs b).2.2 _ (hW.pick_mem s hs b a)
+
+theorem WF.slot_mem_stock (hW : D.WF) (s : ℕ) (hs : s < D.n) (b a : Bool) (x : Slot)
+    (hx : x ∈ D.slots b (D.pick s b a).1) :
+    D.tile x.2.1 (D.rowOf s b a) ∈ D.stock :=
+  D.tile_mem_stock _ (hW.rowOf_mem s hs b a) x hx
+
+/-- The entry set of the choice cell is the set of option tiles. -/
+theorem WF.choice_tiles (hW : D.WF) (s : ℕ) (hs : s < D.n) (b a : Bool) (x : Slot)
+    (hx : x ∈ D.slots b (D.pick s b a).1) (hc : x.2.2 = Mode.choice) :
+    Entry.tiles ((x.1, D.tile x.2.1 (D.rowOf s b a)), D.altOf s b a) = D.choiceTiles s b := by
+  have hk : x.2.1 = D.choiceKind b (D.pick s b a).1 := by
+    have := List.all_eq_true.mp (hW.choice b (D.pick s b a).1) x hx
+    simpa [hc] using this
+  rw [hk]
+  unfold choiceTiles altOf rowOf pick
+  rcases hW.opts_cases s hs b with ⟨o, ho⟩ | ⟨o₀, o₁, ho⟩
+  · rw [ho]; cases a <;> simp [Entry.tiles]
+  · rw [ho]
+    cases a <;> simp [Entry.tiles] <;> exact Finset.pair_comm _ _
+
+theorem driver_step_val (hW : D.WF) (s : Fin D.n) (σ : Bool × Bool) :
+    (D.driver.step s σ).val = (D.pick s σ.1 σ.2).2 := by
+  show (if h : (D.pick s σ.1 σ.2).2 < D.n then (⟨_, h⟩ : Fin D.n) else s).val = _
+  rw [dif_pos (hW.pick_lt s s.isLt σ.1 σ.2)]
+
+theorem carried_union_parent (b final : Bool) :
+    ({readGuard b, exitGuard final} ∪ {pos (-1) 1 0} : Finset (Position 3)) =
+      (occList b final).toFinset := by
+  ext p
+  simp only [Finset.mem_union, Finset.mem_insert, Finset.mem_singleton, occList,
+    List.toFinset_cons, List.toFinset_nil, insert_empty_eq]
+  tauto
+
+theorem template_positions (s : Fin D.n) (σ : Bool × Bool) :
+    ((D.driver.template s σ).map fun e => e.1.1) =
+      (D.slots σ.1 (D.pick s σ.1 σ.2).1).map Prod.fst := by
+  show ((D.slots σ.1 _).map (D.slotEntry _ _)).map (fun e => e.1.1) = _
+  rw [List.map_map]
+  rfl
+
+/-- **The SELECT driver owes only its checked shapes.**  In every
+temperature-one system containing the stock whose other tiles are foreign,
+every obligation of the generic pass theorem with declared choices holds. -/
+theorem driver_obligations (hW : D.WF) (S : System 3 Label) (hS : S.glue = physics)
+    (hstock : D.stock ⊆ S.tileSet) (hfor : D.Foreign S) :
+    D.driver.Obligations S (selIndex S) where
+  head_first := by
+    intro s σ
+    show ((D.slots σ.1 _).map (D.slotEntry _ _)).head? = some ((pos (-1) 1 1, D.luTile s), none)
+    rw [List.head?_map, hW.head]
+    simp [slotEntry, hW.tile_lu, rowOf]
+  nodup := by
+    intro s σ final _
+    rw [template_positions]
+    show ((D.slots σ.1 _).map Prod.fst ++ [(D.exitMove final (pos 31 1 0) _).1]).Nodup
+    rw [exitMove_fst]
+    exact hW.nodup _ _ _
+  route := by
+    intro s σ final hlive
+    obtain ⟨b, a⟩ := σ
+    have hs := s.isLt
+    have hr := hW.rowOf_mem s hs b a
+    have hroute := D.routeB_sound S hS hfor (D.complete_of_completeB hW.complete)
+      hW.optsFun_prop b (D.pick s b a).1 final (D.rowOf s b a) hr rfl rfl (D.altOf s b a) hstock
+      (by
+        intro o' ho'
+        apply hstock
+        have hr' : (⟨s, b, o'.1, o'.2⟩ : Row) ∈ D.rows := (D.mem_rows _).2 ⟨hs, ho'⟩
+        obtain ⟨x, hx, hxk⟩ := List.any_eq_true.mp (hW.choiceMem b o'.1)
+        have := D.tile_mem_stock _ hr' x hx
+        simp only [decide_eq_true_eq] at hxk
+        rwa [hxk] at this)
+      (by
+        intro hf
+        have := hlive hf
+        simpa [driver, rowOf] using this)
+      (by
+        intro _
+        apply hstock
+        exact hW.luTile_mem _ (hW.pick_lt s hs b a))
+      (D.slots b (D.pick s b a).1) (occList b final)
+      (fun x hx => hstock (hW.slot_mem_stock s hs b a x hx))
+      (fun x hx hc => hW.choice_tiles s hs b a x hx hc)
+      (hW.routes b (D.pick s b a).1 final)
+    obtain ⟨last, hlast⟩ : ∃ last, (D.slots b (D.pick s b a).1).getLast? = some last := by
+      have := hW.last b (D.pick s b a).1
+      cases h : (D.slots b (D.pick s b a).1).getLast? with
+      | none => rw [h] at this; simp at this
+      | some l => exact ⟨l, rfl⟩
+    have hlastpos : last.1 = pos 31 1 0 := by
+      have := hW.last b (D.pick s b a).1
+      rw [hlast] at this
+      simpa using this
+    have h := hroute last hlast
+    rw [hlastpos] at h
+    show RouteOKC S (selIndex S) ({readGuard b, exitGuard final} ∪ {pos (-1) 1 0}) _
+    rw [carried_union_parent]
+    exact h
+  exit_nonfinal := by
+    intro s σ σ'
+    show (pos (-1) 1 1, D.luTile (D.driver.step s σ).val) =
+      (Position.translate (pos (-32) 0 0) (nbr (pos 31 1 0) zp), D.luTile (D.pick s σ.1 σ.2).2)
+    rw [driver_step_val hW]
+    congr 1
+    decide
+  parent_produced := by
+    intro s σ σ' final p hp
+    simp only [driver, Finset.mem_singleton] at hp
+    subst hp
+    obtain ⟨last, hlast⟩ : ∃ last, (D.slots σ.1 (D.pick s σ.1 σ.2).1).getLast? = some last := by
+      have := hW.last σ.1 (D.pick s σ.1 σ.2).1
+      cases h : (D.slots σ.1 (D.pick s σ.1 σ.2).1).getLast? with
+      | none => rw [h] at this; simp at this
+      | some l => exact ⟨l, rfl⟩
+    have hlastpos : last.1 = pos 31 1 0 := by
+      have := hW.last σ.1 (D.pick s σ.1 σ.2).1
+      rw [hlast] at this
+      simpa using this
+    refine ⟨D.slotEntry (D.rowOf s σ.1 σ.2) (D.altOf s σ.1 σ.2) last,
+      List.mem_map.mpr ⟨last, List.mem_of_getLast? hlast, rfl⟩, ?_⟩
+    show pos (-1) 1 0 = Position.translate (pos (-32) 0 0) last.1
+    rw [hlastpos]
+    decide
+  separated := (selectExtent hW).separated
+  exit_separated := (selectExtent hW).exit_separated
+  exact := fun _ _ _ _ => exactAt_selIndex S hS _
+
+end Data
+
+end Tile.Construction.Select.Select
+
+
+
+end
+
+-- source: Tile.Construction.Family.SelectSpelling
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.SelectSpelling
+
+open Tile.Checker (LocatedTree)
+
+open Tile.Checker.CBPDescriptor (Template Private)
+
+open Tile.Construction.Select.Select
+
+open Tile.Construction.Native.CommonSelectSourceDecoder (StateName)
+
+/-- The size of the positive order, from its rule (`Tile.Construction.Family.DecimalOrderWeight.filter_length`): the decimal
+order lists `1, …, 2903` once each, and the four unused numbers are removed. -/
+theorem stationPositiveQOrder_size : stationPositiveQOrder.size = 2899 := by
+  have h := Tile.Construction.Family.DecimalOrderWeight.filter_length decimalOrderFrom
+    (fun _ _ => by simp only [decimalOrderFrom]) (fun _ _ _ => by simp only [decimalOrderFrom])
+    2903 (by omega) 1314 2549 2701 2841 (by omega) (by omega) (by omega) (by omega) (by omega)
+  simp only [stationPositiveQOrder, usedQOrder, decimalOrder, unusedQ, List.size_toArray,
+    List.length_map]
+  exact h
+
+theorem stationStateNames_size : stationStateNames.size = 2904 := by
+  simp [stationStateNames, stationPositiveQOrder_size]
+
+end Tile.Construction.Family.SelectSpelling
+
+
+
+end
+
+-- source: Tile.Construction.Select.StoreSpellingGrammar
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.StoreSpelling
+
+/-- Reading one entry out of a passed `allIdx` check. -/
+theorem allIdx_get {α : Type} (f : Nat → α → Bool) :
+    ∀ (n : Nat) (l : List α) (i : Nat) (x : α), allIdx f n l = true → l[i]? = some x →
+      f (n + i) x = true
+  | _, [], _, _, _, h => by simp at h
+  | n, y :: ys, 0, x, hl, h => by
+      simp only [allIdx, Bool.and_eq_true] at hl
+      simp only [List.getElem?_cons_zero, Option.some.injEq] at h
+      subst h
+      simpa using hl.1
+  | n, y :: ys, i + 1, x, hl, h => by
+      simp only [allIdx, Bool.and_eq_true] at hl
+      have := allIdx_get f (n + 1) ys i x hl.2 (by simpa using h)
+      rwa [show n + 1 + i = n + (i + 1) by omega] at this
+
+end Tile.Construction.Select.StoreSpelling
+
+
+
+end
+
+-- source: Tile.Construction.Select.Transfer
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.TraceTable
+
+open Tile.Construction.Select.Select
+
+end Tile.Construction.Select.TraceTable
+
+namespace Tile.Construction.Select.Select
+
+open Tile.Construction.Passes.Out.CarriedWord
+
+namespace Data
+
+section WithTable
+
+variable (D : Data) (kt : List ℕ) (ot : List (List (Bool × ℕ)))
+
+theorem withTable_slots : (D.withTable kt ot).slots = D.slots := rfl
+
+theorem withTable_extras : (D.withTable kt ot).extras = D.extras := rfl
+
+end WithTable
+
+namespace TablesAgree
+
+variable {R : List ℕ} {D E : Data}
+
+section Scan
+
+variable {σ : Type} [DecidableEq σ]
+
+end Scan
+
+end TablesAgree
+
+end Data
+
+end Tile.Construction.Select.Select
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Cbp.DescriptorFacts
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Cbp
+
+open Tile.Construction.Family.SelectSpelling Tile.Checker.CBPDescriptor
+
+end Tile.Construction.Passes.Cbp
+
+namespace Tile.Construction.Select.StoreSpelling
+
+open Tile.Construction.Family.SelectSpelling Tile.Checker.CBPDescriptor
+
+end Tile.Construction.Select.StoreSpelling
+
+namespace Tile.Construction.Passes.Cbp.DescriptorFacts
+
+open Tile.Construction.Family.SelectSpelling Tile.Checker.CBPDescriptor
+
+/-- Both original quantified obligations follow from the shared descriptor
+constructors and actual public-array lookups. -/
+theorem cbpCodebookNamespaced : CBPCodebookNamespaced := by
+  constructor
+  · intro odd i value h
+    cases odd
+    · exact template_array_namespaced evenTemplatesDescTree h
+    · exact template_array_namespaced oddTemplatesDescTree h
+  · intro odd i value h
+    have hd : ∃ descriptor : Private, value = descriptor.render := by
+      cases odd
+      · exact private_array_descriptor evenPrivateDescTree h
+      · exact private_array_descriptor oddPrivateDescTree h
+    obtain ⟨descriptor, rfl⟩ := hd
+    exact descriptor.namespaced
+
+end Tile.Construction.Passes.Cbp.DescriptorFacts
+
+
+
+end
+
+-- source: Tile.Construction.Select.ReachTable
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.ReachTable
+
+open Tile.Construction.Select.Select
+
+/-- A row of `D` comes from an option of its source state. -/
+theorem row_opt (D : Data) (r : Row) (hr : r ∈ D.rows) :
+    ∃ o ∈ D.opts r.s r.b, r.t = o.2 := by
+  unfold Data.rows at hr
+  simp only [List.mem_flatMap, List.mem_range, List.mem_map, List.mem_cons,
+    List.not_mem_nil, or_false] at hr
+  obtain ⟨s, -, b, -, o, ho, rfl⟩ := hr
+  exact ⟨o, ho, rfl⟩
+
+theorem slots_BF1e : BF1e.data.slots = BF.data.slots := show BF.slots = BF.slots from rfl
+
+theorem slots_BF2e : BF2e.data.slots = BF.data.slots := show BF.slots = BF.slots from rfl
+
+theorem slots_BF3e : BF3e.data.slots = BF.data.slots := show BF.slots = BF.slots from rfl
+
+theorem keyTable_BF1e : BF1e.data.keyTable = BF.data.keyTable :=
+  show BF.keyTable = BF.keyTable from rfl
+
+theorem keyTable_BF2e : BF2e.data.keyTable = BF.data.keyTable :=
+  show BF.keyTable = BF.keyTable from rfl
+
+theorem keyTable_BF3e : BF3e.data.keyTable = BF.data.keyTable :=
+  show BF.keyTable = BF.keyTable from rfl
+
+theorem n_BF1e : BF1e.data.n = BF.data.n := show 2904 = 2904 from rfl
+
+theorem n_BF2e : BF2e.data.n = BF.data.n := show 2904 = 2904 from rfl
+
+theorem n_BF3e : BF3e.data.n = BF.data.n := show 2904 = 2904 from rfl
+
+theorem extras_BF1e : BF1e.data.extras = BF.data.extras := by
+  simp only [BF1e.data, BF.data, BF1e.extras, BF.extras, BF1e.guardTile, BF.guardTile,
+    BF1e.headALIGN, BF.headALIGN, BF1e.headPACE, BF.headPACE, BF1e.headFUP, BF.headFUP,
+    BF1e.headbterm, BF.headbterm]
+
+theorem extras_BF2e : BF2e.data.extras = BF.data.extras := by
+  simp only [BF2e.data, BF.data, BF2e.extras, BF.extras, BF2e.guardTile, BF.guardTile,
+    BF2e.headALIGN, BF.headALIGN, BF2e.headPACE, BF.headPACE, BF2e.headFUP, BF.headFUP,
+    BF2e.headbterm, BF.headbterm]
+
+theorem extras_BF3e : BF3e.data.extras = BF.data.extras := by
+  simp only [BF3e.data, BF.data, BF3e.extras, BF.extras, BF3e.guardTile, BF.guardTile,
+    BF3e.headALIGN, BF.headALIGN, BF3e.headPACE, BF.headPACE, BF3e.headFUP, BF.headFUP,
+    BF3e.headbterm, BF.headbterm]
+
+theorem optTable_BF1e : BF1e.data.optTable = BFSide.optTable BF.data.optTable 1 :=
+  show BFSide.optTable BF.optTable 1 = BFSide.optTable BF.optTable 1 from rfl
+
+theorem optTable_BF2e : BF2e.data.optTable = BFSide.optTable BF.data.optTable 2 :=
+  show BFSide.optTable BF.optTable 2 = BFSide.optTable BF.optTable 2 from rfl
+
+theorem optTable_BF3e : BF3e.data.optTable = BFSide.optTable BF.data.optTable 3 :=
+  show BFSide.optTable BF.optTable 3 = BFSide.optTable BF.optTable 3 from rfl
+
+/-- A row property survives an overwrite when it holds for the new row. -/
+theorem optRows_all_set (p : List (Bool × ℕ) → Bool) (t : List (List (Bool × ℕ)))
+    (index : ℕ) (row : List (Bool × ℕ)) (ht : t.all p = true) (hr : p row = true) :
+    (t.set index row).all p = true := by
+  induction t generalizing index with
+  | nil => simp
+  | cons head tail ih =>
+      simp only [List.all_cons, Bool.and_eq_true] at ht
+      cases index with
+      | zero =>
+          change (row :: tail).all p = true
+          simpa only [List.all_cons, Bool.and_eq_true] using And.intro hr ht.2
+      | succ index =>
+          change (head :: tail.set index row).all p = true
+          simpa only [List.all_cons, Bool.and_eq_true] using
+            And.intro ht.1 (ih index ht.2)
+
+/-- Overwrites preserve a row property that every replacement row has. -/
+theorem optRows_setRows_all (p : List (Bool × ℕ) → Bool)
+    (t : List (List (Bool × ℕ))) (rows : List (ℕ × List (Bool × ℕ)))
+    (ht : t.all p = true) (hr : rows.all (fun row => p row.2) = true) :
+    (BFSide.setRows t rows).all p = true := by
+  induction rows generalizing t with
+  | nil => exact ht
+  | cons row rows ih =>
+      simp only [List.all_cons, Bool.and_eq_true] at hr
+      change (BFSide.setRows (t.set row.1 row.2) rows).all p = true
+      exact ih _ (optRows_all_set p t row.1 row.2 ht hr.1) hr.2
+
+/-- The side-digit rewiring preserves a row property of the base table that the six
+replacement rows have. -/
+theorem optRows_optTable_all (p : List (Bool × ℕ) → Bool)
+    (base : List (List (Bool × ℕ))) (d : ℕ) (hb : base.all p = true)
+    (hzero : BFSide.bit0Rows.all (fun row => p row.2) = true)
+    (hone : BFSide.bit1Rows.all (fun row => p row.2) = true) :
+    (BFSide.optTable base d).all p = true := by
+  have hzero' : (if d % 2 = 1 then BFSide.bit0Rows else []).all
+      (fun row => p row.2) = true := by
+    split
+    · exact hzero
+    · rfl
+  have hone' : (if d / 2 % 2 = 1 then BFSide.bit1Rows else []).all
+      (fun row => p row.2) = true := by
+    split
+    · exact hone
+    · rfl
+  unfold BFSide.optTable
+  exact optRows_setRows_all p _ _ (optRows_setRows_all p base _ hb hzero') hone'
+
+/-- A row property of the `BF` option table and of the six replacement rows holds on the
+side-`d` option table. -/
+theorem optAll_BF1e (p : List (Bool × ℕ) → Bool) (h : BF.data.optTable.all p = true)
+    (h0 : BFSide.bit0Rows.all (fun row => p row.2) = true)
+    (h1 : BFSide.bit1Rows.all (fun row => p row.2) = true) :
+    BF1e.data.optTable.all p = true :=
+  optRows_optTable_all p BF.optTable 1 h h0 h1
+
+theorem optAll_BF2e (p : List (Bool × ℕ) → Bool) (h : BF.data.optTable.all p = true)
+    (h0 : BFSide.bit0Rows.all (fun row => p row.2) = true)
+    (h1 : BFSide.bit1Rows.all (fun row => p row.2) = true) :
+    BF2e.data.optTable.all p = true :=
+  optRows_optTable_all p BF.optTable 2 h h0 h1
+
+theorem optAll_BF3e (p : List (Bool × ℕ) → Bool) (h : BF.data.optTable.all p = true)
+    (h0 : BFSide.bit0Rows.all (fun row => p row.2) = true)
+    (h1 : BFSide.bit1Rows.all (fun row => p row.2) = true) :
+    BF3e.data.optTable.all p = true :=
+  optRows_optTable_all p BF.optTable 3 h h0 h1
+
+end Tile.Construction.Select.ReachTable
+
+
+
+end
+
+-- source: Tile.Construction.Select.StockSpell
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.StoreSpelling
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Construction.Family.SelectSpelling
+
+open Tile.Construction.Select.Select
+
+open Tile.Checker.FiniteSingletonTrace (directions mem_directions)
+
+/-- Twelve fixed names, one per used state number (`stationPositiveQOrder_size`), and `halt`. -/
+theorem keyNames_size : keyNames.size = 2912 := by
+  have h := stationPositiveQOrder_size
+  simp [stationPositiveQOrder] at h
+  simp [keyNames, h]
+
+theorem stationNames_size : stationNames.size = 2904 := by
+  unfold stationNames
+  rw [Array.size_map, stationStateNames_size]
+
+/-- A label whose template has its arity (at most `2`) and whose values index the template's
+name table is spelled. -/
+theorem nativeSpell_isSome (odd : Bool) (l : Label) (ar : Nat) (km : Bool) (t : String)
+    (ht : (if odd then oddTemplates else evenTemplates)[l.1]? = some (ar, km, t))
+    (hlen : l.2.length = ar) (hle : ar ≤ 2)
+    (hn : ∀ a ∈ l.2, a < (if km then keyNames else stationNames).size) :
+    ∃ v, nativeSpell? odd l = some v := by
+  unfold nativeSpell?
+  generalize (if odd then oddTemplates else evenTemplates) = T at ht ⊢
+  generalize (if odd then oddPrivate else evenPrivate) = P
+  dsimp only
+  rw [ht]
+  dsimp only
+  generalize (if km = true then keyNames else stationNames) = N at hn ⊢
+  obtain ⟨c, vs⟩ := l
+  dsimp only at hlen hn ⊢
+  rcases vs with _ | ⟨a, _ | ⟨b, _ | ⟨e, rest⟩⟩⟩
+  · simp only [List.length_nil] at hlen
+    subst hlen
+    exact ⟨_, rfl⟩
+  · simp only [List.length_cons, List.length_nil] at hlen
+    subst hlen
+    have ha := hn a (by simp)
+    exact ⟨t.replace "{0}" N[a], by simp [Array.getElem?_eq_getElem ha]⟩
+  · simp only [List.length_cons, List.length_nil] at hlen
+    subst hlen
+    have ha := hn a (by simp)
+    have hb := hn b (by simp)
+    exact ⟨(t.replace "{0}" N[a]).replace "{1}" N[b],
+      by simp [Array.getElem?_eq_getElem ha, Array.getElem?_eq_getElem hb]⟩
+  · simp only [List.length_cons] at hlen
+    omega
+
+theorem faceOK_spec {c : ℕ} {A : List Sel} (h : faceOK c A = true) :
+    ∃ ar km t, evenTemplates[c]? = some (ar, km, t) ∧ A.length = ar ∧ ar ≤ 2 ∧
+      (km = true → ∀ a ∈ A, a = Sel.key) ∧ (km = false → ∀ a ∈ A, a ≠ Sel.key) := by
+  unfold faceOK at h
+  split at h
+  · rename_i ar km t ht
+    simp only [Bool.and_eq_true, decide_eq_true_eq] at h
+    obtain ⟨⟨h1, h2⟩, h3⟩ := h
+    refine ⟨ar, km, t, ht, h1, h2, fun hk => ?_, fun hk => ?_⟩
+    · subst hk
+      simpa using h3
+    · subst hk
+      simpa using h3
+  · cases h
+
+/-- **Every stock label is spelled from a template.** -/
+theorem stock_valid (D : Data) (hc : stockCheck D = true) (l : Label)
+    (hl : ∃ s ∈ D.stock, ∃ e, s e = some l) :
+    (∃ e', evenTemplates[l.1]? = some e') ∧ ∃ v, nativeSpell? false l = some v := by
+  unfold stockCheck at hc
+  simp only [Bool.and_eq_true, List.all_eq_true, decide_eq_true_eq] at hc
+  obtain ⟨⟨⟨⟨hslots, hextras⟩, hkeys⟩, hopts⟩, hn⟩ := hc
+  obtain ⟨s, hs, e, hse⟩ := hl
+  unfold Data.stock at hs
+  rw [List.mem_toFinset, List.mem_append, List.mem_flatMap] at hs
+  rcases hs with ⟨r, hr, hsr⟩ | hs
+  · unfold Data.stationTiles at hsr
+    obtain ⟨x, hx, rfl⟩ := List.mem_map.mp hsr
+    unfold Data.tile at hse
+    obtain ⟨f, hf, rfl⟩ := Option.map_eq_some_iff.mp hse
+    have hbb : (r.b, r.bp) ∈ shapes := by
+      cases r.b <;> cases r.bp <;> simp [shapes]
+    have h1 := hslots _ hbb x hx e (mem_directions e)
+    simp only [hf] at h1
+    obtain ⟨ar, km, t, ht, hlen, hle, hkm, hnkm⟩ := faceOK_spec h1
+    refine ⟨⟨_, ht⟩, nativeSpell_isSome false _ ar km t (by simpa using ht)
+      (by simpa using hlen) hle ?_⟩
+    intro a ha
+    obtain ⟨sl, hsl, rfl⟩ := List.mem_map.mp ha
+    obtain ⟨o, ho, hto⟩ := Tile.Construction.Select.ReachTable.row_opt D r hr
+    have hrs : r.s < D.n := by
+      unfold Data.rows at hr
+      simp only [List.mem_flatMap, List.mem_range, List.mem_map, List.mem_cons,
+        List.not_mem_nil, or_false] at hr
+      obtain ⟨s', hs', b', -, o', -, rfl⟩ := hr
+      exact hs'
+    have hrt : r.t < 2904 := by
+      rw [hto]
+      unfold Data.opts at ho
+      rw [List.getD_eq_getElem?_getD] at ho
+      cases hget : D.optTable[2 * r.s + r.b.toNat]? with
+      | none => rw [hget] at ho; simp at ho
+      | some os =>
+        rw [hget] at ho
+        exact hopts os (List.mem_of_getElem? hget) o ho
+    cases km
+    · have hne := hnkm rfl sl hsl
+      simp only [Bool.false_eq_true, ↓reduceIte, stationNames_size]
+      cases sl with
+      | s => simp only [evalSel]; omega
+      | t => simp only [evalSel]; omega
+      | key => exact absurd rfl hne
+    · have heq := hkm rfl sl hsl
+      subst heq
+      simp only [↓reduceIte, keyNames_size, evalSel]
+      unfold Data.keyOf
+      rw [List.getD_eq_getElem?_getD]
+      cases hget : D.keyTable[r.t]? with
+      | none => simp
+      | some k => simpa using hkeys k (List.mem_of_getElem? hget)
+  · have h1 := hextras s hs e (mem_directions e)
+    rw [hse] at h1
+    simp only [Bool.and_eq_true, Option.isSome_iff_exists] at h1
+    exact h1
+
+theorem stockCheck_BF : stockCheck BF.data = true := by decide +kernel
+
+/-- `stockCheck` reads the shapes, the extras, the key table, the state count and the option
+targets: it holds on a data with the stock and key table of a checked data whose option targets
+are states. -/
+theorem stockCheck_of_stock {D E : Data} (hs : D.slots = E.slots) (he : D.extras = E.extras)
+    (hk : D.keyTable = E.keyTable) (hn : D.n = E.n)
+    (ho : D.optTable.all (fun os => os.all fun o => decide (o.2 < 2904)) = true)
+    (hE : stockCheck E = true) : stockCheck D = true := by
+  unfold stockCheck at hE ⊢
+  rw [hs, he, hk, hn, ho, Bool.and_true]
+  simp only [Bool.and_eq_true] at hE ⊢
+  exact ⟨hE.1.1, hE.2⟩
+
+/-- The option-target part of `stockCheck`. -/
+theorem stockCheck_opts {D : Data} (h : stockCheck D = true) :
+    D.optTable.all (fun os => os.all fun o => decide (o.2 < 2904)) = true := by
+  unfold stockCheck at h
+  simp only [Bool.and_eq_true] at h
+  exact h.1.2
+
+/-- The six replacement rows of the side digit target states. -/
+theorem sideRows_targets :
+    BFSide.bit0Rows.all (fun row => row.2.all fun o => decide (o.2 < 2904)) = true ∧
+      BFSide.bit1Rows.all (fun row => row.2.all fun o => decide (o.2 < 2904)) = true := by
+  decide
+
+theorem stockCheck_BF1e : stockCheck BF1e.data = true :=
+  stockCheck_of_stock Tile.Construction.Select.ReachTable.slots_BF1e
+      Tile.Construction.Select.ReachTable.extras_BF1e
+    Tile.Construction.Select.ReachTable.keyTable_BF1e Tile.Construction.Select.ReachTable.n_BF1e
+    (Tile.Construction.Select.ReachTable.optAll_BF1e _ (stockCheck_opts stockCheck_BF)
+        sideRows_targets.1
+      sideRows_targets.2)
+    stockCheck_BF
+
+theorem stockCheck_BF2e : stockCheck BF2e.data = true :=
+  stockCheck_of_stock Tile.Construction.Select.ReachTable.slots_BF2e
+      Tile.Construction.Select.ReachTable.extras_BF2e
+    Tile.Construction.Select.ReachTable.keyTable_BF2e Tile.Construction.Select.ReachTable.n_BF2e
+    (Tile.Construction.Select.ReachTable.optAll_BF2e _ (stockCheck_opts stockCheck_BF)
+        sideRows_targets.1
+      sideRows_targets.2)
+    stockCheck_BF
+
+theorem stockCheck_BF3e : stockCheck BF3e.data = true :=
+  stockCheck_of_stock Tile.Construction.Select.ReachTable.slots_BF3e
+      Tile.Construction.Select.ReachTable.extras_BF3e
+    Tile.Construction.Select.ReachTable.keyTable_BF3e Tile.Construction.Select.ReachTable.n_BF3e
+    (Tile.Construction.Select.ReachTable.optAll_BF3e _ (stockCheck_opts stockCheck_BF)
+        sideRows_targets.1
+      sideRows_targets.2)
+    stockCheck_BF
+
+end Tile.Construction.Select.StoreSpelling
+
+
+
+end
+
+-- source: Tile.Construction.Select.BF1eCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select.BF1e
+
+open Tile.Geometry Tile.Construction.Select.Select Tile.Construction.Select.Select.Data
+
+/-- **The BF1e data is the `BF` stock with the BF1e machine tables.** -/
+theorem data_eq : data = BF.data.withTable BF1e.keyTable BF1e.optTable := id rfl
+
+end Tile.Construction.Select.Select.BF1e
+
+
+
+end
+
+-- source: Tile.Construction.Select.BF2eCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select.BF2e
+
+open Tile.Geometry Tile.Construction.Select.Select Tile.Construction.Select.Select.Data
+
+/-- **The BF2e data is the `BF` stock with the BF2e machine tables.** -/
+theorem data_eq : data = BF.data.withTable BF2e.keyTable BF2e.optTable := id rfl
+
+end Tile.Construction.Select.Select.BF2e
+
+
+
+end
+
+-- source: Tile.Construction.Select.BF3eCertificate
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select.BF3e
+
+open Tile.Geometry Tile.Construction.Select.Select Tile.Construction.Select.Select.Data
+
+/-- **The BF3e data is the `BF` stock with the BF3e machine tables.** -/
+theorem data_eq : data = BF.data.withTable BF3e.keyTable BF3e.optTable := id rfl
+
+end Tile.Construction.Select.Select.BF3e
+
+
+
+end
+
+-- source: Tile.Construction.Passes.Cbp.Elbow
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Passes.Cbp.Elbow
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Construction.Select.Select
+
+theorem stock_cbpFamily (De Do : Data) :
+    (cbpFamily De Do).stock =
+      De.stock.image (GlueLift.liftTile fun l => (false, l)) ∪
+        Do.elbow.stock.image (GlueLift.liftTile fun l => (true, l)) := by
+  simp only [cbpFamily, Tile.Construction.Family.Family.stock_union,
+      Tile.Construction.Family.Family.stock_lift, Tile.Construction.Family.Family.stock_ofFinset]
+
+end Tile.Construction.Passes.Cbp.Elbow
+
+
+
+end
+
+-- source: Tile.Construction.Family.SelectStock
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.Select
+
+theorem BF1e.slots_eq : BF1e.data.slots = BF.data.slots :=
+  (congrArg Data.slots BF1e.data_eq).trans (Data.withTable_slots _ _ _)
+
+theorem BF2e.slots_eq : BF2e.data.slots = BF.data.slots :=
+  (congrArg Data.slots BF2e.data_eq).trans (Data.withTable_slots _ _ _)
+
+theorem BF3e.slots_eq : BF3e.data.slots = BF.data.slots :=
+  (congrArg Data.slots BF3e.data_eq).trans (Data.withTable_slots _ _ _)
+
+theorem BF1e.extras_eq : BF1e.data.extras = BF.data.extras :=
+  (congrArg Data.extras BF1e.data_eq).trans (Data.withTable_extras _ _ _)
+
+theorem BF2e.extras_eq : BF2e.data.extras = BF.data.extras :=
+  (congrArg Data.extras BF2e.data_eq).trans (Data.withTable_extras _ _ _)
+
+theorem BF3e.extras_eq : BF3e.data.extras = BF.data.extras :=
+  (congrArg Data.extras BF3e.data_eq).trans (Data.withTable_extras _ _ _)
+
+end Tile.Construction.Select.Select
+
+namespace Tile.Construction.Family.Select
+
+open Tile.Construction.Select.Select
+
+end Tile.Construction.Family.Select
+
+
+
+end
+
+-- source: Tile.Construction.FrameZero.ApexSeamCatalog
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.ApexSeamRepair
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+
+/-- Repaired receiver fibres, from the old ones. -/
+theorem mem_seamFibre_iff (I : Tile.Construction.Family.Inventory String)
+    (hold : ∀ j p, j ≠ 2 → oldFork j p ∈ I.stock) (e : Direction 3) (g : GluePort String)
+    (t : PhysicalTile 3 String) :
+    t ∈ (mapInventory seamRepairAll I).fibre e g ↔
+      (t ∈ I.fibre e g ∧ ¬ Delete6 t) ∨ ∃ j p, j ≠ 2 ∧ t = seamFork j p ∧ seamFork j p e = g := by
+  rw [Tile.Construction.Family.Inventory.mem_fibre, mem_seamStock_iff I hold,
+      Tile.Construction.Family.Inventory.mem_fibre]
+  constructor
+  · rintro ⟨(⟨ht, hd⟩ | ⟨j, p, hj, rfl⟩), he⟩
+    · exact Or.inl ⟨⟨ht, he⟩, hd⟩
+    · exact Or.inr ⟨j, p, hj, rfl, he⟩
+  · rintro (⟨⟨ht, he⟩, hd⟩ | ⟨j, p, hj, rfl, he⟩)
+    · exact ⟨Or.inl ⟨ht, hd⟩, he⟩
+    · exact ⟨Or.inr ⟨j, p, hj, rfl⟩, he⟩
+
+/-- **Fibre transfer.** A fibre whose label no old or seam key carries on that face is unchanged.
+This is how every existing census over other labels carries over to the repaired catalog. -/
+theorem seamFibre_eq_of_faces (I : Tile.Construction.Family.Inventory String)
+    (hold : ∀ j p, j ≠ 2 → oldFork j p ∈ I.stock) (e : Direction 3) (g : GluePort String)
+    (hof : ∀ j p, j ≠ 2 → oldFork j p e ≠ g) (hsf : ∀ j p, j ≠ 2 → seamFork j p e ≠ g) :
+    (mapInventory seamRepairAll I).fibre e g = I.fibre e g := by
+  ext t
+  rw [mem_seamFibre_iff I hold]
+  constructor
+  · rintro (⟨ht, -⟩ | ⟨j, p, hj, -, he⟩)
+    · exact ht
+    · exact absurd he (hsf j p hj)
+  · intro ht
+    refine Or.inl ⟨ht, fun hd => ?_⟩
+    obtain ⟨j, p, hj, rfl⟩ := (delete6_iff t).mp hd
+    exact hof j p hj (Tile.Construction.Family.Inventory.mem_fibre.mp ht).2
+
+end Tile.Construction.FrameZero.ApexSeamRepair
+
+
+
+end
+
+-- source: Tile.Construction.FrameZero.ApexSeamBFFree
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.ApexSeamRepair
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+
+theorem seamFork_faces_take9 : ∀ (j : Fin 4) (p : Bool) (d : Direction 3),
+    (seamFork j p d).all (fun l => l.toList.take 9 != bfChars) = true := by
+  decide +kernel
+
+/-- **No face of an inserted seam key is in the CBP namespace.** -/
+theorem seamFork_face_not_BF (j : Fin 4) (p : Bool) (d : Direction 3) (l : String)
+    (h : seamFork j p d = some l) : ¬ bfChars <+: l.toList := by
+  have hall := seamFork_faces_take9 j p d
+  rw [h] at hall
+  exact not_prefix_of_take9 l hall
+
+end Tile.Construction.FrameZero.ApexSeamRepair
+
+
+
+end
+
+-- source: Tile.Construction.FrameZero.ApexSeamCatalogProduction
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.ApexSeamRepair
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Prefix.ProbeTailForkReplacementDesign
+
+/-- **Census transfer**: fibres away from the fork faces are unchanged. -/
+theorem r5InventorySeam_fibre_eq (e : Direction 3) (g : GluePort String)
+    (hof : ∀ j p, j ≠ 2 → oldFork j p e ≠ g) (hsf : ∀ j p, j ≠ 2 → seamFork j p e ≠ g) :
+    r5InventorySeam.fibre e g = Tile.Construction.Labels.Inventory.r5Inventory.fibre e g := by
+    simpa only [r5InventorySeam] using
+      (seamFibre_eq_of_faces Tile.Construction.Labels.Inventory.r5Inventory
+        (fun j p _ => oldFork_mem_r5Inventory j p) e g hof hsf)
+
+end Tile.Construction.FrameZero.ApexSeamRepair
+
+
+
+end
+
+-- source: Tile.Construction.Labels.LabelOwnershipCBP
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.LabelOwnershipCBP
+
+open Tile.ATAM Tile.Geometry
+
+theorem station_sound (side : Fin 4) :
+    (Tile.Construction.Family.Select.stationStringFamily side).FaceLabelsIn
+        (stationAllows side) := by
+  intro i e s h
+  change ((Tile.Construction.Passes.Cbp.Elbow.cbp side).gen i e).map
+    (Tile.Construction.Family.SelectSpelling.spell side) = some s at h
+  obtain ⟨l, hl, hs⟩ := Option.map_eq_some_iff.mp h
+  exact ⟨i, l, hl, hs⟩
+
+theorem native_sound (side : Fin 4) :
+    (Tile.Construction.Family.Select.stringFamily side).FaceLabelsIn (nativeAllows side) := by
+  intro i e s h
+  cases i with
+  | inl i => exact Or.inl (station_sound side i e s h)
+  | inr i =>
+    exact Or.inr
+      (Tile.Construction.Family.SelectKeyedRoute.stringFamily_faceLabelsIn side i e s h)
+
+theorem frame_sound (side : Fin 4) :
+    (Tile.Construction.Family.Select.physicalFamily side).FaceLabelsIn (allows side) := by
+  intro i e l h
+  change ((Tile.Construction.Family.Select.stringFamily side).gen i
+    ((Tile.Construction.Family.FrameAction.dirPerm
+      (Tile.Construction.Native.QT.rhoPow (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex
+          side).val)).symm e)).map
+        (Tile.Construction.Frames.Frozen.label (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex
+            side)) = some l at h
+  obtain ⟨s, hs, hl⟩ := Option.map_eq_some_iff.mp h
+  exact ⟨s, native_sound side i _ s hs, hl⟩
+
+theorem installed_sound (side : Fin 4) :
+    (Tile.Construction.Labels.Inventory.r5Inventory.family (.cbp side)).FaceLabelsIn
+      (allows side) := by
+  change (Tile.Construction.Family.Select.physicalFamily side).FaceLabelsIn (allows side)
+  exact frame_sound side
+
+end Tile.Construction.Labels.LabelOwnershipCBP
+
+
+
+end
+
+-- source: Tile.Construction.Seed.ForeignLabelCensusHard
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Seed.RootedNative
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+section Replace
+
+open String String.Slice String.Slice.Pattern String.Slice.Pattern.Model
+
+open Tile.Construction.Labels.StringReplaceCertificate
+
+theorem slice_concat' (s : Slice) (a b c : s.Pos) (hab : a ≤ b) (hbc : b ≤ c) :
+    (s.slice a b hab).copy ++ (s.slice b c hbc).copy =
+      (s.slice a c (Std.le_trans hab hbc)).copy := by
+  apply String.toByteArray_inj.mp
+  simp only [String.toByteArray_append, Slice.toByteArray_copy_slice]
+  exact (ByteArray.extract_eq_extract_append_extract b.offset.byteIdx hab hbc).symm
+
+/-- Along any valid search certificate from `pos`, if no match starts in
+`[pos, bound)`, the rendered output begins with the untouched slice
+`[pos, bound)`; if moreover a match starts at `bound`, the replacement
+follows immediately. -/
+theorem output_prefix (pat r : String) (hp : pat ≠ "")
+    (s : Slice) (pos bound : s.Pos) (xs : List (SearchStep s))
+    (hv : IsValidSearchFrom pat pos xs) (hb : pos ≤ bound)
+    (hn : ∀ q, pos ≤ q → q < bound → ¬ MatchesAt pat q) :
+    (∃ tail, output r xs = (s.slice pos bound hb).copy ++ tail) ∧
+    (MatchesAt pat bound → ∃ tail, output r xs = (s.slice pos bound hb).copy ++ (r ++ tail)) := by
+  letI := ForwardStringSearcher.strictPatternModel hp
+  induction hv with
+  | endPos =>
+    have he : bound = s.endPos := Std.le_antisymm (Slice.Pos.le_endPos _) hb
+    subst bound
+    refine ⟨⟨"", by simp [output]⟩, fun hm => ?_⟩
+    obtain ⟨e, he⟩ := hm.exists_isLongestMatchAt
+    exact False.elim (Std.not_lt_of_ge e.le_endPos he.lt)
+  | @matched xs a b hab hv ih =>
+    have he : a = bound := by
+      by_contra he
+      exact hn a (Std.le_refl _) (by grind) hab.matchesAt
+    subst bound
+    refine ⟨⟨r ++ output r xs, by simp [output, chunk]⟩,
+      fun _ => ⟨output r xs, by simp [output, chunk]⟩⟩
+  | @mismatched xs a b hab hnom hv ih =>
+    by_cases hbb : b ≤ bound
+    · obtain ⟨⟨tail, ht⟩, hm⟩ :=
+        ih hbb (fun q hq hqb => hn q (Std.le_trans (Std.le_of_lt hab) hq) hqb)
+      have hsplit : (s.slice! a b).copy = (s.slice a b (Std.le_of_lt hab)).copy := by
+        rw [← String.Slice.slice_eq_slice! (h := Std.le_of_lt hab)]
+      refine ⟨⟨tail, ?_⟩, fun hmb => ?_⟩
+      · simp only [output, List.map_cons, List.foldr_cons, chunk] at ht ⊢
+        rw [ht, hsplit, ← String.append_assoc, slice_concat']
+      · obtain ⟨tail', ht'⟩ := hm hmb
+        refine ⟨tail', ?_⟩
+        simp only [output, List.map_cons, List.foldr_cons, chunk] at ht' ⊢
+        rw [ht', hsplit, ← String.append_assoc, slice_concat']
+    · have hlt : bound < b := by grind
+      refine ⟨⟨(s.slice bound b (Std.le_of_lt hlt)).copy ++ output r xs, ?_⟩,
+        fun hmb => False.elim (hnom bound hb hlt hmb)⟩
+      simp only [output, List.map_cons, List.foldr_cons, chunk]
+      rw [← String.Slice.slice_eq_slice! (h := Std.le_of_lt hab), ← String.append_assoc,
+        slice_concat']
+
+/-- **Stem kept.** If no occurrence of `pat` can start inside `p`, every
+replacement of `pat` keeps `p` as a prefix. -/
+theorem replace_keep (p tail pat r : String) (hpat : pat ≠ "") (hn : NoStartIn p pat) :
+    ∃ tail', (p ++ tail).replace pat r = p ++ tail' := by
+  let s := (p ++ tail).toSlice
+  have he : s.copy = p ++ tail := String.copy_toSlice
+  let bound := Slice.Pos.ofEqAppend he
+  have hno : ∀ q : s.Pos, s.startPos ≤ q → q < bound → ¬ MatchesAt pat q := by
+    intro q _ hq hm
+    have hbo : bound.offset = p.rawEndPos := (Slice.Pos.splits_ofEqAppend he).offset_eq_rawEndPos
+    have hqi : q.offset.byteIdx < p.toByteArray.size := by
+      have h1 := Slice.Pos.lt_iff.mp hq
+      rw [hbo] at h1
+      simpa [String.Pos.Raw.lt_iff, String.size_toByteArray] using h1
+    obtain ⟨_, hb⟩ := (ForwardStringSearcher.matchesAt_iff_getElem hpat).mp hm
+    obtain ⟨k, hk, hqk, hne⟩ := hn _ hqi
+    have hz := hb k hk
+    have key : s.copy.toByteArray = p.toByteArray ++ tail.toByteArray := by
+      rw [he, String.toByteArray_append]
+    apply hne
+    rw [getElem?_pos p.toByteArray _ hqk, getElem?_pos pat.toByteArray _ hk, hz]
+    congr 1
+    simp only [key]
+    rw [ByteArray.getElem_append_left hqk]
+  have hv := (ForwardStringSearcher.lawfulToForwardSearcherModel hpat).isValidSearchFrom_toList s
+  obtain ⟨⟨rest, hr⟩, _⟩ := output_prefix pat r hpat s s.startPos bound _ hv
+    (Slice.Pos.startPos_le _) hno
+  refine ⟨rest, ?_⟩
+  rw [replace_of_certificate _ pat r hpat _ hv, hr, Slice.slice_startPos,
+    (Slice.Pos.splits_ofEqAppend he).copy_sliceTo_eq]
+
+/-- **Stem hit.** If no occurrence of `pat` can start inside `p` and `pat`
+follows `p`, the replacement renders exactly `p ++ r` before an unknown
+remainder. -/
+theorem replace_hit (p tail pat r : String) (hpat : pat ≠ "") (hn : NoStartIn p pat) :
+    ∃ tail', (p ++ (pat ++ tail)).replace pat r = p ++ (r ++ tail') := by
+  let s := (p ++ (pat ++ tail)).toSlice
+  have he : s.copy = p ++ (pat ++ tail) := String.copy_toSlice
+  let bound := Slice.Pos.ofEqAppend he
+  have he' : s.copy = (p ++ pat) ++ tail := he.trans (String.append_assoc ..).symm
+  let finish := Slice.Pos.ofEqAppend he'
+  have hbf : bound ≤ finish := by
+    have hbo : bound.offset = p.rawEndPos := (Slice.Pos.splits_ofEqAppend he).offset_eq_rawEndPos
+    have hfo : finish.offset = (p ++ pat).rawEndPos :=
+        (Slice.Pos.splits_ofEqAppend he').offset_eq_rawEndPos
+    rw [Slice.Pos.le_iff, hbo, hfo]
+    simp [String.Pos.Raw.le_iff]
+  have hm : IsLongestMatchAt pat bound finish := by
+    apply (ForwardStringSearcher.isLongestMatchAt_iff_extract hpat).mpr
+    have hsplit := Slice.Pos.splits_ofEqAppend he'
+    have hsplit0 := Slice.Pos.splits_ofEqAppend he
+    have hc : (s.slice bound finish hbf).copy = pat := by
+      have hh := slice_concat' s s.startPos bound finish (Slice.Pos.startPos_le _) hbf
+      rw [Slice.slice_startPos, Slice.slice_startPos, hsplit.copy_sliceTo_eq,
+        hsplit0.copy_sliceTo_eq] at hh
+      exact (String.append_right_inj p).mp hh
+    simpa only [Slice.toByteArray_copy_slice] using congrArg String.toByteArray hc
+  have hno : ∀ q : s.Pos, s.startPos ≤ q → q < bound → ¬ MatchesAt pat q := by
+    intro q _ hq hmq
+    have hbo : bound.offset = p.rawEndPos := (Slice.Pos.splits_ofEqAppend he).offset_eq_rawEndPos
+    have hqi : q.offset.byteIdx < p.toByteArray.size := by
+      have h1 := Slice.Pos.lt_iff.mp hq
+      rw [hbo] at h1
+      simpa [String.Pos.Raw.lt_iff, String.size_toByteArray] using h1
+    obtain ⟨_, hb⟩ := (ForwardStringSearcher.matchesAt_iff_getElem hpat).mp hmq
+    obtain ⟨k, hk, hqk, hne⟩ := hn _ hqi
+    have hz := hb k hk
+    have key : s.copy.toByteArray = p.toByteArray ++ (pat ++ tail).toByteArray := by
+      rw [he, String.toByteArray_append]
+    apply hne
+    rw [getElem?_pos p.toByteArray _ hqk, getElem?_pos pat.toByteArray _ hk, hz]
+    congr 1
+    simp only [key]
+    rw [ByteArray.getElem_append_left hqk]
+  have hv := (ForwardStringSearcher.lawfulToForwardSearcherModel hpat).isValidSearchFrom_toList s
+  obtain ⟨_, hhit⟩ := output_prefix pat r hpat s s.startPos bound _ hv
+    (Slice.Pos.startPos_le _) hno
+  obtain ⟨rest, hr⟩ := hhit hm.matchesAt
+  refine ⟨rest, ?_⟩
+  rw [replace_of_certificate _ pat r hpat _ hv, hr, Slice.slice_startPos,
+    (Slice.Pos.splits_ofEqAppend he).copy_sliceTo_eq]
+
+end Replace
+
+section Fan
+
+open Tile.Construction.Passes.Fan.Core Tile.Construction.Passes.Fan.Spelling
+
+end Fan
+
+section CBP
+
+open Tile.Construction.Family.SelectSpelling
+
+/-- Filling a `{0}`/`{1}` placeholder keeps the `c43-r1-BF0:` stem. -/
+theorem cbp_fill_pre (x arg needle : String) (hn : needle = "{0}" ∨ needle = "{1}")
+    (hx : Pre "c43-r1-BF0:" x) : Pre "c43-r1-BF0:" (x.replace needle arg) := by
+  obtain ⟨tail, rfl⟩ := hx
+  rcases hn with rfl | rfl
+  · exact replace_keep _ tail _ arg (by decide) (by decide)
+  · exact replace_keep _ tail _ arg (by decide) (by decide)
+
+/-- Under the codebook certificate, every side-zero spelling the station
+parser returns is in a CBP-native class. -/
+theorem cbp_native_class (hcb : CBPCodebookNamespaced) (odd : Bool)
+    (l : Tile.Construction.Select.Select.Label) (x : String)
+    (h : nativeSpell? odd l = some x) : CBPNative x := by
+  cases htpl : (if odd then oddTemplates else evenTemplates)[l.1]? with
+  | none =>
+    simp only [nativeSpell?, htpl] at h
+    split at h
+    · exact hcb.2 odd _ x h
+    · contradiction
+  | some t =>
+    obtain ⟨arity, keyMode, template⟩ := t
+    have ht := hcb.1 odd l.1 (arity, keyMode, template) htpl
+    simp only [nativeSpell?, htpl] at h
+    generalize (if keyMode then keyNames else stationNames) = names at h
+    split at h
+    · simp only [Option.pure_def, Option.some.injEq] at h
+      subst x
+      exact Or.inl ht
+    · obtain ⟨arg, _, hx⟩ := Option.bind_eq_some_iff.mp h
+      simp only [Option.pure_def, Option.some.injEq] at hx
+      subst x
+      exact Or.inl (cbp_fill_pre template arg "{0}" (Or.inl rfl) ht)
+    · obtain ⟨arg, _, hx⟩ := Option.bind_eq_some_iff.mp h
+      obtain ⟨arg', _, hy⟩ := Option.bind_eq_some_iff.mp hx
+      simp only [Option.pure_def, Option.some.injEq] at hy
+      subst x
+      exact Or.inl (cbp_fill_pre _ arg' "{1}" (Or.inr rfl)
+        (cbp_fill_pre template arg "{0}" (Or.inl rfl) ht))
+    · contradiction
+
+end CBP
+
+set_option linter.unusedSimpArgs false
+
+namespace FLCTrv
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+section TRV
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRV
+
+section TRVStation
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvControl
+
+open Tile.Construction.Travel.TrvReader Tile.Construction.Travel.TrvStore Tile.Construction.Travel.TrvReturn Tile.Construction.Travel.TrvGuide Tile.Construction.Travel.TrvStation
+
+end TRVStation
+
+section DLY
+
+open Tile.Construction.Passes.Delay.Core
+
+end DLY
+
+end FLCTrv
+
+namespace FLCLft
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lft1Control
+
+open Tile.Construction.Passes.Lift.Lft1Spelling
+
+open Tile.Construction.Passes.Lift.Lft1Reader
+
+open Tile.Construction.Passes.Lift.Lft1Store
+
+open Tile.Construction.Passes.Lift.Lft1Return
+
+open Tile.Construction.Passes.Lift.Lft1Guide
+
+open Tile.Construction.Passes.Lift.Lft1Station
+
+open Tile.Construction.Passes.Lift.Lft1Route
+
+open Tile.Construction.Passes.Lift.Lft1Shear
+
+section Generic
+
+variable {P : String → Prop}
+
+variable (hsh : ∀ g k, P (shearLabel g k))
+
+include hsh
+
+end Generic
+
+end FLCLft
+
+namespace FLCTdm
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdm.Core
+
+namespace TdmHard
+
+end TdmHard
+
+end FLCTdm
+
+namespace FLCTdn
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core
+
+namespace TdnStem
+
+end TdnStem
+
+end FLCTdn
+
+section F
+
+open Tile.Construction.Family.F0TaggedCore
+
+end F
+
+end Tile.Construction.Seed.RootedNative
+
+
+
+end
+
+-- source: Tile.Construction.Select.CertNative
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.CertNative
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Choice
+
+open Tile.Construction.Select.Select
+
+open Tile.Construction.Select.CertSel
+
+/-- **The certificate from the exhaustion.** -/
+theorem certSel_of_exhaustion (T : BFSelectTable) (S : System 3 Label)
+    (f : PTile → PhysicalTile 3 String) (σ : Direction 3 → Direction 3) (U : System 3 String)
+    (hτ : U.temperature = 1) (hob : T.base.data.driver.Obligations S (selIndex S))
+    (hex : SelExhaustion T S f σ U) : CertSel T S f σ U (X0 T) :=
+  ⟨hτ, hob, fun t e hX => hex t e (not_not.mp hX)⟩
+
+/-- **Conversely**, any certificate with an admissible `X` gives the exhaustion on the faces
+`X` does not except; with `X0` exactly the exhaustion. -/
+theorem exhaustion_of_certSel (T : BFSelectTable) (S : System 3 Label)
+    (f : PTile → PhysicalTile 3 String) (σ : Direction 3 → Direction 3) (U : System 3 String)
+    (h : CertSel T S f σ U (X0 T)) : SelExhaustion T S f σ U :=
+  fun t e hc => h.recv t e (not_not.mpr hc)
+
+end Tile.Construction.Select.CertNative
+
+
+
+end
+
+-- source: Tile.Construction.Labels.SelExhaustion
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.BFNamespaceCensus
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Labels.Inventory
+
+open Tile.Construction.Seed.RootedNative (NoStartIn replace_keep replace_hit)
+
+set_option linter.unusedSimpArgs false
+
+namespace FLCTrv
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+section TRV
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRV
+
+section TRVStation
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvControl
+
+open Tile.Construction.Travel.TrvReader Tile.Construction.Travel.TrvStore Tile.Construction.Travel.TrvReturn Tile.Construction.Travel.TrvGuide Tile.Construction.Travel.TrvStation
+
+end TRVStation
+
+section TRVRoute
+
+open Tile.Construction.Travel.TrvSpelling Tile.Construction.Travel.TrvRoute
+
+end TRVRoute
+
+section DLY
+
+open Tile.Construction.Passes.Delay.Core
+
+end DLY
+
+end FLCTrv
+
+namespace FLCLft
+
+open Tile.Geometry Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Lift.Lft1Control
+
+open Tile.Construction.Passes.Lift.Lft1Spelling
+
+open Tile.Construction.Passes.Lift.Lft1Reader
+
+open Tile.Construction.Passes.Lift.Lft1Store
+
+open Tile.Construction.Passes.Lift.Lft1Return
+
+open Tile.Construction.Passes.Lift.Lft1Guide
+
+open Tile.Construction.Passes.Lift.Lft1Station
+
+open Tile.Construction.Passes.Lift.Lft1Route
+
+open Tile.Construction.Passes.Lift.Lft1Shear
+
+section Generic
+
+variable {P : String → Prop}
+
+variable (hsh : ∀ g k, P (shearLabel g k))
+
+include hsh
+
+end Generic
+
+end FLCLft
+
+namespace FLCTdm
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdm.Core
+
+namespace TdmHard
+
+end TdmHard
+
+end FLCTdm
+
+namespace FLCTdn
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Checker.FiniteSingletonTrace Tile.Checker.TreeStock
+
+open Tile.Construction.Passes.Tdn.Core
+
+namespace TdnStem
+
+end TdnStem
+
+end FLCTdn
+
+namespace Z10BT
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+section Drop
+
+open Tile.Construction.Prefix.DropSource
+
+end Drop
+
+end Z10BT
+
+section F
+
+open Tile.Construction.Family.F0TaggedCore
+
+end F
+
+section Seed
+
+end Seed
+
+section DRP
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+end DRP
+
+section GateDir
+
+open Tile.Checker.TreeStock (xm xp ym yp zm zp)
+
+end GateDir
+
+section Fan
+
+open Tile.Construction.Passes.Fan.Core Tile.Construction.Passes.Fan.Spelling
+
+end Fan
+
+end Tile.Construction.Labels.BFNamespaceCensus
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Labels.SelExhaustion
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Passes.Choice
+
+open Tile.Construction.Select.Select
+
+open Tile.Construction.Select.CertSel
+
+open Tile.Construction.Select.CertNative
+
+open Tile.Construction.Seed.RootedNative (CBPCodebookNamespaced CBPNative cbpLft cbp_native_class replace_keep replace_hit NoStartIn)
+
+theorem BStem.lit {ℓ : String} (h : BSep ℓ) : BStem ℓ := ⟨ℓ, "", h, by simp⟩
+
+theorem BStem.append {ℓ : String} (h : BStem ℓ) (x : String) : BStem (ℓ ++ x) := by
+  obtain ⟨p, rest, hp, rfl⟩ := h
+  exact ⟨p, rest ++ x, hp, String.append_assoc ..⟩
+
+theorem BStem.not_BFNs {ℓ : String} (h : BStem ℓ) : ¬ BFNs ℓ := by
+  obtain ⟨p, rest, ⟨h1, h2⟩, rfl⟩ := h
+  intro hb
+  rcases List.prefix_or_prefix_of_prefix hb (prefix_append_str p rest) with h' | h'
+  · exact h2 h'
+  · exact h1 h'
+
+theorem DigitBF.inj {k k' : Fin 4} {ℓ : String} (h : DigitBF k ℓ) (h' : DigitBF k' ℓ) :
+    k = k' := by
+  obtain ⟨r, hr⟩ := h
+  obtain ⟨r', hr'⟩ := h'
+  have h1 : (bfStem ++ toString k.val).toList <+: ℓ.toList := by
+    rw [hr]; exact prefix_append_str _ _
+  have h2 : (bfStem ++ toString k'.val).toList <+: ℓ.toList := by
+    rw [hr']; exact prefix_append_str _ _
+  have hlen : (bfStem ++ toString k.val).toList.length ≤
+      (bfStem ++ toString k'.val).toList.length := by
+    fin_cases k <;> fin_cases k' <;> decide
+  have := List.prefix_of_prefix_length_le h1 h2 hlen
+  revert this
+  fin_cases k <;> fin_cases k' <;> decide
+
+section CBPGrammar
+
+open Tile.Construction.Family.SelectSpelling
+
+theorem noStart_BFk_FUP0 (k : Fin 4) : NoStartIn (bfStem ++ toString k.val) "FUP0" := by
+  fin_cases k <;> decide
+
+theorem lit_two_replace_b (L p1 r1 p2 r2 : String) (hp1 : p1 ≠ "") (hp2 : p2 ≠ "")
+    (h1 : NoStartIn L p1) (h2 : NoStartIn L p2) (hL : BSep L) :
+    BStem ((L.replace p1 r1).replace p2 r2) := by
+  rw [show L = L ++ "" from String.append_empty.symm]
+  obtain ⟨t1, e1⟩ := replace_keep L "" p1 r1 hp1 h1
+  rw [e1]
+  obtain ⟨t2, e2⟩ := replace_keep L t1 p2 r2 hp2 h2
+  rw [e2]
+  exact ⟨L, t2, hL, rfl⟩
+
+theorem sideSpell_class (k : Fin 4) (x : String) (hx : CBPNative x) :
+    DigitBF k (sideSpell k x) ∨ BStem (sideSpell k x) := by
+  unfold sideSpell
+  rcases hx with ⟨t, rfl⟩ | ⟨t, rfl⟩ | rfl | rfl
+  · left
+    have h0 : "c43-r1-BF0:" ++ t = "c43-r1-" ++ ("BF0" ++ (":" ++ t)) := by
+      simp only [← String.append_assoc]; rfl
+    rw [h0]
+    obtain ⟨t1, h1⟩ := replace_hit "c43-r1-" (":" ++ t) "BF0" ("BF" ++ toString k.val)
+      (by decide) (by decide)
+    rw [h1]
+    have h1' : "c43-r1-" ++ ("BF" ++ toString k.val ++ t1) =
+        (bfStem ++ toString k.val) ++ t1 := by
+      simp only [bfStem, ← String.append_assoc]; rfl
+    rw [h1']
+    obtain ⟨t2, h2⟩ := replace_keep (bfStem ++ toString k.val) t1 "FUP0"
+      ("FUP" ++ toString k.val) (by decide) (noStart_BFk_FUP0 k)
+    rw [h2]
+    exact ⟨t2, rfl⟩
+  · right
+    obtain ⟨t1, h1⟩ := replace_keep "c43-r1-FUP0:" t "BF0" ("BF" ++ toString k.val)
+      (by decide) (by decide)
+    rw [h1]
+    have h0 : "c43-r1-FUP0:" ++ t1 = "c43-r1-" ++ ("FUP0" ++ (":" ++ t1)) := by
+      simp only [← String.append_assoc]; rfl
+    rw [h0]
+    obtain ⟨t2, h2⟩ := replace_hit "c43-r1-" (":" ++ t1) "FUP0" ("FUP" ++ toString k.val)
+      (by decide) (by decide)
+    rw [h2]
+    have h2' : "c43-r1-" ++ ("FUP" ++ toString k.val ++ t2) =
+        "c43-r1-F" ++ ("UP" ++ toString k.val ++ t2) := by
+      simp only [← String.append_assoc]; rfl
+    rw [h2']
+    exact ⟨_, _, by decide, rfl⟩
+  all_goals
+    right
+    exact lit_two_replace_b _ _ _ _ _ (by decide) (by decide) (by unfold cbpLft; decide)
+      (by unfold cbpLft; decide) (by unfold cbpLft; decide)
+
+theorem invalid_class (k : Fin 4) (n : Nat) :
+    BStem (sideSpell k ("~CBP-invalid:" ++ toString n)) := by
+  unfold sideSpell
+  obtain ⟨t1, h1⟩ := replace_keep "~CBP-invalid:" (toString n) "BF0" ("BF" ++ toString k.val)
+    (by decide) (by decide)
+  rw [h1]
+  obtain ⟨t2, h2⟩ := replace_keep "~CBP-invalid:" t1 "FUP0" ("FUP" ++ toString k.val)
+    (by decide) (by decide)
+  rw [h2]
+  exact ⟨_, _, by decide, rfl⟩
+
+/-- **Station spellings of side `k`** are in the side-`k` namespace or separated from it
+(given the codebook certificate `CBPCodebookNamespaced`). -/
+theorem spell_class (hcb : CBPCodebookNamespaced) (k : Fin 4) (l : Bool × Label) :
+    DigitBF k (spell k l) ∨ BStem (spell k l) := by
+  unfold spell
+  cases h : nativeSpell? l.1 l.2 with
+  | none => exact Or.inr (invalid_class k l.2.1)
+  | some x => exact sideSpell_class k x (cbp_native_class hcb l.1 l.2 x h)
+
+/-- **Keyed-route spellings of side `k`** are in the side-`k` namespace or separated. -/
+theorem route_class (k : Fin 4) (parity : Bool)
+    (key : Tile.Construction.Family.SelectKeyedRoute.Key)
+        (p : Tile.Construction.Family.SelectKeyedRoute.Port) :
+    DigitBF k (Tile.Construction.Family.SelectKeyedRoute.spell k parity key p) ∨
+      BStem (Tile.Construction.Family.SelectKeyedRoute.spell k parity key p) := by
+  cases p
+  case launch =>
+    simp only [Tile.Construction.Family.SelectKeyedRoute.spell,
+      Tile.Construction.Family.SelectKeyedRoute.launchSpell]
+    cases key
+    case align =>
+      left; exact ⟨_, by simp only [bfStem, Tile.Construction.Seed.RootedNative.str_toString,
+        String.append_assoc]; rfl⟩
+    case pace =>
+      left; exact ⟨_, by simp only [bfStem, Tile.Construction.Seed.RootedNative.str_toString,
+        String.append_assoc]; rfl⟩
+    case fup =>
+      right
+      simp only [Tile.Construction.Seed.RootedNative.str_toString, String.append_assoc]
+      rw [← String.append_assoc (s₁ := "c43-r1-") (s₂ := "FUP"),
+        show ("c43-r1-" : String) ++ "FUP" = "c43-r1-FUP" by decide]
+      exact BStem.append (BStem.lit (by decide)) _
+    case bterm =>
+      right
+      simp only [Tile.Construction.Seed.RootedNative.str_toString, String.append_assoc,
+          String.empty_append]
+      rw [← String.append_assoc (s₁ := "c43-r1-") (s₂ := "north[north17[base,lo["),
+        show ("c43-r1-" : String) ++ "north[north17[base,lo[" = "c43-r1-north[north17[base,lo["
+          by decide]
+      exact BStem.append (BStem.lit (by decide)) _
+  all_goals
+    left
+    exact ⟨_, by simp only [Tile.Construction.Family.SelectKeyedRoute.spell, bfStem,
+      Tile.Construction.Seed.RootedNative.str_toString, String.append_assoc]; rfl⟩
+
+end CBPGrammar
+
+/-- **Every face label of the installed CBP family of side `k`** is in the side-`k`
+namespace or separated from `c43-r1-BF` (frames only append). -/
+theorem cbp_face_class (hcb : CBPCodebookNamespaced) (k : Fin 4) :
+    (Tile.Construction.Labels.Inventory.r5Inventory.family (.cbp k)).FaceLabelsIn
+      (fun _ ℓ => DigitBF k ℓ ∨ BStem ℓ) := by
+  intro i e l h
+  obtain ⟨s, hs, rfl⟩ := Tile.Construction.Labels.LabelOwnershipCBP.installed_sound k i e l h
+  have hcls : DigitBF k s ∨ BStem s := by
+    rcases hs with ⟨_, g, _, rfl⟩ | ⟨parity, key, p, _, rfl⟩
+    · exact spell_class hcb k g
+    · exact route_class k parity key p
+  unfold Tile.Construction.Frames.Frozen.label
+  rcases hcls with h1 | h1
+  · exact Or.inl (h1.append _)
+  · exact Or.inr (h1.append _)
+
+section Assembly
+
+open Tile.Construction.Family.SelectSpelling
+
+open Tile.Construction.Native.SelectClassifier (renderSelect)
+
+theorem liftTile_comp {A B C : Type} (g : B → C) (h : A → B) (s : PhysicalTile 3 A) :
+    GlueLift.liftTile g (GlueLift.liftTile h s) = GlueLift.liftTile (g ∘ h) s := by
+  funext d; simp [GlueLift.liftTile, Option.map_map]
+
+/-- The pinned renderer of an even tile is the installed even-leaf image. -/
+theorem render_eq (k : Fin 4) (s : PTile) :
+    renderSelect k false s = Tile.Construction.Frames.Frozen.tile
+        (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k)
+      (GlueLift.liftTile (spell k) (GlueLift.liftTile (fun l => (false, l)) s)) := by
+  rw [liftTile_comp]; rfl
+
+/-- Rendered even tiles of the side-`k` data are installed. -/
+theorem render_mem (k : Fin 4) (De Do : Data) (hcbp : Tile.Construction.Passes.Cbp.Elbow.cbp k =
+    Tile.Construction.Passes.Cbp.Elbow.cbpFamily De Do)
+    (s : PTile) (hs : s ∈ De.stock) :
+    renderSelect k false s ∈ (Tile.Construction.Labels.Inventory.r5Inventory.family
+        (.cbp k)).stock := by
+  change _ ∈ (Tile.Construction.Family.Select.physicalFamily k).stock
+  rw [Tile.Construction.Family.Select.stock_physicalFamily, render_eq]
+  apply Finset.mem_image_of_mem
+  rw [Tile.Construction.Family.Select.stringFamily, Tile.Construction.Family.Family.stock_union]
+  apply Finset.mem_union_left
+  rw [Tile.Construction.Family.Select.stationStringFamily,
+      Tile.Construction.Family.Family.stock_lift, hcbp,
+      Tile.Construction.Passes.Cbp.Elbow.stock_cbpFamily]
+  exact Finset.mem_image_of_mem _ (Finset.mem_union_left _ (Finset.mem_image_of_mem _ hs))
+
+variable (T : BFSelectTable) (k : Fin 4)
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+
+theorem σk_opp (d : Direction 3) : (σk k d).opposite = σk k d.opposite :=
+  (Geometry.QuarterTurn.rotateDirection_opposite _ d).symm
+
+theorem render_face (s : PTile) (d : Direction 3) :
+    renderSelect k false s (σk k d) =
+      (s d).map (fun l => Tile.Construction.Frames.Frozen.label
+          (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k) (spell k (false, l))) := by
+  unfold renderSelect
+  rw [Tile.Construction.Frames.Frozen.tile_apply, σk_symm]
+  simp [GlueLift.liftTile, Option.map_map, Function.comp_def]
+
+/-- **The SELECT exhaustion for the even renderer of side `k`**, from the CBP grammar, the
+outside census `hcen` (with its foreign-port set `FB`), and the named codebook facts
+`H0`–`H4` on the labels of checked faces. The joint system enters only through `hinc`: the
+receivers of a CBP-namespace (`BFNs`) label are the corresponding fibre of the v7g catalog
+`r5Inventory`. `selExhaustion_even` (old stock) and `selExhaustion_even_installed` (the
+P5-repaired installed stock) supply it. -/
+theorem selExhaustion_even_of_fibre (Do : Data)
+    (hcbp : Tile.Construction.Passes.Cbp.Elbow.cbp k =
+        Tile.Construction.Passes.Cbp.Elbow.cbpFamily T.base.data Do)
+    (U : System 3 String)
+    (hinc : ∀ (u : PhysicalTile 3 String) (e : Direction 3) (L : String), u e = some L →
+      BFNs L → incomingTiles U u e = Tile.Construction.Labels.Inventory.r5Inventory.fibre e.opposite
+          (some L))
+    (S0 : System 3 Label) (hS0 : S0.tileSet = T.base.data.stock) (hS0g : S0.glue = physics)
+    (hcb : CBPCodebookNamespaced)
+    (FB : Direction 3 → String → Prop)
+    (hcen : ∀ f, (∀ s, f ≠ .cbp s) →
+      (Tile.Construction.Labels.Inventory.r5Inventory.family f).FaceLabelsIn
+          (fun d ℓ => BFNs ℓ → FB d ℓ))
+    (H0 : ∀ l, CL T l → DigitBF k (spell k (false, l)))
+    (H1 : ∀ l, CL T l → ∀ s ∈ T.base.data.stock, ∀ d l', s d = some l' →
+      spell k (false, l') = spell k (false, l) → l' = l)
+    (H2 : ∀ l, CL T l → ∀ s ∈ Do.elbow.stock, ∀ d l', s d = some l' →
+      spell k (true, l') ≠ spell k (false, l))
+    (H3 : ∀ l, CL T l → ∀ parity key p,
+      Tile.Construction.Family.SelectKeyedRoute.spell k parity key p ≠ spell k (false, l))
+    (H4 : ∀ t e l, Checked T t e → t e = some l →
+      ¬ FB (σk k e).opposite (Tile.Construction.Frames.Frozen.label
+          (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k) (spell k (false, l)))) :
+    SelExhaustion T S0 (renderSelect k false) (σk k) U := by
+  intro t e hc
+  have hsrc : ∀ v, v ∈ incomingTiles S0 t e ↔ v ∈ T.base.data.stock ∧ v e.opposite = t e ∧
+      (t e).isSome := by
+    intro v
+    rw [mem_incomingTiles, hS0]
+    constructor
+    · rintro ⟨hv, hb⟩
+      have hb' : 0 < S0.glue.bond (v e.opposite) (t e) := hb
+      obtain ⟨g, h1, h2, -⟩ := (GluePhysics.bond_pos_iff _ _ _).1 hb'
+      exact ⟨hv, h1.trans h2.symm, by rw [h2]; rfl⟩
+    · rintro ⟨hv, he, hs⟩
+      refine ⟨hv, ?_⟩
+      show 0 < S0.glue.bond (v e.opposite) (t e)
+      obtain ⟨g, hg⟩ := Option.isSome_iff_exists.mp hs
+      rw [he, hg]
+      exact (GluePhysics.bond_pos_iff _ _ _).2 ⟨g, rfl, rfl, by rw [hS0g]; simp [physics]⟩
+  cases hte : t e with
+  | none =>
+    have hft : renderSelect k false t (σk k e) = none := by rw [render_face, hte]; rfl
+    ext u
+    constructor
+    · intro hu
+      rw [mem_incomingTiles] at hu
+      have hb : 0 < U.glue.bond (u (σk k e).opposite) (renderSelect k false t (σk k e)) := hu.2
+      rw [hft] at hb
+      obtain ⟨g, -, h2, -⟩ := (GluePhysics.bond_pos_iff _ _ _).1 hb
+      cases h2
+    · intro hu
+      obtain ⟨v, hv, -⟩ := Finset.mem_image.mp hu
+      have := ((hsrc v).1 hv).2.2
+      rw [hte] at this
+      cases this
+  | some l =>
+    have hcl : CL T l := ⟨t, e, hc, hte⟩
+    set L := Tile.Construction.Frames.Frozen.label (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex
+        k) (spell k (false, l)) with hL
+    have hft : renderSelect k false t (σk k e) = some L := by rw [render_face, hte]; rfl
+    have hLd : DigitBF k L := (H0 l hcl).append _
+    rw [hinc _ _ _ hft hLd.BFNs]
+    ext u
+    rw [Tile.Construction.Family.Inventory.mem_fibre]
+    constructor
+    · rintro ⟨hus, hul⟩
+      obtain ⟨fam, hfam⟩ := Tile.Construction.Family.Inventory.mem_stock.mp hus
+      by_cases hf : ∃ k', fam = .cbp k'
+      · obtain ⟨k', rfl⟩ := hf
+        by_cases hk : k' = k
+        · subst hk
+          change u ∈ (Tile.Construction.Family.Select.physicalFamily k').stock at hfam
+          rw [Tile.Construction.Family.Select.stock_physicalFamily] at hfam
+          obtain ⟨v, hv, rfl⟩ := Finset.mem_image.mp hfam
+          rw [σk_opp, Tile.Construction.Frames.Frozen.tile_apply, σk_symm] at hul
+          rw [Tile.Construction.Family.Select.stringFamily,
+              Tile.Construction.Family.Family.stock_union, Finset.mem_union] at hv
+          rcases hv with hv | hv
+          · rw [Tile.Construction.Family.Select.stationStringFamily,
+              Tile.Construction.Family.Family.stock_lift, hcbp,
+              Tile.Construction.Passes.Cbp.Elbow.stock_cbpFamily] at hv
+            obtain ⟨w, hw, rfl⟩ := Finset.mem_image.mp hv
+            rcases Finset.mem_union.mp hw with hw | hw
+            · obtain ⟨s, hs, rfl⟩ := Finset.mem_image.mp hw
+              simp only [GlueLift.liftTile, Option.map_map, Option.map_eq_some_iff,
+                Function.comp_apply] at hul
+              obtain ⟨l', hl', hL'⟩ := hul
+              have hsp := Tile.Construction.Frames.Frozen.label_injective _ hL'
+              have hll := H1 l hcl s hs _ l' hl' hsp
+              subst hll
+              refine Finset.mem_image.mpr ⟨s, (hsrc s).2 ⟨hs, by rw [hl', hte], by rw [hte]; rfl⟩,
+                  ?_⟩
+              rw [render_eq]
+            · exfalso
+              obtain ⟨s, hs, rfl⟩ := Finset.mem_image.mp hw
+              simp only [GlueLift.liftTile, Option.map_map, Option.map_eq_some_iff,
+                Function.comp_apply] at hul
+              obtain ⟨l', hl', hL'⟩ := hul
+              exact H2 l hcl s hs _ l' hl' (Tile.Construction.Frames.Frozen.label_injective _ hL')
+          · exfalso
+            obtain ⟨idx, rfl⟩ := Tile.Construction.Family.Family.mem_stock.mp hv
+            change (Tile.Construction.Family.SelectKeyedRoute.sourceTile k' idx _).map _ = _ at hul
+            obtain ⟨a, ha, hL'⟩ := Option.map_eq_some_iff.mp hul
+            obtain ⟨pt, -, rfl⟩ := Option.map_eq_some_iff.mp ha
+            exact H3 l hcl _ _ _ (Tile.Construction.Frames.Frozen.label_injective _ hL')
+        · exfalso
+          obtain ⟨i, rfl⟩ := Tile.Construction.Family.Family.mem_stock.mp hfam
+          rcases cbp_face_class hcb k' i _ L hul with h1 | h1
+          · exact hk (h1.inj hLd)
+          · exact h1.not_BFNs hLd.BFNs
+      · exfalso
+        push_neg at hf
+        obtain ⟨i, rfl⟩ := Tile.Construction.Family.Family.mem_stock.mp hfam
+        exact H4 t e l hc hte (hcen fam (fun s h => hf s h) i _ L hul hLd.BFNs)
+    · intro hu
+      obtain ⟨s, hs, rfl⟩ := Finset.mem_image.mp hu
+      obtain ⟨hs1, hs2, -⟩ := (hsrc s).1 hs
+      refine ⟨Tile.Construction.Family.Inventory.mem_stock.mpr
+          ⟨.cbp k, render_mem k _ Do hcbp s hs1⟩, ?_⟩
+      rw [σk_opp, render_face, hs2, hte]
+      rfl
+
+/-- CBP-namespace receivers in the P5-repaired installed stock are the v7g catalog fibre:
+neither a deleted key nor an inserted seam key carries a `c43-r1-BF` label on any face
+(`Tile.Construction.FrameZero.ApexSeamRepair.oldFork_face_not_BF`, `seamFork_face_not_BF`), so
+`r5InventorySeam_fibre_eq` applies with both side conditions. -/
+theorem installed_incoming_eq_oldFibre (U : System 3 String)
+    (hU : U.tileSet = Tile.Construction.Platform.TileNumbering.installedInventory.stock)
+        (hpos : ∀ g, 0 < U.glue.strength g)
+    (u : PhysicalTile 3 String) (e : Direction 3) (L : String) (hu : u e = some L)
+    (hL : BFNs L) :
+    incomingTiles U u e = Tile.Construction.Labels.Inventory.r5Inventory.fibre e.opposite
+        (some L) := by
+  have hb : Tile.Construction.FrameZero.ApexSeamRepair.bfChars <+: L.toList := by
+    have hs : bfStem.toList = Tile.Construction.FrameZero.ApexSeamRepair.bfChars := by
+        unfold bfStem; decide +kernel
+    rw [← hs]
+    exact hL
+  rw [Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam.incomingTiles_eq_fibre U hU hpos u
+      e L hu]
+  apply Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam_fibre_eq
+  · intro j p _ h
+    exact Tile.Construction.FrameZero.ApexSeamRepair.oldFork_face_not_BF j p _ L h hb
+  · intro j p _ h
+    exact Tile.Construction.FrameZero.ApexSeamRepair.seamFork_face_not_BF j p _ L h hb
+
+/-- **The SELECT exhaustion, P5-repaired installed stock**
+(`Tile.Construction.Platform.TileNumbering.installedInventory`). Same conclusion and same
+census/codebook premises as `selExhaustion_even`; only the stock hypothesis differs. -/
+theorem selExhaustion_even_installed (Do : Data)
+    (hcbp : Tile.Construction.Passes.Cbp.Elbow.cbp k =
+        Tile.Construction.Passes.Cbp.Elbow.cbpFamily T.base.data Do)
+    (U : System 3 String)
+        (hU : U.tileSet = Tile.Construction.Platform.TileNumbering.installedInventory.stock)
+    (hpos : ∀ g, 0 < U.glue.strength g)
+    (S0 : System 3 Label) (hS0 : S0.tileSet = T.base.data.stock) (hS0g : S0.glue = physics)
+    (hcb : CBPCodebookNamespaced)
+    (FB : Direction 3 → String → Prop)
+    (hcen : ∀ f, (∀ s, f ≠ .cbp s) →
+      (Tile.Construction.Labels.Inventory.r5Inventory.family f).FaceLabelsIn
+          (fun d ℓ => BFNs ℓ → FB d ℓ))
+    (H0 : ∀ l, CL T l → DigitBF k (spell k (false, l)))
+    (H1 : ∀ l, CL T l → ∀ s ∈ T.base.data.stock, ∀ d l', s d = some l' →
+      spell k (false, l') = spell k (false, l) → l' = l)
+    (H2 : ∀ l, CL T l → ∀ s ∈ Do.elbow.stock, ∀ d l', s d = some l' →
+      spell k (true, l') ≠ spell k (false, l))
+    (H3 : ∀ l, CL T l → ∀ parity key p,
+      Tile.Construction.Family.SelectKeyedRoute.spell k parity key p ≠ spell k (false, l))
+    (H4 : ∀ t e l, Checked T t e → t e = some l →
+      ¬ FB (σk k e).opposite (Tile.Construction.Frames.Frozen.label
+          (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k) (spell k (false, l)))) :
+    SelExhaustion T S0 (renderSelect k false) (σk k) U :=
+  selExhaustion_even_of_fibre T k Do hcbp U
+    (fun u e L hu hL => installed_incoming_eq_oldFibre U hU hpos u e L hu hL)
+    S0 hS0 hS0g hcb FB hcen H0 H1 H2 H3 H4
+
+end Assembly
+
+section Tables
+
+open Tile.Construction.Family.SelectSpelling
+
+open Tile.Construction.Native.SelectClassifier (renderSelect)
+
+theorem cbp_tab (k : Fin 4) : Tile.Construction.Passes.Cbp.Elbow.cbp k =
+    Tile.Construction.Passes.Cbp.Elbow.cbpFamily (tab k).base.data (oddD k) := by
+  fin_cases k <;> rfl
+
+theorem srcSys_obligations (T : BFSelectTable) :
+    T.base.data.driver.Obligations (srcSys T) (selIndex (srcSys T)) :=
+  T.base.data.driver_obligations T.base.wf (srcSys T) rfl (subset_refl _)
+    (fun v hv => Or.inl hv)
+
+/-- `pinnedCert` over the P5-repaired installed stock
+(`Tile.Construction.Platform.TileNumbering.installedInventory`). -/
+theorem pinnedCert_installed (k : Fin 4) (U : System 3 String) (hτ : U.temperature = 1)
+    (hU : U.tileSet = Tile.Construction.Platform.TileNumbering.installedInventory.stock)
+        (hpos : ∀ g, 0 < U.glue.strength g)
+    (hcb : CBPCodebookNamespaced) (FB : Direction 3 → String → Prop)
+    (hcen : ∀ f, (∀ s, f ≠ .cbp s) →
+      (Tile.Construction.Labels.Inventory.r5Inventory.family f).FaceLabelsIn
+          (fun d ℓ => BFNs ℓ → FB d ℓ))
+    (H0 : ∀ l, CL (tab k) l → DigitBF k (spell k (false, l)))
+    (H1 : ∀ l, CL (tab k) l → ∀ s ∈ (tab k).base.data.stock, ∀ d l', s d = some l' →
+      spell k (false, l') = spell k (false, l) → l' = l)
+    (H2 : ∀ l, CL (tab k) l → ∀ s ∈ (oddD k).elbow.stock, ∀ d l', s d = some l' →
+      spell k (true, l') ≠ spell k (false, l))
+    (H3 : ∀ l, CL (tab k) l → ∀ parity key p,
+      Tile.Construction.Family.SelectKeyedRoute.spell k parity key p ≠ spell k (false, l))
+    (H4 : ∀ t e l, Checked (tab k) t e → t e = some l →
+      ¬ FB (σk k e).opposite (Tile.Construction.Frames.Frozen.label
+          (Tile.Construction.Passes.Cbp.Elbow.cbpFrameIndex k) (spell k (false, l)))) :
+    CertSel (tab k) (srcSys (tab k)) (renderSelect k false) (σk k) U (X0 (tab k)) :=
+  certSel_of_exhaustion _ _ _ _ _ hτ (srcSys_obligations _)
+    (selExhaustion_even_installed (tab k) k (oddD k) (cbp_tab k) U hU hpos (srcSys (tab k)) rfl rfl
+        hcb FB
+      hcen H0 H1 H2 H3 H4)
+
+end Tables
+
+end Tile.Construction.Labels.SelExhaustion
+
+
+
+end
+
+-- source: Tile.Construction.Select.StaticProved
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.StaticProved
+
+open Tile.Construction.Select.Select (Data Row)
+
+open Tile.Construction.Seed.MacroSeedLane (sideIdx)
+
+theorem evenData_stockCheck (k : Fin 4) :
+    Tile.Construction.Select.StoreSpelling.stockCheck (Tile.Construction.Family.Select.evenData k) =
+        true :=
+  match k with
+  | 0 => Tile.Construction.Select.StoreSpelling.stockCheck_BF
+  | 1 => Tile.Construction.Select.StoreSpelling.stockCheck_BF1e
+  | 2 => Tile.Construction.Select.StoreSpelling.stockCheck_BF2e
+  | 3 => Tile.Construction.Select.StoreSpelling.stockCheck_BF3e
+
+section GateKinds
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Construction.Select.Select (Slot PTile)
+
+open Tile.Construction.Labels.SelExhaustion (σk σk_opp render_eq liftTile_comp)
+
+open Tile.Construction.Native.SelectClassifier (renderSelect)
+
+end GateKinds
+
+section PathSep
+
+open Tile.ATAM Tile.Geometry
+
+open Tile.Construction.Select.Select (Slot Sel evalSel)
+
+open Tile.Construction.Select.ShapeFacts (boundary)
+
+end PathSep
+
+end Tile.Construction.Select.StaticProved
+
+
+
+end
+
+-- source: Tile.Construction.Family.CodebookPremisesProved
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Family.CodebookPremisesProved
+
+theorem cbpCodebookNamespaced : Tile.Construction.Seed.RootedNative.CBPCodebookNamespaced :=
+  Tile.Construction.Passes.Cbp.DescriptorFacts.cbpCodebookNamespaced
+
+end Tile.Construction.Family.CodebookPremisesProved
+
+
+
+end
+
+-- source: Tile.Construction.Select.SpellInjProved
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Select.SpellInjProved
+
+/-- **H1 (`Facts.h1`).** -/
+theorem h1 (k : Fin 4) : Tile.Construction.Select.Fibres.SpellInjCanon k := by
+  intro l l' hl hl' h
+  obtain ⟨hT, hv⟩ :=
+    Tile.Construction.Select.StoreSpelling.stock_valid _
+        (Tile.Construction.Select.StaticProved.evenData_stockCheck k) l hl
+  obtain ⟨hT', hv'⟩ :=
+    Tile.Construction.Select.StoreSpelling.stock_valid _
+        (Tile.Construction.Select.StaticProved.evenData_stockCheck k) l' hl'
+  exact Tile.Construction.Select.SpellInj.spellInjU k l l' hT hv hT' hv' h
+
+end Tile.Construction.Select.SpellInjProved
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.CertSelNativeProved
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.CertSelNativeProved
+
+open Tile.ATAM Tile.Geometry Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Select.Select
+
+open Tile.Construction.Family.SelectSpelling (spell nativeSpell? evenTemplates stationNames keyNames stationStateNames stationPositiveQOrder)
+
+open Tile.Construction.Select.StoreSpelling
+
+open Tile.Construction.Native.CommonSelectSourceDecoder (StateName)
+
+open Tile.Construction.Select.Fibres (StockLabel)
+
+open Tile.Construction.Select.CertNative (Checked X0 SelExhaustion exhaustion_of_certSel)
+
+open Tile.Construction.Labels.SelExhaustion (CL tab oddD σk σk_opp pinnedCert_installed DigitBF)
+
+open Tile.Construction.Labels.BFNamespaceCensus (BFNs ForeignBF bfTails Stem Pre)
+
+open Tile.Construction.Native.SelectClassifier (renderSelect)
+
+open Tile.Construction.Select.CertSel (CertSel)
+
+section Checks
+
+theorem mem_shapes4 (b bp : Bool) : (b, bp) ∈ shapes4 := by
+  cases b <;> cases bp <;> decide
+
+/-- `faceCheck` reads only the shapes. -/
+theorem faceCheck_congr {D E : Data} (hs : D.slots = E.slots) : faceCheck D = faceCheck E := by
+  unfold faceCheck
+  rw [hs]
+
+/-- `classCheck` reads only the shapes and the extras. -/
+theorem classCheck_congr {D E : Data} (hs : D.slots = E.slots) (he : D.extras = E.extras) :
+    classCheck D = classCheck E := by
+  unfold classCheck
+  rw [hs, he]
+
+theorem faceCheck_BF : faceCheck BF.data = true := by decide +kernel
+
+theorem faceCheck_BF1e : faceCheck BF1e.data = true :=
+  (faceCheck_congr BF1e.slots_eq).trans faceCheck_BF
+
+theorem faceCheck_BF2e : faceCheck BF2e.data = true :=
+  (faceCheck_congr BF2e.slots_eq).trans faceCheck_BF
+
+theorem faceCheck_BF3e : faceCheck BF3e.data = true :=
+  (faceCheck_congr BF3e.slots_eq).trans faceCheck_BF
+
+theorem classCheck_BF : classCheck BF.data = true := by decide +kernel
+
+theorem classCheck_BF1e : classCheck BF1e.data = true :=
+  (classCheck_congr BF1e.slots_eq BF1e.extras_eq).trans classCheck_BF
+
+theorem classCheck_BF2e : classCheck BF2e.data = true :=
+  (classCheck_congr BF2e.slots_eq BF2e.extras_eq).trans classCheck_BF
+
+theorem classCheck_BF3e : classCheck BF3e.data = true :=
+  (classCheck_congr BF3e.slots_eq BF3e.extras_eq).trans classCheck_BF
+
+theorem readOneCheck_BF : readOneCheck BF.data = true := by decide +kernel
+
+/-- Overwriting an entry by a one-option row keeps the predicate of `readOneCheck`. -/
+theorem readOne_set (x : List (Bool × ℕ)) (hx : x.length = 1) :
+    ∀ (n : ℕ) (l : List (List (Bool × ℕ))) (j : ℕ),
+      allIdx (fun i l => decide (i % 2 = 0) || decide (l.length = 1)) n l = true →
+      allIdx (fun i l => decide (i % 2 = 0) || decide (l.length = 1)) n (l.set j x) = true
+  | _, [], _, h => by
+      rw [List.set_nil]
+      exact h
+  | n, _ :: ys, 0, h => by
+      rw [List.set_cons_zero]
+      simp only [allIdx, Bool.and_eq_true] at h ⊢
+      exact ⟨by simp [hx], h.2⟩
+  | n, _ :: ys, j + 1, h => by
+      rw [List.set_cons_succ]
+      simp only [allIdx, Bool.and_eq_true] at h ⊢
+      exact ⟨h.1, readOne_set x hx (n + 1) ys j h.2⟩
+
+/-- Overwrites by one-option rows keep the predicate of `readOneCheck`. -/
+theorem readOne_setRows (rows : List (ℕ × List (Bool × ℕ)))
+    (hr : rows.all (fun row => decide (row.2.length = 1)) = true) :
+    ∀ t : List (List (Bool × ℕ)),
+      allIdx (fun i l => decide (i % 2 = 0) || decide (l.length = 1)) 0 t = true →
+      allIdx (fun i l => decide (i % 2 = 0) || decide (l.length = 1)) 0
+        (BFSide.setRows t rows) = true := by
+  induction rows with
+  | nil => intro t h; exact h
+  | cons row rows ih =>
+      intro t h
+      simp only [List.all_cons, Bool.and_eq_true, decide_eq_true_eq] at hr
+      exact ih hr.2 (t.set row.1 row.2) (readOne_set row.2 hr.1 0 t row.1 h)
+
+theorem readOneCheck_BF1e : readOneCheck BF1e.data = true := by
+  unfold readOneCheck
+  rw [Tile.Construction.Select.ReachTable.optTable_BF1e]
+  unfold BFSide.optTable
+  exact readOne_setRows _ (by decide) _ (readOne_setRows _ (by decide) _ readOneCheck_BF)
+
+theorem readOneCheck_BF2e : readOneCheck BF2e.data = true := by
+  unfold readOneCheck
+  rw [Tile.Construction.Select.ReachTable.optTable_BF2e]
+  unfold BFSide.optTable
+  exact readOne_setRows _ (by decide) _ (readOne_setRows _ (by decide) _ readOneCheck_BF)
+
+theorem readOneCheck_BF3e : readOneCheck BF3e.data = true := by
+  unfold readOneCheck
+  rw [Tile.Construction.Select.ReachTable.optTable_BF3e]
+  unfold BFSide.optTable
+  exact readOne_setRows _ (by decide) _ (readOne_setRows _ (by decide) _ readOneCheck_BF)
+
+theorem faceCheck_tab (k : Fin 4) : faceCheck (tab k).base.data = true :=
+  match k with
+  | 0 => faceCheck_BF
+  | 1 => faceCheck_BF1e
+  | 2 => faceCheck_BF2e
+  | 3 => faceCheck_BF3e
+
+theorem classCheck_tab (k : Fin 4) : classCheck (tab k).base.data = true :=
+  match k with
+  | 0 => classCheck_BF
+  | 1 => classCheck_BF1e
+  | 2 => classCheck_BF2e
+  | 3 => classCheck_BF3e
+
+theorem readOneCheck_tab (k : Fin 4) : readOneCheck (tab k).base.data = true :=
+  match k with
+  | 0 => readOneCheck_BF
+  | 1 => readOneCheck_BF1e
+  | 2 => readOneCheck_BF2e
+  | 3 => readOneCheck_BF3e
+
+theorem faceOK_of {D : Data} (hf : faceCheck D = true) (b bp : Bool) (x : Slot)
+    (hx : x ∈ D.slots b bp) (e : Direction 3) : faceOK b x e = true := by
+  unfold faceCheck at hf
+  have h1 := List.all_eq_true.mp hf (b, bp) (mem_shapes4 b bp)
+  have h2 := List.all_eq_true.mp h1 x hx
+  exact List.all_eq_true.mp h2 e (mem_directions e)
+
+theorem classOK_of {D : Data} (hc : classCheck D = true) (b bp : Bool) (x : Slot)
+    (hx : x ∈ D.slots b bp) (e : Direction 3) : classOK b bp x.2.1 e = true := by
+  simp only [classCheck, Bool.and_eq_true] at hc
+  have h1 := List.all_eq_true.mp hc.1 (b, bp) (mem_shapes4 b bp)
+  have h2 := List.all_eq_true.mp h1 x hx
+  exact List.all_eq_true.mp h2 e (mem_directions e)
+
+theorem extraOK_of {D : Data} (hc : classCheck D = true) (v : PTile) (hv : v ∈ D.extras)
+    (e : Direction 3) : extraOK v e = true := by
+  simp only [classCheck, Bool.and_eq_true] at hc
+  have h1 := List.all_eq_true.mp hc.2 v hv
+  exact List.all_eq_true.mp h1 e (mem_directions e)
+
+theorem classOK_dup {b bp : Bool} {κ : Kind} {e : Direction 3} (h : classOK b bp κ e = true)
+    {c : ℕ} {A : List Sel} (hf : κ.face e = some (c, A)) (hc : c ∈ dupList) :
+    b = true ∧ bp = dupBp c ∧ A = [Sel.s] := by
+  unfold classOK at h
+  rw [hf] at h
+  have h' : ((!(decide (c ∈ dupList)) || (b && decide (bp = dupBp c) && decide (A = [Sel.s]))) &&
+      (decide (c ≠ 4) || decide (e ≠ zm))) = true := h
+  rw [decide_eq_true hc] at h'
+  simp only [Bool.not_true, Bool.false_or, Bool.and_eq_true, decide_eq_true_eq] at h'
+  exact ⟨h'.1.1.1, h'.1.1.2, h'.1.2⟩
+
+theorem extraOK_spec {v : PTile} {d : Direction 3} (h : extraOK v d = true) {c : ℕ}
+    {A : List ℕ} (hv : v d = some (c, A)) : c ∉ dupList := by
+  unfold extraOK at h
+  rw [hv] at h
+  intro hc
+  have h' : (!(decide (c ∈ dupList))) = true := h
+  rw [decide_eq_true hc] at h'
+  cases h'
+
+theorem optTable_opts {D : Data} (hW : D.WF) (s : ℕ) (hs : s < D.n) (b : Bool) :
+    D.optTable[2 * s + b.toNat]? = some (D.opts s b) := by
+  have hi : 2 * s + b.toNat < D.optTable.length := by
+    rw [hW.optLen]; cases b <;> simp [Bool.toNat] <;> omega
+  unfold Data.opts
+  rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hi, Option.getD_some]
+
+/-- **Every state has one read-one option.** -/
+theorem readOne {D : Data} (hW : D.WF) (h : readOneCheck D = true) (s : ℕ) (hs : s < D.n) :
+    (D.opts s true).length = 1 := by
+  have hidx := optTable_opts hW s hs true
+  have h1 := allIdx_get _ 0 D.optTable (2 * s + Bool.toNat true) (D.opts s true) h hidx
+  simp only [Nat.zero_add, Bool.toNat_true, Bool.or_eq_true, decide_eq_true_eq] at h1
+  rcases h1 with h1 | h1
+  · omega
+  · exact h1
+
+/-- Two read-one rows of one state have the same written bit. -/
+theorem row_bp_eq {D : Data} (hW : D.WF) (h1 : readOneCheck D = true) (r r' : Row)
+    (hr : r ∈ D.rows) (hr' : r' ∈ D.rows) (hb : r.b = true) (hb' : r'.b = true)
+    (hs : r'.s = r.s) : r.bp = r'.bp := by
+  obtain ⟨hsn, hm⟩ := (D.mem_rows r).1 hr
+  obtain ⟨-, hm'⟩ := (D.mem_rows r').1 hr'
+  rw [hb] at hm
+  rw [hb', hs] at hm'
+  obtain ⟨o, ho⟩ := List.length_eq_one_iff.mp (readOne hW h1 r.s hsn)
+  rw [ho, List.mem_singleton] at hm hm'
+  exact (Prod.mk.inj (hm.trans hm'.symm)).1
+
+end Checks
+
+section Checked
+
+set_option backward.isDefEq.respectTransparency false in
+/-- **A checked face is a non-exempt slot face at a row of its shape**, carrying an internal
+class, the fork head label or the fork launch label. -/
+theorem checked_data (T : BFSelectTable) (hf : faceCheck T.base.data = true) (t : PTile)
+    (e : Direction 3) (hc : Checked T t e) (l : Label) (hte : t e = some l) :
+    ∃ (r : Row) (x : Slot) (c : ℕ) (A : List Sel), r ∈ T.base.data.rows ∧
+      x ∈ T.base.data.slots r.b r.bp ∧ x.2.1.face e = some (c, A) ∧
+      l = (c, A.map (evalSel T.base.data.keyOf r)) ∧ FaceKind c A e := by
+  obtain ⟨s, σ, final, m, hm, rfl, hn⟩ := hc
+  change m ∈ (T.base.data.slots σ.1 (T.base.data.pick s σ.1 σ.2).1).map
+    (T.base.data.slotEntry (T.base.data.rowOf s σ.1 σ.2) (T.base.data.altOf s σ.1 σ.2)) at hm
+  obtain ⟨x, hx, rfl⟩ := List.mem_map.mp hm
+  have hr : T.base.data.rowOf s σ.1 σ.2 ∈ T.base.data.rows :=
+    T.base.wf.rowOf_mem s s.isLt σ.1 σ.2
+  change T.base.data.tile x.2.1 (T.base.data.rowOf s σ.1 σ.2) e = some l at hte
+  rw [Data.tile_apply] at hte
+  obtain ⟨⟨c, A⟩, hface, hl⟩ := Option.map_eq_some_iff.mp hte
+  change Tile.ATAM.nbr x.1 e ∉
+    ({Data.readGuard σ.1, Data.exitGuard final} : Finset (Position 3)) ∪ {pos (-1) 1 0} at hn
+  have hnp : Tile.ATAM.nbr x.1 e ≠ pos (-1) 1 0 := fun h =>
+    hn (Finset.mem_union_right _ (Finset.mem_singleton.mpr h))
+  have hng : Tile.ATAM.nbr x.1 e ≠ Data.readGuard σ.1 := fun h =>
+    hn (Finset.mem_union_left _ (h ▸ Finset.mem_insert_self _ _))
+  have hok := faceOK_of hf σ.1 (T.base.data.pick s σ.1 σ.2).1 x hx e
+  unfold faceOK at hok
+  rw [hface] at hok
+  simp only [Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq] at hok
+  refine ⟨T.base.data.rowOf s σ.1 σ.2, x, c, A, hr, hx, hface, hl.symm, ?_⟩
+  rcases hok with (((h1 | h2) | h3) | h4) | h5
+  · exact absurd h1 hnp
+  · exact absurd h2 hng
+  · exact Or.inl h3
+  · exact Or.inr (Or.inl ⟨h4.1.1, h4.1.2, h4.2⟩)
+  · exact Or.inr (Or.inr ⟨h5.1.1, h5.1.2, h5.2⟩)
+
+/-- `checked_data` for a checked label (`CL`). -/
+theorem cl_data (T : BFSelectTable) (hf : faceCheck T.base.data = true) (l : Label)
+    (hl : CL T l) :
+    ∃ (r : Row) (x : Slot) (e : Direction 3) (c : ℕ) (A : List Sel), r ∈ T.base.data.rows ∧
+      x ∈ T.base.data.slots r.b r.bp ∧ x.2.1.face e = some (c, A) ∧
+      l = (c, A.map (evalSel T.base.data.keyOf r)) ∧ FaceKind c A e := by
+  obtain ⟨t, e, hc, hte⟩ := hl
+  obtain ⟨r, x, c, A, hr, hx, hface, hl, hk⟩ := checked_data T hf t e hc l hte
+  exact ⟨r, x, e, c, A, hr, hx, hface, hl, hk⟩
+
+/-- A checked label is a stock label. -/
+theorem cl_stock (k : Fin 4) (l : Label) (hl : CL (tab k) l) : StockLabel k l := by
+  obtain ⟨r, x, e, c, A, hr, hx, hface, rfl, -⟩ := cl_data (tab k) (faceCheck_tab k) l hl
+  refine ⟨(tab k).base.data.tile x.2.1 r, ?_, e, ?_⟩
+  · rw [← tab_data k]
+    exact (tab k).base.data.tile_mem_stock r hr x hx
+  · rw [Data.tile_apply, hface]
+    rfl
+
+end Checked
+
+section H023
+
+/-- **`H0`**: every checked label spells into the side-`k` namespace. -/
+theorem H0 (k : Fin 4) : ∀ l, CL (tab k) l → DigitBF k (spell k (false, l)) :=
+  fun l hl => Tile.Construction.Select.StaticProved.h0 k l (cl_stock k l hl)
+
+end H023
+
+section H1
+
+/-- Two classes with one canonical class are equal or one of the three duplicate pairs. -/
+theorem canon_cross {c c' : ℕ} (h : Tile.Construction.Select.Fibres.canon c' = Tile.Construction.Select.Fibres.canon c)
+    (hne : c' ≠ c) :
+    (c = 226 ∧ c' = 277) ∨ (c = 277 ∧ c' = 226) ∨ (c = 233 ∧ c' = 284) ∨
+      (c = 284 ∧ c' = 233) ∨ (c = 234 ∧ c' = 285) ∨ (c = 285 ∧ c' = 234) := by
+  unfold Tile.Construction.Select.Fibres.canon at h
+  split_ifs at h <;> omega
+
+/-- **No cross-duplicate bond**: two station faces carrying a duplicate pair with the same
+values would need one state with both read-one options. -/
+theorem dup_contra {D : Data} (hW : D.WF) (hcl : classCheck D = true) (h1 : readOneCheck D = true)
+    {r r' : Row} {x x' : Slot} {e d : Direction 3} {c c' : ℕ} {A A' : List Sel}
+    (hr : r ∈ D.rows) (hx : x ∈ D.slots r.b r.bp) (hface : x.2.1.face e = some (c, A))
+    (hr' : r' ∈ D.rows) (hx' : x' ∈ D.slots r'.b r'.bp) (hface' : x'.2.1.face d = some (c', A'))
+    (hval : A'.map (evalSel D.keyOf r') = A.map (evalSel D.keyOf r))
+    (hdc : c ∈ dupList) (hdc' : c' ∈ dupList) (hbp : dupBp c ≠ dupBp c') : False := by
+  obtain ⟨hb, hbp1, hA⟩ := classOK_dup (classOK_of hcl r.b r.bp x hx e) hface hdc
+  obtain ⟨hb', hbp1', hA'⟩ := classOK_dup (classOK_of hcl r'.b r'.bp x' hx' d) hface' hdc'
+  subst hA hA'
+  have hs : r'.s = r.s := by simpa [evalSel] using hval
+  have hbb := row_bp_eq hW h1 r r' hr hr' hb hb' hs
+  exact hbp (by rw [← hbp1, ← hbp1', hbb])
+
+/-- **`H1`**: a stock label spelling like a checked label is that label. -/
+theorem H1 (k : Fin 4) : ∀ l, CL (tab k) l → ∀ s ∈ (tab k).base.data.stock, ∀ d l',
+    s d = some l' → spell k (false, l') = spell k (false, l) → l' = l := by
+  intro l hl s hs d l' hsd hsp
+  have hsl : StockLabel k l := cl_stock k l hl
+  have hsl' : StockLabel k l' := ⟨s, by rw [← tab_data k]; exact hs, d, hsd⟩
+  obtain ⟨hcan, hval⟩ := Tile.Construction.Select.SpellInjProved.h1 k l l' hsl hsl' hsp
+  by_cases hc1 : l'.1 = l.1
+  · exact Prod.ext hc1 hval
+  exfalso
+  have hd3 : l.1 ∈ dupList ∧ l'.1 ∈ dupList ∧ dupBp l.1 ≠ dupBp l'.1 := by
+    rcases canon_cross hcan hc1 with
+      ⟨h1, h2⟩ | ⟨h1, h2⟩ | ⟨h1, h2⟩ | ⟨h1, h2⟩ | ⟨h1, h2⟩ | ⟨h1, h2⟩ <;>
+      (rw [h1, h2]; decide)
+  obtain ⟨r, x, e, c, A, hr, hx, hface, hleq, -⟩ := cl_data (tab k) (faceCheck_tab k) l hl
+  have hcl : l.1 = c := by subst hleq; rfl
+  have hlA : l.2 = A.map (evalSel (tab k).base.data.keyOf r) := by subst hleq; rfl
+  rcases ((tab k).base.data.mem_stock s).1 hs with ⟨r', hr', x', hx', rfl⟩ | hex
+  · rw [Data.tile_apply] at hsd
+    obtain ⟨⟨c', A'⟩, hface', hl'⟩ := Option.map_eq_some_iff.mp hsd
+    have hc' : l'.1 = c' := by subst hl'; rfl
+    have hA' : l'.2 = A'.map (evalSel (tab k).base.data.keyOf r') := by subst hl'; rfl
+    rw [hcl, hc'] at hd3
+    rw [hA', hlA] at hval
+    exact dup_contra (tab k).base.wf (classCheck_tab k) (readOneCheck_tab k) hr hx hface hr' hx'
+      hface' hval hd3.1 hd3.2.1 hd3.2.2
+  · obtain ⟨c', A'⟩ := l'
+    exact extraOK_spec (extraOK_of (classCheck_tab k) s hex d) hsd hd3.2.1
+
+end H1
+
+section Strings
+
+end Strings
+
+section Fan
+
+open Tile.Construction.Passes.Fan.Route
+
+open Tile.Construction.Passes.Fan.StructuralRouteRoles
+
+open Tile.Construction.Passes.Fan.StructuralGuide (Pt toward)
+
+open Tile.Construction.Passes.Fan.Core (gateTile westTile)
+
+end Fan
+
+section H4
+
+end H4
+
+section Assembly
+
+/-- **The pinned SELECT certificate at installed index `k`**, on every temperature-one system
+over the installed stock (`Tile.Construction.Platform.TileNumbering.installedInventory`). -/
+theorem certSel_installed (k : Fin 4) (U : System 3 String) (hτ : U.temperature = 1)
+    (hU : U.tileSet = Tile.Construction.Platform.TileNumbering.installedInventory.stock) (hpos : ∀ g, 0 < U.glue.strength g) :
+    CertSel (tab k) (Tile.Construction.Labels.SelExhaustion.srcSys (tab k)) (renderSelect k false) (σk k) U
+      (X0 (tab k)) :=
+  pinnedCert_installed k U hτ hU hpos Tile.Construction.Family.CodebookPremisesProved.cbpCodebookNamespaced FBc
+    (fun f hf i _e _ℓ h _ => ⟨f, hf, i, h⟩) (H0 k) (H1 k) (H2 k) (H3 k) (H4 k)
+
+variable {code : Tile.Simulation.CanonicalTargetCode 2} {hcode : code.Valid}
+
+end Assembly
+
+end Tile.Construction.Orientation.CertSelNativeProved
+
+
+
+end
+
+-- source: Tile.Construction.Orientation.SelectHeader
+section
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Orientation.SelectHeader
+
+open Tile.ATAM Tile.Geometry Tile.Simulation Tile.Checker.FiniteSingletonTrace
+
+open Tile.Construction.Select.Select Tile.Construction.Passes.Choice
+
+open Tile.Construction.Native.SelectClassifier Tile.Construction.Labels.SelExhaustion
+
+open Tile.Construction.Select.CertNative
+
+open Tile.Construction.Orientation.Projection
+
+open Tile.Construction.Passes.Delay.Control Tile.Construction.Passes.Delay.DepositRepairStock
+
+open Tile.Construction.Passes.Delay.DepositRepairInternal
+
+attribute [local irreducible] Tile.Construction.Family.Inventory.stock
+    Tile.Construction.Family.Family.stock Data.stock Data.rows
+  Tile.Construction.Passes.Delay.DepositRepairStock.starInventory
+      Tile.Construction.Passes.Delay.DepositRepairStock.E
+  Tile.Construction.Passes.Delay.DepositRepairStock.N
+      Tile.Construction.Platform.Construction.simulator
+
+theorem source_header_kind (k : Fin 4) :
+    (tab k).base.data.luKind =
+      ⟨none, some (4, [.s]), none, none, some (5, [.s]), none⟩ := by
+  fin_cases k <;> rfl
+
+theorem source_header_output (k : Fin 4) :
+    sourceHeader k xp = some (4, [(tab k).selS.val]) := by
+  change ((tab k).base.data.tile (tab k).base.data.luKind
+    ⟨(tab k).selS.val, false, false, 0⟩) xp = _
+  rw [source_header_kind]
+  rfl
+
+/-- Evaluation of the fixed prefix retains the entire unevaluated suffix. -/
+theorem template_prefix (k : Fin 4) :
+    ∃ rest : List (Entry 3 Label),
+      (tab k).base.data.driver.template (tab k).selS (false, false) =
+        ((pos (-1) 1 1, sourceHeader k), none) ::
+        ((pos 0 1 1, sourceNext k), none) :: rest := by
+  obtain ⟨rest, hs⟩ := slots_prefix k
+    ((tab k).base.data.pick (tab k).selS false false).1
+  refine ⟨rest.map ((tab k).base.data.slotEntry
+    ((tab k).base.data.rowOf (tab k).selS false false)
+    ((tab k).base.data.altOf (tab k).selS false false)), ?_⟩
+  change ((tab k).base.data.slots false _).map _ = _
+  rw [hs]
+  change ((pos (-1) 1 1, (tab k).base.data.tile (tab k).base.data.luKind
+      ((tab k).base.data.rowOf (tab k).selS false false)), none) ::
+    ((pos 0 1 1, sourceNext k), none) :: _ = _
+  rw [(tab k).base.wf.tile_lu]
+  rfl
+
+/-- The existing certified source route supplies the first local step. -/
+theorem source_first_step (k : Fin 4) :
+    LocalStepC (srcSys (tab k)) (selIndex (srcSys (tab k)))
+      ((tab k).base.data.driver.carried (tab k).selS (false, false) false ∪
+        (tab k).base.data.driver.parent (tab k).selS (false, false) false)
+      (pos (-1) 1 1, sourceHeader k) xp
+      ((pos 0 1 1, sourceNext k), none) := by
+  have hroute := (srcSys_obligations (tab k)).route
+    (tab k).selS (false, false) false (by intro h; cases h)
+  obtain ⟨rest, hs⟩ := template_prefix k
+  rw [hs] at hroute
+  change (∃ out, LocalStepC (srcSys (tab k)) (selIndex (srcSys (tab k)))
+      _ (pos (-1) 1 1, sourceHeader k) out
+      ((pos 0 1 1, sourceNext k), none)) ∧ _ at hroute
+  obtain ⟨out, hstep⟩ := hroute.1
+  have hgeom : nbr (pos (-1) 1 1) xp = pos 0 1 1 := by
+    funext axis
+    fin_cases axis <;> rfl
+  have hout : out = xp := by
+    apply Direction.step_injective
+    funext axis
+    have h₁ := congrFun hstep.position axis
+    have h₂ := congrFun hgeom axis
+    simp only [nbr, Position.translate_apply] at h₁ h₂
+    omega
+  simpa only [hout] using hstep
+
+/-- The real header output belongs to the certificate's checked domain. -/
+theorem header_checked (k : Fin 4) : Checked (tab k) (sourceHeader k) xp := by
+  obtain ⟨rest, hs⟩ := template_prefix k
+  refine ⟨(tab k).selS, (false, false), false,
+    ((pos (-1) 1 1, sourceHeader k), none), ?_, rfl, ?_⟩
+  · rw [hs]
+    exact List.mem_cons_self
+  · rw [(source_first_step k).position]
+    exact (source_first_step k).fresh
+
+theorem source_receivers (k : Fin 4) :
+    incomingTiles (srcSys (tab k)) (sourceHeader k) xp = {sourceNext k} := by
+  rw [← exactAt_selIndex (srcSys (tab k)) rfl (sourceHeader k) xp]
+  exact (source_first_step k).receivers
+
+theorem output_face (k : Fin 4) : renderHeader k (output k) = some (edgeLabel k) := by
+  rw [renderHeader, output, render_face, source_header_output]
+  rfl
+
+/-- Unconditional installed receiver fibre, with no checked-domain premise
+left to its caller. -/
+theorem U5_fibre (k : Fin 4) :
+    Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam.fibre (nextPred k)
+        (some (edgeLabel k)) =
+      {nextTile k} := by
+  have hc := Tile.Construction.Orientation.CertSelNativeProved.certSel_installed k reference rfl rfl
+    (fun _ => Nat.one_pos)
+  have hrecv := (exhaustion_of_certSel _ _ _ _ _ hc)
+    (sourceHeader k) xp (header_checked k)
+  rw [source_receivers, Finset.image_singleton] at hrecv
+  have hf := Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam.incomingTiles_eq_fibre
+    reference rfl (fun _ => Nat.one_pos) (renderHeader k) (output k)
+    (edgeLabel k) (output_face k)
+  exact hf.symm.trans hrecv
+
+theorem next_input (k : Fin 4) : nextTile k (nextPred k) = some (edgeLabel k) := by
+  have hm : nextTile k ∈ Tile.Construction.FrameZero.ApexSeamRepair.r5InventorySeam.fibre
+      (nextPred k)
+      (some (edgeLabel k)) := by
+    rw [U5_fibre]
+    exact Finset.mem_singleton_self _
+  exact (Tile.Construction.Family.Inventory.mem_fibre.mp hm).2
+
+theorem next_nonblank_proof (k : Fin 4) :
+    Tile.Construction.Passes.Out.OutgoingSource.PaperStatic.nonblank (nextTile k) = true :=
+  nonblank_of_face _ _ _ (next_input k)
+
+end Tile.Construction.Orientation.SelectHeader
+
+
+
+end
+
+section
+open Tile in
+open Tile.Construction in
+open Tile.Construction.Orientation in
+open Tile.Construction.Orientation.SelectHeader in
+open Tile.ATAM in
+open Tile.Geometry in
+open Tile.Simulation in
+open Tile.Checker.FiniteSingletonTrace in
+open Tile.Construction.Select.Select in
+open Tile.Construction.Passes.Choice in
+open Tile.Construction.Native.SelectClassifier in
+open Tile.Construction.Labels.SelExhaustion in
+open Tile.Construction.Select.CertNative in
+open Tile.Construction.Orientation.Projection in
+open Tile.Construction.Passes.Delay.Control in
+open Tile.Construction.Passes.Delay.DepositRepairStock in
+open Tile.Construction.Passes.Delay.DepositRepairInternal in
+theorem solution :
+    ∀ (k : Fin 4),
+    Tile.Construction.Passes.Out.OutgoingSource.PaperStatic.nonblank (nextTile k) = true :=
+  @Tile.Construction.Orientation.SelectHeader.next_nonblank_proof
+end

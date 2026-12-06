@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a8.Thm_GlobalTheory_FontaineAll_fontaineAt_all
 -- name    : GlobalTheory.FontaineAll.fontaineAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:53:38.162257+00:00
 -- url     : https://prove2.me/theorems/06a868a5-1e4e-500c-b921-17b22b1ef5c2

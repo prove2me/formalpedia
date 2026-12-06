@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7a.Thm_PositivityTheory_RgBcC_cxEx_model
 -- name    : PositivityTheory.RgBcC.cxEx_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:18:46.948559+00:00
 -- url     : https://prove2.me/theorems/1c7af186-8556-5ac9-8d9b-156ee650f4de

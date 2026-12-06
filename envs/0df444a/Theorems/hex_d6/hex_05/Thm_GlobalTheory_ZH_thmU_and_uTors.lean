@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_05.Thm_GlobalTheory_ZH_thmU_and_uTors
 -- name    : GlobalTheory.ZH.thmU_and_uTors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:16:20.946253+00:00
 -- url     : https://prove2.me/theorems/d6059f69-40ff-5c82-9526-dfed25d38e06

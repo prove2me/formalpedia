@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_81.Thm_Formalism_L2_SG_Pf_FibQ_modeG
 -- name    : Formalism.L2.SG.Pf.FibQ.modeG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:48:12.534375+00:00
 -- url     : https://prove2.me/theorems/418100b3-b769-5bfa-801f-50a443bb314c

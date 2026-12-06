@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_61.Thm_GlobalTheory_KFinCuspAvgType_isTypeAt_avgN
 -- name    : GlobalTheory.KFinCuspAvgType.isTypeAt_avgN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:20:22.946632+00:00
 -- url     : https://prove2.me/theorems/ac61bd8d-e4ae-514d-bad4-3badfec9d1ba

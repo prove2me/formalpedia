@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_02.Thm_GlobalTheory_TorFin_RightTr_exists_rightTranslation
 -- name    : GlobalTheory.TorFin.RightTr.exists_rightTranslation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:23.998854+00:00
 -- url     : https://prove2.me/theorems/c802dda1-8864-5158-ad77-3d2349aacd54

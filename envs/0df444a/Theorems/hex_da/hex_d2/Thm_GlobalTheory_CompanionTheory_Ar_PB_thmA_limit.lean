@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_PB_thmA_limit
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.thmA_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:56:49.293465+00:00
 -- url     : https://prove2.me/theorems/dad2ccde-c170-5702-a5bb-420cabbeb333

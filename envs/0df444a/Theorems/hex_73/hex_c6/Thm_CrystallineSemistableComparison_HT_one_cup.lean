@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c6.Thm_CrystallineSemistableComparison_HT_one_cup
 -- name    : CrystallineSemistableComparison.HT.one_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:59.523487+00:00
 -- url     : https://prove2.me/theorems/73c6a862-b045-5157-af38-af99024e25a8

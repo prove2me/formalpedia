@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_92.Thm_GlobalTheory_NL_AtZero_lat_one_std
 -- name    : GlobalTheory.NL.AtZero.lat_one_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:02:53.694611+00:00
 -- url     : https://prove2.me/theorems/7a92e9e8-53d4-5097-a768-ed9402bd8e3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c2.Thm_GlobalTheory_ArcBdd_cusp_values_bounded_on_arc
 -- name    : GlobalTheory.ArcBdd.cusp_values_bounded_on_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:55:24.502241+00:00
 -- url     : https://prove2.me/theorems/fdc2a333-004b-5cbc-8eaa-1d08472ea070

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_58.Thm_GlobalTheory_SiegelSet_Model_torus_eq_one
 -- name    : GlobalTheory.SiegelSet.Model.torus_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:20.345914+00:00
 -- url     : https://prove2.me/theorems/a458e1a2-77c3-5d48-8ccc-28f2ed814263

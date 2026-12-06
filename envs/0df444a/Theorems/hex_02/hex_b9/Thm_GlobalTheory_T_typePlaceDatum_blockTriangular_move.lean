@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b9.Thm_GlobalTheory_T_typePlaceDatum_blockTriangular_move
 -- name    : GlobalTheory.T.typePlaceDatum_blockTriangular_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:03.273877+00:00
 -- url     : https://prove2.me/theorems/02b9cd53-588e-5d57-bf11-b49c2e038ea2

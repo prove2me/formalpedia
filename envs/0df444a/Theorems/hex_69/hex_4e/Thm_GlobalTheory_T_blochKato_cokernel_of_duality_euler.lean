@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4e.Thm_GlobalTheory_T_blochKato_cokernel_of_duality_euler
 -- name    : GlobalTheory.T.blochKato_cokernel_of_duality_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:27:06.633295+00:00
 -- url     : https://prove2.me/theorems/694eb272-1e8c-582f-a93c-5c45de94b8b9

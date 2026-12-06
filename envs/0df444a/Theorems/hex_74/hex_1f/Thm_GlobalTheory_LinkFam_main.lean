@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1f.Thm_GlobalTheory_LinkFam_main
 -- name    : GlobalTheory.LinkFam.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:55.055583+00:00
 -- url     : https://prove2.me/theorems/741f47de-e91a-56bf-954a-2579c5432821

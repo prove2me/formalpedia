@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_61.Thm_PositivityTheory_SiegelWeilFormula_AStep_fcAll
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.fcAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:27.452503+00:00
 -- url     : https://prove2.me/theorems/4c61ad48-7601-55e7-a636-86ea7c583582

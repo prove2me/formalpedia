@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_54.Thm_GlobalTheory_Mem_Col2_TC_step_gam_mem_UJ
 -- name    : GlobalTheory.Mem.Col2.TC.step_gam_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:09.47699+00:00
 -- url     : https://prove2.me/theorems/bb54ffe3-a48a-5ce2-bc83-f5996b0b83f7

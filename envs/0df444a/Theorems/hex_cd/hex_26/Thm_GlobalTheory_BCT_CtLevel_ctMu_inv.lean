@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_26.Thm_GlobalTheory_BCT_CtLevel_ctMu_inv
 -- name    : GlobalTheory.BCT.CtLevel.ctMu_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:53.615247+00:00
 -- url     : https://prove2.me/theorems/cd263355-e669-5dc0-813b-412a02d2909d

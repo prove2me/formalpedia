@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fb.Thm_GlobalTheory_MomT_SplitK_splitk
 -- name    : GlobalTheory.MomT.SplitK.splitk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:32:32.624281+00:00
 -- url     : https://prove2.me/theorems/09fbfedd-7dfd-5e5a-b1b0-8fe2bca4b59f

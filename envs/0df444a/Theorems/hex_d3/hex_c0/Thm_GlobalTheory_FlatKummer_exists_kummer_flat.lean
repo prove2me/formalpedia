@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c0.Thm_GlobalTheory_FlatKummer_exists_kummer_flat
 -- name    : GlobalTheory.FlatKummer.exists_kummer_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:10.436171+00:00
 -- url     : https://prove2.me/theorems/d3c00fb5-9437-5398-9e5b-42ff2d1210c9

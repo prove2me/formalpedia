@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_GlobalTheory_UU_generic_card_and_nondeg
 -- name    : GlobalTheory.UU.generic_card_and_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:09.414627+00:00
 -- url     : https://prove2.me/theorems/76d8cb6e-49f6-5227-93d5-f16939f1a968

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e0.Thm_GlobalTheory_SteepMult_Equivariance_phiN_tAct
 -- name    : GlobalTheory.SteepMult.Equivariance.phiN_tAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:13.356548+00:00
 -- url     : https://prove2.me/theorems/42e00ac9-173b-547a-94be-5c90312a1163

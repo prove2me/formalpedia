@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7c.Thm_GlobalTheory_StringDecomp_stringDecomp_holds
 -- name    : GlobalTheory.StringDecomp.stringDecomp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:31.484074+00:00
 -- url     : https://prove2.me/theorems/6f7c5784-c026-528f-988e-36ff61024728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_dc.Thm_GlobalTheory_Grow_isCompact_setOf_height_le
 -- name    : GlobalTheory.Grow.isCompact_setOf_height_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:23.263053+00:00
 -- url     : https://prove2.me/theorems/60dc269c-2aab-53ca-a0c4-f40c23fbc995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e5.Thm_GlobalTheory_Diag_PG_Inhab_inhabited_at_large_scale
 -- name    : GlobalTheory.Diag.PG.Inhab.inhabited_at_large_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:18:16.125046+00:00
 -- url     : https://prove2.me/theorems/a3e5c25d-98c9-54b5-a675-53ece34dd4b7

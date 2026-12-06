@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_24.Thm_WinLoseMinimax_corollary_2_10
 -- name    : WinLoseMinimax.corollary_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:25:44.778637+00:00
 -- url     : https://prove2.me/theorems/f4249e32-f242-47e6-a26a-3eb4ec7637d4

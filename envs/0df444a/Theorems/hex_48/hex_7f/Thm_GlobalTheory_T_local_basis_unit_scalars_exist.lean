@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7f.Thm_GlobalTheory_T_local_basis_unit_scalars_exist
 -- name    : GlobalTheory.T.local_basis_unit_scalars_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:59.630302+00:00
 -- url     : https://prove2.me/theorems/487f0be4-d5e8-538b-bc62-f99ec19eea91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1c.Thm_GlobalTheory_T_gramClassEq_of_sigmaHermitianForm_bounds
 -- name    : GlobalTheory.T.gramClassEq_of_sigmaHermitianForm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:56.526484+00:00
 -- url     : https://prove2.me/theorems/8f1c7513-63e1-5081-9b07-8b9b743fcced

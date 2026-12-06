@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1a.Thm_GlobalTheory_St_G_tlat_one_genus
 -- name    : GlobalTheory.St.G.tlat_one_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:34.421125+00:00
 -- url     : https://prove2.me/theorems/751af502-8aaf-5bc5-b541-efe10fb674bf

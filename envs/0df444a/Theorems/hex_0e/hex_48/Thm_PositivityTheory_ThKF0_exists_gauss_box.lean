@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_PositivityTheory_ThKF0_exists_gauss_box
 -- name    : PositivityTheory.ThKF0.exists_gauss_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:15.382667+00:00
 -- url     : https://prove2.me/theorems/0e486aca-9f4f-5b20-9f8a-3bf8bbcdad27

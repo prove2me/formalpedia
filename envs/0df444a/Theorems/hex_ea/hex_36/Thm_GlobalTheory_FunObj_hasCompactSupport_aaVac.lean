@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_36.Thm_GlobalTheory_FunObj_hasCompactSupport_aaVac
 -- name    : GlobalTheory.FunObj.hasCompactSupport_aaVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:25:49.528285+00:00
 -- url     : https://prove2.me/theorems/ea36e4c4-8411-5fe3-b643-e7648ad717c1

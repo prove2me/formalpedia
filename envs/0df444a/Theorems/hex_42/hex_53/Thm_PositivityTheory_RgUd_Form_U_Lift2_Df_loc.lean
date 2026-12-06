@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_53.Thm_PositivityTheory_RgUd_Form_U_Lift2_Df_loc
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.Df_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:47:05.453122+00:00
 -- url     : https://prove2.me/theorems/4253f149-49dc-5b3a-9149-6d78e0b50c65

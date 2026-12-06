@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0f.Thm_GlobalTheory_LeviIdx_adelicGL_map_piW
 -- name    : GlobalTheory.LeviIdx.adelicGL_map_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:01.604479+00:00
 -- url     : https://prove2.me/theorems/f40f76ce-e6e0-5192-b110-880e86fd56f2

@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_d0.hex_14.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_BoxPresOf
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_BoxPresOf
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-05T23:13:20.60562+00:00
+-- url     : https://prove2.me/theorems/d0141622-a943-52fe-bbea-49666de2bd43
+-- title:
+--   Box Pres Of
+-- statement:
+--   Definitions and structural lemmas for Box Pres Of, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean
+
+import Definitions.hex_62.hex_0d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_KatoUse
+import Definitions.hex_af.hex_1c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_IsLocPres
+import Definitions.hex_69.hex_12.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_BoxAbs
+import Definitions.hex_ec.hex_0f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_BoxCount
+import Definitions.hex_36.hex_de.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_DatFacts
+import Definitions.hex_06.hex_c8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_DatLoc
+import Definitions.hex_1c.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_FinrankKerAdRepComplexConjSubOneEqBoxDef
+import Definitions.hex_cb.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_NotPrimeDvdRelIndexKerInducedUnitaryRep
+import Definitions.hex_21.hex_65.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_ExistsGaloisCyclotomicNegOneTrivialOnEtaPsi
+import Definitions.hex_4b.hex_39.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_ExistsFinitePlaceSetFactoringThroughGS
+import Definitions.hex_15.hex_c8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_InertiaLeNormalIffKerLeAndInertiaLe
+import Definitions.hex_de.hex_78.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_ExistsDecompositionFieldFrobeniusData
+import Definitions.hex_4e.hex_91.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeGroups_GaloisGroupPhiCondition
+import Definitions.hex_f8.hex_7b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CommutativeAlgebra_KillLoc
+import Definitions.hex_a7.hex_6a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CommutativeAlgebra_ExistsLocallyConstantDOneEqCocycleOfTameInertia
+import Definitions.hex_b1.hex_b9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_LocalRingsCompletion_dvrFinite
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.MainNotions.N Formalism.BasicNotions Formalism.BasicNotions.Loc GlobalTheory.GalOfCusp Matrix IsLocalRing
+open UpperTheory.V UpperTheory.V.Base UpperTheory.V.HV UpperTheory.V.Alg UpperTheory.V.U3
+section SlopeTestRemainingChoices
+variable {O : Type} [CommRing O] [IsLocalRing O] {Γ : Type} [Group Γ] (η : Γ →* ℤˣ) (Ψ : Γ →* Oˣ)
+variable [TopologicalSpace Γ] [IsTopologicalGroup Γ]
+end SlopeTestRemainingChoices
+
+

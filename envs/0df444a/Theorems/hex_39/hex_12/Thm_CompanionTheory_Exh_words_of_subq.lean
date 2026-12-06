@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_12.Thm_CompanionTheory_Exh_words_of_subq
 -- name    : CompanionTheory.Exh.words_of_subq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:04.42141+00:00
 -- url     : https://prove2.me/theorems/3912df0e-ee3c-51ac-b59b-cb5e57dd2f58

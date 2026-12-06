@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_52.Thm_FunctorialResolution_EmbeddedResolution_DivisorReductionBoundary_inStrictNormalCrossingPosition_comap_lowerBoundaryAfterBlowup
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReductionBoundary.inStrictNormalCrossingPosition_comap_lowerBoundaryAfterBlowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:21:40.14607+00:00
 -- url     : https://prove2.me/theorems/da529756-ddbe-5797-af11-6f811390c401

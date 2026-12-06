@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f4.Thm_PI_OmVd_isoExt_of
 -- name    : PI.OmVd.isoExt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:27.115068+00:00
 -- url     : https://prove2.me/theorems/aff41573-1bf5-59e6-bdaf-80bdad37685f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_75.Thm_GlobalTheory_T_indefiniteUnitaryCharacter_eq_one_cayleyRotation
 -- name    : GlobalTheory.T.indefiniteUnitaryCharacter_eq_one_cayleyRotation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:25.114196+00:00
 -- url     : https://prove2.me/theorems/f87517fc-efb6-534a-bc09-6524860a6ba0

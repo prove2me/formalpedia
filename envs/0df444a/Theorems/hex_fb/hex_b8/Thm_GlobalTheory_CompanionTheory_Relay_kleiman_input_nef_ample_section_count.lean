@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b8.Thm_GlobalTheory_CompanionTheory_Relay_kleiman_input_nef_ample_section_count
 -- name    : GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:21:09.588151+00:00
 -- url     : https://prove2.me/theorems/fbb80527-5644-58f9-888f-2d96be295922

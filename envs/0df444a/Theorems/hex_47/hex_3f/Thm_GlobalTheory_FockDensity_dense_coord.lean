@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3f.Thm_GlobalTheory_FockDensity_dense_coord
 -- name    : GlobalTheory.FockDensity.dense_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:01:17.947056+00:00
 -- url     : https://prove2.me/theorems/473f2c20-6d52-56d8-b45c-0b1392f92e14

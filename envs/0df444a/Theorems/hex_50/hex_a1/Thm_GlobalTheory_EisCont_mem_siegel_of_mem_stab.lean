@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a1.Thm_GlobalTheory_EisCont_mem_siegel_of_mem_stab
 -- name    : GlobalTheory.EisCont.mem_siegel_of_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:44.893755+00:00
 -- url     : https://prove2.me/theorems/50a1ba25-fc4a-5797-a4b7-d9ccbb036a04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_73.Thm_GlobalTheory_WildUnipotent_eq_one_of_wild
 -- name    : GlobalTheory.WildUnipotent.eq_one_of_wild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:50:10.970425+00:00
 -- url     : https://prove2.me/theorems/51730a70-fe43-55c6-88dc-7ae40d278d2f

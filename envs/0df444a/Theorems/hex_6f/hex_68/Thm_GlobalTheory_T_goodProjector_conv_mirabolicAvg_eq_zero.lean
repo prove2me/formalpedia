@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_68.Thm_GlobalTheory_T_goodProjector_conv_mirabolicAvg_eq_zero
 -- name    : GlobalTheory.T.goodProjector_conv_mirabolicAvg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:32.585485+00:00
 -- url     : https://prove2.me/theorems/6f685bbd-35e7-5139-98e2-c952c42b0478

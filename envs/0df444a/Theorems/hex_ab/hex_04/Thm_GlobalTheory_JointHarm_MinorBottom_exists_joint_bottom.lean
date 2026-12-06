@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_04.Thm_GlobalTheory_JointHarm_MinorBottom_exists_joint_bottom
 -- name    : GlobalTheory.JointHarm.MinorBottom.exists_joint_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:40.710243+00:00
 -- url     : https://prove2.me/theorems/ab0454cc-7e81-5f4f-bad5-9d661f6d4e60

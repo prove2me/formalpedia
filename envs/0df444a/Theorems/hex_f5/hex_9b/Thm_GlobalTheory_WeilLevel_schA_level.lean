@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9b.Thm_GlobalTheory_WeilLevel_schA_level
 -- name    : GlobalTheory.WeilLevel.schA_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:15.119372+00:00
 -- url     : https://prove2.me/theorems/f59bb7ad-defd-5361-9d47-572271e4b984

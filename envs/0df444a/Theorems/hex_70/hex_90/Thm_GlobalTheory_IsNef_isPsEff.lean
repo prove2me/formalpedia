@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_90.Thm_GlobalTheory_IsNef_isPsEff
 -- name    : GlobalTheory.IsNef.isPsEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:00:23.270849+00:00
 -- url     : https://prove2.me/theorems/7090d131-efba-5136-ac1f-b849ecdc529a

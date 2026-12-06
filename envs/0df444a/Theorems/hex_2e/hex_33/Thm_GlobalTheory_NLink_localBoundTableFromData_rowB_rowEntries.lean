@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_33.Thm_GlobalTheory_NLink_localBoundTableFromData_rowB_rowEntries
 -- name    : GlobalTheory.NLink.localBoundTableFromData_rowB_rowEntries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:57:56.276309+00:00
 -- url     : https://prove2.me/theorems/2e33b27f-acda-5e54-9973-fdff949b5ab5

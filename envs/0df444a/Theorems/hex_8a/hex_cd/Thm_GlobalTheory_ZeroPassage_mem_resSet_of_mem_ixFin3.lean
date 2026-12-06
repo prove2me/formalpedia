@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_cd.Thm_GlobalTheory_ZeroPassage_mem_resSet_of_mem_ixFin3
 -- name    : GlobalTheory.ZeroPassage.mem_resSet_of_mem_ixFin3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:31.271996+00:00
 -- url     : https://prove2.me/theorems/8acd2895-6f51-5232-8d41-810020425786

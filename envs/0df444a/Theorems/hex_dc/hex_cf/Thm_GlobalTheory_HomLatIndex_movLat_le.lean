@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cf.Thm_GlobalTheory_HomLatIndex_movLat_le
 -- name    : GlobalTheory.HomLatIndex.movLat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:35.183106+00:00
 -- url     : https://prove2.me/theorems/dccf766e-455f-5c5a-b39e-0dbfdf9d4723

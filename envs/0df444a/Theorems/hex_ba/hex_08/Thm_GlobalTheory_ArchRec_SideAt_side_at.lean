@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_08.Thm_GlobalTheory_ArchRec_SideAt_side_at
 -- name    : GlobalTheory.ArchRec.SideAt.side_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:49.688049+00:00
 -- url     : https://prove2.me/theorems/ba083f25-29c1-5986-ab1f-7e5aa8f437b9

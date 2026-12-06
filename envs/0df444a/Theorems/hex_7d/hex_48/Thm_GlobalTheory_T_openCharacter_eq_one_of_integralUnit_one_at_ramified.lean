@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_48.Thm_GlobalTheory_T_openCharacter_eq_one_of_integralUnit_one_at_ramified
 -- name    : GlobalTheory.T.openCharacter_eq_one_of_integralUnit_one_at_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:08.354211+00:00
 -- url     : https://prove2.me/theorems/7d48db6a-7924-5960-a4ce-e032a9eced2d

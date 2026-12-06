@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_17.Thm_GlobalTheory_T_siu_inequality_integral_holds
 -- name    : GlobalTheory.T.siu_inequality_integral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:58.379106+00:00
 -- url     : https://prove2.me/theorems/411703e5-1705-55e3-a5b7-3e3daaf18996

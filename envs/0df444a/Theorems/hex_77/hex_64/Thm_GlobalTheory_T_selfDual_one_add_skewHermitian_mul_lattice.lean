@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_64.Thm_GlobalTheory_T_selfDual_one_add_skewHermitian_mul_lattice
 -- name    : GlobalTheory.T.selfDual_one_add_skewHermitian_mul_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:02.629421+00:00
 -- url     : https://prove2.me/theorems/7764557e-6fe4-5df4-898a-e60f020e6b40

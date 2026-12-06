@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f3.Thm_GlobalTheory_MajorantConj_congr_inv
 -- name    : GlobalTheory.MajorantConj.congr_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:18.06032+00:00
 -- url     : https://prove2.me/theorems/e2f375c2-e262-5cec-bbd0-4b8808c253a2

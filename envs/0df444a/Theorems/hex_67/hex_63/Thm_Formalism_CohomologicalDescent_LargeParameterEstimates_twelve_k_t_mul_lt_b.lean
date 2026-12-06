@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_63.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_twelve_k_t_mul_lt_b
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.twelve_k_t_mul_lt_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:16:58.424883+00:00
 -- url     : https://prove2.me/theorems/6763a1b1-2782-5f5d-b450-1d0556db57b2

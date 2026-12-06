@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_55.Thm_GlobalTheory_TypeSumCtrl_Dw_sum
 -- name    : GlobalTheory.TypeSumCtrl.Dw_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:41.504149+00:00
 -- url     : https://prove2.me/theorems/8655ae3a-0dfe-5807-8a8e-6a7aa3a4bded

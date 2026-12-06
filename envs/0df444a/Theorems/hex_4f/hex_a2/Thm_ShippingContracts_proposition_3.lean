@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a2.Thm_ShippingContracts_proposition_3
 -- name    : ShippingContracts.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:21.414981+00:00
 -- url     : https://prove2.me/theorems/4fa2c0d2-83d0-4c11-8eef-55d08df1daef

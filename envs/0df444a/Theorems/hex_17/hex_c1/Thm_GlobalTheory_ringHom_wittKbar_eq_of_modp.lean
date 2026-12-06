@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c1.Thm_GlobalTheory_ringHom_wittKbar_eq_of_modp
 -- name    : GlobalTheory.ringHom_wittKbar_eq_of_modp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:48.835178+00:00
 -- url     : https://prove2.me/theorems/17c1d92b-f7ab-5c58-8d62-b264ff79c948

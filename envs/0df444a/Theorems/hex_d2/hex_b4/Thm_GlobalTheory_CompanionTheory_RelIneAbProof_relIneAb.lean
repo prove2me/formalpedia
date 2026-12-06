@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b4.Thm_GlobalTheory_CompanionTheory_RelIneAbProof_relIneAb
 -- name    : GlobalTheory.CompanionTheory.RelIneAbProof.relIneAb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:49:09.955624+00:00
 -- url     : https://prove2.me/theorems/d2b4ce4a-098b-54bf-80fa-2190ec2a513b

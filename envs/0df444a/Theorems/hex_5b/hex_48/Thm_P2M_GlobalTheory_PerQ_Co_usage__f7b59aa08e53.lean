@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_48.Thm_P2M_GlobalTheory_PerQ_Co_usage__f7b59aa08e53
 -- name    : P2M_GlobalTheory_PerQ_Co_usage__f7b59aa08e53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:43:15.143614+00:00
 -- url     : https://prove2.me/theorems/5b4885fd-460e-5dc8-a238-7b4f7df1a861

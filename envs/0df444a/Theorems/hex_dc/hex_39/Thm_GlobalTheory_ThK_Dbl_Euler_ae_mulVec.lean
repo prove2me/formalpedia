@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_39.Thm_GlobalTheory_ThK_Dbl_Euler_ae_mulVec
 -- name    : GlobalTheory.ThK.Dbl.Euler.ae_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:37:41.195658+00:00
 -- url     : https://prove2.me/theorems/dc39dba8-09d7-56fb-b0c4-8edac550f592

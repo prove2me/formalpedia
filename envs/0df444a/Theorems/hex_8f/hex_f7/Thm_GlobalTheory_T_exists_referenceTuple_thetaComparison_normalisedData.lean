@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f7.Thm_GlobalTheory_T_exists_referenceTuple_thetaComparison_normalisedData
 -- name    : GlobalTheory.T.exists_referenceTuple_thetaComparison_normalisedData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:57.493319+00:00
 -- url     : https://prove2.me/theorems/8ff71965-0a9c-596c-996c-9800f4287e81

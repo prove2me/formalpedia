@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c9.Thm_GlobalTheory_PartDims_dimParts
 -- name    : GlobalTheory.PartDims.dimParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:08:41.205617+00:00
 -- url     : https://prove2.me/theorems/5ac96ced-f58e-5350-baca-d557bee1c20c

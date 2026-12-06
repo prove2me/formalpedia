@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9b.Thm_GlobalTheory_FamDlGap_ptDl_along_family_gap
 -- name    : GlobalTheory.FamDlGap.ptDl_along_family_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:53:02.152664+00:00
 -- url     : https://prove2.me/theorems/129bdf52-c9a8-52bc-bdb5-1dd0c2627deb

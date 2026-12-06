@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c0.Thm_GlobalTheory_familyUnif_card_le
 -- name    : GlobalTheory.familyUnif_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:00:20.596224+00:00
 -- url     : https://prove2.me/theorems/91c06cd8-3b39-5ae7-951b-6553e6ba3409

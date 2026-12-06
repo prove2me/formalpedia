@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a5.Thm_GlobalTheory_RatAut_finite_data
 -- name    : GlobalTheory.RatAut.finite_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:13:07.03284+00:00
 -- url     : https://prove2.me/theorems/6ca51f13-a090-5265-8ed6-134cd950850b

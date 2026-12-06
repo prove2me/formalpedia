@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_90.Thm_GlobalTheory_SplitIdx_LocIndex_comap_mulL
 -- name    : GlobalTheory.SplitIdx.LocIndex.comap_mulL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:24.227323+00:00
 -- url     : https://prove2.me/theorems/b0905a12-f980-57ce-825a-c923093628a5

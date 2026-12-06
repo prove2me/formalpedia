@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d5.Thm_GlobalTheory_SphTheta_lowBlocks_borel
 -- name    : GlobalTheory.SphTheta.lowBlocks_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:17.706597+00:00
 -- url     : https://prove2.me/theorems/4cd5b4db-4d0c-5467-96b5-866b8ac36f47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_58.Thm_GlobalTheory_T_adelicAddChar_eq_archimedean_mul_finprod_local
 -- name    : GlobalTheory.T.adelicAddChar_eq_archimedean_mul_finprod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:58.898489+00:00
 -- url     : https://prove2.me/theorems/6958c343-848b-5cc2-86c9-17d84ab44e9e

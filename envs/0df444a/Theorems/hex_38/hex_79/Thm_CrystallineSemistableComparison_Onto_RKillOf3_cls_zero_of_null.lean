@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_79.Thm_CrystallineSemistableComparison_Onto_RKillOf3_cls_zero_of_null
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.cls_zero_of_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:05.527544+00:00
 -- url     : https://prove2.me/theorems/38794405-0f25-5c5f-b305-e4f84931bd12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_61.Thm_ShippingContracts_lemma_2
 -- name    : ShippingContracts.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:09.16966+00:00
 -- url     : https://prove2.me/theorems/48618644-ea7d-47aa-a866-7ca150bd18b1

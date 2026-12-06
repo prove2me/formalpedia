@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_14.Thm_GlobalTheory_T_compactUnitaryRightDeriv_conjInvariantAverage_eq
 -- name    : GlobalTheory.T.compactUnitaryRightDeriv_conjInvariantAverage_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:02:37.234108+00:00
 -- url     : https://prove2.me/theorems/0d14f802-e554-5be4-a2ac-d1e2d9d78203

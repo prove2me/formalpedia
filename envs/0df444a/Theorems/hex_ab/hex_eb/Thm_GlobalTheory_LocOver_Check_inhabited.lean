@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_eb.Thm_GlobalTheory_LocOver_Check_inhabited
 -- name    : GlobalTheory.LocOver.Check.inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:50.549886+00:00
 -- url     : https://prove2.me/theorems/abeb9a6a-e0ab-593a-abed-0b97639d4573

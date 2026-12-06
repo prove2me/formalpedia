@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bc.Thm_PositivityTheory_ThKEnd_Cusp_locSupp
 -- name    : PositivityTheory.ThKEnd.Cusp.locSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:47.588766+00:00
 -- url     : https://prove2.me/theorems/7fbc29a8-b217-531d-9186-4f48459a4769

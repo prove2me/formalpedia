@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d6.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_bernsteinRepresentation_v2_hausdorffMomentProblem
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_bernsteinRepresentation_v2_hausdorffMomentProblem
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-03T12:43:52.194836+00:00
 -- url     : https://prove2.me/theorems/45d63946-a0dc-531c-98a3-ecab18a37acf

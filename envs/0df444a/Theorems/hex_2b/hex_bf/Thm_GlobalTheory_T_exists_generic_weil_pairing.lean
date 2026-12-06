@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bf.Thm_GlobalTheory_T_exists_generic_weil_pairing
 -- name    : GlobalTheory.T.exists_generic_weil_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:27:36.333603+00:00
 -- url     : https://prove2.me/theorems/2bbfbdf2-1374-50a9-85dd-f6d59779f6a3

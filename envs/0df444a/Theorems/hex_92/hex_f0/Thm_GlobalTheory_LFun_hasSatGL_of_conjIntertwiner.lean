@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f0.Thm_GlobalTheory_LFun_hasSatGL_of_conjIntertwiner
 -- name    : GlobalTheory.LFun.hasSatGL_of_conjIntertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:18.579303+00:00
 -- url     : https://prove2.me/theorems/92f065e6-88d4-5333-b645-43213a78d4ab

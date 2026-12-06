@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5d.Thm_GlobalTheory_T_couplingCosetInFrames_eq_iff_reduction_eq
 -- name    : GlobalTheory.T.couplingCosetInFrames_eq_iff_reduction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:41.011224+00:00
 -- url     : https://prove2.me/theorems/175d06f4-543c-5573-a926-56e7a41ff7b4

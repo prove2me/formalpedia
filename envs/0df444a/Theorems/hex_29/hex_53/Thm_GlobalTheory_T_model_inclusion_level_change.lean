@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_53.Thm_GlobalTheory_T_model_inclusion_level_change
 -- name    : GlobalTheory.T.model_inclusion_level_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:27.413117+00:00
 -- url     : https://prove2.me/theorems/29534ad0-d157-5267-ad99-188cbbbd0ef7

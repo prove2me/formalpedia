@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_db.Thm_GlobalTheory_T_harmonicValue_bound_integralChart_ramified
 -- name    : GlobalTheory.T.harmonicValue_bound_integralChart_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:48.721954+00:00
 -- url     : https://prove2.me/theorems/f6db6b74-ab0d-5c11-aa65-8a70c1c08340

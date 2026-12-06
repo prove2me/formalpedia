@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_42.Thm_UpperTheory_V_Af_continuous_restrictScalarsHom
 -- name    : UpperTheory.V.Af.continuous_restrictScalarsHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:20.387118+00:00
 -- url     : https://prove2.me/theorems/07426ef3-226f-51a8-9c9c-514016afdc68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_15.Thm_GlobalTheory_ExpDef_H1_spanned_by_log_cyclotomic
 -- name    : GlobalTheory.ExpDef.H1_spanned_by_log_cyclotomic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:49:11.604007+00:00
 -- url     : https://prove2.me/theorems/fa15f78a-0777-5bb1-b1db-ba127a4fa9c3

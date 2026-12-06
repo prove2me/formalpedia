@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d7.Thm_PositivityTheory_SiegelWeilFormula_Avac_res_vac
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.res_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:06:15.793127+00:00
 -- url     : https://prove2.me/theorems/28d7c9ca-0638-56f1-9f53-235557c173b7

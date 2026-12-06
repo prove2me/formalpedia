@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_64.Thm_FunctorialResolution_EmbeddedResolution_TransportedDivisor_isSmoothDivisor_strictTransform_of_disjoint_center
 -- name    : FunctorialResolution.EmbeddedResolution.TransportedDivisor.isSmoothDivisor_strictTransform_of_disjoint_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:43.780786+00:00
 -- url     : https://prove2.me/theorems/0064a2d3-199d-5f91-a011-696882f7e2ad

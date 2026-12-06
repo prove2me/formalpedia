@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f9.Thm_PositivityTheory_SiegelWeilFormula_KWhit_thetaDict
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.thetaDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:01.754205+00:00
 -- url     : https://prove2.me/theorems/97f99dd2-fa2d-5136-97d1-653bf8160616

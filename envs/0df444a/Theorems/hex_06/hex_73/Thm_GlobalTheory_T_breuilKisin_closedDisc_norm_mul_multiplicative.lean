@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_73.Thm_GlobalTheory_T_breuilKisin_closedDisc_norm_mul_multiplicative
 -- name    : GlobalTheory.T.breuilKisin_closedDisc_norm_mul_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:20.603667+00:00
 -- url     : https://prove2.me/theorems/06733293-a229-54e6-8eb2-a0dbd0d54a4f

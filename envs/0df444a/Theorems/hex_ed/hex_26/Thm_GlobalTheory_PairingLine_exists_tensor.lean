@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_26.Thm_GlobalTheory_PairingLine_exists_tensor
 -- name    : GlobalTheory.PairingLine.exists_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:29.914707+00:00
 -- url     : https://prove2.me/theorems/ed268e17-bf08-5f9f-bf76-2f20bb414af4

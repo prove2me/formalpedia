@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3d.Thm_GlobalTheory_DefiniteEnd_isMultMap_toMap
 -- name    : GlobalTheory.DefiniteEnd.isMultMap_toMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:56.686672+00:00
 -- url     : https://prove2.me/theorems/1e3daf36-efc4-54d7-bce9-b0f038ff272d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1b.Thm_GlobalTheory_SplitHomOnto_rk_mem_latHat
 -- name    : GlobalTheory.SplitHomOnto.rk_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:50.270196+00:00
 -- url     : https://prove2.me/theorems/dc1bddf1-2154-5067-bcc2-eed7dd21a72a

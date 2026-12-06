@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_31.Thm_GlobalTheory_BKaRows_bkaAll_of_hypotheses
 -- name    : GlobalTheory.BKaRows.bkaAll_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:52:54.371488+00:00
 -- url     : https://prove2.me/theorems/843138f6-00de-5d27-97b3-e65042492fde

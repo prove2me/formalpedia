@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d3.Thm_GlobalTheory_GridParD_pairPar_X
 -- name    : GlobalTheory.GridParD.pairPar_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:12.283582+00:00
 -- url     : https://prove2.me/theorems/f5d3568d-9c35-518b-bd53-088ddd191f3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a2.Thm_GlobalTheory_HeckeCosetCount_card_eq_latCount
 -- name    : GlobalTheory.HeckeCosetCount.card_eq_latCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:23.753909+00:00
 -- url     : https://prove2.me/theorems/31a28fae-9094-5249-a6af-d2a9bdbfc7ca

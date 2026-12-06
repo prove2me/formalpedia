@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8c.Thm_GlobalTheory_T_fockMinorProduct_eq_sign_dualWeylExtremalVector
 -- name    : GlobalTheory.T.fockMinorProduct_eq_sign_dualWeylExtremalVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:51:49.673902+00:00
 -- url     : https://prove2.me/theorems/b18ceaa7-75f5-5b50-b18f-6494ecec23aa

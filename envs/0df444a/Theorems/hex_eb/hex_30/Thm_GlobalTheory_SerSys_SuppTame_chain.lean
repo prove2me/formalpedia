@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_30.Thm_GlobalTheory_SerSys_SuppTame_chain
 -- name    : GlobalTheory.SerSys.SuppTame.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:10.385477+00:00
 -- url     : https://prove2.me/theorems/eb304d87-d683-5179-bf9a-6c5f02662c13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_61.Thm_GlobalTheory_T_exists_section_mul_adelic_function_level_cover
 -- name    : GlobalTheory.T.exists_section_mul_adelic_function_level_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:00.590506+00:00
 -- url     : https://prove2.me/theorems/04614b4d-b22e-5715-9ff4-a4eace624545

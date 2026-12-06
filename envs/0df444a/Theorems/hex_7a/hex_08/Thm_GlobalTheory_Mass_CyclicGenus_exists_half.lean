@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_GlobalTheory_Mass_CyclicGenus_exists_half
 -- name    : GlobalTheory.Mass.CyclicGenus.exists_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:52.026214+00:00
 -- url     : https://prove2.me/theorems/7a08250b-4e44-563d-a6bb-b6ee737c632d

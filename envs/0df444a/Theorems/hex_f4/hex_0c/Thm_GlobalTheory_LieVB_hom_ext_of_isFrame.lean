@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0c.Thm_GlobalTheory_LieVB_hom_ext_of_isFrame
 -- name    : GlobalTheory.LieVB.hom_ext_of_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:40.280477+00:00
 -- url     : https://prove2.me/theorems/f40ccc4d-6345-5f56-a081-1fcd1c73ca41

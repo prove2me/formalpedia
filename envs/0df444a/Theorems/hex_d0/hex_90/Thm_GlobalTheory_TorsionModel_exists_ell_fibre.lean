@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_90.Thm_GlobalTheory_TorsionModel_exists_ell_fibre
 -- name    : GlobalTheory.TorsionModel.exists_ell_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:51.042485+00:00
 -- url     : https://prove2.me/theorems/d0907c2c-033b-558c-8320-fdc584ae2bcb

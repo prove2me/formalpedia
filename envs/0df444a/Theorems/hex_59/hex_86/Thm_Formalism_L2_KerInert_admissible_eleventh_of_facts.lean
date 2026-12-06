@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_86.Thm_Formalism_L2_KerInert_admissible_eleventh_of_facts
 -- name    : Formalism.L2.KerInert.admissible_eleventh_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:22:34.835984+00:00
 -- url     : https://prove2.me/theorems/59867ffe-f1f4-56ab-a67a-8454032445a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b9.Thm_GlobalTheory_SphLabelOps_sum_pairs_eq
 -- name    : GlobalTheory.SphLabelOps.sum_pairs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:20.296483+00:00
 -- url     : https://prove2.me/theorems/b0b9984b-4ebd-5998-b846-476fd145d3db

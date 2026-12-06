@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e9.Thm_GlobalTheory_T_glued_lattice_from_local_matrices
 -- name    : GlobalTheory.T.glued_lattice_from_local_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:27.819426+00:00
 -- url     : https://prove2.me/theorems/e6e9a4af-b3c6-58e9-927c-427247fc9529

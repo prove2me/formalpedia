@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bc.Thm_GlobalTheory_InfChartConcat_concat
 -- name    : GlobalTheory.InfChartConcat.concat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:11.160844+00:00
 -- url     : https://prove2.me/theorems/ddbc241f-e83f-5cf1-bfc2-5534d64d9ba1

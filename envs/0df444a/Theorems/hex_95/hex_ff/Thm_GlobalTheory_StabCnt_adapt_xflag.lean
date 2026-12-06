@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ff.Thm_GlobalTheory_StabCnt_adapt_xflag
 -- name    : GlobalTheory.StabCnt.adapt_xflag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:24:55.601152+00:00
 -- url     : https://prove2.me/theorems/95ffc8ca-dc0a-54f2-9758-36e9c5397e03

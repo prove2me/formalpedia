@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_14.Thm_GlobalTheory_KerWt_coeff_psi_atPos
 -- name    : GlobalTheory.KerWt.coeff_psi_atPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:26.586946+00:00
 -- url     : https://prove2.me/theorems/ce140070-0864-5220-aa4e-df3d2a1b8f67

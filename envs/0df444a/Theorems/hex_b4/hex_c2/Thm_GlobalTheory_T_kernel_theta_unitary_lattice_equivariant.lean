@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c2.Thm_GlobalTheory_T_kernel_theta_unitary_lattice_equivariant
 -- name    : GlobalTheory.T.kernel_theta_unitary_lattice_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:23.217499+00:00
 -- url     : https://prove2.me/theorems/b4c293b8-f7a1-54fb-a2ac-f42cf9992f1d

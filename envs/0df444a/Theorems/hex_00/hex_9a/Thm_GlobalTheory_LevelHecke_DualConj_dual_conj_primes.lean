@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9a.Thm_GlobalTheory_LevelHecke_DualConj_dual_conj_primes
 -- name    : GlobalTheory.LevelHecke.DualConj.dual_conj_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:31:09.626742+00:00
 -- url     : https://prove2.me/theorems/009a149a-0b81-595e-97e9-2767a6ff82cd

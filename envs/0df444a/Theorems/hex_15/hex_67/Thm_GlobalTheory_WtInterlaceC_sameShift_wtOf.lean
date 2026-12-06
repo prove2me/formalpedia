@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_67.Thm_GlobalTheory_WtInterlaceC_sameShift_wtOf
 -- name    : GlobalTheory.WtInterlaceC.sameShift_wtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:50:07.541892+00:00
 -- url     : https://prove2.me/theorems/1567197f-ba98-5d17-8dbf-7e9beb175573

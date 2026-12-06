@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5b.Thm_GlobalTheory_BCAllPlaces_main
 -- name    : GlobalTheory.BCAllPlaces.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:48:38.552389+00:00
 -- url     : https://prove2.me/theorems/f55bffc4-5010-59cf-94cc-44faa07a5a49

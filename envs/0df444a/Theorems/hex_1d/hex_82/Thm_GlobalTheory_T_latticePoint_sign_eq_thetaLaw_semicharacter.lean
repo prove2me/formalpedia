@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_82.Thm_GlobalTheory_T_latticePoint_sign_eq_thetaLaw_semicharacter
 -- name    : GlobalTheory.T.latticePoint_sign_eq_thetaLaw_semicharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:39.50388+00:00
 -- url     : https://prove2.me/theorems/1d829df1-13a1-5ec7-b129-2f207a785f11

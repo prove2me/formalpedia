@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1f.Thm_GlobalTheory_TieLat_span_fg_of_denom
 -- name    : GlobalTheory.TieLat.span_fg_of_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:30.115389+00:00
 -- url     : https://prove2.me/theorems/f31f7cd1-beb2-5127-9678-e6f4dc63a4ac

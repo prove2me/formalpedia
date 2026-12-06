@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2f.Thm_Formalism_L2_DIV_colFam_lifts_ok
 -- name    : Formalism.L2.DIV.colFam_lifts_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:25:26.422159+00:00
 -- url     : https://prove2.me/theorems/372f5a8c-4cf3-5165-ab19-910a9bcff269

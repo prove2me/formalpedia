@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2c.Thm_GlobalTheory_CompanionTheory_BKDim_finrank_eq
 -- name    : GlobalTheory.CompanionTheory.BKDim.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:18.370359+00:00
 -- url     : https://prove2.me/theorems/972cc29e-1bf3-5807-aa14-57c1ae44c642

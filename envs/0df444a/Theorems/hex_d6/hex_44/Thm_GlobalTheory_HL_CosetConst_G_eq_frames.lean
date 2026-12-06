@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_44.Thm_GlobalTheory_HL_CosetConst_G_eq_frames
 -- name    : GlobalTheory.HL.CosetConst.G_eq_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:02:51.604993+00:00
 -- url     : https://prove2.me/theorems/d644b2e7-03ab-5b77-a819-682b524bf83d

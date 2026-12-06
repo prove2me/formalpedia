@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d3.Thm_Formalism_L2_SG_Pf_LocUnramB_local_unram
 -- name    : Formalism.L2.SG.Pf.LocUnramB.local_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:35.092764+00:00
 -- url     : https://prove2.me/theorems/9dd331f3-36d5-5425-a9bf-4301b8c5fc38

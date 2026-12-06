@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_36.Thm_GlobalTheory_SiegelWeilMean_exists_transport
 -- name    : GlobalTheory.SiegelWeilMean.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:58.995521+00:00
 -- url     : https://prove2.me/theorems/3336688d-058d-5321-a98a-7d914ce9eb84

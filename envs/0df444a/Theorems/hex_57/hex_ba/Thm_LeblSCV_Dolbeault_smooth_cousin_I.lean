@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ba.Thm_LeblSCV_Dolbeault_smooth_cousin_I
 -- name    : LeblSCV.Dolbeault.smooth_cousin_I
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T20:32:04.283446+00:00
 -- url     : https://prove2.me/theorems/57baafba-c138-43cf-a41e-6a0ed9f21578

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6f.Thm_GlobalTheory_Mem_Top_V4_Model_not_ksCond_false
 -- name    : GlobalTheory.Mem.Top.V4.Model.not_ksCond_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:27.251868+00:00
 -- url     : https://prove2.me/theorems/1d6ffb04-de76-531a-afb2-a66e0756207a

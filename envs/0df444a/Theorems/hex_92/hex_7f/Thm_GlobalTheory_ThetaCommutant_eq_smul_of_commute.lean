@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7f.Thm_GlobalTheory_ThetaCommutant_eq_smul_of_commute
 -- name    : GlobalTheory.ThetaCommutant.eq_smul_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:45.453157+00:00
 -- url     : https://prove2.me/theorems/927f31c4-d29d-5e38-9d46-7cf5a0428576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_35.Thm_GlobalTheory_TauNorm_exp_dOp_le
 -- name    : GlobalTheory.TauNorm.exp_dOp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:22.933299+00:00
 -- url     : https://prove2.me/theorems/2d358bee-b4b6-5556-a337-6b8f9bf3a1f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a4.Thm_GlobalTheory_BCT_HintLevel_sum_level
 -- name    : GlobalTheory.BCT.HintLevel.sum_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:28.40519+00:00
 -- url     : https://prove2.me/theorems/7ca4de4d-0e4f-5e25-aaaf-575876211a5f

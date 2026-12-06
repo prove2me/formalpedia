@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f7.Thm_GlobalTheory_FlagPlucker_exists_mem_basicOpen_plkMinor
 -- name    : GlobalTheory.FlagPlucker.exists_mem_basicOpen_plkMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:18.121976+00:00
 -- url     : https://prove2.me/theorems/c6f710a5-257e-5d09-869e-39788faf9a97

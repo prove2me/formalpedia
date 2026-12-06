@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2a.Thm_GlobalTheory_T_deRhamComponent_wachLetter_basis_filtration
 -- name    : GlobalTheory.T.deRhamComponent_wachLetter_basis_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:30.922935+00:00
 -- url     : https://prove2.me/theorems/562ac532-4076-5f63-8bb5-a20c7f0d118d

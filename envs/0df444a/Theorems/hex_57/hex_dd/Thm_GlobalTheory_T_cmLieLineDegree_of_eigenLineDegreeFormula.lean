@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_dd.Thm_GlobalTheory_T_cmLieLineDegree_of_eigenLineDegreeFormula
 -- name    : GlobalTheory.T.cmLieLineDegree_of_eigenLineDegreeFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:30.587478+00:00
 -- url     : https://prove2.me/theorems/57dd5f8f-7eaf-57fc-aad5-fa9f3a0b0d58

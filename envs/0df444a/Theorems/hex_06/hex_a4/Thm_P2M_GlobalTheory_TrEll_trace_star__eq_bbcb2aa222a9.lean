@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a4.Thm_P2M_GlobalTheory_TrEll_trace_star__eq_bbcb2aa222a9
 -- name    : P2M_GlobalTheory_TrEll_trace_star__eq_bbcb2aa222a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:25.603649+00:00
 -- url     : https://prove2.me/theorems/06a4930a-1066-5168-b27f-5e816d6d3ca3

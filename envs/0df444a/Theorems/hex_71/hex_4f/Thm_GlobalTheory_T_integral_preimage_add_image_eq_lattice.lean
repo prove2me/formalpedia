@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4f.Thm_GlobalTheory_T_integral_preimage_add_image_eq_lattice
 -- name    : GlobalTheory.T.integral_preimage_add_image_eq_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:20.203685+00:00
 -- url     : https://prove2.me/theorems/714f838c-60c8-5d2e-8314-6d2b17827baa

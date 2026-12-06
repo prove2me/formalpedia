@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f1.Thm_GlobalTheory_SnPos_genCutP_of_steps
 -- name    : GlobalTheory.SnPos.genCutP_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:59:04.395203+00:00
 -- url     : https://prove2.me/theorems/24f1590c-f213-5ec2-81e1-a753c02b8d21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5e.Thm_GlobalTheory_FrameCompact_conj_mem_Kset
 -- name    : GlobalTheory.FrameCompact.conj_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:49.352724+00:00
 -- url     : https://prove2.me/theorems/b65ece4d-eb68-5c6c-9389-6e724c8d184b

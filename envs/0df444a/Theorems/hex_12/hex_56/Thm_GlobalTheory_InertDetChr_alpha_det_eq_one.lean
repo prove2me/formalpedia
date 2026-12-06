@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_56.Thm_GlobalTheory_InertDetChr_alpha_det_eq_one
 -- name    : GlobalTheory.InertDetChr.alpha_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:46:53.553606+00:00
 -- url     : https://prove2.me/theorems/125646ee-0e82-56ca-b68b-63319e2ece6c

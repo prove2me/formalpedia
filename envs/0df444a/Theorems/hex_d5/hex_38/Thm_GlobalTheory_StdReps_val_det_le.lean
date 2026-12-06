@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_38.Thm_GlobalTheory_StdReps_val_det_le
 -- name    : GlobalTheory.StdReps.val_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:16.062825+00:00
 -- url     : https://prove2.me/theorems/d53860cc-1989-5223-b4e2-f809333619ff

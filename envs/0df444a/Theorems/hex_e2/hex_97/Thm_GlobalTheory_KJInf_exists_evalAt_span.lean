@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_97.Thm_GlobalTheory_KJInf_exists_evalAt_span
 -- name    : GlobalTheory.KJInf.exists_evalAt_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:42.321989+00:00
 -- url     : https://prove2.me/theorems/e297c7f2-9f7a-5a55-84fc-d10ebf6ea490

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_62.Thm_GlobalTheory_FlagMeas_iwasawaFormula
 -- name    : GlobalTheory.FlagMeas.iwasawaFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:12:04.090732+00:00
 -- url     : https://prove2.me/theorems/5362fb5f-3f28-5050-9a4d-8d5cccd7ed4e

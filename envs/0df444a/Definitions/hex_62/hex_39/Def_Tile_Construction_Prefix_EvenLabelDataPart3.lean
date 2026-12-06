@@ -1,0 +1,75 @@
+-- Prove2me | Definitions.hex_62.hex_39.Def_Tile_Construction_Prefix_EvenLabelDataPart3
+-- name    : Tile_Construction_Prefix_EvenLabelDataPart3
+-- status  : Definition
+-- author  : @FormallyCorrect
+-- created : 2026-11-22T21:56:22.416022+00:00
+-- url     : https://prove2.me/theorems/6239cce7-debc-449f-a407-6c91a43ecfcc
+-- title:
+--   Tile.Construction.Prefix.EvenLabelDataPart3
+-- statement:
+--   Imports the data declarations of this source bundle in their existing namespace.
+-- source:
+--   https://github.com/xiangyazi24/tile/blob/d6ffe97ae92271b4bee0373237cfb894f9c05b6a/Tile/Construction/Prefix/EvenLabelDataPart3.lean
+
+/- GENERATED from q6ser_direct_even_stock_pin.json sha256 dce47a5a0c608c83852fac4c6fcf83c8da74a025d35aa937370f8ce7d40589b1 + q6e_stitched_pin.json sha256 49c1d1015f5e8ba82e04cd9bc94172442a9a20a62a9c0bc68718304447e8f740; not from frozen v7g. -/
+
+import Definitions.hex_e8.hex_5c.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0004_0009
+import Definitions.hex_7f.hex_fb.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0010_0015
+import Definitions.hex_9e.hex_d2.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0016_0021
+import Definitions.hex_bf.hex_bf.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0022_0027
+import Definitions.hex_70.hex_1e.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0028_0033
+import Definitions.hex_7a.hex_18.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0034_0039
+import Definitions.hex_09.hex_91.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0040_0045
+import Definitions.hex_53.hex_2d.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0046_0051
+import Definitions.hex_76.hex_bb.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0052_0057
+import Definitions.hex_99.hex_7f.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0058_0063
+import Definitions.hex_50.hex_bc.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0064_0069
+import Definitions.hex_1e.hex_71.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0070_0075
+import Definitions.hex_13.hex_54.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0076_0081
+import Definitions.hex_a1.hex_57.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0082_0087
+import Definitions.hex_82.hex_cc.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0088_0093
+import Definitions.hex_51.hex_0d.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0094_0099
+import Definitions.hex_48.hex_9e.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0100_0105
+import Definitions.hex_30.hex_60.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0106_0111
+import Definitions.hex_9a.hex_f3.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0112_0117
+import Definitions.hex_47.hex_87.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0118_0123
+import Definitions.hex_c4.hex_12.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0124_0129
+import Definitions.hex_c6.hex_f5.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0130_0135
+import Definitions.hex_ae.hex_41.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0136_0141
+import Definitions.hex_6a.hex_ad.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0142_0147
+import Definitions.hex_cf.hex_c5.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0148_0153
+import Definitions.hex_01.hex_83.Def_Tile_Construction_Prefix_EvenLabelDataPart3_cmd0154_0157
+import Definitions.hex_7a.hex_92.Def_Tile_Checker_Q6LabelDescriptor
+import Definitions.hex_fb.hex_63.Def_Tile_Checker_LocatedTree
+import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+import Mathlib.Algebra.Group.Basic
+import Mathlib.Algebra.Group.Int.Defs
+import Mathlib.Algebra.Group.Pi.Basic
+import Mathlib.Algebra.Notation.Pi.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Finset.Basic
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.OfMap
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Data.List.Basic
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Option.Basic
+import Mathlib.Data.Set.Basic
+import Mathlib.Data.Set.Finite.Basic
+import Mathlib.Data.Set.Insert
+import Mathlib.Logic.Relation
+import Mathlib.Tactic.FinCases
+
+set_option autoImplicit false
+
+namespace Tile.Construction.Prefix.EvenLabelData
+
+open Tile.Checker Tile.Checker.IndexTree Tile.Checker.Q6LabelDescriptor
+
+
+
+end Tile.Construction.Prefix.EvenLabelData
+
+

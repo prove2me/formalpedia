@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ca.Thm_GlobalTheory_moduliScheme_levelMaps_heckePoints
 -- name    : GlobalTheory.moduliScheme_levelMaps_heckePoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:38:25.339289+00:00
 -- url     : https://prove2.me/theorems/e2ca5a64-f3d0-5762-aec2-364af188ea0f

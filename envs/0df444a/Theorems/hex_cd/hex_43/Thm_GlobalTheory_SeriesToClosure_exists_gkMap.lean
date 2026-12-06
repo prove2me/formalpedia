@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_43.Thm_GlobalTheory_SeriesToClosure_exists_gkMap
 -- name    : GlobalTheory.SeriesToClosure.exists_gkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:08.43114+00:00
 -- url     : https://prove2.me/theorems/cd439810-272f-5366-86e8-5a78df02e8d8

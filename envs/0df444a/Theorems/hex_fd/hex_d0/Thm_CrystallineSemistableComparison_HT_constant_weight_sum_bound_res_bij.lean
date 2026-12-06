@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d0.Thm_CrystallineSemistableComparison_HT_constant_weight_sum_bound_res_bij
 -- name    : CrystallineSemistableComparison.HT.constant_weight_sum_bound.res_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:37:37.850484+00:00
 -- url     : https://prove2.me/theorems/fdd0904e-ce60-5967-9512-56c430928113

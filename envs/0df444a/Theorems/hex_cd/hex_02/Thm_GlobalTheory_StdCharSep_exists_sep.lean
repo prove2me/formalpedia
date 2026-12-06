@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_02.Thm_GlobalTheory_StdCharSep_exists_sep
 -- name    : GlobalTheory.StdCharSep.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:31:20.773686+00:00
 -- url     : https://prove2.me/theorems/cd02e20b-e22a-5052-9daa-d32621cd9631

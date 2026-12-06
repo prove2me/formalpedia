@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_eb.Thm_GlobalTheory_TwistChoice_existsData
 -- name    : GlobalTheory.TwistChoice.existsData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:46:58.717233+00:00
 -- url     : https://prove2.me/theorems/32ebd241-a69c-5c21-91c6-90e5ffd7eb92

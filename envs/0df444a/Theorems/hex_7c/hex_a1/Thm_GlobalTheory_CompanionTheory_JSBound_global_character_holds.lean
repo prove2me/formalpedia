@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a1.Thm_GlobalTheory_CompanionTheory_JSBound_global_character_holds
 -- name    : GlobalTheory.CompanionTheory.JSBound.global_character_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:47.507769+00:00
 -- url     : https://prove2.me/theorems/7ca1e630-a894-5fab-8ed7-48261707893f

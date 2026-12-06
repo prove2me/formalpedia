@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_95.Thm_GlobalTheory_CompanionTheory_GE_Extend_extend
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:33.164193+00:00
 -- url     : https://prove2.me/theorems/d495d3e8-4182-5c79-b050-bb3f7e924d42

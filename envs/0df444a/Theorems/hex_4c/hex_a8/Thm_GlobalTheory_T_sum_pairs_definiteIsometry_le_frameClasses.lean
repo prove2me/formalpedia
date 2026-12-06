@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a8.Thm_GlobalTheory_T_sum_pairs_definiteIsometry_le_frameClasses
 -- name    : GlobalTheory.T.sum_pairs_definiteIsometry_le_frameClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:11.084631+00:00
 -- url     : https://prove2.me/theorems/4ca84f0d-0d56-5078-a29d-9fce831437ec

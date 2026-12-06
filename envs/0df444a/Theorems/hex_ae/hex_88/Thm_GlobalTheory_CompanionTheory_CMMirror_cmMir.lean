@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_88.Thm_GlobalTheory_CompanionTheory_CMMirror_cmMir
 -- name    : GlobalTheory.CompanionTheory.CMMirror.cmMir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:27.249415+00:00
 -- url     : https://prove2.me/theorems/ae887a37-0ab1-544e-b3f0-7eca24bdd4a0

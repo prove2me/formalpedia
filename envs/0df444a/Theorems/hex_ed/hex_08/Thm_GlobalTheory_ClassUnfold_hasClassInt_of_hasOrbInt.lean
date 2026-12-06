@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_08.Thm_GlobalTheory_ClassUnfold_hasClassInt_of_hasOrbInt
 -- name    : GlobalTheory.ClassUnfold.hasClassInt_of_hasOrbInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:52:14.396493+00:00
 -- url     : https://prove2.me/theorems/ed087c8f-e10b-5543-85fb-e73b02c92bab

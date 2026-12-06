@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_57.Thm_GlobalTheory_MomT_CosetSum_charsum
 -- name    : GlobalTheory.MomT.CosetSum.charsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:18.715578+00:00
 -- url     : https://prove2.me/theorems/0a5798c3-5c6b-57cd-bd8c-c90c1a4680ca

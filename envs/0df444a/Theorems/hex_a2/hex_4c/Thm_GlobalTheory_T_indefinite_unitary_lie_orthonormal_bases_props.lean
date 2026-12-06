@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4c.Thm_GlobalTheory_T_indefinite_unitary_lie_orthonormal_bases_props
 -- name    : GlobalTheory.T.indefinite_unitary_lie_orthonormal_bases_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:00.513618+00:00
 -- url     : https://prove2.me/theorems/a24c9a77-1e81-5789-9ab8-37d79b5b6dec

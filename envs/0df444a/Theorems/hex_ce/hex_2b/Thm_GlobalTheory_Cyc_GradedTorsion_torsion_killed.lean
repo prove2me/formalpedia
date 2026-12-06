@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2b.Thm_GlobalTheory_Cyc_GradedTorsion_torsion_killed
 -- name    : GlobalTheory.Cyc.GradedTorsion.torsion_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:34:14.321659+00:00
 -- url     : https://prove2.me/theorems/ce2b18ca-169a-578e-8edf-4866adc3cd0b

@@ -96774,10 +96774,10 @@
 {"parent": "FracPSG.Abstract.theorem_5_2", "child": "NonconvexSplitting_ADMMKL_KLProperty", "via": ["solution", "statement"]}
 {"parent": "FracPSG.Abstract.theorem_5_2", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
 {"parent": "FracPSG.Abstract.theorem_5_2", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["solution", "statement"]}
-{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "FracPSG_Abstract_Basic", "via": ["statement"]}
-{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "NonconvexSplitting_ADMMKL_KLProperty", "via": ["statement"]}
-{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
-{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["statement"]}
+{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "FracPSG_Abstract_Basic", "via": ["solution", "statement"]}
+{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "NonconvexSplitting_ADMMKL_KLProperty", "via": ["solution", "statement"]}
+{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["solution", "statement"]}
+{"parent": "FracPSG.Abstract.theorem_5_2_i", "child": "NonconvexSplitting_Shared_StandingAssumptions", "via": ["solution", "statement"]}
 {"parent": "FracPSG.Abstract.theorem_5_2_iv_rate", "child": "FracPSG_Abstract_Basic", "via": ["statement"]}
 {"parent": "FracPSG.Abstract.theorem_5_2_iv_rate", "child": "NonconvexSplitting_ADMMKL_KLProperty", "via": ["statement"]}
 {"parent": "FracPSG.Abstract.theorem_5_2_iv_rate", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}

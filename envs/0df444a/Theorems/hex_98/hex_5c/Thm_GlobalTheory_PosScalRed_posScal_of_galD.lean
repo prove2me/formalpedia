@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5c.Thm_GlobalTheory_PosScalRed_posScal_of_galD
 -- name    : GlobalTheory.PosScalRed.posScal_of_galD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:06.468487+00:00
 -- url     : https://prove2.me/theorems/985c80f1-2cb8-5ae7-ba87-4c8cf65d86f2

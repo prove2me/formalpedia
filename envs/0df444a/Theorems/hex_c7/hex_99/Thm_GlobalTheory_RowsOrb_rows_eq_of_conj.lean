@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_99.Thm_GlobalTheory_RowsOrb_rows_eq_of_conj
 -- name    : GlobalTheory.RowsOrb.rows_eq_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:05.901388+00:00
 -- url     : https://prove2.me/theorems/c7991ac4-bea5-5660-9fb2-60e5ba7a353d

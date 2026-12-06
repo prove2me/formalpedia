@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_eb.Thm_GlobalTheory_CompanionTheory_Ar_Giv_siuZ
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.siuZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:24:52.917429+00:00
 -- url     : https://prove2.me/theorems/d4eb0911-79fc-5b3f-9572-61aaa3dcb2d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b5.Thm_GlobalTheory_T_exists_moduli_nonempty_positive_dim
 -- name    : GlobalTheory.T.exists_moduli_nonempty_positive_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:44.681521+00:00
 -- url     : https://prove2.me/theorems/52b5b4fd-7311-5c3e-9b0b-929de3f329fe

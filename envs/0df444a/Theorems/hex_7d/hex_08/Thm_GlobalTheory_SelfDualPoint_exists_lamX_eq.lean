@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_08.Thm_GlobalTheory_SelfDualPoint_exists_lamX_eq
 -- name    : GlobalTheory.SelfDualPoint.exists_lamX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:43.240226+00:00
 -- url     : https://prove2.me/theorems/7d0855c1-4cad-51b6-af66-fdd8515ebc73

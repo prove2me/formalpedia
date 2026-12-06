@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8a.Thm_GlobalTheory_TwistChoice_firstPass_spec
 -- name    : GlobalTheory.TwistChoice.firstPass_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:49:19.163817+00:00
 -- url     : https://prove2.me/theorems/b68a799f-d6ee-53ce-a30e-74b8eb19796d

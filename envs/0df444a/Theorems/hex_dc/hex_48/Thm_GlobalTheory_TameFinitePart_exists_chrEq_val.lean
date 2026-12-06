@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_48.Thm_GlobalTheory_TameFinitePart_exists_chrEq_val
 -- name    : GlobalTheory.TameFinitePart.exists_chrEq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:10.734089+00:00
 -- url     : https://prove2.me/theorems/dc48ad8d-128b-5c0b-a481-75f4b16e0d1a

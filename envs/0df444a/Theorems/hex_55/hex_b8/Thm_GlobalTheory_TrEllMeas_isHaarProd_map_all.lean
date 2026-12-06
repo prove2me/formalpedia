@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b8.Thm_GlobalTheory_TrEllMeas_isHaarProd_map_all
 -- name    : GlobalTheory.TrEllMeas.isHaarProd_map_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:59.469718+00:00
 -- url     : https://prove2.me/theorems/55b8c0ea-b1c3-58a7-adac-bf2c4ad179c9

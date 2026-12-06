@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b3.Thm_GlobalTheory_MirrorToda_jf_aav
 -- name    : GlobalTheory.MirrorToda.jf_aav
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:59.022709+00:00
 -- url     : https://prove2.me/theorems/b1b3472b-2246-57eb-b991-efa38aac6503

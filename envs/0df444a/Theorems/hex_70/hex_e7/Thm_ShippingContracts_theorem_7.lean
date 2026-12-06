@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e7.Thm_ShippingContracts_theorem_7
 -- name    : ShippingContracts.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:28.346418+00:00
 -- url     : https://prove2.me/theorems/70e7270c-bdba-42de-b4a4-841da7470d2f

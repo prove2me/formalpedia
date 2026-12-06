@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e9.Thm_GlobalTheory_UpArrowConv_up_conv
 -- name    : GlobalTheory.UpArrowConv.up_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:09:00.562059+00:00
 -- url     : https://prove2.me/theorems/3ee98c00-8707-54f8-b966-365911984f97

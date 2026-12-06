@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_T_firstCoupledKernel_finiteDatum_level_size
 -- name    : GlobalTheory.T.firstCoupledKernel_finiteDatum_level_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:57.657652+00:00
 -- url     : https://prove2.me/theorems/090b5a1a-92fa-59d8-8ad0-46d798569c7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d6.Thm_GlobalTheory_CompanionTheory_RgEisFix_exists_moved
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:36.878339+00:00
 -- url     : https://prove2.me/theorems/e0d63228-7999-52e6-a9ac-4d3382a47cf2

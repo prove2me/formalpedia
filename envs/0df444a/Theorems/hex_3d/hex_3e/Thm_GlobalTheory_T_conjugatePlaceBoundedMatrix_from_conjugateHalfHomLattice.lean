@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3e.Thm_GlobalTheory_T_conjugatePlaceBoundedMatrix_from_conjugateHalfHomLattice
 -- name    : GlobalTheory.T.conjugatePlaceBoundedMatrix_from_conjugateHalfHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:19.028494+00:00
 -- url     : https://prove2.me/theorems/3d3eb984-108d-50be-98b3-7c9ec462afe0

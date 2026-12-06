@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9e.Thm_GlobalTheory_LevelIndex_relIndex_selfDual
 -- name    : GlobalTheory.LevelIndex.relIndex_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:44.961066+00:00
 -- url     : https://prove2.me/theorems/be9ebe81-f378-5fe8-8d0f-7bc629925221

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d9.Thm_GlobalTheory_Weight_exists_isSmooth_of_isProjOver
 -- name    : GlobalTheory.Weight.exists_isSmooth_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:23.848771+00:00
 -- url     : https://prove2.me/theorems/f0d924b2-fe86-556b-813d-1e692b543f11

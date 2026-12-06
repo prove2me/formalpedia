@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d3.Thm_GlobalTheory_ThK_UnipDom_CoSkew_mem_gen
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.mem_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:27.889401+00:00
 -- url     : https://prove2.me/theorems/47d3a46e-4c9f-591a-853f-faa80e848e38

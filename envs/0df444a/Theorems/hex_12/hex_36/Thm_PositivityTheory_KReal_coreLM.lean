@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_36.Thm_PositivityTheory_KReal_coreLM
 -- name    : PositivityTheory.KReal.coreLM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:50:57.276114+00:00
 -- url     : https://prove2.me/theorems/1236ede6-819c-56a5-825a-064fe4c9b695

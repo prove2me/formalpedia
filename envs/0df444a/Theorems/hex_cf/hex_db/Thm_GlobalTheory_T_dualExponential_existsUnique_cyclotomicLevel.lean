@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_db.Thm_GlobalTheory_T_dualExponential_existsUnique_cyclotomicLevel
 -- name    : GlobalTheory.T.dualExponential_existsUnique_cyclotomicLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:38.171151+00:00
 -- url     : https://prove2.me/theorems/cfdbd255-ec68-5105-801d-03d57afce899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_54.Thm_GlobalTheory_GoodProper_isProper_of_abLocus_eq_univ
 -- name    : GlobalTheory.GoodProper.isProper_of_abLocus_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:36:24.393165+00:00
 -- url     : https://prove2.me/theorems/96549a1c-7a23-5ff3-9961-9317caae0f9f

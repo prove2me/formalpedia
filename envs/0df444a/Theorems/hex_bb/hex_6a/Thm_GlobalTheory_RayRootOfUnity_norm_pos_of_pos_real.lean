@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6a.Thm_GlobalTheory_RayRootOfUnity_norm_pos_of_pos_real
 -- name    : GlobalTheory.RayRootOfUnity.norm_pos_of_pos_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:00:51.760361+00:00
 -- url     : https://prove2.me/theorems/bb6a524e-1c03-5865-b530-2e940122cb8a

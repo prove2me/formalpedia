@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_95.Thm_GlobalTheory_ShellU_relIndex_eq_of_mul
 -- name    : GlobalTheory.ShellU.relIndex_eq_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:37.70629+00:00
 -- url     : https://prove2.me/theorems/b0955347-4dcb-5e92-a05c-47e16f968c06

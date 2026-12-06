@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_df.Thm_GlobalTheory_T_transport_rational_points_stabiliser_frame
 -- name    : GlobalTheory.T.transport_rational_points_stabiliser_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:37:20.656381+00:00
 -- url     : https://prove2.me/theorems/e4dfc0cc-f460-50ea-934c-cf1ec65172b9

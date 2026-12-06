@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0e.Thm_GlobalTheory_SerreSections_exists_analyticAt_ev
 -- name    : GlobalTheory.SerreSections.exists_analyticAt_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:11:39.615871+00:00
 -- url     : https://prove2.me/theorems/fc0e6056-38fa-5ee9-b690-3bf182f8eaca

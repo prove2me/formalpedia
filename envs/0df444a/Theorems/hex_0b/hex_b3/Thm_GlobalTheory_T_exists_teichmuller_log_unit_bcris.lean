@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b3.Thm_GlobalTheory_T_exists_teichmuller_log_unit_bcris
 -- name    : GlobalTheory.T.exists_teichmuller_log_unit_bcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:34:41.33033+00:00
 -- url     : https://prove2.me/theorems/0bb3d735-c5e8-53f8-a00d-05efa9a8d5a0

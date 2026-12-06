@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_71.Thm_GlobalTheory_T_flag_adjacent_swap_square_system
 -- name    : GlobalTheory.T.flag_adjacent_swap_square_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:26.460856+00:00
 -- url     : https://prove2.me/theorems/85713baf-a7fc-571d-b588-b45bb8a38b2e

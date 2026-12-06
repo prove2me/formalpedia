@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_99.Thm_PI_OmVd_omVBadT_of_isoWX
 -- name    : PI.OmVd.omVBadT_of_isoWX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:36.860762+00:00
 -- url     : https://prove2.me/theorems/f9996d27-d43b-5804-bf18-ed92f4c42819

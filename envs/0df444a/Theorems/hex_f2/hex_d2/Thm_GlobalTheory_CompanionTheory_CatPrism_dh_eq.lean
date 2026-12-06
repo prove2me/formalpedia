@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d2.Thm_GlobalTheory_CompanionTheory_CatPrism_dh_eq
 -- name    : GlobalTheory.CompanionTheory.CatPrism.dh_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:38.08815+00:00
 -- url     : https://prove2.me/theorems/f2d2cf4c-64b4-5aef-ba5e-f938b3a8e5c8

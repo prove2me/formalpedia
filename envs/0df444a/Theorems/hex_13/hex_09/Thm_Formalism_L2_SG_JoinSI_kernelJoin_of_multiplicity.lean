@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_09.Thm_Formalism_L2_SG_JoinSI_kernelJoin_of_multiplicity
 -- name    : Formalism.L2.SG.JoinSI.kernelJoin_of_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:18.469493+00:00
 -- url     : https://prove2.me/theorems/13097ce0-b833-51e7-a32c-413766f15961

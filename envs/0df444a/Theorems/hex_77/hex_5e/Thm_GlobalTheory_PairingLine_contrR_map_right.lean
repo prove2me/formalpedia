@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5e.Thm_GlobalTheory_PairingLine_contrR_map_right
 -- name    : GlobalTheory.PairingLine.contrR_map_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:35.225042+00:00
 -- url     : https://prove2.me/theorems/775e64da-ade1-5795-a043-f73ecd41a96d

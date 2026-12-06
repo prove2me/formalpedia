@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a6.Thm_GlobalTheory_RegSch_CentreRight_centre_comm_right
 -- name    : GlobalTheory.RegSch.CentreRight.centre_comm_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:55.926058+00:00
 -- url     : https://prove2.me/theorems/70a65044-b239-59aa-95a6-af5223b79129

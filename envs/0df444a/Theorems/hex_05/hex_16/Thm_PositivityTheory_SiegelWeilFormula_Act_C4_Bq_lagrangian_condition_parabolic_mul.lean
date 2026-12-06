@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_Bq_lagrangian_condition_parabolic_mul
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.Bq.lagrangian_condition_parabolic_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:56:14.37961+00:00
 -- url     : https://prove2.me/theorems/05166d0a-9b31-5de9-ac5c-3fc1b3dd6a74

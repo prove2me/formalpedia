@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f6.Thm_GlobalTheory_MonoJet_monomial_eq_sum_jet
 -- name    : GlobalTheory.MonoJet.monomial_eq_sum_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:46.445569+00:00
 -- url     : https://prove2.me/theorems/13f61f25-ac11-5e2b-8c83-090dc33c3596

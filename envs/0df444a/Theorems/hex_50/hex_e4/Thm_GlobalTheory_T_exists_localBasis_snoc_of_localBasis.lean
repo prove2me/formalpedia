@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e4.Thm_GlobalTheory_T_exists_localBasis_snoc_of_localBasis
 -- name    : GlobalTheory.T.exists_localBasis_snoc_of_localBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:26.006241+00:00
 -- url     : https://prove2.me/theorems/50e43863-e458-5f0e-95cd-385b0804537c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_59.Thm_GlobalTheory_T_finiteAdelicUnitaryPoint_localComponent_mem_localUnitary
 -- name    : GlobalTheory.T.finiteAdelicUnitaryPoint_localComponent_mem_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:40:56.510718+00:00
 -- url     : https://prove2.me/theorems/51590f53-861f-5b21-a545-8748f84ac519

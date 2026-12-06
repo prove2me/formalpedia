@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9e.Thm_GlobalTheory_TwU_Served_coprime_absNorm_ccK
 -- name    : GlobalTheory.TwU.Served.coprime_absNorm_ccK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:18.01764+00:00
 -- url     : https://prove2.me/theorems/239eb64d-1f98-54de-8156-5bb5c8382041

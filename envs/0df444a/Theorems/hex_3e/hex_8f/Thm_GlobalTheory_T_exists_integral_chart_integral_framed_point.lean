@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8f.Thm_GlobalTheory_T_exists_integral_chart_integral_framed_point
 -- name    : GlobalTheory.T.exists_integral_chart_integral_framed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:17.586606+00:00
 -- url     : https://prove2.me/theorems/3e8fde5b-6f29-5288-9ed3-2a7c12cc0003

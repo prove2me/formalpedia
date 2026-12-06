@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2d.Thm_GlobalTheory_DefiniteMult_toMap_mem
 -- name    : GlobalTheory.DefiniteMult.toMap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:37:29.912637+00:00
 -- url     : https://prove2.me/theorems/3b2d3bb6-9643-5700-b3e9-902420d3d5ab

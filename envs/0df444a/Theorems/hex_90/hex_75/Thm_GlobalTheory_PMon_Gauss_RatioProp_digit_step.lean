@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_75.Thm_GlobalTheory_PMon_Gauss_RatioProp_digit_step
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.digit_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:38.864412+00:00
 -- url     : https://prove2.me/theorems/907549da-8c75-5409-a44c-041d18413161

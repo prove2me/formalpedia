@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f9.Thm_GlobalTheory_T_exists_moduli_scheme_polarized_abelian_level
 -- name    : GlobalTheory.T.exists_moduli_scheme_polarized_abelian_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:26:48.898821+00:00
 -- url     : https://prove2.me/theorems/e2f98ce6-0231-5d82-a7fa-56c282d05544

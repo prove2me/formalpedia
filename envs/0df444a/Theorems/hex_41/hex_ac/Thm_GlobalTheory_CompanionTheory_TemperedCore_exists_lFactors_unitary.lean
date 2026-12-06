@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ac.Thm_GlobalTheory_CompanionTheory_TemperedCore_exists_lFactors_unitary
 -- name    : GlobalTheory.CompanionTheory.TemperedCore.exists_lFactors_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:15.46408+00:00
 -- url     : https://prove2.me/theorems/41ac2f83-8488-5d4d-a9be-fcbb9b98be36

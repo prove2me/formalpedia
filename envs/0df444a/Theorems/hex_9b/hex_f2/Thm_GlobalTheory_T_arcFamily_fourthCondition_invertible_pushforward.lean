@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f2.Thm_GlobalTheory_T_arcFamily_fourthCondition_invertible_pushforward
 -- name    : GlobalTheory.T.arcFamily_fourthCondition_invertible_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:51:48.476818+00:00
 -- url     : https://prove2.me/theorems/9bf2c9d8-d615-508f-be1e-e4fab94fdb44

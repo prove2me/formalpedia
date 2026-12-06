@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ee.Thm_GlobalTheory_T_exists_global_model_of_local_models
 -- name    : GlobalTheory.T.exists_global_model_of_local_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:51.78756+00:00
 -- url     : https://prove2.me/theorems/8eee3ef7-eea5-5346-951a-02c01e9a4b4d

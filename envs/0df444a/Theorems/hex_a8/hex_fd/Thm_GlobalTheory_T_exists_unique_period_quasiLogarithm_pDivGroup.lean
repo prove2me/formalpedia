@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fd.Thm_GlobalTheory_T_exists_unique_period_quasiLogarithm_pDivGroup
 -- name    : GlobalTheory.T.exists_unique_period_quasiLogarithm_pDivGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:40.22796+00:00
 -- url     : https://prove2.me/theorems/a8fd3c57-ac48-5e3f-81ee-59a6bfb1eadf

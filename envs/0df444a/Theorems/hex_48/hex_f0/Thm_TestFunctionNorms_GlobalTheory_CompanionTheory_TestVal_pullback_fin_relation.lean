@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f0.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_pullback_fin_relation
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.pullback_fin_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:56.845339+00:00
 -- url     : https://prove2.me/theorems/48f0a78f-d903-535e-a530-748ff0e4e575

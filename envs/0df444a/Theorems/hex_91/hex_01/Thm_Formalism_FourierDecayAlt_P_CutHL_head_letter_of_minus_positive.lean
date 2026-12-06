@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_01.Thm_Formalism_FourierDecayAlt_P_CutHL_head_letter_of_minus_positive
 -- name    : Formalism.FourierDecayAlt.P.CutHL.head_letter_of_minus_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:46:34.733513+00:00
 -- url     : https://prove2.me/theorems/9101df57-0bfe-51f3-89f5-a6209e82eda3

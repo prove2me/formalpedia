@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d9.Thm_GlobalTheory_ClsVal_ValuesTest_exists_moduli
 -- name    : GlobalTheory.ClsVal.ValuesTest.exists_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:36.200292+00:00
 -- url     : https://prove2.me/theorems/04d937ac-361b-5c38-bffb-ffbcb00b4cdf

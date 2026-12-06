@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f9.Thm_GlobalTheory_T_frobeniusMatrix_frame_at_primitiveRoot_factor
 -- name    : GlobalTheory.T.frobeniusMatrix_frame_at_primitiveRoot_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:27:50.647183+00:00
 -- url     : https://prove2.me/theorems/72f9244b-c685-57ca-a982-35afd0ba06a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_67.Thm_GlobalTheory_MomKapi_denom_prime_to
 -- name    : GlobalTheory.MomKapi.denom_prime_to
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:37.185666+00:00
 -- url     : https://prove2.me/theorems/806777c6-c78c-5aae-836d-56d3ca4ac947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d7.Thm_GlobalTheory_TraceIncl_kernelLaws
 -- name    : GlobalTheory.TraceIncl.kernelLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:31:27.966346+00:00
 -- url     : https://prove2.me/theorems/53d7a84a-05b5-56fa-9be7-0f7078edbf41

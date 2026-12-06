@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4d.Thm_GlobalTheory_ThK_Dbl_Dense_temperate_exp
 -- name    : GlobalTheory.ThK.Dbl.Dense.temperate_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:20.938016+00:00
 -- url     : https://prove2.me/theorems/e04d0142-2bbb-57d0-80e0-f77c271f1f0c

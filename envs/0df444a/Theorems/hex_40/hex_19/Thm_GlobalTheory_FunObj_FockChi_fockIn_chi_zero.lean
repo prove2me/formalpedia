@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_19.Thm_GlobalTheory_FunObj_FockChi_fockIn_chi_zero
 -- name    : GlobalTheory.FunObj.FockChi.fockIn_chi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:23:33.992194+00:00
 -- url     : https://prove2.me/theorems/401953d6-06bc-5db2-b436-170c7c70c869

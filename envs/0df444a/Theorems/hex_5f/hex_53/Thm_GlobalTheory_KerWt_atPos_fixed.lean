@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_53.Thm_GlobalTheory_KerWt_atPos_fixed
 -- name    : GlobalTheory.KerWt.atPos_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:30.350273+00:00
 -- url     : https://prove2.me/theorems/5f53d1f3-ea67-52ea-9808-652306a57d94

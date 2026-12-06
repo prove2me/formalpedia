@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_aa.Thm_GlobalTheory_ThetaExtend_value_smul
 -- name    : GlobalTheory.ThetaExtend.value_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:38.602404+00:00
 -- url     : https://prove2.me/theorems/b8aa17cd-f4b1-5555-9882-8d896bd95ddb

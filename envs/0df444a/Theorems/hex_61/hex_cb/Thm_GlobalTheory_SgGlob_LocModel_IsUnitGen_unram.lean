@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cb.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_unram
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:32.106601+00:00
 -- url     : https://prove2.me/theorems/61cbe5aa-2e9f-5bd6-976a-18d94a80be8f

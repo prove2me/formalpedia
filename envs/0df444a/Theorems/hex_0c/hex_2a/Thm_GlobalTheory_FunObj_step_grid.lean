@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_GlobalTheory_FunObj_step_grid
 -- name    : GlobalTheory.FunObj.step_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:53:27.737675+00:00
 -- url     : https://prove2.me/theorems/0c2ab822-9157-52ca-941a-7e53f8e2a9ad

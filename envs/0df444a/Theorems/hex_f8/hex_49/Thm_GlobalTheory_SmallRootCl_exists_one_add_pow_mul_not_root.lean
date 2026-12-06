@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_49.Thm_GlobalTheory_SmallRootCl_exists_one_add_pow_mul_not_root
 -- name    : GlobalTheory.SmallRootCl.exists_one_add_pow_mul_not_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:28.242162+00:00
 -- url     : https://prove2.me/theorems/f8498e44-b273-57e5-8f0c-425ef8c33111

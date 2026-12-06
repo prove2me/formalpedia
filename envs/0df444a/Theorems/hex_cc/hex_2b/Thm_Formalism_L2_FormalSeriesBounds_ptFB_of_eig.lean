@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2b.Thm_Formalism_L2_FormalSeriesBounds_ptFB_of_eig
 -- name    : Formalism.L2.FormalSeriesBounds.ptFB_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:37:26.711342+00:00
 -- url     : https://prove2.me/theorems/cc2baa2e-cdee-513b-94e6-220fcd77434d

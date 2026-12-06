@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_aa.Thm_BlockchainNV_lemma_EC_1
 -- name    : BlockchainNV.lemma_EC_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:40:37.900986+00:00
 -- url     : https://prove2.me/theorems/45aa0d0e-380d-40c9-a79f-4d28959432fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d6.Thm_GlobalTheory_BranchFormula_transposed
 -- name    : GlobalTheory.BranchFormula.transposed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:34.850937+00:00
 -- url     : https://prove2.me/theorems/b1d68a3c-0098-54e6-8077-dd2573806586

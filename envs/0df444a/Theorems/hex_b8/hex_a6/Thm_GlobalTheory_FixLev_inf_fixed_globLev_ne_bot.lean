@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a6.Thm_GlobalTheory_FixLev_inf_fixed_globLev_ne_bot
 -- name    : GlobalTheory.FixLev.inf_fixed_globLev_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:13:53.659832+00:00
 -- url     : https://prove2.me/theorems/b8a60d2f-0a36-5bdd-8b5f-276b6ae39e8f

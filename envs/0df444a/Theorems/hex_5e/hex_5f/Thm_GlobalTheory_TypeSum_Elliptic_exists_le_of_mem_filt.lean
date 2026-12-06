@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5f.Thm_GlobalTheory_TypeSum_Elliptic_exists_le_of_mem_filt
 -- name    : GlobalTheory.TypeSum.Elliptic.exists_le_of_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:35.712877+00:00
 -- url     : https://prove2.me/theorems/5e5fd829-b81d-558b-b0a0-25f9a918901b

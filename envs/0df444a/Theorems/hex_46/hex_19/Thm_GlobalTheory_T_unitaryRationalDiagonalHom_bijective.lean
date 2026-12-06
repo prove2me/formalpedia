@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_19.Thm_GlobalTheory_T_unitaryRationalDiagonalHom_bijective
 -- name    : GlobalTheory.T.unitaryRationalDiagonalHom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:33.890843+00:00
 -- url     : https://prove2.me/theorems/46194981-127b-595f-b83a-472472d6f225

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_68.Thm_PositivityTheory_SiegelWeilFormula_Avac_res_vg
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.res_vg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:06:42.632353+00:00
 -- url     : https://prove2.me/theorems/8a682e1c-2041-5898-a0f8-ac1bcd055144

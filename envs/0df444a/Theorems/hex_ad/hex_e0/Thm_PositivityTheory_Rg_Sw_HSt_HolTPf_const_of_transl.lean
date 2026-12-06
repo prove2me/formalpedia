@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e0.Thm_PositivityTheory_Rg_Sw_HSt_HolTPf_const_of_transl
 -- name    : PositivityTheory.Rg.Sw.HSt.HolTPf.const_of_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:01:21.693201+00:00
 -- url     : https://prove2.me/theorems/ade01451-3cba-5db0-bf21-a0830caf0de6

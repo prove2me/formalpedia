@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_67.Thm_GlobalTheory_TiedUnif_rhoIs_of_eqAt
 -- name    : GlobalTheory.TiedUnif.rhoIs_of_eqAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:39:18.5737+00:00
 -- url     : https://prove2.me/theorems/f5671e38-c0e1-53b4-8256-b2685be971a6

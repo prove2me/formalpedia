@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9e.Thm_GlobalTheory_PlaneSkewIdeal_valued_lt_one_of_mem_splitLat
 -- name    : GlobalTheory.PlaneSkewIdeal.valued_lt_one_of_mem_splitLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:42.898039+00:00
 -- url     : https://prove2.me/theorems/569edde0-1ebe-57f1-82ae-b3c9a104980a

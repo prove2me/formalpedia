@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b1.Thm_GlobalTheory_Mem_Col2_ChartLevel_reads_gLevH
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.reads_gLevH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:05.425935+00:00
 -- url     : https://prove2.me/theorems/acb1a033-adb8-5198-ba4c-32a67acadc67

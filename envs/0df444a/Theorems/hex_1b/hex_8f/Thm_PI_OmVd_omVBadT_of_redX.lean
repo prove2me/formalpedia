@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8f.Thm_PI_OmVd_omVBadT_of_redX
 -- name    : PI.OmVd.omVBadT_of_redX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:19:43.964007+00:00
 -- url     : https://prove2.me/theorems/1b8fbfac-bdb3-5743-9df1-823083fefa82

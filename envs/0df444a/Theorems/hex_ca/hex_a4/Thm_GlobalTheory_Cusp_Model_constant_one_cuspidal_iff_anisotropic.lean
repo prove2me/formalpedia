@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a4.Thm_GlobalTheory_Cusp_Model_constant_one_cuspidal_iff_anisotropic
 -- name    : GlobalTheory.Cusp.Model.constant_one_cuspidal_iff_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:26:19.170855+00:00
 -- url     : https://prove2.me/theorems/caa4a51a-2a66-5097-a728-23f46a660d18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7b.Thm_GlobalTheory_T_twistedConj_integral_iff_lattice_unimodular
 -- name    : GlobalTheory.T.twistedConj_integral_iff_lattice_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:46.903618+00:00
 -- url     : https://prove2.me/theorems/427ba793-ae8b-52bf-87d7-d507b9cb0f46

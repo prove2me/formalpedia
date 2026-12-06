@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2e.Thm_GlobalTheory_TateUnif_exists_unif_rank_one
 -- name    : GlobalTheory.TateUnif.exists_unif_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:53:09.986228+00:00
 -- url     : https://prove2.me/theorems/9c2efc9c-8107-531f-b77a-2cb19f12291d

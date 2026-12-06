@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6d.Thm_GlobalTheory_ThetaMove_VolumePos_relIndex_localized_ne_zero
 -- name    : GlobalTheory.ThetaMove.VolumePos.relIndex_localized_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:56.537746+00:00
 -- url     : https://prove2.me/theorems/9b6da41d-350c-55a1-9987-80cbbb5a2fbf

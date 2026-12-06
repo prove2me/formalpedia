@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_92.Thm_GlobalTheory_BSP_hf_C_eq_of_pair
 -- name    : GlobalTheory.BSP.hf_C_eq_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:10.431486+00:00
 -- url     : https://prove2.me/theorems/a5925dc9-d553-5ab3-8ba3-4f921ccb9afb

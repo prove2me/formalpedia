@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e1.Thm_GlobalTheory_Twist_ClassSumReindex_tsum_ratClass_eq_tsum_weighted
 -- name    : GlobalTheory.Twist.ClassSumReindex.tsum_ratClass_eq_tsum_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:01.866611+00:00
 -- url     : https://prove2.me/theorems/3de1c533-dea2-5702-9ab1-7067ef81c741

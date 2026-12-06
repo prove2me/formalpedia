@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1c.Thm_GlobalTheory_T_tower_weil_inputs_combined
 -- name    : GlobalTheory.T.tower_weil_inputs_combined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:41.003542+00:00
 -- url     : https://prove2.me/theorems/1d1c3358-b400-576a-b137-d81545814e84

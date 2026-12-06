@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_dc.Thm_GlobalTheory_Hk3_FamModel_csd_zero_or
 -- name    : GlobalTheory.Hk3.FamModel.csd_zero_or
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:28.474728+00:00
 -- url     : https://prove2.me/theorems/2ddc2fe5-eb29-50a9-ba13-b8d83ed1c705

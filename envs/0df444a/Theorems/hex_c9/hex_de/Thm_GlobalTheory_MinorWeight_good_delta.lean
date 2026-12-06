@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_de.Thm_GlobalTheory_MinorWeight_good_delta
 -- name    : GlobalTheory.MinorWeight.good_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:01.751465+00:00
 -- url     : https://prove2.me/theorems/c9de6b04-4c94-565a-8764-48e6872d8d23

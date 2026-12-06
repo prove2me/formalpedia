@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_30.Thm_GlobalTheory_AcrisDisc_exists_acris_to_disc
 -- name    : GlobalTheory.AcrisDisc.exists_acris_to_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:52.897103+00:00
 -- url     : https://prove2.me/theorems/3d30b7c4-54a3-5873-8c7b-843bd9ca7f41

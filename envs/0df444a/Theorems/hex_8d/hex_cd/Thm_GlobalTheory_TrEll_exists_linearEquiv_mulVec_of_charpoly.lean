@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cd.Thm_GlobalTheory_TrEll_exists_linearEquiv_mulVec_of_charpoly
 -- name    : GlobalTheory.TrEll.exists_linearEquiv_mulVec_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:33.872188+00:00
 -- url     : https://prove2.me/theorems/8dcdf5e9-c8a9-5ad2-8f67-2f665f1097ee

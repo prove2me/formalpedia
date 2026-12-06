@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d7.Thm_GlobalTheory_T_exists_universal_fullLevel_of_pelThetaFamily
 -- name    : GlobalTheory.T.exists_universal_fullLevel_of_pelThetaFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:13.656419+00:00
 -- url     : https://prove2.me/theorems/bcd775be-979a-5b60-b3ec-60c5d33adf1b

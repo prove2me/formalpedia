@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3b.Thm_GlobalTheory_T_exists_rationalUnitary_move_selfDual_to_split
 -- name    : GlobalTheory.T.exists_rationalUnitary_move_selfDual_to_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:41:55.909154+00:00
 -- url     : https://prove2.me/theorems/a03bc3e8-64bb-59fb-b4ef-f6f3e1d44770

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fa.Thm_GlobalTheory_FrameCompact_isCompact_frameRange
 -- name    : GlobalTheory.FrameCompact.isCompact_frameRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:05.237936+00:00
 -- url     : https://prove2.me/theorems/33fad605-2be7-5bc6-bfa9-4d74be647d1a

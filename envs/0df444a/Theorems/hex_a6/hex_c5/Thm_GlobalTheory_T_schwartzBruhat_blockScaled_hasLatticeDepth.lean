@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c5.Thm_GlobalTheory_T_schwartzBruhat_blockScaled_hasLatticeDepth
 -- name    : GlobalTheory.T.schwartzBruhat_blockScaled_hasLatticeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:44:15.201306+00:00
 -- url     : https://prove2.me/theorems/a6c5bdbe-8ce3-5628-b81a-07025ca7f441

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9f.Thm_GlobalTheory_CompanionTheory_CuspFinDeriv_hasDerivAt_splitCentre
 -- name    : GlobalTheory.CompanionTheory.CuspFinDeriv.hasDerivAt_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:07.575675+00:00
 -- url     : https://prove2.me/theorems/409fb279-33f9-52c5-815b-3593fb140888

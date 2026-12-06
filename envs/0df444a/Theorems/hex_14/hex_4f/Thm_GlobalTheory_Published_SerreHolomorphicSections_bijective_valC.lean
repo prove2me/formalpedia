@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4f.Thm_GlobalTheory_Published_SerreHolomorphicSections_bijective_valC
 -- name    : GlobalTheory.Published.SerreHolomorphicSections.bijective_valC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:47:59.635482+00:00
 -- url     : https://prove2.me/theorems/144f5ba9-074e-586c-836e-a97397c8dded

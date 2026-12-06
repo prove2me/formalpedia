@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f8.Thm_GlobalTheory_StabAtPlace_absE_single
 -- name    : GlobalTheory.StabAtPlace.absE_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:33.069545+00:00
 -- url     : https://prove2.me/theorems/f3f876b4-f5c2-5db0-a804-03828b7c0e43

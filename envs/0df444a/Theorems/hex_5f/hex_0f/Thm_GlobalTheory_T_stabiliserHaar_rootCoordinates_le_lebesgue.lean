@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0f.Thm_GlobalTheory_T_stabiliserHaar_rootCoordinates_le_lebesgue
 -- name    : GlobalTheory.T.stabiliserHaar_rootCoordinates_le_lebesgue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:41.102231+00:00
 -- url     : https://prove2.me/theorems/5f0f9a9f-0682-55fd-be90-6a60b0caa9da

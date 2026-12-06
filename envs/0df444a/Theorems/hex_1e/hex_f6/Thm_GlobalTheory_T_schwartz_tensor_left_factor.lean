@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f6.Thm_GlobalTheory_T_schwartz_tensor_left_factor
 -- name    : GlobalTheory.T.schwartz_tensor_left_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:41.67914+00:00
 -- url     : https://prove2.me/theorems/1ef67020-0249-51dd-98c0-94f961ee9dcb

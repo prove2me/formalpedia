@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_14.Thm_GlobalTheory_T_anisotropicOrthogonal_isometric_definiteModel
 -- name    : GlobalTheory.T.anisotropicOrthogonal_isometric_definiteModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:01.055954+00:00
 -- url     : https://prove2.me/theorems/a714bb6a-d154-58a6-9bd9-e71a5f219744

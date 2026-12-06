@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_71.Thm_GlobalTheory_Mem_Isom_IsoMat_kap_oneP
 -- name    : GlobalTheory.Mem.Isom.IsoMat.kap_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:55.319481+00:00
 -- url     : https://prove2.me/theorems/e971ce27-afa9-5fda-aec8-7f5579eb3d37

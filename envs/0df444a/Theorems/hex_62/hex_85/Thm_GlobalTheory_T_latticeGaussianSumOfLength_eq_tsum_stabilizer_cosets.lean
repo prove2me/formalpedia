@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_85.Thm_GlobalTheory_T_latticeGaussianSumOfLength_eq_tsum_stabilizer_cosets
 -- name    : GlobalTheory.T.latticeGaussianSumOfLength_eq_tsum_stabilizer_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:33.697773+00:00
 -- url     : https://prove2.me/theorems/628563f6-87f2-549a-99b0-aa1964b90196

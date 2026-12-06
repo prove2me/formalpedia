@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1f.Thm_GlobalTheory_SumTransIso_iSup_finset_stable
 -- name    : GlobalTheory.SumTransIso.iSup_finset_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:21:59.539298+00:00
 -- url     : https://prove2.me/theorems/da1f3a8c-b386-5539-bb67-fd17aa638d4d

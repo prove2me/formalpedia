@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8e.Thm_GlobalTheory_T_exists_genericComponentPoints_off_meagre
 -- name    : GlobalTheory.T.exists_genericComponentPoints_off_meagre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:23:53.873485+00:00
 -- url     : https://prove2.me/theorems/1e8eb2ab-3f53-5e93-8df5-db70da73368f

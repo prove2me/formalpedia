@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_32.Thm_GlobalTheory_T_intersection_system_hodge_bound
 -- name    : GlobalTheory.T.intersection_system_hodge_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:47.078687+00:00
 -- url     : https://prove2.me/theorems/d632bda6-f3e6-54be-9ca8-8b8e46f2f78f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1a.Thm_GlobalTheory_T_minorProduct_torusWeight_block_translates
 -- name    : GlobalTheory.T.minorProduct_torusWeight_block_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:16.194772+00:00
 -- url     : https://prove2.me/theorems/161a782c-0427-5bb9-8174-3ff979e9d272

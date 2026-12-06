@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e6.Thm_GlobalTheory_Mem_TwistPlaces_twistPlaces
 -- name    : GlobalTheory.Mem.TwistPlaces.twistPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:51:42.126629+00:00
 -- url     : https://prove2.me/theorems/c7e6ce8e-48d7-5143-bf74-655bf15fbf68

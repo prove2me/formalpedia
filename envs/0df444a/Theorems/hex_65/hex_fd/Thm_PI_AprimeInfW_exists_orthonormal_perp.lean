@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fd.Thm_PI_AprimeInfW_exists_orthonormal_perp
 -- name    : PI.AprimeInfW.exists_orthonormal_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:02.52489+00:00
 -- url     : https://prove2.me/theorems/65fd246f-11a2-516a-a506-f581836be78d

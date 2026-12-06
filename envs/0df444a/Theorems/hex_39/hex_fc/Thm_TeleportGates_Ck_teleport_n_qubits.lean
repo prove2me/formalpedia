@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fc.Thm_TeleportGates_Ck_teleport_n_qubits
 -- name    : TeleportGates.Ck.teleport_n_qubits
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T03:16:24.629215+00:00
 -- url     : https://prove2.me/theorems/39fcaef6-8c08-4760-9f8a-ed51b857178c

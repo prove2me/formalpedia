@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0a.Thm_GroundTheory_Automorphic_AutomorphicForm_CuspidalAutomorphicRep_nonempty_adelicDecomposition
 -- name    : GroundTheory.Automorphic.AutomorphicForm.CuspidalAutomorphicRep.nonempty_adelicDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:59:31.715606+00:00
 -- url     : https://prove2.me/theorems/f40a7143-75fa-5ecd-9dc7-0ee2d6c0ec83

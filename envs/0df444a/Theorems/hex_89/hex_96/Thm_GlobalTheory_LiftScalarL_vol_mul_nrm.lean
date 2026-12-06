@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_96.Thm_GlobalTheory_LiftScalarL_vol_mul_nrm
 -- name    : GlobalTheory.LiftScalarL.vol_mul_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:05.508561+00:00
 -- url     : https://prove2.me/theorems/899682eb-ee71-5093-9da9-45fd38e96949

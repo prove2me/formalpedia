@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_12.Thm_GlobalTheory_TwBridge_Lev_par_iff
 -- name    : GlobalTheory.TwBridge.Lev.par_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:10.991064+00:00
 -- url     : https://prove2.me/theorems/48120b92-2f8a-5ff9-b855-a886274881b4

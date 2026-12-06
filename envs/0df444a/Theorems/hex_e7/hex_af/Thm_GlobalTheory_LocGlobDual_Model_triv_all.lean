@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_af.Thm_GlobalTheory_LocGlobDual_Model_triv_all
 -- name    : GlobalTheory.LocGlobDual.Model.triv_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:40.720243+00:00
 -- url     : https://prove2.me/theorems/e7af3d7a-1c00-5545-a177-871d352b4724

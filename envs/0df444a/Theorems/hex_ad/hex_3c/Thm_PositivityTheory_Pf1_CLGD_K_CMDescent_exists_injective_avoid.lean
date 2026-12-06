@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_exists_injective_avoid
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.exists_injective_avoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:47.590437+00:00
 -- url     : https://prove2.me/theorems/ad3c7660-b5d0-5bd8-8101-1ba652251583

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6c.Thm_GlobalTheory_QuadSymbol_SignCount_card_prod_eq_mul_two
 -- name    : GlobalTheory.QuadSymbol.SignCount.card_prod_eq_mul_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:13:49.028911+00:00
 -- url     : https://prove2.me/theorems/1a6ce103-4b41-5e7f-be26-47d05232f7bb

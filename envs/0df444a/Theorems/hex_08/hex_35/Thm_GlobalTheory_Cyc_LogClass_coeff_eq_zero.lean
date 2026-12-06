@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_35.Thm_GlobalTheory_Cyc_LogClass_coeff_eq_zero
 -- name    : GlobalTheory.Cyc.LogClass.coeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T21:02:19.719099+00:00
 -- url     : https://prove2.me/theorems/08354754-f19b-5716-a363-ad3fd26ca9b6

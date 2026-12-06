@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ba.Thm_GlobalTheory_BSP_BK_norm_iA_mu_le
 -- name    : GlobalTheory.BSP.BK.norm_iA_mu_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:33.985851+00:00
 -- url     : https://prove2.me/theorems/77ba86ca-df15-5182-a0b8-6716c65ac2a8

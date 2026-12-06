@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c6.Thm_GlobalTheory_ZetaPartial_norm_locL_le
 -- name    : GlobalTheory.ZetaPartial.norm_locL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:49.250938+00:00
 -- url     : https://prove2.me/theorems/a0c6196b-5d39-5b17-aa86-f1be0cf3187e

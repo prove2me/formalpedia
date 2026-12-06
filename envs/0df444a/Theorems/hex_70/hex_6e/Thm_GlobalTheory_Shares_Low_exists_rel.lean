@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6e.Thm_GlobalTheory_Shares_Low_exists_rel
 -- name    : GlobalTheory.Shares.Low.exists_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:27.909969+00:00
 -- url     : https://prove2.me/theorems/706e0699-e0f8-50e6-875b-0a0402964f3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ba.Thm_GlobalTheory_TypeSum_CasBasis_frame_coef_bound
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_coef_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:28.616725+00:00
 -- url     : https://prove2.me/theorems/51baca03-d3cb-51db-918f-ec2b356dbb58

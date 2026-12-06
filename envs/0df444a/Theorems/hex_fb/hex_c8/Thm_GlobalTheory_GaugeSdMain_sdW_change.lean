@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c8.Thm_GlobalTheory_GaugeSdMain_sdW_change
 -- name    : GlobalTheory.GaugeSdMain.sdW_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:56.976129+00:00
 -- url     : https://prove2.me/theorems/fbc8a723-8360-5c9b-9704-4d9e46540292

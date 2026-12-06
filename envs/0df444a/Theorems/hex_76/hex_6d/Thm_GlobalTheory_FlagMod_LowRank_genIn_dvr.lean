@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6d.Thm_GlobalTheory_FlagMod_LowRank_genIn_dvr
 -- name    : GlobalTheory.FlagMod.LowRank.genIn_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:44.44115+00:00
 -- url     : https://prove2.me/theorems/766dac59-4df9-548c-ab73-fa245c03cfa2

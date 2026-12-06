@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_38.Thm_GroundTheory_Automorphic_GJStandardL_continuous_finIntegrand
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_finIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:42.251561+00:00
 -- url     : https://prove2.me/theorems/aa386410-6e16-5de1-8946-405a1528131d

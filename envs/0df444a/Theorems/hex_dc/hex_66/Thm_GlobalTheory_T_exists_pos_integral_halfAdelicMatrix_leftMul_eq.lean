@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_66.Thm_GlobalTheory_T_exists_pos_integral_halfAdelicMatrix_leftMul_eq
 -- name    : GlobalTheory.T.exists_pos_integral_halfAdelicMatrix_leftMul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:04:21.390626+00:00
 -- url     : https://prove2.me/theorems/dc66c6f0-9b73-524a-8f43-f0ce6a2de370

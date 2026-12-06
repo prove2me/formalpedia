@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e6.Thm_GlobalTheory_IwasawaTriv_absE_eigen_eq_one
 -- name    : GlobalTheory.IwasawaTriv.absE_eigen_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:57.501966+00:00
 -- url     : https://prove2.me/theorems/f0e66d86-e9b8-5d4b-b4ec-fb998d7f45da

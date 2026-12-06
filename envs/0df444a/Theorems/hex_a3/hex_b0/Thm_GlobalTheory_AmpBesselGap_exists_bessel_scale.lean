@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b0.Thm_GlobalTheory_AmpBesselGap_exists_bessel_scale
 -- name    : GlobalTheory.AmpBesselGap.exists_bessel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:00:29.372608+00:00
 -- url     : https://prove2.me/theorems/a3b01d7d-e37e-5a0c-98fb-0f983075d788

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_72.Thm_GlobalTheory_Mem_DatHecke_exists_base_dat_ok
 -- name    : GlobalTheory.Mem.DatHecke.exists_base_dat_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:52.095558+00:00
 -- url     : https://prove2.me/theorems/8c7288df-c9d9-5088-87b7-ce79153e79a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_de.Thm_GlobalTheory_T_relIndex_integralMatrices_unitaryDiagonal_translate
 -- name    : GlobalTheory.T.relIndex_integralMatrices_unitaryDiagonal_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:07.98104+00:00
 -- url     : https://prove2.me/theorems/67de66aa-73e2-56ee-b84b-5a5a929cbd39

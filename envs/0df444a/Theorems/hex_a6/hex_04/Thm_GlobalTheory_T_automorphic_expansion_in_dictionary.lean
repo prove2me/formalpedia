@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_04.Thm_GlobalTheory_T_automorphic_expansion_in_dictionary
 -- name    : GlobalTheory.T.automorphic_expansion_in_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:19.59578+00:00
 -- url     : https://prove2.me/theorems/a60442ab-dfe8-5546-87db-9369e777c341

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c8.Thm_GlobalTheory_SplitIdxDec_map_inf_half
 -- name    : GlobalTheory.SplitIdxDec.map_inf_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:00.568367+00:00
 -- url     : https://prove2.me/theorems/e6c80c4a-1e82-5be9-8f5c-823deae8a751

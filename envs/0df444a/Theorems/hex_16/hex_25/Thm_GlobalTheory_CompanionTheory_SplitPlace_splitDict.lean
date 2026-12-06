@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_25.Thm_GlobalTheory_CompanionTheory_SplitPlace_splitDict
 -- name    : GlobalTheory.CompanionTheory.SplitPlace.splitDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:51:11.089007+00:00
 -- url     : https://prove2.me/theorems/16258532-a23b-5f8b-8cfa-ab229fc276c0

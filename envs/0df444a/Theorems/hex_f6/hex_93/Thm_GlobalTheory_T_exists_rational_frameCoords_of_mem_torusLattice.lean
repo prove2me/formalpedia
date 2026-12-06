@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_93.Thm_GlobalTheory_T_exists_rational_frameCoords_of_mem_torusLattice
 -- name    : GlobalTheory.T.exists_rational_frameCoords_of_mem_torusLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:44.569805+00:00
 -- url     : https://prove2.me/theorems/f693d5d1-ec1a-5d24-818f-0efe026ce733

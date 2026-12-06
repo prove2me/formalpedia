@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_aa.Thm_GlobalTheory_T_deRham_iff_framed_galois_representation
 -- name    : GlobalTheory.T.deRham_iff_framed_galois_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:27:46.759878+00:00
 -- url     : https://prove2.me/theorems/61aa2dbd-3200-53c2-bae2-1b859b11ba7f

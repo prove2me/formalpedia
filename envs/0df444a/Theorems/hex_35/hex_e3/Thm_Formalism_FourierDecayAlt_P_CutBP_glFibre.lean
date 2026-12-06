@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutBP_glFibre
 -- name    : Formalism.FourierDecayAlt.P.CutBP.glFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:36:36.551766+00:00
 -- url     : https://prove2.me/theorems/35e3de71-292a-55b3-8753-bd23418e31f7

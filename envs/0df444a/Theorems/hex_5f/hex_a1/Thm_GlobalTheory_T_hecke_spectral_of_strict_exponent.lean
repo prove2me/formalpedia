@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a1.Thm_GlobalTheory_T_hecke_spectral_of_strict_exponent
 -- name    : GlobalTheory.T.hecke_spectral_of_strict_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:12:53.334701+00:00
 -- url     : https://prove2.me/theorems/5fa196e5-2a74-52ab-81a1-ae40ae9b6d01

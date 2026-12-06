@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a8.Thm_GlobalTheory_T_ideleCharacterFinitePlaceComponent_eq_of_inert
 -- name    : GlobalTheory.T.ideleCharacterFinitePlaceComponent_eq_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:22.815484+00:00
 -- url     : https://prove2.me/theorems/72a8740c-1f2b-5b31-b1e6-1a2786b447e2

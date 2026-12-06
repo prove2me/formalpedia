@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a3.Thm_GlobalTheory_PerQ_Co_latCo_one
 -- name    : GlobalTheory.PerQ.Co.latCo_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:59:06.721516+00:00
 -- url     : https://prove2.me/theorems/24a312aa-9439-5c0c-9ccb-a25f9c9bb8ea

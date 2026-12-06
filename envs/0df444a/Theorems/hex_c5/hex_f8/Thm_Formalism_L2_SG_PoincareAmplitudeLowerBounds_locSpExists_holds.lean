@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f8.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_locSpExists_holds
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.locSpExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:11:43.691272+00:00
 -- url     : https://prove2.me/theorems/c5f88709-3d22-5b1f-b5a2-90ad5d1cb6ee

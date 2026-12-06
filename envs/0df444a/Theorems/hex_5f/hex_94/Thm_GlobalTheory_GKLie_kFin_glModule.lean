@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_94.Thm_GlobalTheory_GKLie_kFin_glModule
 -- name    : GlobalTheory.GKLie.kFin_glModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:05:48.781427+00:00
 -- url     : https://prove2.me/theorems/5f947eaa-b8f2-5f32-ab6e-50101559b853

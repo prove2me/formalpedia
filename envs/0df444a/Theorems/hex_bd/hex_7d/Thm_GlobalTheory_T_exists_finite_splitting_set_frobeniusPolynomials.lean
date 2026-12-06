@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7d.Thm_GlobalTheory_T_exists_finite_splitting_set_frobeniusPolynomials
 -- name    : GlobalTheory.T.exists_finite_splitting_set_frobeniusPolynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:17.271927+00:00
 -- url     : https://prove2.me/theorems/bd7d3428-18b4-507a-8bfd-f1b2fbe3eb02

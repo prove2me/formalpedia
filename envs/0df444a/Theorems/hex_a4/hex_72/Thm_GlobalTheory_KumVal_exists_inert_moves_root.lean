@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_72.Thm_GlobalTheory_KumVal_exists_inert_moves_root
 -- name    : GlobalTheory.KumVal.exists_inert_moves_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:27.916085+00:00
 -- url     : https://prove2.me/theorems/a472fc7f-d301-5e3f-8701-bb5c5fce2b3d

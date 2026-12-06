@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7a.Thm_GlobalTheory_T_twistedAction_eq_twistedCoefficients_cocycle_iff
 -- name    : GlobalTheory.T.twistedAction_eq_twistedCoefficients_cocycle_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:13.480703+00:00
 -- url     : https://prove2.me/theorems/257af6a5-4e70-54b3-8043-492b0999f4e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_89.Thm_PositivityTheory_Rg_BcB_F_U_UU_pu_prod
 -- name    : PositivityTheory.Rg.BcB.F.U.UU.pu_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:23:04.994031+00:00
 -- url     : https://prove2.me/theorems/86890100-5693-5cd9-ab66-38c94164c22a

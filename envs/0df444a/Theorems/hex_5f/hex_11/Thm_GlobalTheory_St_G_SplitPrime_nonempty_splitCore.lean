@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_11.Thm_GlobalTheory_St_G_SplitPrime_nonempty_splitCore
 -- name    : GlobalTheory.St.G.SplitPrime.nonempty_splitCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:47.184729+00:00
 -- url     : https://prove2.me/theorems/5f11c400-d644-573d-ad6c-6ea2955f739b

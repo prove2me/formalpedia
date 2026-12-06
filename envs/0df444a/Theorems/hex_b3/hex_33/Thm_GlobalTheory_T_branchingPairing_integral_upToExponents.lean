@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_T_branchingPairing_integral_upToExponents
 -- name    : GlobalTheory.T.branchingPairing_integral_upToExponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:11:33.922028+00:00
 -- url     : https://prove2.me/theorems/b333605d-48ee-5e3e-b370-43f72023af46

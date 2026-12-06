@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e7.Thm_FracPSG_Abstract_theorem_5_2_i
 -- name    : FracPSG.Abstract.theorem_5_2_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:08:55.762981+00:00
 -- url     : https://prove2.me/theorems/61e7975e-0dbb-4035-80d5-3d1f5ce17c54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a0.Thm_PositivityTheory_ThKG_Loc_Cone_Id_Gen_eq
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.Gen.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:41.361058+00:00
 -- url     : https://prove2.me/theorems/00a02558-757b-5169-a311-7d2cb6e0238c

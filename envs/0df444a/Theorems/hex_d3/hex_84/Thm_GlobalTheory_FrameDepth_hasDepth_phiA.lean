@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_84.Thm_GlobalTheory_FrameDepth_hasDepth_phiA
 -- name    : GlobalTheory.FrameDepth.hasDepth_phiA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:25.913927+00:00
 -- url     : https://prove2.me/theorems/d3848042-4333-5180-abac-ad38b6c23f9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d9.Thm_GlobalTheory_T_rootLineDeRhamModel_of_curveSemiAbelian
 -- name    : GlobalTheory.T.rootLineDeRhamModel_of_curveSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:29.83199+00:00
 -- url     : https://prove2.me/theorems/c1d9f7fb-c4a3-51a7-90e1-4194d89f40f8

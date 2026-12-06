@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_90.Thm_GlobalTheory_FunObj_readOK
 -- name    : GlobalTheory.FunObj.readOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:00.538883+00:00
 -- url     : https://prove2.me/theorems/a290718e-c62c-58ef-97da-41cfbc589974

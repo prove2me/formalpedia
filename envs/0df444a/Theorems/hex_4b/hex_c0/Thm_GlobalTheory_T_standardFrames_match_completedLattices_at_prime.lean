@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c0.Thm_GlobalTheory_T_standardFrames_match_completedLattices_at_prime
 -- name    : GlobalTheory.T.standardFrames_match_completedLattices_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:29.699854+00:00
 -- url     : https://prove2.me/theorems/4bc01d7d-0164-5b9d-afd9-f2b2cab383bf

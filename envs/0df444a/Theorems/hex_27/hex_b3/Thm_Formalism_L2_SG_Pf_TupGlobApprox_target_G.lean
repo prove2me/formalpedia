@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b3.Thm_Formalism_L2_SG_Pf_TupGlobApprox_target_G
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.target_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:36.301983+00:00
 -- url     : https://prove2.me/theorems/27b3346b-c0fe-53cd-9148-e0ca6ef70ed0

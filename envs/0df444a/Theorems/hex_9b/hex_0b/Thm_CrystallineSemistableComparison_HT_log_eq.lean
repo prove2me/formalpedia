@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0b.Thm_CrystallineSemistableComparison_HT_log_eq
 -- name    : CrystallineSemistableComparison.HT.log_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:38.214478+00:00
 -- url     : https://prove2.me/theorems/9b0bcf7f-7e5e-5fa2-bf93-b2a03a8f4a15

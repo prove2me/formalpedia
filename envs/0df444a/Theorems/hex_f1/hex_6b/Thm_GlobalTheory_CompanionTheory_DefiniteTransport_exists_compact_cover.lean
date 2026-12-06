@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6b.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_exists_compact_cover
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.exists_compact_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:30.122474+00:00
 -- url     : https://prove2.me/theorems/f16bb47a-3a3e-515a-ab24-7a46e29a0c39

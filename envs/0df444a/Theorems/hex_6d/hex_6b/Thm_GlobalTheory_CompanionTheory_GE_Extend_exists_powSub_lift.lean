@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6b.Thm_GlobalTheory_CompanionTheory_GE_Extend_exists_powSub_lift
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.exists_powSub_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:45:57.768083+00:00
 -- url     : https://prove2.me/theorems/6d6b22d4-4e89-524a-8d5d-b056b0910365

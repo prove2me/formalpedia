@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f8.Thm_GlobalTheory_SatHecke_heckeVec_Tj_eq_sum
 -- name    : GlobalTheory.SatHecke.heckeVec_Tj_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:31.584879+00:00
 -- url     : https://prove2.me/theorems/f2f83418-fef9-520d-bb83-c0023ac7f0bb

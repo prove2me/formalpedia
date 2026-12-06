@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6e.Thm_GlobalTheory_T_hecke_theta_value_identity_unitFrames
 -- name    : GlobalTheory.T.hecke_theta_value_identity_unitFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:00.455219+00:00
 -- url     : https://prove2.me/theorems/f76eb4c2-9cfe-502e-af71-ccaa57b3ae15

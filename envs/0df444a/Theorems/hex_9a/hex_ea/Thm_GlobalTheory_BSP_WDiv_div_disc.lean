@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ea.Thm_GlobalTheory_BSP_WDiv_div_disc
 -- name    : GlobalTheory.BSP.WDiv.div_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:25.438586+00:00
 -- url     : https://prove2.me/theorems/9aea4ebc-aa13-51b9-a5a2-4837c8d65ffa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b4.Thm_GlobalTheory_TwBridgeInhab_muAt_q
 -- name    : GlobalTheory.TwBridgeInhab.muAt_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:49.250404+00:00
 -- url     : https://prove2.me/theorems/d0b4f857-57ab-502a-bd75-4d22a2a3bc67

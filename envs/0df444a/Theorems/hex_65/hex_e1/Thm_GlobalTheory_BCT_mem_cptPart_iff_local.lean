@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e1.Thm_GlobalTheory_BCT_mem_cptPart_iff_local
 -- name    : GlobalTheory.BCT.mem_cptPart_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:43:35.648662+00:00
 -- url     : https://prove2.me/theorems/65e142e0-2f94-5aab-babc-af451a09f883

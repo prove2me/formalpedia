@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_72.Thm_GlobalTheory_T_exists_quotient_triple_family_reduced_noetherian
 -- name    : GlobalTheory.T.exists_quotient_triple_family_reduced_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:44.067046+00:00
 -- url     : https://prove2.me/theorems/f472d67b-b6b2-59eb-be6d-e0a85bffe7b4

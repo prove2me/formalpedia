@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e8.Thm_GlobalTheory_TateChiQ_estimate
 -- name    : GlobalTheory.TateChiQ.estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:49.581388+00:00
 -- url     : https://prove2.me/theorems/c4e8f18c-06f0-5b44-9932-cda24d73385d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_72.Thm_CompanionTheory_RgGu_SRC_exists_perm_of_isSubquotient_jac
 -- name    : CompanionTheory.RgGu.SRC.exists_perm_of_isSubquotient_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:48:07.027352+00:00
 -- url     : https://prove2.me/theorems/8272b8d2-590e-53ac-ab82-bd52662bb3fe

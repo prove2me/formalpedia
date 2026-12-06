@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5a.Thm_PositivityTheory_ThKEnd_Cusp_kills_ne
 -- name    : PositivityTheory.ThKEnd.Cusp.kills_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:05:41.177388+00:00
 -- url     : https://prove2.me/theorems/875a30f0-001c-5fad-822b-501f18eeadc8

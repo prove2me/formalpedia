@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6b.Thm_P2M_GlobalTheory_QLog_ChartMul_ev__inR_841c8ff98ddb
 -- name    : P2M_GlobalTheory_QLog_ChartMul_ev__inR_841c8ff98ddb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:22.108699+00:00
 -- url     : https://prove2.me/theorems/ed6b949f-23d7-5f1f-8ccb-e2b4e1417ba4

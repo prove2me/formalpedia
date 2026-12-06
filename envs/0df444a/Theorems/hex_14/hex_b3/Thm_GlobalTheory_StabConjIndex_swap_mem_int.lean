@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b3.Thm_GlobalTheory_StabConjIndex_swap_mem_int
 -- name    : GlobalTheory.StabConjIndex.swap_mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:18:52.000278+00:00
 -- url     : https://prove2.me/theorems/14b3fa39-0c1b-5d27-883c-7123a3b403c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0c.Thm_GlobalTheory_T_integralChart_transport_to_framedPoint
 -- name    : GlobalTheory.T.integralChart_transport_to_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:13.546819+00:00
 -- url     : https://prove2.me/theorems/300cd9bc-4236-52ba-880e-1936b421c9e8

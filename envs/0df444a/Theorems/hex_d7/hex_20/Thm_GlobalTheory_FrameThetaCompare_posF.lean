@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_20.Thm_GlobalTheory_FrameThetaCompare_posF
 -- name    : GlobalTheory.FrameThetaCompare.posF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:32.891528+00:00
 -- url     : https://prove2.me/theorems/d7206130-10ff-5eaa-b30b-4884457495d1

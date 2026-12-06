@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_32.Thm_GlobalTheory_ThK_Dbl_Ht_heightGL_le
 -- name    : GlobalTheory.ThK.Dbl.Ht.heightGL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:53.035054+00:00
 -- url     : https://prove2.me/theorems/3e321a14-4bbf-562f-b8f4-af8ce94a2689

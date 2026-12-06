@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1f.Thm_GlobalTheory_T_isotropicFlagProbabilityBound_of_volumeRatio
 -- name    : GlobalTheory.T.isotropicFlagProbabilityBound_of_volumeRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:51:46.551911+00:00
 -- url     : https://prove2.me/theorems/cc1f2aa6-4692-5ccc-a1a1-8a42d43fe095

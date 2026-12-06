@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e9.Thm_GlobalTheory_TopWindow_exists_topData_galData
 -- name    : GlobalTheory.TopWindow.exists_topData_galData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:30.41248+00:00
 -- url     : https://prove2.me/theorems/4ce9cdc5-4cc7-5eba-9638-45cbe17ee206

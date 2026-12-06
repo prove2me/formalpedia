@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_65.Thm_PositivityTheory_Rg_Sw_HSt_CR_fderiv_zOfE_raise
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.fderiv_zOfE_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:58:34.28708+00:00
 -- url     : https://prove2.me/theorems/c7655951-f101-5d5b-be25-a799fd9a92ab

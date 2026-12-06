@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a2.Thm_Gp91_GlobalTheory_T_lowering_scalar_sq_mul_degree_ratio_le
 -- name    : Gp91.GlobalTheory.T.lowering_scalar_sq_mul_degree_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:11.255582+00:00
 -- url     : https://prove2.me/theorems/a7a25a08-86c2-5bac-9633-d6bdd6365713

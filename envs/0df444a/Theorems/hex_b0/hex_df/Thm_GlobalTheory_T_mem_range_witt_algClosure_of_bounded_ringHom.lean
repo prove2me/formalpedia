@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_df.Thm_GlobalTheory_T_mem_range_witt_algClosure_of_bounded_ringHom
 -- name    : GlobalTheory.T.mem_range_witt_algClosure_of_bounded_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:01.91925+00:00
 -- url     : https://prove2.me/theorems/b0df9791-361f-5a92-9635-ff7666abd691

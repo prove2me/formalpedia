@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fb.Thm_GlobalTheory_NL_PhiFlat_phi_flat
 -- name    : GlobalTheory.NL.PhiFlat.phi_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:10.713316+00:00
 -- url     : https://prove2.me/theorems/0bfbff60-d9c4-5965-bf24-6506fe9dd255

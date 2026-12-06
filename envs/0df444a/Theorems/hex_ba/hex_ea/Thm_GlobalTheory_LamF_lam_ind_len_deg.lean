@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ea.Thm_GlobalTheory_LamF_lam_ind_len_deg
 -- name    : GlobalTheory.LamF.lam_ind_len_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:28:30.38154+00:00
 -- url     : https://prove2.me/theorems/baeaed0a-bb2e-5e49-be5d-70d61e03d4ad

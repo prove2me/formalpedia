@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_fb.Thm_GlobalTheory_ZonalCoeff_apply_heckeVec
 -- name    : GlobalTheory.ZonalCoeff.apply_heckeVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:55.621157+00:00
 -- url     : https://prove2.me/theorems/80fb74c0-04eb-53d9-93ec-05640635bbcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_41.Thm_GlobalTheory_exponent_of_record_vs_formulas
 -- name    : GlobalTheory.exponent_of_record_vs_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:58.785653+00:00
 -- url     : https://prove2.me/theorems/f241aaa4-6378-513f-a836-55ab8dae0582

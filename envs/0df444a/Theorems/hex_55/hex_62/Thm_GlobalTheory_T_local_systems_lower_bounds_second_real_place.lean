@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_62.Thm_GlobalTheory_T_local_systems_lower_bounds_second_real_place
 -- name    : GlobalTheory.T.local_systems_lower_bounds_second_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:58.397013+00:00
 -- url     : https://prove2.me/theorems/556295da-dacd-5447-913c-b75dfcf1e2bb

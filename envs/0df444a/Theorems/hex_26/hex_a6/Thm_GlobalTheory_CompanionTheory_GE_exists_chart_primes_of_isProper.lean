@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a6.Thm_GlobalTheory_CompanionTheory_GE_exists_chart_primes_of_isProper
 -- name    : GlobalTheory.CompanionTheory.GE.exists_chart_primes_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:39.752337+00:00
 -- url     : https://prove2.me/theorems/26a6938b-8725-5ab0-aa25-69aa03dad259

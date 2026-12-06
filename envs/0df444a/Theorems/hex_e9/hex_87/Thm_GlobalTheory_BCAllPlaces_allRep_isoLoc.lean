@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_87.Thm_GlobalTheory_BCAllPlaces_allRep_isoLoc
 -- name    : GlobalTheory.BCAllPlaces.allRep_isoLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:56.931057+00:00
 -- url     : https://prove2.me/theorems/e9872616-615e-55b5-9414-49ca89cf664c

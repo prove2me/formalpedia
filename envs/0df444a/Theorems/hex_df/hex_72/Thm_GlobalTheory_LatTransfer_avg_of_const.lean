@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_72.Thm_GlobalTheory_LatTransfer_avg_of_const
 -- name    : GlobalTheory.LatTransfer.avg_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:39.614094+00:00
 -- url     : https://prove2.me/theorems/df729582-5645-5c18-ad48-2793de9015cd

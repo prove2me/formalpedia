@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c4.Thm_GlobalTheory_SplitChart_exists_chart
 -- name    : GlobalTheory.SplitChart.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:05:11.607275+00:00
 -- url     : https://prove2.me/theorems/aac4d4b4-2e1a-44ee-ae76-4a6ff9197722

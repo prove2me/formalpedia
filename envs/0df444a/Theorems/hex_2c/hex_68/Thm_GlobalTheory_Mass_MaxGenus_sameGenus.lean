@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_68.Thm_GlobalTheory_Mass_MaxGenus_sameGenus
 -- name    : GlobalTheory.Mass.MaxGenus.sameGenus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:56.349279+00:00
 -- url     : https://prove2.me/theorems/2c68fd44-687d-5a34-bfd3-a69eb8bb4dad

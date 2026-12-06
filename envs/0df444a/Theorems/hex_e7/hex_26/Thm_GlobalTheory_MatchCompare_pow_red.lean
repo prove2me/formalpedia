@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_26.Thm_GlobalTheory_MatchCompare_pow_red
 -- name    : GlobalTheory.MatchCompare.pow_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:59.082585+00:00
 -- url     : https://prove2.me/theorems/e7265410-7edd-52fa-a554-2747f9ff91b7

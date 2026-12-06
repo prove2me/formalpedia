@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_44.Thm_GlobalTheory_CompanionTheory_SegNcjm_exists_perm_of_map_eq
 -- name    : GlobalTheory.CompanionTheory.SegNcjm.exists_perm_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:28.288484+00:00
 -- url     : https://prove2.me/theorems/3844ee60-8147-584d-b9be-7e79f50e8520

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_66.Thm_GlobalTheory_Mem_Dil_last_row
 -- name    : GlobalTheory.Mem.Dil.last_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:59:21.662542+00:00
 -- url     : https://prove2.me/theorems/1d667533-3058-5b0f-ab11-de856ac99ab3

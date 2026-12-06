@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6d.Thm_CrystallineSemistableComparison_Onto_t2a
 -- name    : CrystallineSemistableComparison.Onto.t2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:55.554672+00:00
 -- url     : https://prove2.me/theorems/596d732c-534f-585c-8fe1-f674a972a9d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_af.Thm_GlobalTheory_St_G_ColLevel_third_fwd
 -- name    : GlobalTheory.St.G.ColLevel.third_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:17:01.325683+00:00
 -- url     : https://prove2.me/theorems/09af8d3a-2d07-5092-8e6b-fea610e98e8c

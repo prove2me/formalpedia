@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f1.Thm_GlobalTheory_T_surjective_reduction_onto_finiteLevelGroup
 -- name    : GlobalTheory.T.surjective_reduction_onto_finiteLevelGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:48.007276+00:00
 -- url     : https://prove2.me/theorems/f5f106e2-68b3-56d0-8d41-2ddc4119e52d

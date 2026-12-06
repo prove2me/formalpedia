@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_dc.Thm_UpperTheory_Gal_KunnethLefschetz_Di_geoPB_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.geoPB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:18.873956+00:00
 -- url     : https://prove2.me/theorems/67dc166d-bdc3-5fca-9fac-de9ef074b2fa

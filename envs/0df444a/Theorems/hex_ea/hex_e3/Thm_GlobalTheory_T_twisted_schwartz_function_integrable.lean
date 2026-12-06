@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e3.Thm_GlobalTheory_T_twisted_schwartz_function_integrable
 -- name    : GlobalTheory.T.twisted_schwartz_function_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:01:24.410272+00:00
 -- url     : https://prove2.me/theorems/eae3777a-d0bb-5f00-8b76-42b42875e86a

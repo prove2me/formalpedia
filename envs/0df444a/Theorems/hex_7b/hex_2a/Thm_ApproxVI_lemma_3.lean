@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2a.Thm_ApproxVI_lemma_3
 -- name    : ApproxVI.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:16:11.452634+00:00
 -- url     : https://prove2.me/theorems/7b2a8375-25b9-45a1-8a56-b46a69eb85fb

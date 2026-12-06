@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ae.Thm_GlobalTheory_T_exists_uniformisation_data_before_choice
 -- name    : GlobalTheory.T.exists_uniformisation_data_before_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:01:00.768055+00:00
 -- url     : https://prove2.me/theorems/f7aee88b-904e-5979-98e1-2e5429693e38

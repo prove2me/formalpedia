@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a8.Thm_GlobalTheory_SemiPosBir_continuousAt_levi
 -- name    : GlobalTheory.SemiPosBir.continuousAt_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:08.913813+00:00
 -- url     : https://prove2.me/theorems/71a8ebd2-f2aa-5803-a215-c2f35b1ec9b6

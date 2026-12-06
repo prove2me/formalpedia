@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4a.Thm_GlobalTheory_TraceOrth_exists_comm
 -- name    : GlobalTheory.TraceOrth.exists_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:23.856769+00:00
 -- url     : https://prove2.me/theorems/134ac4b0-1f1f-5956-a789-afc206e9fd88

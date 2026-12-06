@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ac.Thm_GlobalTheory_ZH_CubeRootAut_hypS_of_invariant
 -- name    : GlobalTheory.ZH.CubeRootAut.hypS_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:01.340608+00:00
 -- url     : https://prove2.me/theorems/f7acf1c0-4325-56f5-8bde-d376027a2de5

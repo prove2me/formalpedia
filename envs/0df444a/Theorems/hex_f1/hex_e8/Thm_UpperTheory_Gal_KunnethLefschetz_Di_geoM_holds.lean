@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e8.Thm_UpperTheory_Gal_KunnethLefschetz_Di_geoM_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.geoM_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:50.890308+00:00
 -- url     : https://prove2.me/theorems/f1e86680-8e78-56df-9c35-9b909899921c

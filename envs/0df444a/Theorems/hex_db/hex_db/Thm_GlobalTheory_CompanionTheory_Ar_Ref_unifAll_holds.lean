@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_db.Thm_GlobalTheory_CompanionTheory_Ar_Ref_unifAll_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Ref.unifAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:07:05.302487+00:00
 -- url     : https://prove2.me/theorems/dbdb9262-26ce-53db-aa40-3ea88cd54b30

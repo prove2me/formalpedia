@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8b.Thm_Formalism_L2_SG_Pf_PCountEx_exist_of
 -- name    : Formalism.L2.SG.Pf.PCountEx.exist_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:34.679996+00:00
 -- url     : https://prove2.me/theorems/788b6ffa-2bfe-58f4-bbb8-f56ed799768a

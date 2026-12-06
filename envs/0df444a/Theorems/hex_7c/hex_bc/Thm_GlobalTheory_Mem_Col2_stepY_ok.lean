@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bc.Thm_GlobalTheory_Mem_Col2_stepY_ok
 -- name    : GlobalTheory.Mem.Col2.stepY_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:35:56.606014+00:00
 -- url     : https://prove2.me/theorems/7cbc9e61-4ecb-575b-aae7-b213d41cd2ea

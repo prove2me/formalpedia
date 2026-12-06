@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_27.Thm_GlobalTheory_SymCob_dIn_cob1_of_isFrame_of_dIn
 -- name    : GlobalTheory.SymCob.dIn_cob1_of_isFrame_of_dIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:35.707214+00:00
 -- url     : https://prove2.me/theorems/48272ea2-69f7-5471-a7e5-9d911c83b2c8

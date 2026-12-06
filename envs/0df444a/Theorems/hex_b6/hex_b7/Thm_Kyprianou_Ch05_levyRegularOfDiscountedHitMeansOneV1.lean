@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b7.Thm_Kyprianou_Ch05_levyRegularOfDiscountedHitMeansOneV1
 -- name    : Kyprianou.Ch05.levyRegularOfDiscountedHitMeansOneV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T12:19:55.42767+00:00
 -- url     : https://prove2.me/theorems/b6b7d593-0980-54ef-8e64-8420c6d813fd

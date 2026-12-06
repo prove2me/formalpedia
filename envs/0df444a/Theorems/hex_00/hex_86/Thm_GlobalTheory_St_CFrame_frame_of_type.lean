@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_86.Thm_GlobalTheory_St_CFrame_frame_of_type
 -- name    : GlobalTheory.St.CFrame.frame_of_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:58.306598+00:00
 -- url     : https://prove2.me/theorems/0086bd5c-2a7c-566f-b0b3-8e5f30a7a8e2

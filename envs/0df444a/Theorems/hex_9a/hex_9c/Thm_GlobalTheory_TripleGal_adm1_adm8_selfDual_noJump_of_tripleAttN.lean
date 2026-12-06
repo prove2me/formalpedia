@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9c.Thm_GlobalTheory_TripleGal_adm1_adm8_selfDual_noJump_of_tripleAttN
 -- name    : GlobalTheory.TripleGal.adm1_adm8_selfDual_noJump_of_tripleAttN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:16.384019+00:00
 -- url     : https://prove2.me/theorems/9a9cc96e-f05d-504c-9612-963008b1bb67

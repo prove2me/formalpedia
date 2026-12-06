@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0b.Thm_GlobalTheory_EisCont_Shift_contMod_shift
 -- name    : GlobalTheory.EisCont.Shift.contMod_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:02.348801+00:00
 -- url     : https://prove2.me/theorems/f60bb5fb-f94c-52c1-85b5-f527a7d74ce2

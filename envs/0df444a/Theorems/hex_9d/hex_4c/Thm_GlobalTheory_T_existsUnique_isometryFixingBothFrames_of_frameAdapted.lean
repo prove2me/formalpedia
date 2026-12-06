@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4c.Thm_GlobalTheory_T_existsUnique_isometryFixingBothFrames_of_frameAdapted
 -- name    : GlobalTheory.T.existsUnique_isometryFixingBothFrames_of_frameAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:06.927971+00:00
 -- url     : https://prove2.me/theorems/9d4ccdde-f26f-5f25-9a54-1b8d79c7a372

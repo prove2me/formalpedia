@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ad.Thm_GlobalTheory_SelTwistLe_push_WKG
 -- name    : GlobalTheory.SelTwistLe.push_WKG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:09.658952+00:00
 -- url     : https://prove2.me/theorems/f9ad618f-cf8a-50f6-ab85-db949dc1cd71

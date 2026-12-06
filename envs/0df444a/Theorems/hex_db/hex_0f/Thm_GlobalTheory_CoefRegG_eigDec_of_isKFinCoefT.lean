@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0f.Thm_GlobalTheory_CoefRegG_eigDec_of_isKFinCoefT
 -- name    : GlobalTheory.CoefRegG.eigDec_of_isKFinCoefT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:33:11.940709+00:00
 -- url     : https://prove2.me/theorems/db0ffde2-d064-5e59-8f83-1f9a8ab8c755

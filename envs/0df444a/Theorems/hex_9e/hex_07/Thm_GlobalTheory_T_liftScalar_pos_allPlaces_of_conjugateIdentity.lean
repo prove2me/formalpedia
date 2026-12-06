@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_07.Thm_GlobalTheory_T_liftScalar_pos_allPlaces_of_conjugateIdentity
 -- name    : GlobalTheory.T.liftScalar_pos_allPlaces_of_conjugateIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:22.826867+00:00
 -- url     : https://prove2.me/theorems/9e0725d9-003a-56bc-a26f-7fdbbdc9433e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_45.Thm_P2M_GlobalTheory_QLog_ChartMul_ev__pull2_nmul_794f48405440
 -- name    : P2M_GlobalTheory_QLog_ChartMul_ev__pull2_nmul_794f48405440
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:06.84825+00:00
 -- url     : https://prove2.me/theorems/47459bae-755c-5d19-8476-4ea76f983101

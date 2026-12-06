@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_db.Thm_GlobalTheory_StdFrameModel_mem_latHat_iff
 -- name    : GlobalTheory.StdFrameModel.mem_latHat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:09:00.334473+00:00
 -- url     : https://prove2.me/theorems/54db5a5a-0b50-5da7-9306-21cb5491d7f0

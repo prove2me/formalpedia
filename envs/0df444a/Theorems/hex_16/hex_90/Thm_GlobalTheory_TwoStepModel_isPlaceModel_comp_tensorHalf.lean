@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_90.Thm_GlobalTheory_TwoStepModel_isPlaceModel_comp_tensorHalf
 -- name    : GlobalTheory.TwoStepModel.isPlaceModel_comp_tensorHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:12:57.323458+00:00
 -- url     : https://prove2.me/theorems/16906e8b-6cee-5c33-9d14-e61fcd09c6e3

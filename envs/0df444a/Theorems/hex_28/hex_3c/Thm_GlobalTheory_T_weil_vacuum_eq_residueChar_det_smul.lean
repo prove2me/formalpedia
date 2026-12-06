@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3c.Thm_GlobalTheory_T_weil_vacuum_eq_residueChar_det_smul
 -- name    : GlobalTheory.T.weil_vacuum_eq_residueChar_det_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:27.680799+00:00
 -- url     : https://prove2.me/theorems/283ca958-dbb9-5317-b1da-5103a01c4fe6

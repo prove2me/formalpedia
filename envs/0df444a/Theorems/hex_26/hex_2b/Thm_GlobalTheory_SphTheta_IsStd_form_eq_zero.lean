@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2b.Thm_GlobalTheory_SphTheta_IsStd_form_eq_zero
 -- name    : GlobalTheory.SphTheta.IsStd.form_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:19.918539+00:00
 -- url     : https://prove2.me/theorems/262b2390-6a51-5d21-9348-a0055ad8a8cc

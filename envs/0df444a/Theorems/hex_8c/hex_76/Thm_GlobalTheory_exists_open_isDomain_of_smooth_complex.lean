@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_76.Thm_GlobalTheory_exists_open_isDomain_of_smooth_complex
 -- name    : GlobalTheory.exists_open_isDomain_of_smooth_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:28.802904+00:00
 -- url     : https://prove2.me/theorems/8c76cea9-5456-585b-888e-b1d7ac5c5ab0

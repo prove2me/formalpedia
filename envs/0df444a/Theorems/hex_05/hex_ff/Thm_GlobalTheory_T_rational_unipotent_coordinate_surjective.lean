@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ff.Thm_GlobalTheory_T_rational_unipotent_coordinate_surjective
 -- name    : GlobalTheory.T.rational_unipotent_coordinate_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:14:40.759454+00:00
 -- url     : https://prove2.me/theorems/05ffb3a1-355a-5df4-a8dc-815fc2442966

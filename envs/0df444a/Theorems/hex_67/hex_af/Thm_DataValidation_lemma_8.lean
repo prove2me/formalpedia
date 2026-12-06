@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_af.Thm_DataValidation_lemma_8
 -- name    : DataValidation.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T05:48:54.985205+00:00
 -- url     : https://prove2.me/theorems/67afb1d3-a790-45c7-a8a8-d7bf81e47928

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f7.Thm_GlobalTheory_HodgeAt_exists_xi_pow_mul
 -- name    : GlobalTheory.HodgeAt.exists_xi_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:43.610524+00:00
 -- url     : https://prove2.me/theorems/48f7a5c9-9c7e-5862-bacb-d2f2d470d907

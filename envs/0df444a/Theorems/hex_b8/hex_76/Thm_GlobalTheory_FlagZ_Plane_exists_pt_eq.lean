@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_76.Thm_GlobalTheory_FlagZ_Plane_exists_pt_eq
 -- name    : GlobalTheory.FlagZ.Plane.exists_pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:13.733539+00:00
 -- url     : https://prove2.me/theorems/b876169c-b05a-5da8-b978-4c6425c85005

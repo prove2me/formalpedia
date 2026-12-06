@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f5.Thm_GlobalTheory_T_exists_pDivGroupFormalChart_of_connected
 -- name    : GlobalTheory.T.exists_pDivGroupFormalChart_of_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:56.625421+00:00
 -- url     : https://prove2.me/theorems/55f5a362-075d-5cb7-90fa-5d936cab45b5

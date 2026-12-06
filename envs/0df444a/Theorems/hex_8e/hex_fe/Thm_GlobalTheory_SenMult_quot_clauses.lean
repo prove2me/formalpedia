@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fe.Thm_GlobalTheory_SenMult_quot_clauses
 -- name    : GlobalTheory.SenMult.quot_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:37.915998+00:00
 -- url     : https://prove2.me/theorems/8efe4d0b-7270-5f91-8796-46cc07158da2

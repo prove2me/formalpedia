@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d3.Thm_GlobalTheory_T_flag_grassmann_push_of_inputs
 -- name    : GlobalTheory.T.flag_grassmann_push_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:56.479308+00:00
 -- url     : https://prove2.me/theorems/8cd376b9-01f9-5161-81f5-3944406f688f

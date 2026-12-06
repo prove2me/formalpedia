@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a1.Thm_GlobalTheory_DerivFaithful_step_down
 -- name    : GlobalTheory.DerivFaithful.step_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:08.222155+00:00
 -- url     : https://prove2.me/theorems/bfa1708b-f8ad-55c9-b4a0-8e2db3fe46e6

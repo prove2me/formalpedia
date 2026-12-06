@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e1.Thm_GlobalTheory_ThK_Dbl_Dense_inter_of_ne
 -- name    : GlobalTheory.ThK.Dbl.Dense.inter_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:47.01954+00:00
 -- url     : https://prove2.me/theorems/71e1d77d-38b5-577f-8eb9-d77274b39817

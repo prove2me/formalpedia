@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9f.Thm_GlobalTheory_JetBlock_fock_tensor_le
 -- name    : GlobalTheory.JetBlock.fock_tensor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:16.058555+00:00
 -- url     : https://prove2.me/theorems/1e9f60da-3172-5b9f-babc-1af0b53e8faf

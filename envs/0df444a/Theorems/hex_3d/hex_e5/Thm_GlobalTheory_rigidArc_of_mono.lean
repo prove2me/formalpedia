@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e5.Thm_GlobalTheory_rigidArc_of_mono
 -- name    : GlobalTheory.rigidArc_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:05.23778+00:00
 -- url     : https://prove2.me/theorems/3de58a6c-5059-5725-b879-5d84e63e1fd5

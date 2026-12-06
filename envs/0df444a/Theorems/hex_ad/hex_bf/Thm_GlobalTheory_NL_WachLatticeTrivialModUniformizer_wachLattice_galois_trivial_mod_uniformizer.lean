@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bf.Thm_GlobalTheory_NL_WachLatticeTrivialModUniformizer_wachLattice_galois_trivial_mod_uniformizer
 -- name    : GlobalTheory.NL.WachLatticeTrivialModUniformizer.wachLattice_galois_trivial_mod_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:14:52.985753+00:00
 -- url     : https://prove2.me/theorems/adbfe8b3-5465-5b70-a122-701b815eda03

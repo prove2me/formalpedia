@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_07.Thm_GlobalTheory_IntTerm_Term_move_fr_mk
 -- name    : GlobalTheory.IntTerm.Term.move_fr_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:46.713099+00:00
 -- url     : https://prove2.me/theorems/33072b86-f16b-55e9-8386-601bec035c34

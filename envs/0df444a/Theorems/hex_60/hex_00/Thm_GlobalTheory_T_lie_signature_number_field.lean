@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_00.Thm_GlobalTheory_T_lie_signature_number_field
 -- name    : GlobalTheory.T.lie_signature_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:33.36514+00:00
 -- url     : https://prove2.me/theorems/60001c80-5a4f-5c29-990a-ead19f2de8c7

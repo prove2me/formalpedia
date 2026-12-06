@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_da.Thm_GlobalTheory_T_mem_genus_iff_maximalIntegralHermitianLattice
 -- name    : GlobalTheory.T.mem_genus_iff_maximalIntegralHermitianLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:08:52.610153+00:00
 -- url     : https://prove2.me/theorems/dbdae51b-8df1-5211-9f3f-fd765c02c9c2

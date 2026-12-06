@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_99.Thm_GlobalTheory_HeckeRowsCompare_forget_surjective
 -- name    : GlobalTheory.HeckeRowsCompare.forget_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:23:38.716371+00:00
 -- url     : https://prove2.me/theorems/1799dbaa-1e69-5370-9f1c-7cfea8961e37

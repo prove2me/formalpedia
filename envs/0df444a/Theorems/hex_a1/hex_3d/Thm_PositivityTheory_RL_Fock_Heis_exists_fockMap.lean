@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3d.Thm_PositivityTheory_RL_Fock_Heis_exists_fockMap
 -- name    : PositivityTheory.RL.Fock.Heis.exists_fockMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:03:41.942067+00:00
 -- url     : https://prove2.me/theorems/a13d04a5-4c90-576c-9446-a2978a13eba6

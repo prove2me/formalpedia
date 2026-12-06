@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6a.Thm_GlobalTheory_FieldPair_transport_ringEquiv
 -- name    : GlobalTheory.FieldPair.transport_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:52:44.021597+00:00
 -- url     : https://prove2.me/theorems/e56a897e-00e9-5adb-87bd-b51400538d3f

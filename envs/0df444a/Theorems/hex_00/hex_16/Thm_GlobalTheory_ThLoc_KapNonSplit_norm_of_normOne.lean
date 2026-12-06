@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_16.Thm_GlobalTheory_ThLoc_KapNonSplit_norm_of_normOne
 -- name    : GlobalTheory.ThLoc.KapNonSplit.norm_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:58.627877+00:00
 -- url     : https://prove2.me/theorems/0016cb07-7ff3-54bb-b75c-291089ef0fc5

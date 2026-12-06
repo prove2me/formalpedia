@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b9.Thm_GlobalTheory_WeylCell_U21HeisenbergElement_heis_mem_GU_iff
 -- name    : GlobalTheory.WeylCell.U21HeisenbergElement.heis_mem_GU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:26.473789+00:00
 -- url     : https://prove2.me/theorems/f4b93eca-1be1-5727-b423-50fc62cffe92

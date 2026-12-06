@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a6.Thm_GlobalTheory_GKPort_Closure_form_prop
 -- name    : GlobalTheory.GKPort.Closure.form_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:41.446696+00:00
 -- url     : https://prove2.me/theorems/5ea68bd2-e921-54de-8cf2-761e31703169

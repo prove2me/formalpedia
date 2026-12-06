@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d2.Thm_GlobalTheory_CompanionTheory_RayFacts_absNorm_span_modEq_one
 -- name    : GlobalTheory.CompanionTheory.RayFacts.absNorm_span_modEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:02.996274+00:00
 -- url     : https://prove2.me/theorems/94d26621-0e26-59d7-83c2-3f2d856bddfa

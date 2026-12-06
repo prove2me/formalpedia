@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_78.Thm_GlobalTheory_LevCover_levelMap_finite_etale_surjective_of_laws
 -- name    : GlobalTheory.LevCover.levelMap_finite_etale_surjective_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:53:24.905055+00:00
 -- url     : https://prove2.me/theorems/3578c686-761a-5dd4-95cd-3c95afd955ac

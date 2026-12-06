@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7d.Thm_Formalism_FourierDecayAlt_P_built_bounds_compact_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.built_bounds_compact_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:41.951947+00:00
 -- url     : https://prove2.me/theorems/ac7d715b-8d9d-5939-8963-d9f64646b0af

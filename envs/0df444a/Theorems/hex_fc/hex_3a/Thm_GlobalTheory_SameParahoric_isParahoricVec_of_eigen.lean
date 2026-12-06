@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3a.Thm_GlobalTheory_SameParahoric_isParahoricVec_of_eigen
 -- name    : GlobalTheory.SameParahoric.isParahoricVec_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:50.944696+00:00
 -- url     : https://prove2.me/theorems/fc3ad78a-cfd4-56b4-9cb0-fd1acedbed6e

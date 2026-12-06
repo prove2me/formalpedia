@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c5.Thm_GlobalTheory_TrEll_BaseChg_exists_isom_baseChange
 -- name    : GlobalTheory.TrEll.BaseChg.exists_isom_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:47.68937+00:00
 -- url     : https://prove2.me/theorems/10c5faa8-0090-5c6a-b072-77828ff2380c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bb.Thm_GlobalTheory_SteepMult_hw_tensor_one
 -- name    : GlobalTheory.SteepMult.hw_tensor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:34.494538+00:00
 -- url     : https://prove2.me/theorems/1fbbf22c-2c6d-5bd7-baa6-f07d4bc6ce57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_52.Thm_Formalism_L2_SG_Pf_FibD_dict_holds
 -- name    : Formalism.L2.SG.Pf.FibD.dict_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:18:19.39663+00:00
 -- url     : https://prove2.me/theorems/4452f885-6990-5e38-94b0-7e18d0138b99

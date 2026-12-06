@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ab.Thm_GlobalTheory_T_thetaRule_value_integral_framed_point_extension_field
 -- name    : GlobalTheory.T.thetaRule_value_integral_framed_point_extension_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:49:15.69637+00:00
 -- url     : https://prove2.me/theorems/f6ab68eb-c071-5a56-bdbf-10924e7a63a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_06.Thm_GlobalTheory_GrowthComplete_IsCauchy_letter
 -- name    : GlobalTheory.GrowthComplete.IsCauchy.letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:25:38.222653+00:00
 -- url     : https://prove2.me/theorems/fa06dbd5-f565-5ca2-866a-5fc988d17d69

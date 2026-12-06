@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_bb.Thm_GlobalTheory_T_kernelOperator_maps_stabiliserEquivariant_forms
 -- name    : GlobalTheory.T.kernelOperator_maps_stabiliserEquivariant_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:14.529331+00:00
 -- url     : https://prove2.me/theorems/08bb7a0c-f6cc-538e-bc67-21377404d32b

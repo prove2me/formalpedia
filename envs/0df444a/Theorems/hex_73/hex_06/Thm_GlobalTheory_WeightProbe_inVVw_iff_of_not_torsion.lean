@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_06.Thm_GlobalTheory_WeightProbe_inVVw_iff_of_not_torsion
 -- name    : GlobalTheory.WeightProbe.inVVw_iff_of_not_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:04.68368+00:00
 -- url     : https://prove2.me/theorems/7306120e-c3d4-519c-8169-bdf686db93a6

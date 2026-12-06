@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_03.Thm_GlobalTheory_T_sum_hv_primary_kernel_alt
 -- name    : GlobalTheory.T.sum_hv_primary_kernel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:10:51.044972+00:00
 -- url     : https://prove2.me/theorems/2403cf35-b887-54c3-a564-7fba9823f8fd

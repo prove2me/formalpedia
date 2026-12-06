@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_71.Thm_GlobalTheory_IntTerm_Term_exists_generic
 -- name    : GlobalTheory.IntTerm.Term.exists_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:51:10.620061+00:00
 -- url     : https://prove2.me/theorems/b8712f10-c0f5-57e5-a1ec-2e3b25c11082

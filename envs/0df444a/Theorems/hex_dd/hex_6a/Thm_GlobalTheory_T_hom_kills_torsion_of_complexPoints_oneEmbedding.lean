@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_GlobalTheory_T_hom_kills_torsion_of_complexPoints_oneEmbedding
 -- name    : GlobalTheory.T.hom_kills_torsion_of_complexPoints_oneEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:49.586135+00:00
 -- url     : https://prove2.me/theorems/dd6ae216-501e-5e03-96a6-5b99a7c653db

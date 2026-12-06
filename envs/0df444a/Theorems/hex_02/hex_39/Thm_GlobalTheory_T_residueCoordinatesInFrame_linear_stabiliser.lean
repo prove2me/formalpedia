@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_39.Thm_GlobalTheory_T_residueCoordinatesInFrame_linear_stabiliser
 -- name    : GlobalTheory.T.residueCoordinatesInFrame_linear_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:22:57.46134+00:00
 -- url     : https://prove2.me/theorems/023931f4-a540-56be-a861-4906a8c91ebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b7.Thm_GlobalTheory_SeeResAt_resOf_frame
 -- name    : GlobalTheory.SeeResAt.resOf_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:36:23.06646+00:00
 -- url     : https://prove2.me/theorems/28b72032-fd46-5dbd-9353-0c39bf2ee0a4

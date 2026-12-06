@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_df.Thm_GlobalTheory_GKPort_Closure_casimir_mem_vIso
 -- name    : GlobalTheory.GKPort.Closure.casimir_mem_vIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:53.135388+00:00
 -- url     : https://prove2.me/theorems/5ddf55de-6c16-549b-a77a-e72db453f712

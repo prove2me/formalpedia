@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f2.Thm_PositivityTheory_SiegelWeilFormula_Holtb_holomorphic_average_uniform
 -- name    : PositivityTheory.SiegelWeilFormula.Holtb.holomorphic_average_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:02:26.72672+00:00
 -- url     : https://prove2.me/theorems/03f2c1d1-3004-5c93-9dc8-c4f6a35d747d

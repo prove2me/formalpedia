@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_02.Thm_GlobalTheory_Mem_Col2_TypeLev_rdM
 -- name    : GlobalTheory.Mem.Col2.TypeLev.rdM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:33.481391+00:00
 -- url     : https://prove2.me/theorems/f4023dd7-ec3a-57dd-abf0-b27e63b286c5

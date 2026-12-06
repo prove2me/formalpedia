@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c3.Thm_GlobalTheory_SuppStage_inSupport_of_flag_jac
 -- name    : GlobalTheory.SuppStage.inSupport_of_flag_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:19.751674+00:00
 -- url     : https://prove2.me/theorems/24c3f56f-cdbf-5bb9-b6b2-4e53a7a1d29b

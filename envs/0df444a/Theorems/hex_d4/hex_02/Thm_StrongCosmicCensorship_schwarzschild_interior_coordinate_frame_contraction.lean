@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_02.Thm_StrongCosmicCensorship_schwarzschild_interior_coordinate_frame_contraction
 -- name    : StrongCosmicCensorship.schwarzschild_interior_coordinate_frame_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-30T01:17:02.872242+00:00
 -- url     : https://prove2.me/theorems/d4026e1a-a777-5b31-bee2-dfb9e6182888

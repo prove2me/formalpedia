@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for GlobalTheory.T.generic_fibre_projective
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-05T22:25:32.725507+00:00
+-- url     : https://prove2.me/submissions/3203517d-d121-4309-a28b-6bf2ae049e98
+
+import Mathlib
+import Definitions.hex_95.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericFibreProjective
+import Mathlib
+import Definitions.hex_9c.hex_a9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqOfIsometricTrivShift_3fe2b75811f752db
+import Definitions.hex_d5.hex_cb.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsTorsionFreeOfForallExists
+import Definitions.hex_bb.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolEqMultiDiff
+import Definitions.hex_b9.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericFibreProjectiveStatement
+import Theorems.hex_b8.hex_59.Thm_GlobalTheory_GenericFibre_isProjOver_genericFibre
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.ArInt GlobalTheory.Cartier GlobalTheory.CxPts GlobalTheory.Points GlobalTheory.FibreProj
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : ∀ (k : Type) [CommRing k] (B Y : Scheme.{0}) [IsIntegral B] (q : B ⟶ Sp k) (p : Y ⟶ Sp k), IsProjOver q → IsProjOver p → ∀ (f : Y ⟶ B), f ≫ q = p → ∀ (G : Scheme.{0}) (j : G ⟶ Y) (s : G ⟶ Sp B.functionField), IsPullback j s f (B.fromSpecStalk (genericPoint B)) → IsProjOver s := by
+  first | exact @GlobalTheory.GenericFibre.isProjOver_genericFibre | exact GlobalTheory.GenericFibre.isProjOver_genericFibre | (intros; apply GlobalTheory.GenericFibre.isProjOver_genericFibre <;> assumption)
+end _root_.GlobalTheory.T

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_db92dc98b76a
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_db92dc98b76a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:53:51.94418+00:00
 -- url     : https://prove2.me/theorems/006b40f8-9d15-5be2-9b4f-6e760513171b

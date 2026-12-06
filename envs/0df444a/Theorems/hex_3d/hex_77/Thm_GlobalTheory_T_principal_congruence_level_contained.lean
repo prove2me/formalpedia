@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_77.Thm_GlobalTheory_T_principal_congruence_level_contained
 -- name    : GlobalTheory.T.principal_congruence_level_contained
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:30.761481+00:00
 -- url     : https://prove2.me/theorems/3d7717f2-f8cc-5e51-a9b3-b9eb6e27b5af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_06.Thm_GlobalTheory_LvT_Built_ValLat_woff_pt
 -- name    : GlobalTheory.LvT.Built.ValLat.woff_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:13.59276+00:00
 -- url     : https://prove2.me/theorems/d6069ca7-575a-51e1-8b37-58fc0b827265

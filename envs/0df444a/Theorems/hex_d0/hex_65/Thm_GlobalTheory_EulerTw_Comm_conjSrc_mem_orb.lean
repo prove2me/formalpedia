@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_65.Thm_GlobalTheory_EulerTw_Comm_conjSrc_mem_orb
 -- name    : GlobalTheory.EulerTw.Comm.conjSrc_mem_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:02.675057+00:00
 -- url     : https://prove2.me/theorems/d065d3d9-9ce2-56a5-b54f-c61e0d71ba82

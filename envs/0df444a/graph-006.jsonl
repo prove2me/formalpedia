@@ -48307,7 +48307,7 @@
 {"parent": "DirectSum.toModule_injective_of_forall_diag_injective_of_isInternal", "child": "AlgebraicGeometry_DoubleComplex", "via": ["solution", "statement"]}
 {"parent": "DirectSum.toModule_injective_of_forall_diag_injective_of_isInternal", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "DirectTradeCoffee.lemma_1", "child": "DirectTradeCoffee_Model", "via": ["statement"]}
-{"parent": "DirectTradeCoffee.lemma_2", "child": "DirectTradeCoffee_Model", "via": ["statement"]}
+{"parent": "DirectTradeCoffee.lemma_2", "child": "DirectTradeCoffee_Model", "via": ["solution", "statement"]}
 {"parent": "DirectTradeCoffee.marginal_expected_profit", "child": "DirectTradeCoffee_Model", "via": ["statement"]}
 {"parent": "DirectTradeCoffee.proposition_1", "child": "DirectTradeCoffee_Model", "via": ["statement"]}
 {"parent": "DirectTradeCoffee.proposition_3", "child": "DirectTradeCoffee_Model", "via": ["statement"]}
@@ -55856,12 +55856,12 @@
 {"parent": "DvorakNorin2018_CloudNormalization", "child": "TreewidthApprox_Pushed_Setting", "via": ["statement"]}
 {"parent": "DvorakNorin2018_HavenCloudConfiguration", "child": "DvorakNorin2018_CloudNormalization", "via": ["statement"]}
 {"parent": "DvorakNorin2018_SplitNetwork", "child": "TreewidthApprox_Pushed_Setting", "via": ["statement"]}
-{"parent": "DworczakDACC.budget_invariant", "child": "DworczakDACC_State", "via": ["statement"]}
-{"parent": "DworczakDACC.budget_invariant", "child": "DworczakDACC_run", "via": ["statement"]}
-{"parent": "DworczakDACC.budget_invariant", "child": "RuralHospitals_Market", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_1", "child": "DworczakDACC_Stopped", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_1", "child": "DworczakDACC_run", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_1", "child": "RuralHospitals_Market", "via": ["statement"]}
+{"parent": "DworczakDACC.budget_invariant", "child": "DworczakDACC_State", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.budget_invariant", "child": "DworczakDACC_run", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.budget_invariant", "child": "RuralHospitals_Market", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_1", "child": "DworczakDACC_Stopped", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_1", "child": "DworczakDACC_run", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_1", "child": "RuralHospitals_Market", "via": ["solution", "statement"]}
 {"parent": "DworczakDACC.claim_2", "child": "DworczakDACC_Stopped", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_2", "child": "DworczakDACC_run", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_2", "child": "RuralHospitals_Market", "via": ["statement"]}
@@ -69881,7 +69881,7 @@
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_a", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_b", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_2", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.BiAbelian.semisymmetric_R_L_empty", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
+{"parent": "EdgeTransBiCayley.BiAbelian.semisymmetric_R_L_empty", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.example_6_2", "child": "EdgeTransBiCayley_BiDihedrant_Gamma", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_1_b", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_2", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
@@ -69898,7 +69898,7 @@
 {"parent": "EdgeworthCore.lemma_2_1", "child": "EdgeworthCore_Model", "via": ["statement"]}
 {"parent": "EdgeworthCore.lemma_3_3", "child": "EdgeworthCore_Model", "via": ["statement"]}
 {"parent": "EdgeworthCore.lemma_3_5", "child": "EdgeworthCore_Model", "via": ["statement"]}
-{"parent": "EdgeworthCore.proposition_3_4", "child": "EdgeworthCore_Model", "via": ["statement"]}
+{"parent": "EdgeworthCore.proposition_3_4", "child": "EdgeworthCore_Model", "via": ["solution", "statement"]}
 {"parent": "EdgeworthCore.theorem_3_2", "child": "EdgeworthCore_Model", "via": ["statement"]}
 {"parent": "EditApproxScheme_02", "child": "EditApproxScheme_01", "via": ["statement"]}
 {"parent": "EditApproxScheme_03", "child": "EditApproxScheme_02", "via": ["statement"]}
@@ -86858,7 +86858,7 @@
 {"parent": "EquivPosMaps_TwoPositive_Basic", "child": "QAlgorithms_Defs_MatrixMapPositivity", "via": ["statement"]}
 {"parent": "EquivalencePrinciple.eotvos_universality", "child": "EquivalencePrinciple", "via": ["solution", "statement"]}
 {"parent": "EquivalencePrinciple.free_fall_existence", "child": "EquivalencePrinciple", "via": ["solution", "statement"]}
-{"parent": "EquivalencePrinciple.local_minkowski_first_order", "child": "EquivalencePrinciple", "via": ["statement"]}
+{"parent": "EquivalencePrinciple.local_minkowski_first_order", "child": "EquivalencePrinciple", "via": ["solution", "statement"]}
 {"parent": "EquivalencePrinciple.normal_value", "child": "EquivalencePrinciple", "via": ["solution", "statement"]}
 {"parent": "EquivalencePrinciple.spacetime_universality", "child": "EquivalencePrinciple", "via": ["solution", "statement"]}
 {"parent": "EquivarianceConvolution.convolution_theorem", "child": "EquivarianceConvolution_Basic", "via": ["solution", "statement"]}
@@ -93579,9 +93579,9 @@
 {"parent": "ErrBoundQG.ProxGrad.corollary_3_6", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}
 {"parent": "ErrBoundQG.ProxGrad.theorem_3_2_rlinear", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}
 {"parent": "ErrBoundQG.ProxGrad.theorem_3_3_eb_to_qg", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}
-{"parent": "ErrBoundQG.ProxGrad.theorem_3_3_qg_to_eb", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}
+{"parent": "ErrBoundQG.ProxGrad.theorem_3_3_qg_to_eb", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["solution", "statement"]}
 {"parent": "ErrBoundQG.ProxGrad.theorem_3_4_prox_to_subdiff", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}
-{"parent": "ErrBoundQG.ProxGrad.theorem_3_4_subdiff_to_prox", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["statement"]}
+{"parent": "ErrBoundQG.ProxGrad.theorem_3_4_subdiff_to_prox", "child": "ErrBoundQG_ProxGrad_Setting", "via": ["solution", "statement"]}
 {"parent": "ErrBoundQG.ProxGrad.theorem_3_5_i", "child": "ThreeOpSplitting_Convergence_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "ErrBoundQG.ProxGrad.theorem_3_5_ii", "child": "ThreeOpSplitting_Convergence_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "ErrBoundQG.ProxLin.eq_5_2", "child": "ErrBoundQG_ProxLin_Setting", "via": ["solution", "statement"]}

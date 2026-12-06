@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_GlobalTheory_T_whittakerDimension_pos_of_cuspidal_character
 -- name    : GlobalTheory.T.whittakerDimension_pos_of_cuspidal_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:13.625118+00:00
 -- url     : https://prove2.me/theorems/c7b52667-e52a-5daa-8d75-f93925886239

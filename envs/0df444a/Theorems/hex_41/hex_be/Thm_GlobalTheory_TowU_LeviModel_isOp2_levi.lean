@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_be.Thm_GlobalTheory_TowU_LeviModel_isOp2_levi
 -- name    : GlobalTheory.TowU.LeviModel.isOp2_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:27.186572+00:00
 -- url     : https://prove2.me/theorems/41befa69-3945-5ddc-baa1-e8a3dfea0ed6

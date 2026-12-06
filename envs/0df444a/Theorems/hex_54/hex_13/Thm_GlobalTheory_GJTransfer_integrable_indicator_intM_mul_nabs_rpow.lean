@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_13.Thm_GlobalTheory_GJTransfer_integrable_indicator_intM_mul_nabs_rpow
 -- name    : GlobalTheory.GJTransfer.integrable_indicator_intM_mul_nabs_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:20:59.564287+00:00
 -- url     : https://prove2.me/theorems/5413a612-d072-517f-8634-95bbdaab5d7f

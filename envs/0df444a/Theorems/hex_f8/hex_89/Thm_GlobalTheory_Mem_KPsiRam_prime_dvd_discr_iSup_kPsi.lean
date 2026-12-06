@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_89.Thm_GlobalTheory_Mem_KPsiRam_prime_dvd_discr_iSup_kPsi
 -- name    : GlobalTheory.Mem.KPsiRam.prime_dvd_discr_iSup_kPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:48.297929+00:00
 -- url     : https://prove2.me/theorems/f88961cd-15b6-5844-bcdf-ff6dcac4c679

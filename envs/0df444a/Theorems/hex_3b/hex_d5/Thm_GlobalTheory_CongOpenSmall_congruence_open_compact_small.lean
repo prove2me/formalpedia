@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d5.Thm_GlobalTheory_CongOpenSmall_congruence_open_compact_small
 -- name    : GlobalTheory.CongOpenSmall.congruence_open_compact_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:30.595304+00:00
 -- url     : https://prove2.me/theorems/3bd567e2-e6a5-5496-be93-f3cf69f24544

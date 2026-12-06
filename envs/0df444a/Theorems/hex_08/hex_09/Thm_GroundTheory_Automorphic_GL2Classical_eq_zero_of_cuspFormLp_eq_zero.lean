@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_09.Thm_GroundTheory_Automorphic_GL2Classical_eq_zero_of_cuspFormLp_eq_zero
 -- name    : GroundTheory.Automorphic.GL2Classical.eq_zero_of_cuspFormLp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:51:01.386343+00:00
 -- url     : https://prove2.me/theorems/0809ac41-b7d2-58db-9446-998ca17048ad

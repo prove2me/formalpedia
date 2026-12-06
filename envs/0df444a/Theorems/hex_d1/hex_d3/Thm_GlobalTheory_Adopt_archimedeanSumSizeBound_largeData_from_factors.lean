@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d3.Thm_GlobalTheory_Adopt_archimedeanSumSizeBound_largeData_from_factors
 -- name    : GlobalTheory.Adopt.archimedeanSumSizeBound_largeData_from_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:39:45.028219+00:00
 -- url     : https://prove2.me/theorems/d1d37120-36f5-537a-9405-176f01880318

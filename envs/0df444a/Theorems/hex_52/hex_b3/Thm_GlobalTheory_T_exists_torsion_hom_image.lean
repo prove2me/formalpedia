@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b3.Thm_GlobalTheory_T_exists_torsion_hom_image
 -- name    : GlobalTheory.T.exists_torsion_hom_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:44.949131+00:00
 -- url     : https://prove2.me/theorems/52b3e3fb-840b-5377-90a1-3e0068cf13ff

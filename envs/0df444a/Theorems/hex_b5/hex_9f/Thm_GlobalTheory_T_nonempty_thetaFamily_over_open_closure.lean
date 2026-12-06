@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9f.Thm_GlobalTheory_T_nonempty_thetaFamily_over_open_closure
 -- name    : GlobalTheory.T.nonempty_thetaFamily_over_open_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:08:50.339134+00:00
 -- url     : https://prove2.me/theorems/b59fc139-6bcb-517b-814e-1a524d7483a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_34.Thm_GlobalTheory_St_G_FunFix_sigR_mem
 -- name    : GlobalTheory.St.G.FunFix.sigR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:16:58.780707+00:00
 -- url     : https://prove2.me/theorems/1134f599-88d9-5d15-bbbc-45a4aecb0967

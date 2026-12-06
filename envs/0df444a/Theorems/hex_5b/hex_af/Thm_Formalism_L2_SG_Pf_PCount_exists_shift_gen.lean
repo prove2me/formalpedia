@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_af.Thm_Formalism_L2_SG_Pf_PCount_exists_shift_gen
 -- name    : Formalism.L2.SG.Pf.PCount.exists_shift_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:33.855378+00:00
 -- url     : https://prove2.me/theorems/5bafd3a8-21f4-59f1-afc7-eba63254b51d

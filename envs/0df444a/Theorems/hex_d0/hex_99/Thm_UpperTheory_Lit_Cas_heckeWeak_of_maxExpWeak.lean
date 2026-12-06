@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_99.Thm_UpperTheory_Lit_Cas_heckeWeak_of_maxExpWeak
 -- name    : UpperTheory.Lit.Cas.heckeWeak_of_maxExpWeak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:14:17.232042+00:00
 -- url     : https://prove2.me/theorems/d099b95a-20fe-5a06-8225-5f5ce270f884

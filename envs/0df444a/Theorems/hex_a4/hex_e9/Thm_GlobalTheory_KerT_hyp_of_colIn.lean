@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e9.Thm_GlobalTheory_KerT_hyp_of_colIn
 -- name    : GlobalTheory.KerT.hyp_of_colIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:53:22.385639+00:00
 -- url     : https://prove2.me/theorems/a4e9ac04-9660-5bae-914d-fa98b18d6bfe

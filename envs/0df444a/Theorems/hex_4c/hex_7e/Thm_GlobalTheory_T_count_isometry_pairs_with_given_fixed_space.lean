@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7e.Thm_GlobalTheory_T_count_isometry_pairs_with_given_fixed_space
 -- name    : GlobalTheory.T.count_isometry_pairs_with_given_fixed_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:43.0454+00:00
 -- url     : https://prove2.me/theorems/4c7e95b9-a553-57e9-84ff-9c99be1360ae

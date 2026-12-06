@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_89.Thm_GlobalTheory_ThetaIntegral_exists_theta
 -- name    : GlobalTheory.ThetaIntegral.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:52:40.405385+00:00
 -- url     : https://prove2.me/theorems/5e89b008-bf6f-5112-988f-b20aec0a7fa1

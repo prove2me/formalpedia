@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3a.Thm_GlobalTheory_PeakWeight_muF_ball_lt_top
 -- name    : GlobalTheory.PeakWeight.muF_ball_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:23.034023+00:00
 -- url     : https://prove2.me/theorems/bc3ac1ff-cdfd-52a7-a4a0-c820403da29c

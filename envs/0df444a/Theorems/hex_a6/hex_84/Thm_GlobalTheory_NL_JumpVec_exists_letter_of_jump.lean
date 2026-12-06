@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_84.Thm_GlobalTheory_NL_JumpVec_exists_letter_of_jump
 -- name    : GlobalTheory.NL.JumpVec.exists_letter_of_jump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:05:54.575761+00:00
 -- url     : https://prove2.me/theorems/a684072e-3cad-5b83-95d5-9e37ba7ccf98

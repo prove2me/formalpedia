@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_46.Thm_GlobalTheory_SphTrans_transfer
 -- name    : GlobalTheory.SphTrans.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:47.597013+00:00
 -- url     : https://prove2.me/theorems/bd4655c7-122b-575d-818a-8aa4d1f3a313

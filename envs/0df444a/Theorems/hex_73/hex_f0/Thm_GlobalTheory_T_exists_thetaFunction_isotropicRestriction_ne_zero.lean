@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f0.Thm_GlobalTheory_T_exists_thetaFunction_isotropicRestriction_ne_zero
 -- name    : GlobalTheory.T.exists_thetaFunction_isotropicRestriction_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:33.372936+00:00
 -- url     : https://prove2.me/theorems/73f05a03-78a4-5ad1-815c-50bfa4d3dd48

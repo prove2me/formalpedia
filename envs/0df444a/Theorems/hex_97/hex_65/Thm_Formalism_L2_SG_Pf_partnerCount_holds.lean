@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_65.Thm_Formalism_L2_SG_Pf_partnerCount_holds
 -- name    : Formalism.L2.SG.Pf.partnerCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:09.755153+00:00
 -- url     : https://prove2.me/theorems/9765e7e1-fd98-5224-88ae-e2c41876dad6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_64.Thm_GlobalTheory_T_shortThetaValue_field_eq_map_subfield_data
 -- name    : GlobalTheory.T.shortThetaValue_field_eq_map_subfield_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:58.631047+00:00
 -- url     : https://prove2.me/theorems/c664005b-0917-5d74-93d9-4db2ba62e9d5

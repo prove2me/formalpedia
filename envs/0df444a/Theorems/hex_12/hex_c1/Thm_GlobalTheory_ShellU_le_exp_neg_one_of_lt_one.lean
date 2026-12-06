@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c1.Thm_GlobalTheory_ShellU_le_exp_neg_one_of_lt_one
 -- name    : GlobalTheory.ShellU.le_exp_neg_one_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:27.766281+00:00
 -- url     : https://prove2.me/theorems/12c1a967-4a29-5173-9e85-554c220c2d3f

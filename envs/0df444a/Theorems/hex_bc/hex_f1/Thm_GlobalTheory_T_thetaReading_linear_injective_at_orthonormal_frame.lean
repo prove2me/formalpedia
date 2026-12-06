@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f1.Thm_GlobalTheory_T_thetaReading_linear_injective_at_orthonormal_frame
 -- name    : GlobalTheory.T.thetaReading_linear_injective_at_orthonormal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:09.504694+00:00
 -- url     : https://prove2.me/theorems/bcf1a70c-3daf-5402-b767-a7b0aaabe307

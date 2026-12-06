@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_66.Thm_GlobalTheory_T_adelicProbability_eq_normalised_fundamentalSets
 -- name    : GlobalTheory.T.adelicProbability_eq_normalised_fundamentalSets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:53.447536+00:00
 -- url     : https://prove2.me/theorems/9f663540-7d76-508b-9f56-8e89023fa1f9

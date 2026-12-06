@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_db.Thm_Formalism_L2_SG_Pf_Coef_coefficient_product_of_local
 -- name    : Formalism.L2.SG.Pf.Coef.coefficient_product_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:59:52.904895+00:00
 -- url     : https://prove2.me/theorems/7adb5cca-90e3-5f24-bad1-5a66e47b61ed

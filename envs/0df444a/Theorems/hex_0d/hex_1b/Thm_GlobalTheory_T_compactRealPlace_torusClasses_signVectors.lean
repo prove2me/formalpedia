@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1b.Thm_GlobalTheory_T_compactRealPlace_torusClasses_signVectors
 -- name    : GlobalTheory.T.compactRealPlace_torusClasses_signVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:04:17.693127+00:00
 -- url     : https://prove2.me/theorems/0d1b28d6-af2f-5c81-a5fb-e274abad7587

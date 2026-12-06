@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3d.Thm_GlobalTheory_ThetaMove_CommonRef_dom_twO
 -- name    : GlobalTheory.ThetaMove.CommonRef.dom_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:59.125794+00:00
 -- url     : https://prove2.me/theorems/533dbd38-b9e4-5903-9ab8-59bd10711a9b

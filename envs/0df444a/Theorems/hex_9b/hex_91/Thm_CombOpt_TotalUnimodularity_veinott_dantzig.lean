@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_91.Thm_CombOpt_TotalUnimodularity_veinott_dantzig
 -- name    : CombOpt.TotalUnimodularity.veinott_dantzig
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:05:52.632312+00:00
 -- url     : https://prove2.me/theorems/9b912a75-48b8-49ad-84cd-12db501076af

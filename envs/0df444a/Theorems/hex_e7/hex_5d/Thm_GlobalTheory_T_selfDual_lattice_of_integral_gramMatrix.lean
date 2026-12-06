@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5d.Thm_GlobalTheory_T_selfDual_lattice_of_integral_gramMatrix
 -- name    : GlobalTheory.T.selfDual_lattice_of_integral_gramMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:23.193559+00:00
 -- url     : https://prove2.me/theorems/e75da2f4-ceae-5ccd-8603-682cec0bbb95

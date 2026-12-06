@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_de.Thm_GlobalTheory_T_splitFinitePoint_moves_vacuum_to_projection
 -- name    : GlobalTheory.T.splitFinitePoint_moves_vacuum_to_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:13.036898+00:00
 -- url     : https://prove2.me/theorems/8fde8917-a8c8-5061-a29e-c80b0bbdb252

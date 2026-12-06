@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_fa.Thm_GlobalTheory_T_side_eigen_rationality
 -- name    : GlobalTheory.T.side_eigen_rationality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:28.373603+00:00
 -- url     : https://prove2.me/theorems/80fa021c-394c-5bab-9ec3-667b34ea1d14

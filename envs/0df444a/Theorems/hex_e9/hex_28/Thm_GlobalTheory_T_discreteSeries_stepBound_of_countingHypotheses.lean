@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_28.Thm_GlobalTheory_T_discreteSeries_stepBound_of_countingHypotheses
 -- name    : GlobalTheory.T.discreteSeries_stepBound_of_countingHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:03.195425+00:00
 -- url     : https://prove2.me/theorems/e9285879-38cd-51e2-97bb-ee5949fdacca

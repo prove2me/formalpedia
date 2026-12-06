@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ba.Thm_GlobalTheory_TorFin_Comb_finiteDimensional_span_translates_prod
 -- name    : GlobalTheory.TorFin.Comb.finiteDimensional_span_translates_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:39.400054+00:00
 -- url     : https://prove2.me/theorems/44ba5072-d113-5d03-918b-236c8da443a7

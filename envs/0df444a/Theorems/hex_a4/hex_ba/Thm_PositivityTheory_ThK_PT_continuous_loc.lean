@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ba.Thm_PositivityTheory_ThK_PT_continuous_loc
 -- name    : PositivityTheory.ThK.PT.continuous_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:17.063149+00:00
 -- url     : https://prove2.me/theorems/a4ba7490-0419-531e-9f0b-bfc0c8957c29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4f.Thm_GlobalTheory_NegVol_vol_neg_eq
 -- name    : GlobalTheory.NegVol.vol_neg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:35:39.627395+00:00
 -- url     : https://prove2.me/theorems/104f2126-6dca-5fe0-af68-a4ea9941490d

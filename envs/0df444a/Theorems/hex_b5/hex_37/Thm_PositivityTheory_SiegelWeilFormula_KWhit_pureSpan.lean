@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_37.Thm_PositivityTheory_SiegelWeilFormula_KWhit_pureSpan
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.pureSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:24:48.043479+00:00
 -- url     : https://prove2.me/theorems/b5375ab1-420a-5c11-97b7-55138666c592

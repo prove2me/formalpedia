@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3c.Thm_FiniteEnergyPlane_exists_boundary_chart_of_isEmbeddedHoloDisk
 -- name    : FiniteEnergyPlane.exists_boundary_chart_of_isEmbeddedHoloDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:55:32.819317+00:00
 -- url     : https://prove2.me/theorems/6c3cdd46-888b-5d3e-b994-57a296951d66

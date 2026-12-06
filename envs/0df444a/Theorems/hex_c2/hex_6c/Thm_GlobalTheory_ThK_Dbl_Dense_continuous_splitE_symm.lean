@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6c.Thm_GlobalTheory_ThK_Dbl_Dense_continuous_splitE_symm
 -- name    : GlobalTheory.ThK.Dbl.Dense.continuous_splitE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:41.338983+00:00
 -- url     : https://prove2.me/theorems/c26c4c5c-5d8a-5f04-a48d-caaca8219540

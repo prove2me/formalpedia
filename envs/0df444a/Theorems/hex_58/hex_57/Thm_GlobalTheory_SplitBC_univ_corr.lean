@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_57.Thm_GlobalTheory_SplitBC_univ_corr
 -- name    : GlobalTheory.SplitBC.univ_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:23.998269+00:00
 -- url     : https://prove2.me/theorems/5857607e-a94d-563f-8405-4adacc1b9940

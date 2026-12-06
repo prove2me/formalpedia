@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_45.Thm_GlobalTheory_FunObj_isTensor_flips
 -- name    : GlobalTheory.FunObj.isTensor_flips
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:18:39.911905+00:00
 -- url     : https://prove2.me/theorems/4b45877e-e0ac-559b-ad80-dcd34fc27b42

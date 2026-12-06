@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a1.Thm_GlobalTheory_T_exists_fullLevelAmpleModel_of_semistableReduction
 -- name    : GlobalTheory.T.exists_fullLevelAmpleModel_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:46:01.431491+00:00
 -- url     : https://prove2.me/theorems/7ca1a223-2472-5d1f-ae04-0f2915c91108

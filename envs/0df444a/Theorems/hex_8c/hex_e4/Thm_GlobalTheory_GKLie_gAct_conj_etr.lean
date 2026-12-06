@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e4.Thm_GlobalTheory_GKLie_gAct_conj_etr
 -- name    : GlobalTheory.GKLie.gAct_conj_etr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:04:46.993965+00:00
 -- url     : https://prove2.me/theorems/8ce4588f-4bf7-5a01-a7da-771f4a2478c6

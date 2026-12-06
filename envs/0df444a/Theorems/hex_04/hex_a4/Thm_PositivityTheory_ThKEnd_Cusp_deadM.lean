@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_PositivityTheory_ThKEnd_Cusp_deadM
 -- name    : PositivityTheory.ThKEnd.Cusp.deadM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:14.330472+00:00
 -- url     : https://prove2.me/theorems/04a4856d-028b-5c8c-85ae-d90d3f8e3259

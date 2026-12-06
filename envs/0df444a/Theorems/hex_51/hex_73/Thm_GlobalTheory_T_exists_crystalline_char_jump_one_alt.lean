@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_73.Thm_GlobalTheory_T_exists_crystalline_char_jump_one_alt
 -- name    : GlobalTheory.T.exists_crystalline_char_jump_one_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:04.624558+00:00
 -- url     : https://prove2.me/theorems/51737cd3-14d1-5925-a42d-e014f1a8eebc

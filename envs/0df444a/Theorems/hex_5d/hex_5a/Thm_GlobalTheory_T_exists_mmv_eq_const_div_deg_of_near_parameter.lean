@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GlobalTheory_T_exists_mmv_eq_const_div_deg_of_near_parameter
 -- name    : GlobalTheory.T.exists_mmv_eq_const_div_deg_of_near_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:19.774492+00:00
 -- url     : https://prove2.me/theorems/5d5a5819-1ed7-5122-a4a2-218aba02ff22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_63.Thm_GlobalTheory_T_realOrbitalIntegral_hsNorm_eq_prod_local
 -- name    : GlobalTheory.T.realOrbitalIntegral_hsNorm_eq_prod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:09.547013+00:00
 -- url     : https://prove2.me/theorems/d263495b-66ef-5e15-8ed3-97fa39be3e2e

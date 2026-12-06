@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_HeightCancellation_G_c1
 -- name    : HeightCancellation.G.c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:56:37.680017+00:00
 -- url     : https://prove2.me/theorems/fc97e32c-d330-5b93-add4-653aa7e5b4b0

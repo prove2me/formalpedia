@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_97.Thm_GlobalTheory_SkewPlane_cartan_compl
 -- name    : GlobalTheory.SkewPlane.cartan_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:03.231637+00:00
 -- url     : https://prove2.me/theorems/bb9703e1-2512-51f7-bf79-e9a0f454307b

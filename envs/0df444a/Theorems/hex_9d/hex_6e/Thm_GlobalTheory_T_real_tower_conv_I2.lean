@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6e.Thm_GlobalTheory_T_real_tower_conv_I2
 -- name    : GlobalTheory.T.real_tower_conv_I2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:26:23.037619+00:00
 -- url     : https://prove2.me/theorems/9d6e3d43-a4bf-58c1-b8f3-5758aaf1c70b

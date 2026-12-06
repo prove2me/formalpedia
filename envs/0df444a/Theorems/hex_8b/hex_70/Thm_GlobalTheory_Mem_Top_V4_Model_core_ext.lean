@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_70.Thm_GlobalTheory_Mem_Top_V4_Model_core_ext
 -- name    : GlobalTheory.Mem.Top.V4.Model.core_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:15:36.968403+00:00
 -- url     : https://prove2.me/theorems/8b70130e-8075-5a98-8dd8-84a1dc26b7bf

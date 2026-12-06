@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_dd.Thm_GlobalTheory_T_matching_translate_same_row_double_coset
 -- name    : GlobalTheory.T.matching_translate_same_row_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:13.368183+00:00
 -- url     : https://prove2.me/theorems/8addd55e-5b00-5d1a-9e69-7325b8e8d451

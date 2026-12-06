@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f8.Thm_GlobalTheory_T_blochKato_dimFormula_all_localSituations
 -- name    : GlobalTheory.T.blochKato_dimFormula_all_localSituations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:16.186583+00:00
 -- url     : https://prove2.me/theorems/15f80468-5610-5ab6-b5cc-d8fb240ab306

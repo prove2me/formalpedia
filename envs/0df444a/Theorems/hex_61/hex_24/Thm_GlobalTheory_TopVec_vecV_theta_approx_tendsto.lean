@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_24.Thm_GlobalTheory_TopVec_vecV_theta_approx_tendsto
 -- name    : GlobalTheory.TopVec.vecV_theta_approx_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:12.673021+00:00
 -- url     : https://prove2.me/theorems/6124afb4-2d89-5ace-89ff-d95831328979

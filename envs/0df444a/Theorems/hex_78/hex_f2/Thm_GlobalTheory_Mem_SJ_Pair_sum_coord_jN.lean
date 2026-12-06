@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f2.Thm_GlobalTheory_Mem_SJ_Pair_sum_coord_jN
 -- name    : GlobalTheory.Mem.SJ.Pair.sum_coord_jN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:22.061515+00:00
 -- url     : https://prove2.me/theorems/78f2144d-40e8-5776-9725-f7e6c534b30b

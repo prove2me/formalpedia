@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c5.Thm_GlobalTheory_WtInterlaceC_good_family
 -- name    : GlobalTheory.WtInterlaceC.good_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:49.188341+00:00
 -- url     : https://prove2.me/theorems/91c54c09-4c83-5419-ba1f-b3e4d5592073

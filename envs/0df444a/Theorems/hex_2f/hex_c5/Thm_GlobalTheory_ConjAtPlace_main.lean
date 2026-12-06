@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c5.Thm_GlobalTheory_ConjAtPlace_main
 -- name    : GlobalTheory.ConjAtPlace.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:08.682737+00:00
 -- url     : https://prove2.me/theorems/2fc5c523-16e9-53bc-9acb-6a4717250214

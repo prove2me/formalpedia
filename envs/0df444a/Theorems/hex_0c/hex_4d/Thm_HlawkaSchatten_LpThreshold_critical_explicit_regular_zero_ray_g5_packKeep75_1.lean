@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4d.Thm_HlawkaSchatten_LpThreshold_critical_explicit_regular_zero_ray_g5_packKeep75_1
 -- name    : HlawkaSchatten.LpThreshold.critical_explicit_regular_zero_ray_g5_packKeep75_1
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-28T20:04:48.928082+00:00
 -- url     : https://prove2.me/theorems/0c4da4f1-0283-5bf8-ac1d-e7fdad04782e

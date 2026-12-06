@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_56.Thm_GlobalTheory_DegLine_deg_eq_near
 -- name    : GlobalTheory.DegLine.deg_eq_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:22.726651+00:00
 -- url     : https://prove2.me/theorems/315664be-8040-5470-a82a-a722b469f98d

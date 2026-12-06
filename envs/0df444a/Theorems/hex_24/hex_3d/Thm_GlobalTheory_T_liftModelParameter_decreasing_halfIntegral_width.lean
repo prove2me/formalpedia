@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3d.Thm_GlobalTheory_T_liftModelParameter_decreasing_halfIntegral_width
 -- name    : GlobalTheory.T.liftModelParameter_decreasing_halfIntegral_width
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:57.543161+00:00
 -- url     : https://prove2.me/theorems/243d4e9a-5e13-5ad7-9c21-793d8a078035

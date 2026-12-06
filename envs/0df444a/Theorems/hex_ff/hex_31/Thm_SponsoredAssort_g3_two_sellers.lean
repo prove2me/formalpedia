@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_31.Thm_SponsoredAssort_g3_two_sellers
 -- name    : SponsoredAssort.g3_two_sellers
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:53:03.075536+00:00
 -- url     : https://prove2.me/theorems/ff3161e8-d141-42ae-a7eb-cf1214ba645d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bf.Thm_TestFunctionNorms_GlobalTheory_CompanionTheory_TestVal_delta_cases
 -- name    : TestFunctionNorms.GlobalTheory.CompanionTheory.TestVal.delta_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:36:22.215937+00:00
 -- url     : https://prove2.me/theorems/6ebf7d13-fa13-5607-85f4-234b265a600a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_19.Thm_GlobalTheory_Mem_ReadEx_exists_reads_tup
 -- name    : GlobalTheory.Mem.ReadEx.exists_reads_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:17.396511+00:00
 -- url     : https://prove2.me/theorems/07198a84-cef9-5723-9bd1-6a5594d68ea2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9d.Thm_GlobalTheory_CompanionTheory_GE_Step_serre_vanishing_coh_one
 -- name    : GlobalTheory.CompanionTheory.GE.Step.serre_vanishing_coh_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:50.974927+00:00
 -- url     : https://prove2.me/theorems/0c9d2510-6e5d-5c73-a456-6156fbf43c9a

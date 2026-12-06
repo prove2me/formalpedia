@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_09.Thm_GlobalTheory_Vert_VertDiv_cls_add
 -- name    : GlobalTheory.Vert.VertDiv.cls_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:08.577073+00:00
 -- url     : https://prove2.me/theorems/0009e1d3-e1dc-50e2-a163-5147e82d956b

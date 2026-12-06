@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a4.Thm_GlobalTheory_TwBridge_Lev_inR_of_mem_R
 -- name    : GlobalTheory.TwBridge.Lev.inR_of_mem_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:07:04.471337+00:00
 -- url     : https://prove2.me/theorems/44a48129-97dd-54c7-9c32-d0ddf48af2eb

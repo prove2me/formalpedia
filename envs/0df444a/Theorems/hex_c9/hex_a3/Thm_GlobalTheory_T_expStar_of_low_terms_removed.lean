@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a3.Thm_GlobalTheory_T_expStar_of_low_terms_removed
 -- name    : GlobalTheory.T.expStar_of_low_terms_removed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:44.182634+00:00
 -- url     : https://prove2.me/theorems/c9a317be-df8b-5e48-8a77-8b6b1cd90021

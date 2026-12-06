@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_20.Thm_P2M_GlobalTheory_QLog_ChartMul_ev__inL_d80e4c6e0a22
 -- name    : P2M_GlobalTheory_QLog_ChartMul_ev__inL_d80e4c6e0a22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:28.790407+00:00
 -- url     : https://prove2.me/theorems/cd20e5bb-587b-5eef-9b65-3777e887ac3f

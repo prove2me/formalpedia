@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d3.Thm_GlobalTheory_NL_FullLevel_full_lat
 -- name    : GlobalTheory.NL.FullLevel.full_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:39:51.664249+00:00
 -- url     : https://prove2.me/theorems/58d35370-d69a-5eb3-b9d4-51d2f6c9a7eb

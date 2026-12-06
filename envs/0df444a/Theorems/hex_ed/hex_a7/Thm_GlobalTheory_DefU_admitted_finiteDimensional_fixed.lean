@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a7.Thm_GlobalTheory_DefU_admitted_finiteDimensional_fixed
 -- name    : GlobalTheory.DefU.admitted.finiteDimensional_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:00.53358+00:00
 -- url     : https://prove2.me/theorems/eda71e4e-41b0-5d2b-b625-33a1455e0299

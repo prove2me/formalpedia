@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a4.Thm_GlobalTheory_T_nonempty_thetaObject_family_open_closure
 -- name    : GlobalTheory.T.nonempty_thetaObject_family_open_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:51:00.176095+00:00
 -- url     : https://prove2.me/theorems/eba4d10e-0fd5-5bdb-b26c-de12034c298c

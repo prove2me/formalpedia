@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_11.Thm_GlobalTheory_exists_orthCompl_hypPair
 -- name    : GlobalTheory.exists_orthCompl_hypPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:29.131546+00:00
 -- url     : https://prove2.me/theorems/70119ae5-5c31-502d-8486-7b788b872bf6

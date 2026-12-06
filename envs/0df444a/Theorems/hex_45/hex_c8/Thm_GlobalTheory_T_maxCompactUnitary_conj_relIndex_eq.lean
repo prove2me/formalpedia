@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c8.Thm_GlobalTheory_T_maxCompactUnitary_conj_relIndex_eq
 -- name    : GlobalTheory.T.maxCompactUnitary_conj_relIndex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:23.663622+00:00
 -- url     : https://prove2.me/theorems/45c88fd4-0b9c-5d7c-b467-a151eef21a30

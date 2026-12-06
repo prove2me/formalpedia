@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3f.Thm_GlobalTheory_IsBig_tens_nef
 -- name    : GlobalTheory.IsBig.tens_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:43:31.731107+00:00
 -- url     : https://prove2.me/theorems/f33fc23a-3a17-571c-a952-1180c6eba746

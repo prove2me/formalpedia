@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_94.Thm_GlobalTheory_NL_JumpsSES_ddR_of_trivial
 -- name    : GlobalTheory.NL.JumpsSES.ddR_of_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:39.246587+00:00
 -- url     : https://prove2.me/theorems/dd94244e-0efb-5f9c-b066-a46b87f9994a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f3.Thm_P2M_ChowFormHeightComparison__CF_C_chernPart_neg_1df6513083da
 -- name    : P2M_ChowFormHeightComparison__CF_C_chernPart_neg_1df6513083da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:58.351649+00:00
 -- url     : https://prove2.me/theorems/bcf36d62-0a3c-552d-9027-9be92afe79c8

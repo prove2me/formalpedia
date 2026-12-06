@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fd.Thm_CompanionTheory_RgGu_NR_conjDual
 -- name    : CompanionTheory.RgGu.NR.conjDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:52:48.837415+00:00
 -- url     : https://prove2.me/theorems/f7fdf88b-23f9-5f30-8d0b-69fe713558fb

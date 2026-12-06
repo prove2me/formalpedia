@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3b.Thm_GlobalTheory_T_goodThetaClass_of_lattice_families
 -- name    : GlobalTheory.T.goodThetaClass_of_lattice_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:44:13.192716+00:00
 -- url     : https://prove2.me/theorems/393b1a4a-a5de-592c-94f7-0fae68d12829

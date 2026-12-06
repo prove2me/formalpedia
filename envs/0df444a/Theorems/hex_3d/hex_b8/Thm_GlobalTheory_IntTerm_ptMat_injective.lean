@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b8.Thm_GlobalTheory_IntTerm_ptMat_injective
 -- name    : GlobalTheory.IntTerm.ptMat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:17.30046+00:00
 -- url     : https://prove2.me/theorems/3db8243e-bb32-509d-a0b0-c014d12a355a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ac.Thm_GlobalTheory_RegSch_Inhab_e_mem
 -- name    : GlobalTheory.RegSch.Inhab.e_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:47.714261+00:00
 -- url     : https://prove2.me/theorems/54ac38ac-65c4-5581-a1ab-2c087ea25b3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d5.Thm_GlobalTheory_Mem_GoodLatFree_exists_oLat_good
 -- name    : GlobalTheory.Mem.GoodLatFree.exists_oLat_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:39.541982+00:00
 -- url     : https://prove2.me/theorems/2ed51188-15aa-5fb5-8ede-177c465f450a

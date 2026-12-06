@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_sum_sq_eq
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.sum_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:03.335931+00:00
 -- url     : https://prove2.me/theorems/5b8f7ccd-7466-56b3-a907-a29569a146ae

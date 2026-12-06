@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c0.Thm_GlobalTheory_GeoLevel_ModHalf_action_mod_half
 -- name    : GlobalTheory.GeoLevel.ModHalf.action_mod_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:18:12.863859+00:00
 -- url     : https://prove2.me/theorems/74c0c29e-5b39-5c22-a3df-2d4fb945b129

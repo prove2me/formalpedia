@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b3.Thm_GlobalTheory_transport_J_bijective_onto
 -- name    : GlobalTheory.transport_J_bijective_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:53.112612+00:00
 -- url     : https://prove2.me/theorems/f1b31784-5f40-5f12-aef5-cf6a051bb034

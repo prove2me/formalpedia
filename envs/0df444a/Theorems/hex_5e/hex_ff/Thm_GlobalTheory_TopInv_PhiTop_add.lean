@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ff.Thm_GlobalTheory_TopInv_PhiTop_add
 -- name    : GlobalTheory.TopInv.PhiTop_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:16.589341+00:00
 -- url     : https://prove2.me/theorems/5eff37e1-8e41-5962-a1d2-168e2e9de4ee

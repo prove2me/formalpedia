@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_GlobalTheory_TwBridge_Model_om_agree
 -- name    : GlobalTheory.TwBridge.Model.om_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:30.820177+00:00
 -- url     : https://prove2.me/theorems/05160e64-2517-5fda-a150-516640d793e4

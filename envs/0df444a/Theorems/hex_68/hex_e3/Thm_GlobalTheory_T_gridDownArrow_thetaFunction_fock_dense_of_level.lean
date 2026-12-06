@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e3.Thm_GlobalTheory_T_gridDownArrow_thetaFunction_fock_dense_of_level
 -- name    : GlobalTheory.T.gridDownArrow_thetaFunction_fock_dense_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:23:01.108577+00:00
 -- url     : https://prove2.me/theorems/68e3ec26-28e5-598d-877b-f9ca972500f5

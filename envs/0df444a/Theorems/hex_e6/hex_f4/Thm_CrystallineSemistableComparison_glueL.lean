@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f4.Thm_CrystallineSemistableComparison_glueL
 -- name    : CrystallineSemistableComparison.glueL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:33:21.564143+00:00
 -- url     : https://prove2.me/theorems/e6f45a96-b9ed-5530-9b05-e8ab16009f02

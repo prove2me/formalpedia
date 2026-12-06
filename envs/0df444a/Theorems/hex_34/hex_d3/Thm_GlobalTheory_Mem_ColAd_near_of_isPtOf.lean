@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d3.Thm_GlobalTheory_Mem_ColAd_near_of_isPtOf
 -- name    : GlobalTheory.Mem.ColAd.near_of_isPtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:11:06.504062+00:00
 -- url     : https://prove2.me/theorems/34d3d226-bcec-574b-af8e-aad1122b69b8

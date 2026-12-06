@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_LeviIdx_adelicGL_unitary
 -- name    : GlobalTheory.LeviIdx.adelicGL_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:06.48818+00:00
 -- url     : https://prove2.me/theorems/bce396b2-0fac-5b4b-ace2-a5896ef8a569

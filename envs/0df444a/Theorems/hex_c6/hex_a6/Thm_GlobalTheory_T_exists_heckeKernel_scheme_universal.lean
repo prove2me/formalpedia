@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a6.Thm_GlobalTheory_T_exists_heckeKernel_scheme_universal
 -- name    : GlobalTheory.T.exists_heckeKernel_scheme_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:56.650738+00:00
 -- url     : https://prove2.me/theorems/c6a6f69c-8125-516d-a070-680352902d51

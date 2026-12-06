@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_64.Thm_GlobalTheory_HeckePointLaw_isHkIsog_etale_unique
 -- name    : GlobalTheory.HeckePointLaw.isHkIsog_etale_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:19:14.095217+00:00
 -- url     : https://prove2.me/theorems/ec64830c-6cae-59c6-9c4d-51f2319b8eb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_75.Thm_GlobalTheory_PlaceCompress_exists_char_act
 -- name    : GlobalTheory.PlaceCompress.exists_char_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:07:46.805797+00:00
 -- url     : https://prove2.me/theorems/ff755d96-b75e-5280-93db-fea7e6d71c9e

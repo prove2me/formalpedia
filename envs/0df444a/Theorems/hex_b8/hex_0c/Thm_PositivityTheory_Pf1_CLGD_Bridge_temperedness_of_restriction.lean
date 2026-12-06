@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0c.Thm_PositivityTheory_Pf1_CLGD_Bridge_temperedness_of_restriction
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.temperedness_of_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:43.103647+00:00
 -- url     : https://prove2.me/theorems/b80c1ce3-ce1e-59be-95b5-0402238d5809

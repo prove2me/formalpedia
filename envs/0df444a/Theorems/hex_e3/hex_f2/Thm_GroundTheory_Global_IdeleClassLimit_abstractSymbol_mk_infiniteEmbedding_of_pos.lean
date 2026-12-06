@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f2.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_infiniteEmbedding_of_pos
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_infiniteEmbedding_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:56.551859+00:00
 -- url     : https://prove2.me/theorems/e3f2af1a-1057-5ff2-a396-17db0d65479d

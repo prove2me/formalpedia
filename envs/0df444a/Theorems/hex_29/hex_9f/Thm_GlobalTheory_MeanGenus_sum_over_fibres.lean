@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9f.Thm_GlobalTheory_MeanGenus_sum_over_fibres
 -- name    : GlobalTheory.MeanGenus.sum_over_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:43.595315+00:00
 -- url     : https://prove2.me/theorems/299f54e1-a56c-5b4f-96c4-45c63a0326b2

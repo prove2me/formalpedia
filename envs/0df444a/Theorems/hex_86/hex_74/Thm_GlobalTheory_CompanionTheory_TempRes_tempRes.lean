@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_74.Thm_GlobalTheory_CompanionTheory_TempRes_tempRes
 -- name    : GlobalTheory.CompanionTheory.TempRes.tempRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:35:23.802952+00:00
 -- url     : https://prove2.me/theorems/8674ad1c-32b4-554f-ac7c-5e66023763ac

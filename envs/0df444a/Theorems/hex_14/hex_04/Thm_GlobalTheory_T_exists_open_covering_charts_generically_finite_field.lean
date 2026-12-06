@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_04.Thm_GlobalTheory_T_exists_open_covering_charts_generically_finite_field
 -- name    : GlobalTheory.T.exists_open_covering_charts_generically_finite_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:29.489923+00:00
 -- url     : https://prove2.me/theorems/1404fb36-bf8e-5713-8a4c-d7b82961bec5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_49.Thm_GlobalTheory_Mem_SJ_Place_exists_placement
 -- name    : GlobalTheory.Mem.SJ.Place.exists_placement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:20:35.984509+00:00
 -- url     : https://prove2.me/theorems/cf49d21c-49f2-5928-87c5-1ef709c89b9c

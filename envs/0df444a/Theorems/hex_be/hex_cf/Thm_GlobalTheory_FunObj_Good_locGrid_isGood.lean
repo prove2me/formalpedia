@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cf.Thm_GlobalTheory_FunObj_Good_locGrid_isGood
 -- name    : GlobalTheory.FunObj.Good.locGrid_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:48:49.507088+00:00
 -- url     : https://prove2.me/theorems/becf0cf7-798e-5ad4-b32f-633cb48850bd

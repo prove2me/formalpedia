@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_16.Thm_CrystallineSemistableComparison_HT_mulRho
 -- name    : CrystallineSemistableComparison.HT.mulRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:28.884847+00:00
 -- url     : https://prove2.me/theorems/9516b491-f5fc-5056-8e6f-b356ed630c5a

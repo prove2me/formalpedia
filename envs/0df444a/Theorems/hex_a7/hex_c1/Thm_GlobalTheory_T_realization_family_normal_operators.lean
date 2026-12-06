@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c1.Thm_GlobalTheory_T_realization_family_normal_operators
 -- name    : GlobalTheory.T.realization_family_normal_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:21:30.492302+00:00
 -- url     : https://prove2.me/theorems/a7c1bac4-eed5-5f29-b34d-7f5dab17c2e4

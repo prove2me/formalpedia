@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5f.Thm_GlobalTheory_IntTerm_RecTerm_isId_prim
 -- name    : GlobalTheory.IntTerm.RecTerm.isId_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:06.623062+00:00
 -- url     : https://prove2.me/theorems/b95fc52b-f5d4-5714-9d47-7b5e76fdc5bf

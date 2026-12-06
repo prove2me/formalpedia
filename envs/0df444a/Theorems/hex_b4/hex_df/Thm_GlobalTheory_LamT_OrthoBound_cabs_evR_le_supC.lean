@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_df.Thm_GlobalTheory_LamT_OrthoBound_cabs_evR_le_supC
 -- name    : GlobalTheory.LamT.OrthoBound.cabs_evR_le_supC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:18.09556+00:00
 -- url     : https://prove2.me/theorems/b4df7f1b-20c5-5272-bbca-d9f4cd3202d1

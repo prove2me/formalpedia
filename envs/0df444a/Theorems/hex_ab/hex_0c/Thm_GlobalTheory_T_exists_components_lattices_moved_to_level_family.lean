@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0c.Thm_GlobalTheory_T_exists_components_lattices_moved_to_level_family
 -- name    : GlobalTheory.T.exists_components_lattices_moved_to_level_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:37.974127+00:00
 -- url     : https://prove2.me/theorems/ab0cf4b4-8246-5104-a720-4e5e3f6a7343

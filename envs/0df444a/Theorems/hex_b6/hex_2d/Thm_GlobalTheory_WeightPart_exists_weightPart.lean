@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2d.Thm_GlobalTheory_WeightPart_exists_weightPart
 -- name    : GlobalTheory.WeightPart.exists_weightPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:02:15.876649+00:00
 -- url     : https://prove2.me/theorems/b62d9f2e-1ca7-5da8-afca-6365dc6a39e7

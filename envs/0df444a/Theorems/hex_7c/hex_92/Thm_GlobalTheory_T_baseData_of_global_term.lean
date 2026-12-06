@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_92.Thm_GlobalTheory_T_baseData_of_global_term
 -- name    : GlobalTheory.T.baseData_of_global_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:37:29.046306+00:00
 -- url     : https://prove2.me/theorems/7c921ca3-8664-50f9-aa91-c95edd40ae7f

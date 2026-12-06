@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_db.Thm_GlobalTheory_SplitTorus_circle_part
 -- name    : GlobalTheory.SplitTorus.circle_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:16:06.357487+00:00
 -- url     : https://prove2.me/theorems/29db2a86-7aa1-50ef-add1-6ddc26603a03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3d.Thm_GlobalTheory_SplitResidue_exists_residue_equiv
 -- name    : GlobalTheory.SplitResidue.exists_residue_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:46:11.690151+00:00
 -- url     : https://prove2.me/theorems/ab3d871b-2648-51d4-90d7-5cca70fd158b

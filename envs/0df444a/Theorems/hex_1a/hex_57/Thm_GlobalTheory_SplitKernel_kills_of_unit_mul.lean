@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_57.Thm_GlobalTheory_SplitKernel_kills_of_unit_mul
 -- name    : GlobalTheory.SplitKernel.kills_of_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:56.351055+00:00
 -- url     : https://prove2.me/theorems/1a574ecc-c57a-56b3-880e-b59ca68c20c6

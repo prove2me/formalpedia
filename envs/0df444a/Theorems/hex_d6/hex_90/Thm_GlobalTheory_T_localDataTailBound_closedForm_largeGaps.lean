@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_90.Thm_GlobalTheory_T_localDataTailBound_closedForm_largeGaps
 -- name    : GlobalTheory.T.localDataTailBound_closedForm_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:44.618409+00:00
 -- url     : https://prove2.me/theorems/d69069e1-5060-5efc-93d6-1a53fa6287d4

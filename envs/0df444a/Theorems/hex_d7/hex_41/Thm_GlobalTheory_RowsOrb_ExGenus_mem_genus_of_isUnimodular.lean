@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_41.Thm_GlobalTheory_RowsOrb_ExGenus_mem_genus_of_isUnimodular
 -- name    : GlobalTheory.RowsOrb.ExGenus.mem_genus_of_isUnimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:48.709541+00:00
 -- url     : https://prove2.me/theorems/d741908d-4151-5a50-87e5-5e8a186904b9

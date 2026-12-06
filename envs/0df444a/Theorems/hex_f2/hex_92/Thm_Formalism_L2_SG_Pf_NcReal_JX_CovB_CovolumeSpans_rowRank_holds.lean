@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_92.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_rowRank_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.CovolumeSpans.rowRank_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:54.132947+00:00
 -- url     : https://prove2.me/theorems/f2926fef-400a-529a-9668-ad096323646b

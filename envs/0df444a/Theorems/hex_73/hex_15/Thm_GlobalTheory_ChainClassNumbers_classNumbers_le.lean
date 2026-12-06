@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_15.Thm_GlobalTheory_ChainClassNumbers_classNumbers_le
 -- name    : GlobalTheory.ChainClassNumbers.classNumbers_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:11.182751+00:00
 -- url     : https://prove2.me/theorems/731536e6-56be-5978-8db4-578fe5e3596e

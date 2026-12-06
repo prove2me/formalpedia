@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c2.Thm_GlobalTheory_T_finite_points_abelianVariety_of_no_pi_torsion
 -- name    : GlobalTheory.T.finite_points_abelianVariety_of_no_pi_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:21.720098+00:00
 -- url     : https://prove2.me/theorems/5dc2aa19-c379-5c16-8197-76152204d815

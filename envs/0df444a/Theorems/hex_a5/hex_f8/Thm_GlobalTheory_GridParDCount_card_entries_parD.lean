@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f8.Thm_GlobalTheory_GridParDCount_card_entries_parD
 -- name    : GlobalTheory.GridParDCount.card_entries_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:04:55.393765+00:00
 -- url     : https://prove2.me/theorems/a5f82b4d-1c1f-515c-b6a8-313f3bde7735

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ef.Thm_GlobalTheory_T_highestWeight_doubleDual_upperTriangular_eigenvector
 -- name    : GlobalTheory.T.highestWeight_doubleDual_upperTriangular_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:09.019735+00:00
 -- url     : https://prove2.me/theorems/f7efc289-4320-5577-a1f7-cf6510c5cd2c

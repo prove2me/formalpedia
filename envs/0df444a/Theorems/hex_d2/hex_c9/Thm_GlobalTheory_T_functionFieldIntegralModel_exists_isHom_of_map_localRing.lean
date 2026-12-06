@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c9.Thm_GlobalTheory_T_functionFieldIntegralModel_exists_isHom_of_map_localRing
 -- name    : GlobalTheory.T.functionFieldIntegralModel_exists_isHom_of_map_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:06.290815+00:00
 -- url     : https://prove2.me/theorems/d2c9a7bf-1682-50d2-8f0d-43bfc7b8c40a

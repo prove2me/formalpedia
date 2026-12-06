@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_33.Thm_GlobalTheory_CompanionTheory_StrongUnip_compact_mod_near_of_weights
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.compact_mod_near_of_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:05.79449+00:00
 -- url     : https://prove2.me/theorems/6133dce2-90fa-5065-b874-8fb34776de61

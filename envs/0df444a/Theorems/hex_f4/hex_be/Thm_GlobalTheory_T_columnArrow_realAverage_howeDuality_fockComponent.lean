@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_be.Thm_GlobalTheory_T_columnArrow_realAverage_howeDuality_fockComponent
 -- name    : GlobalTheory.T.columnArrow_realAverage_howeDuality_fockComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:52:21.379935+00:00
 -- url     : https://prove2.me/theorems/f4be2ada-a4a9-5711-817b-3229c4b7acdf

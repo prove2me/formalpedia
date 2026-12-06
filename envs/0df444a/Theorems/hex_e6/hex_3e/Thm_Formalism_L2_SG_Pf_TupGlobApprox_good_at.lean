@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3e.Thm_Formalism_L2_SG_Pf_TupGlobApprox_good_at
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.good_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:55.851619+00:00
 -- url     : https://prove2.me/theorems/e63ee0a6-3b04-5a50-b53e-1cc80c10f48a

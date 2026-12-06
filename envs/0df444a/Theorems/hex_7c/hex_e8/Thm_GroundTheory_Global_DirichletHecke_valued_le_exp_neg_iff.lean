@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e8.Thm_GroundTheory_Global_DirichletHecke_valued_le_exp_neg_iff
 -- name    : GroundTheory.Global.DirichletHecke.valued_le_exp_neg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:55.039218+00:00
 -- url     : https://prove2.me/theorems/7ce8ec93-b6e0-5dca-b509-2ba256bff38e

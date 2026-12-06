@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_06.Thm_GlobalTheory_KerLaw_semi_tw
 -- name    : GlobalTheory.KerLaw.semi_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:32.197073+00:00
 -- url     : https://prove2.me/theorems/f6066ac6-afd4-5a1c-b266-4a77d6f2baf5

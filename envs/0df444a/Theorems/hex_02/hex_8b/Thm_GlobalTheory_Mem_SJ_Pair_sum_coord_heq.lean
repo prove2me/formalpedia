@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8b.Thm_GlobalTheory_Mem_SJ_Pair_sum_coord_heq
 -- name    : GlobalTheory.Mem.SJ.Pair.sum_coord_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:06.885906+00:00
 -- url     : https://prove2.me/theorems/028b05a5-8af8-5ac9-876d-19379f8d3466

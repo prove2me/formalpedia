@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1d.Thm_GlobalTheory_CrysCharJumps_adm20_of_fonOf
 -- name    : GlobalTheory.CrysCharJumps.adm20_of_fonOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:43:11.234293+00:00
 -- url     : https://prove2.me/theorems/b81dfb5c-4de7-591a-8da7-3415cfbbebab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c4.Thm_GlobalTheory_Mem_R3_IsotPart_isot_le_part
 -- name    : GlobalTheory.Mem.R3.IsotPart.isot_le_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:05.761489+00:00
 -- url     : https://prove2.me/theorems/22c47ea4-d610-517a-a228-0e07769d9d0c

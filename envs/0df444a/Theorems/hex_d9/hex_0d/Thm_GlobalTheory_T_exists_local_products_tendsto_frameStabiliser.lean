@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0d.Thm_GlobalTheory_T_exists_local_products_tendsto_frameStabiliser
 -- name    : GlobalTheory.T.exists_local_products_tendsto_frameStabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:07.418268+00:00
 -- url     : https://prove2.me/theorems/d90d332d-6d25-5189-b389-6dd6899e0384

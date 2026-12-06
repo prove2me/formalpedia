@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_dc.Thm_GlobalTheory_RegSch_IkStab_exists_valuation_adapted_index
 -- name    : GlobalTheory.RegSch.IkStab.exists_valuation_adapted_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:19.481334+00:00
 -- url     : https://prove2.me/theorems/ffdcbeb5-28f6-522a-91ca-80f84a4699ec

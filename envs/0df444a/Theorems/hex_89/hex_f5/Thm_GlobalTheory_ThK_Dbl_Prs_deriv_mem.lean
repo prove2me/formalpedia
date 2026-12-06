@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f5.Thm_GlobalTheory_ThK_Dbl_Prs_deriv_mem
 -- name    : GlobalTheory.ThK.Dbl.Prs.deriv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:59.453472+00:00
 -- url     : https://prove2.me/theorems/89f537ac-2223-5846-b193-d2eda244178a

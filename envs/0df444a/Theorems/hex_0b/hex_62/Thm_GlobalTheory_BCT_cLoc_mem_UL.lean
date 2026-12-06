@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_62.Thm_GlobalTheory_BCT_cLoc_mem_UL
 -- name    : GlobalTheory.BCT.cLoc_mem_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:51.640301+00:00
 -- url     : https://prove2.me/theorems/0b629843-d164-5ead-a144-a922d00706f6

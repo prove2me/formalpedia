@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_58.Thm_GlobalTheory_LatExact_W_exact
 -- name    : GlobalTheory.LatExact.W_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:18:00.704619+00:00
 -- url     : https://prove2.me/theorems/dd58004d-49e2-5ef5-81cc-9646cb65919b

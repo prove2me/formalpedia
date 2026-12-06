@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5a.Thm_GlobalTheory_HkSupComm_mk_smul
 -- name    : GlobalTheory.HkSupComm.mk_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:02.984373+00:00
 -- url     : https://prove2.me/theorems/f05a6b60-eaa9-5382-b3ff-0d538e57b3d8

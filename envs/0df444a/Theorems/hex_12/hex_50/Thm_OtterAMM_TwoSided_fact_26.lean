@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_50.Thm_OtterAMM_TwoSided_fact_26
 -- name    : OtterAMM.TwoSided.fact_26
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:47:09.018168+00:00
 -- url     : https://prove2.me/theorems/125032c6-d937-4823-8986-af71363d6b83

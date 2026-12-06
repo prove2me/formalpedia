@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a1.Thm_GlobalTheory_BadCount_bad_part_le_locShare
 -- name    : GlobalTheory.BadCount.bad_part_le_locShare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:32:40.023818+00:00
 -- url     : https://prove2.me/theorems/32a1605f-79f0-5255-a0ff-d8de35fa47e9

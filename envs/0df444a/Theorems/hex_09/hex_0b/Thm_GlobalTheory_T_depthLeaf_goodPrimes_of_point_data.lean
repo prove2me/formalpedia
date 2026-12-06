@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_T_depthLeaf_goodPrimes_of_point_data
 -- name    : GlobalTheory.T.depthLeaf_goodPrimes_of_point_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:45.963482+00:00
 -- url     : https://prove2.me/theorems/090b7332-66e3-5ca4-8ea0-4af95a8a3a5c

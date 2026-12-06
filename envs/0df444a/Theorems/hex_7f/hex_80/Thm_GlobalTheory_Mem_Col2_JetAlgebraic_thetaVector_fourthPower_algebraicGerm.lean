@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_80.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_thetaVector_fourthPower_algebraicGerm
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.thetaVector_fourthPower_algebraicGerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:53.156496+00:00
 -- url     : https://prove2.me/theorems/7f80d305-cc35-5b8d-8cee-30d08612abe4

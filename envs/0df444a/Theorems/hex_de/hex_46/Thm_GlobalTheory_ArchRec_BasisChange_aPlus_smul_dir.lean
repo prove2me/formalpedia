@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_46.Thm_GlobalTheory_ArchRec_BasisChange_aPlus_smul_dir
 -- name    : GlobalTheory.ArchRec.BasisChange.aPlus_smul_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:21.656657+00:00
 -- url     : https://prove2.me/theorems/de46e5c7-b3fc-5b0e-8138-daf84e7fc38d

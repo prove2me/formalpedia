@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_39.Thm_GlobalTheory_SphPar_IsPar_dual
 -- name    : GlobalTheory.SphPar.IsPar.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:49.41441+00:00
 -- url     : https://prove2.me/theorems/3739b35b-79cb-56fa-b73f-b10a0eb43aa3

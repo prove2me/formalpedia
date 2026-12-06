@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_85.Thm_GlobalTheory_SiegelPtAt_perLev_of_level
 -- name    : GlobalTheory.SiegelPtAt.perLev_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:59:30.848975+00:00
 -- url     : https://prove2.me/theorems/54857291-bd0b-5b94-95e8-8383ff64de9a

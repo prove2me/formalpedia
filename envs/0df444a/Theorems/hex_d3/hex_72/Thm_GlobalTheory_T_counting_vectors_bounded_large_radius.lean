@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_72.Thm_GlobalTheory_T_counting_vectors_bounded_large_radius
 -- name    : GlobalTheory.T.counting_vectors_bounded_large_radius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T14:55:41.807049+00:00
 -- url     : https://prove2.me/theorems/d3725063-44ed-5059-ba2f-85ea9d1846b5

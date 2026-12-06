@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ac.Thm_GlobalTheory_Mem_Col2_TypeLev_exists_gLevH
 -- name    : GlobalTheory.Mem.Col2.TypeLev.exists_gLevH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:46.077881+00:00
 -- url     : https://prove2.me/theorems/b2acc6d3-a25d-5bba-8067-6e4466a3c76c

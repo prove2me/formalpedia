@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_82.Thm_GlobalTheory_Mem_Col2_AmbEx_nonempty_isoK
 -- name    : GlobalTheory.Mem.Col2.AmbEx.nonempty_isoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:45:12.566981+00:00
 -- url     : https://prove2.me/theorems/2a82efcd-d3db-513a-afe5-36c66a6507be

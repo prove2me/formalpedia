@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5b.Thm_GlobalTheory_T_growthSobolev_cauchy_tendsto_smooth_limit
 -- name    : GlobalTheory.T.growthSobolev_cauchy_tendsto_smooth_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:36:24.565839+00:00
 -- url     : https://prove2.me/theorems/395bb89d-ac3e-5fbb-94f5-9b0905637e53

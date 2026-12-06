@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_df.Thm_GlobalTheory_ArchRec_SignedRename_fockIp_ren
 -- name    : GlobalTheory.ArchRec.SignedRename.fockIp_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:51.262215+00:00
 -- url     : https://prove2.me/theorems/f6df36ad-2e57-5dea-a0a1-80f8e0155040

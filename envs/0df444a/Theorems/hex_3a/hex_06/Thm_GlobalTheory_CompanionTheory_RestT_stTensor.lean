@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_06.Thm_GlobalTheory_CompanionTheory_RestT_stTensor
 -- name    : GlobalTheory.CompanionTheory.RestT.stTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:18:11.334316+00:00
 -- url     : https://prove2.me/theorems/3a0619db-7ca9-5b04-9f95-e4e85dcaed56

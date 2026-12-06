@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cd.Thm_GlobalTheory_T_exists_smallField_classFieldPieces
 -- name    : GlobalTheory.T.exists_smallField_classFieldPieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:21.944467+00:00
 -- url     : https://prove2.me/theorems/e7cd8a1c-e4ea-528d-a16d-a53f842d9c61

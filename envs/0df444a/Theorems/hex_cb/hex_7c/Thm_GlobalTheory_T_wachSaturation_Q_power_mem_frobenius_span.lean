@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7c.Thm_GlobalTheory_T_wachSaturation_Q_power_mem_frobenius_span
 -- name    : GlobalTheory.T.wachSaturation_Q_power_mem_frobenius_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:50.402702+00:00
 -- url     : https://prove2.me/theorems/cb7cad80-dcd3-59d9-9a91-a08d275869a8

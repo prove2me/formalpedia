@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_59.Thm_GlobalTheory_Unfold_tg_of_base_point
 -- name    : GlobalTheory.Unfold.tg_of_base_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:53:57.531921+00:00
 -- url     : https://prove2.me/theorems/ba595048-6e2c-5728-af4b-8adefd24d0ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_04.Thm_GlobalTheory_T_isGoodThetaComplexClass_unitaryFullLevel
 -- name    : GlobalTheory.T.isGoodThetaComplexClass_unitaryFullLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:56:45.946059+00:00
 -- url     : https://prove2.me/theorems/2c04e1ed-66f1-5649-bbb5-4b438c84842c

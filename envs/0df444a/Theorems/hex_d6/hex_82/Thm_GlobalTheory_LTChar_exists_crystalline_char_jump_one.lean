@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_82.Thm_GlobalTheory_LTChar_exists_crystalline_char_jump_one
 -- name    : GlobalTheory.LTChar.exists_crystalline_char_jump_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:20.146487+00:00
 -- url     : https://prove2.me/theorems/d682c563-0c55-59eb-b4f2-099d922562b0

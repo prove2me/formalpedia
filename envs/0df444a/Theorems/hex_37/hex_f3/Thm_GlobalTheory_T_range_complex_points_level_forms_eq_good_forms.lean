@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f3.Thm_GlobalTheory_T_range_complex_points_level_forms_eq_good_forms
 -- name    : GlobalTheory.T.range_complex_points_level_forms_eq_good_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:02.993822+00:00
 -- url     : https://prove2.me/theorems/37f36648-bd09-5a65-8e5b-26eb5e58f121

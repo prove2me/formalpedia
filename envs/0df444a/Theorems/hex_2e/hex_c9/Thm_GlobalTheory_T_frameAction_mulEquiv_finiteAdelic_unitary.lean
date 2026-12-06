@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c9.Thm_GlobalTheory_T_frameAction_mulEquiv_finiteAdelic_unitary
 -- name    : GlobalTheory.T.frameAction_mulEquiv_finiteAdelic_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:20.766662+00:00
 -- url     : https://prove2.me/theorems/2ec96edd-deeb-5eb2-a5a2-eacac7013f8a

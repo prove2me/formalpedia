@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_42.Thm_GlobalTheory_T_exists_extensionData_antiDiagonalSignGram_of_lat_eq
 -- name    : GlobalTheory.T.exists_extensionData_antiDiagonalSignGram_of_lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:28.259148+00:00
 -- url     : https://prove2.me/theorems/8a426104-5e53-5a3d-84be-069bb335cef8

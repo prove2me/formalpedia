@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d0.Thm_GlobalTheory_SgGlob_ModFam_coe_tmodU_inv
 -- name    : GlobalTheory.SgGlob.ModFam.coe_tmodU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:27.485805+00:00
 -- url     : https://prove2.me/theorems/35d07d96-b19f-5d50-a94a-292012ae33ba

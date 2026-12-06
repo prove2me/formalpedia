@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c5.Thm_GlobalTheory_MinorWeight_good_mnr_self
 -- name    : GlobalTheory.MinorWeight.good_mnr_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:19.468823+00:00
 -- url     : https://prove2.me/theorems/21c50cd4-b654-59db-9786-bea1597f850d

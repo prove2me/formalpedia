@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_GlobalTheory_T_mem_integralGL_iff_isUnit_det_at_prime
 -- name    : GlobalTheory.T.mem_integralGL_iff_isUnit_det_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:23.456029+00:00
 -- url     : https://prove2.me/theorems/cc60e4df-7f3d-5ad5-9cd5-eaf37f9c4656

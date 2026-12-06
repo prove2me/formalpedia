@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e2.Thm_GlobalTheory_CompanionTheory_ZWordL_wd_wtW_of_isL
 -- name    : GlobalTheory.CompanionTheory.ZWordL.wd_wtW_of_isL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:26:22.982483+00:00
 -- url     : https://prove2.me/theorems/c8e2b462-b9c3-5859-970a-ad21d6b29db7

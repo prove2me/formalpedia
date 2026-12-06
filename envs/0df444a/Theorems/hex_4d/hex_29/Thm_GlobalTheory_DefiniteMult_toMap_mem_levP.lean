@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_29.Thm_GlobalTheory_DefiniteMult_toMap_mem_levP
 -- name    : GlobalTheory.DefiniteMult.toMap_mem_levP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:40:26.054482+00:00
 -- url     : https://prove2.me/theorems/4d290093-c1ba-5e2d-be3e-aaed1f4033ab

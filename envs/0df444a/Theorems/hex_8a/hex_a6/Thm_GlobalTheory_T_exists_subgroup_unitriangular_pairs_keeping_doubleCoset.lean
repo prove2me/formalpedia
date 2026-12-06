@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a6.Thm_GlobalTheory_T_exists_subgroup_unitriangular_pairs_keeping_doubleCoset
 -- name    : GlobalTheory.T.exists_subgroup_unitriangular_pairs_keeping_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:42.497315+00:00
 -- url     : https://prove2.me/theorems/8aa6a9f6-6dd1-52b0-ab48-795eebf2b66d

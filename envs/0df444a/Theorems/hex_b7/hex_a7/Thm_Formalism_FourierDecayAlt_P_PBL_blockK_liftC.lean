@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a7.Thm_Formalism_FourierDecayAlt_P_PBL_blockK_liftC
 -- name    : Formalism.FourierDecayAlt.P.PBL.blockK_liftC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:05:21.116+00:00
 -- url     : https://prove2.me/theorems/b7a77af8-7b04-5d8f-8b58-14f4b5c223c5

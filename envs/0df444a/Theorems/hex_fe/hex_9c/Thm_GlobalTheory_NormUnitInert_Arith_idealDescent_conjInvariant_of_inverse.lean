@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9c.Thm_GlobalTheory_NormUnitInert_Arith_idealDescent_conjInvariant_of_inverse
 -- name    : GlobalTheory.NormUnitInert.Arith.idealDescent_conjInvariant_of_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:59.098816+00:00
 -- url     : https://prove2.me/theorems/fe9c768e-dede-52e9-a328-058e9df1daab

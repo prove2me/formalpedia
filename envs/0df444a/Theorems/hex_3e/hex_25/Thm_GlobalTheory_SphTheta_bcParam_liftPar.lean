@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_25.Thm_GlobalTheory_SphTheta_bcParam_liftPar
 -- name    : GlobalTheory.SphTheta.bcParam_liftPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:02:33.237648+00:00
 -- url     : https://prove2.me/theorems/3e250a0b-9737-59f8-a2ef-9e8e21b24b29

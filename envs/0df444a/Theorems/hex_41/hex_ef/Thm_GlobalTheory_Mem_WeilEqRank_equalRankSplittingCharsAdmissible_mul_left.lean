@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_41.hex_ef.Thm_GlobalTheory_Mem_WeilEqRank_equalRankSplittingCharsAdmissible_mul_left
+-- name    : GlobalTheory.Mem.WeilEqRank.equalRankSplittingCharsAdmissible_mul_left
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-05T19:02:43.780484+00:00
+-- url     : https://prove2.me/theorems/41ef1bf6-6e37-5c03-b07a-628410ce80bd
+-- title:
+--   Weil Eq Rank: equal Rank Splitting Chars Admissible mul left
+-- statement:
+--   The Weil Eq Rank construction uses the equal Rank Splitting Chars Admissible mul left property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EqualRankSplittingCharsAdmissibleMulRight.lean#L21-L24
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EqualRankSplittingCharsAdmissibleMulRight.lean#L21-L24
+
+import Mathlib
+import Definitions.hex_49.hex_28.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExistsSplittingCharacterSelf
+import Definitions.hex_49.hex_83.Def_Formalism_LocalToGlobal_IndefiniteReal_DatumVec
+import Definitions.hex_ec.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterInfinityExponentGroupLaws
+import Definitions.hex_a2.hex_df.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqualRankSplittingCharsAdmissibleMulRight
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta GlobalTheory.Mem.Th MeasureTheory IsDedekindDomain NumberField Matrix
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.WeilEqRank
+variable {D : D7}
+
+theorem GlobalTheory.Mem.WeilEqRank.equalRankSplittingCharsAdmissible_mul_left {V W : HSp D} {χ χ' ν : IdC D} (h : AdmE V W χ χ') (hν : IsHC D ν) (h0 : ResEta D ν 0) :
+    AdmE V W (χ * ν) χ' := by sorry

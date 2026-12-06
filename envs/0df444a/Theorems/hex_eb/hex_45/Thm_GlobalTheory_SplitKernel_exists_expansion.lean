@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_45.Thm_GlobalTheory_SplitKernel_exists_expansion
 -- name    : GlobalTheory.SplitKernel.exists_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:16.998545+00:00
 -- url     : https://prove2.me/theorems/eb459194-0ca5-534a-bc50-f7e217ba009d

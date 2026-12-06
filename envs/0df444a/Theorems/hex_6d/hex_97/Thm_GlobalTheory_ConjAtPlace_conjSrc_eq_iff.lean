@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_97.Thm_GlobalTheory_ConjAtPlace_conjSrc_eq_iff
 -- name    : GlobalTheory.ConjAtPlace.conjSrc_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:30.438484+00:00
 -- url     : https://prove2.me/theorems/6d97e260-f1ca-5fee-849a-f688ccdcaee5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b6.Thm_GlobalTheory_T_exists_operator_lowestWeight_holomorphic_KType
 -- name    : GlobalTheory.T.exists_operator_lowestWeight_holomorphic_KType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:20.7615+00:00
 -- url     : https://prove2.me/theorems/45b6aad9-01eb-59ab-b33b-aa49b5a94658

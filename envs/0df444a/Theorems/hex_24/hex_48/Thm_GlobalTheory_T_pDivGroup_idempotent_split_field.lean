@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_48.Thm_GlobalTheory_T_pDivGroup_idempotent_split_field
 -- name    : GlobalTheory.T.pDivGroup_idempotent_split_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:41:22.42767+00:00
 -- url     : https://prove2.me/theorems/24486904-b406-5e71-9c13-5def7016868c

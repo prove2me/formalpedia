@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_02.Thm_GlobalTheory_PSer_exists_acris_Lam
 -- name    : GlobalTheory.PSer.exists_acris_Lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:17.792229+00:00
 -- url     : https://prove2.me/theorems/6802b7bc-72db-5240-adec-4630d2da85f7

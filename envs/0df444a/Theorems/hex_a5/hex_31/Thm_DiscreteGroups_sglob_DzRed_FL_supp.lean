@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_31.Thm_DiscreteGroups_sglob_DzRed_FL_supp
 -- name    : DiscreteGroups.sglob.DzRed.FL_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:56:45.376364+00:00
 -- url     : https://prove2.me/theorems/a5314d6d-a28e-583f-8e1a-d4fdb1336fd8

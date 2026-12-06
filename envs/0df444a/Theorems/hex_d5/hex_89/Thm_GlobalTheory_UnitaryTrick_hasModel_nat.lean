@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_89.Thm_GlobalTheory_UnitaryTrick_hasModel_nat
 -- name    : GlobalTheory.UnitaryTrick.hasModel_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:51:34.426463+00:00
 -- url     : https://prove2.me/theorems/d589b355-b99f-56be-be5e-8a8c6c79ec3e

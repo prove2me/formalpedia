@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fc.Thm_GlobalTheory_T_exists_section_of_levelCover_thetaClassSum
 -- name    : GlobalTheory.T.exists_section_of_levelCover_thetaClassSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:32.073565+00:00
 -- url     : https://prove2.me/theorems/72fc33c3-6c5c-5609-b7dd-b82b0ce44e10

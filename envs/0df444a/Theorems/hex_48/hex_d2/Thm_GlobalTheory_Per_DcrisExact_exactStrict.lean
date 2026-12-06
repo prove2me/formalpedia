@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d2.Thm_GlobalTheory_Per_DcrisExact_exactStrict
 -- name    : GlobalTheory.Per.DcrisExact.exactStrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:00.387034+00:00
 -- url     : https://prove2.me/theorems/48d250e5-78b8-5b72-8392-3900feeecc57

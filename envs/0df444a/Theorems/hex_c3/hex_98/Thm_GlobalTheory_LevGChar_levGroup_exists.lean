@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_98.Thm_GlobalTheory_LevGChar_levGroup_exists
 -- name    : GlobalTheory.LevGChar.levGroup_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:24.852362+00:00
 -- url     : https://prove2.me/theorems/c3984bc1-7709-59ad-adc8-4e4603d783ce

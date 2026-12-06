@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c2.Thm_GlobalTheory_CompanionTheory_LocalParam_triv_mk_iff
 -- name    : GlobalTheory.CompanionTheory.LocalParam.triv_mk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:52.844603+00:00
 -- url     : https://prove2.me/theorems/4dc22d4d-f1d9-5ad2-9c28-5fd6aaeaa448

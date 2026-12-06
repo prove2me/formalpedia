@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a9.Thm_P2M_GlobalTheory_LKCx_FiniteClassIntegralRoots_exists_emb_isRoot__912c12277fb0
 -- name    : P2M_GlobalTheory_LKCx_FiniteClassIntegralRoots_exists_emb_isRoot__912c12277fb0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:26.898092+00:00
 -- url     : https://prove2.me/theorems/d1a94c78-e6ca-51e4-b178-d0065914c673

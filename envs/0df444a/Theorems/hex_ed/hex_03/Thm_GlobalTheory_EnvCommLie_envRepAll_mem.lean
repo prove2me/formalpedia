@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_03.Thm_GlobalTheory_EnvCommLie_envRepAll_mem
 -- name    : GlobalTheory.EnvCommLie.envRepAll_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:07:02.953426+00:00
 -- url     : https://prove2.me/theorems/ed03599c-6bd4-541c-ba2c-29196fc0b289

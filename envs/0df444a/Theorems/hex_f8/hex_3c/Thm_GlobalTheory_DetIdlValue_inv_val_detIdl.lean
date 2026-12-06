@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3c.Thm_GlobalTheory_DetIdlValue_inv_val_detIdl
 -- name    : GlobalTheory.DetIdlValue.inv_val_detIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:58.053484+00:00
 -- url     : https://prove2.me/theorems/f83ca835-737a-501e-8256-43626cf8c8da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_84.Thm_GlobalTheory_RowLevIndex_index_eq
 -- name    : GlobalTheory.RowLevIndex.index_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:46.113289+00:00
 -- url     : https://prove2.me/theorems/67847823-e6d8-5b8b-a092-adddc021c748

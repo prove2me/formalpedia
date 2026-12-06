@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2e.Thm_Formalism_FourierDecayAlt_P_LevelPointCoordinates_left_rule_level_point
 -- name    : Formalism.FourierDecayAlt.P.LevelPointCoordinates.left_rule_level_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:59:45.201072+00:00
 -- url     : https://prove2.me/theorems/5b2e8c93-d4ae-5814-b6b4-7be570e9fc67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8b.Thm_GlobalTheory_Mem_Col2_IpMt_ipMt_sum
 -- name    : GlobalTheory.Mem.Col2.IpMt.ipMt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:00.231664+00:00
 -- url     : https://prove2.me/theorems/528b305e-9334-536c-aff8-88c957475e3e

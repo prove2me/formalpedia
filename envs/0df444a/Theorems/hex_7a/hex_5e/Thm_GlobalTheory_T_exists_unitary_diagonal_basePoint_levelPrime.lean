@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5e.Thm_GlobalTheory_T_exists_unitary_diagonal_basePoint_levelPrime
 -- name    : GlobalTheory.T.exists_unitary_diagonal_basePoint_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:59.403078+00:00
 -- url     : https://prove2.me/theorems/7a5ef21e-7adb-5025-8c54-7984956677ca

@@ -64189,14 +64189,14 @@
 {"parent": "AlgoPrinciplesMulticlass.NoEnvelope.theorem_3_1", "child": "AlgoPrinciplesMulticlass_NoEnvelope_PAC", "via": ["statement"]}
 {"parent": "AlgoPrinciplesMulticlass_NoEnvelope_Construction", "child": "AlgoPrinciplesMulticlass_NoEnvelope_PAC", "via": ["statement"]}
 {"parent": "AlgoPrinciplesMulticlass_NoEnvelope_Randomized", "child": "AlgoPrinciplesMulticlass_NoEnvelope_PAC", "via": ["statement"]}
-{"parent": "AlgoTransparency.cases_6_8_not_equilibria", "child": "AlgoTransparency_IsOpaqueEq", "via": ["statement"]}
-{"parent": "AlgoTransparency.cases_6_8_not_equilibria", "child": "AlgoTransparency_Standing", "via": ["statement"]}
+{"parent": "AlgoTransparency.cases_6_8_not_equilibria", "child": "AlgoTransparency_IsOpaqueEq", "via": ["solution", "statement"]}
+{"parent": "AlgoTransparency.cases_6_8_not_equilibria", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_12_thresholds", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_12_thresholds", "child": "AlgoTransparency_marginO", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_12_thresholds", "child": "AlgoTransparency_marginT", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_13", "child": "AlgoTransparency_beta1", "via": ["solution", "statement"]}
-{"parent": "AlgoTransparency.eq_14_case9", "child": "AlgoTransparency_Standing", "via": ["statement"]}
-{"parent": "AlgoTransparency.eq_14_case9", "child": "AlgoTransparency_beta2", "via": ["statement"]}
+{"parent": "AlgoTransparency.eq_14_case9", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
+{"parent": "AlgoTransparency.eq_14_case9", "child": "AlgoTransparency_beta2", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_15", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_15", "child": "AlgoTransparency_beta3", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.eq_15", "child": "AlgoTransparency_betaBar", "via": ["solution", "statement"]}
@@ -64204,9 +64204,9 @@
 {"parent": "AlgoTransparency.lemma_1", "child": "AlgoTransparency_IsOpaqueOutcome", "via": ["statement"]}
 {"parent": "AlgoTransparency.lemma_1", "child": "AlgoTransparency_Standing", "via": ["statement"]}
 {"parent": "AlgoTransparency.lemma_1", "child": "AlgoTransparency_firmPayoffO", "via": ["statement"]}
-{"parent": "AlgoTransparency.lemma_2", "child": "AlgoTransparency_IsTransparentEq", "via": ["statement"]}
-{"parent": "AlgoTransparency.lemma_2", "child": "AlgoTransparency_Standing", "via": ["statement"]}
-{"parent": "AlgoTransparency.lemma_2", "child": "AlgoTransparency_firmPayoffT", "via": ["statement"]}
+{"parent": "AlgoTransparency.lemma_2", "child": "AlgoTransparency_IsTransparentEq", "via": ["solution", "statement"]}
+{"parent": "AlgoTransparency.lemma_2", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
+{"parent": "AlgoTransparency.lemma_2", "child": "AlgoTransparency_firmPayoffT", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.region_C4_payoff", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.regions_N1_N3_payoffs", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency.theorem_1", "child": "AlgoTransparency_InRegion", "via": ["statement"]}
@@ -64217,8 +64217,8 @@
 {"parent": "AlgoTransparency.theorem_1", "child": "AlgoTransparency_beta2", "via": ["statement"]}
 {"parent": "AlgoTransparency.theorem_1", "child": "AlgoTransparency_firmPayoffO", "via": ["statement"]}
 {"parent": "AlgoTransparency.theorem_1", "child": "AlgoTransparency_firmPayoffT", "via": ["statement"]}
-{"parent": "AlgoTransparency.transparent_cases_4_9_not_equilibria", "child": "AlgoTransparency_IsTransparentEq", "via": ["statement"]}
-{"parent": "AlgoTransparency.transparent_cases_4_9_not_equilibria", "child": "AlgoTransparency_Standing", "via": ["statement"]}
+{"parent": "AlgoTransparency.transparent_cases_4_9_not_equilibria", "child": "AlgoTransparency_IsTransparentEq", "via": ["solution", "statement"]}
+{"parent": "AlgoTransparency.transparent_cases_4_9_not_equilibria", "child": "AlgoTransparency_Standing", "via": ["solution", "statement"]}
 {"parent": "AlgoTransparency_InRegion", "child": "AlgoTransparency_Params", "via": ["statement"]}
 {"parent": "AlgoTransparency_InRegion", "child": "AlgoTransparency_Region", "via": ["statement"]}
 {"parent": "AlgoTransparency_IsOpaqueEq", "child": "AlgoTransparency_marginO", "via": ["statement"]}
@@ -68311,19 +68311,19 @@
 {"parent": "ApproxSyzygies.Smoothed.theorem_4_1", "child": "ApproxSyzygies_Smoothed_Anticoncentration", "via": ["solution"]}
 {"parent": "ApproxSyzygies.Smoothed.theorem_4_1", "child": "ApproxSyzygies_Smoothed_Bombieri", "via": ["solution", "statement"]}
 {"parent": "ApproxSyzygies.Smoothed.theorem_4_6", "child": "ApproxSyzygies_Smoothed_Anticoncentration", "via": ["solution", "statement"]}
-{"parent": "ApproxVI.claim_1", "child": "ApproxVI_Ttilde", "via": ["statement"]}
-{"parent": "ApproxVI.claim_1", "child": "ApproxVI_hausNu", "via": ["statement"]}
+{"parent": "ApproxVI.claim_1", "child": "ApproxVI_Ttilde", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.claim_1", "child": "ApproxVI_hausNu", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.claim_2", "child": "ApproxVI_euclNorm", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.claim_2", "child": "ApproxVI_wNorm", "via": ["solution", "statement"]}
-{"parent": "ApproxVI.eq_14", "child": "ApproxVI_wNorm", "via": ["statement"]}
-{"parent": "ApproxVI.equilibrium_set", "child": "ApproxVI_Ttilde", "via": ["statement"]}
+{"parent": "ApproxVI.eq_14", "child": "ApproxVI_wNorm", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.equilibrium_set", "child": "ApproxVI_Ttilde", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_1", "child": "ApproxVI_ballNu", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_2", "child": "ApproxVI_IsMarchaud", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_2", "child": "ApproxVI_Ttilde", "via": ["solution", "statement"]}
-{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Gc", "via": ["statement"]}
-{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Wl", "via": ["statement"]}
-{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Xl", "via": ["statement"]}
-{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Yc", "via": ["statement"]}
+{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Gc", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Wl", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Xl", "via": ["solution", "statement"]}
+{"parent": "ApproxVI.lemma_3", "child": "ApproxVI_Yc", "via": ["solution", "statement"]}
 {"parent": "ApproxVI.lemma_7", "child": "ApproxVI_euclNorm", "via": ["statement"]}
 {"parent": "ApproxVI.lemma_7", "child": "ApproxVI_tSeq", "via": ["statement"]}
 {"parent": "ApproxVI.theorem_2", "child": "ApproxVI_IsAVI", "via": ["statement"]}
@@ -71492,10 +71492,10 @@
 {"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_numRolls", "via": ["statement"]}
 {"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_pathPatterns", "via": ["statement"]}
 {"parent": "ArcFlowBPP.af_to_gg", "child": "ArcFlowBPP_pattern", "via": ["statement"]}
-{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_GGFeasible", "via": ["statement"]}
-{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_RemovalClosed", "via": ["statement"]}
-{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_coverage", "via": ["statement"]}
-{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_numRolls", "via": ["statement"]}
+{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_GGFeasible", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_RemovalClosed", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_coverage", "via": ["solution", "statement"]}
+{"parent": "ArcFlowBPP.exact_cover_of_cover", "child": "ArcFlowBPP_numRolls", "via": ["solution", "statement"]}
 {"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_FlowConservation", "via": ["statement"]}
 {"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsAcyclic", "via": ["statement"]}
 {"parent": "ArcFlowBPP.flow_decomposition", "child": "ArcFlowBPP_IsArcFlowGraph", "via": ["statement"]}

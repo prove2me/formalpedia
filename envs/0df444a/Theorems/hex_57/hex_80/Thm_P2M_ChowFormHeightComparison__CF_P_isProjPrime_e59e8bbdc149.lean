@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_80.Thm_P2M_ChowFormHeightComparison__CF_P_isProjPrime_e59e8bbdc149
 -- name    : P2M_ChowFormHeightComparison__CF_P_isProjPrime_e59e8bbdc149
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:45.307151+00:00
 -- url     : https://prove2.me/theorems/57806754-9189-5493-ac98-4c8c937fef93

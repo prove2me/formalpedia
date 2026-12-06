@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5d.Thm_GlobalTheory_SphTheta_IntTranslate_one_int
 -- name    : GlobalTheory.SphTheta.IntTranslate.one_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:24.775567+00:00
 -- url     : https://prove2.me/theorems/e15d3677-37cb-555c-a2a5-a1f4eb88d8a7

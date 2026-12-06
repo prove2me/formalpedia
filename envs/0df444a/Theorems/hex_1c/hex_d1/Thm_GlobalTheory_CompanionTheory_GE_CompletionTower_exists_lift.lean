@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d1.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_exists_lift
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:59:37.181327+00:00
 -- url     : https://prove2.me/theorems/1cd183d2-1815-5581-bb5f-6a4a1ad13f70

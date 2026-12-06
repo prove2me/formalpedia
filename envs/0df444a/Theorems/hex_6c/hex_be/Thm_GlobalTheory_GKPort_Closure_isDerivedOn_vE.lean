@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_be.Thm_GlobalTheory_GKPort_Closure_isDerivedOn_vE
 -- name    : GlobalTheory.GKPort.Closure.isDerivedOn_vE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:18.503237+00:00
 -- url     : https://prove2.me/theorems/6cbefaac-6ef0-54a8-bbbb-f672cf8e7641

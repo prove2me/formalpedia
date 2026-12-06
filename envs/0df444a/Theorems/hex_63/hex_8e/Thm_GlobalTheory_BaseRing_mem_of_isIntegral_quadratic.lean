@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8e.Thm_GlobalTheory_BaseRing_mem_of_isIntegral_quadratic
 -- name    : GlobalTheory.BaseRing.mem_of_isIntegral_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T11:00:37.588347+00:00
 -- url     : https://prove2.me/theorems/638ec126-2271-4163-b846-7ab0b30a4304

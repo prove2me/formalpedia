@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_54.Thm_GlobalTheory_CompanionTheory_SiegelFrame_ParStab_exists_isPar_iff_mem_uQ
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.ParStab.exists_isPar_iff_mem_uQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:26:02.972461+00:00
 -- url     : https://prove2.me/theorems/d3544fb9-0739-579b-a221-20dcd7c8e3c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_20.Thm_GlobalTheory_SplitEigen_adjoin_scalar
 -- name    : GlobalTheory.SplitEigen.adjoin_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:23.882573+00:00
 -- url     : https://prove2.me/theorems/cc20b6a3-4dfe-5913-9d89-63c5ccad98f4

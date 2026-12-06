@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_GlobalTheory_Mem_Col2_lawBasis_all
 -- name    : GlobalTheory.Mem.Col2.lawBasis_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:25.959501+00:00
 -- url     : https://prove2.me/theorems/79ecb94a-dc0e-5794-8092-97b2c6191b46

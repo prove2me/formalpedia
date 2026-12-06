@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8d.Thm_GlobalTheory_FormalPic_formalTwisting_ne_trivial
 -- name    : GlobalTheory.FormalPic.formalTwisting_ne_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:04:09.597195+00:00
 -- url     : https://prove2.me/theorems/978dc590-736b-5832-abf7-9e9d616df62c

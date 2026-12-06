@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c5.Thm_GlobalTheory_muN_eq_const_mul_pi_trI
 -- name    : GlobalTheory.muN_eq_const_mul_pi_trI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:57.50398+00:00
 -- url     : https://prove2.me/theorems/8ec556fc-168a-537e-8931-6e9cfd33badd

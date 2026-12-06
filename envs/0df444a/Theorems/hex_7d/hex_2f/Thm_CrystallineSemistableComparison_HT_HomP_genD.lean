@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2f.Thm_CrystallineSemistableComparison_HT_HomP_genD
 -- name    : CrystallineSemistableComparison.HT.HomP.genD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:04.366407+00:00
 -- url     : https://prove2.me/theorems/7d2f29ea-f66a-5e53-b770-21e6ba3fce63

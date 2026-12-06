@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_48.Thm_GlobalTheory_T_formalDegree_div_volume_unitaryGroup_log_bound
 -- name    : GlobalTheory.T.formalDegree_div_volume_unitaryGroup_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:07.218617+00:00
 -- url     : https://prove2.me/theorems/6748229c-4e76-5155-a51e-dbbc01eafb65

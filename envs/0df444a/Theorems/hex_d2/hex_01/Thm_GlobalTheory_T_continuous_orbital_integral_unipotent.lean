@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_01.Thm_GlobalTheory_T_continuous_orbital_integral_unipotent
 -- name    : GlobalTheory.T.continuous_orbital_integral_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:24.311655+00:00
 -- url     : https://prove2.me/theorems/d20199b9-f29f-59f8-9d46-0e590a5bf0fc

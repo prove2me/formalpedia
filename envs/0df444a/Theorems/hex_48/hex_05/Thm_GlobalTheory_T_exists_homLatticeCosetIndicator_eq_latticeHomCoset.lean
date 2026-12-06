@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_05.Thm_GlobalTheory_T_exists_homLatticeCosetIndicator_eq_latticeHomCoset
 -- name    : GlobalTheory.T.exists_homLatticeCosetIndicator_eq_latticeHomCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:04:30.268808+00:00
 -- url     : https://prove2.me/theorems/4805e965-191a-5c39-9bed-9c159cc67556

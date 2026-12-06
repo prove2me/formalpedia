@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4f.Thm_GlobalTheory_VB_suppDim_lt_of_genRank_eq_zero
 -- name    : GlobalTheory.VB.suppDim_lt_of_genRank_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:53:23.585896+00:00
 -- url     : https://prove2.me/theorems/d24feead-4f59-51f5-ae9b-88a2aa116ce1

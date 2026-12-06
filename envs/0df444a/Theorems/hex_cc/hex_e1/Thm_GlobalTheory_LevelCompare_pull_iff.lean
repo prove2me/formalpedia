@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e1.Thm_GlobalTheory_LevelCompare_pull_iff
 -- name    : GlobalTheory.LevelCompare.pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:11.195506+00:00
 -- url     : https://prove2.me/theorems/cce10b74-ad00-5d06-8292-26b14c83a233

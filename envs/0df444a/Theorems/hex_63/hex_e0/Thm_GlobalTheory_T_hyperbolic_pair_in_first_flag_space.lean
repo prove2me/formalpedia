@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e0.Thm_GlobalTheory_T_hyperbolic_pair_in_first_flag_space
 -- name    : GlobalTheory.T.hyperbolic_pair_in_first_flag_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:37.041278+00:00
 -- url     : https://prove2.me/theorems/63e08dee-9ad9-5397-b965-98a4715e5556

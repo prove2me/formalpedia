@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ec.Thm_GlobalTheory_ConjExpand_conjFun_galRul
 -- name    : GlobalTheory.ConjExpand.conjFun_galRul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:07:38.661369+00:00
 -- url     : https://prove2.me/theorems/00ec5459-1455-5384-b105-94d22e4d716e

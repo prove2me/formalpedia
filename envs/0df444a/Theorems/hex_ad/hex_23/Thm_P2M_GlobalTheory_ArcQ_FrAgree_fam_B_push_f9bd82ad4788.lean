@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_23.Thm_P2M_GlobalTheory_ArcQ_FrAgree_fam_B_push_f9bd82ad4788
 -- name    : P2M_GlobalTheory_ArcQ_FrAgree_fam_B_push_f9bd82ad4788
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:27.062836+00:00
 -- url     : https://prove2.me/theorems/ad2312ef-4388-5bea-81b5-120e1d909f31

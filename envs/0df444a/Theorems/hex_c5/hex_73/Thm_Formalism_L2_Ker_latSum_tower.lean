@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_73.Thm_Formalism_L2_Ker_latSum_tower
 -- name    : Formalism.L2.Ker.latSum_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:49.028388+00:00
 -- url     : https://prove2.me/theorems/c57330cb-d5cc-5457-8a91-43f2e6fe1f6d

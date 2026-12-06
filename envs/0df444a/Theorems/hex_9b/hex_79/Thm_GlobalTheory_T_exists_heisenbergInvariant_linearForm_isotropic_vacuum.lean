@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_79.Thm_GlobalTheory_T_exists_heisenbergInvariant_linearForm_isotropic_vacuum
 -- name    : GlobalTheory.T.exists_heisenbergInvariant_linearForm_isotropic_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:07:49.45617+00:00
 -- url     : https://prove2.me/theorems/9b794732-3efd-53ff-80a1-2ca27f103266

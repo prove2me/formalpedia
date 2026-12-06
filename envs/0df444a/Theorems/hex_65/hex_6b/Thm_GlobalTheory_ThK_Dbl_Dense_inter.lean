@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6b.Thm_GlobalTheory_ThK_Dbl_Dense_inter
 -- name    : GlobalTheory.ThK.Dbl.Dense.inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:26:39.060874+00:00
 -- url     : https://prove2.me/theorems/656b3f32-d39d-5ea0-ad95-7960fe3c1ae8

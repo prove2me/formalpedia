@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f6.Thm_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_contDiffOn_kerQ
 -- name    : PositivityTheory.Rg.BcB.CG.SmoothIntegrals.contDiffOn_kerQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:00:06.896518+00:00
 -- url     : https://prove2.me/theorems/67f642bd-4900-5955-9b40-cda05dd7a4dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_96.Thm_GlobalTheory_HeightCounting_FormsStep_span_eig_BI
 -- name    : GlobalTheory.HeightCounting.FormsStep.span_eig_BI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:27.940618+00:00
 -- url     : https://prove2.me/theorems/4896417c-5e38-5c33-bf8e-6d9ca451f6f4

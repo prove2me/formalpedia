@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1a.Thm_GlobalTheory_FundSeq_ontoAt
 -- name    : GlobalTheory.FundSeq.ontoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:55:44.908473+00:00
 -- url     : https://prove2.me/theorems/6d1afc41-a698-5580-8138-5f7bf0bf9880

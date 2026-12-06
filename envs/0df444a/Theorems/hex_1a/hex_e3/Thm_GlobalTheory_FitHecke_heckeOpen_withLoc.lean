@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e3.Thm_GlobalTheory_FitHecke_heckeOpen_withLoc
 -- name    : GlobalTheory.FitHecke.heckeOpen_withLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:25:56.699132+00:00
 -- url     : https://prove2.me/theorems/1ae3631a-3631-5bb0-986b-3f0fd725e2f0

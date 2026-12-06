@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_93.Thm_WilliamsonShmoys_maximal_planar_edge_count_lower__p2m_cdb0b6f1_a84d_40dd_8abc_1ae801f067a5_a1
 -- name    : WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_cdb0b6f1_a84d_40dd_8abc_1ae801f067a5_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T04:33:53.853961+00:00
 -- url     : https://prove2.me/theorems/7f93083e-ff7f-4b04-ad2d-f54588b36aea

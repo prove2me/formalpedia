@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b3.Thm_GlobalTheory_GenFinEtField_exists_affine_finite_etale_free
 -- name    : GlobalTheory.GenFinEtField.exists_affine_finite_etale_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:19.511997+00:00
 -- url     : https://prove2.me/theorems/64b3d0f1-d7c8-506d-a408-d58ce6b710ee

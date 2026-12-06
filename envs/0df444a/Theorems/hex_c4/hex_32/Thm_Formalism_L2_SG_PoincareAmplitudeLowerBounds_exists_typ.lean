@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_32.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_exists_typ
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.exists_typ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:11:43.421879+00:00
 -- url     : https://prove2.me/theorems/c4325903-eecb-5072-af59-212f1e3d1f9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ac.Thm_GlobalTheory_ThK_Dbl_eulerProd
 -- name    : GlobalTheory.ThK.Dbl.eulerProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:17:23.897139+00:00
 -- url     : https://prove2.me/theorems/32ac9634-b877-5195-9caa-fe02a69495de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0f.Thm_GlobalTheory_Mem_Col2_TwAtStd_dilT_eCls0
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.dilT_eCls0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:03.718881+00:00
 -- url     : https://prove2.me/theorems/cc0fd3c0-9f52-55c6-82dd-dd5edcbc1cc6

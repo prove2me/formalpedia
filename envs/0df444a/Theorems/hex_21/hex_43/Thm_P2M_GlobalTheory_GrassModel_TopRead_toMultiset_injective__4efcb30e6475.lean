@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_43.Thm_P2M_GlobalTheory_GrassModel_TopRead_toMultiset_injective__4efcb30e6475
 -- name    : P2M_GlobalTheory_GrassModel_TopRead_toMultiset_injective__4efcb30e6475
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:00.40448+00:00
 -- url     : https://prove2.me/theorems/214340c4-2b32-51c2-b46e-667ca9fc33ea

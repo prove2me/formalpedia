@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_21.Thm_GlobalTheory_DownLift_HypAvg_actO_sigma
 -- name    : GlobalTheory.DownLift.HypAvg.actO_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:27.981358+00:00
 -- url     : https://prove2.me/theorems/45213e4b-1fd7-5734-9927-843a4ba1fb24

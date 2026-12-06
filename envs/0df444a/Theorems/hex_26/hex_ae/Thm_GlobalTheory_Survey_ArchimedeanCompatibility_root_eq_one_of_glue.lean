@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ae.Thm_GlobalTheory_Survey_ArchimedeanCompatibility_root_eq_one_of_glue
 -- name    : GlobalTheory.Survey.ArchimedeanCompatibility.root_eq_one_of_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:08.518604+00:00
 -- url     : https://prove2.me/theorems/26ae45cf-ea43-5211-9096-5fd0af7f9858

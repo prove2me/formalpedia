@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c4.Thm_GlobalTheory_SiegelWeilMean_const_eq
 -- name    : GlobalTheory.SiegelWeilMean.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:55.879819+00:00
 -- url     : https://prove2.me/theorems/d9c42f1e-bb6c-5813-98c6-ef8b3b4a0db1

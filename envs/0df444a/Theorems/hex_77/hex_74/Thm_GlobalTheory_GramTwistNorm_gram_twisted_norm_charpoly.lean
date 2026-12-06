@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_74.Thm_GlobalTheory_GramTwistNorm_gram_twisted_norm_charpoly
 -- name    : GlobalTheory.GramTwistNorm.gram_twisted_norm_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:54:17.912935+00:00
 -- url     : https://prove2.me/theorems/7774f49d-92c7-58b6-873d-99146f705835

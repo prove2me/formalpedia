@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_21.Thm_GlobalTheory_ThetaAtReframe_isSBHalf_comp_reW
 -- name    : GlobalTheory.ThetaAtReframe.isSBHalf_comp_reW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:49.256081+00:00
 -- url     : https://prove2.me/theorems/c521ccd6-e682-58fe-81ea-ac83feb11b3a

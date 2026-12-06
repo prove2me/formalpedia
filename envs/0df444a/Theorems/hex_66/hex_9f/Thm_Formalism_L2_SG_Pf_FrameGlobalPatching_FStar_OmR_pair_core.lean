@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9f.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmR_pair_core
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmR.pair_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:24.595209+00:00
 -- url     : https://prove2.me/theorems/669f7ea2-c42e-5315-ac1f-63b855cc7da8

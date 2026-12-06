@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6e.Thm_GlobalTheory_LvT_BuiltChain_dualFr_tauLat_sum
 -- name    : GlobalTheory.LvT.BuiltChain.dualFr_tauLat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:08.644945+00:00
 -- url     : https://prove2.me/theorems/b16e955e-e514-553e-9b54-e16b14c6fd63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_99.Thm_CombOpt_TJoin_proposition_5_25
 -- name    : CombOpt.TJoin.proposition_5_25
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:06:53.048897+00:00
 -- url     : https://prove2.me/theorems/e9996d67-a2be-4436-b5fc-db6740fdc149

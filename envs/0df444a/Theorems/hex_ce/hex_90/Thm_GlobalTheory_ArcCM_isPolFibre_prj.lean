@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_90.Thm_GlobalTheory_ArcCM_isPolFibre_prj
 -- name    : GlobalTheory.ArcCM.isPolFibre_prj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:29.937983+00:00
 -- url     : https://prove2.me/theorems/ce90fc94-8e48-5e9e-9c17-e9cb183222e0

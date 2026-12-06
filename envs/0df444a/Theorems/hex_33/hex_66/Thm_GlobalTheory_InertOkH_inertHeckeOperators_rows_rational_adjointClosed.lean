@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_66.Thm_GlobalTheory_InertOkH_inertHeckeOperators_rows_rational_adjointClosed
 -- name    : GlobalTheory.InertOkH.inertHeckeOperators_rows_rational_adjointClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:34.417858+00:00
 -- url     : https://prove2.me/theorems/33665bd2-4fb7-5783-84fc-b69dca1fff35

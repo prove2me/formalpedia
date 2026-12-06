@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bb.Thm_GlobalTheory_SiegelClassify_exists_localization
 -- name    : GlobalTheory.SiegelClassify.exists_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:00:45.545636+00:00
 -- url     : https://prove2.me/theorems/7dbbc788-8b65-5d00-b799-38c4ae23e183

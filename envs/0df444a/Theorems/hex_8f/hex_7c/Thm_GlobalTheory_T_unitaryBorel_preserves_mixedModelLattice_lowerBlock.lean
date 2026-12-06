@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7c.Thm_GlobalTheory_T_unitaryBorel_preserves_mixedModelLattice_lowerBlock
 -- name    : GlobalTheory.T.unitaryBorel_preserves_mixedModelLattice_lowerBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:12.552538+00:00
 -- url     : https://prove2.me/theorems/8f7c8f8a-5994-500a-a099-7561402c5682

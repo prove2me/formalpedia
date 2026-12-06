@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9c.Thm_GlobalTheory_T_cm_metrised_line_lengths_eq_section_lie_norms
 -- name    : GlobalTheory.T.cm_metrised_line_lengths_eq_section_lie_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:23:05.064815+00:00
 -- url     : https://prove2.me/theorems/099c217f-f305-5947-9d86-17d9aed68c0e

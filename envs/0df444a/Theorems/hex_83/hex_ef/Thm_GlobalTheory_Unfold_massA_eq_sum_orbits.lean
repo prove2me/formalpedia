@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ef.Thm_GlobalTheory_Unfold_massA_eq_sum_orbits
 -- name    : GlobalTheory.Unfold.massA_eq_sum_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:57:30.019504+00:00
 -- url     : https://prove2.me/theorems/83ef67e2-cc91-59a5-bce5-4b4a9374843e

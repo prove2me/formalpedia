@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7b.Thm_GlobalTheory_CompanionTheory_GE_UV_span_range_app_eq_top_of_local
 -- name    : GlobalTheory.CompanionTheory.GE.UV.span_range_app_eq_top_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:36.962241+00:00
 -- url     : https://prove2.me/theorems/5e7ba879-5823-5c69-8fd1-842e1d12b127

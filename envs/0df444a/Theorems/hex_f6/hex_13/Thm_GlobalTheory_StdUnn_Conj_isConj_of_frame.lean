@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_13.Thm_GlobalTheory_StdUnn_Conj_isConj_of_frame
 -- name    : GlobalTheory.StdUnn.Conj.isConj_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:39.835584+00:00
 -- url     : https://prove2.me/theorems/f6136a97-1d06-5be1-92da-19bfb90199c8

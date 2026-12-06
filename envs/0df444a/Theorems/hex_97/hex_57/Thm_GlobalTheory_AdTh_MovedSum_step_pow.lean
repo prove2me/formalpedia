@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_57.Thm_GlobalTheory_AdTh_MovedSum_step_pow
 -- name    : GlobalTheory.AdTh.MovedSum.step_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:17:54.417681+00:00
 -- url     : https://prove2.me/theorems/97571eef-1bc4-57b7-9970-9fb2758b2feb

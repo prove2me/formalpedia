@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_99.Thm_GlobalTheory_ObjDescent_comp_eq_of_comp_eq
 -- name    : GlobalTheory.ObjDescent.comp_eq_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:03:43.680261+00:00
 -- url     : https://prove2.me/theorems/9a99d247-69c5-5cb7-93be-7cfc62595886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d9.Thm_GlobalTheory_T_ev_subst_natMultiple_prime_pow_constant
 -- name    : GlobalTheory.T.ev_subst_natMultiple_prime_pow_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:39:39.261121+00:00
 -- url     : https://prove2.me/theorems/67d961d5-2480-5b30-8ade-4e50c93f8b94

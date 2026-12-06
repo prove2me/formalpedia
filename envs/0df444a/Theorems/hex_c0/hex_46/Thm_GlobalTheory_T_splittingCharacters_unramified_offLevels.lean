@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_46.Thm_GlobalTheory_T_splittingCharacters_unramified_offLevels
 -- name    : GlobalTheory.T.splittingCharacters_unramified_offLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:00:03.269844+00:00
 -- url     : https://prove2.me/theorems/c04657d9-e7c0-5834-98be-383d5d200748

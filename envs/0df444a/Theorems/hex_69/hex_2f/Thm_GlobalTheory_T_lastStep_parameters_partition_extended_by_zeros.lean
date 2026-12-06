@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2f.Thm_GlobalTheory_T_lastStep_parameters_partition_extended_by_zeros
 -- name    : GlobalTheory.T.lastStep_parameters_partition_extended_by_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:04.160588+00:00
 -- url     : https://prove2.me/theorems/692f5459-8250-5820-ac26-d25904159f8a

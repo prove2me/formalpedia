@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__strongApproxSU_10a1b392c4d8
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__strongApproxSU_10a1b392c4d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:29:24.993478+00:00
 -- url     : https://prove2.me/theorems/030d601d-5960-5c32-a2f9-2594069dab1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3d.Thm_GlobalTheory_SeeMatchOnto_onto
 -- name    : GlobalTheory.SeeMatchOnto.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:47.963372+00:00
 -- url     : https://prove2.me/theorems/8c3d2785-a7ce-5fe5-a435-8576cf2592d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a3.Thm_GlobalTheory_T_diagonal_hypotheses_of_rows_and_window
 -- name    : GlobalTheory.T.diagonal_hypotheses_of_rows_and_window
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:35.737983+00:00
 -- url     : https://prove2.me/theorems/4fa3e2a9-3922-5f94-aad6-d478c429c56f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_40.Thm_GlobalTheory_T_prime_sq_le_local_hermitian_dual_index
 -- name    : GlobalTheory.T.prime_sq_le_local_hermitian_dual_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:08.053572+00:00
 -- url     : https://prove2.me/theorems/9e401101-fa36-5d8f-999c-dab4b63eede8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1c.Thm_GlobalTheory_T_toEAf_orientedHermitianForm_eq_trace_frames
 -- name    : GlobalTheory.T.toEAf_orientedHermitianForm_eq_trace_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:27.758215+00:00
 -- url     : https://prove2.me/theorems/ed1c033c-7425-5359-be60-691e13eadc02

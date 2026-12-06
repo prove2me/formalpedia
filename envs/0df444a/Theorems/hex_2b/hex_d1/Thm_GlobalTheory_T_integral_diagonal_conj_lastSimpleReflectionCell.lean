@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d1.Thm_GlobalTheory_T_integral_diagonal_conj_lastSimpleReflectionCell
 -- name    : GlobalTheory.T.integral_diagonal_conj_lastSimpleReflectionCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:54.6425+00:00
 -- url     : https://prove2.me/theorems/2bd1c771-3173-5279-8efc-a2b44b270821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_73.Thm_GlobalTheory_TameInertiaCyclic_inertia_cyclic
 -- name    : GlobalTheory.TameInertiaCyclic.inertia_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:19:35.548749+00:00
 -- url     : https://prove2.me/theorems/ab7353c3-7347-55f6-90ea-881673116d6e

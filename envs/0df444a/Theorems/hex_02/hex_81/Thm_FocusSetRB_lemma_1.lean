@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_81.Thm_FocusSetRB_lemma_1
 -- name    : FocusSetRB.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:18:09.288049+00:00
 -- url     : https://prove2.me/theorems/028165ab-5f5c-4c86-bcce-1572389833f7

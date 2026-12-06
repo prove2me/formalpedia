@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e0.Thm_UpperTheory_Gal_KunnethLefschetz_Di_pBLim_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.pBLim_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:42.205774+00:00
 -- url     : https://prove2.me/theorems/dbe01e18-e2cd-5dda-8a85-d2c7c9e6d998

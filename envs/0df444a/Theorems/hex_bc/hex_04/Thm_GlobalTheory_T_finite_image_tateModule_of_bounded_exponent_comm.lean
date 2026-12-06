@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_04.Thm_GlobalTheory_T_finite_image_tateModule_of_bounded_exponent_comm
 -- name    : GlobalTheory.T.finite_image_tateModule_of_bounded_exponent_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:08:20.420556+00:00
 -- url     : https://prove2.me/theorems/bc0433cd-2fa0-5977-a90f-7fcaaeac2e6e

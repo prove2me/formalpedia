@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ae.Thm_GlobalTheory_AbLaw_Perf_sec_smul
 -- name    : GlobalTheory.AbLaw.Perf.sec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:11:28.28661+00:00
 -- url     : https://prove2.me/theorems/a3ae3004-b62e-540b-abf1-69e0208c206a

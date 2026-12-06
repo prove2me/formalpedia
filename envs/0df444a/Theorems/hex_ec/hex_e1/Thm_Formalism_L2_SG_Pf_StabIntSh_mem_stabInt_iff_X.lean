@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e1.Thm_Formalism_L2_SG_Pf_StabIntSh_mem_stabInt_iff_X
 -- name    : Formalism.L2.SG.Pf.StabIntSh.mem_stabInt_iff_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:35.993899+00:00
 -- url     : https://prove2.me/theorems/ece1fe60-56a8-57b1-9189-c6007e905222

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_97.Thm_GlobalTheory_TripleGal_noInv_all_places_alt
 -- name    : GlobalTheory.TripleGal.noInv_all_places_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:13.05271+00:00
 -- url     : https://prove2.me/theorems/0497209b-73c7-5036-8bf0-52bc4b243736

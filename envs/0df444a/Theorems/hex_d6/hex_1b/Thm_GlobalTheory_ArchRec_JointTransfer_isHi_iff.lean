@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1b.Thm_GlobalTheory_ArchRec_JointTransfer_isHi_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.isHi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:18.070956+00:00
 -- url     : https://prove2.me/theorems/d61b3c7e-3e7e-5ebb-9019-1a08b08a2471

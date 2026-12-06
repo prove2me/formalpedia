@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_58.Thm_GlobalTheory_T_card_GL_div_parabolic_index_finiteField
 -- name    : GlobalTheory.T.card_GL_div_parabolic_index_finiteField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:27:07.705091+00:00
 -- url     : https://prove2.me/theorems/fd584469-8580-59f2-a63f-dc5fefb47b6f

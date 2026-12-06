@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6a.Thm_GlobalTheory_T_inertHeckeOperators_rows_rational_selfAdjoint_labels
 -- name    : GlobalTheory.T.inertHeckeOperators_rows_rational_selfAdjoint_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:14:01.692527+00:00
 -- url     : https://prove2.me/theorems/ad6a5ac7-9dcb-58d9-aeb4-15be474fba89

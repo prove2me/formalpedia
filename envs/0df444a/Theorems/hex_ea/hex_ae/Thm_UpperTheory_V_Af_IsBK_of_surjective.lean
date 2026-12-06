@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ae.Thm_UpperTheory_V_Af_IsBK_of_surjective
 -- name    : UpperTheory.V.Af.IsBK.of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:42.968621+00:00
 -- url     : https://prove2.me/theorems/eaaeddc5-3eb0-52c1-b699-b1091f858b2e

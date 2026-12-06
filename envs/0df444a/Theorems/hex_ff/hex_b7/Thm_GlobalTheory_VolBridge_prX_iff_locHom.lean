@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b7.Thm_GlobalTheory_VolBridge_prX_iff_locHom
 -- name    : GlobalTheory.VolBridge.prX_iff_locHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:57:43.235638+00:00
 -- url     : https://prove2.me/theorems/ffb71991-c4bc-5a2e-99dc-5c99c0c87624

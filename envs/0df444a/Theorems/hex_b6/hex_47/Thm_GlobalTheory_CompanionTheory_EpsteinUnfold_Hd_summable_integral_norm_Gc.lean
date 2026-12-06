@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_47.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_summable_integral_norm_Gc
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.summable_integral_norm_Gc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:17:44.702057+00:00
 -- url     : https://prove2.me/theorems/b6471336-785e-5598-bf22-17aa0065f6f6

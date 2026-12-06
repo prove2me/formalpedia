@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_61.Thm_GlobalTheory_LocDiffGen_dual_glob
 -- name    : GlobalTheory.LocDiffGen.dual_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:53.916997+00:00
 -- url     : https://prove2.me/theorems/48614683-dfdc-5c34-87ee-43ebdf17759c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_df.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_phMu_eq_log_small_blocks_abelian
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_log_small_blocks_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:39.139398+00:00
 -- url     : https://prove2.me/theorems/30df1d6e-6f5b-5b00-a265-8b78eef90513

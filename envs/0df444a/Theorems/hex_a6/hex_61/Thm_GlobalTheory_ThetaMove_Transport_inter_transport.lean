@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_61.Thm_GlobalTheory_ThetaMove_Transport_inter_transport
 -- name    : GlobalTheory.ThetaMove.Transport.inter_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:33:27.717951+00:00
 -- url     : https://prove2.me/theorems/a661aafb-b738-5c82-b248-9aa98c3221bb

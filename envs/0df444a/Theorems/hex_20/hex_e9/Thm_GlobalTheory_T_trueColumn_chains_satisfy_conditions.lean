@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e9.Thm_GlobalTheory_T_trueColumn_chains_satisfy_conditions
 -- name    : GlobalTheory.T.trueColumn_chains_satisfy_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:06.890104+00:00
 -- url     : https://prove2.me/theorems/20e933de-edf9-54ef-9e8f-7614fb525902

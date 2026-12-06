@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2c.Thm_GlobalTheory_SgGlob_LocModel_exists_haar
 -- name    : GlobalTheory.SgGlob.LocModel.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:13.354182+00:00
 -- url     : https://prove2.me/theorems/a52c79f1-3696-5271-b4f0-ec8d04e315fe

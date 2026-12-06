@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e2.Thm_GlobalTheory_Published_ComplexSeries_hypotheses_four
 -- name    : GlobalTheory.Published.ComplexSeries.hypotheses_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:27.81619+00:00
 -- url     : https://prove2.me/theorems/ece26ff0-4337-5fd3-833c-b287874136a0

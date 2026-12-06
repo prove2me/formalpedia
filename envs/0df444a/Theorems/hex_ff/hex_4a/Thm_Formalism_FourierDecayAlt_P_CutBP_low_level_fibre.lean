@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4a.Thm_Formalism_FourierDecayAlt_P_CutBP_low_level_fibre
 -- name    : Formalism.FourierDecayAlt.P.CutBP.low_level_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:37:29.399144+00:00
 -- url     : https://prove2.me/theorems/ff4ae9eb-f10b-5094-8ae5-60c8b0883dcf

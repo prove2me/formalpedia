@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_72.Thm_AlgoTransparency_cases_6_8_not_equilibria
 -- name    : AlgoTransparency.cases_6_8_not_equilibria
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:54:05.878123+00:00
 -- url     : https://prove2.me/theorems/98723d1f-ef4d-434e-8c67-49ecf4362af2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_01.Thm_GlobalTheory_AdSpan_TorWt_fvec_Th_rmul
 -- name    : GlobalTheory.AdSpan.TorWt.fvec_Th_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:37.264961+00:00
 -- url     : https://prove2.me/theorems/3801464c-f382-5c8d-bd32-0976259b4176

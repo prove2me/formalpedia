@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ec.Thm_GlobalTheory_SemiPol_exists_finset
 -- name    : GlobalTheory.SemiPol.exists_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:56:35.029157+00:00
 -- url     : https://prove2.me/theorems/a8ec55fa-b56d-516f-8d8c-a23971e09b29

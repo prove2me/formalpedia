@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ee.Thm_GlobalTheory_T_pointFamilies_eq_of_values_levels_universalFamily
 -- name    : GlobalTheory.T.pointFamilies_eq_of_values_levels_universalFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:46:58.547271+00:00
 -- url     : https://prove2.me/theorems/04ee0fae-89c4-51a8-8843-16d2c64c02e4

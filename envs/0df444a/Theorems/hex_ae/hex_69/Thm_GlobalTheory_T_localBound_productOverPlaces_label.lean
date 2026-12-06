@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_69.Thm_GlobalTheory_T_localBound_productOverPlaces_label
 -- name    : GlobalTheory.T.localBound_productOverPlaces_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:03.828217+00:00
 -- url     : https://prove2.me/theorems/ae699bd6-dc9f-5510-9835-d7cad34ea6d6

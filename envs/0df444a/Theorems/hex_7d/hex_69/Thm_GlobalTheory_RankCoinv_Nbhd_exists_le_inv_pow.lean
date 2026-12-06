@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_69.Thm_GlobalTheory_RankCoinv_Nbhd_exists_le_inv_pow
 -- name    : GlobalTheory.RankCoinv.Nbhd.exists_le_inv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:40.161485+00:00
 -- url     : https://prove2.me/theorems/7d69d7e7-0f80-5c26-b35e-ace7718d2066

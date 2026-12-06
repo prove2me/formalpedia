@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fd.Thm_GlobalTheory_TypeAsm_GramPf_prod_rho
 -- name    : GlobalTheory.TypeAsm.GramPf.prod_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:08.278042+00:00
 -- url     : https://prove2.me/theorems/01fd86ea-c774-590a-b9f7-cafc4efa85ac

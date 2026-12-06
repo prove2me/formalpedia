@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d2.Thm_GlobalTheory_T_rational_points_self_annihilator_symplectic_standardChar
 -- name    : GlobalTheory.T.rational_points_self_annihilator_symplectic_standardChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:53:34.080077+00:00
 -- url     : https://prove2.me/theorems/b5d2d519-1bbe-5b37-9334-a484334e50f0

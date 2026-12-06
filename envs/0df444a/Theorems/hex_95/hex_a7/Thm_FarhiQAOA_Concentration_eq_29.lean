@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a7.Thm_FarhiQAOA_Concentration_eq_29
 -- name    : FarhiQAOA.Concentration.eq_29
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:33:24.847838+00:00
 -- url     : https://prove2.me/theorems/95a7a1af-afae-43e6-b53c-88bb725cf541

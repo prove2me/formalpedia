@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_25.Thm_GlobalTheory_Unfold_SideEq_side
 -- name    : GlobalTheory.Unfold.SideEq.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:03.824583+00:00
 -- url     : https://prove2.me/theorems/1d25dca3-214a-5e1f-a744-14b29c5914a3

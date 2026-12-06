@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f0.Thm_GlobalTheory_T_hasGeometricTest_of_hasUniformisedTest
 -- name    : GlobalTheory.T.hasGeometricTest_of_hasUniformisedTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:56:13.350985+00:00
 -- url     : https://prove2.me/theorems/60f09506-a17a-5ea4-899d-460725f8e39f

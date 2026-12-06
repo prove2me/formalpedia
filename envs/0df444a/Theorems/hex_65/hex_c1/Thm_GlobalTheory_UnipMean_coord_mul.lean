@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c1.Thm_GlobalTheory_UnipMean_coord_mul
 -- name    : GlobalTheory.UnipMean.coord_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:53:01.108191+00:00
 -- url     : https://prove2.me/theorems/65c177ca-578a-514d-88a6-2d9d80997c7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c8.Thm_GlobalTheory_MixModel_HypDec_levi_mem_GQ
 -- name    : GlobalTheory.MixModel.HypDec.levi_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:06:04.509726+00:00
 -- url     : https://prove2.me/theorems/0ec81572-96a3-5f76-a997-28e57a6a0d4b

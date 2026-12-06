@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a0.Thm_GlobalTheory_SatInd_cosetT_iff
 -- name    : GlobalTheory.SatInd.cosetT_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:41.154435+00:00
 -- url     : https://prove2.me/theorems/04a05276-c25d-5cda-b0a7-ecf3a3f5bd3d

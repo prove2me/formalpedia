@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b7.Thm_ApproxVI_eq_14
 -- name    : ApproxVI.eq_14
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:14:13.342285+00:00
 -- url     : https://prove2.me/theorems/7cb739de-1f43-4bfb-9fa3-0f14a83c855f

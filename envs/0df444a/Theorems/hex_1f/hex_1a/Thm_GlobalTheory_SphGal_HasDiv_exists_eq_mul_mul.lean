@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1a.Thm_GlobalTheory_SphGal_HasDiv_exists_eq_mul_mul
 -- name    : GlobalTheory.SphGal.HasDiv.exists_eq_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:05.435116+00:00
 -- url     : https://prove2.me/theorems/1f1a1ad0-b2af-550d-a58f-6b41d822bb9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_19.Thm_GlobalTheory_T_capelli_highest_weight_vanishing
 -- name    : GlobalTheory.T.capelli_highest_weight_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:27:23.949091+00:00
 -- url     : https://prove2.me/theorems/af197a96-1bd8-58a9-ad78-45532ac78e33

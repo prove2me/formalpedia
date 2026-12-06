@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5f.Thm_Formalism_L2_KerInert_beProp_ofA
 -- name    : Formalism.L2.KerInert.beProp_ofA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:22:04.844619+00:00
 -- url     : https://prove2.me/theorems/0e5f5865-411d-52ab-8e11-8bb5854ee4be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2b.Thm_GlobalTheory_T_exists_wachFunctor_comparison_of_bhattScholze
 -- name    : GlobalTheory.T.exists_wachFunctor_comparison_of_bhattScholze
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:31:50.833971+00:00
 -- url     : https://prove2.me/theorems/192b3485-a19e-5cca-a813-26f7a5a3908f

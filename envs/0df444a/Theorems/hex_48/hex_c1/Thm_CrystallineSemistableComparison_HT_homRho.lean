@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c1.Thm_CrystallineSemistableComparison_HT_homRho
 -- name    : CrystallineSemistableComparison.HT.homRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:25:04.530418+00:00
 -- url     : https://prove2.me/theorems/48c171a5-2237-51f7-9627-72df16530b63

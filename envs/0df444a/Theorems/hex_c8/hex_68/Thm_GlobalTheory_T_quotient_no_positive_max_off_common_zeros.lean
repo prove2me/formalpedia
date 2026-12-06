@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_68.Thm_GlobalTheory_T_quotient_no_positive_max_off_common_zeros
 -- name    : GlobalTheory.T.quotient_no_positive_max_off_common_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:15.845929+00:00
 -- url     : https://prove2.me/theorems/c8683957-4765-5aa9-a7ec-fb617ddce803

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_17.Thm_GlobalTheory_T_global_of_artin_reciprocity
 -- name    : GlobalTheory.T.global_of_artin_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:07.587567+00:00
 -- url     : https://prove2.me/theorems/7517138f-d355-5826-8af7-de32e8e257e2

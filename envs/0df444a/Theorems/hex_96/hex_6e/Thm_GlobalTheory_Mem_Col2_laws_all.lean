@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6e.Thm_GlobalTheory_Mem_Col2_laws_all
 -- name    : GlobalTheory.Mem.Col2.laws_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:08:16.148986+00:00
 -- url     : https://prove2.me/theorems/966ec722-2902-5c8e-9c88-d3e4d300c897

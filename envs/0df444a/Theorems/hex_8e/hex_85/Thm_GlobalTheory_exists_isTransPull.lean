@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_85.Thm_GlobalTheory_exists_isTransPull
 -- name    : GlobalTheory.exists_isTransPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:40.164472+00:00
 -- url     : https://prove2.me/theorems/8e85ca50-ebaa-5e66-8a71-3d0d9d23892c

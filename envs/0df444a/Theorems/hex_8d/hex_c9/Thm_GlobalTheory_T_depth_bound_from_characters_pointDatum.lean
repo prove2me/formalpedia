@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c9.Thm_GlobalTheory_T_depth_bound_from_characters_pointDatum
 -- name    : GlobalTheory.T.depth_bound_from_characters_pointDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:14.304019+00:00
 -- url     : https://prove2.me/theorems/8dc9c78d-3be2-5b51-b290-a310c96d532b

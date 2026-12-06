@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_29.Thm_GlobalTheory_CompanionTheory_TorusExpU_torusExp
 -- name    : GlobalTheory.CompanionTheory.TorusExpU.torusExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:25.742979+00:00
 -- url     : https://prove2.me/theorems/9c29f193-5b5c-54a1-9844-54509f45579b

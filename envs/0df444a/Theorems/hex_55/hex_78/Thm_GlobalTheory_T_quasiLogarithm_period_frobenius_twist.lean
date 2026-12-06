@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_78.Thm_GlobalTheory_T_quasiLogarithm_period_frobenius_twist
 -- name    : GlobalTheory.T.quasiLogarithm_period_frobenius_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:27.854774+00:00
 -- url     : https://prove2.me/theorems/55785f77-2043-5cb8-ad3c-a0f52b5f3b18

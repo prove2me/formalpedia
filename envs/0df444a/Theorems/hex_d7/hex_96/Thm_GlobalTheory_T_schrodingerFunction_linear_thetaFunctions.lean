@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_96.Thm_GlobalTheory_T_schrodingerFunction_linear_thetaFunctions
 -- name    : GlobalTheory.T.schrodingerFunction_linear_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:54.769489+00:00
 -- url     : https://prove2.me/theorems/d79698e6-2b7c-56e7-ae75-20ba246cd316

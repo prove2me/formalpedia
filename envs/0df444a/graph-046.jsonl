@@ -26368,8 +26368,8 @@
 {"parent": "ReferencePricing.LossAversion.lemma2_optRef_monotone", "child": "RobustBooking_Shared_optPrice", "via": ["statement"]}
 {"parent": "ReferencePricing.LossAversion.lemma4_convex_combination", "child": "ReferencePricing_LossAversion_Kinked", "via": ["statement"]}
 {"parent": "ReferencePricing.LossAversion.lemma4_convex_combination", "child": "RobustBooking_Shared_optPrice", "via": ["statement"]}
-{"parent": "ReferencePricing.LossAversion.remark2_value_monotone", "child": "RobustBooking_Shared_Assumptions", "via": ["statement"]}
-{"parent": "ReferencePricing.LossAversion.remark2_value_monotone", "child": "RobustBooking_Shared_value", "via": ["statement"]}
+{"parent": "ReferencePricing.LossAversion.remark2_value_monotone", "child": "RobustBooking_Shared_Assumptions", "via": ["solution", "statement"]}
+{"parent": "ReferencePricing.LossAversion.remark2_value_monotone", "child": "RobustBooking_Shared_value", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.LossAversion.remark3_stronger_effect_lower_price", "child": "RobustBooking_Shared_Assumptions", "via": ["statement"]}
 {"parent": "ReferencePricing.LossAversion.remark3_stronger_effect_lower_price", "child": "RobustBooking_Shared_optPrice", "via": ["statement"]}
 {"parent": "ReferencePricing.LossAversion.steady_states_theta_span", "child": "ReferencePricing_LossAversion_Kinked", "via": ["statement"]}
@@ -27900,7 +27900,7 @@
 {"parent": "RegAggregation.Posterior.theorem_3_3_iii", "child": "RegAggregation_Posterior_Model", "via": ["solution", "statement"]}
 {"parent": "RegAggregation_Posterior_Model", "child": "DKFAsymptotics_Densities", "via": ["statement"]}
 {"parent": "RegExperiment.critical_externality", "child": "RegExperiment_Regulation", "via": ["statement"]}
-{"parent": "RegExperiment.expost_value_shape", "child": "RegExperiment_Model", "via": ["statement"]}
+{"parent": "RegExperiment.expost_value_shape", "child": "RegExperiment_Model", "via": ["solution", "statement"]}
 {"parent": "RegExperiment.firm_rejection_mono_externality", "child": "RegExperiment_Regulation", "via": ["statement"]}
 {"parent": "RegExperiment.firm_rejection_mono_liability", "child": "RegExperiment_Regulation", "via": ["statement"]}
 {"parent": "RegExperiment.first_best_low_externality", "child": "RegExperiment_Regulation", "via": ["statement"]}
@@ -40138,19 +40138,19 @@
 {"parent": "RobertsonSeymour1986_GM5_NoGridMinor", "child": "RobertsonSeymour1986_GM5_grid", "via": ["statement"]}
 {"parent": "RobertsonSeymour1986_GM5_TreewidthLE", "child": "RobertsonSeymour1986_GM5_IsTreeDecomposition", "via": ["statement"]}
 {"parent": "RobertsonSeymour1986_GM5_WebSpiderMesh", "child": "RobertsonSeymour1986_GM5_IsPathSubgraph", "via": ["statement"]}
-{"parent": "RobertsonSeymour1991.GM10.Grid.result_7_1", "child": "RobertsonSeymour1991_GM10_Grid_GridHypergraph", "via": ["statement"]}
+{"parent": "RobertsonSeymour1991.GM10.Grid.result_7_1", "child": "RobertsonSeymour1991_GM10_Grid_GridHypergraph", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Grid.result_7_2", "child": "RobertsonSeymour1991_GM10_Grid_Small", "via": ["statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Grid.result_7_3", "child": "RobertsonSeymour1991_GM10_Grid_GridTangle", "via": ["statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_2", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_2", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["solution", "statement"]}
-{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_3", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["statement"]}
-{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_3", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["statement"]}
+{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_3", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}
+{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_3", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_4", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_4", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_5", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_5", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["solution", "statement"]}
-{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_7", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["statement"]}
-{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_7", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["statement"]}
+{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_7", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}
+{"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_7", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_8_no_edge", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_8_no_edge", "child": "RobertsonSeymour1991_GM10_Minimax_Tangle", "via": ["solution", "statement"]}
 {"parent": "RobertsonSeymour1991.GM10.Minimax.result_2_8_no_order_zero", "child": "RobertsonSeymour1991_GM10_Minimax_Hypergraph", "via": ["solution", "statement"]}

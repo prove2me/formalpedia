@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2a.Thm_GlobalTheory_T_set_constants_good_embedding_recursion
 -- name    : GlobalTheory.T.set_constants_good_embedding_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:13.544098+00:00
 -- url     : https://prove2.me/theorems/b52a7d8e-1d30-556d-a44c-68ca9a9e0c1f

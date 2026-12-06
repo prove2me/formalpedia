@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_72.Thm_Formalism_L2_KerInert_MMOnb_div_mem
 -- name    : Formalism.L2.KerInert.MMOnb.div_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:05.603662+00:00
 -- url     : https://prove2.me/theorems/59723546-5f30-5649-959b-a9dede7b7470

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d2.Thm_GlobalTheory_HolDict_BackHol_continuous_of_holAd
 -- name    : GlobalTheory.HolDict.BackHol.continuous_of_holAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:36:37.065473+00:00
 -- url     : https://prove2.me/theorems/7cd277a9-6a79-5995-9cf5-ec23d56edc8d

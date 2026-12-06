@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5b.Thm_GlobalTheory_RatAnnihF_adele_rat_of_isGood
 -- name    : GlobalTheory.RatAnnihF.adele_rat_of_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:02:05.777588+00:00
 -- url     : https://prove2.me/theorems/215be606-fb0f-5f32-8be0-58c6f574607d

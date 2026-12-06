@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f3.Thm_GlobalTheory_TopSteps_FinSummandDim_fSummand_of_codim
 -- name    : GlobalTheory.TopSteps.FinSummandDim.fSummand_of_codim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:20:33.410478+00:00
 -- url     : https://prove2.me/theorems/00f30c2c-45f3-5e28-8411-13e0a59bf545

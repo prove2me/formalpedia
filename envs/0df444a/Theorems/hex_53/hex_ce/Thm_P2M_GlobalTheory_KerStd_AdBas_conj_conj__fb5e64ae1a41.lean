@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ce.Thm_P2M_GlobalTheory_KerStd_AdBas_conj_conj__fb5e64ae1a41
 -- name    : P2M_GlobalTheory_KerStd_AdBas_conj_conj__fb5e64ae1a41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.49891+00:00
 -- url     : https://prove2.me/theorems/53cef495-a8e9-55a1-ae2c-0e5d8453dd3c

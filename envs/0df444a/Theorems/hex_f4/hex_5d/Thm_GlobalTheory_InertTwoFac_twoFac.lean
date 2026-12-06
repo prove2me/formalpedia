@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5d.Thm_GlobalTheory_InertTwoFac_twoFac
 -- name    : GlobalTheory.InertTwoFac.twoFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:05:17.983746+00:00
 -- url     : https://prove2.me/theorems/f45d5eff-8ad1-545f-a436-da9481e0a6dc

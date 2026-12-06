@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bd.Thm_PositivityTheory_ThKEnd_Two_Mod_gr
 -- name    : PositivityTheory.ThKEnd.Two.Mod.gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:42.736006+00:00
 -- url     : https://prove2.me/theorems/cebd84e7-ab7d-58eb-aa65-f5013f773808

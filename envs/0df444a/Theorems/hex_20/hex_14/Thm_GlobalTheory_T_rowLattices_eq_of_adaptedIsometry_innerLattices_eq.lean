@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_14.Thm_GlobalTheory_T_rowLattices_eq_of_adaptedIsometry_innerLattices_eq
 -- name    : GlobalTheory.T.rowLattices_eq_of_adaptedIsometry_innerLattices_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:34:51.828925+00:00
 -- url     : https://prove2.me/theorems/201474e4-d869-5181-9fb4-6f354163289a

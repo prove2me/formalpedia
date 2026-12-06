@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a8.Thm_GlobalTheory_NL_LevInj_core
 -- name    : GlobalTheory.NL.LevInj.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:22:59.504662+00:00
 -- url     : https://prove2.me/theorems/7fa8b09d-8461-5d72-998e-205eb663b5a6

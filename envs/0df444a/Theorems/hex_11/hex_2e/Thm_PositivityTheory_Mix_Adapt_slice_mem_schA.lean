@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2e.Thm_PositivityTheory_Mix_Adapt_slice_mem_schA
 -- name    : PositivityTheory.Mix.Adapt.slice_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:43.901714+00:00
 -- url     : https://prove2.me/theorems/112eb98f-7b6c-51ae-a3d1-100245a01c51

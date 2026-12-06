@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_97.Thm_GlobalTheory_T_typeSpaces_orthogonal_of_classSum_inner
 -- name    : GlobalTheory.T.typeSpaces_orthogonal_of_classSum_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:50:59.835761+00:00
 -- url     : https://prove2.me/theorems/779770d3-76df-5bd8-835b-d2d690dfe977

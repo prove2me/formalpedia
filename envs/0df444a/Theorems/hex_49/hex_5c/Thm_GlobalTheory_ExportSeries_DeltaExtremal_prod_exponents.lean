@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5c.Thm_GlobalTheory_ExportSeries_DeltaExtremal_prod_exponents
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.prod_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:18.32691+00:00
 -- url     : https://prove2.me/theorems/495c19a9-6ad9-5bbd-bea6-3c33a6f58f95

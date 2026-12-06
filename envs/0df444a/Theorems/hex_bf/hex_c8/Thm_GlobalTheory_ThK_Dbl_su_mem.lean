@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c8.Thm_GlobalTheory_ThK_Dbl_su_mem
 -- name    : GlobalTheory.ThK.Dbl.su_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:30.373773+00:00
 -- url     : https://prove2.me/theorems/bfc8030e-8986-5c7e-ad6a-22c82f55bf6a

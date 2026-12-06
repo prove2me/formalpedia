@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_05.Thm_GlobalTheory_levelMaps_closed
 -- name    : GlobalTheory.levelMaps_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:51:48.939173+00:00
 -- url     : https://prove2.me/theorems/85050ade-69cb-5939-8b17-cc2f9d5f3467

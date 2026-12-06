@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c9.Thm_GlobalTheory_PlaceOrbit_exists_pow_of_plc_eq
 -- name    : GlobalTheory.PlaceOrbit.exists_pow_of_plc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:13:58.093637+00:00
 -- url     : https://prove2.me/theorems/35c94ea4-a391-5725-b719-6682c3551322

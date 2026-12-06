@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_44.Thm_GlobalTheory_T_thetaMeas_rank_one_sub_density_product_le
 -- name    : GlobalTheory.T.thetaMeas_rank_one_sub_density_product_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T15:07:50.92352+00:00
 -- url     : https://prove2.me/theorems/9c44c23a-75f9-5800-9d6d-664fee5af3ec

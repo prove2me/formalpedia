@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_69.Thm_GlobalTheory_GeneratorsAtPoint_unitBall_spanned
 -- name    : GlobalTheory.GeneratorsAtPoint.unitBall_spanned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:55:28.426233+00:00
 -- url     : https://prove2.me/theorems/c46932d3-8595-5f55-8809-fdfdedb1b3d2

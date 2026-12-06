@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_86.Thm_GlobalTheory_T_trueColumns_prime_weight_sizes
 -- name    : GlobalTheory.T.trueColumns_prime_weight_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:29:55.419827+00:00
 -- url     : https://prove2.me/theorems/80868af6-0d95-5704-98db-ac636389bc5b

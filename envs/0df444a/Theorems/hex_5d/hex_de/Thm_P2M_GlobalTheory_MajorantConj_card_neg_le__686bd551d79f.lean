@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_de.Thm_P2M_GlobalTheory_MajorantConj_card_neg_le__686bd551d79f
 -- name    : P2M_GlobalTheory_MajorantConj_card_neg_le__686bd551d79f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:28.609895+00:00
 -- url     : https://prove2.me/theorems/5dde77ba-5284-5b1b-9066-5d9ea6e78a5e

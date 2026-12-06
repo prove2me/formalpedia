@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_eb.Thm_UpperTheory_V_AlgRepEndIrreducible_telGrp
 -- name    : UpperTheory.V.AlgRepEndIrreducible.telGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:58:03.098134+00:00
 -- url     : https://prove2.me/theorems/e5ebfcfe-6a62-5c86-9daa-29678a0bac36

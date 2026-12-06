@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_23.Thm_GlobalTheory_Mem_LiftGrow_growth_pair
 -- name    : GlobalTheory.Mem.LiftGrow.growth_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:13:11.471064+00:00
 -- url     : https://prove2.me/theorems/782320ec-f08c-5e2d-b0e0-99a6e667c0ce

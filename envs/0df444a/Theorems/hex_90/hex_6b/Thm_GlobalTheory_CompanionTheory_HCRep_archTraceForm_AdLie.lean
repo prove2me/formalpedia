@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6b.Thm_GlobalTheory_CompanionTheory_HCRep_archTraceForm_AdLie
 -- name    : GlobalTheory.CompanionTheory.HCRep.archTraceForm_AdLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:50.467161+00:00
 -- url     : https://prove2.me/theorems/906b6978-8392-529b-96d1-62756b0964e1

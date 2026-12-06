@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2f.Thm_GlobalTheory_T_identityCoset_entry_proportional_columnDatum
 -- name    : GlobalTheory.T.identityCoset_entry_proportional_columnDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:22.982809+00:00
 -- url     : https://prove2.me/theorems/342f4bc7-0641-52fb-8981-3fab66ab7f80

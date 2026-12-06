@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_11.Thm_GlobalTheory_UnitRootCong_val_unit_of_rel
 -- name    : GlobalTheory.UnitRootCong.val_unit_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:28.528147+00:00
 -- url     : https://prove2.me/theorems/33112ffb-58ad-5fbe-9f4e-15fefea24ecc

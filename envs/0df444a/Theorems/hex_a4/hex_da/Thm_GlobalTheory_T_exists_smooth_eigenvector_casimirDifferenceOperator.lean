@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_da.Thm_GlobalTheory_T_exists_smooth_eigenvector_casimirDifferenceOperator
 -- name    : GlobalTheory.T.exists_smooth_eigenvector_casimirDifferenceOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:49.355131+00:00
 -- url     : https://prove2.me/theorems/a4da441d-cba4-54cb-8d55-c7dcb66230e5

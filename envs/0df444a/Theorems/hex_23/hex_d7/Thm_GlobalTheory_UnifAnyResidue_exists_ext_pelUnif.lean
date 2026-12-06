@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d7.Thm_GlobalTheory_UnifAnyResidue_exists_ext_pelUnif
 -- name    : GlobalTheory.UnifAnyResidue.exists_ext_pelUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:36:06.244269+00:00
 -- url     : https://prove2.me/theorems/23d7af2b-8b4f-5654-9ff8-68e5debac629

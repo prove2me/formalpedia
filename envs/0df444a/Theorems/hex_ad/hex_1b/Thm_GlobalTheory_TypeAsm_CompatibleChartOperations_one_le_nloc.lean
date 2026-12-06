@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1b.Thm_GlobalTheory_TypeAsm_CompatibleChartOperations_one_le_nloc
 -- name    : GlobalTheory.TypeAsm.CompatibleChartOperations.one_le_nloc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:33.204366+00:00
 -- url     : https://prove2.me/theorems/ad1b44f7-cf1f-5038-aa4c-67b323092931

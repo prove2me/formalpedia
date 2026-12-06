@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_45.Thm_GlobalTheory_ChainOnto_parIndep
 -- name    : GlobalTheory.ChainOnto.parIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:55:30.671594+00:00
 -- url     : https://prove2.me/theorems/3a452df4-3b7d-59b5-840d-bcc6664e65e3

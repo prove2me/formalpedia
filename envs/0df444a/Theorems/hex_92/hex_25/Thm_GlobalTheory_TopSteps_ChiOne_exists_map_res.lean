@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_25.Thm_GlobalTheory_TopSteps_ChiOne_exists_map_res
 -- name    : GlobalTheory.TopSteps.ChiOne.exists_map_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:16.274889+00:00
 -- url     : https://prove2.me/theorems/9225590f-d026-5b41-94f2-9d0cfb898019

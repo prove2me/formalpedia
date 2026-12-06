@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_27.Thm_GlobalTheory_T_index_movedHomLattice_splitPlaceChart
 -- name    : GlobalTheory.T.index_movedHomLattice_splitPlaceChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:21.275574+00:00
 -- url     : https://prove2.me/theorems/ee2750ce-d70f-52bd-9de6-3b8aedfcfae3

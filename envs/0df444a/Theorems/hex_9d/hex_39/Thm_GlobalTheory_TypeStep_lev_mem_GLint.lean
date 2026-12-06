@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_39.Thm_GlobalTheory_TypeStep_lev_mem_GLint
 -- name    : GlobalTheory.TypeStep.lev_mem_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:32.069714+00:00
 -- url     : https://prove2.me/theorems/9d393ccc-f8b6-5605-964a-a19fec049d9b

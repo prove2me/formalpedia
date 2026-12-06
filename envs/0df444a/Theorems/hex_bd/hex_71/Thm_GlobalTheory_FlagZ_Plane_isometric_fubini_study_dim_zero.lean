@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_71.Thm_GlobalTheory_FlagZ_Plane_isometric_fubini_study_dim_zero
 -- name    : GlobalTheory.FlagZ.Plane.isometric_fubini_study_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:42.125245+00:00
 -- url     : https://prove2.me/theorems/bd71e19b-e47a-53c8-a5a3-33303797d769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ec.Thm_GlobalTheory_DomainDens_curvPoly_model_zero
 -- name    : GlobalTheory.DomainDens.curvPoly_model_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:45.210429+00:00
 -- url     : https://prove2.me/theorems/bfec5770-6ed5-55ef-93d5-2d0710f71f4b

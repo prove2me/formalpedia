@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ed.Thm_GlobalTheory_T_fockAlgebraicThetaVectors_stable_lineDerivative
 -- name    : GlobalTheory.T.fockAlgebraicThetaVectors_stable_lineDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:16:59.899093+00:00
 -- url     : https://prove2.me/theorems/a9ed856c-8277-5f68-89c1-1d6a506d881c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8f.Thm_GlobalTheory_T_extendedArc_uAdicUniformisation_of_arcData
 -- name    : GlobalTheory.T.extendedArc_uAdicUniformisation_of_arcData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:27:47.754618+00:00
 -- url     : https://prove2.me/theorems/3b8f6289-256d-5e50-90e7-b39a481a5ca9

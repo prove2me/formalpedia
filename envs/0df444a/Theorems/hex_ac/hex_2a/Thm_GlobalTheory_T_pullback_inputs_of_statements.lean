@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2a.Thm_GlobalTheory_T_pullback_inputs_of_statements
 -- name    : GlobalTheory.T.pullback_inputs_of_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:42:34.015551+00:00
 -- url     : https://prove2.me/theorems/ac2ab497-238f-5c88-803f-171997080ee6

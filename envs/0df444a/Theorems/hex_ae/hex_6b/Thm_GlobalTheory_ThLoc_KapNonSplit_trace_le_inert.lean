@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6b.Thm_GlobalTheory_ThLoc_KapNonSplit_trace_le_inert
 -- name    : GlobalTheory.ThLoc.KapNonSplit.trace_le_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:06.039748+00:00
 -- url     : https://prove2.me/theorems/ae6bba2a-8e52-5153-bb84-b28c043eb4be

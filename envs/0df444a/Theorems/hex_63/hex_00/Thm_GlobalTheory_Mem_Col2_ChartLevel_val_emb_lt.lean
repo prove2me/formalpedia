@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_00.Thm_GlobalTheory_Mem_Col2_ChartLevel_val_emb_lt
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.val_emb_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:51.739483+00:00
 -- url     : https://prove2.me/theorems/6300c162-3c53-5b60-8e8a-1c2420fe6b8d

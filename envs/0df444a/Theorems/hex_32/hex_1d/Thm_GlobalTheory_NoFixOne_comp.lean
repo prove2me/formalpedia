@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_1d.Thm_GlobalTheory_NoFixOne_comp
 -- name    : GlobalTheory.NoFixOne.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:11:03.032389+00:00
 -- url     : https://prove2.me/theorems/321d4ea7-7516-5bc3-bb36-ad5b5e782d82

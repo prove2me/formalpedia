@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f3.Thm_GlobalTheory_TrEll_GamAlg_mulMat_injective
 -- name    : GlobalTheory.TrEll.GamAlg.mulMat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:11.349497+00:00
 -- url     : https://prove2.me/theorems/56f3e3e2-3644-54d1-bfba-c664f14dd6db

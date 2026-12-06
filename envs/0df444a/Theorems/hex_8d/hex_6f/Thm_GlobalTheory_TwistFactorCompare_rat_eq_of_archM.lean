@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6f.Thm_GlobalTheory_TwistFactorCompare_rat_eq_of_archM
 -- name    : GlobalTheory.TwistFactorCompare.rat_eq_of_archM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:14.748756+00:00
 -- url     : https://prove2.me/theorems/8d6f569d-d644-5ff8-b238-36c389607750

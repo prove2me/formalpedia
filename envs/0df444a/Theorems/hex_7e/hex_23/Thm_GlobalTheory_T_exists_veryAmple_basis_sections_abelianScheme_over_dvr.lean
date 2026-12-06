@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_23.Thm_GlobalTheory_T_exists_veryAmple_basis_sections_abelianScheme_over_dvr
 -- name    : GlobalTheory.T.exists_veryAmple_basis_sections_abelianScheme_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:54:45.160941+00:00
 -- url     : https://prove2.me/theorems/7e233a89-f387-505a-86d8-9ff702d40907

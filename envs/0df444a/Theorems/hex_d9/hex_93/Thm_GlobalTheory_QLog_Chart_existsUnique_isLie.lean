@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_93.Thm_GlobalTheory_QLog_Chart_existsUnique_isLie
 -- name    : GlobalTheory.QLog.Chart.existsUnique_isLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:45.303058+00:00
 -- url     : https://prove2.me/theorems/d9939cc5-366b-5daa-ad1a-09bb0e615694

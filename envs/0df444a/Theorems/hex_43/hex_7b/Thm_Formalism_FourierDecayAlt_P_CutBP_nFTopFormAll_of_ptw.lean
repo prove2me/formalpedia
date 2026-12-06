@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7b.Thm_Formalism_FourierDecayAlt_P_CutBP_nFTopFormAll_of_ptw
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nFTopFormAll_of_ptw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:52:43.441062+00:00
 -- url     : https://prove2.me/theorems/437bb082-c8ed-5feb-ad5b-0e5c914c7ab0

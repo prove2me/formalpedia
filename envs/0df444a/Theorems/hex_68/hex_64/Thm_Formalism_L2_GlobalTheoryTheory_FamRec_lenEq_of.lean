@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_64.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_lenEq_of
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.lenEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:42:35.629057+00:00
 -- url     : https://prove2.me/theorems/6864dc8a-24bf-5cdb-a98c-c5221c56dc45

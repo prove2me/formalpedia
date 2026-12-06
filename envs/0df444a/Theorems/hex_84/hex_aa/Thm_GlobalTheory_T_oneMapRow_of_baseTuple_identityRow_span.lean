@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_aa.Thm_GlobalTheory_T_oneMapRow_of_baseTuple_identityRow_span
 -- name    : GlobalTheory.T.oneMapRow_of_baseTuple_identityRow_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:49:46.793648+00:00
 -- url     : https://prove2.me/theorems/84aa1529-e62f-5f4f-8139-22381b6891a1

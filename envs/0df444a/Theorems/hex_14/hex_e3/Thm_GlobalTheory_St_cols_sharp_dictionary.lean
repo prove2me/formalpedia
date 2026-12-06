@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e3.Thm_GlobalTheory_St_cols_sharp_dictionary
 -- name    : GlobalTheory.St.cols_sharp_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:58.848657+00:00
 -- url     : https://prove2.me/theorems/14e3a6bc-e488-515f-9bcb-abd9397d53fa

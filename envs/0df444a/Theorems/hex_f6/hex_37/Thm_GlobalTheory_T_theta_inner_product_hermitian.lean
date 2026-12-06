@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_37.Thm_GlobalTheory_T_theta_inner_product_hermitian
 -- name    : GlobalTheory.T.theta_inner_product_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:11:17.40163+00:00
 -- url     : https://prove2.me/theorems/f637e445-05b0-59ca-889e-1bcd9d311468

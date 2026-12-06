@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_90.Thm_GlobalTheory_T_exists_invariant_basis_converging_open_disc
 -- name    : GlobalTheory.T.exists_invariant_basis_converging_open_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:52.146885+00:00
 -- url     : https://prove2.me/theorems/fc903dc3-6aa0-5e9a-9a35-1b438685558e

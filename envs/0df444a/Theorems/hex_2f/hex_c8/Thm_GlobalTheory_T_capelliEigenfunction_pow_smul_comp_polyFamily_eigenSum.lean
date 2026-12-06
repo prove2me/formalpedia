@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c8.Thm_GlobalTheory_T_capelliEigenfunction_pow_smul_comp_polyFamily_eigenSum
 -- name    : GlobalTheory.T.capelliEigenfunction_pow_smul_comp_polyFamily_eigenSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:58:33.277213+00:00
 -- url     : https://prove2.me/theorems/2fc83ecf-4732-55d8-b2c3-a4e9eb687b6c

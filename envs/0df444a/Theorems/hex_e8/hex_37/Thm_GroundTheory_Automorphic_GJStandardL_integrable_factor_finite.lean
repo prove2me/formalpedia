@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_37.Thm_GroundTheory_Automorphic_GJStandardL_integrable_factor_finite
 -- name    : GroundTheory.Automorphic.GJStandardL.integrable_factor_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:09.113165+00:00
 -- url     : https://prove2.me/theorems/e837590f-f35b-5964-a165-f0ecf4bd101d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f0.Thm_GlobalTheory_T_eq_one_of_finite_order_of_trivial_mod_sq_tateModule
 -- name    : GlobalTheory.T.eq_one_of_finite_order_of_trivial_mod_sq_tateModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:08.960878+00:00
 -- url     : https://prove2.me/theorems/19f0e76f-21a2-5435-b7f2-aff570112888

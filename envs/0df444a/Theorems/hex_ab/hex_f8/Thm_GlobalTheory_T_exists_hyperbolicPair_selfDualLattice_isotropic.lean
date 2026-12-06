@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f8.Thm_GlobalTheory_T_exists_hyperbolicPair_selfDualLattice_isotropic
 -- name    : GlobalTheory.T.exists_hyperbolicPair_selfDualLattice_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:28.240956+00:00
 -- url     : https://prove2.me/theorems/abf80999-b62b-5935-9e6a-ff00082e683c

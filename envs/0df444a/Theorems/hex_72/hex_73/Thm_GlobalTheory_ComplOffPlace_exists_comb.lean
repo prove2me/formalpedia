@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_73.Thm_GlobalTheory_ComplOffPlace_exists_comb
 -- name    : GlobalTheory.ComplOffPlace.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:04.903438+00:00
 -- url     : https://prove2.me/theorems/72737996-9b1f-598c-a5a8-d97c6868ae33

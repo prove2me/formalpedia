@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_52.Thm_GlobalTheory_SectionGrowth_local_factor
 -- name    : GlobalTheory.SectionGrowth.local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:55.324545+00:00
 -- url     : https://prove2.me/theorems/8152dbc7-c201-5211-86b3-e63dfe231880

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_53.Thm_GlobalTheory_elementDenominator_adm7
 -- name    : GlobalTheory.elementDenominator_adm7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:18.20708+00:00
 -- url     : https://prove2.me/theorems/95530e0b-9b47-5575-b4f8-f173277481af

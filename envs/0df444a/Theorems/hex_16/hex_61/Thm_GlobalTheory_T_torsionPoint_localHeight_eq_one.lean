@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_61.Thm_GlobalTheory_T_torsionPoint_localHeight_eq_one
 -- name    : GlobalTheory.T.torsionPoint_localHeight_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:20.575468+00:00
 -- url     : https://prove2.me/theorems/1661fc3f-9fa0-5971-8804-93dde98911f3

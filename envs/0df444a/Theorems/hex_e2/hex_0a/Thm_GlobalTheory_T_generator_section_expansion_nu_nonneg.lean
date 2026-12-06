@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0a.Thm_GlobalTheory_T_generator_section_expansion_nu_nonneg
 -- name    : GlobalTheory.T.generator_section_expansion_nu_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:56.015244+00:00
 -- url     : https://prove2.me/theorems/e20a230e-b140-5716-8510-014dd41de8e5

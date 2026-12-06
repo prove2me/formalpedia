@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_19.Thm_GlobalTheory_TorusTorsion_isGen_unitGen
 -- name    : GlobalTheory.TorusTorsion.isGen_unitGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:29.802169+00:00
 -- url     : https://prove2.me/theorems/5019c193-2bff-5332-a918-b0735004b925

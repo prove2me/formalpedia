@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4f.Thm_GlobalTheory_DiscSMO_isQuotOf_of_iso
 -- name    : GlobalTheory.DiscSMO.isQuotOf_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:23.017351+00:00
 -- url     : https://prove2.me/theorems/464fe34e-52d9-5518-a578-4e87e69aa3f9

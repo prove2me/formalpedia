@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f5.Thm_GlobalTheory_ExportPin_Model_zero_degree_of_pinFor
 -- name    : GlobalTheory.ExportPin.Model.zero_degree_of_pinFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:50:35.477466+00:00
 -- url     : https://prove2.me/theorems/1cf50342-f727-525c-a7ec-e05602227f0e

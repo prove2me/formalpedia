@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_97.Thm_GlobalTheory_T_unramified_doubling_integral_inert_adelic
 -- name    : GlobalTheory.T.unramified_doubling_integral_inert_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:33:27.393048+00:00
 -- url     : https://prove2.me/theorems/a097e041-cdc8-5824-ab4b-ef032e7e2be3

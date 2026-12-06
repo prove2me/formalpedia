@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_58.Thm_GlobalTheory_CompanionTheory_GE_UV_subsingleton_cokernel_desc_of_span
 -- name    : GlobalTheory.CompanionTheory.GE.UV.subsingleton_cokernel_desc_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:25.136262+00:00
 -- url     : https://prove2.me/theorems/d6586070-1078-572a-a4c5-a5d80a73f44a

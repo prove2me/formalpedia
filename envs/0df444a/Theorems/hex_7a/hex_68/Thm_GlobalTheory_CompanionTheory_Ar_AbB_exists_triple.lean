@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_AbB_exists_triple
 -- name    : GlobalTheory.CompanionTheory.Ar.AbB.exists_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:32:37.16528+00:00
 -- url     : https://prove2.me/theorems/7a682335-801d-5834-96f5-11515db03295

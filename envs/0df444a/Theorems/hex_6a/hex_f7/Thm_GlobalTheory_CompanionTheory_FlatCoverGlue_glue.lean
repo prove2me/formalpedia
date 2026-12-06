@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f7.Thm_GlobalTheory_CompanionTheory_FlatCoverGlue_glue
 -- name    : GlobalTheory.CompanionTheory.FlatCoverGlue.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:25:46.772697+00:00
 -- url     : https://prove2.me/theorems/6af70f62-876b-512b-bfd9-f9dd5ca015dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_90.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Rd_le_of_mu
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Rd_le_of_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:34.095137+00:00
 -- url     : https://prove2.me/theorems/2690efb8-3dd5-5c67-a7de-02bd478b94d2

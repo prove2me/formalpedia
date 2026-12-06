@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c2.Thm_GlobalTheory_T_isotropic_vector_count_box_bound
 -- name    : GlobalTheory.T.isotropic_vector_count_box_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T14:48:45.676452+00:00
 -- url     : https://prove2.me/theorems/a9c2ec9a-dfb3-56d8-9c56-6de83db2ad07

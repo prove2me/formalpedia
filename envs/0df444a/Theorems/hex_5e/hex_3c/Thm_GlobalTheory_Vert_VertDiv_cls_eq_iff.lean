@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3c.Thm_GlobalTheory_Vert_VertDiv_cls_eq_iff
 -- name    : GlobalTheory.Vert.VertDiv.cls_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:28:53.056561+00:00
 -- url     : https://prove2.me/theorems/5e3cf0db-510b-5839-9b25-cddc7a4195c4

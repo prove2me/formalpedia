@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5c.Thm_GlobalTheory_CompanionTheory_FirstChernClassFactorial_exists_C1H
 -- name    : GlobalTheory.CompanionTheory.FirstChernClassFactorial.exists_C1H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:20:52.085774+00:00
 -- url     : https://prove2.me/theorems/135c968c-8076-55f0-bebd-dec1225aaf6c

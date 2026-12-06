@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9c.Thm_GlobalTheory_SumRepAdd_pst_of_dR
 -- name    : GlobalTheory.SumRepAdd.pst_of_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:37.987346+00:00
 -- url     : https://prove2.me/theorems/f39c03dc-e639-56bd-b7a9-6a5c2ec1c4fb

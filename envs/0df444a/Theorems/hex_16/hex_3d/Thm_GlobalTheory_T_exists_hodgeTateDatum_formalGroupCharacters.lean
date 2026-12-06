@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3d.Thm_GlobalTheory_T_exists_hodgeTateDatum_formalGroupCharacters
 -- name    : GlobalTheory.T.exists_hodgeTateDatum_formalGroupCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:21.621394+00:00
 -- url     : https://prove2.me/theorems/163d32ec-5283-5ec5-853e-63a6c347d567

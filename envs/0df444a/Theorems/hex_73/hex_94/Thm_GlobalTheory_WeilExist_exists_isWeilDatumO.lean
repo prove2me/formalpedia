@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_94.Thm_GlobalTheory_WeilExist_exists_isWeilDatumO
 -- name    : GlobalTheory.WeilExist.exists_isWeilDatumO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:05.056773+00:00
 -- url     : https://prove2.me/theorems/73946186-9dce-59e4-9695-76baa288f426

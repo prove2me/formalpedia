@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d5.Thm_GlobalTheory_T_kleiman_nef_criteria_hold
 -- name    : GlobalTheory.T.kleiman_nef_criteria_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:30:12.653143+00:00
 -- url     : https://prove2.me/theorems/fad5b2d4-6b1e-5e84-9dc5-20639c562a4e

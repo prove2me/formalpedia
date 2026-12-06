@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_97.Thm_GlobalTheory_Mem_ErrTies_seenDef
 -- name    : GlobalTheory.Mem.ErrTies.seenDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:34.814482+00:00
 -- url     : https://prove2.me/theorems/f197b18d-28da-5405-bb62-d720c8a4a8b4

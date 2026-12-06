@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2b.Thm_GlobalTheory_Mem_LevResXi_embLL_resChar_eq_xiR
 -- name    : GlobalTheory.Mem.LevResXi.embLL_resChar_eq_xiR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:49:54.205422+00:00
 -- url     : https://prove2.me/theorems/1f2bca44-27ec-567a-ba97-525291fef70a

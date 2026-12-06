@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_59.Thm_GlobalTheory_HolDict_BaseFrame_refl_mem
 -- name    : GlobalTheory.HolDict.BaseFrame.refl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:51.444128+00:00
 -- url     : https://prove2.me/theorems/b2592009-832b-573f-b6c9-6369921d8a2c

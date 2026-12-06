@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_GlobalTheory_T_rationalUnitary_pairToPair_component_mem_localLevel
 -- name    : GlobalTheory.T.rationalUnitary_pairToPair_component_mem_localLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:03.288647+00:00
 -- url     : https://prove2.me/theorems/42079256-663d-5c5d-89d1-0dbddc651927

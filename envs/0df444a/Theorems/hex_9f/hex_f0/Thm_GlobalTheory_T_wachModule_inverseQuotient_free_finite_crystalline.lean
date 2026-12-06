@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f0.Thm_GlobalTheory_T_wachModule_inverseQuotient_free_finite_crystalline
 -- name    : GlobalTheory.T.wachModule_inverseQuotient_free_finite_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:04.684858+00:00
 -- url     : https://prove2.me/theorems/9ff019d0-2006-5408-8655-c19c55a7d393

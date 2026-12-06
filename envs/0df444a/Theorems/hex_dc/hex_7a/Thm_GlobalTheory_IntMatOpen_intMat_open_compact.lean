@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7a.Thm_GlobalTheory_IntMatOpen_intMat_open_compact
 -- name    : GlobalTheory.IntMatOpen.intMat_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:38.186951+00:00
 -- url     : https://prove2.me/theorems/dc7a89bb-2310-5c71-8192-d3f738aa1025

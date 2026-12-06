@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_Giv_smallSections_upper_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.smallSections_upper_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:35:34.161287+00:00
 -- url     : https://prove2.me/theorems/29143544-741e-5b7b-be5c-7e53e0d4ba13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_60.Thm_GlobalTheory_Cofactor_exists_cofactor
 -- name    : GlobalTheory.Cofactor.exists_cofactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:46:13.89827+00:00
 -- url     : https://prove2.me/theorems/916036f0-7164-5fc5-a879-4c84c9eb4807

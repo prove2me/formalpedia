@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f2.Thm_GlobalTheory_LowRow_finiteZetaC_of_finiteZetaL
 -- name    : GlobalTheory.LowRow.finiteZetaC_of_finiteZetaL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:43.629701+00:00
 -- url     : https://prove2.me/theorems/6af2162e-b318-5c57-85d8-f984d115f1f3

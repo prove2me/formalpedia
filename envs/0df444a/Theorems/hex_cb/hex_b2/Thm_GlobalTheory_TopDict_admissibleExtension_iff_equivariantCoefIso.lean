@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b2.Thm_GlobalTheory_TopDict_admissibleExtension_iff_equivariantCoefIso
 -- name    : GlobalTheory.TopDict.admissibleExtension_iff_equivariantCoefIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:40.461933+00:00
 -- url     : https://prove2.me/theorems/cbb25e97-c263-5d23-b08c-62592775cf63

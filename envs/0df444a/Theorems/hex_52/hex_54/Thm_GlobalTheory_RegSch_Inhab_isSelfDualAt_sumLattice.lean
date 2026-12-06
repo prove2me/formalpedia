@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_54.Thm_GlobalTheory_RegSch_Inhab_isSelfDualAt_sumLattice
 -- name    : GlobalTheory.RegSch.Inhab.isSelfDualAt_sumLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:35.465405+00:00
 -- url     : https://prove2.me/theorems/5254814a-8d59-5a4e-aa5e-74760440d035

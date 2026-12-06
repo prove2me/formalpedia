@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cd.Thm_GlobalTheory_WeilVacChar_vacuum_character
 -- name    : GlobalTheory.WeilVacChar.vacuum_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:54.085097+00:00
 -- url     : https://prove2.me/theorems/0ecd2648-b543-573f-9eb4-a8f2851862b3

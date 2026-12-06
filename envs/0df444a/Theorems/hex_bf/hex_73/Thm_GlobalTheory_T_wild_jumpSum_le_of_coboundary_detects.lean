@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_73.Thm_GlobalTheory_T_wild_jumpSum_le_of_coboundary_detects
 -- name    : GlobalTheory.T.wild_jumpSum_le_of_coboundary_detects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:53.586801+00:00
 -- url     : https://prove2.me/theorems/bf73832d-ac57-50ef-a79c-e2162e61fe28

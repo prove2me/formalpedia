@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d4.Thm_GlobalTheory_Proof_NarrowJetMoments_compare
 -- name    : GlobalTheory.Proof.NarrowJetMoments.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:18:01.319685+00:00
 -- url     : https://prove2.me/theorems/51d441de-4b56-50b0-ae6a-b6a326e88e06

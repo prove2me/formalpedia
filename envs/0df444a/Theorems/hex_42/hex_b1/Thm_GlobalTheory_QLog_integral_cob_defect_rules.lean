@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b1.Thm_GlobalTheory_QLog_integral_cob_defect_rules
 -- name    : GlobalTheory.QLog.integral_cob_defect_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:04.280664+00:00
 -- url     : https://prove2.me/theorems/42b1816b-a2c7-560e-8092-ac40fec8c3ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c5.Thm_GlobalTheory_T_valuation_nonneg_iff_span_multiplicationTranslates
 -- name    : GlobalTheory.T.valuation_nonneg_iff_span_multiplicationTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:03:12.473295+00:00
 -- url     : https://prove2.me/theorems/afc5a704-9e56-50b9-82eb-5af5f8da34e8

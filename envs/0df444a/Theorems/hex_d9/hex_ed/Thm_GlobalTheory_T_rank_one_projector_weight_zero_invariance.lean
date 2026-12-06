@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ed.Thm_GlobalTheory_T_rank_one_projector_weight_zero_invariance
 -- name    : GlobalTheory.T.rank_one_projector_weight_zero_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:37.110609+00:00
 -- url     : https://prove2.me/theorems/d9ed7a91-9a5b-5701-9070-87f2e02f720d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_19.Thm_GlobalTheory_IntTerm_ptEntry_inj
 -- name    : GlobalTheory.IntTerm.ptEntry_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:23.109807+00:00
 -- url     : https://prove2.me/theorems/5f194186-9a31-52cf-8477-cd656ebda857

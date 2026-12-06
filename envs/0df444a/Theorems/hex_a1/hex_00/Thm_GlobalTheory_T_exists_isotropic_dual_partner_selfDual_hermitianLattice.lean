@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_00.Thm_GlobalTheory_T_exists_isotropic_dual_partner_selfDual_hermitianLattice
 -- name    : GlobalTheory.T.exists_isotropic_dual_partner_selfDual_hermitianLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:57:50.510008+00:00
 -- url     : https://prove2.me/theorems/a100ae61-d6b9-5dfd-bdb0-7ac80a4b9273

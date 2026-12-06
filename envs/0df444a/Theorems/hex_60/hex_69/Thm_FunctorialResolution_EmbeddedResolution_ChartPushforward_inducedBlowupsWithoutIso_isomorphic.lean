@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_69.Thm_FunctorialResolution_EmbeddedResolution_ChartPushforward_inducedBlowupsWithoutIso_isomorphic
 -- name    : FunctorialResolution.EmbeddedResolution.ChartPushforward.inducedBlowupsWithoutIso_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:21:36.076971+00:00
 -- url     : https://prove2.me/theorems/60697a12-6a3c-54bb-9e99-fe6e6ab461dc

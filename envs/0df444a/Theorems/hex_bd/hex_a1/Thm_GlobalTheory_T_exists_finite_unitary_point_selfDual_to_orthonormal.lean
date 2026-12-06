@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a1.Thm_GlobalTheory_T_exists_finite_unitary_point_selfDual_to_orthonormal
 -- name    : GlobalTheory.T.exists_finite_unitary_point_selfDual_to_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:59.797226+00:00
 -- url     : https://prove2.me/theorems/bda1d4d7-1b96-5931-943d-57bdbb418b5d

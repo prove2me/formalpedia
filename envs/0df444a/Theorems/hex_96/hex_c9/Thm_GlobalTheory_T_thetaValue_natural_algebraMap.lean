@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c9.Thm_GlobalTheory_T_thetaValue_natural_algebraMap
 -- name    : GlobalTheory.T.thetaValue_natural_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:40.500199+00:00
 -- url     : https://prove2.me/theorems/96c9d6ee-8eb5-5fb8-a41e-211344bf6ecf

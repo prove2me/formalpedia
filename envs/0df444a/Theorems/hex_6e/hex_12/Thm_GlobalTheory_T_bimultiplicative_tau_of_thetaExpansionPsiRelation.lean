@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_12.Thm_GlobalTheory_T_bimultiplicative_tau_of_thetaExpansionPsiRelation
 -- name    : GlobalTheory.T.bimultiplicative_tau_of_thetaExpansionPsiRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:55.588156+00:00
 -- url     : https://prove2.me/theorems/6e12f90b-0d04-5674-8c32-0b54f728b14a

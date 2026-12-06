@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bb.Thm_GlobalTheory_LFun_param_iff_sysParam
 -- name    : GlobalTheory.LFun.param_iff_sysParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:16.195376+00:00
 -- url     : https://prove2.me/theorems/47bb8f34-ca67-5e65-aae7-94f7f606dcd7

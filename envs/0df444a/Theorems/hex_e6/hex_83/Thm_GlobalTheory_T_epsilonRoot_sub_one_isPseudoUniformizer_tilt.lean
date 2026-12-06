@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_83.Thm_GlobalTheory_T_epsilonRoot_sub_one_isPseudoUniformizer_tilt
 -- name    : GlobalTheory.T.epsilonRoot_sub_one_isPseudoUniformizer_tilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:40:56.113409+00:00
 -- url     : https://prove2.me/theorems/e683de3e-5fe8-5b46-9ece-76115f8a26bc

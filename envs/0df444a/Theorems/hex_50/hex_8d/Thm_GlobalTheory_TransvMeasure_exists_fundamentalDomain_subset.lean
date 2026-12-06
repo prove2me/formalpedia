@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8d.Thm_GlobalTheory_TransvMeasure_exists_fundamentalDomain_subset
 -- name    : GlobalTheory.TransvMeasure.exists_fundamentalDomain_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:50.676657+00:00
 -- url     : https://prove2.me/theorems/508d79e7-0ac1-560a-9a51-c61ef3291960

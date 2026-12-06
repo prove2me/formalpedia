@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ed.Thm_GlobalTheory_ShellSumEqv_differentiable_shellSum
 -- name    : GlobalTheory.ShellSumEqv.differentiable_shellSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:35:33.943421+00:00
 -- url     : https://prove2.me/theorems/6ceda953-53d5-556f-b748-64ba522399ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d7.Thm_PositivityTheory_ThK_PT_actsX
 -- name    : PositivityTheory.ThK.PT.actsX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:26:29.435035+00:00
 -- url     : https://prove2.me/theorems/28d7b848-7742-5362-a307-89a114a561a6

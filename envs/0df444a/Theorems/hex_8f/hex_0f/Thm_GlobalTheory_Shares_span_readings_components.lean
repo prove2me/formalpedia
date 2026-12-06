@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0f.Thm_GlobalTheory_Shares_span_readings_components
 -- name    : GlobalTheory.Shares.span_readings_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:53.371668+00:00
 -- url     : https://prove2.me/theorems/8f0fb6b5-872e-5345-a8f6-576deb067088

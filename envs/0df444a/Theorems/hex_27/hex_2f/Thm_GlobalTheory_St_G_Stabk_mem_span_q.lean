@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2f.Thm_GlobalTheory_St_G_Stabk_mem_span_q
 -- name    : GlobalTheory.St.G.Stabk.mem_span_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:23:26.348341+00:00
 -- url     : https://prove2.me/theorems/272f97d8-c754-573f-a08a-7940c0896bd9

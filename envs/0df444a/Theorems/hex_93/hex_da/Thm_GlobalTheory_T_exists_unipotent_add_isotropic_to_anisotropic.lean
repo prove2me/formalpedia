@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_da.Thm_GlobalTheory_T_exists_unipotent_add_isotropic_to_anisotropic
 -- name    : GlobalTheory.T.exists_unipotent_add_isotropic_to_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:28:56.457067+00:00
 -- url     : https://prove2.me/theorems/93da1b1d-3593-5476-a204-c00b8c405e6a

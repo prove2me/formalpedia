@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7d.Thm_GlobalTheory_LocOver_ZStep_zstep
 -- name    : GlobalTheory.LocOver.ZStep.zstep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:51.00332+00:00
 -- url     : https://prove2.me/theorems/0c7d0d4e-1743-5fd3-9804-3b2c6fb3b7ba

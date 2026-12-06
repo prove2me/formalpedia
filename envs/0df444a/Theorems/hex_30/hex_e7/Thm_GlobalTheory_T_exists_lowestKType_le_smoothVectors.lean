@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e7.Thm_GlobalTheory_T_exists_lowestKType_le_smoothVectors
 -- name    : GlobalTheory.T.exists_lowestKType_le_smoothVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:23.70564+00:00
 -- url     : https://prove2.me/theorems/30e74ef6-333a-5138-9c8f-184756cab8a6

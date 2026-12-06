@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_cc.Thm_GlobalTheory_RowsSign_pairV_neg_one_eq
 -- name    : GlobalTheory.RowsSign.pairV_neg_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:46:24.204659+00:00
 -- url     : https://prove2.me/theorems/10ccb5c4-b9b0-5fe2-a03b-47e61272c8e6

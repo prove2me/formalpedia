@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_44.Thm_UpperTheory_FlipInt_chiZ_unif
 -- name    : UpperTheory.FlipInt.chiZ_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:15.340475+00:00
 -- url     : https://prove2.me/theorems/f644f66c-d8ae-5856-b323-a372f3a51ba9

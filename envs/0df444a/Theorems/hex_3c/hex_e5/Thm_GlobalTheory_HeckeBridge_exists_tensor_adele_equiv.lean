@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e5.Thm_GlobalTheory_HeckeBridge_exists_tensor_adele_equiv
 -- name    : GlobalTheory.HeckeBridge.exists_tensor_adele_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:49:38.337382+00:00
 -- url     : https://prove2.me/theorems/3ce56399-5ef9-5dfa-af7e-9880cd2667a0

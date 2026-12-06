@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_40.Thm_Formalism_L2_GlobalTheoryTheory_Br_extLevL_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extLevL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:54:06.418119+00:00
 -- url     : https://prove2.me/theorems/f840a1a3-774c-525a-937b-f5336ef326ab

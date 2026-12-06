@@ -1,0 +1,105 @@
+-- Prove2me | Definitions.hex_75.hex_4f.Def_Tile_Construction_FrameZero_LabelData
+-- name    : Tile_Construction_FrameZero_LabelData
+-- status  : Definition
+-- author  : @FormallyCorrect
+-- created : 2026-11-22T21:41:51.501536+00:00
+-- url     : https://prove2.me/theorems/754fb8a0-b0d8-47c8-b055-a9400a9567af
+-- title:
+--   Tile.Construction.FrameZero.LabelData
+-- statement:
+--   Imports the data declarations of this source bundle in their existing namespace.
+-- source:
+--   https://github.com/xiangyazi24/tile/blob/d6ffe97ae92271b4bee0373237cfb894f9c05b6a/Tile/Construction/FrameZero/LabelData.lean
+
+/- GENERATED from z10b_probe_corridor_fixture_n1.pkl.gz sha256 f52c09866625794bd6d6c4954a60ea80354bbc4d2063b2a8583a5b0bd3e6a2af; not from frozen v7g. -/
+
+import Definitions.hex_be.hex_ee.Def_Tile_Construction_FrameZero_LabelData_blocks0000_0014
+import Definitions.hex_ce.hex_74.Def_Tile_Construction_FrameZero_LabelData_blocks0015_0039
+import Definitions.hex_5e.hex_51.Def_Tile_Construction_FrameZero_LabelData_blocks0040_0082
+import Definitions.hex_0f.hex_30.Def_Tile_Construction_FrameZero_LabelData_cmd0087_0111
+import Definitions.hex_0d.hex_a9.Def_Tile_Construction_FrameZero_LabelData_cmd0112_0137
+import Definitions.hex_a0.hex_ef.Def_Tile_Construction_FrameZero_LabelData_cmd0138_0163
+import Definitions.hex_96.hex_20.Def_Tile_Construction_FrameZero_LabelData_cmd0164_0189
+import Definitions.hex_b9.hex_74.Def_Tile_Construction_FrameZero_LabelData_cmd0190_0215
+import Definitions.hex_0f.hex_1c.Def_Tile_Construction_FrameZero_LabelData_cmd0216_0241
+import Definitions.hex_de.hex_98.Def_Tile_Construction_FrameZero_LabelData_cmd0242_0267
+import Definitions.hex_45.hex_4c.Def_Tile_Construction_FrameZero_LabelData_cmd0268_0293
+import Definitions.hex_7e.hex_d2.Def_Tile_Construction_FrameZero_LabelData_cmd0294_0319
+import Definitions.hex_2f.hex_f8.Def_Tile_Construction_FrameZero_LabelData_cmd0320_0343
+import Definitions.hex_7b.hex_65.Def_Tile_Construction_FrameZero_LabelData_cmd0344_0370
+import Definitions.hex_71.hex_7e.Def_Tile_Construction_FrameZero_LabelData_cmd0371_0392
+import Definitions.hex_13.hex_d7.Def_Tile_Construction_FrameZero_LabelData_cmd0393_0411
+import Definitions.hex_d8.hex_f8.Def_Tile_Construction_FrameZero_LabelData_cmd0412_0431
+import Definitions.hex_7e.hex_9a.Def_Tile_Construction_FrameZero_LabelData_cmd0432_0446
+import Definitions.hex_78.hex_db.Def_Tile_Construction_FrameZero_LabelData_cmd0447_0461
+import Definitions.hex_49.hex_df.Def_Tile_Construction_FrameZero_LabelData_cmd0462_0477
+import Definitions.hex_cc.hex_3f.Def_Tile_Construction_FrameZero_LabelData_cmd0478_0493
+import Definitions.hex_66.hex_0f.Def_Tile_Construction_FrameZero_LabelData_cmd0494_0509
+import Definitions.hex_99.hex_af.Def_Tile_Construction_FrameZero_LabelData_cmd0510_0525
+import Definitions.hex_e1.hex_4d.Def_Tile_Construction_FrameZero_LabelData_cmd0526_0541
+import Definitions.hex_8b.hex_92.Def_Tile_Construction_FrameZero_LabelData_cmd0542_0557
+import Definitions.hex_bd.hex_88.Def_Tile_Construction_FrameZero_LabelData_cmd0558_0572
+import Definitions.hex_5f.hex_0a.Def_Tile_Construction_FrameZero_LabelData_cmd0573_0587
+import Definitions.hex_cc.hex_89.Def_Tile_Construction_FrameZero_LabelData_cmd0588_0602
+import Definitions.hex_46.hex_d3.Def_Tile_Construction_FrameZero_LabelData_cmd0603_0617
+import Definitions.hex_18.hex_16.Def_Tile_Construction_FrameZero_LabelData_cmd0618_0633
+import Definitions.hex_5b.hex_24.Def_Tile_Construction_FrameZero_LabelData_cmd0634_0649
+import Definitions.hex_8c.hex_78.Def_Tile_Construction_FrameZero_LabelData_cmd0650_0663
+import Definitions.hex_af.hex_80.Def_Tile_Construction_FrameZero_LabelData_cmd0664_0677
+import Definitions.hex_55.hex_15.Def_Tile_Construction_FrameZero_LabelData_cmd0678_0692
+import Definitions.hex_fa.hex_12.Def_Tile_Construction_FrameZero_LabelData_cmd0693_0707
+import Definitions.hex_10.hex_63.Def_Tile_Construction_FrameZero_LabelData_cmd0708_0722
+import Definitions.hex_7d.hex_92.Def_Tile_Construction_FrameZero_LabelData_cmd0723_0737
+import Definitions.hex_3c.hex_44.Def_Tile_Construction_FrameZero_LabelData_cmd0738_0753
+import Definitions.hex_e0.hex_40.Def_Tile_Construction_FrameZero_LabelData_cmd0754_0769
+import Definitions.hex_38.hex_4a.Def_Tile_Construction_FrameZero_LabelData_cmd0770_0785
+import Definitions.hex_ca.hex_98.Def_Tile_Construction_FrameZero_LabelData_cmd0786_0801
+import Definitions.hex_78.hex_11.Def_Tile_Construction_FrameZero_LabelData_cmd0802_0816
+import Definitions.hex_d2.hex_aa.Def_Tile_Construction_FrameZero_LabelData_cmd0817_0831
+import Definitions.hex_92.hex_56.Def_Tile_Construction_FrameZero_LabelData_cmd0832_0846
+import Definitions.hex_1f.hex_44.Def_Tile_Construction_FrameZero_LabelData_cmd0847_0861
+import Definitions.hex_9b.hex_bc.Def_Tile_Construction_FrameZero_LabelData_cmd0862_0876
+import Definitions.hex_b8.hex_a2.Def_Tile_Construction_FrameZero_LabelData_cmd0877_0891
+import Definitions.hex_ed.hex_93.Def_Tile_Construction_FrameZero_LabelData_cmd0892_0905
+import Definitions.hex_30.hex_5a.Def_Tile_Construction_FrameZero_LabelData_cmd0906_0920
+import Definitions.hex_a3.hex_21.Def_Tile_Construction_FrameZero_LabelData_cmd0921_0937
+import Definitions.hex_5d.hex_41.Def_Tile_Construction_FrameZero_LabelData_cmd0938_0952
+import Definitions.hex_11.hex_0b.Def_Tile_Construction_FrameZero_LabelData_cmd0953_0967
+import Definitions.hex_f6.hex_7e.Def_Tile_Construction_FrameZero_LabelData_cmd0968_0983
+import Definitions.hex_9c.hex_66.Def_Tile_Construction_FrameZero_LabelData_cmd0984_0999
+import Definitions.hex_3d.hex_0e.Def_Tile_Construction_FrameZero_LabelData_cmd1000_1015
+import Definitions.hex_56.hex_66.Def_Tile_Construction_FrameZero_LabelData_cmd1016_1027
+import Definitions.hex_cd.hex_f5.Def_Tile_Construction_FrameZero_LabelData_cmd1028_1029
+import Definitions.hex_6c.hex_0a.Def_Tile_Checker_IndexTree
+import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+import Mathlib.Algebra.Group.Basic
+import Mathlib.Algebra.Group.Int.Defs
+import Mathlib.Algebra.Group.Pi.Basic
+import Mathlib.Algebra.Notation.Pi.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Finset.Basic
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.OfMap
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Data.List.Basic
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Option.Basic
+import Mathlib.Data.Set.Basic
+import Mathlib.Data.Set.Finite.Basic
+import Mathlib.Data.Set.Insert
+import Mathlib.Logic.Relation
+import Mathlib.Tactic.FinCases
+
+set_option autoImplicit false
+
+namespace Tile.Construction.FrameZero.LabelData
+
+open Tile.Checker.IndexTree
+
+
+
+end Tile.Construction.FrameZero.LabelData
+
+

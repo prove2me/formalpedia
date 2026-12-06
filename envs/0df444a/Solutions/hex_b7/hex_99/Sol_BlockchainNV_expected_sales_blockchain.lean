@@ -1,0 +1,204 @@
+-- Prove2me | solution 1 for BlockchainNV.expected_sales_blockchain
+-- status  : ACCEPTED   (prove)
+-- author  : @max
+-- created : 2026-12-05T22:30:43.545174+00:00
+-- url     : https://prove2.me/submissions/74d5c13e-1fb2-4451-8aad-d214d9872337
+
+import Mathlib
+import Definitions.hex_7c.hex_7a.Def_BlockchainNV_Params
+import Definitions.hex_55.hex_f3.Def_BlockchainNV_IsModel
+
+open MeasureTheory ProbabilityTheory Filter Set
+
+namespace BlockchainNV
+
+lemma gaussian_toNNReal_sq_ne_zero {σ : ℝ} (hσ : 0 < σ) : (σ ^ 2).toNNReal ≠ 0 := by
+  simp [Real.toNNReal_eq_zero, hσ.ne']
+
+lemma gaussian_coe_toNNReal_sq (σ : ℝ) : ((σ ^ 2).toNNReal : ℝ) = σ ^ 2 :=
+  Real.coe_toNNReal _ (sq_nonneg σ)
+
+/-- `σ f_Y(y) = φ((y − μ)/σ)` for `Y ∼ N(μ, σ²)`. -/
+lemma gaussianPDFReal_sq_eq {μ σ : ℝ} (hσ : 0 < σ) (y : ℝ) :
+    σ * gaussianPDFReal μ (σ ^ 2).toNNReal y = gaussianPDFReal 0 1 ((y - μ) / σ) := by
+  simp only [gaussianPDFReal, gaussian_coe_toNNReal_sq, NNReal.coe_one, mul_one, sub_zero]
+  have h1 : √(2 * Real.pi * σ ^ 2) = √(2 * Real.pi) * σ := by
+    rw [Real.sqrt_mul (by positivity), Real.sqrt_sq hσ.le]
+  have h2 : -(y - μ) ^ 2 / (2 * σ ^ 2) = -((y - μ) / σ) ^ 2 / 2 := by
+    field_simp
+  rw [h1, h2, mul_inv]
+  field_simp
+
+/-- `d/dy [−σ² f_Y(y)] = (y − μ) f_Y(y)`. -/
+lemma hasDerivAt_neg_sq_mul_gaussianPDFReal {μ σ : ℝ} (hσ : 0 < σ) (y : ℝ) :
+    HasDerivAt (fun y => -σ ^ 2 * gaussianPDFReal μ (σ ^ 2).toNNReal y)
+      ((y - μ) * gaussianPDFReal μ (σ ^ 2).toNNReal y) y := by
+  simp only [gaussianPDFReal, gaussian_coe_toNNReal_sq]
+  have hin : HasDerivAt (fun y : ℝ => -(y - μ) ^ 2 / (2 * σ ^ 2))
+      (-(2 * (y - μ)) / (2 * σ ^ 2)) y := by
+    have := ((hasDerivAt_id y).sub_const μ).pow 2
+    simpa using (this.neg).div_const (2 * σ ^ 2)
+  have := (hin.exp.const_mul (√(2 * Real.pi * σ ^ 2))⁻¹).const_mul (-σ ^ 2)
+  refine this.congr_deriv ?_
+  have : σ ^ 2 ≠ 0 := by positivity
+  field_simp
+
+lemma integrable_mul_gaussianPDFReal (μ : ℝ) {v : NNReal} (hv : v ≠ 0) :
+    Integrable (fun y => y * gaussianPDFReal μ v y) := by
+  have hi : Integrable (fun y : ℝ => y) (gaussianReal μ v) :=
+    (memLp_id_gaussianReal 1).integrable le_rfl
+  rw [gaussianReal_of_var_ne_zero _ hv,
+    integrable_withDensity_iff_integrable_smul' (measurable_gaussianPDF _ _)
+      (ae_of_all _ fun _ => gaussianPDF_lt_top)] at hi
+  simpa [toReal_gaussianPDF, mul_comm] using hi
+
+lemma integral_mul_gaussianPDFReal (μ : ℝ) {v : NNReal} (hv : v ≠ 0) :
+    ∫ y, y * gaussianPDFReal μ v y = μ := by
+  have := integral_id_gaussianReal (μ := μ) (v := v)
+  rw [integral_gaussianReal_eq_integral_smul hv] at this
+  simpa [mul_comm] using this
+
+/-- `∫_{−∞}^t f_Y = Φ((t − μ)/σ)`. -/
+lemma setIntegral_Iic_gaussianPDFReal {μ σ : ℝ} (hσ : 0 < σ) (t : ℝ) :
+    ∫ y in Iic t, gaussianPDFReal μ (σ ^ 2).toNNReal y =
+      cdf (gaussianReal 0 1) ((t - μ) / σ) := by
+  have hv := gaussian_toNNReal_sq_ne_zero hσ
+  have hmap : (gaussianReal 0 1).map (fun u => σ * u + μ) = gaussianReal μ (σ ^ 2).toNNReal := by
+    rw [show (fun u => σ * u + μ) = (· + μ) ∘ (σ * ·) from rfl,
+      ← Measure.map_map (measurable_add_const μ) (measurable_const_mul σ),
+      gaussianReal_map_const_mul, gaussianReal_map_add_const]
+    congr 1
+    · ring
+    · ext; simp [sq_nonneg]
+  have hpre : (fun u => σ * u + μ) ⁻¹' Iic t = Iic ((t - μ) / σ) := by
+    ext u
+    simp only [mem_preimage, mem_Iic]
+    rw [le_div_iff₀ hσ]
+    constructor <;> intro h <;> linarith
+  rw [cdf_eq_real, ← hpre, ← map_measureReal_apply (by fun_prop) measurableSet_Iic, hmap,
+    measureReal_def, gaussianReal_apply_eq_integral _ hv, ENNReal.toReal_ofReal]
+  exact setIntegral_nonneg measurableSet_Iic fun _ _ => gaussianPDFReal_nonneg _ _ _
+
+/-- `∫_{−∞}^t y f_Y(y) dy = −σφ((t − μ)/σ) + μΦ((t − μ)/σ)`. -/
+lemma setIntegral_Iic_mul_gaussianPDFReal {μ σ : ℝ} (hσ : 0 < σ) (t : ℝ) :
+    ∫ y in Iic t, y * gaussianPDFReal μ (σ ^ 2).toNNReal y =
+      -σ * gaussianPDFReal 0 1 ((t - μ) / σ) + μ * cdf (gaussianReal 0 1) ((t - μ) / σ) := by
+  have hv := gaussian_toNNReal_sq_ne_zero hσ
+  set f := gaussianPDFReal μ (σ ^ 2).toNNReal with hf
+  have hfi : Integrable f := integrable_gaussianPDFReal _ _
+  have hyf : Integrable (fun y => y * f y) := integrable_mul_gaussianPDFReal μ hv
+  have hdi : Integrable (fun y => (y - μ) * f y) := by
+    refine (hyf.sub (hfi.const_mul μ)).congr (ae_of_all _ fun y => ?_)
+    simp only [Pi.sub_apply]; ring
+  have hd := fun y (_ : y ∈ Iic t) => hasDerivAt_neg_sq_mul_gaussianPDFReal (μ := μ) hσ y
+  have htend : Tendsto (fun y => -σ ^ 2 * f y) atBot (nhds 0) :=
+    tendsto_zero_of_hasDerivAt_of_integrableOn_Iic hd hdi.integrableOn
+      (hfi.const_mul _).integrableOn
+  have hftc := integral_Iic_of_hasDerivAt_of_tendsto' hd hdi.integrableOn htend
+  have hsplit : ∫ y in Iic t, y * f y =
+      (∫ y in Iic t, (y - μ) * f y) + μ * ∫ y in Iic t, f y := by
+    rw [← integral_const_mul, ← integral_add hdi.integrableOn (hfi.const_mul μ).integrableOn]
+    congr 1; ext y; ring
+  rw [hsplit, hftc, setIntegral_Iic_gaussianPDFReal hσ, ← gaussianPDFReal_sq_eq hσ]
+  ring
+
+/-- `∫_t^∞ f_Y = 1 − Φ((t − μ)/σ)`. -/
+lemma setIntegral_Ioi_gaussianPDFReal {μ σ : ℝ} (hσ : 0 < σ) (t : ℝ) :
+    ∫ y in Ioi t, gaussianPDFReal μ (σ ^ 2).toNNReal y =
+      1 - cdf (gaussianReal 0 1) ((t - μ) / σ) := by
+  have hfi := integrable_gaussianPDFReal μ (σ ^ 2).toNNReal
+  have := intervalIntegral.integral_Iic_add_Ioi (b := t) hfi.integrableOn hfi.integrableOn
+  rw [integral_gaussianPDFReal_eq_one _ (gaussian_toNNReal_sq_ne_zero hσ),
+    setIntegral_Iic_gaussianPDFReal hσ] at this
+  linarith
+
+/-- `∫_t^∞ y f_Y(y) dy = σφ((t − μ)/σ) + μ(1 − Φ((t − μ)/σ))`. -/
+lemma setIntegral_Ioi_mul_gaussianPDFReal {μ σ : ℝ} (hσ : 0 < σ) (t : ℝ) :
+    ∫ y in Ioi t, y * gaussianPDFReal μ (σ ^ 2).toNNReal y =
+      σ * gaussianPDFReal 0 1 ((t - μ) / σ) + μ * (1 - cdf (gaussianReal 0 1) ((t - μ) / σ)) := by
+  have hv := gaussian_toNNReal_sq_ne_zero hσ
+  have hyf := integrable_mul_gaussianPDFReal μ hv
+  have := intervalIntegral.integral_Iic_add_Ioi (b := t) hyf.integrableOn hyf.integrableOn
+  rw [integral_mul_gaussianPDFReal μ hv, setIntegral_Iic_mul_gaussianPDFReal hσ] at this
+  linarith
+
+/-- `E[g(Y)] = ∫ g f_Y` for `Y ∼ N(μ, σ²)`. -/
+lemma integral_gaussianReal_sq_eq {μ σ : ℝ} (hσ : 0 < σ) (g : ℝ → ℝ) :
+    ∫ y, g y ∂gaussianReal μ (σ ^ 2).toNNReal =
+      ∫ y, g y * gaussianPDFReal μ (σ ^ 2).toNNReal y := by
+  rw [integral_gaussianReal_eq_integral_smul (gaussian_toNNReal_sq_ne_zero hσ)]
+  simp [mul_comm]
+
+
+theorem lemma_EC_1_full (μ σ t : ℝ) (hσ : 0 < σ) :
+    let N : Measure ℝ := gaussianReal μ (σ ^ 2).toNNReal
+    let f : ℝ → ℝ := gaussianPDFReal μ (σ ^ 2).toNNReal
+    let φ : ℝ → ℝ := gaussianPDFReal 0 1
+    let Φ : ℝ → ℝ := cdf (gaussianReal 0 1)
+    ((∫ y, min y t ∂N) = t - σ * φ ((t - μ) / σ) + (μ - t) * Φ ((t - μ) / σ) ∧
+      (∫ y in Set.Iic t, y * f y) + (∫ y in Set.Ioi t, t * f y) =
+        t - σ * φ ((t - μ) / σ) + (μ - t) * Φ ((t - μ) / σ)) ∧
+    ((∫ y, (Set.Iic t).indicator (fun y => y) y ∂N) =
+        -σ * φ ((t - μ) / σ) + μ * Φ ((t - μ) / σ) ∧
+      (∫ y in Set.Iic t, y * f y) = -σ * φ ((t - μ) / σ) + μ * Φ ((t - μ) / σ)) ∧
+    ((∫ y, (Set.Ioi t).indicator (fun y => y) y ∂N) =
+        σ * φ ((t - μ) / σ) + μ * (1 - Φ ((t - μ) / σ)) ∧
+      (∫ y in Set.Ioi t, y * f y) = σ * φ ((t - μ) / σ) + μ * (1 - Φ ((t - μ) / σ))) := by
+  intro N f φ Φ
+  have hv := gaussian_toNNReal_sq_ne_zero hσ
+  have hfi : Integrable f := integrable_gaussianPDFReal _ _
+  have hyf : Integrable (fun y => y * f y) := integrable_mul_gaussianPDFReal μ hv
+  have hL := setIntegral_Iic_mul_gaussianPDFReal (μ := μ) hσ t
+  have hR := setIntegral_Ioi_mul_gaussianPDFReal (μ := μ) hσ t
+  have hRm := setIntegral_Ioi_gaussianPDFReal (μ := μ) hσ t
+  -- `∫ min(y,t) f = ∫_{Iic t} y f + ∫_{Ioi t} t f`
+  have hpieces : (∫ y in Set.Iic t, y * f y) + (∫ y in Set.Ioi t, t * f y) =
+      t - σ * φ ((t - μ) / σ) + (μ - t) * Φ ((t - μ) / σ) := by
+    rw [integral_const_mul, hL, hRm]; ring
+  have hmin : ∫ y, min y t ∂N =
+      (∫ y in Set.Iic t, y * f y) + (∫ y in Set.Ioi t, t * f y) := by
+    have hmi : Integrable (fun y => min y t * f y) := by
+      refine (hyf.norm.add (hfi.const_mul t).norm).mono' ?_ (ae_of_all _ fun y => ?_)
+      · exact ((measurable_id.min measurable_const).mul
+          (measurable_gaussianPDFReal _ _)).aestronglyMeasurable
+      · have hf0 : 0 ≤ f y := gaussianPDFReal_nonneg _ _ _
+        simp only [Pi.add_apply, norm_mul, Real.norm_eq_abs, abs_of_nonneg hf0]
+        have : |min y t| ≤ |y| + |t| := by
+          rcases min_choice y t with h | h <;> rw [h] <;> linarith [abs_nonneg y, abs_nonneg t]
+        nlinarith
+    rw [integral_gaussianReal_sq_eq hσ, ← intervalIntegral.integral_Iic_add_Ioi
+      hmi.integrableOn hmi.integrableOn]
+    congr 1
+    · exact setIntegral_congr_fun measurableSet_Iic fun y hy => by
+        simp [min_eq_left (show y ≤ t from hy)]
+    · exact setIntegral_congr_fun measurableSet_Ioi fun y hy => by
+        simp [min_eq_right (le_of_lt (show t < y from hy))]
+  have hind : ∀ s : Set ℝ, MeasurableSet s →
+      ∫ y, s.indicator (fun y => y) y ∂N = ∫ y in s, y * f y := by
+    intro s hs
+    rw [integral_gaussianReal_sq_eq hσ, ← integral_indicator hs]
+    congr 1; ext y
+    by_cases hy : y ∈ s <;> simp [hy, f]
+  refine ⟨⟨hmin.trans hpieces, hpieces⟩, ⟨(hind _ measurableSet_Iic).trans hL, hL⟩,
+    ⟨(hind _ measurableSet_Ioi).trans hR, hR⟩⟩
+
+end BlockchainNV
+
+open BlockchainNV in
+theorem solution (θ : Params) {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
+    {X ε : Ω → ℝ} (hM : IsModel θ P X ε) (z : ℝ)
+    (hz : cdf (gaussianReal 0 1) z = (θ.p - θ.w) / (θ.p - θ.s)) (x : ℝ) :
+    ∫ ω, min (θ.lam + θ.beta * x + ε ω) (θ.lam + θ.beta * x + θ.sigma * z) ∂P =
+      θ.lam + θ.beta * x +
+        θ.sigma * ((1 - (θ.p - θ.w) / (θ.p - θ.s)) * z - gaussianPDFReal 0 1 z) := by
+  set a := θ.lam + θ.beta * x
+  have hσ := θ.sigma_pos
+  have hD := gaussianReal_const_add hM.2.1 a
+  rw [zero_add] at hD
+  have h := (hD.integral_comp (f := fun y => min y (a + θ.sigma * z))
+    (measurable_id.min measurable_const).aestronglyMeasurable)
+  simp only [Function.comp_def] at h
+  rw [h, ((lemma_EC_1_full a θ.sigma (a + θ.sigma * z) hσ).1.1)]
+  have hz' : (a + θ.sigma * z - a) / θ.sigma = z := by field_simp; ring
+  simp only [hz', hz]
+  ring

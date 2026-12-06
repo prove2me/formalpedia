@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_GlobalTheory_thetaRule_mem_sec
 -- name    : GlobalTheory.thetaRule_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:58:10.90039+00:00
 -- url     : https://prove2.me/theorems/9479da82-27a6-56b2-90e2-73c2a8c1c9f4

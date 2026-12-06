@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_13.Thm_GlobalTheory_ThetaAllChar_chiR_laws
 -- name    : GlobalTheory.ThetaAllChar.chiR_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:33:04.447329+00:00
 -- url     : https://prove2.me/theorems/0013e1f5-7791-5cc7-85de-5a28aac6cc3f

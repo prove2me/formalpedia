@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e3.Thm_GlobalTheory_T_h1fT_span_card_bound
 -- name    : GlobalTheory.T.h1fT_span_card_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:02:57.439656+00:00
 -- url     : https://prove2.me/theorems/ffe382c5-44b6-5c01-9aa3-685635537607

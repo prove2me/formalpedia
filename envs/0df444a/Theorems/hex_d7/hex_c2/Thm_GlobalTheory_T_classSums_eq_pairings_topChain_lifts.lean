@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c2.Thm_GlobalTheory_T_classSums_eq_pairings_topChain_lifts
 -- name    : GlobalTheory.T.classSums_eq_pairings_topChain_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:47:18.673183+00:00
 -- url     : https://prove2.me/theorems/d7c2d792-df76-5536-9312-33a91878e0ae

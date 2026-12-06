@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_04.Thm_GlobalTheory_TwoLattices_relIndex_cj
 -- name    : GlobalTheory.TwoLattices.relIndex_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:54.364461+00:00
 -- url     : https://prove2.me/theorems/5c04c5e7-b1bb-5040-8030-897d0c8766a4

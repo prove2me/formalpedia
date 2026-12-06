@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_10.Thm_GlobalTheory_Mem_ColAd_exists_cong
 -- name    : GlobalTheory.Mem.ColAd.exists_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:46.994578+00:00
 -- url     : https://prove2.me/theorems/5310472f-6f97-59eb-91ee-98aefc150a05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_1e.Thm_GlobalTheory_LeviFubini_levH_blk
 -- name    : GlobalTheory.LeviFubini.levH_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:00:17.01737+00:00
 -- url     : https://prove2.me/theorems/bc1e0e1b-14eb-5e16-aa72-d749ab73a19e

@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.RowNGClosed.closedSteps
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-05T22:22:33.603144+00:00
+-- url     : https://prove2.me/submissions/b630b1fb-7ec9-48f6-94ed-8131e88b0d5b
+
+import Mathlib
+import Definitions.hex_b6.hex_ad.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NGAnalytic
+import Definitions.hex_95.hex_67.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_NormGramAtOrigin
+import Definitions.hex_42.hex_c2.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CovolumeSpans
+import Definitions.hex_a8.hex_4f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CorankRelation
+import Definitions.hex_37.hex_2b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_VanishingOrbitalPoints
+import Definitions.hex_f5.hex_be.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NormalInvariants
+import Definitions.hex_46.hex_9b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NormalCount
+import Definitions.hex_ef.hex_76.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NmlInvHolds
+import Definitions.hex_a9.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTupleNondegenerateGramStep
+import Theorems.hex_8b.hex_e8.Thm_GlobalTheory_RowNGClosed_ooVanish_all
+import Theorems.hex_6b.hex_b5.Thm_GlobalTheory_RowNGClosed_hermitian_tuple_nondegenerate_gram_step
+import Theorems.hex_77.hex_df.Thm_Formalism_L2_SG_NGCut_CorankRelation_corankOne_equivalence_holds
+import Theorems.hex_d5.hex_95.Thm_Formalism_L2_SG_NGCut_NormalCount_NormCount_holds
+import Theorems.hex_ee.hex_ce.Thm_Formalism_L2_SG_NGCut_NormalInvariants_stepNormals_of
+import Theorems.hex_b4.hex_35.Thm_Formalism_L2_SG_NGCut_NormalVectorPairings_NmlInv_holds
+import Theorems.hex_5d.hex_11.Thm_Formalism_L2_SG_NGCut_VanishingOrbitalPoints_stepNormOne_of_ooVanish
+import Theorems.hex_99.hex_69.Thm_Formalism_L2_SG_NGCut_VanishingOrbitalPoints_stepPoints_of_ooVanish
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.L2.SG.NGCut Formalism.L2.SG.NGAnalytic
+open GlobalTheory GlobalTheory.RowNGClosed
+namespace GlobalTheory.RowNGClosed
+theorem _root_.solution : CorankOneEquivalence ∧ StepNormals ∧ StepPoints ∧ StepNormOne ∧ NondegenerateGramTuple := by
+  have h1 : StepNormOne := VanishingOrbitalPoints.stepNormOne_of_ooVanish ooVanish_all
+  exact ⟨CorankRelation.corankOne_equivalence_holds,
+    NormalInvariants.stepNormals_of NormalVectorPairings.NmlInv_holds NormalCount.NormCount_holds h1,
+    VanishingOrbitalPoints.stepPoints_of_ooVanish ooVanish_all, h1, hermitian_tuple_nondegenerate_gram_step⟩
+end GlobalTheory.RowNGClosed

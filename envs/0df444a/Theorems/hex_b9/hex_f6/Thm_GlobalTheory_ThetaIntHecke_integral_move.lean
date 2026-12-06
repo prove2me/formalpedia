@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f6.Thm_GlobalTheory_ThetaIntHecke_integral_move
 -- name    : GlobalTheory.ThetaIntHecke.integral_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:34.089957+00:00
 -- url     : https://prove2.me/theorems/b9f66533-0555-5fd8-a4f8-ba826d77aa6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_96.Thm_GlobalTheory_T_square_polar_integral_identity
 -- name    : GlobalTheory.T.square_polar_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:17.024468+00:00
 -- url     : https://prove2.me/theorems/5296350e-5b33-5cf2-91ff-ab0db8f626c5

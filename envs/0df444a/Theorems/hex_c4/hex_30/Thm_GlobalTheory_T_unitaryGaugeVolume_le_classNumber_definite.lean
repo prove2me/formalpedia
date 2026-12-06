@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_30.Thm_GlobalTheory_T_unitaryGaugeVolume_le_classNumber_definite
 -- name    : GlobalTheory.T.unitaryGaugeVolume_le_classNumber_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:28:35.580969+00:00
 -- url     : https://prove2.me/theorems/c4303fe9-e756-5581-b3aa-13c10c14339f

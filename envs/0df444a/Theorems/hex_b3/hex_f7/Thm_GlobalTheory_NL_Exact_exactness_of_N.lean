@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f7.Thm_GlobalTheory_NL_Exact_exactness_of_N
 -- name    : GlobalTheory.NL.Exact.exactness_of_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:13.430973+00:00
 -- url     : https://prove2.me/theorems/b3f73709-876b-54cf-a541-0ce9db69e828

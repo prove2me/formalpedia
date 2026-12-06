@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_58.Thm_GlobalTheory_ShortUnits_vLa_beta
 -- name    : GlobalTheory.ShortUnits.vLa_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:55:02.184133+00:00
 -- url     : https://prove2.me/theorems/f858e0d9-c544-5c6d-8bde-1271c2693666

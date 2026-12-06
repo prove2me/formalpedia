@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e4.Thm_Formalism_FourierDecayAlt_P_CutSE_leibnizCls_ofC
 -- name    : Formalism.FourierDecayAlt.P.CutSE.leibnizCls_ofC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:01:21.9343+00:00
 -- url     : https://prove2.me/theorems/0ee442fd-a0b2-53df-a620-318f42148b7d

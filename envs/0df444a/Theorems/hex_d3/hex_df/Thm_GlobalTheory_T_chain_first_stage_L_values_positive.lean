@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_df.Thm_GlobalTheory_T_chain_first_stage_L_values_positive
 -- name    : GlobalTheory.T.chain_first_stage_L_values_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:20:35.665803+00:00
 -- url     : https://prove2.me/theorems/d3df2d17-7acf-5ada-9ee9-2420792e7b72

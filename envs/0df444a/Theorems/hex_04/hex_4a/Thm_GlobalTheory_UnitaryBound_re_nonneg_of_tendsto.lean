@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4a.Thm_GlobalTheory_UnitaryBound_re_nonneg_of_tendsto
 -- name    : GlobalTheory.UnitaryBound.re_nonneg_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:44.704464+00:00
 -- url     : https://prove2.me/theorems/044a1ddd-616e-5047-993e-e54d82806acb

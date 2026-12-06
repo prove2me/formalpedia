@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_16.Thm_PositivityTheory_SiegelWeilFormula_KWhit_fock_le_span
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.fock_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:54.320111+00:00
 -- url     : https://prove2.me/theorems/2e166a16-4df1-55b8-a0b7-37d4a840a54b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5b.Thm_GlobalTheory_Hk3_HoweDuality_exists_int_gram_of_phases
 -- name    : GlobalTheory.Hk3.HoweDuality.exists_int_gram_of_phases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:10.485504+00:00
 -- url     : https://prove2.me/theorems/0c5bff29-4dd4-50ed-8f58-418966d49b1b

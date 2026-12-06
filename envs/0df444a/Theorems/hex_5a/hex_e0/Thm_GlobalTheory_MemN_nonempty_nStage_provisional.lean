@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e0.Thm_GlobalTheory_MemN_nonempty_nStage_provisional
 -- name    : GlobalTheory.MemN.nonempty_nStage_provisional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:35:11.748795+00:00
 -- url     : https://prove2.me/theorems/5ae0837f-f733-5884-b821-e0f8e91869b5

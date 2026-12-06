@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_38.Thm_GlobalTheory_T_archimedean_frame_character_factorization
 -- name    : GlobalTheory.T.archimedean_frame_character_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:42:22.31458+00:00
 -- url     : https://prove2.me/theorems/b3386e2e-60d3-5b9d-946e-ba63e4ddc923

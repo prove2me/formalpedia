@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ba.Thm_GlobalTheory_ThetaIrred_orth_periodic
 -- name    : GlobalTheory.ThetaIrred.orth_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:48:08.203674+00:00
 -- url     : https://prove2.me/theorems/a6badcd6-e706-5b74-9c84-b75da8d11586

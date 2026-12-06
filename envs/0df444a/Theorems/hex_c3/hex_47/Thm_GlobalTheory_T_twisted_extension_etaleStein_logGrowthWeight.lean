@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_47.Thm_GlobalTheory_T_twisted_extension_etaleStein_logGrowthWeight
 -- name    : GlobalTheory.T.twisted_extension_etaleStein_logGrowthWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:35:01.886107+00:00
 -- url     : https://prove2.me/theorems/c347ba35-93b1-57aa-b534-5282ac2f1cca

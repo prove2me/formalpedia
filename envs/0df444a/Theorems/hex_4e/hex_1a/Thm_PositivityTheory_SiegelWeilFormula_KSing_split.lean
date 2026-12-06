@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1a.Thm_PositivityTheory_SiegelWeilFormula_KSing_split
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:27:27.33448+00:00
 -- url     : https://prove2.me/theorems/4e1ad779-0aa3-54cb-b0b1-f0de5fd34df6
