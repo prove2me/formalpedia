@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3f.Thm_GlobalTheory_Adelic_HeightExists_ringKrullDim_imageIdeal
 -- name    : GlobalTheory.Adelic.HeightExists.ringKrullDim_imageIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:45:54.706658+00:00
 -- url     : https://prove2.me/theorems/c33f9f6c-e56f-54a2-8d1f-c6242360a7b5

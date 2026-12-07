@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_HSShort_geoBound_of_quoted__160bba2a3e21
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-07T19:46:21.689236+00:00
+-- url     : https://prove2.me/submissions/59ae7f16-13b5-4cc0-91aa-440587e9c516
+
+import Mathlib
+import Definitions.hex_d8.hex_2d.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HermSysHypOneLeLambdaZero
+import Definitions.hex_6e.hex_af.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IntegralBound
+import Definitions.hex_29.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExplicitArithmeticHilbertSamuelBoundStatement
+import Definitions.hex_85.hex_66.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BertiniNumberFieldOfHilbertSamuelQuotedStatement
+import Definitions.hex_d4.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SlopeLowerBoundTopLatticeOffHypersurfaceStatement
+import Definitions.hex_80.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FormHeightEqHt
+import Definitions.hex_85.hex_61.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRightInvOfSpan
+import Definitions.hex_15.hex_95.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticHilbertSamuelBound
+import Theorems.hex_ca.hex_c9.Thm_GlobalTheory_HSShort_htMul
+import Theorems.hex_d4.hex_86.Thm_GlobalTheory_HeightTieProof_heightTie
+import Theorems.hex_bf.hex_cc.Thm_GlobalTheory_T_explicit_arithmetic_hilbertSamuel_bound
+import Theorems.hex_90.hex_da.Thm_GlobalTheory_T_slopeLowerBound_topLattice_offHypersurface
+import Theorems.hex_9e.hex_1f.Thm_P2M_GlobalTheory_T_bertiniNumberField_of_hilbertSamuel__2e86522e00c0
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory
+open GlobalTheory.CechPic GlobalTheory.CxPts GlobalTheory.HermTools GlobalTheory.Vanishing GlobalTheory.Adelic GlobalTheory.HilbertSamuel GlobalTheory.ChowHt GlobalTheory.TangentOrigin
+open GlobalTheory.IndefiniteRowSideFullHecke.RadicalPowers
+open GlobalTheory.HSCore GlobalTheory.QCoh
+open GlobalTheory
+open GlobalTheory.HSShort GlobalTheory.HSChoice MvPolynomial
+open GlobalTheory GlobalTheory.HSShort
+namespace GlobalTheory.HSShort
+theorem _root_.solution : Quoted → GeoBound := fun hQ =>
+  GlobalTheory.T.explicit_arithmetic_hilbertSamuel_bound hQ (GlobalTheory.T.bertiniNumberField_of_hilbertSamuel₂ hQ) (GlobalTheory.HeightTieProof.heightTie GlobalTheory.HSShort.htMul) GlobalTheory.T.slopeLowerBound_topLattice_offHypersurface
+end GlobalTheory.HSShort

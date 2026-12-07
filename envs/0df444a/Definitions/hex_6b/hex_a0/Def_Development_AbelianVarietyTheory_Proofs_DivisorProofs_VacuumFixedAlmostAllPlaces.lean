@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_6b.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacuumFixedAlmostAllPlaces
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacuumFixedAlmostAllPlaces
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-07T22:31:13.657512+00:00
+-- url     : https://prove2.me/theorems/6ba0b6db-31e2-5640-ad75-89d41fda4e80
+-- title:
+--   Vacuum Fixed Almost All Places
+-- statement:
+--   Definitions and structural lemmas for Vacuum Fixed Almost All Places, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VacuumFixedAlmostAllPlaces.lean
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_cd.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExists
+import Definitions.hex_6d.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt
+import Definitions.hex_91.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt
+import Definitions.hex_1b.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatAtVAtStable
+import Definitions.hex_e7.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyTwoNotMem
+import Definitions.hex_2f.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CofinitePlacesInertOrSplitStatement
+import Definitions.hex_9f.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiUnramifiedAlmostAllPlacesStatement
+import Definitions.hex_1c.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeAtPlaceIntegralAlmostAllStatement
+import Definitions.hex_3d.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterUnramifiedAlmostAllPlacesStatement
+import Definitions.hex_7a.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacuumEigenvectorInertCompactStatement
+import Definitions.hex_c2.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceVacuumEigenvalue
+import Definitions.hex_e3.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceVacuumEigenvalueStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+namespace GlobalTheory.PairVac
+end GlobalTheory.PairVac
+
+

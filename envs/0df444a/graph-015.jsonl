@@ -21169,8 +21169,8 @@
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RdOrbIntOfLatZ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Landherr__ExistsNormTensor_9eff20d6b37353d0", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonempty_thetaData_flagDomainModels", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainPointBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nontrivial_split_subtorus_not_central", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CentralizerTensorForms", "via": ["solution", "statement"]}

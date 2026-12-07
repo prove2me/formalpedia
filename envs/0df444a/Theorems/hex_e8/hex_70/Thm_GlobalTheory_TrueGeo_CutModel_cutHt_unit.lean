@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_70.Thm_GlobalTheory_TrueGeo_CutModel_cutHt_unit
 -- name    : GlobalTheory.TrueGeo.CutModel.cutHt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:42:06.968454+00:00
 -- url     : https://prove2.me/theorems/e870d696-57ac-579c-bc54-388c9ad270f1

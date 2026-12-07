@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_a1.hex_e4.Thm_GlobalTheory_SecForm_ChernTwo_four_mul
+-- name    : GlobalTheory.SecForm.ChernTwo.four_mul
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-07T19:21:11.611096+00:00
+-- url     : https://prove2.me/theorems/a1e434dd-c758-54ab-bb3d-078935634028
+-- title:
+--   Chern Two: four mul
+-- statement:
+--   The Chern Two construction uses the four mul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ChernAtTwoEq.lean#L59-L61
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ChernAtTwoEq.lean#L59-L61
+
+import Mathlib
+import Definitions.hex_3d.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPosFrameQuotIn
+import Definitions.hex_b1.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernAtTwoEq
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open Set Matrix Filter Topology
+open ReciprocityTheory.L2DbarEstimates (V)
+open GlobalTheory.HermFrame GlobalTheory.CxForm GlobalTheory.SecForm
+open GlobalTheory.GoodMetric (coordVec)
+open scoped ContDiff ComplexOrder
+open GlobalTheory GlobalTheory.SecForm GlobalTheory.SecForm.ChernTwo
+variable {n : ℕ}
+
+theorem GlobalTheory.SecForm.ChernTwo.four_mul (t : ℂ) (f : Fin n → Fin n → Fin n → Fin n → ℂ) :
+    four (fun a b c d => t * f a b c d) = t • four f := by sorry

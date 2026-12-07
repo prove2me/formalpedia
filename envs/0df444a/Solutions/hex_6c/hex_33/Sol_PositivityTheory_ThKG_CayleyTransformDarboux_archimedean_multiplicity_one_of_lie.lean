@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for PositivityTheory.ThKG.CayleyTransformDarboux.archimedean_multiplicity_one_of_lie
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-07T21:44:38.505484+00:00
+-- url     : https://prove2.me/submissions/116515cf-06cf-4374-adc9-38fe3887c2c6
+
+import Definitions.hex_1e.hex_f7.Def_Development_WeilBound_ThetaLifts_LocalTheory_ToralCohomology_ArchimedeanMultiplicityOneOf
+import Definitions.hex_b3.hex_81.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLActs
+import Definitions.hex_17.hex_81.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_EvIHalfTrace
+import Definitions.hex_94.hex_1e.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLFock
+import Definitions.hex_00.hex_82.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLLines
+import Definitions.hex_86.hex_32.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLFrame
+import Definitions.hex_1c.hex_07.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLParity
+import Definitions.hex_14.hex_71.Def_Development_WeilBound_ThetaLifts_EigenvalueEndgame_EigenKilling_PolRange
+import Definitions.hex_82.hex_e9.Def_Development_WeilBound_ThetaLifts_LocalTheory_ToralCohomology_ArchimedeanMultiplicityOneOfLie
+import Theorems.hex_21.hex_a0.Thm_Formalism_BasicNotions_Host_MuCond_even_im_hermitian_sub
+import Theorems.hex_e4.hex_a4.Thm_PositivityTheory_RL_actsLaws
+import Theorems.hex_b3.hex_1f.Thm_PositivityTheory_RL_derEx
+import Theorems.hex_2c.hex_88.Thm_PositivityTheory_RL_even_im_hermitian_sub
+import Theorems.hex_24.hex_6e.Thm_PositivityTheory_RL_fockEx
+import Theorems.hex_22.hex_37.Thm_PositivityTheory_RL_frameEx
+import Theorems.hex_b0.hex_17.Thm_PositivityTheory_RL_lineEx
+import Theorems.hex_aa.hex_72.Thm_PositivityTheory_RL_vacLine
+import Theorems.hex_ac.hex_6b.Thm_PositivityTheory_ThKEnd_Comp_PR_polRange_of
+import Theorems.hex_05.hex_f4.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_archimedean_multiplicity_one_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.ThKG PositivityTheory.ThKG.CayleyTransformDarboux
+namespace PositivityTheory.ThKG.CayleyTransformDarboux
+theorem _root_.solution (h1 : GlobalTheory.RealLift.LieFirst) (h2 : GlobalTheory.RealLift.LieSecond) : Loc.ArchimedeanMultiplicityOne :=
+  archimedean_multiplicity_one_of ⟨PositivityTheory.RL.actsLaws, PositivityTheory.RL.fockEx PositivityTheory.RL.derEx,
+    PositivityTheory.ThKEnd.Comp.PR.polRange_of PositivityTheory.RL.actsLaws PositivityTheory.RL.derEx (PositivityTheory.RL.vacLine PositivityTheory.RL.derEx), h1, h2,
+    PositivityTheory.RL.lineEx, PositivityTheory.RL.frameEx, PositivityTheory.RL.even_im_hermitian_sub⟩
+end PositivityTheory.ThKG.CayleyTransformDarboux

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e0.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_volterra_characteristic
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_volterra_characteristic
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T18:21:19.438663+00:00
 -- url     : https://prove2.me/theorems/7de09558-afb4-510f-8a42-01bd4fd8b99d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_78.Thm_CorrBoundsPoly_ExactDegree_lemma_3_2
 -- name    : CorrBoundsPoly.ExactDegree.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:58:53.089197+00:00
 -- url     : https://prove2.me/theorems/3f7860cf-9e0a-4a5e-938b-ef5075e7a95c

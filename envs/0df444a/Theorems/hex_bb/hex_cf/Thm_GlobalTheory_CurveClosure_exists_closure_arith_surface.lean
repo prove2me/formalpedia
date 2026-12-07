@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cf.Thm_GlobalTheory_CurveClosure_exists_closure_arith_surface
 -- name    : GlobalTheory.CurveClosure.exists_closure_arith_surface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:43:16.233492+00:00
 -- url     : https://prove2.me/theorems/bbcfd920-b703-5e95-883c-b23aaa954962

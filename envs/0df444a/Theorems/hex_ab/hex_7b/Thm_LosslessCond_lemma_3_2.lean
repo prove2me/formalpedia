@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7b.Thm_LosslessCond_lemma_3_2
 -- name    : LosslessCond.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T11:35:18.343002+00:00
 -- url     : https://prove2.me/theorems/ab7be9a0-5d2c-42e7-ba68-101a7223850c

@@ -9066,7 +9066,7 @@
 {"parent": "LinSysAmp.Supplement.theorem_8_6", "child": "LinSysAmp_lineqSuccess", "via": ["statement"]}
 {"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
 {"parent": "LinSysAmp.lemma_4_1", "child": "LinSysAmp_additiveWalk", "via": ["statement"]}
-{"parent": "LinSysAmp.lemma_4_5_accept", "child": "LinSysAmp_rankUpdate", "via": ["statement"]}
+{"parent": "LinSysAmp.lemma_4_5_accept", "child": "LinSysAmp_rankUpdate", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.lemma_4_5_cost", "child": "LinSysAmp_omegaAlg", "via": ["statement"]}
 {"parent": "LinSysAmp.lemma_4_5_cost", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
 {"parent": "LinSysAmp.lemma_4_5_spectral", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
@@ -9075,8 +9075,8 @@
 {"parent": "LinSysAmp.proposition_4_8", "child": "LinSysAmp_Machine", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8", "child": "LinSysAmp_lineqSuccess", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8", "child": "LinSysAmp_omegaAlg", "via": ["statement"]}
-{"parent": "LinSysAmp.proposition_4_8_attempts", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
-{"parent": "LinSysAmp.proposition_4_8_attempts", "child": "LinSysAmp_figure3", "via": ["statement"]}
+{"parent": "LinSysAmp.proposition_4_8_attempts", "child": "LinSysAmp_MarkovNotions", "via": ["solution", "statement"]}
+{"parent": "LinSysAmp.proposition_4_8_attempts", "child": "LinSysAmp_figure3", "via": ["solution", "statement"]}
 {"parent": "LinSysAmp.proposition_4_8_chebyshev", "child": "LinSysAmp_MarkovNotions", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8_chebyshev", "child": "LinSysAmp_rankUpdate", "via": ["statement"]}
 {"parent": "LinSysAmp.proposition_4_8_figure3", "child": "LinSysAmp_figure3", "via": ["statement"]}
@@ -15446,8 +15446,8 @@
 {"parent": "LineVsPoint.lemma_2_1", "child": "LineVsPoint_flatIncProb", "via": ["statement"]}
 {"parent": "LineVsPoint.lemma_2_2", "child": "LineVsPoint_VD", "via": ["solution", "statement"]}
 {"parent": "LineVsPoint.lemma_2_3", "child": "LineVsPoint_dirDeriv", "via": ["statement"]}
-{"parent": "LineVsPoint.lemma_2_4", "child": "LineVsPoint_LineTable", "via": ["statement"]}
-{"parent": "LineVsPoint.lemma_2_4", "child": "LineVsPoint_lineRestrict", "via": ["statement"]}
+{"parent": "LineVsPoint.lemma_2_4", "child": "LineVsPoint_LineTable", "via": ["solution", "statement"]}
+{"parent": "LineVsPoint.lemma_2_4", "child": "LineVsPoint_lineRestrict", "via": ["solution", "statement"]}
 {"parent": "LineVsPoint.lemma_2_5", "child": "LineVsPoint_LineTable", "via": ["statement"]}
 {"parent": "LineVsPoint.lemma_2_5", "child": "LineVsPoint_lineRestrict", "via": ["statement"]}
 {"parent": "LineVsPoint.lemma_2_7", "child": "LineVsPoint_LineTable", "via": ["statement"]}
@@ -26836,32 +26836,32 @@
 {"parent": "LosslessCond.Supplement.theorem_A_1", "child": "DetCCHard_commCost", "via": ["statement"]}
 {"parent": "LosslessCond.Supplement.theorem_B_1", "child": "LosslessCond_Supplement_multiCost", "via": ["statement"]}
 {"parent": "LosslessCond.Supplement.theorem_B_2", "child": "LosslessCond_Supplement_multiCost", "via": ["statement"]}
-{"parent": "LosslessCond.corollary_1_2", "child": "DetCCHard_commCost", "via": ["statement"]}
+{"parent": "LosslessCond.corollary_1_2", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
 {"parent": "LosslessCond.eq_2_1", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
-{"parent": "LosslessCond.lemma_3_2", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_3_2", "child": "LosslessCond_domain", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_4_1", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_4_1", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_4_2", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_4_3", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_4_3", "child": "LosslessCond_B", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_4_3", "child": "LosslessCond_domainFamily", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_1", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_1", "child": "LosslessCond_B", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_1", "child": "LosslessCond_domainFamily", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_2", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_2", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_2", "child": "LosslessCond_B", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_3", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_3", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.lemma_5_3", "child": "LosslessCond_B", "via": ["statement"]}
-{"parent": "LosslessCond.section_2_1", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.section_2_1", "child": "DetCCHard_realRank", "via": ["statement"]}
+{"parent": "LosslessCond.lemma_3_2", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_3_2", "child": "LosslessCond_domain", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_4_1", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_4_1", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_4_2", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_4_3", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_4_3", "child": "LosslessCond_B", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_4_3", "child": "LosslessCond_domainFamily", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_1", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_1", "child": "LosslessCond_B", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_1", "child": "LosslessCond_domainFamily", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_2", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_2", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_2", "child": "LosslessCond_B", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_3", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_3", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.lemma_5_3", "child": "LosslessCond_B", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.section_2_1", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.section_2_1", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
 {"parent": "LosslessCond.section_3_2", "child": "LosslessCond_domain", "via": ["solution", "statement"]}
-{"parent": "LosslessCond.theorem_1_1", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.theorem_5_4", "child": "DetCCHard_commCost", "via": ["statement"]}
-{"parent": "LosslessCond.theorem_5_4", "child": "DetCCHard_realRank", "via": ["statement"]}
-{"parent": "LosslessCond.theorem_5_5", "child": "DetCCHard_commCost", "via": ["statement"]}
+{"parent": "LosslessCond.theorem_1_1", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.theorem_5_4", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.theorem_5_4", "child": "DetCCHard_realRank", "via": ["solution", "statement"]}
+{"parent": "LosslessCond.theorem_5_5", "child": "DetCCHard_commCost", "via": ["solution", "statement"]}
 {"parent": "LosslessCond_Supplement_multiCost", "child": "LosslessCond_Supplement_MultiProtocol", "via": ["statement"]}
 {"parent": "LosslessCond_domain", "child": "LosslessCond_PartialProtocol", "via": ["statement"]}
 {"parent": "LosslessCond_domainFamily", "child": "LosslessCond_domain", "via": ["statement"]}
@@ -27623,21 +27623,21 @@
 {"parent": "LowErrExt.corollary_6_34", "child": "LowErrExt_IsCoset", "via": ["statement"]}
 {"parent": "LowErrExt.corollary_6_34", "child": "LowErrExt_IsSpread", "via": ["statement"]}
 {"parent": "LowErrExt.corollary_6_34", "child": "LowErrExt_iterDiff", "via": ["statement"]}
-{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_H2", "via": ["statement"]}
-{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_IsBlockSpread", "via": ["statement"]}
-{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_IsCoset", "via": ["statement"]}
-{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_condOn", "via": ["statement"]}
-{"parent": "LowErrExt.lemma_3_30", "child": "FuzzyExtractors_Hamming_Basic", "via": ["statement"]}
-{"parent": "LowErrExt.lemma_3_30", "child": "LowErrExt_IsAffineSource", "via": ["statement"]}
-{"parent": "LowErrExt.lemma_3_30", "child": "LowErrExt_bias", "via": ["statement"]}
+{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_H2", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_IsBlockSpread", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_IsCoset", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.corollary_7_22", "child": "LowErrExt_condOn", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.lemma_3_30", "child": "FuzzyExtractors_Hamming_Basic", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.lemma_3_30", "child": "LowErrExt_IsAffineSource", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.lemma_3_30", "child": "LowErrExt_bias", "via": ["solution", "statement"]}
 {"parent": "LowErrExt.lemma_5_3", "child": "FuzzyExtractors_Hamming_Basic", "via": ["statement"]}
 {"parent": "LowErrExt.lemma_5_3", "child": "LowErrExt_IsAffineSource", "via": ["statement"]}
 {"parent": "LowErrExt.lemma_5_3", "child": "LowErrExt_IsSeededRankCond", "via": ["statement"]}
 {"parent": "LowErrExt.lemma_5_3", "child": "LowErrExt_IsTwoSourceExtractor", "via": ["statement"]}
 {"parent": "LowErrExt.lemma_5_3", "child": "LowErrExt_IsTwoSourceRankExt", "via": ["statement"]}
-{"parent": "LowErrExt.proposition_6_13", "child": "LowErrExt_IsCoset", "via": ["statement"]}
-{"parent": "LowErrExt.proposition_6_13", "child": "LowErrExt_IsSpread", "via": ["statement"]}
-{"parent": "LowErrExt.proposition_6_13", "child": "LowErrExt_condOn", "via": ["statement"]}
+{"parent": "LowErrExt.proposition_6_13", "child": "LowErrExt_IsCoset", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.proposition_6_13", "child": "LowErrExt_IsSpread", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.proposition_6_13", "child": "LowErrExt_condOn", "via": ["solution", "statement"]}
 {"parent": "LowErrExt.proposition_7_12", "child": "LowErrExt_H2", "via": ["statement"]}
 {"parent": "LowErrExt.proposition_7_12", "child": "LowErrExt_ipC", "via": ["statement"]}
 {"parent": "LowErrExt.proposition_7_12", "child": "LowErrExt_iterDiff", "via": ["statement"]}
@@ -27660,10 +27660,10 @@
 {"parent": "LowErrExt.theorem_6_32", "child": "LowErrExt_IsCoset", "via": ["statement"]}
 {"parent": "LowErrExt.theorem_6_32", "child": "LowErrExt_IsSpread", "via": ["statement"]}
 {"parent": "LowErrExt.theorem_6_32", "child": "LowErrExt_iterDiff", "via": ["statement"]}
-{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_H2", "via": ["statement"]}
-{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_IsSpread", "via": ["statement"]}
-{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_ipC", "via": ["statement"]}
-{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_strongBias", "via": ["statement"]}
+{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_H2", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_IsSpread", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_ipC", "via": ["solution", "statement"]}
+{"parent": "LowErrExt.theorem_7_14", "child": "LowErrExt_strongBias", "via": ["solution", "statement"]}
 {"parent": "LowErrExt.theorem_7_5", "child": "LowErrExt_H2", "via": ["statement"]}
 {"parent": "LowErrExt.theorem_7_5", "child": "LowErrExt_IsProductPartition", "via": ["statement"]}
 {"parent": "LowErrExt.theorem_7_5", "child": "LowErrExt_IsProtocol3", "via": ["statement"]}
@@ -28955,18 +28955,18 @@
 {"parent": "Lubbecke2005.SubcolumnPricing.strictly_redundant_not_optimal", "child": "Lubbecke2005_SubcolumnPricing_Columns", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.algorithmD_rounds", "child": "LubyMIS_Derandomized_AlgorithmD", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.algorithmD_rounds", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
-{"parent": "LubyMIS.Derandomized.best_sample_point", "child": "LubyMIS_Derandomized_AlgorithmD", "via": ["statement"]}
-{"parent": "LubyMIS.Derandomized.best_sample_point", "child": "LubyMIS_Derandomized_Basic", "via": ["statement"]}
+{"parent": "LubyMIS.Derandomized.best_sample_point", "child": "LubyMIS_Derandomized_AlgorithmD", "via": ["solution", "statement"]}
+{"parent": "LubyMIS.Derandomized.best_sample_point", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.case1_at_most_16", "child": "LubyMIS_Derandomized_AlgorithmD", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.case1_at_most_16", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.degree_sum_ge_edges", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.eliminated_ge_half_degree_sum", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.lemma1", "child": "LubyMIS_Derandomized_SampleSpace", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.Derandomized.lemma2", "child": "LubyMIS_Derandomized_SampleSpace", "via": ["solution", "statement"]}
-{"parent": "LubyMIS.Derandomized.lemmaC", "child": "LubyMIS_Derandomized_Basic", "via": ["statement"]}
-{"parent": "LubyMIS.Derandomized.lemmaD", "child": "LubyMIS_Derandomized_Basic", "via": ["statement"]}
-{"parent": "LubyMIS.Derandomized.theorem2", "child": "LubyMIS_Derandomized_Basic", "via": ["statement"]}
-{"parent": "LubyMIS.Derandomized.theorem3", "child": "LubyMIS_Derandomized_Basic", "via": ["statement"]}
+{"parent": "LubyMIS.Derandomized.lemmaC", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
+{"parent": "LubyMIS.Derandomized.lemmaD", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
+{"parent": "LubyMIS.Derandomized.theorem2", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
+{"parent": "LubyMIS.Derandomized.theorem3", "child": "LubyMIS_Derandomized_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.MonteCarlo.degree_sum_ge_edges", "child": "LubyMIS_MonteCarlo_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.MonteCarlo.eliminated_ge_half_degree_sum", "child": "LubyMIS_MonteCarlo_Basic", "via": ["solution", "statement"]}
 {"parent": "LubyMIS.MonteCarlo.lemmaA", "child": "LubyMIS_MonteCarlo_Basic", "via": ["solution", "statement"]}

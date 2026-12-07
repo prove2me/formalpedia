@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6a.Thm_GlobalTheory_famCore_exists_aut
 -- name    : GlobalTheory.famCore_exists_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:39:04.594239+00:00
 -- url     : https://prove2.me/theorems/526a0e32-aece-58c8-b75e-0562bb205908

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_08.Thm_WeilConjectures_exists_frobenius_cohomology_poincare_duality
 -- name    : WeilConjectures.exists_frobenius_cohomology_poincare_duality
--- status  : Open
+-- status  : Proved
 -- author  : @emmgaml
 -- created : 2026-11-21T23:44:15.134965+00:00
 -- url     : https://prove2.me/theorems/5508fb9d-9fcb-4fa3-a69c-6cd5b981c38d

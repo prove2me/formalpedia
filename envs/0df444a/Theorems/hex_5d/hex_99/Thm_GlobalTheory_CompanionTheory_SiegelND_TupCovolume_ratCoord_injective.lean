@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_99.Thm_GlobalTheory_CompanionTheory_SiegelND_TupCovolume_ratCoord_injective
 -- name    : GlobalTheory.CompanionTheory.SiegelND.TupCovolume.ratCoord_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:23:43.355488+00:00
 -- url     : https://prove2.me/theorems/5d99baad-1145-5800-b4d9-0a1f005422ea

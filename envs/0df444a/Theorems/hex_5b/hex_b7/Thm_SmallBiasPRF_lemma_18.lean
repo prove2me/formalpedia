@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b7.Thm_SmallBiasPRF_lemma_18
 -- name    : SmallBiasPRF.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:12:27.180507+00:00
 -- url     : https://prove2.me/theorems/5bb7daa8-4d29-491c-9628-43222e455edf

@@ -5576,7 +5576,7 @@
 {"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompProjAnisotropicAnisotropicEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ContinuousResTSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrandT_periodic", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompSymplInclIsotropicInclAnisotropic", "via": ["solution", "statement"]}
@@ -48362,7 +48362,7 @@
 {"parent": "Formalism.CohomologicalDescent.Symmetrization.toSym_surjective", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.Symmetrization.toSym_surjective", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.mem_nablaLTw_letter", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.mem_nablaLTw_letter", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.mem_nablaLTw_letter", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.mem_nablaLTw_letter", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
 {"parent": "Nikodym.Scaffold.norm_emb_intCast_mul", "child": "Nikodym_Construction_Scaffold", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.DiagonalScalarMatrices.frame_lift_cast", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GenCapRepIntertwine", "via": ["solution", "statement"]}
@@ -50265,7 +50265,7 @@
 {"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompProjAnisotropicAnisotropicEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ContinuousResTSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.mixS_indep", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompSymplInclIsotropicInclAnisotropic", "via": ["solution", "statement"]}
@@ -64312,7 +64312,7 @@
 {"parent": "GlobalTheory.TripleDescent.isPullback_tensor", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoinConvBdd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_FreeBallIffOfDimXEqZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
+{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcShift.flow_mem_of_im", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcShift.flow_mem_of_im", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_PrimAn", "via": ["solution", "statement"]}
@@ -91639,13 +91639,13 @@
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IsotropicMahlerBounds_OnlyIsotropic", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IsotropicMahlerBounds_OnlyIsotropic", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IsotropicMahlerBounds_OnlyIsotropic", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_OpenImmersionCompStructureEqGeneric", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MapToUniversalObjectUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelDescentCoefficientField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsFiniteLiftRestrict", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsReducedIsNormalSchemeIsLocallyNoetherianOfSmoo", "via": ["solution", "statement"]}
@@ -91654,8 +91654,8 @@
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapFiniteEtaleSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbelianLocusMap.exists_map_top", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.NetNorms.NetData.Bp_L2N_run", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExtendedPointBaseChange", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.NetNorms.NetData.Bp_L2N_run", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.NetNorms.NetData.Bp_L2N_run", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_NormEuclideanEmbeddingEqNetNorm", "via": ["solution", "statement"]}

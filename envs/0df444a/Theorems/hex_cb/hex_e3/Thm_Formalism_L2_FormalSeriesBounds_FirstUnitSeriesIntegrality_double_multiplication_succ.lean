@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e3.Thm_Formalism_L2_FormalSeriesBounds_FirstUnitSeriesIntegrality_double_multiplication_succ
 -- name    : Formalism.L2.FormalSeriesBounds.FirstUnitSeriesIntegrality.double_multiplication_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:17:36.801053+00:00
 -- url     : https://prove2.me/theorems/cbe39f6c-975f-4f88-9373-f64638820adf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_11.Thm_GlobalTheory_RegCover_exists_common
 -- name    : GlobalTheory.RegCover.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:48:20.055232+00:00
 -- url     : https://prove2.me/theorems/da11e64f-fe31-505c-84d7-23f42b496f19

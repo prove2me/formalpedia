@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_92.Thm_GlobalTheory_Vert_Model_topologicalKrullDim_genFibre
 -- name    : GlobalTheory.Vert.Model.topologicalKrullDim_genFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:45:06.844958+00:00
 -- url     : https://prove2.me/theorems/c592d752-a9da-5483-8350-0f270ca3dbb4

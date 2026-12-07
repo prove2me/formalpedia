@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_36.Thm_FunctorialResolution_EmbeddedResolution_minIndexCard_monomialIterateFromEmpty_stallIndex_eq_zero
 -- name    : FunctorialResolution.EmbeddedResolution.minIndexCard_monomialIterateFromEmpty_stallIndex_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:39:27.148009+00:00
 -- url     : https://prove2.me/theorems/363694a6-f50f-5951-b907-0abeb72d4d9a

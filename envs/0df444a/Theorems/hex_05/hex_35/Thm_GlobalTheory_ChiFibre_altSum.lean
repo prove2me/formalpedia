@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_35.Thm_GlobalTheory_ChiFibre_altSum
 -- name    : GlobalTheory.ChiFibre.altSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:47:05.165872+00:00
 -- url     : https://prove2.me/theorems/0535993d-bcb1-568d-8c93-a876d578179d

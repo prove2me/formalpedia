@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_df.Thm_AgriChain_LandAlloc_aon_reduction
 -- name    : AgriChain.LandAlloc.aon_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:07.254218+00:00
 -- url     : https://prove2.me/theorems/f8dfd783-2bba-4599-ad53-3747007be3a2

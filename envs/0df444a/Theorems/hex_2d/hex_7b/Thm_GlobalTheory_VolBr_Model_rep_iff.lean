@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7b.Thm_GlobalTheory_VolBr_Model_rep_iff
 -- name    : GlobalTheory.VolBr.Model.rep_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:45:26.895756+00:00
 -- url     : https://prove2.me/theorems/2d7bbaf2-72ad-5fff-88b3-c91872dfb7de

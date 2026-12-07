@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4d.Thm_GlobalTheory_TrueGeo_InducedPow_induced_pow
 -- name    : GlobalTheory.TrueGeo.InducedPow.induced_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:42:05.70839+00:00
 -- url     : https://prove2.me/theorems/244d7836-b8eb-50e5-b63f-cabcaf38fc08

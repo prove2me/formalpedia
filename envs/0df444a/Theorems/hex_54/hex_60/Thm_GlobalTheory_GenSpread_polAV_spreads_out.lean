@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_60.Thm_GlobalTheory_GenSpread_polAV_spreads_out
 -- name    : GlobalTheory.GenSpread.polAV_spreads_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:03:07.47032+00:00
 -- url     : https://prove2.me/theorems/5460670c-aaeb-5756-9fdd-8c8b452db5c3

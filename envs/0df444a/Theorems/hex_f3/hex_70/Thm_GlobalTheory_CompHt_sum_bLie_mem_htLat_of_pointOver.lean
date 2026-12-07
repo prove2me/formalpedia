@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_70.Thm_GlobalTheory_CompHt_sum_bLie_mem_htLat_of_pointOver
 -- name    : GlobalTheory.CompHt.sum_bLie_mem_htLat_of_pointOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:54.053344+00:00
 -- url     : https://prove2.me/theorems/f37029a5-1172-5e9b-829d-b29bf0a21b24

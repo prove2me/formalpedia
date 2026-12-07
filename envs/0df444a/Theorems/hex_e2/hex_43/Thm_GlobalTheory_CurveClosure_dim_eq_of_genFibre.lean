@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_43.Thm_GlobalTheory_CurveClosure_dim_eq_of_genFibre
 -- name    : GlobalTheory.CurveClosure.dim_eq_of_genFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:42:43.208901+00:00
 -- url     : https://prove2.me/theorems/e24315e2-d0ff-5af3-9f70-87d784bc305e

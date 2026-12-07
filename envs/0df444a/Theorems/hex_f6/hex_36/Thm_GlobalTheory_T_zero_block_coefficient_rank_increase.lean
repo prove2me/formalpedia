@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_36.Thm_GlobalTheory_T_zero_block_coefficient_rank_increase
 -- name    : GlobalTheory.T.zero_block_coefficient_rank_increase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:41:06.492122+00:00
 -- url     : https://prove2.me/theorems/f63690a9-b8c7-51dd-949e-fa1dead16d48

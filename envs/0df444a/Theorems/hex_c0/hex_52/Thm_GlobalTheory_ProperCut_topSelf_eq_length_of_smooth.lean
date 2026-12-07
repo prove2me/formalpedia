@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_52.Thm_GlobalTheory_ProperCut_topSelf_eq_length_of_smooth
 -- name    : GlobalTheory.ProperCut.topSelf_eq_length_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:45:49.541675+00:00
 -- url     : https://prove2.me/theorems/c05260fd-26d7-5108-a8c7-1b8cfeffe9e3

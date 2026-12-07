@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1e.Thm_GlobalTheory_StdUnn_sch_linear
 -- name    : GlobalTheory.StdUnn.sch_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:09:49.393646+00:00
 -- url     : https://prove2.me/theorems/2a1ee628-0db3-5b42-b275-727d2274405d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_46.Thm_GlobalTheory_T_isotropic_part_rational_characters_adelic_matrices
 -- name    : GlobalTheory.T.isotropic_part_rational_characters_adelic_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:47.138329+00:00
 -- url     : https://prove2.me/theorems/4f4640e5-ccbc-5b7e-ba66-196c8c21a9f1

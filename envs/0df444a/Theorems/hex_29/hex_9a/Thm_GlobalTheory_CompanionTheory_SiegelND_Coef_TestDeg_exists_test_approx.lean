@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9a.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_TestDeg_exists_test_approx
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.TestDeg.exists_test_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:30:36.257075+00:00
 -- url     : https://prove2.me/theorems/299a7998-2916-5b23-9d8a-874bca085d3b

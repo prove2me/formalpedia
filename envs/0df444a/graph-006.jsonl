@@ -57538,7 +57538,7 @@
 {"parent": "EFI1PRS.Uniform.finite_precision_clifford_sampling", "child": "EFI1PRS_Uniform_Generator", "via": ["statement"]}
 {"parent": "EFI1PRS.Uniform.local_prefix_witnesses", "child": "EFI1PRS_Uniform_Generator", "via": ["statement"]}
 {"parent": "EFI1PRS.Uniform.multiple_samples", "child": "EFI1PRS_Uniform_Generator", "via": ["statement"]}
-{"parent": "EFI1PRS.Uniform.quantum_one_time_pad", "child": "EFI1PRS_Uniform_Generator", "via": ["statement"]}
+{"parent": "EFI1PRS.Uniform.quantum_one_time_pad", "child": "EFI1PRS_Uniform_Generator", "via": ["solution", "statement"]}
 {"parent": "EFI1PRS.Uniform.random_start_witnesses", "child": "EFI1PRS_Uniform_Generator", "via": ["statement"]}
 {"parent": "EFI1PRS.Uniform.retained_output_security", "child": "EFI1PRS_Uniform_Generator", "via": ["statement"]}
 {"parent": "EFI1PRS_Uniform_CliffordSampler", "child": "EFI1PRS_Uniform_Windows", "via": ["statement"]}
@@ -93492,18 +93492,18 @@
 {"parent": "ErrAmpOV.Supplement.theorem_3_5", "child": "ErrAmpOV_kOV", "via": ["statement"]}
 {"parent": "ErrAmpOV.Supplement.theorem_4_1", "child": "ErrAmpOV_Supplement_ZPSorts", "via": ["statement"]}
 {"parent": "ErrAmpOV.Supplement.theorem_5_1", "child": "ErrAmpOV_Supplement_BPSorts", "via": ["statement"]}
-{"parent": "ErrAmpOV.fact_2_6", "child": "ErrAmpOV_OV", "via": ["statement"]}
-{"parent": "ErrAmpOV.fact_2_6", "child": "ErrAmpOV_SizeDecides", "via": ["statement"]}
-{"parent": "ErrAmpOV.fact_2_6", "child": "ErrAmpOV_kOV", "via": ["statement"]}
+{"parent": "ErrAmpOV.fact_2_6", "child": "ErrAmpOV_OV", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.fact_2_6", "child": "ErrAmpOV_SizeDecides", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.fact_2_6", "child": "ErrAmpOV_kOV", "via": ["solution", "statement"]}
 {"parent": "ErrAmpOV.fact_2_7", "child": "ErrAmpOV_OV", "via": ["solution", "statement"]}
-{"parent": "ErrAmpOV.hardcode_random_string", "child": "ErrAmpOV_SizeDecides", "via": ["statement"]}
-{"parent": "ErrAmpOV.hardcode_random_string", "child": "ErrAmpOV_ZPDecides", "via": ["statement"]}
-{"parent": "ErrAmpOV.lemma_2_4", "child": "ErrAmpOV_Circuit", "via": ["statement"]}
+{"parent": "ErrAmpOV.hardcode_random_string", "child": "ErrAmpOV_SizeDecides", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.hardcode_random_string", "child": "ErrAmpOV_ZPDecides", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.lemma_2_4", "child": "ErrAmpOV_Circuit", "via": ["solution", "statement"]}
 {"parent": "ErrAmpOV.theorem_2_3", "child": "ErrAmpOV_Circuit", "via": ["statement"]}
-{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_LowDim", "via": ["statement"]}
-{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_OV", "via": ["statement"]}
-{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_SizeDecides", "via": ["statement"]}
-{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_ZPDecides", "via": ["statement"]}
+{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_LowDim", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_OV", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_SizeDecides", "via": ["solution", "statement"]}
+{"parent": "ErrAmpOV.theorem_3_1", "child": "ErrAmpOV_ZPDecides", "via": ["solution", "statement"]}
 {"parent": "ErrAmpOV.theorem_3_2", "child": "ErrAmpOV_LowDim", "via": ["statement"]}
 {"parent": "ErrAmpOV.theorem_3_2", "child": "ErrAmpOV_OV", "via": ["statement"]}
 {"parent": "ErrAmpOV.theorem_3_2", "child": "ErrAmpOV_ZPDecides", "via": ["statement"]}

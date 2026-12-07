@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cd.Thm_QFairEx_theorem_4_5
 -- name    : QFairEx.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T21:24:45.199971+00:00
 -- url     : https://prove2.me/theorems/4fcdfed5-3587-4891-b398-2acec5cef9fa

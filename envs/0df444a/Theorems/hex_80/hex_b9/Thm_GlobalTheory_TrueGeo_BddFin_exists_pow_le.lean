@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b9.Thm_GlobalTheory_TrueGeo_BddFin_exists_pow_le
 -- name    : GlobalTheory.TrueGeo.BddFin.exists_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:47:13.450222+00:00
 -- url     : https://prove2.me/theorems/80b93d17-8510-58da-b1b0-b09aa78a2248

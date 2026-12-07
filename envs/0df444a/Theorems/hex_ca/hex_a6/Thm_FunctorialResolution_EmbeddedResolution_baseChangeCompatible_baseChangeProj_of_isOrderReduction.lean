@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a6.Thm_FunctorialResolution_EmbeddedResolution_baseChangeCompatible_baseChangeProj_of_isOrderReduction
 -- name    : FunctorialResolution.EmbeddedResolution.baseChangeCompatible_baseChangeProj_of_isOrderReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:47:59.655058+00:00
 -- url     : https://prove2.me/theorems/caa653db-9333-56a8-a23b-82ac269e094e

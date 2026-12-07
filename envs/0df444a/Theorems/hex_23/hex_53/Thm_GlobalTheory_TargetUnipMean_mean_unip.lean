@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_53.Thm_GlobalTheory_TargetUnipMean_mean_unip
 -- name    : GlobalTheory.TargetUnipMean.mean_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:14:06.541826+00:00
 -- url     : https://prove2.me/theorems/2353fe00-9e8e-5a55-97a1-2865daf91551

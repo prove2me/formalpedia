@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a9.Thm_GlobalTheory_RegSmooth_isRegularLocalRing_of_isEtaleCompletion
 -- name    : GlobalTheory.RegSmooth.isRegularLocalRing_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:45:37.355487+00:00
 -- url     : https://prove2.me/theorems/a3a9b148-8825-5923-bab7-c215f96fae4c

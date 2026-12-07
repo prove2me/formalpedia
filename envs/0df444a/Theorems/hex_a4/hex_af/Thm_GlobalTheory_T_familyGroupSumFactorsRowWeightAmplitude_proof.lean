@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_af.Thm_GlobalTheory_T_familyGroupSumFactorsRowWeightAmplitude_proof
 -- name    : GlobalTheory.T.familyGroupSumFactorsRowWeightAmplitude_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:12:12.510321+00:00
 -- url     : https://prove2.me/theorems/a4af3285-58ca-5cc2-9d2b-2088ed73a16c

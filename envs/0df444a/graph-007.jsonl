@@ -28429,15 +28429,15 @@
 {"parent": "ExpanderWalkDecode.Main.claim11_average_action", "child": "ExpanderWalkDecode_Main_Decoder", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim12_soft_base_decoder", "child": "ExpanderWalkDecode_Main_Encoding", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim13_vector_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim14_shifted_walk_uniform", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim14_shifted_walk_uniform", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim15_inner_matrix_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim16_forward_variance", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim17_short_block_descent", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim16_forward_variance", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["solution", "statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim17_short_block_descent", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim18_split_walk", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim19_reverse_outer_mixing", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim20_fourth_moment", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim20_fourth_moment", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim21_reverse_descent", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
-{"parent": "ExpanderWalkDecode.Main.claim22_initial_reverse", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["statement"]}
+{"parent": "ExpanderWalkDecode.Main.claim22_initial_reverse", "child": "ExpanderWalkDecode_Main_WideWalk", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim5_reflection_hoeffding", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim6_matrix_eml", "child": "ExpanderWalkDecode_Main_Graphs", "via": ["solution", "statement"]}
 {"parent": "ExpanderWalkDecode.Main.claim7_gradient_step", "child": "ExpanderWalkDecode_Main_Encoding", "via": ["statement"]}
@@ -55655,7 +55655,7 @@
 {"parent": "FRouting.fact_3_3", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
 {"parent": "FRouting.fact_3_3", "child": "WildeQIT_QChannel", "via": ["statement"]}
 {"parent": "FRouting.fact_3_3", "child": "WildeQIT_fidelity", "via": ["statement"]}
-{"parent": "FRouting.fact_3_4", "child": "FRouting_Phi", "via": ["statement"]}
+{"parent": "FRouting.fact_3_4", "child": "FRouting_Phi", "via": ["solution", "statement"]}
 {"parent": "FRouting.lemma_4_2", "child": "FRouting_RoutingStrategy", "via": ["statement"]}
 {"parent": "FRouting.lemma_4_3", "child": "FRouting_RoutingStrategy", "via": ["statement"]}
 {"parent": "FRouting.lemma_4_4", "child": "FRouting_RoutingStrategy", "via": ["statement"]}

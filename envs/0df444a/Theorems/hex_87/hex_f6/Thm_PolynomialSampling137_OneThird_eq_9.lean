@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f6.Thm_PolynomialSampling137_OneThird_eq_9
 -- name    : PolynomialSampling137.OneThird.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T10:26:08.121136+00:00
 -- url     : https://prove2.me/theorems/87f6557a-e4e4-42e6-905a-24bcb2783458

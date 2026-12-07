@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_78.Thm_GlobalTheory_RegSch_EisensteinPairing_pair_regular
 -- name    : GlobalTheory.RegSch.EisensteinPairing.pair_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:05:09.644075+00:00
 -- url     : https://prove2.me/theorems/277822e1-5d2d-5b66-a38c-4e4b51dae3cc

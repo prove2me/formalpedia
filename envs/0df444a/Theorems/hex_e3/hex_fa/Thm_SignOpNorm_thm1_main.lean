@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fa.Thm_SignOpNorm_thm1_main
 -- name    : SignOpNorm.thm1_main
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:56:02.764799+00:00
 -- url     : https://prove2.me/theorems/e3fa2e4c-984d-5671-87d5-668edca1fa13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fe.Thm_PPSLattice_bgg_hom_eval_v2_valid
 -- name    : PPSLattice.bgg_hom_eval_v2_valid
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:01:32.871785+00:00
 -- url     : https://prove2.me/theorems/9efe7b06-9002-40e6-bede-abcde87db821

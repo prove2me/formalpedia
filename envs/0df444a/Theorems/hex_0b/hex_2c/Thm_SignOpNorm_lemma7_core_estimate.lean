@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2c.Thm_SignOpNorm_lemma7_core_estimate
 -- name    : SignOpNorm.lemma7_core_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:21:57.811478+00:00
 -- url     : https://prove2.me/theorems/0b2ca413-a35d-5416-8b8b-2070d8b29dd0

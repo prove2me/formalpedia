@@ -42798,9 +42798,9 @@
 {"parent": "UpperTheory.V.TR.CuspSub.locRep_eq", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_RChar2", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.TR.CuspSub.locRep_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SatakeParametersOfTwist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_PolarisedAVIsoDescendsOfRationalThreeTorsion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_PolarisedAVIsoDescendsOfRationalThreeTorsionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
+{"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.polarisedAVIso_descends_of_rational_threeTorsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_RatTors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JSW.KirFin.mir_eq", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JSW.KirFin.mir_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantAddChar", "via": ["solution", "statement"]}
@@ -83466,7 +83466,7 @@
 {"parent": "GlobalTheory.LKDef.DRel.sh_units", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KottwitzIsogenyClassPointSumCompMulEquiv", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3521", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsCoord.exists_unit_value", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SecCoordBcScaleUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TorsCoord.exists_unit_value", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.TorsCoord.exists_unit_value", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsCoord.exists_unit_value", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsCoord.exists_unit_value", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_WeilIsGrpPullbackIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsCoord.exists_unit_value", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionSectionCoordsThetaTimesRoots", "via": ["solution", "statement"]}
@@ -90879,22 +90879,22 @@
 {"parent": "Formalism.FourierDecayAlt.Final.compact_group_haar_measure_exists", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FinitePointSets", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.compact_group_haar_measure_exists", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FixedPointsGramVector", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.compact_group_haar_measure_exists", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeAction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.LB.pullbackIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionSectionCoordsThetaTimesRoots", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.Descent.freeIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionSectionCoordsThetaTimesRootsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.AbLaw.cechLBBaseChangeIso_hom", "via": ["statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.LB.pullbackIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionSectionCoordsThetaTimesRoots", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.Descent.freeIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionSectionCoordsThetaTimesRootsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torsion_sectionCoords_theta_times_roots", "child": "GlobalTheory.AbLaw.cechLBBaseChangeIso_hom", "via": ["solution", "statement"]}
 {"parent": "OAIQ684E006", "child": "SubexponentialSAT", "via": ["statement"]}
 {"parent": "OAIQ684E006", "child": "OAIQ684E003", "via": ["statement"]}
 {"parent": "OAIQ684E006", "child": "OAIQ684E004", "via": ["statement"]}
@@ -93810,7 +93810,7 @@
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsGenOfTop", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_VRatioGtStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_NuGeIffOfIsActOfOfQkToAkU", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsUniqueThetaConst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_AllDV", "via": ["solution", "statement"]}
@@ -93820,7 +93820,7 @@
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_PrimitiveExpansionThetaPullbackHeisenbergTranslaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuationNonnegIffSpanMultiplicationTranslates", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_TXFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSpan.exists_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_IndefR_TopMult_inf_GinfC_GfC__6d882feb9501", "child": "Formalism_LocalToGlobal_IndefiniteReal_TopMult", "via": ["solution", "statement"]}

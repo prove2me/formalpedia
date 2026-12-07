@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_12.Thm_GlobalTheory_AdTh_SerOne_kernel_eq_shortVal
 -- name    : GlobalTheory.AdTh.SerOne.kernel_eq_shortVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:09:48.404594+00:00
 -- url     : https://prove2.me/theorems/35121606-cbd7-5aa0-bbf4-596dee334e03

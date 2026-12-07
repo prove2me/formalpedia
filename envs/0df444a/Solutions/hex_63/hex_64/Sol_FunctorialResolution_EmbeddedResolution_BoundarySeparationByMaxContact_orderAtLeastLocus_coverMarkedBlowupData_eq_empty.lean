@@ -1,0 +1,615 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.BoundarySeparationByMaxContact.orderAtLeastLocus_coverMarkedBlowupData_eq_empty
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-07T18:50:59.354465+00:00
+-- url     : https://prove2.me/submissions/9a4748f2-73e3-407c-9012-1943d2711070
+
+import Mathlib
+import Definitions.hex_3f.hex_68.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupExistence
+import Definitions.hex_08.hex_c9.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupProperties
+import Definitions.hex_4d.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_ClopenRestriction
+import Definitions.hex_f8.hex_36.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_Saturation
+import Definitions.hex_be.hex_8d.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_StrictTransform
+import Definitions.hex_95.hex_22.Def_Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform
+import Definitions.hex_59.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings
+import Definitions.hex_7b.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheaf
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_30.hex_ad.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_OrderPullback
+import Definitions.hex_03.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafOrderDecrease
+import Definitions.hex_05.hex_63.Def_Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData
+import Definitions.hex_f1.hex_a1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_MaxContactHypersurface
+import Definitions.hex_bb.hex_8a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_MaxContactIdeal
+import Definitions.hex_3b.hex_ce.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedSheaf
+import Definitions.hex_16.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReductionProperties
+import Definitions.hex_cb.hex_b7.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedOrderReduction_OrderReductionAlgorithm
+import Definitions.hex_67.hex_b7.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MarkedBlowupSequenceBoundary
+import Definitions.hex_8f.hex_3c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_TunedMarkedBlowupSeq
+import Definitions.hex_c7.hex_46.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactReduction
+import Definitions.hex_65.hex_3c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BoundarySeparation
+import Definitions.hex_6c.hex_c6.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_DescentHypotheses
+import Definitions.hex_d9.hex_b1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_DerivedAndCoverTriples
+import Definitions.hex_7c.hex_9a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactCoverProperties
+import Definitions.hex_2c.hex_bc.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactHypersurfaceTransform
+import Definitions.hex_d8.hex_82.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_BlowupSequenceData
+import Definitions.hex_48.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IrreducibleComponentsAlongSequence
+import Definitions.hex_c0.hex_78.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_Append
+import Definitions.hex_e5.hex_41.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_ControlledTransform
+import Definitions.hex_cb.hex_02.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence
+import Definitions.hex_c5.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups
+import Definitions.hex_35.hex_47.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_SupportsAlongSequence
+import Definitions.hex_3a.hex_f3.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceTransforms
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_2f.hex_1c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_ChartRing
+import Definitions.hex_6d.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_SmoothRegular
+import Definitions.hex_87.hex_45.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleCoordinates
+import Definitions.hex_be.hex_94.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleChartExistence
+import Definitions.hex_47.hex_94.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_FormallyEtaleCoordinates
+import Definitions.hex_c4.hex_9e.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_JacobianCriterion
+import Definitions.hex_14.hex_fc.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_LocalParameters
+import Definitions.hex_3b.hex_f8.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_SmoothCenterChart
+import Definitions.hex_70.hex_5c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_NoetherianBlowup
+import Definitions.hex_9b.hex_6f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_BlowupSequenceBasic
+import Definitions.hex_8e.hex_7c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_CoordinateSubstitution
+import Definitions.hex_34.hex_69.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_ControlledTransform
+import Definitions.hex_1c.hex_22.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_PolynomialCoordinateExtension
+import Definitions.hex_db.hex_d9.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealEtaleBaseChange
+import Definitions.hex_13.hex_25.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_BlowupChartComputations
+import Definitions.hex_e9.hex_50.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_StrictNormalCrossingsBlowup
+import Definitions.hex_4c.hex_d1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IsoInvariance
+import Definitions.hex_58.hex_d5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_EmptyOrderLocusAfterReduction
+import Theorems.hex_f0.hex_bd.Thm_AlgebraicGeometry_Scheme_IdealSheafData_mem_support_comap
+import Theorems.hex_d3.hex_80.Thm_Derivation_liftToLocalization_algebraMap
+import Theorems.hex_02.hex_df.Thm_Derivation_mapToLocalization_algebraMap
+import Theorems.hex_e4.hex_c9.Thm_FunctorialResolution_Blowup_reesDegreeZeroEquiv_apply
+import Theorems.hex_b4.hex_d3.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_blowupSequence_center
+import Theorems.hex_9e.hex_ed.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_blowupSequence_length
+import Theorems.hex_aa.hex_43.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_blowupSequence_tower
+import Theorems.hex_3f.hex_53.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_discardedUnion_succ
+import Theorems.hex_ea.hex_e3.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_discardedUnion_zero
+import Theorems.hex_7f.hex_47.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_strictTransformIdeal_succ
+import Theorems.hex_ec.hex_5a.Thm_FunctorialResolution_EmbeddedResolution_AffineSpacePrincipalizationData_strictTransformIdeal_zero
+import Theorems.hex_d1.hex_bc.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_controlledTransform_zero
+import Theorems.hex_8a.hex_a3.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_iteratedStrictTransform_succ
+import Theorems.hex_e3.hex_91.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_iteratedStrictTransform_zero
+import Theorems.hex_ae.hex_62.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_blowupMorphism_succ
+import Theorems.hex_b9.hex_cd.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_blowupMorphism_zero
+import Theorems.hex_2b.hex_c6.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_center_succ
+import Theorems.hex_9f.hex_aa.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_center_zero
+import Theorems.hex_14.hex_6e.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_isoObjZero
+import Theorems.hex_8b.hex_37.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_length
+import Theorems.hex_88.hex_9f.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_schemeAt_succ
+import Theorems.hex_33.hex_ba.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_prepend_schemeAt_zero
+import Theorems.hex_b3.hex_05.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_support_iteratedStrictTransform_subset_support
+import Theorems.hex_3d.hex_ce.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_blowupMorphism
+import Theorems.hex_24.hex_76.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_boundary
+import Theorems.hex_8e.hex_c0.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_center
+import Theorems.hex_ce.hex_70.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_ideal
+import Theorems.hex_42.hex_60.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_length
+import Theorems.hex_f4.hex_eb.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_projectionToBase
+import Theorems.hex_d9.hex_9a.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_toBlowupSequenceData
+import Theorems.hex_6b.hex_0e.Thm_FunctorialResolution_EmbeddedResolution_BlowupSequenceData_toMarkedBlowupSequenceData_toSequenceOfBlowups
+import Theorems.hex_55.hex_ef.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_exists_cover_eq_separateAllBoundary_append
+import Theorems.hex_6a.hex_72.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_isLocallyNoetherian_tunedMarkedBlowupSeq_schemeAt
+import Theorems.hex_57.hex_e4.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_isMaxContactHypersurface_balancedTunedSheaf
+import Theorems.hex_bd.hex_59.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_isMaxContactHypersurface_coverMaxContactIdeal
+import Theorems.hex_36.hex_da.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_iteratedStrictTransform_eq_toBlowupSequenceData
+import Theorems.hex_02.hex_10.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_locallyOfFiniteType_projectionToBase_comp
+import Theorems.hex_0b.hex_7d.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_orderAt_coverTriple_ideal_le_mult
+import Theorems.hex_fa.hex_f3.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_smooth_projectionToBase_comp
+import Theorems.hex_60.hex_82.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_coordRingHom_X
+import Theorems.hex_f4.hex_b7.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_ofCoords_map
+import Theorems.hex_18.hex_f6.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_restrictOpens_map
+import Theorems.hex_b7.hex_69.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_algebraMap_X_inl
+import Theorems.hex_65.hex_a4.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_algebraMap_X_inr
+import Theorems.hex_5d.hex_6a.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_basisDerivation_apply
+import Theorems.hex_e6.hex_eb.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_coord_inl
+import Theorems.hex_3b.hex_07.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_coord_inr
+import Theorems.hex_91.hex_0f.Thm_FunctorialResolution_EmbeddedResolution_JacobianCriterion_coordBasis_apply
+import Theorems.hex_b2.hex_62.Thm_FunctorialResolution_EmbeddedResolution_JacobianCriterion_inducedBasis_apply
+import Theorems.hex_d7.hex_09.Thm_FunctorialResolution_EmbeddedResolution_JacobianCriterion_tensorKaehlerBasis_mapBaseChange
+import Theorems.hex_63.hex_1a.Thm_FunctorialResolution_EmbeddedResolution_LowerDimReductionPullback_ideal_derivedTriple
+import Theorems.hex_0b.hex_d1.Thm_FunctorialResolution_EmbeddedResolution_LowerDimReductionPullback_isBalanced_derivedTriple
+import Theorems.hex_79.hex_7a.Thm_FunctorialResolution_EmbeddedResolution_LowerDimReductionPullback_isOrderBoundedByMult_derivedTriple
+import Theorems.hex_ab.hex_45.Thm_FunctorialResolution_EmbeddedResolution_LowerDimReductionPullback_orderAt_ideal_length_le
+import Theorems.hex_4c.hex_26.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_append_ideal
+import Theorems.hex_fc.hex_8d.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_append_length
+import Theorems.hex_da.hex_43.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_append_toBlowupSequenceData
+import Theorems.hex_a9.hex_17.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_append_toMarkedSequence_length
+import Theorems.hex_18.hex_06.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_ofSingleBlowup_length
+import Theorems.hex_22.hex_e7.Thm_FunctorialResolution_EmbeddedResolution_MarkedBlowupSequenceData_ofSingleBlowup_schemeAt_succ
+import Theorems.hex_81.hex_b9.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_SameNontrivialBoundary_append
+import Theorems.hex_1f.hex_5c.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_SameNontrivialBoundary_symm
+import Theorems.hex_2d.hex_b5.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_SameNontrivialBoundary_trans
+import Theorems.hex_0c.hex_89.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_isOrderBoundedByMult_iff
+import Theorems.hex_94.hex_bc.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_baseField
+import Theorems.hex_a8.hex_e1.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_boundary
+import Theorems.hex_1e.hex_05.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_dim
+import Theorems.hex_de.hex_1f.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_ideal
+import Theorems.hex_c3.hex_b2.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_mult
+import Theorems.hex_a3.hex_39.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_scheme
+import Theorems.hex_c1.hex_dc.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_transformAt_structureMorphism
+import Theorems.hex_61.hex_4b.Thm_FunctorialResolution_EmbeddedResolution_MarkedSequenceOfBlowups_toMarkedSequence_lastIdeal
+import Theorems.hex_06.hex_d3.Thm_FunctorialResolution_EmbeddedResolution_MarkedSequenceOfBlowups_toMarkedSequence_toSequenceOfBlowups
+import Theorems.hex_9a.hex_e3.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_baseField
+import Theorems.hex_36.hex_d5.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_boundary
+import Theorems.hex_72.hex_c8.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_dim
+import Theorems.hex_ef.hex_ea.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_ideal
+import Theorems.hex_a0.hex_d6.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_mult
+import Theorems.hex_6f.hex_72.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_scheme
+import Theorems.hex_01.hex_a1.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_coverTriple_structureMorphism
+import Theorems.hex_6a.hex_d4.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_derivedTriple_boundary
+import Theorems.hex_4a.hex_5b.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_derivedTriple_mult
+import Theorems.hex_14.hex_62.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_derivedTriple_scheme
+import Theorems.hex_99.hex_f5.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_derivedTriple_structureMorphism
+import Theorems.hex_9a.hex_1d.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_emptyMarkedSeq_length
+import Theorems.hex_0f.hex_05.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_separateBoundary_zero
+import Theorems.hex_6d.hex_62.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_maxContactPrincipalization_apply
+import Theorems.hex_be.hex_b1.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_dropTrivialBoundary_baseField
+import Theorems.hex_e2.hex_52.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_dropTrivialBoundary_dim
+import Theorems.hex_01.hex_d8.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_dropTrivialBoundary_ideal
+import Theorems.hex_e3.hex_7f.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_dropTrivialBoundary_mult
+import Theorems.hex_62.hex_d2.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_dropTrivialBoundary_scheme
+import Theorems.hex_e8.hex_11.Thm_FunctorialResolution_EmbeddedResolution_MaxContactReduction_dropTrivialBoundary_structureMorphism
+import Theorems.hex_35.hex_20.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationRules_inputLevelData_succ
+import Theorems.hex_16.hex_ac.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationRules_inputLevelData_zero
+import Theorems.hex_82.hex_04.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationRules_nextLevel_maxOrderReduction
+import Theorems.hex_d5.hex_52.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationRules_nextLevel_orderReduction
+import Theorems.hex_49.hex_cd.Thm_FunctorialResolution_EmbeddedResolution_SequenceOfBlowups_nontrivialIndex_zero
+import Theorems.hex_58.hex_0a.Thm_FunctorialResolution_EmbeddedResolution_SequenceOfBlowups_withoutIsoBlowups_center
+import Theorems.hex_c2.hex_f6.Thm_FunctorialResolution_EmbeddedResolution_SequenceOfBlowups_withoutIsoBlowups_length
+import Theorems.hex_fd.hex_47.Thm_FunctorialResolution_EmbeddedResolution_SequenceOfBlowups_withoutIsoBlowups_schemeAt
+import Theorems.hex_7c.hex_e5.Thm_FunctorialResolution_EmbeddedResolution_ambientBlowupSequence_center
+import Theorems.hex_a0.hex_b7.Thm_FunctorialResolution_EmbeddedResolution_ambientBlowupSequence_length
+import Theorems.hex_85.hex_0e.Thm_FunctorialResolution_EmbeddedResolution_coe_complOpensOfIsClosed
+import Theorems.hex_a6.hex_f7.Thm_FunctorialResolution_EmbeddedResolution_coordBlowupSubstMap_appTop_coord
+import Theorems.hex_80.hex_8f.Thm_FunctorialResolution_EmbeddedResolution_coordBlowupSubstMap_comp_affineSpaceFinToSpec
+import Theorems.hex_af.hex_48.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInl_inl
+import Theorems.hex_1a.hex_80.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInl_inr
+import Theorems.hex_5b.hex_9a.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInr_inl
+import Theorems.hex_a3.hex_3a.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInr_inr
+import Theorems.hex_5f.hex_d0.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheafIterate_ideal
+import Theorems.hex_86.hex_e6.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheafIterate_zero
+import Theorems.hex_65.hex_b1.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheaf_ideal
+import Theorems.hex_24.hex_9e.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_boundary
+import Theorems.hex_65.hex_0d.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_center
+import Theorems.hex_13.hex_97.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_ideal
+import Theorems.hex_cf.hex_c4.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_length
+import Theorems.hex_a4.hex_4b.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_projectionToBase
+import Theorems.hex_7f.hex_4e.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_schemeAt
+import Theorems.hex_91.hex_62.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_toBlowupSequenceData_eq
+import Theorems.hex_1c.hex_49.Thm_FunctorialResolution_EmbeddedResolution_emptyMarkedBlowupSequenceData_toMarkedSequence_length
+import Theorems.hex_ab.hex_5a.Thm_FunctorialResolution_EmbeddedResolution_exceptionalIdeal_id
+import Theorems.hex_8c.hex_64.Thm_FunctorialResolution_EmbeddedResolution_idealSheafColon_ideal
+import Theorems.hex_58.hex_ae.Thm_FunctorialResolution_EmbeddedResolution_intersectionIdeal_eq_iSup
+import Theorems.hex_bd.hex_b2.Thm_FunctorialResolution_EmbeddedResolution_isMaxContactHypersurface_iteratedStrictTransform
+import Theorems.hex_f3.hex_6a.Thm_FunctorialResolution_EmbeddedResolution_isMaxContactHypersurface_of_eq_of_eq_of_eq
+import Theorems.hex_ca.hex_55.Thm_FunctorialResolution_EmbeddedResolution_maxContactIdeal_eq_derivIdealSheafIterate
+import Theorems.hex_15.hex_e3.Thm_FunctorialResolution_EmbeddedResolution_mem_orderAtLeastLocus_one_iff
+import Theorems.hex_87.hex_8b.Thm_FunctorialResolution_EmbeddedResolution_orderAtLeastLocus_comap_iso
+import Theorems.hex_7d.hex_1c.Thm_FunctorialResolution_EmbeddedResolution_orderAtLeastLocus_derivIdealSheafIterate
+import Theorems.hex_8f.hex_97.Thm_FunctorialResolution_EmbeddedResolution_preimageOpensIso_hom
+import Theorems.hex_46.hex_a4.Thm_FunctorialResolution_EmbeddedResolution_pullbackCoord_def
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Derivation.liftToLocalization_algebraMap
+attribute [local simp] Derivation.mapToLocalization_algebraMap
+attribute [local simp] FunctorialResolution.Blowup.reesDegreeZeroEquiv_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.blowupSequence_center
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.blowupSequence_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.blowupSequence_tower
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.discardedUnion_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.discardedUnion_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.strictTransformIdeal_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.strictTransformIdeal_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.controlledTransform_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.iteratedStrictTransform_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.iteratedStrictTransform_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_blowupMorphism_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_blowupMorphism_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_center_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_center_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_isoObjZero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_schemeAt_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.prepend_schemeAt_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_blowupMorphism
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_boundary
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_center
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_projectionToBase
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_toBlowupSequenceData
+attribute [local simp] FunctorialResolution.EmbeddedResolution.BlowupSequenceData.toMarkedBlowupSequenceData_toSequenceOfBlowups
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleChart.coordRingHom_X
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleChart.ofCoords_map
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleChart.restrictOpens_map
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.algebraMap_X_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.algebraMap_X_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.basisDerivation_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.coord_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.coord_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.JacobianCriterion.coordBasis_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.JacobianCriterion.inducedBasis_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.JacobianCriterion.tensorKaehlerBasis_mapBaseChange
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.append_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.append_toBlowupSequenceData
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.append_toMarkedSequence_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.ofSingleBlowup_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedBlowupSequenceData.ofSingleBlowup_schemeAt_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_baseField
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_boundary
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_dim
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_mult
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_scheme
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedIdealWithBoundary.transformAt_structureMorphism
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.toMarkedSequence_lastIdeal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.toMarkedSequence_toSequenceOfBlowups
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_baseField
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_boundary
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_dim
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_mult
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_scheme
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverTriple_structureMorphism
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.derivedTriple_boundary
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.derivedTriple_mult
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.derivedTriple_scheme
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.emptyMarkedSeq_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactCoverData.separateBoundary_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.maxContactPrincipalization_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_baseField
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_dim
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_mult
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_scheme
+attribute [local simp] FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_structureMorphism
+attribute [local simp] FunctorialResolution.EmbeddedResolution.PrincipalizationRules.inputLevelData_succ
+attribute [local simp] FunctorialResolution.EmbeddedResolution.PrincipalizationRules.inputLevelData_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.PrincipalizationRules.nextLevel_maxOrderReduction
+attribute [local simp] FunctorialResolution.EmbeddedResolution.PrincipalizationRules.nextLevel_orderReduction
+attribute [local simp] FunctorialResolution.EmbeddedResolution.SequenceOfBlowups.nontrivialIndex_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.SequenceOfBlowups.withoutIsoBlowups_center
+attribute [local simp] FunctorialResolution.EmbeddedResolution.SequenceOfBlowups.withoutIsoBlowups_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.SequenceOfBlowups.withoutIsoBlowups_schemeAt
+attribute [local simp] FunctorialResolution.EmbeddedResolution.ambientBlowupSequence_center
+attribute [local simp] FunctorialResolution.EmbeddedResolution.ambientBlowupSequence_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coe_complOpensOfIsClosed
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordBlowupSubstMap_appTop_coord
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordBlowupSubstMap_comp_affineSpaceFinToSpec
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInl_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInl_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInr_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInr_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.derivIdealSheafIterate_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.derivIdealSheafIterate_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.derivIdealSheaf_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_boundary
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_center
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_projectionToBase
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_schemeAt
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_toBlowupSequenceData_eq
+attribute [local simp] FunctorialResolution.EmbeddedResolution.emptyMarkedBlowupSequenceData_toMarkedSequence_length
+attribute [local simp] FunctorialResolution.EmbeddedResolution.exceptionalIdeal_id
+attribute [local simp] FunctorialResolution.EmbeddedResolution.idealSheafColon_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.intersectionIdeal_eq_iSup
+attribute [local simp] FunctorialResolution.EmbeddedResolution.maxContactIdeal_eq_derivIdealSheafIterate
+attribute [local simp] FunctorialResolution.EmbeddedResolution.preimageOpensIso_hom
+attribute [local simp] FunctorialResolution.EmbeddedResolution.pullbackCoord_def
+
+
+section
+universe u
+open CategoryTheory AlgebraicGeometry
+noncomputable section
+namespace FunctorialResolution.EmbeddedResolution
+namespace BoundarySeparationByMaxContact
+private theorem orderAtLeastLocus_eq_support_maxContactIdeal (k : Type u) [Field k] [CharZero k]
+    {P : Scheme.{u}} (p : P ⟶ Spec (CommRingCat.of k)) [AlgebraicGeometry.Smooth p]
+    [AlgebraicGeometry.LocallyOfFiniteType p] (A : P.IdealSheafData) (m : ℕ) (hm : 1 ≤ m) :
+    orderAtLeastLocus A m = ((maxContactIdeal k p A m).support : Set ↥P) := by
+  have hlt : m - 1 < m := by omega
+  have hd := orderAtLeastLocus_derivIdealSheafIterate k p A (r := m - 1) (m := m) hlt
+  rw [show m - (m - 1) = 1 from by omega] at hd
+  ext x
+  rw [← hd]
+  exact mem_orderAtLeastLocus_one_iff _ x
+private theorem restrictIdeal_eq_comap {X : Scheme.{u}} (D : X.IdealSheafData) (V : X.Opens) :
+    restrictIdeal D V = D.comap V.ι := rfl
+private theorem mem_support_toBlowupSequenceData_iteratedStrictTransform {k : Type u} [Field k]
+    {X : Scheme.{u}} {p : X ⟶ Spec (CommRingCat.of k)} {I : X.IdealSheafData} {m : ℕ}
+    {E : List X.IdealSheafData} (s : MarkedBlowupSequenceData p I m E) (H : X.IdealSheafData) (i : ℕ)
+    (x : ↥(s.obj i))
+    (hx : x ∈ ((MaxContactReduction.iteratedStrictTransform s H i).support : Set ↥(s.obj i))) :
+    x ∈ ((s.toBlowupSequenceData.iteratedStrictTransform i H).support : Set ↥(s.obj i)) := by
+  rw [← iteratedStrictTransform_eq_toBlowupSequenceData s H i]
+  exact hx
+private theorem orderAtLeastLocus_subset_support_of_isMaxContactHypersurface (k : Type u) [Field k]
+    [CharZero k] {P : Scheme.{u}} (p : P ⟶ Spec (CommRingCat.of k))
+    [AlgebraicGeometry.Smooth p] [AlgebraicGeometry.LocallyOfFiniteType p]
+    (A H : P.IdealSheafData) (μ : ℕ) (hμ : 1 ≤ μ)
+    (hH : IsMaxContactHypersurface k p A μ H) :
+    orderAtLeastLocus A μ ⊆ (H.support : Set ↥P) := by
+  intro x hx
+  obtain ⟨U, _, hxU, hcase⟩ := hH x
+  rcases hcase with ⟨hdisj, _⟩ | ⟨_, _, _, hcoord, hmcc⟩
+  · exact absurd hxU (Set.disjoint_left.1 hdisj hx)
+  · have hmc : x ∈ ((maxContactIdeal k p A μ).support : Set ↥P) := by
+      rw [← orderAtLeastLocus_eq_support_maxContactIdeal k p A μ hμ]
+      exact hx
+    have hbase : (U.ι).base (⟨x, hxU⟩ : ↥U) = x := rfl
+    have h1 : (⟨x, hxU⟩ : ↥U) ∈ ((maxContactIdeal k p A μ).comap U.ι).support := by
+      refine AlgebraicGeometry.Scheme.IdealSheafData.mem_support_comap.2 ?_
+      rw [hbase]
+      exact hmc
+    have hle : (H.comap U.ι) ≤ ((maxContactIdeal k p A μ).comap U.ι) := by
+      rw [← restrictIdeal_eq_comap, ← restrictIdeal_eq_comap, hcoord]
+      exact hmcc
+    have h2 : (⟨x, hxU⟩ : ↥U) ∈ (H.comap U.ι).support :=
+      Scheme.IdealSheafData.support_antitone hle h1
+    have h3 := AlgebraicGeometry.Scheme.IdealSheafData.mem_support_comap.1 h2
+    rw [hbase] at h3
+    exact h3
+private theorem orderAtLeastLocus_comap_iso_eq_empty {X Y : Scheme.{u}} (e : X ≅ Y)
+    (J : Y.IdealSheafData) (n : ℕ) (hJ : orderAtLeastLocus J n = ∅) :
+    orderAtLeastLocus (J.comap e.hom) n = ∅ := by
+  rw [orderAtLeastLocus_comap_iso e J n, hJ, Set.preimage_empty]
+private theorem orderAtLeastLocus_eq_empty_of_comap_iso {X Y : Scheme.{u}} (e : X ≅ Y)
+    (J : Y.IdealSheafData) (n : ℕ) (hJ : orderAtLeastLocus (J.comap e.hom) n = ∅) :
+    orderAtLeastLocus J n = ∅ := by
+  rw [orderAtLeastLocus_comap_iso e J n] at hJ
+  have hsurj : ∀ y : ↥Y, ∃ x : ↥X, e.hom x = y := by
+    intro y
+    refine ⟨e.inv y, ?_⟩
+    simp
+  ext y
+  simp only [Set.mem_empty_iff_false, iff_false]
+  intro hy
+  obtain ⟨x, hx⟩ := hsurj y
+  have hmem : x ∈ (⇑e.hom ⁻¹' orderAtLeastLocus J n) := by
+    simp only [Set.mem_preimage, hx]
+    exact hy
+  rw [hJ] at hmem
+  exact hmem
+private theorem orderAtLeastLocus_append_eq_empty {k : Type u} [Field k] {X : Scheme.{u}}
+    {p : X ⟶ Spec (CommRingCat.of k)} {I : X.IdealSheafData} {m : ℕ} {E : List X.IdealSheafData}
+    (s : MarkedBlowupSequenceData p I m E)
+    (t : MarkedBlowupSequenceData (s.proj s.length ≫ p) (s.ideal s.length) m (s.boundary s.length))
+    (hinv : ComapIsoInvariance.{u}) (n : ℕ)
+    (ht : ∀ i : ℕ, i = t.length → orderAtLeastLocus (t.ideal i) n = ∅)
+    (hs : t.length = 0 → ∀ i : ℕ, i = s.length → orderAtLeastLocus (s.ideal i) n = ∅) :
+    orderAtLeastLocus ((s.append t hinv).ideal (s.append t hinv).length) n = ∅ := by
+  have key : ∀ i : ℕ, i = s.length + t.length →
+      orderAtLeastLocus ((s.append t hinv).ideal i) n = ∅ := by
+    rintro i rfl
+    rw [MarkedBlowupSequenceData.append_ideal]
+    rcases Nat.eq_zero_or_pos t.length with hz | hpos
+    · have hle : s.length + t.length ≤ s.length := by omega
+      have hobj : (s.appendToBlowupSequenceData t).obj (s.length + t.length) = s.obj (s.length + t.length) :=
+        MarkedBlowupSequenceData.appendToBlowupSequenceData_schemeAt_of_le_length s t hle
+      rw [MarkedBlowupSequenceData.appendIdeal_of_le_length s t hle]
+      exact orderAtLeastLocus_comap_iso_eq_empty (eqToIso hobj) _ _ (hs hz _ (by omega))
+    · have hgt : s.length < s.length + t.length := by omega
+      have hobj : (s.appendToBlowupSequenceData t).obj (s.length + t.length)
+          = t.obj (s.length + t.length - s.length) :=
+        MarkedBlowupSequenceData.appendToBlowupSequenceData_schemeAt_of_length_lt s t hgt
+      rw [MarkedBlowupSequenceData.appendIdeal_of_length_lt s t hgt]
+      exact orderAtLeastLocus_comap_iso_eq_empty (eqToIso hobj) _ _ (ht _ (by omega))
+  exact key _ (MarkedBlowupSequenceData.append_length s t hinv)
+private theorem orderAtLeastLocus_derivedTriple_ideal_length_eq_empty (hstar : MaxContactCoverProperties.{u}) (P : ℕ → Prop)
+    (A : ℕ → PrincipalizationAssignment.{u}) (B : PrincipalizationAssignment.{u})
+    (hspec : ∀ j : ℕ, IsBoundaryDivisorReduction P j (A j) B)
+    (S : MarkedIdealWithBoundary.{u}) (hSV : S.IsAdmissible) (hmS : 1 ≤ S.mult)
+    (hSO : ∀ x : ↥S.scheme, orderAt S.ideal x ≤ (S.mult : ℕ∞))
+    (s : MarkedBlowupSequenceData S.structMap S.ideal S.mult S.boundary)
+    (hft : AlgebraicGeometry.LocallyOfFiniteType (s.proj s.length ≫ S.structMap))
+    (hsm : AlgebraicGeometry.Smooth (s.proj s.length ≫ S.structMap))
+    (Hc : (s.obj s.length).IdealSheafData)
+    (hHc : @IsMaxContactHypersurface S.base _ (s.obj s.length)
+      (s.proj s.length ≫ S.structMap) hft (s.ideal s.length) S.mult Hc)
+    (keep : ℕ)
+    (hVc : (MaxContactCoverData.derivedTriple S s hft [Hc] keep).IsAdmissible)
+    (hPdim : P (MaxContactCoverData.derivedTriple S s hft [Hc] keep).krullDimSucc)
+    (hN : ∀ i ≤ (MarkedBlowupSequenceData.ofMarkedSequence
+          (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.length,
+        AlgebraicGeometry.IsLocallyNoetherian
+          ((MarkedBlowupSequenceData.ofMarkedSequence
+            (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.obj i)) :
+    ∀ i : ℕ, i = (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)).length →
+      orderAtLeastLocus ((A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)).ideal i)
+        (MaxContactCoverData.derivedTriple S s hft [Hc] keep).mult = ∅ := by
+  rintro i rfl
+  have := hft
+  have := hsm
+  have : CharZero S.base := hSV.charZero
+  have hOB : (MaxContactCoverData.derivedTriple S s hft [Hc] keep).IsOrderBoundedByMult :=
+    LowerDimReductionPullback.isOrderBoundedByMult_derivedTriple hstar S hSV hmS hSO s hft [Hc] keep hVc
+  have hbalanced : (MaxContactCoverData.derivedTriple S s hft [Hc] keep).IsBalanced hVc.locallyOfFiniteType :=
+    LowerDimReductionPullback.isBalanced_derivedTriple hstar S hSV hmS hSO s hft [Hc] keep hVc
+  have hj : 0 < (MaxContactCoverData.derivedTriple S s hft [Hc] keep).boundary.length := by
+    rw [MaxContactCoverData.derivedTriple_boundary]
+    simp
+  obtain ⟨Dv, bv, _, hDvEq, _, hBoundaryOfMem, hBoundaryOfLt, hBoundaryEq, _⟩ :=
+    (hspec 0).shape (MaxContactCoverData.derivedTriple S s hft [Hc] keep) hVc hPdim hOB hbalanced hj
+  have htuned : @IsMaxContactHypersurface S.base _ (s.obj s.length)
+      (s.proj s.length ≫ S.structMap) hft (LowerDimReductionPullback.tunedIdealAtLength S s hft) (tuningExponent S.mult) Hc :=
+    isMaxContactHypersurface_balancedTunedSheaf hstar S.base (s.proj s.length ≫ S.structMap)
+      (s.ideal s.length) S.mult hmS (LowerDimReductionPullback.orderAt_ideal_length_le hstar S hSV hSO s) Hc hHc
+  have hadm2 : @IsMaxContactHypersurface (MaxContactCoverData.derivedTriple S s hft [Hc] keep).base _
+      (MaxContactCoverData.derivedTriple S s hft [Hc] keep).scheme
+      (MaxContactCoverData.derivedTriple S s hft [Hc] keep).structMap hVc.locallyOfFiniteType
+      (MaxContactCoverData.derivedTriple S s hft [Hc] keep).ideal
+      (MaxContactCoverData.derivedTriple S s hft [Hc] keep).mult Hc := by
+    rw [MaxContactCoverData.derivedTriple_mult]
+    exact @isMaxContactHypersurface_of_eq_of_eq_of_eq S.base _ (s.obj s.length)
+      (s.proj s.length ≫ S.structMap)
+      (MaxContactCoverData.derivedTriple S s hft [Hc] keep).structMap hft hVc.locallyOfFiniteType
+      (LowerDimReductionPullback.tunedIdealAtLength S s hft) (MaxContactCoverData.derivedTriple S s hft [Hc] keep).ideal Hc Hc
+      (tuningExponent S.mult)
+      (MaxContactCoverData.derivedTriple_structureMorphism S s hft [Hc] keep).symm
+      (LowerDimReductionPullback.ideal_derivedTriple S s hft [Hc] keep).symm rfl htuned
+  have hordT : ∀ x : ↥(MaxContactCoverData.derivedTriple S s hft [Hc] keep).scheme,
+      orderAt (MaxContactCoverData.derivedTriple S s hft [Hc] keep).ideal x
+        ≤ (((MaxContactCoverData.derivedTriple S s hft [Hc] keep).mult : ℕ) : ℕ∞) :=
+    (MarkedIdealWithBoundary.isOrderBoundedByMult_iff _).1 hOB
+  have : CharZero (MaxContactCoverData.derivedTriple S s hft [Hc] keep).base := hVc.charZero
+  have hftL := locallyOfFiniteType_projectionToBase_comp hstar (MaxContactCoverData.derivedTriple S s hft [Hc] keep)
+    hVc (MarkedBlowupSequenceData.ofMarkedSequence (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)))
+    (MarkedBlowupSequenceData.ofMarkedSequence
+      (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length (le_refl _)
+  have hsmL := smooth_projectionToBase_comp hstar (MaxContactCoverData.derivedTriple S s hft [Hc] keep)
+    hVc (MarkedBlowupSequenceData.ofMarkedSequence (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)))
+    (MarkedBlowupSequenceData.ofMarkedSequence
+      (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length (le_refl _)
+  have hadmL := isMaxContactHypersurface_iteratedStrictTransform hstar
+    (MaxContactCoverData.derivedTriple S s hft [Hc] keep) hVc hordT Hc hadm2
+    (MarkedBlowupSequenceData.ofMarkedSequence (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)))
+    (MarkedBlowupSequenceData.ofMarkedSequence
+      (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length (le_refl _)
+  have hsub1 := @orderAtLeastLocus_subset_support_of_isMaxContactHypersurface
+    (MaxContactCoverData.derivedTriple S s hft [Hc] keep).base _ _ _
+    ((MarkedBlowupSequenceData.ofMarkedSequence (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).proj
+        (MarkedBlowupSequenceData.ofMarkedSequence
+          (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length ≫
+      (MaxContactCoverData.derivedTriple S s hft [Hc] keep).structMap) hsmL hftL
+    ((MarkedBlowupSequenceData.ofMarkedSequence (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).ideal
+      (MarkedBlowupSequenceData.ofMarkedSequence
+        (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length)
+    (MaxContactReduction.iteratedStrictTransform
+      (MarkedBlowupSequenceData.ofMarkedSequence (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))) Hc
+      (MarkedBlowupSequenceData.ofMarkedSequence
+        (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length)
+    (MaxContactCoverData.derivedTriple S s hft [Hc] keep).mult hVc.one_le_mult hadmL
+  have h0 : Dv 0 = Hc.comap (MarkedBlowupSequenceData.ofMarkedSequence
+      (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.isoZero.hom := by
+    rw [hDvEq]
+    rfl
+  have hstep : ∀ tt : ℕ, tt < (MarkedBlowupSequenceData.ofMarkedSequence
+        (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.length →
+      Dv (tt + 1) = Blowup.strictTransform
+          ((MarkedBlowupSequenceData.ofMarkedSequence
+            (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.map tt)
+          ((MarkedBlowupSequenceData.ofMarkedSequence
+            (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.center tt) (Dv tt) ∨
+        Dv (tt + 1) = (Dv tt).comap
+          ((MarkedBlowupSequenceData.ofMarkedSequence
+            (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData.map tt) := by
+    intro tt htt
+    by_cases hb : bv = true ∧ tt = 0
+    · obtain ⟨hb1, hb2⟩ := hb
+      subst hb2
+      exact Or.inr (hBoundaryOfMem hb1).2.2
+    · exact Or.inl (hBoundaryOfLt tt htt hb)
+  have hsub2raw := BlowupSequenceData.support_iteratedStrictTransform_subset_support
+    (MarkedBlowupSequenceData.ofMarkedSequence
+      (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).toBlowupSequenceData hN Hc Dv h0 hstep
+    (MarkedBlowupSequenceData.ofMarkedSequence
+      (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep))).length (le_refl _)
+  ext x
+  simp only [Set.mem_empty_iff_false, iff_false]
+  intro hx
+  have hx2 := mem_support_toBlowupSequenceData_iteratedStrictTransform _ _ _ _ (hsub1 hx)
+  have hmem : x ∈ orderAtLeastLocus (MarkedSequenceOfBlowups.lastIdeal
+        (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)))
+        (MaxContactCoverData.derivedTriple S s hft [Hc] keep).mult ∩
+      (((Dv (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)).length).support) :
+        Set ↥((A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)).schemeAt
+          (A 0 (MaxContactCoverData.derivedTriple S s hft [Hc] keep)).length)) :=
+    ⟨hx, hsub2raw hx2⟩
+  rw [hBoundaryEq] at hmem
+  exact hmem
+end BoundarySeparationByMaxContact
+end FunctorialResolution.EmbeddedResolution
+end
+end
+
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+open FunctorialResolution.EmbeddedResolution.BoundarySeparationByMaxContact
+namespace FunctorialResolution.EmbeddedResolution.BoundarySeparationByMaxContact
+theorem _root_.solution (hstar : MaxContactCoverProperties.{u}) (hinv : ComapIsoInvariance.{u})
+    (P : ℕ → Prop) (hmono : ∀ a b : ℕ, a ≤ b → P b → P a) (A : ℕ → PrincipalizationAssignment.{u})
+    (B : PrincipalizationAssignment.{u}) (hspec : ∀ j : ℕ, IsBoundaryDivisorReduction P j (A j) B)
+    (T : MarkedIdealWithBoundary.{u}) (h : MaxContactFunctoriality.OrderReductionHypotheses P T) :
+    orderAtLeastLocus
+        ((MaxContactCoverData.coverMarkedBlowupData T h.valid hinv (MaxContactFunctoriality.lowerDimensionalFamily A T)).ideal
+          (MaxContactCoverData.coverMarkedBlowupData T h.valid hinv (MaxContactFunctoriality.lowerDimensionalFamily A T)).length)
+        (MaxContactCoverData.tunedMult T) = ∅ := by
+  obtain ⟨hft, hVc, hPdim, hmk, heq, hcs⟩ := exists_cover_eq_separateAllBoundary_append hstar hinv P hmono A B hspec T h
+  have hScV : (MaxContactCoverData.coverTriple T h.valid).IsAdmissible := isAdmissible_coverTriple hstar P T h
+  have hScO := orderAt_coverTriple_ideal_le_mult hstar P T h
+  have hsmS : AlgebraicGeometry.Smooth
+      ((separateAllBoundary T h.valid hinv A).proj (separateAllBoundary T h.valid hinv A).length ≫
+        (MaxContactCoverData.coverTriple T h.valid).structMap) :=
+    smooth_projectionToBase_comp hstar (MaxContactCoverData.coverTriple T h.valid) hScV
+      (separateAllBoundary T h.valid hinv A) (separateAllBoundary T h.valid hinv A).length (le_refl _)
+  have hadm0 : @IsMaxContactHypersurface (MaxContactCoverData.coverTriple T h.valid).base _
+      ((separateAllBoundary T h.valid hinv A).obj (separateAllBoundary T h.valid hinv A).length)
+      ((separateAllBoundary T h.valid hinv A).proj (separateAllBoundary T h.valid hinv A).length ≫
+        (MaxContactCoverData.coverTriple T h.valid).structMap) hft
+      ((separateAllBoundary T h.valid hinv A).ideal (separateAllBoundary T h.valid hinv A).length)
+      (MaxContactCoverData.coverTriple T h.valid).mult
+      (MaxContactReduction.strictTransformAtLength (separateAllBoundary T h.valid hinv A)
+        (MaxContactCoverData.coverMaxContactIdeal T h.valid)) :=
+    isMaxContactHypersurface_iteratedStrictTransform hstar (MaxContactCoverData.coverTriple T h.valid) hScV hScO
+      (MaxContactCoverData.coverMaxContactIdeal T h.valid) (isMaxContactHypersurface_coverMaxContactIdeal hstar P T h)
+      (separateAllBoundary T h.valid hinv A) (separateAllBoundary T h.valid hinv A).length (le_refl _)
+  have hNo : ∀ i ≤ (MarkedBlowupSequenceData.ofMarkedSequence
+        (A 0 (reduceAlongHypersurfaceTriple T h.valid hinv A hft))).toBlowupSequenceData.length,
+      AlgebraicGeometry.IsLocallyNoetherian
+        ((MarkedBlowupSequenceData.ofMarkedSequence
+          (A 0 (reduceAlongHypersurfaceTriple T h.valid hinv A hft))).toBlowupSequenceData.obj i) := by
+    intro i hi
+    exact isLocallyNoetherian_tunedMarkedBlowupSeq_schemeAt hstar (MaxContactCoverData.coverTriple T h.valid) hScV
+      (separateAllBoundary T h.valid hinv A) hft
+      [MaxContactReduction.strictTransformAtLength (separateAllBoundary T h.valid hinv A)
+        (MaxContactCoverData.coverMaxContactIdeal T h.valid)]
+      (MaxContactCoverData.coverTriple T h.valid).boundary.length hVc
+      (A 0 (reduceAlongHypersurfaceTriple T h.valid hinv A hft)) i hi
+  have hlow := orderAtLeastLocus_derivedTriple_ideal_length_eq_empty hstar P A B hspec
+    (MaxContactCoverData.coverTriple T h.valid) hScV hScV.one_le_mult hScO
+    (separateAllBoundary T h.valid hinv A) hft hsmS
+    (MaxContactReduction.strictTransformAtLength (separateAllBoundary T h.valid hinv A)
+      (MaxContactCoverData.coverMaxContactIdeal T h.valid)) hadm0
+    (MaxContactCoverData.coverTriple T h.valid).boundary.length hVc hPdim hNo
+  rw [heq, ← MaxContactCoverData.coverTriple_mult T h.valid]
+  refine orderAtLeastLocus_append_eq_empty (separateAllBoundary T h.valid hinv A)
+    (continuationMarkedData (MaxContactCoverData.coverTriple T h.valid) (separateAllBoundary T h.valid hinv A) hft
+      [MaxContactReduction.strictTransformAtLength (separateAllBoundary T h.valid hinv A)
+        (MaxContactCoverData.coverMaxContactIdeal T h.valid)]
+      (MaxContactCoverData.coverTriple T h.valid).boundary.length
+      (A 0 (reduceAlongHypersurfaceTriple T h.valid hinv A hft)) hmk) hinv
+    (MaxContactCoverData.coverTriple T h.valid).mult ?_ ?_
+  · rintro i rfl
+    refine Eq.trans (hcs (A 0 (reduceAlongHypersurfaceTriple T h.valid hinv A hft)).toSequenceOfBlowups.length
+      (le_refl _)) ?_
+    rw [← MaxContactCoverData.derivedTriple_mult (MaxContactCoverData.coverTriple T h.valid)
+      (separateAllBoundary T h.valid hinv A) hft
+      [MaxContactReduction.strictTransformAtLength (separateAllBoundary T h.valid hinv A)
+        (MaxContactCoverData.coverMaxContactIdeal T h.valid)]
+      (MaxContactCoverData.coverTriple T h.valid).boundary.length]
+    exact hlow _ rfl
+  · intro hz i hi
+    subst hi
+    refine orderAtLeastLocus_eq_empty_of_comap_iso
+      (BlowupSequenceData.ofSequenceOfBlowups (A 0 (reduceAlongHypersurfaceTriple T h.valid hinv A hft)).toSequenceOfBlowups).isoZero
+      _ _ ?_
+    refine Eq.trans (hcs 0 (Nat.zero_le _)) ?_
+    rw [← MaxContactCoverData.derivedTriple_mult (MaxContactCoverData.coverTriple T h.valid)
+      (separateAllBoundary T h.valid hinv A) hft
+      [MaxContactReduction.strictTransformAtLength (separateAllBoundary T h.valid hinv A)
+        (MaxContactCoverData.coverMaxContactIdeal T h.valid)]
+      (MaxContactCoverData.coverTriple T h.valid).boundary.length]
+    exact hlow 0 hz.symm
+end FunctorialResolution.EmbeddedResolution.BoundarySeparationByMaxContact

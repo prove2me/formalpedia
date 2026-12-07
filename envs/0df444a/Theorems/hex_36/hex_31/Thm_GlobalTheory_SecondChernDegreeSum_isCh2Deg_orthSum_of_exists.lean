@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_31.Thm_GlobalTheory_SecondChernDegreeSum_isCh2Deg_orthSum_of_exists
 -- name    : GlobalTheory.SecondChernDegreeSum.isCh2Deg_orthSum_of_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:48:29.919774+00:00
 -- url     : https://prove2.me/theorems/3631c4d1-386d-5469-bbbb-10d36eb236b1

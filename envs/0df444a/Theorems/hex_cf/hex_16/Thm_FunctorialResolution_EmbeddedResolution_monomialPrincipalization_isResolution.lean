@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_16.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalization_isResolution
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalization_isResolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:39:37.053681+00:00
 -- url     : https://prove2.me/theorems/cf160a36-e570-56a1-a7d6-46dcc85c6f32

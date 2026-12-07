@@ -34581,14 +34581,14 @@
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_11", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.lemma_12", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.lemma_13", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_Supplement_LCU", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_10", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["solution", "statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_AdaptiveCircuit", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_GateSets", "via": ["statement"]}
-{"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_AdaptiveCircuit", "via": ["solution", "statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
+{"parent": "ConstOverheadCompile.Main.Supplement.theorem_2", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_3", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.Supplement.theorem_3", "child": "ConstOverheadCompile_Main_Supplement_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "ConstOverheadCompile.Main.decomposition_cnot_h_rotation", "child": "ConstOverheadCompile_Main_GateSets", "via": ["solution", "statement"]}
@@ -37697,8 +37697,8 @@
 {"parent": "CorrBoundsPoly.ExactDegree.eq_3_10", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_2_1", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_2_2", "child": "CorrBoundsPoly_ExactDegree_Filtration", "via": ["statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["solution", "statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.lemma_3_2", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_3", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_3", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.lemma_3_4", "child": "CorrBoundsPoly_ExactDegree_TruncAlg", "via": ["statement"]}

@@ -15312,7 +15312,7 @@
 {"parent": "BirkhoffRestrictedThreeBody.position_bound", "child": "BirkhoffRestrictedThreeBody", "via": ["solution", "statement"]}
 {"parent": "BirkhoffShootingArcs", "child": "BirkhoffShootingCoordinates", "via": ["statement"]}
 {"parent": "BirkhoffShootingCoordinates", "child": "BirkhoffGlobalSection", "via": ["statement"]}
-{"parent": "BirthdayEntropy.Soundness.Supplement.lemma_A_1", "child": "BirthdayEntropy_Soundness_Supplement_Agreement", "via": ["statement"]}
+{"parent": "BirthdayEntropy.Soundness.Supplement.lemma_A_1", "child": "BirthdayEntropy_Soundness_Supplement_Agreement", "via": ["solution", "statement"]}
 {"parent": "BirthdayEntropy.Soundness.Supplement.lemma_A_2", "child": "BirthdayEntropy_Soundness_Supplement_Agreement", "via": ["statement"]}
 {"parent": "BirthdayEntropy.Soundness.Supplement.lemma_A_3", "child": "BirthdayEntropy_Soundness_Supplement_Agreement", "via": ["statement"]}
 {"parent": "BirthdayEntropy.Soundness.Supplement.lemma_A_3", "child": "bernoulliRelativeEntropy", "via": ["statement"]}

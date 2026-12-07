@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_fb.hex_dc.Thm_FunctorialResolution_EmbeddedResolution_isStrongResolution_canonicalAffineResolutionRule
+-- name    : FunctorialResolution.EmbeddedResolution.isStrongResolution_canonicalAffineResolutionRule
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-07T20:44:54.490323+00:00
+-- url     : https://prove2.me/theorems/fbdcde84-18ea-5561-ba48-4c19aaf925f1
+-- title:
+--   Embedded Resolution: is Strong Resolution canonical Affine Resolution Rule
+-- statement:
+--   The Embedded Resolution construction uses the is Strong Resolution canonical Affine Resolution Rule property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/ResolutionOfSingularities/EmbeddedResolution/HironakaTheorem.lean#L26-L67
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/ResolutionOfSingularities/EmbeddedResolution/HironakaTheorem.lean#L26-L67
+
+import Mathlib
+import Definitions.hex_7d.hex_37.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupProper
+import Definitions.hex_fe.hex_90.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossingsClopen
+import Definitions.hex_81.hex_31.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_AffineResolutionConditions
+import Definitions.hex_ef.hex_9c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_AffineCentersOverSingularLocus
+import Definitions.hex_1b.hex_af.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_AffineEmbeddingIntoAffineSpace
+import Definitions.hex_5f.hex_cf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_DiscardedComponents
+import Definitions.hex_5e.hex_3e.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_AffineDetachedConditions
+import Definitions.hex_d7.hex_76.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_AffineSpaceSmooth
+import Definitions.hex_fd.hex_90.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_AffineBoundaryStrictNormalCrossings
+import Definitions.hex_3b.hex_b8.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_EmbeddedStrictTransform
+import Definitions.hex_34.hex_ad.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_SmoothLocusPreimageDense
+import Definitions.hex_0e.hex_6b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_SingularPreimageBoundary
+import Definitions.hex_88.hex_8c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_GlobalResolutionFromAffine
+import Definitions.hex_61.hex_d7.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_PrincipalizationWithRadicalCenters
+import Definitions.hex_ba.hex_be.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_StrongResolution
+import Definitions.hex_97.hex_19.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_ClosedEmbeddingsIntoAffineSpace
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_c5.hex_11.Def_Development_ResolutionOfSingularities_EmbeddedResolution_HironakaTheorem
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+
+theorem FunctorialResolution.EmbeddedResolution.isStrongResolution_canonicalAffineResolutionRule (k : Type u) [Field k] [CharZero k] (Y : Scheme.{u})
+    (p : Y ⟶ Spec (CommRingCat.of k)) [AlgebraicGeometry.IsAffine Y]
+    [AlgebraicGeometry.IsReduced Y] [AlgebraicGeometry.LocallyOfFiniteType p]
+    [AlgebraicGeometry.QuasiCompact p] :
+    IsStrongResolution k Y p (canonicalAffineResolutionRule k Y p) := by sorry

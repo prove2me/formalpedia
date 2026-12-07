@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f3.Thm_GlobalTheory_FamilyNormRational_squaredGroupSum_classDoubleCoset_eq_rowWeight
 -- name    : GlobalTheory.FamilyNormRational.squaredGroupSum_classDoubleCoset_eq_rowWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:09:29.4284+00:00
 -- url     : https://prove2.me/theorems/eef3923b-8167-53f3-a774-84ceeed981b7

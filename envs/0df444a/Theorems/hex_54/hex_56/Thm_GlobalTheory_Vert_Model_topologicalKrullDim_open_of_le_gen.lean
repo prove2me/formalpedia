@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_56.Thm_GlobalTheory_Vert_Model_topologicalKrullDim_open_of_le_gen
 -- name    : GlobalTheory.Vert.Model.topologicalKrullDim_open_of_le_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:46:28.506566+00:00
 -- url     : https://prove2.me/theorems/5456daf3-06ae-5764-a813-daddb55c48f4

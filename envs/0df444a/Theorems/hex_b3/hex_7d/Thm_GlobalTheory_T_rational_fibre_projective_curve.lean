@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7d.Thm_GlobalTheory_T_rational_fibre_projective_curve
 -- name    : GlobalTheory.T.rational_fibre_projective_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:48:14.919666+00:00
 -- url     : https://prove2.me/theorems/b37dbb36-7f48-5268-8432-c1f8a565b7df

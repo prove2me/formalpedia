@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a0.Thm_GlobalTheory_StdUnn_PolesModel_summable_spherical
 -- name    : GlobalTheory.StdUnn.PolesModel.summable_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:52:38.371819+00:00
 -- url     : https://prove2.me/theorems/e0a0fe0d-b5bc-50fe-a90f-256666251b88

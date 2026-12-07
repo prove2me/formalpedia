@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a3.Thm_QIPCPQMA_lemma_8_8
 -- name    : QIPCPQMA.lemma_8_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:21.09434+00:00
 -- url     : https://prove2.me/theorems/e5a30310-650b-5d23-a344-509a2a451105

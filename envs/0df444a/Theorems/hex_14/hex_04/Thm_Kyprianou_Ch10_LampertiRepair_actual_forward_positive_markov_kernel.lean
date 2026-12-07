@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_04.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_positive_markov_kernel
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_positive_markov_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:00:52.031384+00:00
 -- url     : https://prove2.me/theorems/1404b613-6fea-516f-ba0e-3f1e683b319c

@@ -11540,8 +11540,8 @@
 {"parent": "Hlawka320.strongSlice1g35", "child": "HlawkaSchatten_DiagonalConstruction_Localization", "via": ["solution", "statement"]}
 {"parent": "Hlawka320.strongSlice1g35", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.TwoVariable.regEqualLContinued_eq_integral", "child": "Carlson_TwoVariable_ParameterSymmetry", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.TwoVariable.regEqualLContinued_eq_integral", "child": "Carlson_TwoVariable_LQuadratic", "via": ["solution", "statement"]}
@@ -54884,7 +54884,7 @@
 {"parent": "GlobalTheory.LocalFieldIso.continuous_iso_keeps_valuation", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BrauerDegreeZero_fefd58e19a2fa426", "via": ["solution", "statement"]}
 {"parent": "Hlawka330.b2s1g6", "child": "HlawkaSchatten_DiagonalConstruction_Localization", "via": ["solution", "statement"]}
 {"parent": "Hlawka330.b2s1g6", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.main", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.main", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.main", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IntegrableMonomialMulConjComplexGaussian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}

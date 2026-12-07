@@ -90063,17 +90063,17 @@
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_Coefficients", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_Pullback", "via": ["statement"]}
 {"parent": "WeilConjectures.Etale.exists_isPerfPair_frob_pairing", "child": "WeilConjectures_Etale_WeilData", "via": ["solution", "statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Cohomology", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_ConstantPullback", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_ExactPullback", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_FiniteCoefficients", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Functoriality", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Sites", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Schemes_GeneralFrobenius", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_BaseChange", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_Coefficients", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_Pullback", "via": ["statement"]}
-{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_WeilData", "via": ["statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Cohomology", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_ConstantPullback", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_ExactPullback", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_FiniteCoefficients", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Functoriality", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Etale_Sites", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "FiniteFields_Schemes_GeneralFrobenius", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_BaseChange", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_Coefficients", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_Pullback", "via": ["solution", "statement"]}
+{"parent": "WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob", "child": "WeilConjectures_Etale_WeilData", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.deligne_cohomology_package_core", "child": "WeilConjectures.deligne_cohomology_realization", "via": ["solution"]}
 {"parent": "WeilConjectures.deligne_cohomology_package_core", "child": "WeilConjectures_projectiveSpace", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.deligne_cohomology_package_core", "child": "WeilConjectures_zetaFunction", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f8.Thm_Kyprianou_Ch10_LampertiRepair_strict_negative_clock_on_observed_paths
 -- name    : Kyprianou.Ch10.LampertiRepair.strict_negative_clock_on_observed_paths
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T12:41:52.443463+00:00
 -- url     : https://prove2.me/theorems/fff88784-880a-5017-9815-df07e1157fc3

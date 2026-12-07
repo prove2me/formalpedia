@@ -85315,7 +85315,7 @@
 {"parent": "PositivityTheory.Rg.Rsw.L.LGenK.finEmb_sigR", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rsw.L.LGenK.finEmb_sigR", "child": "GlobalTheory.SmGL.IsSmoothChar.comp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rsw.L.LGenK.finEmb_sigR", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemStabLocStdLatticeIffHtFinEqOne", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.StdUnn.mem_GQ_of_hypDec", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.StdUnn.mem_GQ_of_hypDec", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdUnn.mem_GQ_of_hypDec", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HalfData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdUnn.mem_GQ_of_hypDec", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StandardUnitaryChartWeylElementRational", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StdUnn.mem_GQ_of_hypDec", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece", "via": ["solution", "statement"]}
@@ -85511,7 +85511,7 @@
 {"parent": "PositivityTheory.KRealA.onePlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNontrivialLiftModule", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KRealA.onePlace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_KRealAsmOne", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KRealA.onePlace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLM", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.KRealA.onePlace", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
+{"parent": "PositivityTheory.KRealA.onePlace", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CentralLine.bF_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DblCol", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CentralLine.bF_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CentralLine.bF_add", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
@@ -89826,11 +89826,11 @@
 {"parent": "GlobalTheory.ThetaDens.contDiff_of_tendstoUniformly_words", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaDens.contDiff_of_tendstoUniformly_words", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SobContId", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_CoefFacts", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.GS.hcc", "via": ["statement"]}
+{"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.GS.hcc", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "CompanionTheory_AutomorphicTheory_BesselSmoothness_BesselSmoothOf", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_EqShift", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "CompanionTheory_AutomorphicTheory_SchurLimitBounds_ZuckermanDuality_Assemble", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["statement"]}
+{"parent": "CompanionTheory.WaveGrid.Coef.kfin_ffkb", "child": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.NInt.base", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MetaplecticScalarDeriv.main", "child": "UpperTheory.Reformulated.B.SelectionLemmas.main", "via": ["statement"]}
 {"parent": "GlobalTheory.MetaplecticScalarDeriv.main", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_RealMetaplecticRepresentation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MetaplecticScalarDeriv.main", "child": "GlobalTheory.LatticeBoundedAction.main", "via": ["statement"]}
@@ -96822,10 +96822,10 @@
 {"parent": "GlobalTheory.CompanionTheory.GoodHerm.isCompact_integral_hermitian", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GoodHerm.isCompact_integral_hermitian", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicLocalCompactness_AdeleLC", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GoodHerm.isCompact_integral_hermitian", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_CProps", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HalfData", "via": ["statement"]}
-{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["statement"]}
-{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece", "via": ["statement"]}
-{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchrodingerFunctionLinearThetaFunctions", "via": ["statement"]}
+{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HalfData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.StdUnn.sch_linear", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchrodingerFunctionLinearThetaFunctions", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixTrivialOffInertPlaceUnitaryAtPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InLat2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixTrivialOffInertPlaceUnitaryAtPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AntiCols", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixTrivialOffInertPlaceUnitaryAtPlace", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceLocalFieldDataExists", "via": ["statement"]}

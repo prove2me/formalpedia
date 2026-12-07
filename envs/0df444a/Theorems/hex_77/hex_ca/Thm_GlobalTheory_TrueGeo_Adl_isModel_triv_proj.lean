@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ca.Thm_GlobalTheory_TrueGeo_Adl_isModel_triv_proj
 -- name    : GlobalTheory.TrueGeo.Adl.isModel_triv_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:37:50.650183+00:00
 -- url     : https://prove2.me/theorems/77cab03d-4ffc-500d-bdf6-0ace67cc771d

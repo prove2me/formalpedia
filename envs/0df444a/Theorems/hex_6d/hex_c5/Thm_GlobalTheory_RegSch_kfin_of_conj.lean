@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c5.Thm_GlobalTheory_RegSch_kfin_of_conj
 -- name    : GlobalTheory.RegSch.kfin_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:03.4055+00:00
 -- url     : https://prove2.me/theorems/6dc5d674-8486-5730-9ad0-58352cab40fb

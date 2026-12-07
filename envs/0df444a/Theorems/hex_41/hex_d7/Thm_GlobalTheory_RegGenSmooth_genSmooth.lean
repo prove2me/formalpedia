@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d7.Thm_GlobalTheory_RegGenSmooth_genSmooth
 -- name    : GlobalTheory.RegGenSmooth.genSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:40:52.189063+00:00
 -- url     : https://prove2.me/theorems/41d77b62-92da-5bbb-82ed-efc7084c362d

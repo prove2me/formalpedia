@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_39.Thm_MindUpload_RewardSwitch_latestRewardBlockIsOptimal
 -- name    : MindUpload.RewardSwitch.latestRewardBlockIsOptimal
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T16:32:37.666396+00:00
 -- url     : https://prove2.me/theorems/783991e0-b050-5b65-9ce0-435bd44e8d02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b3.Thm_GlobalTheory_TrueGeo_CutModel_one_le_cutOrd_iff
 -- name    : GlobalTheory.TrueGeo.CutModel.one_le_cutOrd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:42:02.554747+00:00
 -- url     : https://prove2.me/theorems/87b3dd6b-7883-5581-a981-06f887e8ec16

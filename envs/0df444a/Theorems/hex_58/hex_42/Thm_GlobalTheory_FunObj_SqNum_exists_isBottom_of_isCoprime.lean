@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_42.Thm_GlobalTheory_FunObj_SqNum_exists_isBottom_of_isCoprime
 -- name    : GlobalTheory.FunObj.SqNum.exists_isBottom_of_isCoprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:18:13.982722+00:00
 -- url     : https://prove2.me/theorems/58420e56-efdf-55ca-a0b6-a17e442acbe8

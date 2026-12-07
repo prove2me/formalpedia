@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2f.Thm_GlobalTheory_T_dimension_of_dominant_flat_cover
 -- name    : GlobalTheory.T.dimension_of_dominant_flat_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:46:03.453692+00:00
 -- url     : https://prove2.me/theorems/3c2fbfb0-a2ca-5a89-a4c4-1f541b9d5fb2

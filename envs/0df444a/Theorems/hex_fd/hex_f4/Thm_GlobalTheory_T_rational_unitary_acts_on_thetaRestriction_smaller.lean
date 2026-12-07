@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f4.Thm_GlobalTheory_T_rational_unitary_acts_on_thetaRestriction_smaller
 -- name    : GlobalTheory.T.rational_unitary_acts_on_thetaRestriction_smaller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:53.141349+00:00
 -- url     : https://prove2.me/theorems/fdf49b3a-8122-5221-805a-bc629a625cd2

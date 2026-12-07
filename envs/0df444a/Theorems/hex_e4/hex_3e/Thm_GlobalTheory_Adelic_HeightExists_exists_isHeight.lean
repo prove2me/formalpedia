@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3e.Thm_GlobalTheory_Adelic_HeightExists_exists_isHeight
 -- name    : GlobalTheory.Adelic.HeightExists.exists_isHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:44:55.386005+00:00
 -- url     : https://prove2.me/theorems/e43e74f8-920d-5653-9b56-50fe3f4975a5

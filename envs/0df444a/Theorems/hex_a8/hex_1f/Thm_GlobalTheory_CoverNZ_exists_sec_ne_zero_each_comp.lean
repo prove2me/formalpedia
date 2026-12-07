@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1f.Thm_GlobalTheory_CoverNZ_exists_sec_ne_zero_each_comp
 -- name    : GlobalTheory.CoverNZ.exists_sec_ne_zero_each_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:52:24.2135+00:00
 -- url     : https://prove2.me/theorems/a81f161a-e586-5a1b-9ff2-8df84e36ac12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f9.Thm_QIPCPQMA_lemma_9_6
 -- name    : QIPCPQMA.lemma_9_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:21.542641+00:00
 -- url     : https://prove2.me/theorems/baf9aad9-a496-5d68-9c15-9915883fde4c

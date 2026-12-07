@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0d.Thm_SmallBiasPRF_lemma_10
 -- name    : SmallBiasPRF.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:11:40.511687+00:00
 -- url     : https://prove2.me/theorems/d80d7295-9251-4a3f-b818-2494171792c6

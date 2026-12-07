@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ae.Thm_GlobalTheory_ratFibre_isProjCurve
 -- name    : GlobalTheory.ratFibre.isProjCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:45:31.330539+00:00
 -- url     : https://prove2.me/theorems/47aec21b-3bd3-5246-ac8b-dc3371089ce9

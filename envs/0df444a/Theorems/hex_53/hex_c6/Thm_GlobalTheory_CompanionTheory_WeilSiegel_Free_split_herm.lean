@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c6.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_split_herm
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.split_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:43:40.218169+00:00
 -- url     : https://prove2.me/theorems/53c63b7b-eb2d-56e8-84d6-915491b9b75a

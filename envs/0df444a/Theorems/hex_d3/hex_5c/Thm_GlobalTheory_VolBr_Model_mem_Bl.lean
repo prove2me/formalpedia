@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5c.Thm_GlobalTheory_VolBr_Model_mem_Bl
 -- name    : GlobalTheory.VolBr.Model.mem_Bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:45:18.858074+00:00
 -- url     : https://prove2.me/theorems/d35cae78-3eee-5e68-9af7-6f61c7ef152e

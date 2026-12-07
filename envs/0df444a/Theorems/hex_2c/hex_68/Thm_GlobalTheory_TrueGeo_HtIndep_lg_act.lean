@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_68.Thm_GlobalTheory_TrueGeo_HtIndep_lg_act
 -- name    : GlobalTheory.TrueGeo.HtIndep.lg_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:48:14.059265+00:00
 -- url     : https://prove2.me/theorems/2c680077-feeb-5081-981d-6d02aaebd86b

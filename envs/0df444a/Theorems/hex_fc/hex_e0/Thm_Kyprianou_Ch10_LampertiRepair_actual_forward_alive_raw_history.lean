@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e0.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_alive_raw_history
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_alive_raw_history
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T16:22:54.786149+00:00
 -- url     : https://prove2.me/theorems/fce0f7d0-a168-5142-a439-34749ec1a2ab

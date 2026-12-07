@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_fd.Thm_GlobalTheory_AdjFlag_isFlagCh2_eq_of_adjacent
 -- name    : GlobalTheory.AdjFlag.isFlagCh2_eq_of_adjacent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:45:07.208495+00:00
 -- url     : https://prove2.me/theorems/defd9907-3e98-555c-a311-593fc4e35e53

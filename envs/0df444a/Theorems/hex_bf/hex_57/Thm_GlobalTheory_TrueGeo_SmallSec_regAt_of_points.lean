@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_57.Thm_GlobalTheory_TrueGeo_SmallSec_regAt_of_points
 -- name    : GlobalTheory.TrueGeo.SmallSec.regAt_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:24.927848+00:00
 -- url     : https://prove2.me/theorems/bf57436f-a051-5a9a-935a-54c47b516ea7

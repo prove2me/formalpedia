@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_03.Thm_SignOpNorm_prop9_k1
 -- name    : SignOpNorm.prop9_k1
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:24:33.001848+00:00
 -- url     : https://prove2.me/theorems/a30339e6-07de-59b4-9c83-6501a619bda8

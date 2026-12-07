@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_56.Thm_SignOpNorm_thm1_case_k1
 -- name    : SignOpNorm.thm1_case_k1
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:41:55.784409+00:00
 -- url     : https://prove2.me/theorems/e056da51-dde3-5ab2-835c-ccd18fdb81ab

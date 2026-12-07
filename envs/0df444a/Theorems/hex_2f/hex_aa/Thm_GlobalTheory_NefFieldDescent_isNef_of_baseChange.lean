@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_aa.Thm_GlobalTheory_NefFieldDescent_isNef_of_baseChange
 -- name    : GlobalTheory.NefFieldDescent.isNef_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:42:51.06766+00:00
 -- url     : https://prove2.me/theorems/2faac4fd-9fd0-50f0-afd9-0fa3a7fd5182

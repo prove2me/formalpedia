@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b0.Thm_GlobalTheory_Unfold_TermLocal_local_data_of_term
 -- name    : GlobalTheory.Unfold.TermLocal.local_data_of_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:53.85308+00:00
 -- url     : https://prove2.me/theorems/c1b0f776-3182-5861-9f2a-523d89830cfc

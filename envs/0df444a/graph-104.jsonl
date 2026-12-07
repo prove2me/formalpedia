@@ -66253,7 +66253,7 @@
 {"parent": "GlobalTheory.JointHarm.Sph.gram", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IwasawaDecompComplexifiedMaxCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JointHarm.Sph.gram", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LowestWeightMatrixCoefficientDependsOnWeight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JointHarm.Sph.gram", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.round_locP_congr", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.round_locP_congr", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.round_locP_congr", "child": "Formalism_LocalToGlobal_Columns_AdjointFrobeniusPreservesRamified", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.round_locP_congr", "child": "Formalism_LocalToGlobal_Columns_BtExistsSmulLeOfFg", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.round_locP_congr", "child": "Formalism_LocalToGlobal_Columns_AtTOwedS", "via": ["solution", "statement"]}
@@ -81125,11 +81125,11 @@
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsEquivStdSymp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FullLevelObjectPullbackExistsAndFull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelPullbackIdCompCancel", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabMapOfIsProperOfLbIsoLam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_InjectiveOfApplyEqGenericPoint", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverIffLocallyOfFiniteTypeAndExistsIsAmpl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_Direct", "via": ["solution", "statement"]}
@@ -81152,14 +81152,14 @@
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_Rigidity", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FullObjectOfGenericFibreDvr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_PrecompleteBases_PsbLb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.siegClause_of_famCore", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.siegClause_of_famCore", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PlacesOkOfModEqOne", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitsCOfModEqOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PlacesOkOfModEqOne", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CompletelySplitPrimeHostPlaceProperties", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PlacesOkOfModEqOne", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsAuxiliaryHeckeCharacter", "via": ["statement"]}

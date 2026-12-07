@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c4.Thm_FunctorialResolution_EmbeddedResolution_monomialInvariant_blowupTripleAtCenterIdeal_lt
 -- name    : FunctorialResolution.EmbeddedResolution.monomialInvariant_blowupTripleAtCenterIdeal_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:37:52.063781+00:00
 -- url     : https://prove2.me/theorems/6ec4e3b5-87c9-5b33-ad79-5d7c33321ce6

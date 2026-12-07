@@ -39649,12 +39649,12 @@
 {"parent": "WICanon.claim_2_12", "child": "WICanon_ProtocolProps", "via": ["statement"]}
 {"parent": "WICanon.claim_2_12", "child": "WICanon_Soundness", "via": ["statement"]}
 {"parent": "WICanon.claim_2_12", "child": "WICanon_WitnessIndist", "via": ["statement"]}
-{"parent": "WICanon.claim_3_14", "child": "WICanon_Law", "via": ["statement"]}
-{"parent": "WICanon.claim_3_14", "child": "WICanon_NextBit", "via": ["statement"]}
+{"parent": "WICanon.claim_3_14", "child": "WICanon_Law", "via": ["solution", "statement"]}
+{"parent": "WICanon.claim_3_14", "child": "WICanon_NextBit", "via": ["solution", "statement"]}
 {"parent": "WICanon.claim_3_15", "child": "QAlgorithms_ClassicalStringComputability", "via": ["statement"]}
-{"parent": "WICanon.claim_3_15", "child": "QiOPoQ_UPPT", "via": ["statement"]}
-{"parent": "WICanon.claim_3_15", "child": "WICanon_Law", "via": ["statement"]}
-{"parent": "WICanon.claim_3_15", "child": "WICanon_NextBit", "via": ["statement"]}
+{"parent": "WICanon.claim_3_15", "child": "QiOPoQ_UPPT", "via": ["solution", "statement"]}
+{"parent": "WICanon.claim_3_15", "child": "WICanon_Law", "via": ["solution", "statement"]}
+{"parent": "WICanon.claim_3_15", "child": "WICanon_NextBit", "via": ["solution", "statement"]}
 {"parent": "WICanon.claim_3_9", "child": "QAlgorithms_ClassicalStringComputability", "via": ["statement"]}
 {"parent": "WICanon.claim_3_9", "child": "WICanon_Law", "via": ["statement"]}
 {"parent": "WICanon.claim_3_9", "child": "WICanon_NextBit", "via": ["statement"]}

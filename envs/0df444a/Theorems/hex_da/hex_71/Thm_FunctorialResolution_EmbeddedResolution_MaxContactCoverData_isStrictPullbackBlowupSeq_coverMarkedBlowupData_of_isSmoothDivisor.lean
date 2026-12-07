@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_71.Thm_FunctorialResolution_EmbeddedResolution_MaxContactCoverData_isStrictPullbackBlowupSeq_coverMarkedBlowupData_of_isSmoothDivisor
 -- name    : FunctorialResolution.EmbeddedResolution.MaxContactCoverData.isStrictPullbackBlowupSeq_coverMarkedBlowupData_of_isSmoothDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:34:43.207657+00:00
 -- url     : https://prove2.me/theorems/da7188db-33d6-53ba-81ea-426b48debfdb

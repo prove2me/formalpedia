@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_e8.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BranchingHypothesesGridParametersLargeScale
+-- name    : Development_AbelianVarietyTheory_Proofs_TwistedOperators_BranchingHypothesesGridParametersLargeScale
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-07T21:30:07.548394+00:00
+-- url     : https://prove2.me/theorems/e8a7d25b-438b-58c8-a2da-a27f1132fa2f
+-- title:
+--   Branching Hypotheses Grid Parameters Large Scale
+-- statement:
+--   Definitions and structural lemmas for Branching Hypotheses Grid Parameters Large Scale, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BranchingHypothesesGridParametersLargeScale.lean
+
+import Mathlib
+import Definitions.hex_f6.hex_16.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_DepthPays
+import Definitions.hex_72.hex_d9.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ProjExists
+import Definitions.hex_66.hex_fe.Def_Development_AbelianVarietyTheory_Definitions_Foundations_StrictInterlaceIffDescEnum
+import Definitions.hex_41.hex_2c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LeastSplitAuxiliaryPrimeThetaChainSpec
+import Definitions.hex_3c.hex_27.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSignsMatchBranchingCoordinateEquivStatement
+import Definitions.hex_62.hex_67.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CardMinusSignsHalfOfEvenStatement
+import Definitions.hex_46.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HarishChandraParamOfEvenStatement
+import Definitions.hex_ba.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InterlacedSignedParametersStatement
+import Definitions.hex_ce.hex_69.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsInterlacedSubSingleOfSpreadStatement
+import Definitions.hex_40.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParametersSeparatedByOneStatement
+import Definitions.hex_a2.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParametersSpacingAndGapStatement
+import Definitions.hex_81.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SignedParametersBoundedStatement
+import Definitions.hex_49.hex_19.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ChiGridNumericalDataRealPlaceGapSizeBoundsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.L2.DIV
+open IsDedekindDomain NumberField MeasureTheory GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.Grow
+open GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup (coefPlus Cols SizeRows)
+open GlobalTheory.ChainFr GlobalTheory.SepRows GlobalTheory.SepPer Matrix
+open scoped TensorProduct InnerProductSpace
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.SepPer
+end GlobalTheory.SepPer
+
+

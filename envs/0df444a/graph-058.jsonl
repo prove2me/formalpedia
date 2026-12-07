@@ -6953,19 +6953,19 @@
 {"parent": "GlobalTheory.CompanionTheory.FlatChartP.flat_of_etale_poly", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsChartFromCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FlatChartP.flat_of_etale_poly", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsEtaleLiftOfSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FlatChartP.flat_of_etale_poly", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsDpOfCompOnGens", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittHyperbolicAnisotropicCommuteLevi", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsNormaliseMeanSquareOfCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompProjAnisotropicAnisotropicEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ContinuousResTSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompSymplInclIsotropicInclAnisotropic", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_TiedBessel", "via": ["statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittHyperbolicAnisotropicCommuteLevi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsNormaliseMeanSquareOfCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompProjAnisotropicAnisotropicEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ContinuousResTSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompSymplInclIsotropicInclAnisotropic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixS", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_TiedBessel", "via": ["solution", "statement"]}
 {"parent": "FatkhullinPolyak.Flow.slqr_quadratic_growth", "child": "FatkhullinPolyak_Flow_LQR", "via": ["statement"]}
 {"parent": "FatkhullinPolyak.Flow.slqr_quadratic_growth", "child": "FatkhullinPolyak_Flow_LPLConstant", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_FramedPointEvalNaturalWeightScaling", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IsFramedPointChangedByLetters", "via": ["statement"]}
@@ -36109,7 +36109,7 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_IntersectionSystemDegreeStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_IntersectionSystemDegreeStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_IntersectionSystemDegreeStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.Check.mixS_heis_extY", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.MixModel.Check.mixS_heis_extY", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.Check.mixS_heis_extY", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompSymplInclIsotropicInclAnisotropic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.Check.mixS_heis_extY", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_MixedModelTargetHeisenbergAnisotropicPart", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AnalyticDictionaryExpAdditiveSurjectiveLinearStatement", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AnalyticDictionaryExpAdditiveSurjectiveLinear", "via": ["statement"]}
@@ -50109,9 +50109,9 @@
 {"parent": "UpperTheory.V.UnitaryThreeInertia.diag_eq_of_tri", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_FiniteResidue", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.UnitaryThreeInertia.diag_eq_of_tri", "child": "UpperTheory.V.ThmBab.a", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism_LocalToGlobal_Columns_CoefModAt", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveMult.GenTr.map_phiSeq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GelfandOperatorCenterExpansion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveMult.GenTr.map_phiSeq", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveMult.GenTr.map_phiSeq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EventuallyEqOfAgreeGLs", "via": ["solution", "statement"]}
@@ -68980,8 +68980,8 @@
 {"parent": "GlobalTheory.EX.DC.TameGen.expo_bound", "child": "Formalism_SharpRestriction_GrowthBounds_SmallOrderPrimes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EX.DC.TameGen.expo_bound", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_PairRowIffQdRows", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.cloud_add_node_le_ten_b", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CloudAddNodeLeTenBaseSize", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.cloud_add_node_le_ten_b", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_RootsOfUnity_HostTorsionOrderLe", "via": ["solution", "statement"]}
@@ -81306,10 +81306,10 @@
 {"parent": "GlobalTheory.KeyPow.exists_mem_nonzeroLocus", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_EdgeLatOfG", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LaTwTranspose", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MatQTwDet", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.gen_A", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OverCompare.IsFrame.exists_fun", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_OverPlaceIntegralForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OverCompare.IsFrame.exists_fun", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SplittingProjection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OverCompare.IsFrame.exists_fun", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Transport", "via": ["solution", "statement"]}

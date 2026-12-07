@@ -38126,7 +38126,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_4", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_5", "child": "GoldbachSieve", "via": ["statement"]}
@@ -53451,9 +53451,9 @@
 {"parent": "SamplingAC0.lemma_15", "child": "SamplingAC0_Forest", "via": ["statement"]}
 {"parent": "SamplingAC0.lemma_15", "child": "SamplingAC0_Restriction", "via": ["statement"]}
 {"parent": "SamplingAC0.lemma_15", "child": "SamplingAC0_law", "via": ["statement"]}
-{"parent": "SamplingAC0.lemma_8", "child": "SamplingAC0_law", "via": ["statement"]}
-{"parent": "SamplingAC0.lemma_8", "child": "SamplingAC0_minEntropy", "via": ["statement"]}
-{"parent": "SamplingAC0.lemma_8", "child": "SamplingAC0_tvDist", "via": ["statement"]}
+{"parent": "SamplingAC0.lemma_8", "child": "SamplingAC0_law", "via": ["solution", "statement"]}
+{"parent": "SamplingAC0.lemma_8", "child": "SamplingAC0_minEntropy", "via": ["solution", "statement"]}
+{"parent": "SamplingAC0.lemma_8", "child": "SamplingAC0_tvDist", "via": ["solution", "statement"]}
 {"parent": "SamplingAC0.lemma_9", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
 {"parent": "SamplingAC0.lemma_9", "child": "SamplingAC0_law", "via": ["statement"]}
 {"parent": "SamplingAC0.lemma_9", "child": "SamplingAC0_tvDist", "via": ["statement"]}

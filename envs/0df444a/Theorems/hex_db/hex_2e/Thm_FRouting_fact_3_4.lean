@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2e.Thm_FRouting_fact_3_4
 -- name    : FRouting.fact_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:09:35.376081+00:00
 -- url     : https://prove2.me/theorems/db2eae45-f7df-448c-9038-8de1f43f24dc

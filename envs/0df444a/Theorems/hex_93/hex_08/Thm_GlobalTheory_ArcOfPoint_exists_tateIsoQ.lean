@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_GlobalTheory_ArcOfPoint_exists_tateIsoQ
 -- name    : GlobalTheory.ArcOfPoint.exists_tateIsoQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:48:50.610174+00:00
 -- url     : https://prove2.me/theorems/930897d7-f95e-5bdd-9cd2-417743352b1d

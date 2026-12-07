@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2b.Thm_GlobalTheory_MixModel_HypDec_integrableOn_mixS
 -- name    : GlobalTheory.MixModel.HypDec.integrableOn_mixS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:29:15.610303+00:00
 -- url     : https://prove2.me/theorems/3f2b139c-3151-594c-adb5-58af03917f3f

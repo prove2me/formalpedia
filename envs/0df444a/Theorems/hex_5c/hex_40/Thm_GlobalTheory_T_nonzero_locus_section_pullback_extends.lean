@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_T_nonzero_locus_section_pullback_extends
 -- name    : GlobalTheory.T.nonzero_locus_section_pullback_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:42:45.687721+00:00
 -- url     : https://prove2.me/theorems/5c4013e2-43d8-5bef-93cc-9821abf0c57d

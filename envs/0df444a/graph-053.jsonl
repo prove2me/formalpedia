@@ -19459,12 +19459,12 @@
 {"parent": "ZKSheafPCP.Supplement.theorem_7_4", "child": "ZKSheafPCP_Supplement_IsLocallySimulatable", "via": ["statement"]}
 {"parent": "ZKSheafPCP.Supplement.theorem_7_4", "child": "ZKSheafPCP_TestTree", "via": ["statement"]}
 {"parent": "ZKSheafPCP.Supplement.theorem_7_4", "child": "ZKSheafPCP_simLaw", "via": ["statement"]}
-{"parent": "ZKSheafPCP.lemma_6_24", "child": "ZKSheafPCP_LocalCodes", "via": ["statement"]}
-{"parent": "ZKSheafPCP.lemma_6_9", "child": "ZKSheafPCP_simLaw", "via": ["statement"]}
+{"parent": "ZKSheafPCP.lemma_6_24", "child": "ZKSheafPCP_LocalCodes", "via": ["solution", "statement"]}
+{"parent": "ZKSheafPCP.lemma_6_9", "child": "ZKSheafPCP_simLaw", "via": ["solution", "statement"]}
 {"parent": "ZKSheafPCP.lemma_7_12", "child": "ZKSheafPCP_GluingInput", "via": ["statement"]}
 {"parent": "ZKSheafPCP.lemma_8_16", "child": "ZKSheafPCP_RMParams", "via": ["statement"]}
 {"parent": "ZKSheafPCP.lemma_A_1", "child": "ZKSheafPCP_PCPSys", "via": ["statement"]}
-{"parent": "ZKSheafPCP.theorem_5_7", "child": "ZKSheafPCP_TestTree", "via": ["statement"]}
+{"parent": "ZKSheafPCP.theorem_5_7", "child": "ZKSheafPCP_TestTree", "via": ["solution", "statement"]}
 {"parent": "ZKSheafPCP.theorem_7_16", "child": "ZKSheafPCP_GluingInput", "via": ["statement"]}
 {"parent": "ZKSheafPCP.theorem_8_18", "child": "ZKSheafPCP_RSIndex", "via": ["statement"]}
 {"parent": "ZKSheafPCP.theorem_8_3", "child": "ZKSheafPCP_RMParams", "via": ["statement"]}
@@ -92394,7 +92394,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_ExistsIntegerSmulMemOfSpanTop", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticePropsOfModel", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_EqOneOfCoprimeTorsionTwoPrimes", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_of_free_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedRankEqFinrank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovGraph.BStep.isValueAt_valAt", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CoordinateRatioValueAtPointStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovGraph.BStep.isValueAt_valAt", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_TransPtBase", "via": ["solution", "statement"]}

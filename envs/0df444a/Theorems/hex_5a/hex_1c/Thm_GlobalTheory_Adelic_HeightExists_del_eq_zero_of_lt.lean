@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1c.Thm_GlobalTheory_Adelic_HeightExists_del_eq_zero_of_lt
 -- name    : GlobalTheory.Adelic.HeightExists.del_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:44:54.623699+00:00
 -- url     : https://prove2.me/theorems/5a1c6753-f589-5f97-bb80-f7acf32fecc1

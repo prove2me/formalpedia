@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_07.Thm_GlobalTheory_TrueGeo_CutModel_mem_cutSet_iff
 -- name    : GlobalTheory.TrueGeo.CutModel.mem_cutSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:42:13.91161+00:00
 -- url     : https://prove2.me/theorems/a7077227-6855-59bf-9174-c9c4cd6c2f7e

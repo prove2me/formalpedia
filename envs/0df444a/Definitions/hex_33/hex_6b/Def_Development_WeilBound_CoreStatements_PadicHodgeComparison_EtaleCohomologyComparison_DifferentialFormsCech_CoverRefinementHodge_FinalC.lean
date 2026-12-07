@@ -1,0 +1,53 @@
+-- Prove2me | Definitions.hex_33.hex_6b.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_DifferentialFormsCech_CoverRefinementHodge_FinalC
+-- name    : Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_DifferentialFormsCech_CoverRefinementHodge_FinalC
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-07T18:56:27.559329+00:00
+-- url     : https://prove2.me/theorems/336b601f-3fcc-51ba-af3d-a4d8252aae1c
+-- title:
+--   Final C
+-- statement:
+--   Definitions and structural lemmas for Final C, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/PadicHodgeComparison/EtaleCohomologyComparison/DifferentialFormsCech/CoverRefinementHodge/FinalC.lean
+
+import Definitions.hex_c7.hex_a9.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_DifferentialFormsCech_CoverRefinementHodge_FormToCOBijectiveI
+import Definitions.hex_05.hex_d2.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_DifferentialFormsCech_CoverRefinementHodge_PfPullC
+import Definitions.hex_c4.hex_2d.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_DifferentialFormsCech_GlobalDifferentialForms_HodgeCechComparison
+import Theorems.hex_e0.hex_27.Thm_CrystallineSemistableComparison_Om_Cech_CechFormPull_cechOm_pull_pf
+import Theorems.hex_49.hex_15.Thm_CrystallineSemistableComparison_Om_Cech_cechOm_pull
+import Theorems.hex_0a.hex_ac.Thm_CrystallineSemistableComparison_Om_Cech_cechOm_pull_pf
+import Theorems.hex_c3.hex_9c.Thm_CrystallineSemistableComparison_Om_GlobPf2_glob_iso
+import Theorems.hex_36.hex_e0.Thm_CrystallineSemistableComparison_Om_Glob_glob_iso
+import Theorems.hex_1c.hex_a8.Thm_CrystallineSemistableComparison_Om_Nt2F_cechOmAdd_smul_i
+import Theorems.hex_83.hex_85.Thm_CrystallineSemistableComparison_Om_Nt2F_formCoch_pull_i
+import Theorems.hex_08.hex_1a.Thm_CrystallineSemistableComparison_Om_Nt2F_formToCO_bijective_i
+import Theorems.hex_03.hex_a0.Thm_CrystallineSemistableComparison_Om_Nt2F_formToCO_smul_i
+import Theorems.hex_f6.hex_e8.Thm_CrystallineSemistableComparison_Om_Nt2F_hdg_iso_of_ing
+import Theorems.hex_3f.hex_53.Thm_CrystallineSemistableComparison_Om_Nt2_cov_refine
+import Theorems.hex_b3.hex_d5.Thm_CrystallineSemistableComparison_Om_Nt2_pullC_id
+import Theorems.hex_f3.hex_78.Thm_CrystallineSemistableComparison_Om_Nt2_pullH_id
+import Theorems.hex_7d.hex_9a.Thm_CrystallineSemistableComparison_Om_hdg_iso
+import Theorems.hex_4f.hex_f0.Thm_GlobalTheory_CompanionTheory_HodgePull_pullC_id
+import Theorems.hex_e2.hex_4d.Thm_GlobalTheory_CompanionTheory_HodgePull_pullH_id
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry GlobalTheory.CechDR GlobalTheory.HodgeCoh
+namespace CrystallineSemistableComparison.Om.Nt2F
+open CrystallineSemistableComparison.Om.Glob CrystallineSemistableComparison.Om.Cech CrystallineSemistableComparison.Om.Nt2
+theorem glob_iso_c : type_of% (@CrystallineSemistableComparison.Om.Glob.glob_iso _) := CrystallineSemistableComparison.Om.GlobPf2.glob_iso
+theorem cechOm_pull_c : type_of% (@CrystallineSemistableComparison.Om.Cech.cechOm_pull _) := CrystallineSemistableComparison.Om.Cech.CechFormPull.cechOm_pull_pf
+theorem hodge_iso_natural_cech : type_of% (@CrystallineSemistableComparison.Om.hdg_iso _) :=
+  hdg_iso_of_ing glob_iso_c formToCO_bijective_i formToCO_smul_i cechOmAdd_smul_i cechOm_pull_c formCoch_pull_i
+    cov_refine pullH_id pullC_id
+example : type_of% (@CrystallineSemistableComparison.Om.hdg_iso _) := hodge_iso_natural_cech
+end CrystallineSemistableComparison.Om.Nt2F
+
+

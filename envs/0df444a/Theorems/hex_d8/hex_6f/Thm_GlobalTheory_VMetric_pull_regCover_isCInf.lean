@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6f.Thm_GlobalTheory_VMetric_pull_regCover_isCInf
 -- name    : GlobalTheory.VMetric.pull_regCover_isCInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:46:48.883093+00:00
 -- url     : https://prove2.me/theorems/d86fb444-cc21-5e64-b29b-f2c5205632c8

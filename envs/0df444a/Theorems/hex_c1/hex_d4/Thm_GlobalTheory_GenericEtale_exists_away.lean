@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d4.Thm_GlobalTheory_GenericEtale_exists_away
 -- name    : GlobalTheory.GenericEtale.exists_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:45:37.96846+00:00
 -- url     : https://prove2.me/theorems/c1d480f0-1400-5e89-8155-58762539ff73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bf.Thm_GlobalTheory_Twist_LastStepLift_exists_lastStep_lift
 -- name    : GlobalTheory.Twist.LastStepLift.exists_lastStep_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:54:37.447932+00:00
 -- url     : https://prove2.me/theorems/efbf97c0-7564-53b2-852b-315c2d3b2860

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fe.Thm_SignOpNorm_thm1_k1_test_functions
 -- name    : SignOpNorm.thm1_k1_test_functions
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:35:32.45267+00:00
 -- url     : https://prove2.me/theorems/27feb17d-2b26-5fd3-b8ec-fb740b84f644

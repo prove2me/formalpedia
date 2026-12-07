@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8d.Thm_GlobalTheory_T_crystalline_class_from_monodromy_kernel_element
 -- name    : GlobalTheory.T.crystalline_class_from_monodromy_kernel_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:31:55.738577+00:00
 -- url     : https://prove2.me/theorems/f68d2bce-6b5b-54d3-8f3b-eb7ab63a800e

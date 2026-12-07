@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_72.Thm_LosslessCond_lemma_4_1
 -- name    : LosslessCond.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T11:33:40.398827+00:00
 -- url     : https://prove2.me/theorems/1872d347-6553-4032-a3fc-386749785dee

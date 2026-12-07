@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e1.Thm_Kyprianou_Ch10_LampertiRepair_theorem_10_2_measurable_killing_v2
 -- name    : Kyprianou.Ch10.LampertiRepair.theorem_10_2_measurable_killing_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T13:41:18.60061+00:00
 -- url     : https://prove2.me/theorems/7ae1be5d-32bd-56fd-8037-a3cf9b691b27

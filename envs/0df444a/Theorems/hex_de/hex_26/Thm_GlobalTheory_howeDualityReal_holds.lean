@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_26.Thm_GlobalTheory_howeDualityReal_holds
 -- name    : GlobalTheory.howeDualityReal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:24:33.414529+00:00
 -- url     : https://prove2.me/theorems/de2675ee-5586-5453-9784-a8ad51f31f87

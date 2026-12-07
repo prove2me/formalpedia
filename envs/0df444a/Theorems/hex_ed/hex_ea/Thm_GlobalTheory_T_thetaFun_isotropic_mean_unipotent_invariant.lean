@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ea.Thm_GlobalTheory_T_thetaFun_isotropic_mean_unipotent_invariant
 -- name    : GlobalTheory.T.thetaFun_isotropic_mean_unipotent_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:16:19.847039+00:00
 -- url     : https://prove2.me/theorems/edea38c3-5e71-57c5-bfc4-dbb47bb59fad

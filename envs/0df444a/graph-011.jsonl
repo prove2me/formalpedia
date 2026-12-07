@@ -38069,19 +38069,19 @@
 {"parent": "GOSNIZK.CircuitSound.theorem_6", "child": "GOSNIZK_CircuitSound_Protocol", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitZK.gate_opening", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitZK.lemma_8", "child": "GOSNIZK_CircuitZK_ZKGame", "via": ["solution", "statement"]}
-{"parent": "GOSNIZK.CircuitZK.one_query", "child": "GOSNIZK_CircuitZK_Protocol", "via": ["statement"]}
+{"parent": "GOSNIZK.CircuitZK.one_query", "child": "GOSNIZK_CircuitZK_Protocol", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.CircuitZK.trapdoor_opened_wires", "child": "GOSNIZK_CircuitZK_Circuit", "via": ["statement"]}
-{"parent": "GOSNIZK.CircuitZK.trapdoor_opened_wires", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["statement"]}
-{"parent": "GOSNIZK.CircuitZK.wi_two_openings", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["statement"]}
+{"parent": "GOSNIZK.CircuitZK.trapdoor_opened_wires", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["solution", "statement"]}
+{"parent": "GOSNIZK.CircuitZK.wi_two_openings", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.DLINCommit.com_homomorphic", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.DLINCommit.completeness", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
-{"parent": "GOSNIZK.DLINCommit.extraction_display", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
-{"parent": "GOSNIZK.DLINCommit.six_equations", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
-{"parent": "GOSNIZK.DLINCommit.soundness_step", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
+{"parent": "GOSNIZK.DLINCommit.extraction_display", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
+{"parent": "GOSNIZK.DLINCommit.six_equations", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
+{"parent": "GOSNIZK.DLINCommit.soundness_step", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.DLINCommit.theorem_4", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
-{"parent": "GOSNIZK.DLINCommit.trapdoor_opening", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
-{"parent": "GOSNIZK.DLINCommit.unique_opening", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
-{"parent": "GOSNIZK.DLINCommit.wi_same_proof", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
+{"parent": "GOSNIZK.DLINCommit.trapdoor_opening", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
+{"parent": "GOSNIZK.DLINCommit.unique_opening", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
+{"parent": "GOSNIZK.DLINCommit.wi_same_proof", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK_BGNCommit_Scheme", "child": "GOSNIZK_BGNCommit_BGNSetup", "via": ["statement"]}
 {"parent": "GOSNIZK_CircuitSound_Protocol", "child": "GOSNIZK_CircuitSound_Circuit", "via": ["statement"]}
 {"parent": "GOSNIZK_CircuitSound_Protocol", "child": "GOSNIZK_CircuitSound_Scheme", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5c.Thm_GlobalTheory_TrueGeo_BddFin_exists_bound
 -- name    : GlobalTheory.TrueGeo.BddFin.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:46:49.064511+00:00
 -- url     : https://prove2.me/theorems/565c1540-49ea-54b9-8581-022829e201f2

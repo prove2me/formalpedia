@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_21.Thm_MindUpload_FoldedAliasing_sharpTwoClockAliasThreshold
 -- name    : MindUpload.FoldedAliasing.sharpTwoClockAliasThreshold
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T18:37:11.720331+00:00
 -- url     : https://prove2.me/theorems/c9213fd3-8aee-54d3-833d-73c081397e32

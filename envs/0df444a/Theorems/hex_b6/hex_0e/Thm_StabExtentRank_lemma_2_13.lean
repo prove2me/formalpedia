@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_0e.Thm_StabExtentRank_lemma_2_13
 -- name    : StabExtentRank.lemma_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:44:01.374227+00:00
 -- url     : https://prove2.me/theorems/b60e349b-afc7-5c85-aa17-7fa0c981b44f

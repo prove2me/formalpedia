@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SignOpNorm.thm1_main
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @mathandai2026
 -- created : 2026-12-07T18:37:55.696591+00:00
 -- url     : https://prove2.me/submissions/37c5d14f-b256-4e84-8e32-06a08db6c2c6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_79.hex_02.Thm_SignOpNorm_thm1_case_k0
 import Theorems.hex_e0.hex_56.Thm_SignOpNorm_thm1_case_k1

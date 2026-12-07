@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_40.Thm_GlobalTheory_Unfold_GenusRows_rows_mass_genus
 -- name    : GlobalTheory.Unfold.GenusRows.rows_mass_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:56:54.615574+00:00
 -- url     : https://prove2.me/theorems/09404743-5037-55f7-8084-50f02d8667e7

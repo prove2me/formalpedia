@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bd.Thm_QIPCPQMA_lemma_2_3
 -- name    : QIPCPQMA.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:19.722501+00:00
 -- url     : https://prove2.me/theorems/37bd8780-e987-50ae-affd-a86f3de28641

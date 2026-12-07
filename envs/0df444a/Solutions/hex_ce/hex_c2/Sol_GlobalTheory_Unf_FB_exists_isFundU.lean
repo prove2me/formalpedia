@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for GlobalTheory.Unf.FB.exists_isFundU
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-07T21:02:02.132514+00:00
+-- url     : https://prove2.me/submissions/d2f1440b-23c6-4a67-9cfa-f676c34dd04e
+
+import Mathlib
+import Definitions.hex_78.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_QuasiOfFam
+import Definitions.hex_0e.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsIsFundU
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.Unf GlobalTheory.Unf.FB
+variable {D : D7}
+namespace GlobalTheory.Unf.FB
+theorem _root_.solution {ρ : ℕ} (v : VolU D ρ) : ∃ 𝓤, IsFundU v 𝓤 ∧ v.ν 𝓤 = 1 := v.unit.2
+end GlobalTheory.Unf.FB

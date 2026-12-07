@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_GlobalTheory_BigTop_Fun_LeafConditions_of_noTie
 -- name    : GlobalTheory.BigTop.Fun.LeafConditions.of_noTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:46:33.384633+00:00
 -- url     : https://prove2.me/theorems/cfe9176e-31cb-5081-acb3-947867d0e223

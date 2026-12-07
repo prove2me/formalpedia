@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_06.Thm_GlobalTheory_CoefUnfold_coef_unfold
 -- name    : GlobalTheory.CoefUnfold.coef_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:19:15.521436+00:00
 -- url     : https://prove2.me/theorems/9706209b-0879-51df-b5be-c189c46a847f

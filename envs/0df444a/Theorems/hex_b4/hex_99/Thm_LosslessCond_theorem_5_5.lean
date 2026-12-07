@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_99.Thm_LosslessCond_theorem_5_5
 -- name    : LosslessCond.theorem_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T11:34:01.505782+00:00
 -- url     : https://prove2.me/theorems/b4992f25-4874-4322-a056-a75a70934d07

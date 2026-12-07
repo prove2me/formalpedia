@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_aa.Thm_AdaptiveRefresh_Main_contractive_freedman
 -- name    : AdaptiveRefresh.Main.contractive_freedman
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:02:16.23455+00:00
 -- url     : https://prove2.me/theorems/49aaff36-3bc0-4dd8-8e65-5babdfe6bd7f

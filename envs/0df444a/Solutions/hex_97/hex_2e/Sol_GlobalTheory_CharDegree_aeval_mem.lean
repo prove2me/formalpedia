@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.CharDegree.aeval_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-07T19:26:51.574044+00:00
+-- url     : https://prove2.me/submissions/27c15560-aa51-4635-b74d-506577838116
+
+import Mathlib
+import Definitions.hex_0c.hex_a3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsL2OnDiagonalOfIsL2Metric_5bf3b6f86442b8ac
+import Definitions.hex_6e.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharClassGradedDegree
+import Theorems.hex_05.hex_db.Thm_GlobalTheory_AbLaw_SecOnR_smul_def
+import Theorems.hex_b4.hex_ab.Thm_GlobalTheory_QCoh_mem_support_iff
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry Set Matrix MeasureTheory MonObj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.CxPts GlobalTheory.ArInt
+open GlobalTheory.LB (toMod)
+open GlobalTheory.LieVB (omega unitSec dUnit)
+open GlobalTheory.IndefiniteRowSideFullHecke.SiegelReframe (Fl Pt IsPeriodMap cov per stdLat om0)
+open ReciprocityTheory.L2DbarEstimates (V)
+open GlobalTheory.CxForm (IsRegVar BottChern ArRing ArChow HolAtlas Alt IsType IsReal dens chPart tdPart hermMat eval₂ bas relCot dRel IsRelAcyclic IsGenSmooth)
+open GlobalTheory GlobalTheory.TorsionForm
+open scoped ContDiff Real CategoryTheory.Obj ComplexOrder
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CharDegree
+open MvPolynomial
+namespace GlobalTheory.CharDegree
+theorem _root_.solution {A σ : Type} [CommRing A] [Algebra ℚ A] (𝒜 : ℕ → Submodule ℚ A) [SetLike.GradedMonoid 𝒜]
+    (w : σ → ℕ) (x : σ → A) (hx : ∀ i, x i ∈ 𝒜 (w i)) {P : MvPolynomial σ ℚ} {j : ℕ}
+    (hP : P.IsWeightedHomogeneous w j) : aeval x P ∈ 𝒜 j := by
+  rw [P.as_sum, map_sum]
+  refine Submodule.sum_mem _ fun d hd => ?_
+  rw [aeval_monomial, ← Algebra.smul_def, ← hP (mem_support_iff.1 hd), Finsupp.weight_apply]
+  exact Submodule.smul_mem _ _ (SetLike.prod_mem_graded 𝒜 _ _ fun i _ => SetLike.pow_mem_graded _ (hx _))
+end GlobalTheory.CharDegree

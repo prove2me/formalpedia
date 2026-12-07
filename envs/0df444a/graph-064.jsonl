@@ -16260,7 +16260,7 @@
 {"parent": "GlobalTheory.T.torsion_points_defined_generic", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_TwoWeightEqOneAddRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.torsion_points_defined_generic", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionPointsDefinedGenericStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.torsion_points_defined_generic", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_IsPolLatticePlane", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.torsion_points_defined_generic", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
+{"parent": "GlobalTheory.T.torsion_points_defined_generic", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "SourceProof_a3969e2095c9b29d924067ad", "child": "SourceProof_e858f48d6f4a52f1e5933ad5", "via": ["statement"]}
 {"parent": "SourceProof_a3969e2095c9b29d924067ad", "child": "BrownianMotion_StochasticIntegral_Quasimartingale_CadlagModification_F001_BM8fd8dc52", "via": ["statement"]}
 {"parent": "SourceProof_a3969e2095c9b29d924067ad", "child": "SourceProof_3d1eff822930c666e0a997f4", "via": ["statement"]}
@@ -47822,8 +47822,8 @@
 {"parent": "GroundTheory.Automorphic.GL2Classical.det_toReal", "child": "GroundTheory_AutomorphicForms_GL2Classical_ExistsIntOfMemIntegralFiniteAdeles", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal", "child": "Formalism_LocalToGlobal_CharacterGerms_TripleMultiplicationConstantCoeff", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal", "child": "Formalism_LocalToGlobal_CharacterGerms_PderivTripleMultiplicationMaximal", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal", "child": "ReciprocityTheory.PGsh.Up.u1", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal", "child": "Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.MMS.pderiv", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal", "child": "ReciprocityTheory.PGsh.Up.u1", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.FunEq.pderiv_first_unit_series_maximal", "child": "Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.MMS.pderiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.chainsXIso_naturality", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.chainsXIso_naturality", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.chainsXIso_naturality", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSpaceChainsMayerVietorisShortExact", "via": ["solution", "statement"]}
@@ -86541,7 +86541,7 @@
 {"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompProjAnisotropicAnisotropicEmbedding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ContinuousResTSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixModel.HypDec.integrableOn_mixT", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_WittDecompSymplInclIsotropicInclAnisotropic", "via": ["solution", "statement"]}

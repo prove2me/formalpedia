@@ -1,0 +1,115 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.geometricHypotheses_of_orderReductionHypotheses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-07T19:22:51.460131+00:00
+-- url     : https://prove2.me/submissions/bff6a1c6-f10a-48c7-a834-cba6151f06a3
+
+import Mathlib
+import Definitions.hex_08.hex_c9.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupProperties
+import Definitions.hex_4d.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_ClopenRestriction
+import Definitions.hex_70.hex_5c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_NoetherianBlowup
+import Definitions.hex_95.hex_22.Def_Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform
+import Definitions.hex_1a.hex_ad.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_BlowupClosedSubscheme
+import Definitions.hex_8f.hex_26.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformCharts_ExceptionalMonomialOrder
+import Definitions.hex_59.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings
+import Definitions.hex_7f.hex_a0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafFieldBaseChange
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_3b.hex_ce.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedSheaf
+import Definitions.hex_16.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReductionProperties
+import Definitions.hex_29.hex_13.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_ComapSubschemeIso
+import Definitions.hex_56.hex_c2.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DimensionRecursion
+import Definitions.hex_ee.hex_f9.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_CanonicalPrincipalization
+import Definitions.hex_a3.hex_28.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedOrderReduction_GeometryHypotheses
+import Definitions.hex_9b.hex_c0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedOrderReduction_MaxOrderReduction
+import Definitions.hex_f8.hex_b0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialPrincipalization
+import Definitions.hex_8c.hex_0b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_CoordinateSubspaceIdeal
+import Definitions.hex_40.hex_f2.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_IntersectionComponents
+import Definitions.hex_4f.hex_e3.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_IntersectionComponentsFlatBaseChange
+import Definitions.hex_77.hex_93.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialGeometryHypotheses
+import Definitions.hex_7c.hex_dd.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialPartAlongDivisor
+import Definitions.hex_ad.hex_15.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_BoundaryRelabeling
+import Definitions.hex_2b.hex_8b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialSplittingFlatPullback
+import Definitions.hex_98.hex_3b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialSplittingUniqueness
+import Definitions.hex_03.hex_e0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_LocallyBoundedOrder
+import Definitions.hex_c7.hex_46.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactReduction
+import Definitions.hex_58.hex_f1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization
+import Definitions.hex_48.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IrreducibleComponentsAlongSequence
+import Definitions.hex_cb.hex_02.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence
+import Definitions.hex_c5.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups
+import Definitions.hex_35.hex_47.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_SupportsAlongSequence
+import Definitions.hex_a8.hex_3f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_DimensionNonincreasing
+import Definitions.hex_3a.hex_f3.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceTransforms
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_9a.hex_a5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedOrderReduction_OrderReductionHypotheses
+import Theorems.hex_dd.hex_c4.Thm_FunctorialResolution_EmbeddedResolution_monomialGeometryHypotheses_of_monomialCaseHypotheses
+import Theorems.hex_d4.hex_8d.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_IsAdmissible_isNoetherian
+import Theorems.hex_98.hex_41.Thm_FunctorialResolution_EmbeddedResolution_controlledTransform_not_subset_support
+import Theorems.hex_45.hex_47.Thm_FunctorialResolution_EmbeddedResolution_exists_isMonomialSplitting
+import Theorems.hex_31.hex_79.Thm_FunctorialResolution_EmbeddedResolution_isLocallyNoetherian_of_isBlowupAlongIdealSheaf
+import Theorems.hex_a9.hex_c5.Thm_FunctorialResolution_EmbeddedResolution_isMonomialSplitting_comap_of_flat
+import Theorems.hex_06.hex_b5.Thm_FunctorialResolution_EmbeddedResolution_isMonomialSplitting_comap_of_smooth
+import Theorems.hex_07.hex_03.Thm_FunctorialResolution_EmbeddedResolution_isMonomialSplitting_unique
+import Theorems.hex_61.hex_48.Thm_FunctorialResolution_EmbeddedResolution_isoInvariantOrderCertificateDescend
+import Theorems.hex_79.hex_45.Thm_FunctorialResolution_EmbeddedResolution_orderAt_comap_fieldBaseChange
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+namespace FunctorialResolution.EmbeddedResolution
+theorem _root_.solution (hR : OrderReductionHypotheses.{u}) : PrincipalizationGeometryHypotheses.{u} where
+  maxContactTransport := FunctorialResolution.EmbeddedResolution.isoInvariantOrderCertificateDescend
+  exceptional_components_not_subset := by
+    intro T hT Z hZsm hZsnc X' π hπ J c hord J' htr C' hC'
+    have := hT.charZero
+    have := hT.smooth
+    have := hT.isNoetherian
+    have := FunctorialResolution.EmbeddedResolution.isLocallyNoetherian_of_isBlowupAlongIdealSheaf π Z hπ
+    refine FunctorialResolution.EmbeddedResolution.controlledTransform_not_subset_support T.structMap Z T.boundary hZsnc π hπ
+      J c hord J' htr C' hC'.1 hC'.2.1 ?_
+    intro S hirr hsub hsup
+    exact hC'.2.2 S hirr hsup hsub
+  orderAt_baseChange := by
+    intro T hT L hL hLz f I y
+    have := hT.charZero
+    have := hT.smooth
+    exact FunctorialResolution.EmbeddedResolution.orderAt_comap_fieldBaseChange T.structMap (CommRingCat.ofHom f) I y
+  controlledTransform_orderAt_le := hR.controlledTransform_orderAt_le
+  splitting_baseChange := by
+    intro T hT L hL hLz f hV M N hs
+    exact FunctorialResolution.EmbeddedResolution.isMonomialSplitting_comap_of_flat
+      (CategoryTheory.Limits.pullback.fst T.structMap (specMapOfFieldHom T.base L f)) hs
+  splitting_smooth_pullback := by
+    intro T hT Y q h hsm hq hV M N hs
+    exact FunctorialResolution.EmbeddedResolution.isMonomialSplitting_comap_of_smooth h hs
+  splitting_exists := by
+    intro T hT
+    have := hT.charZero
+    have := hT.smooth
+    have := hT.locallyOfFiniteType
+    have := hT.quasiCompact
+    have := hT.isNoetherian
+    exact FunctorialResolution.EmbeddedResolution.exists_isMonomialSplitting T.structMap T.boundary hT.snc T.ideal
+      hT.nonzeroOnComponents
+  splitting_unique := by
+    intro T hT M N M' N' hs hs'
+    have := hT.charZero
+    have := hT.smooth
+    have := hT.locallyOfFiniteType
+    have := hT.quasiCompact
+    have := hT.isNoetherian
+    exact FunctorialResolution.EmbeddedResolution.isMonomialSplitting_unique T.structMap T.boundary hT.snc
+      hT.nonzeroOnComponents hs hs'
+  strictTransform_components := hR.strictTransform_components
+  monomialInputs := monomialGeometryHypotheses_of_monomialCaseHypotheses hR.monomial
+end FunctorialResolution.EmbeddedResolution

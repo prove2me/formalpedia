@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_68.Thm_LinSysAmp_lemma_4_5_accept
 -- name    : LinSysAmp.lemma_4_5_accept
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T15:59:22.507192+00:00
 -- url     : https://prove2.me/theorems/eb68aa43-b900-4341-a6eb-c393464cf9ba

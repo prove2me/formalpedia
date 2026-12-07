@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ff.Thm_LubyMIS_Derandomized_lemmaC
 -- name    : LubyMIS.Derandomized.lemmaC
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T22:57:39.358986+00:00
 -- url     : https://prove2.me/theorems/65ff3a3f-08e8-4ecc-9f36-56c846002321

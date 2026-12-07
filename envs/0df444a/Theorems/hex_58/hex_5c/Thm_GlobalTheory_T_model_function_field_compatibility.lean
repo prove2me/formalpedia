@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5c.Thm_GlobalTheory_T_model_function_field_compatibility
 -- name    : GlobalTheory.T.model_function_field_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:45:38.955143+00:00
 -- url     : https://prove2.me/theorems/585c8f5a-240f-5a63-abe0-f6f7c7021c33

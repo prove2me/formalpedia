@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_31.Thm_GlobalTheory_Models_RankZero_nonempty_top
 -- name    : GlobalTheory.Models.RankZero.nonempty_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:46:31.664038+00:00
 -- url     : https://prove2.me/theorems/ec31ef5a-b50c-5634-b77e-c5ac8265a727

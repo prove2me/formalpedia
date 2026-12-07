@@ -40479,8 +40479,8 @@
 {"parent": "PlatonicJEPA.renderings_change_coordinates", "child": "PlatonicJEPA_Basic", "via": ["solution", "statement"]}
 {"parent": "PlatonicJEPA.spectral_jepa_unique_up_to_rotation", "child": "PlatonicJEPA_Basic", "via": ["statement"]}
 {"parent": "PlotkinShmoysTardos.exact_solution_cost_nonpos", "child": "PlotkinShmoysTardos_General", "via": ["solution", "statement"]}
-{"parent": "PlotkinShmoysTardos.g2_iff_oracle", "child": "PlotkinShmoysTardos_General", "via": ["statement"]}
-{"parent": "PlotkinShmoysTardos.g2_iff_oracle", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["statement"]}
+{"parent": "PlotkinShmoysTardos.g2_iff_oracle", "child": "PlotkinShmoysTardos_General", "via": ["solution", "statement"]}
+{"parent": "PlotkinShmoysTardos.g2_iff_oracle", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.general_relaxed_decision", "child": "PlotkinShmoysTardos_General", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.general_relaxed_decision", "child": "PlotkinShmoysTardos_improveGeneral", "via": ["solution", "statement"]}
 {"parent": "PlotkinShmoysTardos.general_relaxed_decision", "child": "PlotkinShmoysTardos_relaxedOptimality", "via": ["solution", "statement"]}
@@ -43794,8 +43794,8 @@
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_23", "child": "PolynomialSampling137_OneThird_Supplement_Circuits", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.Supplement.theorem_32", "child": "PolynomialSampling137_OneThird_Supplement_BinaryFields", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.eq_10", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.eq_9", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["statement"]}
-{"parent": "PolynomialSampling137.OneThird.lemma_2", "child": "PolynomialSampling137_OneThird_AffineCubes", "via": ["statement"]}
+{"parent": "PolynomialSampling137.OneThird.eq_9", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["solution", "statement"]}
+{"parent": "PolynomialSampling137.OneThird.lemma_2", "child": "PolynomialSampling137_OneThird_AffineCubes", "via": ["solution", "statement"]}
 {"parent": "PolynomialSampling137.OneThird.one_third_product_separation", "child": "PolynomialSampling137_OneThird_BooleanSources", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.one_third_product_separation", "child": "PolynomialSampling137_OneThird_FiniteProbability", "via": ["statement"]}
 {"parent": "PolynomialSampling137.OneThird.theorem_1", "child": "PolynomialSampling137_OneThird_BooleanSources", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7e.Thm_GlobalTheory_RegGenSmooth_exists_opens_smooth
 -- name    : GlobalTheory.RegGenSmooth.exists_opens_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:41:02.793403+00:00
 -- url     : https://prove2.me/theorems/eb7e99d9-a83f-55de-9578-a1c6ebb58f47

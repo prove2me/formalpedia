@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2f.Thm_GlobalTheory_T_pure_period_local_basis_exists
 -- name    : GlobalTheory.T.pure_period_local_basis_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:31:06.088649+00:00
 -- url     : https://prove2.me/theorems/2f2f1ccd-9858-5e95-9a69-46a22a01fa93

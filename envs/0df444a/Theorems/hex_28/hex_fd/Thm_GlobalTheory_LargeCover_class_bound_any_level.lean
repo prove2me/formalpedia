@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fd.Thm_GlobalTheory_LargeCover_class_bound_any_level
 -- name    : GlobalTheory.LargeCover.class_bound_any_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:47:59.968483+00:00
 -- url     : https://prove2.me/theorems/28fde0c1-b0ea-5dc5-8b73-db6fe12b6049

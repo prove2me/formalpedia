@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_df.Thm_GlobalTheory_T_lift_surjection_good_crystalline_lattices
 -- name    : GlobalTheory.T.lift_surjection_good_crystalline_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:49:35.115488+00:00
 -- url     : https://prove2.me/theorems/e0df5b60-d5a4-53eb-933e-98d714cdf848

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e0.Thm_GlobalTheory_BigTop_PtAt_nmjT_at_tied
 -- name    : GlobalTheory.BigTop.PtAt.nmjT_at_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:01.20292+00:00
 -- url     : https://prove2.me/theorems/a0e0bbb5-15a7-5734-91f0-74bec727f6f0

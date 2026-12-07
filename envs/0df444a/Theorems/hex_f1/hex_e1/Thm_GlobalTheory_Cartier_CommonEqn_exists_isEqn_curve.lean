@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e1.Thm_GlobalTheory_Cartier_CommonEqn_exists_isEqn_curve
 -- name    : GlobalTheory.Cartier.CommonEqn.exists_isEqn_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:39:24.656893+00:00
 -- url     : https://prove2.me/theorems/f1e1a52a-a3f4-5bbf-ba1b-9f755ef26736

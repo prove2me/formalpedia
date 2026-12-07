@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_94.Thm_MerkleROM_VerifierLowerBound_coupling_agreement
 -- name    : MerkleROM.VerifierLowerBound.coupling_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T22:33:39.546851+00:00
 -- url     : https://prove2.me/theorems/7d94b47d-c34f-4593-a9a4-01c18b487df2

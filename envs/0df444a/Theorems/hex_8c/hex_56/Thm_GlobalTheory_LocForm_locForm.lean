@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_56.Thm_GlobalTheory_LocForm_locForm
 -- name    : GlobalTheory.LocForm.locForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:45:46.22406+00:00
 -- url     : https://prove2.me/theorems/8c56eb6c-1221-5767-b3ab-925a644d86c2

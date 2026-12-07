@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_98.Thm_GOSNIZK_CircuitZK_one_query
 -- name    : GOSNIZK.CircuitZK.one_query
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:43.913439+00:00
 -- url     : https://prove2.me/theorems/7d988389-c975-4024-841d-513d7d832e5e

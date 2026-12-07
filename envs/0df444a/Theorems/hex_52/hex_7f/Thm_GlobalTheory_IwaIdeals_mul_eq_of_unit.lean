@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_52.hex_7f.Thm_GlobalTheory_IwaIdeals_mul_eq_of_unit
+-- name    : GlobalTheory.IwaIdeals.mul_eq_of_unit
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-07T21:29:56.698913+00:00
+-- url     : https://prove2.me/theorems/527f59f7-b28b-5879-adb2-4844559e6c7d
+-- title:
+--   Iwa Ideals: mul eq of unit
+-- statement:
+--   The Iwa Ideals construction uses the mul eq of unit property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SelfDualLatticeHyperbolicLineIdealsAtPlace.lean#L238-L240
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SelfDualLatticeHyperbolicLineIdealsAtPlace.lean#L238-L240
+
+import Mathlib
+import Definitions.hex_1e.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittCoreEmbeddingPreservesSupportedUnitarySubgro
+import Definitions.hex_9b.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsTameRamified
+import Definitions.hex_6b.hex_63.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_EventuallyIncAMulMemIntAt
+import Definitions.hex_6e.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeHyperbolicLineIdealsAtPlace
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.FinPl GlobalTheory.MixPer GlobalTheory.MixModel GlobalTheory.IwaPlace Matrix
+open NumberField
+open scoped TensorProduct
+noncomputable section
+open GlobalTheory GlobalTheory.IwaIdeals
+variable {D : D7}
+
+theorem GlobalTheory.IwaIdeals.mul_eq_of_unit {A : Type} [CommRing A] {ε a α β : A} (t : A) (ha : ε * a = a) (h : α * β = ε) :
+    t * a = t * β * (a * α) := by sorry

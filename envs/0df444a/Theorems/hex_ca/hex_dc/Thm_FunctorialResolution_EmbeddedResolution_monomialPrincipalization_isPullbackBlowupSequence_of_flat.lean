@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_dc.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalization_isPullbackBlowupSequence_of_flat
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalization_isPullbackBlowupSequence_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:41:54.029818+00:00
 -- url     : https://prove2.me/theorems/cadc353d-d94d-5b02-9bec-474b3f2c33f8

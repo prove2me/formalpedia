@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d3.Thm_GlobalTheory_PtId_exists_point
 -- name    : GlobalTheory.PtId.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:29:39.789578+00:00
 -- url     : https://prove2.me/theorems/13d3adce-80e9-5982-a204-9b003387aa9d

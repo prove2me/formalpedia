@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WeilConjectures.rationality_functional_equation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Idealson
 -- created : 2026-10-20T16:35:42.955652+00:00
 -- url     : https://prove2.me/submissions/b3285f9b-7752-4846-9367-ccf05c6229e3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_af.hex_02.Def_WeilConjectures_projectiveSpace

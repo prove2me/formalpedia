@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7f.Thm_GlobalTheory_ClassSumLift_eM_eq_thPe_alt
 -- name    : GlobalTheory.ClassSumLift.eM_eq_thPe_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:44:15.238299+00:00
 -- url     : https://prove2.me/theorems/d07f72e3-d36f-5500-9fab-60badffed792

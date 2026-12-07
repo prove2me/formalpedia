@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1b.Thm_GlobalTheory_TrueGeo_ModelFn_main
 -- name    : GlobalTheory.TrueGeo.ModelFn.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:41:50.18557+00:00
 -- url     : https://prove2.me/theorems/c11bd37a-a77b-5c8b-892f-184c9b199912

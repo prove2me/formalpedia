@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ed.Thm_GlobalTheory_MixParseval_parseval
 -- name    : GlobalTheory.MixParseval.parseval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:36:03.334524+00:00
 -- url     : https://prove2.me/theorems/98ed0812-ed87-5856-afff-b5f5e7e014ed

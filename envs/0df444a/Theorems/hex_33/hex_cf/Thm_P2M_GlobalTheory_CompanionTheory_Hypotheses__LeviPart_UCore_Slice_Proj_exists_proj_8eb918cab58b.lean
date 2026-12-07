@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cf.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Slice_Proj_exists_proj_8eb918cab58b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Slice_Proj_exists_proj_8eb918cab58b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:28:09.587145+00:00
 -- url     : https://prove2.me/theorems/33cf636d-6add-50fd-bf6f-ecb4764eef5b

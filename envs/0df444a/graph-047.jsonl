@@ -12434,18 +12434,18 @@
 {"parent": "ShallowShadows_ShadowNorm_uniformDist", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "ShallowSym.crt_exact_weight", "child": "ShallowSym_weight", "via": ["solution", "statement"]}
 {"parent": "ShallowSym.eq_1", "child": "ShallowSym_IsSymmetric", "via": ["solution", "statement"]}
-{"parent": "ShallowSym.eq_4_5_certify", "child": "ShallowSym_ShiftConstraint", "via": ["statement"]}
-{"parent": "ShallowSym.eq_4_5_certify", "child": "ShallowSym_TestPasses", "via": ["statement"]}
-{"parent": "ShallowSym.eq_4_5_certify", "child": "ShallowSym_pairFn", "via": ["statement"]}
-{"parent": "ShallowSym.eq_6_pair_circuit", "child": "ShallowSym_IsSymmetric", "via": ["statement"]}
-{"parent": "ShallowSym.eq_6_pair_circuit", "child": "ShallowSym_Layer", "via": ["statement"]}
-{"parent": "ShallowSym.eq_6_pair_circuit", "child": "ShallowSym_pairFn", "via": ["statement"]}
+{"parent": "ShallowSym.eq_4_5_certify", "child": "ShallowSym_ShiftConstraint", "via": ["solution", "statement"]}
+{"parent": "ShallowSym.eq_4_5_certify", "child": "ShallowSym_TestPasses", "via": ["solution", "statement"]}
+{"parent": "ShallowSym.eq_4_5_certify", "child": "ShallowSym_pairFn", "via": ["solution", "statement"]}
+{"parent": "ShallowSym.eq_6_pair_circuit", "child": "ShallowSym_IsSymmetric", "via": ["solution", "statement"]}
+{"parent": "ShallowSym.eq_6_pair_circuit", "child": "ShallowSym_Layer", "via": ["solution", "statement"]}
+{"parent": "ShallowSym.eq_6_pair_circuit", "child": "ShallowSym_pairFn", "via": ["solution", "statement"]}
 {"parent": "ShallowSym.moduli_choice", "child": "ShallowSym_modulus", "via": ["solution", "statement"]}
 {"parent": "ShallowSym.prelim_cnf_dnf", "child": "ShallowSym_Layer", "via": ["solution", "statement"]}
 {"parent": "ShallowSym.prelim_collapse", "child": "ShallowSym_Layer", "via": ["solution", "statement"]}
 {"parent": "ShallowSym.prelim_de_morgan", "child": "ShallowSym_Layer", "via": ["solution", "statement"]}
-{"parent": "ShallowSym.shift_count", "child": "ShallowSym_ShiftConstraint", "via": ["statement"]}
-{"parent": "ShallowSym.shift_count", "child": "ShallowSym_TestPasses", "via": ["statement"]}
+{"parent": "ShallowSym.shift_count", "child": "ShallowSym_ShiftConstraint", "via": ["solution", "statement"]}
+{"parent": "ShallowSym.shift_count", "child": "ShallowSym_TestPasses", "via": ["solution", "statement"]}
 {"parent": "ShallowSym.theorem_1", "child": "ShallowSym_IsSymmetric", "via": ["statement"]}
 {"parent": "ShallowSym.theorem_1", "child": "ShallowSym_Layer", "via": ["statement"]}
 {"parent": "ShallowSym_IsSymmetric", "child": "ShallowSym_weight", "via": ["statement"]}
@@ -22269,7 +22269,7 @@
 {"parent": "SliceLinearity.Tests.corollary_6_15", "child": "SliceLinearity_Tests_Transfer", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.corollary_6_15_cube_soundness", "child": "SliceLinearity_Tests_ActiveSet", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.corollary_6_15_cube_soundness", "child": "SliceLinearity_Tests_Transfer", "via": ["statement"]}
-{"parent": "SliceLinearity.Tests.fact_5_3", "child": "SliceLinearity_Tests_SliceTests", "via": ["statement"]}
+{"parent": "SliceLinearity.Tests.fact_5_3", "child": "SliceLinearity_Tests_SliceTests", "via": ["solution", "statement"]}
 {"parent": "SliceLinearity.Tests.lemma_4_9", "child": "SliceLinearity_Tests_FiniteFourier", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.lemma_5_4", "child": "SliceLinearity_Tests_ActiveSet", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.lemma_6_10", "child": "SliceLinearity_Tests_BiasedAnalysis", "via": ["statement"]}
@@ -22548,47 +22548,47 @@
 {"parent": "SmaleNinth_Khachiyan", "child": "Polyhedron", "via": ["statement"]}
 {"parent": "SmaleNinth_KleeMinty", "child": "LinearOptimization_SimplexPivot", "via": ["statement"]}
 {"parent": "SmaleNinth_KleeMinty", "child": "Polyhedron", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_IsPerfectERF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_basicF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_6", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_6", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
-{"parent": "SmallBiasPRF.Supplement.theorem_6", "child": "SmallBiasPRF_basicF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_10", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_10", "child": "SmallBiasPRF_IsPerfectERF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_10", "child": "SmallBiasPRF_basicF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_11", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_11", "child": "SmallBiasPRF_KB", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_11", "child": "SmallBiasPRF_basicF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_13", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_13", "child": "SmallBiasPRF_KB", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_13", "child": "SmallBiasPRF_basicF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_15", "child": "SmallBiasPRF_KB", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_16", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_16", "child": "SmallBiasPRF_KB", "via": ["statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_IsPerfectERF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_4", "child": "SmallBiasPRF_basicF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_6", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_6", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.Supplement.theorem_6", "child": "SmallBiasPRF_basicF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_10", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_10", "child": "SmallBiasPRF_IsPerfectERF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_10", "child": "SmallBiasPRF_basicF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_11", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_11", "child": "SmallBiasPRF_KB", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_11", "child": "SmallBiasPRF_basicF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_13", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_13", "child": "SmallBiasPRF_KB", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_13", "child": "SmallBiasPRF_basicF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_15", "child": "SmallBiasPRF_KB", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_16", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_16", "child": "SmallBiasPRF_KB", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_17", "child": "SmallBiasPRF_Lambda", "via": ["solution", "statement"]}
-{"parent": "SmallBiasPRF.lemma_18", "child": "SmallBiasPRF_Lambda", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_18", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
+{"parent": "SmallBiasPRF.lemma_18", "child": "SmallBiasPRF_Lambda", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_18", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.lemma_24", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
 {"parent": "SmallBiasPRF.lemma_25", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_28", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_28", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_Lambda", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_statePoly", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_3", "child": "SmallBiasPRF_IsPerfectERF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["statement"]}
-{"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_KB", "via": ["statement"]}
+{"parent": "SmallBiasPRF.lemma_28", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_28", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_Lambda", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_29", "child": "SmallBiasPRF_statePoly", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_3", "child": "SmallBiasPRF_IsPerfectERF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.lemma_31", "child": "SmallBiasPRF_KB", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF.theorem_32", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_Ftilde", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_IsPerfectERF", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_8", "child": "SmallBiasPRF_Ftilde", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_8", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["statement"]}
-{"parent": "SmallBiasPRF.theorem_8", "child": "SmallBiasPRF_HasMinRelDist", "via": ["statement"]}
+{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_Ftilde", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.theorem_7", "child": "SmallBiasPRF_IsPerfectERF", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.theorem_8", "child": "SmallBiasPRF_Ftilde", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.theorem_8", "child": "SmallBiasPRF_GeneratesBiasedSpace", "via": ["solution", "statement"]}
+{"parent": "SmallBiasPRF.theorem_8", "child": "SmallBiasPRF_HasMinRelDist", "via": ["solution", "statement"]}
 {"parent": "SmallBiasPRF_Ftilde", "child": "SmallBiasPRF_IsSpectralExpander", "via": ["statement"]}
 {"parent": "SmallBiasPRF_Ftilde", "child": "SmallBiasPRF_basicF", "via": ["statement"]}
 {"parent": "SmallBiasPRF_KB", "child": "SmallBiasPRF_Lambda", "via": ["statement"]}
@@ -49391,10 +49391,10 @@
 {"parent": "StaticProphetSec.acceptance_probability", "child": "StaticProphetSec_accepted", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.acceptance_probability", "child": "StaticProphetSec_coinProb", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.acceptance_probability", "child": "StaticProphetSec_performance", "via": ["solution", "statement"]}
-{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_AR", "via": ["statement"]}
-{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_UT", "via": ["statement"]}
-{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_pbE", "via": ["statement"]}
+{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_AR", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_UT", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.bernoulli_bound", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_AR", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_UT", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_expAR", "via": ["solution", "statement"]}
@@ -49403,7 +49403,7 @@
 {"parent": "StaticProphetSec.demand_depends_on_parameters", "child": "StaticProphetSec_tieParam", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.exists_threshold", "child": "StaticProphetSec_expUtil", "via": ["statement"]}
 {"parent": "StaticProphetSec.exists_threshold", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "StaticProphetSec.hoeffding_monotonicity", "child": "CommitteeVoting_SingleVoter_PoissonBinomial", "via": ["statement"]}
+{"parent": "StaticProphetSec.hoeffding_monotonicity", "child": "CommitteeVoting_SingleVoter_PoissonBinomial", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_1", "child": "StaticProphetSec_expAR", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_1", "child": "StaticProphetSec_expUtil", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_1", "child": "StaticProphetSec_lpValue", "via": ["solution", "statement"]}
@@ -49416,20 +49416,20 @@
 {"parent": "StaticProphetSec.lemma_11", "child": "StaticProphetSec_expAR", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_11", "child": "StaticProphetSec_expUtil", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_11", "child": "StaticProphetSec_performance", "via": ["solution", "statement"]}
-{"parent": "StaticProphetSec.lemma_12", "child": "StaticProphetSec_suboptimal37", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_13", "child": "CommitteeVoting_SingleVoter_PoissonBinomial", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_2", "child": "StaticProphetSec_AR", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_2", "child": "StaticProphetSec_UT", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_2", "child": "StaticProphetSec_pbE", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_UT", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_pbE", "via": ["statement"]}
+{"parent": "StaticProphetSec.lemma_12", "child": "StaticProphetSec_suboptimal37", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_13", "child": "CommitteeVoting_SingleVoter_PoissonBinomial", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_2", "child": "StaticProphetSec_AR", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_2", "child": "StaticProphetSec_UT", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_2", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_UT", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_AR", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_UT", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
-{"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_pbE", "via": ["statement"]}
-{"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_poisE", "via": ["statement"]}
+{"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_expUtil", "via": ["statement"]}
 {"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_gamma", "via": ["statement"]}
 {"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_lpValue", "via": ["statement"]}
@@ -54801,33 +54801,33 @@
 {"parent": "StreamingWeightedSetCover1523.LowerBound.theorem_1_1", "child": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "via": ["statement"]}
 {"parent": "StreamingWeightedSetCover1523_LowerBound_HardInstance", "child": "StreamingWeightedSetCover1523_LowerBound_Model", "via": ["statement"]}
 {"parent": "StreamingWeightedSetCover1523_LowerBound_Model", "child": "DetCCHard_Protocol", "via": ["statement"]}
-{"parent": "StretchDepth.Supplement.theorem_2", "child": "StretchDepth_Supplement_IsPRFConstruction", "via": ["statement"]}
+{"parent": "StretchDepth.Supplement.theorem_2", "child": "StretchDepth_Supplement_IsPRFConstruction", "via": ["solution", "statement"]}
 {"parent": "StretchDepth.Supplement.theorem_3", "child": "StretchDepth_Supplement_IsAvoidReduction", "via": ["statement"]}
 {"parent": "StretchDepth.Supplement.theorem_7", "child": "StretchDepth_Supplement_IsNonuniformReduction", "via": ["statement"]}
 {"parent": "StretchDepth.claim_a", "child": "StretchDepth_IsPRGReduction", "via": ["statement"]}
-{"parent": "StretchDepth.claim_a", "child": "StretchDepth_crit", "via": ["statement"]}
-{"parent": "StretchDepth.claim_a", "child": "StretchDepth_testOf", "via": ["statement"]}
+{"parent": "StretchDepth.claim_a", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.claim_a", "child": "StretchDepth_testOf", "via": ["solution", "statement"]}
 {"parent": "StretchDepth.claim_b", "child": "StretchDepth_IsPRGReduction", "via": ["statement"]}
 {"parent": "StretchDepth.claim_b", "child": "StretchDepth_testOf", "via": ["statement"]}
-{"parent": "StretchDepth.critical_query_bound", "child": "StretchDepth_IsConstruction", "via": ["statement"]}
-{"parent": "StretchDepth.critical_query_bound", "child": "StretchDepth_crit", "via": ["statement"]}
-{"parent": "StretchDepth.dagger", "child": "StretchDepth_IsConstruction", "via": ["statement"]}
-{"parent": "StretchDepth.dagger", "child": "StretchDepth_crit", "via": ["statement"]}
-{"parent": "StretchDepth.divergence_implies_mem_Q", "child": "StretchDepth_Qset", "via": ["statement"]}
-{"parent": "StretchDepth.key_claim_1", "child": "StretchDepth_IsConstruction", "via": ["statement"]}
-{"parent": "StretchDepth.key_claim_1", "child": "StretchDepth_crit", "via": ["statement"]}
-{"parent": "StretchDepth.key_claim_2", "child": "StretchDepth_IsConstruction", "via": ["statement"]}
-{"parent": "StretchDepth.key_claim_2", "child": "StretchDepth_crit", "via": ["statement"]}
-{"parent": "StretchDepth.lemma_1", "child": "StretchDepth_IsConstruction", "via": ["statement"]}
-{"parent": "StretchDepth.lemma_1", "child": "StretchDepth_crit", "via": ["statement"]}
-{"parent": "StretchDepth.lemma_1", "child": "StretchDepth_testOf", "via": ["statement"]}
-{"parent": "StretchDepth.lemma_3", "child": "StretchDepth_IsPRGReduction", "via": ["statement"]}
-{"parent": "StretchDepth.no_repeat_normal_form", "child": "StretchDepth_IsConstruction", "via": ["statement"]}
-{"parent": "StretchDepth.planted_distribution", "child": "StretchDepth_PartialAssign", "via": ["statement"]}
-{"parent": "StretchDepth.prob_mem_Q", "child": "StretchDepth_Qset", "via": ["statement"]}
+{"parent": "StretchDepth.critical_query_bound", "child": "StretchDepth_IsConstruction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.critical_query_bound", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.dagger", "child": "StretchDepth_IsConstruction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.dagger", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.divergence_implies_mem_Q", "child": "StretchDepth_Qset", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.key_claim_1", "child": "StretchDepth_IsConstruction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.key_claim_1", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.key_claim_2", "child": "StretchDepth_IsConstruction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.key_claim_2", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.lemma_1", "child": "StretchDepth_IsConstruction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.lemma_1", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.lemma_1", "child": "StretchDepth_testOf", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.lemma_3", "child": "StretchDepth_IsPRGReduction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.no_repeat_normal_form", "child": "StretchDepth_IsConstruction", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.planted_distribution", "child": "StretchDepth_PartialAssign", "via": ["solution", "statement"]}
+{"parent": "StretchDepth.prob_mem_Q", "child": "StretchDepth_Qset", "via": ["solution", "statement"]}
 {"parent": "StretchDepth.sampling_equivalence", "child": "StretchDepth_PartialAssign", "via": ["solution", "statement"]}
 {"parent": "StretchDepth.testOf_mono", "child": "StretchDepth_testOf", "via": ["solution", "statement"]}
-{"parent": "StretchDepth.theorem_1", "child": "StretchDepth_IsPRGReduction", "via": ["statement"]}
+{"parent": "StretchDepth.theorem_1", "child": "StretchDepth_IsPRGReduction", "via": ["solution", "statement"]}
 {"parent": "StretchDepth.threshold_claim", "child": "StretchDepth_crit", "via": ["solution", "statement"]}
 {"parent": "StretchDepth_IsConstruction", "child": "StretchDepth_RoundTree", "via": ["statement"]}
 {"parent": "StretchDepth_IsPRGReduction", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
@@ -85634,11 +85634,11 @@
 {"parent": "TargetedSamplers.lemma_4_16", "child": "TargetedSamplers_InPrBPTC", "via": ["statement"]}
 {"parent": "TargetedSamplers.lemma_4_16", "child": "TargetedSamplers_IsOracleFor", "via": ["statement"]}
 {"parent": "TargetedSamplers.lemma_4_16", "child": "TargetedSamplers_TimeConstructible", "via": ["statement"]}
-{"parent": "TargetedSamplers.lemma_4_25", "child": "TargetedSamplers_origLayer", "via": ["statement"]}
+{"parent": "TargetedSamplers.lemma_4_25", "child": "TargetedSamplers_origLayer", "via": ["solution", "statement"]}
 {"parent": "TargetedSamplers.lemma_4_27", "child": "TargetedSamplers_Machine", "via": ["statement"]}
 {"parent": "TargetedSamplers.lemma_4_27", "child": "TargetedSamplers_encInput", "via": ["statement"]}
-{"parent": "TargetedSamplers.lemma_4_8", "child": "TargetedSamplers_IsSomewhereCondenser", "via": ["statement"]}
-{"parent": "TargetedSamplers.proposition_4_24", "child": "TargetedSamplers_bitonicNet", "via": ["statement"]}
+{"parent": "TargetedSamplers.lemma_4_8", "child": "TargetedSamplers_IsSomewhereCondenser", "via": ["solution", "statement"]}
+{"parent": "TargetedSamplers.proposition_4_24", "child": "TargetedSamplers_bitonicNet", "via": ["solution", "statement"]}
 {"parent": "TargetedSamplers.proposition_4_26", "child": "TargetedSamplers_IsConsistentMachine", "via": ["statement"]}
 {"parent": "TargetedSamplers.proposition_4_26", "child": "TargetedSamplers_IsSufficientlyUniform", "via": ["statement"]}
 {"parent": "TargetedSamplers.proposition_4_26", "child": "TargetedSamplers_rejOracleClass", "via": ["statement"]}
@@ -85651,7 +85651,7 @@
 {"parent": "TargetedSamplers.theorem_4_14", "child": "TargetedSamplers_IsCondenser", "via": ["statement"]}
 {"parent": "TargetedSamplers.theorem_4_14", "child": "TargetedSamplers_Machine", "via": ["statement"]}
 {"parent": "TargetedSamplers.theorem_4_14", "child": "TargetedSamplers_encInput", "via": ["statement"]}
-{"parent": "TargetedSamplers.theorem_4_15", "child": "TargetedSamplers_IsCondenser", "via": ["statement"]}
+{"parent": "TargetedSamplers.theorem_4_15", "child": "TargetedSamplers_IsCondenser", "via": ["solution", "statement"]}
 {"parent": "TargetedSamplers.theorem_4_2", "child": "TargetedSamplers_InPrBPTC", "via": ["statement"]}
 {"parent": "TargetedSamplers.theorem_4_2", "child": "TargetedSamplers_TimeConstructible", "via": ["statement"]}
 {"parent": "TargetedSamplers.theorem_4_23", "child": "TargetedSamplers_IsBootstrappingSystem", "via": ["statement"]}

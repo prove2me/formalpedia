@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_33.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_archimedean_multiplicity_one_of_lie
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.archimedean_multiplicity_one_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:28:02.040618+00:00
 -- url     : https://prove2.me/theorems/6c331820-cdbf-557c-b2c4-4cd63e7410ac

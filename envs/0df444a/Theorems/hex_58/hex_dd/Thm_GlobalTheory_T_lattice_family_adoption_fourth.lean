@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dd.Thm_GlobalTheory_T_lattice_family_adoption_fourth
 -- name    : GlobalTheory.T.lattice_family_adoption_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:11.409176+00:00
 -- url     : https://prove2.me/theorems/58dd1694-56a2-5683-afe8-34fe98c38605

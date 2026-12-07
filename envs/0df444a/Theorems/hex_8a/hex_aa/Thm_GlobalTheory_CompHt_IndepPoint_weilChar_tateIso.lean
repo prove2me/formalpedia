@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_aa.Thm_GlobalTheory_CompHt_IndepPoint_weilChar_tateIso
 -- name    : GlobalTheory.CompHt.IndepPoint.weilChar_tateIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:44:56.435705+00:00
 -- url     : https://prove2.me/theorems/8aaaf149-d573-5107-9889-d3f8526f9bb3

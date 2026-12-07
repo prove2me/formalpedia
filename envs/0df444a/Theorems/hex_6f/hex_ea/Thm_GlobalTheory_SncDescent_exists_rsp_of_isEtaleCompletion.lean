@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ea.Thm_GlobalTheory_SncDescent_exists_rsp_of_isEtaleCompletion
 -- name    : GlobalTheory.SncDescent.exists_rsp_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:48:16.530661+00:00
 -- url     : https://prove2.me/theorems/6fea263e-444c-5820-b77f-4076cc7b8eb8

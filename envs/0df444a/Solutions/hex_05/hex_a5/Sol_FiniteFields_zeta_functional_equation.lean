@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteFields.zeta_functional_equation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @emmgaml
 -- created : 2026-11-21T23:50:12.093546+00:00
 -- url     : https://prove2.me/submissions/f653fa05-46b5-414a-86f5-7a0dae49e92e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_af.hex_02.Def_WeilConjectures_projectiveSpace

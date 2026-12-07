@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_GlobalTheory_RegGenSmooth_genSmooth_of_isRegSurf
 -- name    : GlobalTheory.RegGenSmooth.genSmooth_of_isRegSurf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:40:57.844277+00:00
 -- url     : https://prove2.me/theorems/d49afa5d-dd9f-5e70-abf7-94df4ff4532c

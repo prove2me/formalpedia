@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b3.Thm_GlobalTheory_T_rational_section_extension
 -- name    : GlobalTheory.T.rational_section_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:45:22.004171+00:00
 -- url     : https://prove2.me/theorems/79b3cb39-4bdc-5062-9c34-4cf911ac7c04

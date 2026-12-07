@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c2.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_live_future_kernel_product
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_live_future_kernel_product
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:01:30.409873+00:00
 -- url     : https://prove2.me/theorems/1bc2c2f9-1d8c-5275-aa30-aac29d74ab05

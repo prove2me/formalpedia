@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_88.Thm_GlobalTheory_T_codim_one_integral_subscheme_dim
 -- name    : GlobalTheory.T.codim_one_integral_subscheme_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:45:35.062486+00:00
 -- url     : https://prove2.me/theorems/a98868b7-3ca3-512e-9555-5714eb665bcb

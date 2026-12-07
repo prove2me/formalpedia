@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f6.Thm_GlobalTheory_HarmInCoef_harm_mem_coefLat
 -- name    : GlobalTheory.HarmInCoef.harm_mem_coefLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:11.596875+00:00
 -- url     : https://prove2.me/theorems/89f623ad-d66b-5bbf-a90f-32ba653d071b

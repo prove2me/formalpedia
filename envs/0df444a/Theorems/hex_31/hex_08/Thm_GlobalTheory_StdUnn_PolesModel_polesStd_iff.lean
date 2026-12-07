@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_08.Thm_GlobalTheory_StdUnn_PolesModel_polesStd_iff
 -- name    : GlobalTheory.StdUnn.PolesModel.polesStd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:54:33.122163+00:00
 -- url     : https://prove2.me/theorems/31082152-18e1-59ab-924a-31d372b859bf

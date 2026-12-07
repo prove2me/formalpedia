@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_59.Thm_GlobalTheory_T_mixedModel_parseval_thetaInnerProduct
 -- name    : GlobalTheory.T.mixedModel_parseval_thetaInnerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:58:57.408513+00:00
 -- url     : https://prove2.me/theorems/eb599cdb-a0ea-5818-a599-9ef01681a22c

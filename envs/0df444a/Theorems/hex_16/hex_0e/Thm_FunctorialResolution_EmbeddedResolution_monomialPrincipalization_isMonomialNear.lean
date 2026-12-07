@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0e.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalization_isMonomialNear
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalization_isMonomialNear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:39:34.888005+00:00
 -- url     : https://prove2.me/theorems/160e8bbe-25d7-55ad-8eb3-b762de315fb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_eb.Thm_FunctorialResolution_EmbeddedResolution_DivisorReduction_comap_controlledTransform_prepend_ambientBlowupSeq
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReduction.comap_controlledTransform_prepend_ambientBlowupSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:34:38.340511+00:00
 -- url     : https://prove2.me/theorems/c5ebe295-6bfa-5b02-84cb-b1c849821373

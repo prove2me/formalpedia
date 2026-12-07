@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ab.Thm_GlobalTheory_StdUnn_PolesModel_summable_of_rank
 -- name    : GlobalTheory.StdUnn.PolesModel.summable_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:52:43.258188+00:00
 -- url     : https://prove2.me/theorems/a3ab3772-5be8-5983-a46a-8ddc776331cd

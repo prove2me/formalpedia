@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1d.Thm_StretchDepth_claim_b
 -- name    : StretchDepth.claim_b
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:07:39.479098+00:00
 -- url     : https://prove2.me/theorems/411d7af9-9278-462c-a19e-775f778dc933

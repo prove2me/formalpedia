@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_76.Thm_GlobalTheory_T_siegelWeil_free_of_block_nonempty_frames
 -- name    : GlobalTheory.T.siegelWeil_free_of_block_nonempty_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:47:37.509399+00:00
 -- url     : https://prove2.me/theorems/cb76d2d2-a8fa-504d-9226-4976b5c59b5c

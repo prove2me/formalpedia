@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ef.Thm_GlobalTheory_CompHt_IndepPoint_weil_iso
 -- name    : GlobalTheory.CompHt.IndepPoint.weil_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:00.481149+00:00
 -- url     : https://prove2.me/theorems/c5ef0de3-e8c4-5d97-9dd0-f3a47ad5732d

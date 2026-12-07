@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_15.Thm_GlobalTheory_TrueGeo_ExtConj_main
 -- name    : GlobalTheory.TrueGeo.ExtConj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:41:14.854469+00:00
 -- url     : https://prove2.me/theorems/3515d1f1-fdff-52c6-8019-8bd183db8e99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_26.Thm_GlobalTheory_VolBr_Model_good_dbl
 -- name    : GlobalTheory.VolBr.Model.good_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:57.627231+00:00
 -- url     : https://prove2.me/theorems/2926e6e4-5e89-5d1a-a0ac-84791f001c91

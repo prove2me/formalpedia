@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6e.Thm_LosslessCond_lemma_5_1
 -- name    : LosslessCond.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T11:36:24.076432+00:00
 -- url     : https://prove2.me/theorems/026e5495-9e75-4592-967f-e58dfc97ed83

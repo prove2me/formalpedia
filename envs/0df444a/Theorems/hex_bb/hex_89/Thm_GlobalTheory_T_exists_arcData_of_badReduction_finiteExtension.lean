@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_89.Thm_GlobalTheory_T_exists_arcData_of_badReduction_finiteExtension
 -- name    : GlobalTheory.T.exists_arcData_of_badReduction_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:25:44.612735+00:00
 -- url     : https://prove2.me/theorems/bb897b38-b0be-5588-8000-02f4954e782b

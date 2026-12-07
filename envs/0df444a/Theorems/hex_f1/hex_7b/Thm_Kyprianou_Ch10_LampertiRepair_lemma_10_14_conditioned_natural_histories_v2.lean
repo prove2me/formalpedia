@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7b.Thm_Kyprianou_Ch10_LampertiRepair_lemma_10_14_conditioned_natural_histories_v2
 -- name    : Kyprianou.Ch10.LampertiRepair.lemma_10_14_conditioned_natural_histories_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T14:18:20.980695+00:00
 -- url     : https://prove2.me/theorems/f17b29f2-bd17-5b44-8e9f-e94543160d01

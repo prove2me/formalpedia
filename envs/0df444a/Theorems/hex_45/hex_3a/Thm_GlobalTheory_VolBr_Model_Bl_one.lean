@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3a.Thm_GlobalTheory_VolBr_Model_Bl_one
 -- name    : GlobalTheory.VolBr.Model.Bl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:26.063316+00:00
 -- url     : https://prove2.me/theorems/453a4cf4-ed41-587b-b95a-e26731978561

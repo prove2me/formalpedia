@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_90.Thm_PolynomialSampling137_OneThird_lemma_2
 -- name    : PolynomialSampling137.OneThird.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T10:27:21.435188+00:00
 -- url     : https://prove2.me/theorems/09908547-c99d-41c9-85e4-b3c62e2577a9

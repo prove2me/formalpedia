@@ -16905,8 +16905,8 @@
 {"parent": "AvoidPlast.augmented_pcp", "child": "AvoidPlast_output", "via": ["statement"]}
 {"parent": "AvoidPlast.augmented_pcp", "child": "AvoidPlast_padLen", "via": ["statement"]}
 {"parent": "AvoidPlast.augmented_pcp", "child": "AvoidPlast_workSpace", "via": ["statement"]}
-{"parent": "AvoidPlast.claim_4_5_1", "child": "AvoidPlast_composedPoly", "via": ["statement"]}
-{"parent": "AvoidPlast.claim_4_5_1", "child": "AvoidPlast_relDist", "via": ["statement"]}
+{"parent": "AvoidPlast.claim_4_5_1", "child": "AvoidPlast_composedPoly", "via": ["solution", "statement"]}
+{"parent": "AvoidPlast.claim_4_5_1", "child": "AvoidPlast_relDist", "via": ["solution", "statement"]}
 {"parent": "AvoidPlast.corollary_4_3", "child": "AvoidPlast_Accepts", "via": ["statement"]}
 {"parent": "AvoidPlast.corollary_4_3", "child": "AvoidPlast_HaltsWithin", "via": ["statement"]}
 {"parent": "AvoidPlast.corollary_4_3", "child": "AvoidPlast_IsPCPP", "via": ["statement"]}

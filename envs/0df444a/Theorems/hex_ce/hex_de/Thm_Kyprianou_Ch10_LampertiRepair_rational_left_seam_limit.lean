@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_de.Thm_Kyprianou_Ch10_LampertiRepair_rational_left_seam_limit
 -- name    : Kyprianou.Ch10.LampertiRepair.rational_left_seam_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T11:37:43.390387+00:00
 -- url     : https://prove2.me/theorems/cedead1f-32ac-5d84-a5ce-af4ed577832c

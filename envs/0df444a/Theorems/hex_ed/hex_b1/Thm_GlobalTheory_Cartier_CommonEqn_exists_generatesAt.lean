@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b1.Thm_GlobalTheory_Cartier_CommonEqn_exists_generatesAt
 -- name    : GlobalTheory.Cartier.CommonEqn.exists_generatesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:39:25.012489+00:00
 -- url     : https://prove2.me/theorems/edb1b5f3-fdba-5b4c-9896-50f8db36564d

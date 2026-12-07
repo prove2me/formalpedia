@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3f.Thm_DerandLDT_corollary_6_1
 -- name    : DerandLDT.corollary_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-08T23:08:04.88793+00:00
 -- url     : https://prove2.me/theorems/143f93a0-b9ab-44dd-8f6d-831ff963eed8

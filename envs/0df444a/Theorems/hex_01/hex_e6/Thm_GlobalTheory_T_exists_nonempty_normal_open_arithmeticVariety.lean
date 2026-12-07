@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e6.Thm_GlobalTheory_T_exists_nonempty_normal_open_arithmeticVariety
 -- name    : GlobalTheory.T.exists_nonempty_normal_open_arithmeticVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:48:28.848649+00:00
 -- url     : https://prove2.me/theorems/01e66067-01d9-50a8-8f5a-5e323c8a8734

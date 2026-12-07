@@ -30661,24 +30661,24 @@
 {"parent": "DDNNFNeg.lemma_5_4", "child": "DDNNFNeg_IsBalancedCutExpander", "via": ["statement"]}
 {"parent": "DDNNFNeg.lemma_5_4", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["statement"]}
 {"parent": "DDNNFNeg.lemma_5_4", "child": "DDNNFNeg_edgeNbhd", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_IsFree", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_IsRectangle", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_condFrac", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_fG", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_indepSets", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_IsFree", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_IsRectangle", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_fG", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_indepSets", "via": ["statement"]}
+{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_IsFree", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_IsRectangle", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_condFrac", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_fG", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5", "child": "DDNNFNeg_indepSets", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_IsFree", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_IsRectangle", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_fG", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_5_claim", "child": "DDNNFNeg_indepSets", "via": ["solution", "statement"]}
 {"parent": "DDNNFNeg.lemma_5_6", "child": "DDNNFNeg_IsBalancedCutExpander", "via": ["statement"]}
 {"parent": "DDNNFNeg.lemma_5_6", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["statement"]}
 {"parent": "DDNNFNeg.lemma_5_6", "child": "DDNNFNeg_IsRectangle", "via": ["statement"]}
 {"parent": "DDNNFNeg.lemma_5_6", "child": "DDNNFNeg_fG", "via": ["statement"]}
 {"parent": "DDNNFNeg.lemma_5_6", "child": "DDNNFNeg_indepSets", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_6_eq_1", "child": "DDNNFNeg_IsFree", "via": ["statement"]}
-{"parent": "DDNNFNeg.lemma_5_6_eq_1", "child": "DDNNFNeg_indepSets", "via": ["statement"]}
+{"parent": "DDNNFNeg.lemma_5_6_eq_1", "child": "DDNNFNeg_IsFree", "via": ["solution", "statement"]}
+{"parent": "DDNNFNeg.lemma_5_6_eq_1", "child": "DDNNFNeg_indepSets", "via": ["solution", "statement"]}
 {"parent": "DDNNFNeg.proposition_5_1", "child": "DDNNFNeg_IsProperEdgeColoring", "via": ["statement"]}
 {"parent": "DDNNFNeg.proposition_5_1", "child": "DDNNFNeg_NNF_Computes", "via": ["statement"]}
 {"parent": "DDNNFNeg.proposition_5_1", "child": "DDNNFNeg_NNF_IsConstFree", "via": ["statement"]}
@@ -69535,7 +69535,7 @@
 {"parent": "DerandLDT.Supplement.theorem_7_1", "child": "LineVsPoint_agr", "via": ["statement"]}
 {"parent": "DerandLDT.corollary_3_12", "child": "DerandLDT_disc", "via": ["solution", "statement"]}
 {"parent": "DerandLDT.corollary_3_13", "child": "DerandLDT_disc", "via": ["solution", "statement"]}
-{"parent": "DerandLDT.corollary_6_1", "child": "DerandLDT_localAgr", "via": ["statement"]}
+{"parent": "DerandLDT.corollary_6_1", "child": "DerandLDT_localAgr", "via": ["solution", "statement"]}
 {"parent": "DerandLDT.lemma_2_1", "child": "LineVsPoint_LineTable", "via": ["statement"]}
 {"parent": "DerandLDT.lemma_2_1", "child": "LineVsPoint_lineRestrict", "via": ["statement"]}
 {"parent": "DerandLDT.lemma_3_9", "child": "LineVsPoint_AffFlat", "via": ["statement"]}
@@ -69547,7 +69547,7 @@
 {"parent": "DerandLDT.theorem_1_2", "child": "DerandLDT.lemma_3_2_ii", "via": ["solution"]}
 {"parent": "DerandLDT.theorem_1_2", "child": "DerandLDT_localAgr", "via": ["solution", "statement"]}
 {"parent": "DerandLDT.theorem_1_2", "child": "LineVsPoint_agr", "via": ["solution", "statement"]}
-{"parent": "DerandLDT.theorem_3_15", "child": "DerandLDT_newtonApprox", "via": ["statement"]}
+{"parent": "DerandLDT.theorem_3_15", "child": "DerandLDT_newtonApprox", "via": ["solution", "statement"]}
 {"parent": "DerandLDT.theorem_3_16", "child": "DerandLDT_newtonApprox", "via": ["statement"]}
 {"parent": "DerandLDT_linesAlong", "child": "LineVsPoint_AffFlat", "via": ["statement"]}
 {"parent": "DerandLDT_localAgr", "child": "DerandLDT_linesAlong", "via": ["statement"]}

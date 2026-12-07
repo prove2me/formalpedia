@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_93.Thm_LubyMIS_Derandomized_best_sample_point
 -- name    : LubyMIS.Derandomized.best_sample_point
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T22:59:55.287904+00:00
 -- url     : https://prove2.me/theorems/16932baa-17d9-4a2e-8824-e726e5f347fb

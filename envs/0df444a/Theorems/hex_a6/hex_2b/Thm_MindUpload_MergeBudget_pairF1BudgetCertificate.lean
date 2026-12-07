@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2b.Thm_MindUpload_MergeBudget_pairF1BudgetCertificate
 -- name    : MindUpload.MergeBudget.pairF1BudgetCertificate
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T12:38:19.51978+00:00
 -- url     : https://prove2.me/theorems/a62bd71c-663f-53ff-9e30-7d5272af2e49

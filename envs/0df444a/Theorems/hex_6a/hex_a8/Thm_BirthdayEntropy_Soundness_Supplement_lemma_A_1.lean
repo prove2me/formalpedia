@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a8.Thm_BirthdayEntropy_Soundness_Supplement_lemma_A_1
 -- name    : BirthdayEntropy.Soundness.Supplement.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:19:56.092284+00:00
 -- url     : https://prove2.me/theorems/6aa80d81-0374-4db7-afd6-fdc7085e0a7f

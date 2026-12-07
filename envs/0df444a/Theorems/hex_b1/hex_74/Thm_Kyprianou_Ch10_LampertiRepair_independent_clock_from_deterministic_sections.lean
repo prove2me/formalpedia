@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_74.Thm_Kyprianou_Ch10_LampertiRepair_independent_clock_from_deterministic_sections
 -- name    : Kyprianou.Ch10.LampertiRepair.independent_clock_from_deterministic_sections
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T11:32:44.268009+00:00
 -- url     : https://prove2.me/theorems/b1747b43-661d-5ab3-99cb-4fa5b50066a0

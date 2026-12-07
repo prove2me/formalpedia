@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_02.Thm_GlobalTheory_T_induced_metric_difference_log
 -- name    : GlobalTheory.T.induced_metric_difference_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:48:13.289868+00:00
 -- url     : https://prove2.me/theorems/41025223-002c-5ce2-90cc-95efe836eb32

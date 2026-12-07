@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_09.Thm_GOSNIZK_DLINCommit_wi_same_proof
 -- name    : GOSNIZK.DLINCommit.wi_same_proof
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:26:04.113869+00:00
 -- url     : https://prove2.me/theorems/51092703-887f-48b8-b5cd-2e55ac2e1f4e

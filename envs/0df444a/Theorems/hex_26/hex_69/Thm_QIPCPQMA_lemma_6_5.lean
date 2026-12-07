@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_69.Thm_QIPCPQMA_lemma_6_5
 -- name    : QIPCPQMA.lemma_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:22.531382+00:00
 -- url     : https://prove2.me/theorems/2669c29b-f32e-5d1a-92a0-afa59d4ad566

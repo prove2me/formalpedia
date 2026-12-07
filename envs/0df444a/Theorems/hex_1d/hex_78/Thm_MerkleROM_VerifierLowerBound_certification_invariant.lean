@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_78.Thm_MerkleROM_VerifierLowerBound_certification_invariant
 -- name    : MerkleROM.VerifierLowerBound.certification_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T22:33:50.428701+00:00
 -- url     : https://prove2.me/theorems/1d78a2fe-35ac-4900-9eaa-1132b4a32720

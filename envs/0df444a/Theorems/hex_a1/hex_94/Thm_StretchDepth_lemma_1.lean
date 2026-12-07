@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_94.Thm_StretchDepth_lemma_1
 -- name    : StretchDepth.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:07:25.80281+00:00
 -- url     : https://prove2.me/theorems/a194405d-a360-42d9-9b59-888e7f3deaef

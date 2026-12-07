@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_5f.Thm_GlobalTheory_T_exists_bottomPair_smallMember_twisted_tuple
 -- name    : GlobalTheory.T.exists_bottomPair_smallMember_twisted_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:49:28.238928+00:00
 -- url     : https://prove2.me/theorems/915f22e7-74c2-568e-a950-11903ae0ea65

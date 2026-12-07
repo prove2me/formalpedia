@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_98.Thm_GlobalTheory_T_exists_localObjectFamily_classesDetermineRows
 -- name    : GlobalTheory.T.exists_localObjectFamily_classesDetermineRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:57:57.955483+00:00
 -- url     : https://prove2.me/theorems/68988c7a-1d70-5373-876b-bcfea6dad1a5

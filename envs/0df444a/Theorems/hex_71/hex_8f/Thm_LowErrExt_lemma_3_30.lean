@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8f.Thm_LowErrExt_lemma_3_30
 -- name    : LowErrExt.lemma_3_30
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:54:31.791057+00:00
 -- url     : https://prove2.me/theorems/718f195f-2213-4cd3-b43e-524ad9f698b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b1.Thm_GlobalTheory_TrueGeo_finite_places_lg_ne_zero
 -- name    : GlobalTheory.TrueGeo.finite_places_lg_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:44:47.917326+00:00
 -- url     : https://prove2.me/theorems/34b14fc7-8f8e-5332-8dd0-7d8b212357bb

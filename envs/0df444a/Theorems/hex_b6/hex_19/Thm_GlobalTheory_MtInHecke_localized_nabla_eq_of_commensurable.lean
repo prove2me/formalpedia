@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_19.Thm_GlobalTheory_MtInHecke_localized_nabla_eq_of_commensurable
 -- name    : GlobalTheory.MtInHecke.localized_nabla_eq_of_commensurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:04.738837+00:00
 -- url     : https://prove2.me/theorems/b619e44e-3772-524d-9805-aa48ce95aade

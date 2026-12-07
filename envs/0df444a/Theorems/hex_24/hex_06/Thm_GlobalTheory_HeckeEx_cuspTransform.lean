@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_06.Thm_GlobalTheory_HeckeEx_cuspTransform
 -- name    : GlobalTheory.HeckeEx.cuspTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:42.474314+00:00
 -- url     : https://prove2.me/theorems/2406ed4c-718c-5994-90c6-79921da714db

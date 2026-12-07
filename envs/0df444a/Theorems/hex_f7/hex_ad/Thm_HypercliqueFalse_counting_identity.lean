@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ad.Thm_HypercliqueFalse_counting_identity
 -- name    : HypercliqueFalse.counting_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:32:15.410284+00:00
 -- url     : https://prove2.me/theorems/f7adfa60-b676-48b4-aec9-6a4494363ff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_fc.Thm_SignOpNorm_lemma5_Phi
 -- name    : SignOpNorm.lemma5_Phi
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:17:50.743026+00:00
 -- url     : https://prove2.me/theorems/0dfc9e51-4c09-5178-bb72-506c8e434124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cf.Thm_GlobalTheory_T_closed_point_algebraic
 -- name    : GlobalTheory.T.closed_point_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:46:47.715491+00:00
 -- url     : https://prove2.me/theorems/34cfb587-7a82-5060-9fd2-dad6fc0881af

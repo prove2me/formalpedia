@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5b.Thm_GlobalTheory_RegCoverExists_nonempty_regCover
 -- name    : GlobalTheory.RegCoverExists.nonempty_regCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:48:28.885932+00:00
 -- url     : https://prove2.me/theorems/fc5bbc89-58c1-5710-8366-18b5cb462550

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9a.Thm_GlobalTheory_DetExtendZero_exists_above
 -- name    : GlobalTheory.DetExtendZero.exists_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:31:04.55936+00:00
 -- url     : https://prove2.me/theorems/e89ab9bb-285a-590d-8572-d3cb4a3191e4

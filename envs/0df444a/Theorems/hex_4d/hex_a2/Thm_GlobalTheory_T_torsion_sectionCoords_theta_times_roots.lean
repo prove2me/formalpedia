@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a2.Thm_GlobalTheory_T_torsion_sectionCoords_theta_times_roots
 -- name    : GlobalTheory.T.torsion_sectionCoords_theta_times_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:05.364295+00:00
 -- url     : https://prove2.me/theorems/4da2ac78-3187-5143-8da2-b829de134fdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a1.Thm_EFI1PRS_Uniform_quantum_one_time_pad
 -- name    : EFI1PRS.Uniform.quantum_one_time_pad
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T05:03:40.332771+00:00
 -- url     : https://prove2.me/theorems/efa167da-9f44-485a-a3f8-b72dc52cce8b

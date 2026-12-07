@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_94.Thm_P2M_GlobalTheory_CompHt_IndepPoint_al__tateIso_c752e5e9c62e
 -- name    : P2M_GlobalTheory_CompHt_IndepPoint_al__tateIso_c752e5e9c62e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:11.093078+00:00
 -- url     : https://prove2.me/theorems/fa94c4e3-3737-5320-a127-e7bec85e765b

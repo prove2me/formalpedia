@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_81.Thm_GlobalTheory_Vert_Model_exists_chart_trdeg_eq_relDim
 -- name    : GlobalTheory.Vert.Model.exists_chart_trdeg_eq_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:45:38.976927+00:00
 -- url     : https://prove2.me/theorems/f581695a-a387-592c-9d98-bd40c149ccd1

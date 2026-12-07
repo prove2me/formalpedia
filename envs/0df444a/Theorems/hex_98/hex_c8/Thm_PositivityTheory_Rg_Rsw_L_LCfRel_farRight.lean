@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c8.Thm_PositivityTheory_Rg_Rsw_L_LCfRel_farRight
 -- name    : PositivityTheory.Rg.Rsw.L.LCfRel.farRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:20:54.864453+00:00
 -- url     : https://prove2.me/theorems/98c821a8-f995-5954-a1af-f68956a35c70

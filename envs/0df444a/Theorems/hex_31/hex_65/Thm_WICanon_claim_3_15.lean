@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_65.Thm_WICanon_claim_3_15
 -- name    : WICanon.claim_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T11:06:14.717146+00:00
 -- url     : https://prove2.me/theorems/3165bc0a-9afe-4269-8b7e-db7fd4c56b99

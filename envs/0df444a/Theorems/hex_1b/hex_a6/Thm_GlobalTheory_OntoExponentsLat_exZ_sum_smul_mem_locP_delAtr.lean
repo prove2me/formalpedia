@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a6.Thm_GlobalTheory_OntoExponentsLat_exZ_sum_smul_mem_locP_delAtr
 -- name    : GlobalTheory.OntoExponentsLat.exZ_sum_smul_mem_locP_delAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:15:22.996174+00:00
 -- url     : https://prove2.me/theorems/1ba6d447-b8fe-5da1-a31a-7a4d16810400

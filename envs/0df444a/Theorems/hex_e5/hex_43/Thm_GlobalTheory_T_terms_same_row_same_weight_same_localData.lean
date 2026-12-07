@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_43.Thm_GlobalTheory_T_terms_same_row_same_weight_same_localData
 -- name    : GlobalTheory.T.terms_same_row_same_weight_same_localData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:54:06.042424+00:00
 -- url     : https://prove2.me/theorems/e543a1ae-d411-5a67-aeb0-32a5c4618572

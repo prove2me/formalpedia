@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7c.Thm_LubyMIS_Derandomized_theorem3
 -- name    : LubyMIS.Derandomized.theorem3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T22:59:28.173993+00:00
 -- url     : https://prove2.me/theorems/ac7c8119-52d0-4e24-8bb1-4e8778ac1a1c

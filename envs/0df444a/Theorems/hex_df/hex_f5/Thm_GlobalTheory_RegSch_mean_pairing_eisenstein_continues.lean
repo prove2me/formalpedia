@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_GlobalTheory_RegSch_mean_pairing_eisenstein_continues
 -- name    : GlobalTheory.RegSch.mean_pairing_eisenstein_continues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:18.485486+00:00
 -- url     : https://prove2.me/theorems/dff5467f-f200-53a4-91a7-65f531a94321

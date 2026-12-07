@@ -1169,11 +1169,11 @@
 {"parent": "AGProxGap.lemma_3_7", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
 {"parent": "AGProxGap.lemma_3_7", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
 {"parent": "AGProxGap.lemma_3_7", "child": "BeatingGV42_goppaCode", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_8", "child": "AGProxGap_curve", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_8", "child": "AGProxGap_interDist", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_8", "child": "AlgebraicCurve_AdelicIndex", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_8", "child": "AlgebraicCurve_IsCurveOver", "via": ["statement"]}
-{"parent": "AGProxGap.lemma_3_8", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["statement"]}
+{"parent": "AGProxGap.lemma_3_8", "child": "AGProxGap_curve", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_8", "child": "AGProxGap_interDist", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_8", "child": "AlgebraicCurve_AdelicIndex", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_8", "child": "AlgebraicCurve_IsCurveOver", "via": ["solution", "statement"]}
+{"parent": "AGProxGap.lemma_3_8", "child": "AlgebraicCurve_PlaceEvaluation", "via": ["solution", "statement"]}
 {"parent": "AGProxGap.theorem_1_1", "child": "AGProxGap_HasCA", "via": ["statement"]}
 {"parent": "AGProxGap.theorem_1_1", "child": "AGProxGap_OnePointData", "via": ["statement"]}
 {"parent": "AGProxGap.theorem_1_1", "child": "AGProxGap_agCode", "via": ["statement"]}
@@ -12425,8 +12425,8 @@
 {"parent": "AcceptSubcube.lemma_5_3", "child": "AcceptSubcube_roundDraws", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_5_3", "child": "AcceptSubcube_star", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_5_3", "child": "AcceptSubcube_subcubeDim", "via": ["statement"]}
-{"parent": "AcceptSubcube.lemma_5_4", "child": "AcceptSubcube_GInst", "via": ["statement"]}
-{"parent": "AcceptSubcube.lemma_5_4", "child": "AcceptSubcube_cost", "via": ["statement"]}
+{"parent": "AcceptSubcube.lemma_5_4", "child": "AcceptSubcube_GInst", "via": ["solution", "statement"]}
+{"parent": "AcceptSubcube.lemma_5_4", "child": "AcceptSubcube_cost", "via": ["solution", "statement"]}
 {"parent": "AcceptSubcube.theorem_1_1", "child": "AcceptSubcube_GInst", "via": ["statement"]}
 {"parent": "AcceptSubcube.theorem_1_1", "child": "AcceptSubcube_coinFrac", "via": ["statement"]}
 {"parent": "AcceptSubcube.theorem_1_1", "child": "AcceptSubcube_cost", "via": ["statement"]}
@@ -19400,19 +19400,19 @@
 {"parent": "AdaptiveRLDC_LowerBound_SampleDecoder", "child": "AdaptiveRLDC_LowerBound_FiniteWeights", "via": ["statement"]}
 {"parent": "AdaptiveRLDC_LowerBound_SelfBounding", "child": "AdaptiveRLDC_LowerBound_FiniteWeights", "via": ["statement"]}
 {"parent": "AdaptiveRLDC_LowerBound_SetOperations", "child": "AdaptiveRLDC_LowerBound_FiniteWeights", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.additive_to_relative", "child": "AdaptiveRefresh_Main_Graph", "via": ["statement"]}
+{"parent": "AdaptiveRefresh.Main.additive_to_relative", "child": "AdaptiveRefresh_Main_Graph", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.adjacency_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.contractive_freedman", "child": "AdaptiveRefresh_Main_MatrixProcess", "via": ["statement"]}
+{"parent": "AdaptiveRefresh.Main.contractive_freedman", "child": "AdaptiveRefresh_Main_MatrixProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.counter_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.counter_repairs", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.decremental_additive", "child": "AdaptiveRefresh_Main_OnlineMachine", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.estimated_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
+{"parent": "AdaptiveRefresh.Main.estimated_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.fully_dynamic_spectral_sparsifier", "child": "AdaptiveRefresh_Main_OnlineMachine", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.laplacian_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.refresh_count", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.termination_steps", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.true_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.variance_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
+{"parent": "AdaptiveRefresh.Main.termination_steps", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
+{"parent": "AdaptiveRefresh.Main.true_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
+{"parent": "AdaptiveRefresh.Main.variance_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh_Main_Graph", "child": "SpectralSparsify_Sampling_WeightedGraph", "via": ["statement"]}
 {"parent": "AdaptiveRefresh_Main_Graph", "child": "WeightedSpectralSketch_LowerBound_Graph", "via": ["statement"]}
 {"parent": "AdaptiveRefresh_Main_MatrixProcess", "child": "AdaptiveRefresh_Main_Graph", "via": ["statement"]}
@@ -22934,7 +22934,7 @@
 {"parent": "AgreementTop736_Exact_Supplement_Hamming", "child": "AgreementTop736_Exact_Regularized", "via": ["statement"]}
 {"parent": "AgreementTop736_Exact_Supplement_Layers", "child": "AgreementTop736_Exact_Model", "via": ["statement"]}
 {"parent": "AgreementTop736_Exact_Supplement_Transfer", "child": "AgreementTop736_Exact_Supplement_Layers", "via": ["statement"]}
-{"parent": "AgriChain.LandAlloc.aon_reduction", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
+{"parent": "AgriChain.LandAlloc.aon_reduction", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.lemma_1", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.lemma_2", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.overplanting", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}

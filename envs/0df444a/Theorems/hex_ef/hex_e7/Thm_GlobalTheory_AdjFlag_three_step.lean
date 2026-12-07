@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e7.Thm_GlobalTheory_AdjFlag_three_step
 -- name    : GlobalTheory.AdjFlag.three_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:45:50.184602+00:00
 -- url     : https://prove2.me/theorems/efe7f728-250e-56ef-ac73-839eaa34c5ae

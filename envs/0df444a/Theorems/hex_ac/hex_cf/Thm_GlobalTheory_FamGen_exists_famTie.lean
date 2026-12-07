@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_GlobalTheory_FamGen_exists_famTie
 -- name    : GlobalTheory.FamGen.exists_famTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:55:32.830489+00:00
 -- url     : https://prove2.me/theorems/accf22d5-1d9c-5435-84be-6026ffaf8140

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9b.Thm_GlobalTheory_AdjFlag_rank_two
 -- name    : GlobalTheory.AdjFlag.rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:45:07.864814+00:00
 -- url     : https://prove2.me/theorems/c39bf110-251d-52ea-8099-7149565b2bc2

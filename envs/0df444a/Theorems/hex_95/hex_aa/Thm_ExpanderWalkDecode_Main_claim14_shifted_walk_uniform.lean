@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_aa.Thm_ExpanderWalkDecode_Main_claim14_shifted_walk_uniform
 -- name    : ExpanderWalkDecode.Main.claim14_shifted_walk_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:22:41.275415+00:00
 -- url     : https://prove2.me/theorems/95aa5f80-6c41-44c0-9827-53f3605f151a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_02.Thm_GlobalTheory_T_exists_ext_place_of_ne_zero_maximal
 -- name    : GlobalTheory.T.exists_ext_place_of_ne_zero_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:47:30.840496+00:00
 -- url     : https://prove2.me/theorems/8d02bb3f-2f00-538a-9e27-af8774563cee

@@ -1,0 +1,32 @@
+-- Prove2me | solution 2 for PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-07T20:52:02.151212+00:00
+-- url     : https://prove2.me/submissions/1b5b3c67-5a0f-40ac-a96a-b8ffbf4eef89
+
+import Definitions.hex_03.hex_8e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfHerm
+import Definitions.hex_b3.hex_3f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermCL
+import Definitions.hex_2a.hex_7f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermXB
+import Definitions.hex_7c.hex_86.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LocalIntegralOfSubstitution
+import Definitions.hex_08.hex_9d.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound
+import Definitions.hex_d7.hex_9c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermC
+import Definitions.hex_0d.hex_52.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LatticesCloseLocally
+import Definitions.hex_18.hex_40.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UnitaryClassMass
+import Theorems.hex_a7.hex_a9.Thm_PI_UnitaryGroupMassFormula_UJClassMass_hermitian_approximation
+import Theorems.hex_6b.hex_f9.Thm_PI_UnitaryGroupMassFormula_UJClassMass_uJClassMass_of_herm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.UnitaryGroupMassFormula PI.UnitaryGroupMassFormula.UJClassMass
+namespace PI.UnitaryGroupMassFormula.UJClassMass
+theorem _root_.solution : PI.UJClassMass2.UJClassMass :=
+  uJClassMass_of_herm hermitian_approximation
+end PI.UnitaryGroupMassFormula.UJClassMass

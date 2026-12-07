@@ -55923,7 +55923,7 @@
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutBesselEigen", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliDetAdInvariant", "via": ["statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutBesselEigen", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_InvariantOperatorUnderJacquet", "via": ["statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutBesselEigen", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutMP2", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValLatG", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValBwG", "via": ["solution", "statement"]}
 {"parent": "OpenProblems.QEDE011.claim", "child": "QED_E011", "via": ["solution", "statement"]}

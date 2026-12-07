@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6b.Thm_GlobalTheory_TrueGeo_SmallSec_exists_point
 -- name    : GlobalTheory.TrueGeo.SmallSec.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:45:18.263606+00:00
 -- url     : https://prove2.me/theorems/866be2b6-aa8f-5076-a288-e5c694d392f2

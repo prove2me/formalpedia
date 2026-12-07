@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_51.Thm_GlobalTheory_CoefUnfold_sum_translates_eq
 -- name    : GlobalTheory.CoefUnfold.sum_translates_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:19:04.392513+00:00
 -- url     : https://prove2.me/theorems/a051287e-6716-505b-b5c2-7fa73b3f0b9d

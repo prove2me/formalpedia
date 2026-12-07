@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1f.Thm_GlobalTheory_FamilyNormRational_familyGroupSumFactorsRowWeightAmplitude
 -- name    : GlobalTheory.FamilyNormRational.familyGroupSumFactorsRowWeightAmplitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:10:02.008651+00:00
 -- url     : https://prove2.me/theorems/671f427a-784f-59ed-8cc5-900c2109e0f7

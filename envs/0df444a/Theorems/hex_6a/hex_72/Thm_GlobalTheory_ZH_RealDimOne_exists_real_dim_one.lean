@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_72.Thm_GlobalTheory_ZH_RealDimOne_exists_real_dim_one
 -- name    : GlobalTheory.ZH.RealDimOne.exists_real_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:45.484123+00:00
 -- url     : https://prove2.me/theorems/6a72ead1-f4cd-5849-aaa1-1df0d45d5070

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f9.Thm_GlobalTheory_TrueGeo_Adl_nefFib_triv
 -- name    : GlobalTheory.TrueGeo.Adl.nefFib_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:37:59.586379+00:00
 -- url     : https://prove2.me/theorems/8bf9d8a1-77ff-59fc-b243-9becdf2d2edf

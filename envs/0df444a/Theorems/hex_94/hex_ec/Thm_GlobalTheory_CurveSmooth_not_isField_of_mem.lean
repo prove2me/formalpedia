@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ec.Thm_GlobalTheory_CurveSmooth_not_isField_of_mem
 -- name    : GlobalTheory.CurveSmooth.not_isField_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:47:17.529915+00:00
 -- url     : https://prove2.me/theorems/94ec9328-eec6-5ac5-b54e-fd7f93ba6afe

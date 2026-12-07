@@ -19932,12 +19932,12 @@
 {"parent": "Formalism.L2.FormalSeriesBounds.SelfConjCharts.coeff_sum_rescale", "child": "Formalism.L2.FormalSeriesBounds.InL.rescale", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.SelfConjCharts.coeff_sum_rescale", "child": "Formalism_SharpRestriction_GrowthBounds_SumRescaleTySTwo", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.SelfConjCharts.coeff_sum_rescale", "child": "Formalism_SharpRestriction_GrowthBounds_CoeffOneAlongCvLg", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OneSidedLemma4", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_TransStep", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.transStep", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PlaneSA.isCompact_qn_eq_one_at_place", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnisotropicQuaternionNormOneCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PlaneSA.isCompact_qn_eq_one_at_place", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PlaneSA.isCompact_qn_eq_one_at_place", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
@@ -69088,7 +69088,7 @@
 {"parent": "GlobalTheory.TripleGlue.pull_cub", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlueTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TripleGlue.pull_cub", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabMapOfLbIso", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.key_iff", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.key_iff", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.key_iff", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.key_iff", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilUnramifiedCompare.symplH_eq", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_SymplHAddRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilUnramifiedCompare.symplH_eq", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MemHermitianStandardLatticeIffPairingIntegral", "via": ["solution", "statement"]}
@@ -90736,7 +90736,7 @@
 {"parent": "GlobalTheory.T.invariant_pairing_mirabolic_vanishing", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_SegmentCuspLines_CuspLinesIrr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.invariant_pairing_mirabolic_vanishing", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.mem_tens_nabla", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.mem_tens_nabla", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.mem_tens_nabla", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.mem_tens_nabla", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
 {"parent": "rungeBump_zero", "child": "RequestProject_MainMiddle", "via": ["solution", "statement"]}
 {"parent": "rungeBump_zero", "child": "RequestProject_MainBase", "via": ["solution", "statement"]}

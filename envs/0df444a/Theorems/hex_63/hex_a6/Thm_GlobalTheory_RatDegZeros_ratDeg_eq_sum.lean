@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a6.Thm_GlobalTheory_RatDegZeros_ratDeg_eq_sum
 -- name    : GlobalTheory.RatDegZeros.ratDeg_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:45:17.769828+00:00
 -- url     : https://prove2.me/theorems/63a61330-aab2-5325-b4c5-da175d3c08b4

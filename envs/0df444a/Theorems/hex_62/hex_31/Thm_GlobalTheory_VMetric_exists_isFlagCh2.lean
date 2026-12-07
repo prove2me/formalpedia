@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_31.Thm_GlobalTheory_VMetric_exists_isFlagCh2
 -- name    : GlobalTheory.VMetric.exists_isFlagCh2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:46:27.697057+00:00
 -- url     : https://prove2.me/theorems/62317881-c3e4-5a15-9592-ba413810b4af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8a.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_lamperti_identified_mechanism
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_lamperti_identified_mechanism
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T14:53:29.289224+00:00
 -- url     : https://prove2.me/theorems/c18a7904-86c6-5976-a188-00eb19f7b31e

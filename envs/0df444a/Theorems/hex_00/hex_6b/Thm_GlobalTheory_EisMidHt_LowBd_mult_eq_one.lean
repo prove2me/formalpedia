@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_GlobalTheory_EisMidHt_LowBd_mult_eq_one
 -- name    : GlobalTheory.EisMidHt.LowBd.mult_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:07:57.762141+00:00
 -- url     : https://prove2.me/theorems/006baab7-aaa3-5cce-bc4e-55baa53cb718

@@ -98675,12 +98675,12 @@
 {"parent": "GlobalTheory.GoodSS.Heart.exists_lift_end", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodProjectorBaseChangeForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GoodSS.Heart.exists_lift_end", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeckeOperatorsRationalFormsCommuteStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k1895", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.UU.IsWt.inv", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.IsGradedMap.pi", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.UU.IsWt.inv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.IsGradedMap.pi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPrimeToPTateSimilitudeComplexTorus", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_Uniformised", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.MulPull.HasGen.inv", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.PairingLevels.Rep.inv", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.MulPull.HasGen.inv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "GlobalTheory.PairingLevels.Rep.inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPrimeToPTateSimilitudeComplexTorusStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.StepZero.locW_of_map", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StdLvPr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.StepZero.locW_of_map", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroClassesBijectiveSameDeco", "via": ["solution", "statement"]}

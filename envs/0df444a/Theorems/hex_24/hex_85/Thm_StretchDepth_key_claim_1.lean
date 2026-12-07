@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_85.Thm_StretchDepth_key_claim_1
 -- name    : StretchDepth.key_claim_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:06:41.645741+00:00
 -- url     : https://prove2.me/theorems/248533dc-b878-4464-b39a-e057e4892578

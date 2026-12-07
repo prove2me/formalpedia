@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_36.Thm_GlobalTheory_CurveSmooth_chart_smooth
 -- name    : GlobalTheory.CurveSmooth.chart_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:45:49.604494+00:00
 -- url     : https://prove2.me/theorems/2436737c-119f-51e8-bd4c-ef8d3c048a89

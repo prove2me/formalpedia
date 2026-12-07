@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f9.Thm_GlobalTheory_T_hermitian_measure_euler_product
 -- name    : GlobalTheory.T.hermitian_measure_euler_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:29:43.991603+00:00
 -- url     : https://prove2.me/theorems/0cf9bbb2-bbc5-5eaa-a630-deba0ec0e5db

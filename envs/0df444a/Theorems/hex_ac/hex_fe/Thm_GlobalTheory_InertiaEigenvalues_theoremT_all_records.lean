@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fe.Thm_GlobalTheory_InertiaEigenvalues_theoremT_all_records
 -- name    : GlobalTheory.InertiaEigenvalues.theoremT_all_records
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:07:49.040668+00:00
 -- url     : https://prove2.me/theorems/acfe5f9b-1cdc-52bb-ada0-a5d62fc0d533

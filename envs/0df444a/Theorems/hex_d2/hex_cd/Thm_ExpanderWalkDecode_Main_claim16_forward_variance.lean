@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_cd.Thm_ExpanderWalkDecode_Main_claim16_forward_variance
 -- name    : ExpanderWalkDecode.Main.claim16_forward_variance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:22:43.446861+00:00
 -- url     : https://prove2.me/theorems/d2cd3c64-0a22-4491-97c2-082ad2082983

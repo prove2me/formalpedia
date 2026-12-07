@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5b.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_interior_positive_at_reciprocal_clock
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_interior_positive_at_reciprocal_clock
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:01:27.287069+00:00
 -- url     : https://prove2.me/theorems/a75bebbc-f0b4-5402-870b-1f5d529ecf3e

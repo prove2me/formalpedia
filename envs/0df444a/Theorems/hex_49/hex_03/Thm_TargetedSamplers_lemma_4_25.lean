@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_03.Thm_TargetedSamplers_lemma_4_25
 -- name    : TargetedSamplers.lemma_4_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T04:08:31.609748+00:00
 -- url     : https://prove2.me/theorems/490324c2-4938-4d95-b2fa-56c01d97b0d8

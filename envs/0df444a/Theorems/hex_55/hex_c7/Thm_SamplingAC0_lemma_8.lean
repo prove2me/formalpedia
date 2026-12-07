@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c7.Thm_SamplingAC0_lemma_8
 -- name    : SamplingAC0.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:45:47.304384+00:00
 -- url     : https://prove2.me/theorems/55c71af7-7b33-489a-b012-b4f5ad85707f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5d.Thm_StabExtentRank_lemma_2_15
 -- name    : StabExtentRank.lemma_2_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:03.511511+00:00
 -- url     : https://prove2.me/theorems/1b5d7e1f-fa4f-5fe6-89b8-42d84385a12a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fb.Thm_ConstOverheadCompile_Main_Supplement_proposition_15
 -- name    : ConstOverheadCompile.Main.Supplement.proposition_15
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-06T20:40:33.274707+00:00
 -- url     : https://prove2.me/theorems/2dfb1b1f-bc94-534e-8cc8-9fef73fd4f55

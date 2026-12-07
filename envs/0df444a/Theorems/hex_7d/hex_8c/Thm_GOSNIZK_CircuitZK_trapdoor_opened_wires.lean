@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8c.Thm_GOSNIZK_CircuitZK_trapdoor_opened_wires
 -- name    : GOSNIZK.CircuitZK.trapdoor_opened_wires
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:24:36.931853+00:00
 -- url     : https://prove2.me/theorems/7d8c7bd1-ce20-4f5a-9c66-913de4239e39

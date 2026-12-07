@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0f.Thm_GlobalTheory_BigTop_Fun_LeafConditions_mono
 -- name    : GlobalTheory.BigTop.Fun.LeafConditions.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:46:18.158521+00:00
 -- url     : https://prove2.me/theorems/7d0faf62-18ca-514f-b0db-3d1a9cb9a399

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_da.Thm_GlobalTheory_HkAnyField_heckeKer_down
 -- name    : GlobalTheory.HkAnyField.heckeKer_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:57:45.535341+00:00
 -- url     : https://prove2.me/theorems/8cdab681-ec96-54f6-b0c8-f15a1ac25267

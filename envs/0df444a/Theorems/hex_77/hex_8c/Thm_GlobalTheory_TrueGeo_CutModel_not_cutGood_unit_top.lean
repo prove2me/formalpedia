@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8c.Thm_GlobalTheory_TrueGeo_CutModel_not_cutGood_unit_top
 -- name    : GlobalTheory.TrueGeo.CutModel.not_cutGood_unit_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:42:12.220459+00:00
 -- url     : https://prove2.me/theorems/778c37aa-0b8e-5094-b4cc-c50c121fb83d

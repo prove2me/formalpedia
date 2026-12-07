@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2c.Thm_StaticProphetSec_lemma_2
 -- name    : StaticProphetSec.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:10:20.332264+00:00
 -- url     : https://prove2.me/theorems/3b2c9e06-d0e3-452d-a222-718cdf43461c

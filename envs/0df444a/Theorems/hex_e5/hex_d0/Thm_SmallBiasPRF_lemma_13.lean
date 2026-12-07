@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d0.Thm_SmallBiasPRF_lemma_13
 -- name    : SmallBiasPRF.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-10T09:12:48.131429+00:00
 -- url     : https://prove2.me/theorems/e5d00edc-95d3-4897-907e-7b6a29307a12

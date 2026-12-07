@@ -1,0 +1,217 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.OrderReductionProperties.descentProperties_of_isBoundaryDivisorReduction
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-07T19:49:58.249123+00:00
+-- url     : https://prove2.me/submissions/efc3795a-e88f-4a81-8acf-c83cc533abde
+
+import Mathlib
+import Definitions.hex_08.hex_c9.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupProperties
+import Definitions.hex_4d.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_ClopenRestriction
+import Definitions.hex_70.hex_5c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_NoetherianBlowup
+import Definitions.hex_f3.hex_6f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_BlowupSequenceRelations
+import Definitions.hex_59.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings
+import Definitions.hex_55.hex_ea.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossingsWithoutUnitIdeals
+import Definitions.hex_36.hex_25.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossingsSmoothBaseChange
+import Definitions.hex_6c.hex_35.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_SmoothDivisorEtaleChart
+import Definitions.hex_7f.hex_a0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafFieldBaseChange
+import Definitions.hex_7b.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheaf
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_46.hex_0c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafSmoothPullback
+import Definitions.hex_ec.hex_9c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_FieldBaseChangeAdmissible
+import Definitions.hex_25.hex_fd.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_IsoBlowupRemovalBaseChange
+import Definitions.hex_32.hex_1d.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_IsoBlowupRemoval
+import Definitions.hex_a3.hex_5e.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_PullbackBlowupSequenceComposition
+import Definitions.hex_7c.hex_aa.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_SmoothPullbackAdmissible
+import Definitions.hex_2a.hex_db.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_StrictPullbackCriterion
+import Definitions.hex_05.hex_63.Def_Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData
+import Definitions.hex_0f.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_AlgebraicPreliminaries_DisjointUnionOfOpens
+import Definitions.hex_02.hex_71.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_VanishingIdealHypotheses
+import Definitions.hex_f1.hex_a1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_MaxContactHypersurface
+import Definitions.hex_bb.hex_8a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_MaxContactIdeal
+import Definitions.hex_1b.hex_20.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_MaxContactEtaleUniqueness
+import Definitions.hex_3b.hex_ce.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedSheaf
+import Definitions.hex_bc.hex_a3.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedSheafMultiplicativity
+import Definitions.hex_c0.hex_2d.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedIdeal
+import Definitions.hex_6d.hex_70.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_TunedSheafBlowupSequence
+import Definitions.hex_16.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReductionProperties
+import Definitions.hex_0d.hex_95.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_CertificateOpenRestriction
+import Definitions.hex_4b.hex_ef.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_PrincipalizationCertificate
+import Definitions.hex_ce.hex_c1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_KrullDimEtaleBaseChange
+import Definitions.hex_50.hex_72.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FiniteKrullDim
+import Definitions.hex_56.hex_c2.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DimensionRecursion
+import Definitions.hex_ee.hex_f9.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_CanonicalPrincipalization
+import Definitions.hex_3e.hex_b5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_CenterInvariant
+import Definitions.hex_eb.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_MonomialNearPoint
+import Definitions.hex_ad.hex_15.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MonomialCase_BoundaryRelabeling
+import Definitions.hex_29.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactHypersurfaceFieldBaseChange
+import Definitions.hex_1a.hex_04.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_SmoothDivisorSmoothPullback
+import Definitions.hex_8f.hex_3c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_TunedMarkedBlowupSeq
+import Definitions.hex_6e.hex_fa.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_LowerDimReductionFieldBaseChange
+import Definitions.hex_53.hex_24.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_OrderCertificateDescent
+import Definitions.hex_6e.hex_4c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactGeometryHypotheses
+import Definitions.hex_b0.hex_4f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactGeometry
+import Definitions.hex_1d.hex_f0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_CoverDescent
+import Definitions.hex_c7.hex_46.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactReduction
+import Definitions.hex_65.hex_3c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BoundarySeparation
+import Definitions.hex_74.hex_0b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactResolution
+import Definitions.hex_53.hex_22.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_CoverTriple
+import Definitions.hex_6c.hex_c6.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_DescentHypotheses
+import Definitions.hex_b7.hex_9f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MultiplicityOneCover
+import Definitions.hex_cd.hex_68.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactOrderReduction
+import Definitions.hex_d9.hex_b1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_DerivedAndCoverTriples
+import Definitions.hex_58.hex_d5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_EmptyOrderLocusAfterReduction
+import Definitions.hex_ff.hex_b0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_OrderReductionFieldBaseChange
+import Definitions.hex_c1.hex_22.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_FaithfullyFlatDescent
+import Definitions.hex_04.hex_34.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_RemoveUnitIdeals
+import Definitions.hex_7f.hex_aa.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_EmptyOrderLocusPullback
+import Definitions.hex_9f.hex_04.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactCover
+import Definitions.hex_c9.hex_3a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_EtalePullbackOfMaxContact
+import Definitions.hex_03.hex_51.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactCoverDescent
+import Definitions.hex_cd.hex_d5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_SmoothPullbackMaxContactCover
+import Definitions.hex_7c.hex_9a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_MaxContactCoverProperties
+import Definitions.hex_aa.hex_df.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BoundarySeparationBaseChange
+import Definitions.hex_9c.hex_1c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_OrderCertificatesMultiplicityOne
+import Definitions.hex_01.hex_9c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_HypersurfaceReductionFunctoriality
+import Definitions.hex_aa.hex_f4.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_SeparateBoundaryFieldBaseChange
+import Definitions.hex_53.hex_b8.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_SameNontrivialBoundary
+import Definitions.hex_b7.hex_af.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_LevelwiseIso
+import Definitions.hex_58.hex_f1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization
+import Definitions.hex_d8.hex_82.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_BlowupSequenceData
+import Definitions.hex_c0.hex_78.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_Append
+import Definitions.hex_e5.hex_41.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_ControlledTransform
+import Definitions.hex_4c.hex_d1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IsoInvariance
+import Definitions.hex_cb.hex_02.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence
+import Definitions.hex_c5.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups
+import Definitions.hex_35.hex_47.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_SupportsAlongSequence
+import Definitions.hex_a8.hex_3f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_DimensionNonincreasing
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_5c.hex_49.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_OrderReductionCompatibility
+import Theorems.hex_34.hex_f4.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_tunedSheafProperties
+import Theorems.hex_cb.hex_55.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_forall_isAdmissible_dropTrivialBoundary
+import Theorems.hex_18.hex_e3.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_isMarked_of_isMarked_dropTrivialBoundary
+import Theorems.hex_4b.hex_c6.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_forall_isMarked_of_isMarked_dropTrivialBoundary
+import Theorems.hex_c8.hex_66.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_orderCertificateLocalToGlobal
+import Theorems.hex_03.hex_26.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_isAdmissible_withBoundary_ker_of_isSmoothDivisor
+import Theorems.hex_d1.hex_10.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_maxContactCoverProperties
+import Theorems.hex_10.hex_b4.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_coverSequenceProperties_of_isBoundaryDivisorReduction
+import Theorems.hex_8d.hex_da.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_markingDescends
+import Theorems.hex_69.hex_25.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_isStrictPullbackBlowupSeq_maxContact_baseChange
+import Theorems.hex_9c.hex_ae.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_maxContact_baseChange_isPullbackBlowupSequence
+import Theorems.hex_1e.hex_20.Thm_FunctorialResolution_EmbeddedResolution_OrderReductionProperties_maxContact_isPullback_of_smooth_of_orderAt_le_mult
+import Theorems.hex_79.hex_be.Thm_FunctorialResolution_EmbeddedResolution_IsPullbackBlowupSequence_isStrictPullback_of_surjective
+import Theorems.hex_1a.hex_99.Thm_FunctorialResolution_EmbeddedResolution_IsStrictPullbackBlowupSeq_center_ne_top_of_forall_center_ne_top
+import Theorems.hex_03.hex_cf.Thm_FunctorialResolution_EmbeddedResolution_LowerDimReductionPullback_length_eq_zero_of_orderAtLeastLocus_eq_empty
+import Theorems.hex_fb.hex_5c.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_balancedTunedIdeal_eq_of_mult_eq_one
+import Theorems.hex_be.hex_81.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_coverMap_flat
+import Theorems.hex_9b.hex_7c.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_coverMap_surjective
+import Theorems.hex_a2.hex_0a.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_exists_isStrictPullback_cover_dropTrivialBoundary
+import Theorems.hex_02.hex_fd.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_isAdmissible_and_dim_eq_withSchemeIdealBoundary_ker
+import Theorems.hex_e7.hex_ba.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_isLocalIsomorphism_map_coverBlowupSequence
+import Theorems.hex_d7.hex_81.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_isLocallyNoetherian_schemeAt_coverBlowupSequence
+import Theorems.hex_43.hex_1c.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_length_eq_zero_of_orderAtLeastLocus_eq_empty
+import Theorems.hex_3a.hex_cb.Thm_FunctorialResolution_EmbeddedResolution_MaxContactFunctoriality_orderAt_sequenceOfBlowups_ideal_le_mult
+import Theorems.hex_ec.hex_5b.Thm_FunctorialResolution_EmbeddedResolution_MaxContactOpenCover_isLocalIsomorphism_coverMap
+import Theorems.hex_b7.hex_29.Thm_FunctorialResolution_EmbeddedResolution_isMarked_balancedTunedIdeal_of_isStrictPullbackBlowupSeq
+import Theorems.hex_c9.hex_39.Thm_FunctorialResolution_EmbeddedResolution_one_le_tuningExponent
+import Theorems.hex_1c.hex_8e.Thm_FunctorialResolution_EmbeddedResolution_openImmersionStability
+import Theorems.hex_f4.hex_83.Thm_FunctorialResolution_EmbeddedResolution_orderCertificate_of_comap_of_isLocalIsomorphism
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+open FunctorialResolution FunctorialResolution.EmbeddedResolution FunctorialResolution.EmbeddedResolution.OrderReductionProperties
+namespace FunctorialResolution.EmbeddedResolution.OrderReductionProperties
+theorem _root_.solution (hinv : ComapIsoInvariance.{u}) (n : ℕ)
+    (A : ℕ → PrincipalizationAssignment.{u}) (L : PrincipalizationAssignment.{u})
+    (hdiv : ∀ j : ℕ, IsBoundaryDivisorReduction (fun d => d ≤ n) j (A j) L)
+    (hshift : IsBoundaryPositionInvariant (fun d => d ≤ n) A) :
+    MaxContactFunctoriality.DescentHypotheses hinv (fun d => d ≤ n) A L := by
+  have hstar : MaxContactCoverProperties.{u} := maxContactCoverProperties
+  have hCoverSeq : MaxContactFunctoriality.CoverSequenceProperties hinv (fun d => d ≤ n) A :=
+    coverSequenceProperties_of_isBoundaryDivisorReduction hinv n A L hdiv
+  have hmd : MaxContactFunctoriality.MarkingDescends hinv (fun d => d ≤ n) A :=
+    markingDescends hinv (fun d => d ≤ n) A
+  refine ⟨tunedSheafProperties.{u}.isMarked_tuned_iff, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_,
+    ?_, ?_, ?_⟩
+  · intro k hfk W' W p g hg hsurj N μ Mem Z hcert
+    exact @FunctorialResolution.EmbeddedResolution.orderCertificate_of_comap_of_isLocalIsomorphism (fun K inst => @FunctorialResolution.EmbeddedResolution.openImmersionStability K inst)
+      orderCertificateLocalToGlobal.{u} k hfk W W' p g hg hsurj N μ Mem Z hcert
+  · intro T hV hP hO K hfK hcK f E' hE hV' hP' hO'
+    exact @maxContact_baseChange_isPullbackBlowupSequence hinv n A L hdiv T hV hP hO K hfK hcK f E'
+      hE hV' hP' hO'
+  · intro T hV hP hO K hfK hcK f E' hE hV' hP' _hO'
+    exact @isStrictPullbackBlowupSeq_maxContact_baseChange hinv n A L hdiv T hV hP hO K hfK hcK f
+      E' hE hV' hP'
+  · intro T h db D i hi
+    exact FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isLocalIsomorphism_map_coverBlowupSequence hinv A T h db D i hi
+  · intro T h db hd
+    exact FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isLocallyNoetherian_schemeAt_coverBlowupSequence hinv A hstar T h db hd
+  · intro T h db hd
+    have hv : T.IsAdmissible := h.valid
+    have hcz : CharZero T.base := by
+      cases hv
+      assumption
+    have hsm : AlgebraicGeometry.Smooth T.structMap := by
+      cases hv
+      assumption
+    have hlft : AlgebraicGeometry.LocallyOfFiniteType T.structMap := hv.locallyOfFiniteType
+    have hsurj : AlgebraicGeometry.Surjective (FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverMap T hv) :=
+      FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.coverMap_surjective tunedSheafProperties.{u} T h
+    have hoi : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.IsLocalIsomorphism
+        (FunctorialResolution.EmbeddedResolution.MaxContactCoverData.coverMap T hv) :=
+      FunctorialResolution.EmbeddedResolution.MaxContactOpenCover.isLocalIsomorphism_coverMap T hv
+    have hmult : 1 ≤ FunctorialResolution.EmbeddedResolution.MaxContactCoverData.tunedMult T := FunctorialResolution.EmbeddedResolution.one_le_tuningExponent T.mult
+    have hlev := FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isLocallyNoetherian_schemeAt_coverBlowupSequence hinv A hstar T h db hd
+    exact FunctorialResolution.EmbeddedResolution.isMarked_balancedTunedIdeal_of_isStrictPullbackBlowupSeq hinv (fun d => d ≤ n) A T h hoi hmult db hd hlev.1 hlev.2
+      (fun D i hi =>
+        FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isLocalIsomorphism_map_coverBlowupSequence hinv A T h db D i hi)
+  · intro T hV db I m hm
+    exact isMarked_of_isMarked_dropTrivialBoundary T hV db I m hm
+  · intro T hV hO s i hi x
+    exact FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.orderAt_sequenceOfBlowups_ideal_le_mult hstar T hV hO s i hi x
+  · intro T hV hP hO Y q g hsmg hq E' hE hV' hP' hO'
+    exact @maxContact_isPullback_of_smooth_of_orderAt_le_mult hinv n A L hdiv hshift T hV hP hO Y q g hsmg
+      hq E' hE hV' hP' hO'
+  · intro T hV hP hO Y q g hsmg hsjg hq E' hE hV' hP' hO'
+    have hpb := @maxContact_isPullback_of_smooth_of_orderAt_le_mult hinv n A L hdiv hshift T hV hP hO Y q g
+      hsmg hq E' hE hV' hP' hO'
+    refine @FunctorialResolution.EmbeddedResolution.IsPullbackBlowupSequence.isStrictPullback_of_surjective _ _ _ hsjg _ _ hpb ?_
+    intro i hi
+    by_cases hemp : FunctorialResolution.EmbeddedResolution.orderAtLeastLocus T.ideal T.mult = ∅
+    · exfalso
+      have hlen : (FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.maxContactPrincipalization hinv A T).toSequenceOfBlowups.length = 0 :=
+        FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.length_eq_zero_of_orderAtLeastLocus_eq_empty hinv (fun d => d ≤ n) A T hV hP hO
+          hemp
+      omega
+    · have hne : (FunctorialResolution.EmbeddedResolution.orderAtLeastLocus T.ideal T.mult).Nonempty :=
+        Set.nonempty_iff_ne_empty.mpr hemp
+      have hyp : FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.OrderReductionHypotheses (fun d => d ≤ n) T := ⟨hP, hO, hne, hV⟩
+      obtain ⟨dd, hdd, heq⟩ :=
+        FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.exists_isStrictPullback_cover_dropTrivialBoundary hCoverSeq hmd forall_isAdmissible_dropTrivialBoundary.{u}
+          forall_isMarked_of_isMarked_dropTrivialBoundary.{u} T hyp
+      rw [heq] at hi ⊢
+      refine hdd.center_ne_top_of_forall_center_ne_top ?_ i hi
+      intro l hl
+      exact hCoverSeq.center_ne_top (FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary T)
+        (hyp.of_dropTrivialBoundaryAdmissible forall_isAdmissible_dropTrivialBoundary.{u}) l hl
+  · intro T h
+    exact FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.coverMap_flat T h
+  · intro T h
+    exact FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.coverMap_surjective tunedSheafProperties.{u} T h
+  · intro T hV Y q e hei hq J hJ ε hε
+    exact @FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.isAdmissible_and_dim_eq_withSchemeIdealBoundary_ker T hV Y q e hei hq J hJ ε hε
+  · intro T hv hm
+    exact FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.balancedTunedIdeal_eq_of_mult_eq_one T hv hm
+  · exact forall_isAdmissible_dropTrivialBoundary.{u}
+  · intro T hV _hbd Y q e hei _hq hD
+    exact @isAdmissible_withBoundary_ker_of_isSmoothDivisor T hV Y e hei hD
+end FunctorialResolution.EmbeddedResolution.OrderReductionProperties

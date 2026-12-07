@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0a.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalizationBaseChange_of_flat
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalizationBaseChange_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:47:52.916634+00:00
 -- url     : https://prove2.me/theorems/090ae38b-b444-53c5-b77b-45903e412221

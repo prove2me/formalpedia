@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7d.Thm_Kyprianou_Ch10_LampertiRepair_measurable_rational_left_seam_test
 -- name    : Kyprianou.Ch10.LampertiRepair.measurable_rational_left_seam_test
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T11:36:42.249609+00:00
 -- url     : https://prove2.me/theorems/0d7dd147-3d2b-550d-9d20-4bb060b7f144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6e.Thm_GOSNIZK_DLINCommit_soundness_step
 -- name    : GOSNIZK.DLINCommit.soundness_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:26:03.525981+00:00
 -- url     : https://prove2.me/theorems/c16eb166-d938-4867-8abb-b0fb7e283858

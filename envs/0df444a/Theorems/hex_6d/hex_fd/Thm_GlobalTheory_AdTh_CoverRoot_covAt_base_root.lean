@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fd.Thm_GlobalTheory_AdTh_CoverRoot_covAt_base_root
 -- name    : GlobalTheory.AdTh.CoverRoot.covAt_base_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:02:33.421689+00:00
 -- url     : https://prove2.me/theorems/6dfdb4f2-df9c-5a60-b18b-1399e84ea648

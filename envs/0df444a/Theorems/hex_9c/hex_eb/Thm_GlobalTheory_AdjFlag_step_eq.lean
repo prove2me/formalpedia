@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_eb.Thm_GlobalTheory_AdjFlag_step_eq
 -- name    : GlobalTheory.AdjFlag.step_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:45:55.033397+00:00
 -- url     : https://prove2.me/theorems/9ceb0847-fdb2-5853-82db-140b13cd2078

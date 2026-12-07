@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_92.Thm_GlobalTheory_T_localData_of_term_lattice_and_orbits
 -- name    : GlobalTheory.T.localData_of_term_lattice_and_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:54:59.532224+00:00
 -- url     : https://prove2.me/theorems/6b924d11-a58a-5c8e-a6cc-09ab2897c4ee

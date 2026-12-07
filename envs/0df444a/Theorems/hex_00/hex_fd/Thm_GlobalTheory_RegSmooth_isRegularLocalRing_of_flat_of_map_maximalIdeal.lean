@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fd.Thm_GlobalTheory_RegSmooth_isRegularLocalRing_of_flat_of_map_maximalIdeal
 -- name    : GlobalTheory.RegSmooth.isRegularLocalRing_of_flat_of_map_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:45:38.103016+00:00
 -- url     : https://prove2.me/theorems/00fdac08-486e-5268-aafb-75a401740082

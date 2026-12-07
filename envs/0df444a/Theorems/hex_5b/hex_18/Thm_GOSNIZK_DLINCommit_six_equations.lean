@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_18.Thm_GOSNIZK_DLINCommit_six_equations
 -- name    : GOSNIZK.DLINCommit.six_equations
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:26:09.918081+00:00
 -- url     : https://prove2.me/theorems/5b183ce6-8517-4850-a8bc-ed39e7707a58

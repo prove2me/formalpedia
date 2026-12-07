@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_90.Thm_GlobalTheory_DiagonalAmple_isAmpleLB_geometricFibre
 -- name    : GlobalTheory.DiagonalAmple.isAmpleLB_geometricFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:48:24.404564+00:00
 -- url     : https://prove2.me/theorems/d490b9d0-b9f2-5f3a-836f-37784d2382c6

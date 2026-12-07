@@ -17060,7 +17060,7 @@
 {"parent": "Formalism.MainNotions.LeviCoordinates.cu_extMeas", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_RrkpCoefCont", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.FunEq.UU_frob", "child": "Formalism_LocalToGlobal_CharacterGerms_TripleMultiplicationConstantCoeff", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.FormalSeriesBounds.FunEq.UU_frob", "child": "Formalism_LocalToGlobal_CharacterGerms_PderivTripleMultiplicationMaximal", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.FunEq.UU_frob", "child": "Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.MMS.pderiv", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.FunEq.UU_frob", "child": "Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.MMS.pderiv", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.JumpSetsAlt.crysRepE_res", "child": "Formalism_SatakeDualWeyl_Statement", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.JumpSetsAlt.crysRepE_res", "child": "Formalism_SharpRestriction_Divisibility_JumpSets", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.JumpSetsAlt.crysRepE_res", "child": "Formalism_LocalRingCardinality_DataDIV", "via": ["solution", "statement"]}
@@ -17777,7 +17777,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.differential_operator_linear", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameExtension", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.differential_operator_linear", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LieBracketMultiplication", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.differential_operator_linear", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GroupGeneratedByExp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbelianLocusCover.levelMap_etale", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["statement"]}
+{"parent": "GlobalTheory.AbelianLocusCover.levelMap_etale", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusCover.levelMap_etale", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusCover.levelMap_etale", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPartDenseProOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbelianLocusCover.levelMap_etale", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MapToUniversalObjectUnique", "via": ["solution", "statement"]}
@@ -83507,7 +83507,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_ExistsIntegerSmulMemOfSpanTop", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticePropsOfModel", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_EqOneOfCoprimeTorsionTwoPrimes", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedRankEqFinrank", "via": ["solution", "statement"]}
 {"parent": "OpenProblems.QEDE223.claim", "child": "QED_E223", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.Flat.flat_weight_extends", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SectionBoundaryClosedAndCodenseStatement", "via": ["solution", "statement"]}

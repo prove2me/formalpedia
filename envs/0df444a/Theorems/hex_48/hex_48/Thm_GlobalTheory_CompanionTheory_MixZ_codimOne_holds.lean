@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_48.Thm_GlobalTheory_CompanionTheory_MixZ_codimOne_holds
 -- name    : GlobalTheory.CompanionTheory.MixZ.codimOne_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:45:28.253201+00:00
 -- url     : https://prove2.me/theorems/4848828a-92a6-5554-9612-8457c47a4d81

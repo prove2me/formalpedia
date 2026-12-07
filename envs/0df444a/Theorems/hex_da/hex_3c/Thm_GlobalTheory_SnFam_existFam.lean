@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3c.Thm_GlobalTheory_SnFam_existFam
 -- name    : GlobalTheory.SnFam.existFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:02:36.306927+00:00
 -- url     : https://prove2.me/theorems/da3cd659-a61d-56ec-8592-b88a6b8a7cac

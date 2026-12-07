@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ce.Thm_PositivityTheory_Rg_Rsw_L_cfRel
 -- name    : PositivityTheory.Rg.Rsw.L.cfRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T16:42:18.987127+00:00
 -- url     : https://prove2.me/theorems/1dcea886-08e7-59fa-9df0-b3dab6e24904

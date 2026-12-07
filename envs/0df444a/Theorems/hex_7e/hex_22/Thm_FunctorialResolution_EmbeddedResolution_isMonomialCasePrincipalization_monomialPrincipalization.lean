@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_22.Thm_FunctorialResolution_EmbeddedResolution_isMonomialCasePrincipalization_monomialPrincipalization
 -- name    : FunctorialResolution.EmbeddedResolution.isMonomialCasePrincipalization_monomialPrincipalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:39:26.279998+00:00
 -- url     : https://prove2.me/theorems/7e223550-cc4c-5f43-8356-48544f4c9d4e

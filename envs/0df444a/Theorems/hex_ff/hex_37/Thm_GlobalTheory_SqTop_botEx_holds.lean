@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_37.Thm_GlobalTheory_SqTop_botEx_holds
 -- name    : GlobalTheory.SqTop.botEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:44:05.084172+00:00
 -- url     : https://prove2.me/theorems/ff375e87-d086-51a2-bb67-da4fedb9929d

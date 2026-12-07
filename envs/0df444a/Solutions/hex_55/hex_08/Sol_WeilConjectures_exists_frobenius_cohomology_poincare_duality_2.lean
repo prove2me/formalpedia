@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for WeilConjectures.exists_frobenius_cohomology_poincare_duality
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Idealson
 -- created : 2026-11-25T13:08:43.785069+00:00
 -- url     : https://prove2.me/submissions/97aab6be-e21a-4184-966d-f83ac545faf6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_af.hex_02.Def_WeilConjectures_projectiveSpace

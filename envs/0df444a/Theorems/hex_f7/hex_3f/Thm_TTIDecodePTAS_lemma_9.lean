@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3f.Thm_TTIDecodePTAS_lemma_9
 -- name    : TTIDecodePTAS.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:57.568432+00:00
 -- url     : https://prove2.me/theorems/f73fbb49-9a9b-5ece-97b1-53f64bd824ff

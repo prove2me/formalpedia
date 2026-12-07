@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1b.Thm_ZKSheafPCP_theorem_5_7
 -- name    : ZKSheafPCP.theorem_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:12:39.451476+00:00
 -- url     : https://prove2.me/theorems/491bbcc1-68f9-49c5-9034-ff49fbfe14dd

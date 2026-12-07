@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0d.Thm_GlobalTheory_T_exists_bottomPair_smallMember_reference_tuple
 -- name    : GlobalTheory.T.exists_bottomPair_smallMember_reference_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:41:23.578486+00:00
 -- url     : https://prove2.me/theorems/fb0d5d36-57d3-58d0-bbba-435872f53cdc

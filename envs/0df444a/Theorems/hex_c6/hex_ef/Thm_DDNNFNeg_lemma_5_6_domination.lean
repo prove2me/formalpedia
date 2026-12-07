@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ef.Thm_DDNNFNeg_lemma_5_6_domination
 -- name    : DDNNFNeg.lemma_5_6_domination
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T07:18:09.500047+00:00
 -- url     : https://prove2.me/theorems/c6ef16cd-6490-4fe2-ab81-ea80e3fcc52f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_54.Thm_GlobalTheory_LargeCover_factorisation_pow
 -- name    : GlobalTheory.LargeCover.factorisation_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:48:04.998691+00:00
 -- url     : https://prove2.me/theorems/56549b0a-a741-5b4f-92c4-94b905293a7f

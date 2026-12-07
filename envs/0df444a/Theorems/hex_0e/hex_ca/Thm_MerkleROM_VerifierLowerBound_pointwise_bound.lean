@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ca.Thm_MerkleROM_VerifierLowerBound_pointwise_bound
 -- name    : MerkleROM.VerifierLowerBound.pointwise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T22:34:02.662404+00:00
 -- url     : https://prove2.me/theorems/0ecaf5e2-07c4-4a28-87b0-69280e2a2291

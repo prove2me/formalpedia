@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_68.Thm_MerkleROM_VerifierLowerBound_ratio_product
 -- name    : MerkleROM.VerifierLowerBound.ratio_product
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T22:33:28.810207+00:00
 -- url     : https://prove2.me/theorems/2068eaec-4743-4aed-a804-b8253e124dd9

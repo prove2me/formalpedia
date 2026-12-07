@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_dd.Thm_GlobalTheory_IsoDualChars_chars
 -- name    : GlobalTheory.IsoDualChars.chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:54:21.445344+00:00
 -- url     : https://prove2.me/theorems/0edd2cc6-3f6f-5ec6-a714-7e067c204779

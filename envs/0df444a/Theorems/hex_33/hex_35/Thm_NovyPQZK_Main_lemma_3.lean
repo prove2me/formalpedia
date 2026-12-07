@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_35.Thm_NovyPQZK_Main_lemma_3
 -- name    : NovyPQZK.Main.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:35:53.817165+00:00
 -- url     : https://prove2.me/theorems/33351fa3-d9af-4a73-9bc4-f10f8b9ccefc

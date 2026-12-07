@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4d.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_hE_sum_right
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.hE_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:44:29.759741+00:00
 -- url     : https://prove2.me/theorems/7f4d8a1b-37b0-5ae8-b4be-abc008f037b8

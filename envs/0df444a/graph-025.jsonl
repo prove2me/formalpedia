@@ -11103,10 +11103,10 @@
 {"parent": "NovyPQZK.Main.lemma_15", "child": "CompNonlocal_Negligible", "via": ["statement"]}
 {"parent": "NovyPQZK.Main.lemma_15", "child": "NovyPQZK_Main_Binding", "via": ["statement"]}
 {"parent": "NovyPQZK.Main.lemma_15", "child": "NovyPQZK_Main_SP", "via": ["statement"]}
-{"parent": "NovyPQZK.Main.lemma_16", "child": "NovyPQZK_Main_Quantum", "via": ["statement"]}
+{"parent": "NovyPQZK.Main.lemma_16", "child": "NovyPQZK_Main_Quantum", "via": ["solution", "statement"]}
 {"parent": "NovyPQZK.Main.lemma_2", "child": "NovyPQZK_Main_Fidelity", "via": ["solution", "statement"]}
-{"parent": "NovyPQZK.Main.lemma_3", "child": "NovyPQZK_Main_Fidelity", "via": ["statement"]}
-{"parent": "NovyPQZK.Main.lemma_3", "child": "NovyPQZK_Main_WatRefl", "via": ["statement"]}
+{"parent": "NovyPQZK.Main.lemma_3", "child": "NovyPQZK_Main_Fidelity", "via": ["solution", "statement"]}
+{"parent": "NovyPQZK.Main.lemma_3", "child": "NovyPQZK_Main_WatRefl", "via": ["solution", "statement"]}
 {"parent": "NovyPQZK.Main.lemma_4", "child": "NovyPQZK_Main_Binding", "via": ["solution", "statement"]}
 {"parent": "NovyPQZK.Main.lemma_5", "child": "NovyPQZK_Main_Binding", "via": ["statement"]}
 {"parent": "NovyPQZK.Main.lemma_6", "child": "NovyPQZK_Main_Binding", "via": ["statement"]}

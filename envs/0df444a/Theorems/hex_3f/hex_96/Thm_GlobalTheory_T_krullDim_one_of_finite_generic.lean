@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_96.Thm_GlobalTheory_T_krullDim_one_of_finite_generic
 -- name    : GlobalTheory.T.krullDim_one_of_finite_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:02.955779+00:00
 -- url     : https://prove2.me/theorems/3f960b35-1caf-52c3-ad4b-0fd0c6944140

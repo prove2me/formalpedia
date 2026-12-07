@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_28.Thm_CrystallineSemistableComparison_Pb_nu_pull
 -- name    : CrystallineSemistableComparison.Pb.nu_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:33:18.216784+00:00
 -- url     : https://prove2.me/theorems/052866b9-ed10-538f-9819-ae326012b56b

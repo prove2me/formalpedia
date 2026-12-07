@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9b.Thm_GlobalTheory_AdTh_CcModel_exists_genReads
 -- name    : GlobalTheory.AdTh.CcModel.exists_genReads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:52:56.473433+00:00
 -- url     : https://prove2.me/theorems/f29b79c0-7ed2-5897-8d8e-a1341a479d57

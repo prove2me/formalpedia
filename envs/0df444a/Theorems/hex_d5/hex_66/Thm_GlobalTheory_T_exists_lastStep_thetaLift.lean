@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_66.Thm_GlobalTheory_T_exists_lastStep_thetaLift
 -- name    : GlobalTheory.T.exists_lastStep_thetaLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:11:21.074502+00:00
 -- url     : https://prove2.me/theorems/d5661d76-0c6e-5ef3-be41-b7d5058e018d

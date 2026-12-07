@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5b.Thm_StretchDepth_divergence_implies_mem_Q
 -- name    : StretchDepth.divergence_implies_mem_Q
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:08:07.133198+00:00
 -- url     : https://prove2.me/theorems/8f5b577f-f99a-4211-90f6-7b5a568a5ba0

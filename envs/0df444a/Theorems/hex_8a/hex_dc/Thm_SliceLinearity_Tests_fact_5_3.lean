@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_dc.Thm_SliceLinearity_Tests_fact_5_3
 -- name    : SliceLinearity.Tests.fact_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:37:58.818193+00:00
 -- url     : https://prove2.me/theorems/8adc748e-54f0-4a76-bf86-04f17d9763a9

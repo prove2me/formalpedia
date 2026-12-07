@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_76.Thm_MerkleROM_VerifierLowerBound_communication_bound
 -- name    : MerkleROM.VerifierLowerBound.communication_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T22:33:50.134224+00:00
 -- url     : https://prove2.me/theorems/3c767550-a35e-4472-b331-309c17c2c414

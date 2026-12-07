@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_51.Thm_TargetedSamplers_theorem_4_15
 -- name    : TargetedSamplers.theorem_4_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T04:07:46.095483+00:00
 -- url     : https://prove2.me/theorems/0f518d5e-45ba-4fd3-a41a-6aab49dead77

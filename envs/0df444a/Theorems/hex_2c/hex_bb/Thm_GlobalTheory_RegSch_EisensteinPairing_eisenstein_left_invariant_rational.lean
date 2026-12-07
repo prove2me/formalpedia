@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bb.Thm_GlobalTheory_RegSch_EisensteinPairing_eisenstein_left_invariant_rational
 -- name    : GlobalTheory.RegSch.EisensteinPairing.eisenstein_left_invariant_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:04:31.421537+00:00
 -- url     : https://prove2.me/theorems/2cbb7408-27ca-5ea1-a136-6b149e5ad6ca

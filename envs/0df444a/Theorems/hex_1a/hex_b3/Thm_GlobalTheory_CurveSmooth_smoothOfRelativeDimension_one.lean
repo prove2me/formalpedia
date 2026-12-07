@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b3.Thm_GlobalTheory_CurveSmooth_smoothOfRelativeDimension_one
 -- name    : GlobalTheory.CurveSmooth.smoothOfRelativeDimension_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:47:29.929637+00:00
 -- url     : https://prove2.me/theorems/1ab3af1b-2b8d-570c-a50e-efbc418cfe31

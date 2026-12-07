@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_P2M_GlobalTheory_CentreCusp_orbitInterp__51bdc7260b85
 -- name    : P2M_GlobalTheory_CentreCusp_orbitInterp__51bdc7260b85
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:46.785083+00:00
 -- url     : https://prove2.me/theorems/59a5458f-9486-5652-a819-9b6249c108ac

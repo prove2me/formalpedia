@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_SignOpNorm_prop10_k_ge_two
 -- name    : SignOpNorm.prop10_k_ge_two
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:29:12.16848+00:00
 -- url     : https://prove2.me/theorems/5de9d603-6cad-528e-84b8-2bd47d037cd6

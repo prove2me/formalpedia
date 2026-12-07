@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c6.Thm_StaticProphetSec_lemma_12
 -- name    : StaticProphetSec.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:10:11.680807+00:00
 -- url     : https://prove2.me/theorems/99c61224-e3c0-4208-9a1d-09eb80e0760c

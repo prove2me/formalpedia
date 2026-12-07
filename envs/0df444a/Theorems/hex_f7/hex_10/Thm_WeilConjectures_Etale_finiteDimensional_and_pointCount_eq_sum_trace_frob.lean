@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_10.Thm_WeilConjectures_Etale_finiteDimensional_and_pointCount_eq_sum_trace_frob
 -- name    : WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob
--- status  : Open
+-- status  : Proved
 -- author  : @Idealson
 -- created : 2026-11-25T12:41:07.939414+00:00
 -- url     : https://prove2.me/theorems/f71039b8-cefe-566d-a7af-9d3c7d121441

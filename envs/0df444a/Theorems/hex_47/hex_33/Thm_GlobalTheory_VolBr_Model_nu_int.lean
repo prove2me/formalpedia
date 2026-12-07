@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_33.Thm_GlobalTheory_VolBr_Model_nu_int
 -- name    : GlobalTheory.VolBr.Model.nu_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:44:57.931094+00:00
 -- url     : https://prove2.me/theorems/473319e0-b3f0-5e25-a307-b8a3acf8d651

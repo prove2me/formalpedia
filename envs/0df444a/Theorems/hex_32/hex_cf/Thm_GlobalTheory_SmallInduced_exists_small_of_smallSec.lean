@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cf.Thm_GlobalTheory_SmallInduced_exists_small_of_smallSec
 -- name    : GlobalTheory.SmallInduced.exists_small_of_smallSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:48:19.750692+00:00
 -- url     : https://prove2.me/theorems/32cf5066-22d5-58bb-acfb-24f27f6b44bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8d.Thm_GlobalTheory_VolBr_Model_exists_good
 -- name    : GlobalTheory.VolBr.Model.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:44:58.140168+00:00
 -- url     : https://prove2.me/theorems/898d0012-662c-5436-a110-6f808f3dbc46

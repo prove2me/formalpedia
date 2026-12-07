@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_15.Thm_GlobalTheory_PrimeDivDim_dim_eq_of_coheight_eq_one
 -- name    : GlobalTheory.PrimeDivDim.dim_eq_of_coheight_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:41:55.204656+00:00
 -- url     : https://prove2.me/theorems/2b15f6de-34ec-568e-bd37-60601a28070b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_37.Thm_GlobalTheory_torsion_secCoord
 -- name    : GlobalTheory.torsion_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:43:24.735699+00:00
 -- url     : https://prove2.me/theorems/41373d83-a84c-5b3c-9e4c-d5ce0755bc37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4f.Thm_ShallowSym_eq_6_pair_circuit
 -- name    : ShallowSym.eq_6_pair_circuit
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:01:09.607503+00:00
 -- url     : https://prove2.me/theorems/074f6f5c-1c7b-4151-8504-789c8d58680b

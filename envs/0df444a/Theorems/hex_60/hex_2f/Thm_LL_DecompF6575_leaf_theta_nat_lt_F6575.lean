@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2f.Thm_LL_DecompF6575_leaf_theta_nat_lt_F6575
 -- name    : LL_DecompF6575.leaf_theta_nat_lt_F6575
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-07T11:37:49.396555+00:00
 -- url     : https://prove2.me/theorems/602f7a42-c74f-5f35-80c7-f7ba7c5fa858

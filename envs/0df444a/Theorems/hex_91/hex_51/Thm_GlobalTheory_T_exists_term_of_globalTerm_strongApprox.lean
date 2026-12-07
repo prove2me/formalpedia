@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_51.Thm_GlobalTheory_T_exists_term_of_globalTerm_strongApprox
 -- name    : GlobalTheory.T.exists_term_of_globalTerm_strongApprox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:37:52.219681+00:00
 -- url     : https://prove2.me/theorems/9151a732-3eb3-5421-b1d7-94d39b357e00

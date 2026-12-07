@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cd.Thm_GlobalTheory_DictLevel_exists_sec_rdU_ne_zero
 -- name    : GlobalTheory.DictLevel.exists_sec_rdU_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:50:18.305097+00:00
 -- url     : https://prove2.me/theorems/c8cd2828-8bc8-5d2a-9f91-fad9cf44521d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1a.Thm_GlobalTheory_LevelRigid_serreFromPoints
 -- name    : GlobalTheory.LevelRigid.serreFromPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:19.599246+00:00
 -- url     : https://prove2.me/theorems/571a6da3-2ca1-53a8-a099-60811fad1ef5

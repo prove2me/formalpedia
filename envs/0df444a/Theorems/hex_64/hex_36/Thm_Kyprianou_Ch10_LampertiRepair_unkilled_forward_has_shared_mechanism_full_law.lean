@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_36.Thm_Kyprianou_Ch10_LampertiRepair_unkilled_forward_has_shared_mechanism_full_law
 -- name    : Kyprianou.Ch10.LampertiRepair.unkilled_forward_has_shared_mechanism_full_law
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:28:15.328437+00:00
 -- url     : https://prove2.me/theorems/6436d2c3-b247-58a4-9593-8c76ee538ec0

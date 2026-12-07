@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_84.Thm_HodgeLocalDeRhamField_HLdR_field_outright
 -- name    : HodgeLocalDeRhamField.HLdR.field_outright
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:41:01.574938+00:00
 -- url     : https://prove2.me/theorems/bd84dda6-a143-582a-a93e-02e62961c689

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b0.Thm_GlobalTheory_StdUnn_PolesModel_poleLE_zero
 -- name    : GlobalTheory.StdUnn.PolesModel.poleLE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:50:51.310069+00:00
 -- url     : https://prove2.me/theorems/bdb0e3f2-176c-508f-89f2-1ea7719f6cb2

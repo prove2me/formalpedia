@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_98.Thm_Kyprianou_Ch10_LampertiRepair_forward_absorbing_endpoints_from_clock_geometry
 -- name    : Kyprianou.Ch10.LampertiRepair.forward_absorbing_endpoints_from_clock_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T12:44:20.30701+00:00
 -- url     : https://prove2.me/theorems/79984194-4413-56d9-8ace-009dab9803e0

@@ -32795,13 +32795,13 @@
 {"parent": "HsVirial.hardSphereTreeParentEdge_mem", "child": "HardSphereTreeEdges", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GodementJacquet.det_eq_prod_of_apply", "child": "GroundTheory_AutomorphicForms_GL2_GJFEInducedChar", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.GodementJacquet.det_eq_prod_of_apply", "child": "GroundTheory_AutomorphicForms_GL2_GJFEInducedInv", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OneSidedLemma4", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.la_indep", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.H0_eq_twisted_nabla", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_TransStep", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.tr_theta", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateTopCompare.compare", "child": "Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_TateLocalDualityTopDegree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateTopCompare.compare", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TateH2IffAllFiniteExtensions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TateTopCompare.compare", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteQuotientPow", "via": ["solution", "statement"]}
@@ -87774,10 +87774,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PtHomInjective", "child": "Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_PolarLatticePairs", "via": ["statement"]}
 {"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_EdgeLatOfG", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism.MainNotions.G.LatticeSystems.lb_D_det", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LaTwTranspose", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MatQTwDet", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.gen_equiv", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.isLevyProcessLiftProductFstAEV1", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MirPair.wt_sub", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.MirPair.wt_sub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MirabolicCoefficientTranslationStatement", "via": ["solution", "statement"]}

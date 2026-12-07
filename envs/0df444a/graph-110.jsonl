@@ -19638,11 +19638,11 @@
 {"parent": "Formalism.L2.SG.RealObj.HermitianBlockSpans.spanLt_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_HermitianBlockSpans", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.RealObj.HermitianBlockSpans.spanLt_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_RealObj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_KfBijective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "GlobalTheory.AbLaw.SecOn.finite", "via": ["statement"]}
+{"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "GlobalTheory.AbLaw.SecOn.finite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsTorusPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsTorusTorsionPointStandardAlternatingForm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "GlobalTheory.Published.AbMulNSt.finite", "via": ["statement"]}
-{"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "GlobalTheory.Descent.finite", "via": ["statement"]}
+{"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "GlobalTheory.Published.AbMulNSt.finite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd", "child": "GlobalTheory.Descent.finite", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.NlamG_eq_map", "child": "Formalism_LocalToGlobal_Columns_AtTLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.NlamG_eq_map", "child": "Formalism_LocalToGlobal_Columns_ColFormsLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.NlamG_eq_map", "child": "Formalism_LocalToGlobal_Columns_ScaledRamifiedLattice", "via": ["solution", "statement"]}
@@ -22794,18 +22794,18 @@
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTopOf", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTopOf", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTopOf", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_CarrierTop", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CmModelCoefficientSubringDedekindCompatibleEmbed", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_SystemPrimesDistinctLevelsGeThree", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CardTorsionAbelianVariety", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverOfIsIso", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_BijectiveRestrictPointsOfEtaleOfHenselian", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_SqrtNegDiscMemCoeffField", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaCore", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPullCubicalOfIso", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsReducedAlgebraOfSmoothOfIsNoetherianRing", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConnectedSpaceSpecOfIsLocalRing", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CmModelCoefficientSubringDedekindCompatibleEmbed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_SystemPrimesDistinctLevelsGeThree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CardTorsionAbelianVariety", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverOfIsIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_BijectiveRestrictPointsOfEtaleOfHenselian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_SqrtNegDiscMemCoeffField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPullCubicalOfIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsReducedAlgebraOfSmoothOfIsNoetherianRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.RankZero.nonempty_top", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConnectedSpaceSpecOfIsLocalRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistSplit.descends_mulA", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_ExistsSecNonzeroLocusEqBasicOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistSplit.descends_mulA", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistSplit.descends_mulA", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FinrankSectionsPullbackMulByNTwists", "via": ["solution", "statement"]}

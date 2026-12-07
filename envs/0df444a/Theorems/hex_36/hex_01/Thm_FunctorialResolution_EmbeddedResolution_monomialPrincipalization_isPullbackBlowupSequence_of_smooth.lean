@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_01.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalization_isPullbackBlowupSequence_of_smooth
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalization_isPullbackBlowupSequence_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:41:53.190732+00:00
 -- url     : https://prove2.me/theorems/3601a8ac-d0a5-5989-951a-c202897d076e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ec.Thm_GlobalTheory_ArcOfPoint_exists_arcIn_of_unif
 -- name    : GlobalTheory.ArcOfPoint.exists_arcIn_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:05:35.251921+00:00
 -- url     : https://prove2.me/theorems/1aecfdbb-8d9a-5144-b1a3-e5a4e44427a8

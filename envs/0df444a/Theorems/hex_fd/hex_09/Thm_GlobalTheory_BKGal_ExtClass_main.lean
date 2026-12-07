@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_09.Thm_GlobalTheory_BKGal_ExtClass_main
 -- name    : GlobalTheory.BKGal.ExtClass.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:58:53.396947+00:00
 -- url     : https://prove2.me/theorems/fd097c27-f704-53be-80af-5bb70a2769c5

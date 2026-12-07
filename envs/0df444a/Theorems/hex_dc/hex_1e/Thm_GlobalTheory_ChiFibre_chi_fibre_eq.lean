@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1e.Thm_GlobalTheory_ChiFibre_chi_fibre_eq
 -- name    : GlobalTheory.ChiFibre.chi_fibre_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:47:22.363337+00:00
 -- url     : https://prove2.me/theorems/dc1e017a-00b9-5c93-9d64-a1169b21dda6

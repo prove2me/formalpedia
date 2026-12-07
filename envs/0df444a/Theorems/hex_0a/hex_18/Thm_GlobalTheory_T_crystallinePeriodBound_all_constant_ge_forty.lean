@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_18.Thm_GlobalTheory_T_crystallinePeriodBound_all_constant_ge_forty
 -- name    : GlobalTheory.T.crystallinePeriodBound_all_constant_ge_forty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:16:31.220597+00:00
 -- url     : https://prove2.me/theorems/0a18b012-de51-5d48-ae6b-19923d635721

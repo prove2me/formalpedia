@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.SuppFinTw.ext_atH
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-07T21:21:10.862505+00:00
+-- url     : https://prove2.me/submissions/3ce9e0fd-8ac2-4b9c-8fe6-3ac4149e559e
+
+import Mathlib
+import Definitions.hex_c7.hex_72.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_EulerFactorLevels_EulerFinOf
+import Definitions.hex_67.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemKUConjOfComp
+import Definitions.hex_31.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocEqOneOfMemGam
+import Definitions.hex_3e.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProductOfLocalLevelsUnitaryIsOpenIsCompactIsLeve
+import Definitions.hex_ed.hex_08.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralOfTwistConjugatePlace
+import Theorems.hex_66.hex_23.Thm_Formalism_L2_Host_ActsAs_snd
+import Theorems.hex_63.hex_70.Thm_GlobalTheory_CuspRep_LocSph_gl_ext
+import Theorems.hex_81.hex_49.Thm_GlobalTheory_CuspRep_LocUniq_gl_ext
+import Theorems.hex_06.hex_4a.Thm_GlobalTheory_EulerTwRestr_gl_ext
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_70.hex_c1.Thm_GlobalTheory_UnitarySplit_gl_ext
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix Polynomial Filter
+open GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC Formalism.L2.Host
+open GlobalTheory.BCT
+open scoped Classical TensorProduct
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.SuppFinTw
+open PositivityTheory.Rg.BcB.G8 PositivityTheory.Rg.BcB.G8.Fin
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {a b : ℕ}
+namespace GlobalTheory.CompanionTheory.SuppFinTw
+theorem _root_.solution {g h : Gf E a b} (H : ∀ u : Pl E, atH a b u g = atH a b u h) : g = h :=
+  Prod.ext (GlobalTheory.EulerTwRestr.gl_ext fun u => congrArg Prod.fst (H u))
+    (GlobalTheory.EulerTwRestr.gl_ext fun u => congrArg Prod.snd (H u))
+end GlobalTheory.CompanionTheory.SuppFinTw

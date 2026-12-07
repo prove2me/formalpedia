@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ec.Thm_GlobalTheory_T_familyLocalObjectsExistAtTerms_proof
 -- name    : GlobalTheory.T.familyLocalObjectsExistAtTerms_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:05:16.046501+00:00
 -- url     : https://prove2.me/theorems/76ec46a2-d543-5917-8b94-065da088dabb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_93.Thm_FunctorialResolution_EmbeddedResolution_BoundarySeparationByMaxContact_orderCertificate_coverMarkedBlowupData_of_mult_eq_one
 -- name    : FunctorialResolution.EmbeddedResolution.BoundarySeparationByMaxContact.orderCertificate_coverMarkedBlowupData_of_mult_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:37:00.16587+00:00
 -- url     : https://prove2.me/theorems/93934bf5-7809-5bb8-8162-1ba41fe04634

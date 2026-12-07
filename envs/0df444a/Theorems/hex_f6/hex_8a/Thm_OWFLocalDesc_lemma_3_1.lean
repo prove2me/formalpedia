@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8a.Thm_OWFLocalDesc_lemma_3_1
 -- name    : OWFLocalDesc.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T21:48:11.254945+00:00
 -- url     : https://prove2.me/theorems/f68a5dc9-6b90-437c-996f-ddc5f6570829

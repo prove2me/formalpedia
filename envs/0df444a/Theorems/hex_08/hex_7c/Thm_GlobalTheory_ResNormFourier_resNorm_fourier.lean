@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7c.Thm_GlobalTheory_ResNormFourier_resNorm_fourier
 -- name    : GlobalTheory.ResNormFourier.resNorm_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:17:51.138149+00:00
 -- url     : https://prove2.me/theorems/087c2eb7-12f7-5af4-a906-802b214064ea

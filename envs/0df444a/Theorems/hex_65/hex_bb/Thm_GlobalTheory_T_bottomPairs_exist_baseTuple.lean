@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bb.Thm_GlobalTheory_T_bottomPairs_exist_baseTuple
 -- name    : GlobalTheory.T.bottomPairs_exist_baseTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:05:59.086218+00:00
 -- url     : https://prove2.me/theorems/65bbd18a-7a95-545f-b923-3fc9e021b895

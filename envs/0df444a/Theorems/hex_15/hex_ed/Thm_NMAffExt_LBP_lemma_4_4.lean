@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ed.Thm_NMAffExt_LBP_lemma_4_4
 -- name    : NMAffExt.LBP.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:29:40.63591+00:00
 -- url     : https://prove2.me/theorems/15ed03d3-bab4-466f-87e7-b46a8d06dc36

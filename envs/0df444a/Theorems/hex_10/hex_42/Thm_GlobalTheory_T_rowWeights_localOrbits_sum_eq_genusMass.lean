@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_42.Thm_GlobalTheory_T_rowWeights_localOrbits_sum_eq_genusMass
 -- name    : GlobalTheory.T.rowWeights_localOrbits_sum_eq_genusMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:01:17.960436+00:00
 -- url     : https://prove2.me/theorems/1042fe20-abbd-5401-875d-a41fd1e7137f

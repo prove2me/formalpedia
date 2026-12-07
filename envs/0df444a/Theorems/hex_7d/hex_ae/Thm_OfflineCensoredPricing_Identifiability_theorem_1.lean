@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ae.Thm_OfflineCensoredPricing_Identifiability_theorem_1
 -- name    : OfflineCensoredPricing.Identifiability.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T12:33:46.85821+00:00
 -- url     : https://prove2.me/theorems/7daebff5-fc3e-4e91-8e84-4bfd5d2a4497

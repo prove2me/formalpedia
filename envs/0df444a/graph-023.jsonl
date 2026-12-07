@@ -19848,7 +19848,7 @@
 {"parent": "MatMulDS.lemma_4_3", "child": "MatMulDS_UniformFamily", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_4_3", "child": "MatMulDS_omegaExp", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_6_1", "child": "MatMulDS_IsEnlargement", "via": ["statement"]}
-{"parent": "MatMulDS.lemma_A_2", "child": "MatMulDS_IdentityData", "via": ["statement"]}
+{"parent": "MatMulDS.lemma_A_2", "child": "MatMulDS_IdentityData", "via": ["solution", "statement"]}
 {"parent": "MatMulDS.lemma_A_3", "child": "MatMulDS_wordRun", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_A_4", "child": "MatMulDS_BlockSeq", "via": ["statement"]}
 {"parent": "MatMulDS.lemma_A_5", "child": "MatMulDS_Kkey", "via": ["statement"]}
@@ -46982,14 +46982,14 @@
 {"parent": "MenuPricing.lemma_C_3", "child": "MenuPricing_segTree", "via": ["solution", "statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.binding_error", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.binding_error", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.certification_invariant", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.certification_invariant", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.communication_bound", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.communication_bound", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.certification_invariant", "child": "MerkleROM_VerifierLowerBound_product", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.certification_invariant", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.communication_bound", "child": "MerkleROM_VerifierLowerBound_product", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.communication_bound", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["solution", "statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.completeness_error", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.completeness_error", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.coupling_agreement", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.coupling_agreement", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.coupling_agreement", "child": "MerkleROM_VerifierLowerBound_product", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.coupling_agreement", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["solution", "statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.disjoint_product", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.disjoint_product", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.disjointness_error", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
@@ -46998,10 +46998,10 @@
 {"parent": "MerkleROM.VerifierLowerBound.hardening", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.hardening_error", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.hardening_error", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.pointwise_bound", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.pointwise_bound", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.ratio_product", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
-{"parent": "MerkleROM.VerifierLowerBound.ratio_product", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.pointwise_bound", "child": "MerkleROM_VerifierLowerBound_product", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.pointwise_bound", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.ratio_product", "child": "MerkleROM_VerifierLowerBound_product", "via": ["solution", "statement"]}
+{"parent": "MerkleROM.VerifierLowerBound.ratio_product", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["solution", "statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.transcript_normalization", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.transcript_normalization", "child": "MerkleROM_VerifierLowerBound_protocol", "via": ["statement"]}
 {"parent": "MerkleROM.VerifierLowerBound.verifier_query_lower_bound", "child": "MerkleROM_VerifierLowerBound_product", "via": ["statement"]}
@@ -55658,7 +55658,7 @@
 {"parent": "MinCostMaj.lemma_saturation_cycle_blowups", "child": "MinCostMaj_Pattern", "via": ["statement"]}
 {"parent": "MinCostMaj.lemma_tail_bound", "child": "MinCostMaj_Levels", "via": ["statement"]}
 {"parent": "MinCostMaj.lemma_tail_bound", "child": "MinCostMaj_thresholdLaw", "via": ["statement"]}
-{"parent": "MinCostMaj.lemma_termination", "child": "MinCostMaj_Levels", "via": ["statement"]}
+{"parent": "MinCostMaj.lemma_termination", "child": "MinCostMaj_Levels", "via": ["solution", "statement"]}
 {"parent": "MinCostMaj.lemma_tree_extension", "child": "MinCostMaj_BinInst", "via": ["statement"]}
 {"parent": "MinCostMaj.lemma_tree_extension", "child": "MinCostMaj_TreePattern", "via": ["statement"]}
 {"parent": "MinCostMaj.proposition_5_4", "child": "MinCostMaj_HasConsMajPol", "via": ["statement"]}

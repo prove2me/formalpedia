@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0b.Thm_RealQT_corollary_B_5
 -- name    : RealQT.corollary_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:24:11.852408+00:00
 -- url     : https://prove2.me/theorems/f60b6b63-cc6f-54fa-a17a-a604a394d6f0

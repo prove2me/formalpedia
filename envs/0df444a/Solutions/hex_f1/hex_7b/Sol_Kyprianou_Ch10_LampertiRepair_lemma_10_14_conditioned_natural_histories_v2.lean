@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch10.LampertiRepair.lemma_10_14_conditioned_natural_histories_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-07T14:22:25.177903+00:00
 -- url     : https://prove2.me/submissions/edc9a653-8382-42de-b3d9-e01228ca1339
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d0.hex_c1.Thm_Kyprianou_Ch10_LampertiRepair_actual_conditioned_lamperti_complete
 import Definitions.hex_30.hex_bb.Def_Kyprianou_Ch10_Core04

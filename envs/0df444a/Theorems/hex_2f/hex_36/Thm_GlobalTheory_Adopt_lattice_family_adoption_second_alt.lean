@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_36.Thm_GlobalTheory_Adopt_lattice_family_adoption_second_alt
 -- name    : GlobalTheory.Adopt.lattice_family_adoption_second_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:43:35.824716+00:00
 -- url     : https://prove2.me/theorems/2f365b50-3257-5358-9818-08187c3d099b

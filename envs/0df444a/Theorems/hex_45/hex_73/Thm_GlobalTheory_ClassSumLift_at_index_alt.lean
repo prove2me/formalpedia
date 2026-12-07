@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_73.Thm_GlobalTheory_ClassSumLift_at_index_alt
 -- name    : GlobalTheory.ClassSumLift.at_index_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:44:04.463145+00:00
 -- url     : https://prove2.me/theorems/45737d18-bf5e-51b6-9562-6aa92590bc6d

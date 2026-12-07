@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fb.Thm_Kyprianou_Ch10_LampertiRepair_original_forward_lamperti_complete
 -- name    : Kyprianou.Ch10.LampertiRepair.original_forward_lamperti_complete
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T13:56:17.130666+00:00
 -- url     : https://prove2.me/theorems/fbfbfb0e-8964-5425-8f4b-e6da39a4570c

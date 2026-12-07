@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_bf.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_swFree_singular
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.swFree_singular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:43:13.671705+00:00
 -- url     : https://prove2.me/theorems/26bfe0ac-090e-57a1-adc5-bf436ff03e7a

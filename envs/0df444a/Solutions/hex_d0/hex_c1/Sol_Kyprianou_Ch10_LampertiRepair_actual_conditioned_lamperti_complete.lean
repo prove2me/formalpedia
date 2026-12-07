@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch10.LampertiRepair.actual_conditioned_lamperti_complete
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-07T15:32:06.667941+00:00
 -- url     : https://prove2.me/submissions/d7cd086b-0ef6-4517-b341-fab100c157a0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8a.hex_af.Thm_AvramDividend_Classical_rightContinuous_measurable_sections_joint_evaluation
 import Theorems.hex_14.hex_de.Thm_Kyprianou_Ch10_LampertiRepair_generic_forward_lamperti_measurable

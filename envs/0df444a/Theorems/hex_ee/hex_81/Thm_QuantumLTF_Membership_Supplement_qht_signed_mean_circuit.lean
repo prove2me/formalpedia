@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_81.Thm_QuantumLTF_Membership_Supplement_qht_signed_mean_circuit
 -- name    : QuantumLTF.Membership.Supplement.qht_signed_mean_circuit
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T16:03:11.387093+00:00
 -- url     : https://prove2.me/theorems/ee816549-be6f-541b-8fef-9873356ab311

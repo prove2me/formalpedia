@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2a.Thm_PlotkinShmoysTardos_g2_iff_oracle
 -- name    : PlotkinShmoysTardos.g2_iff_oracle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:52:26.26599+00:00
 -- url     : https://prove2.me/theorems/102ad661-26ea-4312-8bd1-b1be52484e70

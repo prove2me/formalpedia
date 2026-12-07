@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_bb.Thm_LubyMIS_Derandomized_theorem2
 -- name    : LubyMIS.Derandomized.theorem2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T22:58:08.958369+00:00
 -- url     : https://prove2.me/theorems/e1bb0b80-03e3-454b-965c-0ad04bc453bc

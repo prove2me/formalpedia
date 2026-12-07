@@ -67368,7 +67368,7 @@
 {"parent": "OWFLocalDesc.corollary_5_4", "child": "OWFLocalDesc_succUniform", "via": ["statement"]}
 {"parent": "OWFLocalDesc.corollary_5_4", "child": "OWFLocalDesc_tvUniform", "via": ["statement"]}
 {"parent": "OWFLocalDesc.corollary_5_4", "child": "QuantumPRC_IsPolyFamily", "via": ["statement"]}
-{"parent": "OWFLocalDesc.lemma_3_1", "child": "OWFLocalDesc_pSC", "via": ["statement"]}
+{"parent": "OWFLocalDesc.lemma_3_1", "child": "OWFLocalDesc_pSC", "via": ["solution", "statement"]}
 {"parent": "OWFLocalDesc.lemma_3_3", "child": "OWFLocalDesc_Adequate", "via": ["statement"]}
 {"parent": "OWFLocalDesc.lemma_3_3", "child": "OWFLocalDesc_IsCodingHeader", "via": ["statement"]}
 {"parent": "OWFLocalDesc.lemma_3_3", "child": "OWFLocalDesc_datasetMass", "via": ["statement"]}

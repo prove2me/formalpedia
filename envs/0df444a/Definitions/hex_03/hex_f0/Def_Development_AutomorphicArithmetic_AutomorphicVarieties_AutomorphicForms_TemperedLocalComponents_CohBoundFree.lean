@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_03.hex_f0.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_CohBoundFree
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_CohBoundFree
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-07T21:19:25.736065+00:00
+-- url     : https://prove2.me/theorems/03f0b767-cffa-580e-a880-9ccace6a1d58
+-- title:
+--   Coh Bound Free
+-- statement:
+--   Definitions and structural lemmas for Coh Bound Free, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/TemperedLocalComponents/CohBoundFree.lean
+
+import Definitions.hex_cd.hex_f7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_TemperedLocalComponents_BddArith
+import Definitions.hex_9b.hex_d7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_LocIsotypic
+import Definitions.hex_ca.hex_88.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_HomologyRank_RankHomology
+import Definitions.hex_08.hex_09.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologyRankEqHomologyRank
+import Definitions.hex_97.hex_6b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologyBoundedEquiv
+import Definitions.hex_35.hex_af.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologySumBound
+import Definitions.hex_63.hex_a9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologyPartSplit
+import Definitions.hex_ee.hex_bc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologyPartBoundOfSumBound
+import Definitions.hex_a9.hex_1e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologyToCoinvariantsInjective
+import Definitions.hex_de.hex_53.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CohomologyToCoinvariantsSurjective
+import Definitions.hex_d8.hex_af.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_ShapiroFunctorialOfCoinductionBijective
+import Definitions.hex_ba.hex_24.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_OrbitBoundOfShapiroFunctorial
+import Definitions.hex_25.hex_56.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_AbsoluteBoundOfPartialBoundOfOrbitBound
+import Definitions.hex_5b.hex_7d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_AdelicCohomologyFiberCard
+import Definitions.hex_05.hex_d8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_AdelicCohomologyFiniteOrbitBound
+import Definitions.hex_f8.hex_75.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_CardOhatQuotientNatCast
+import Definitions.hex_aa.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_LevelSubgroupIndexBoundOfCardOhat
+import Definitions.hex_ab.hex_c1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_FiniteAdelicDoubleCosets
+import Definitions.hex_f9.hex_1e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_ArithmeticSubgroupLevelOne
+import Definitions.hex_b0.hex_ec.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_ArithmeticSubgroupsCommensurable
+import Theorems.hex_38.hex_69.Thm_GlobalTheory_AdelicU_IsModerate_comp
+import Theorems.hex_97.hex_17.Thm_GlobalTheory_SmGL_IsSmoothChar_comp
+import Theorems.hex_55.hex_af.Thm_ReciprocityTheory_L2DbarEstimates_CkR_comp
+import Theorems.hex_fd.hex_89.Thm_ReciprocityTheory_L2DbarEstimates_SmoothR_comp
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped Matrix
+open NumberField IsDedekindDomain GlobalTheory.CuspRep CategoryTheory UpperTheory.V.Af UpperTheory.V.Af.CohB
+@[reducible] def act {G H : Type} [Group G] [Group H] (ι : H →* G) (Γ : Subgroup H) (U : Subgroup G) :
+    MulAction ↥Γ (G ⧸ U) := MulAction.compHom _ (ι.comp Γ.subtype)
+
+

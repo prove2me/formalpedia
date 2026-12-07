@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_41.Thm_AdaptiveRefresh_Main_variance_counter
 -- name    : AdaptiveRefresh.Main.variance_counter
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:03:32.091024+00:00
 -- url     : https://prove2.me/theorems/9741ef93-989b-4980-b820-358679e7b1a9

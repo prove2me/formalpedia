@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_37.Thm_GlobalTheory_WeylLocOnePlace_mem_locW_delAtr_iff
 -- name    : GlobalTheory.WeylLocOnePlace.mem_locW_delAtr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:24.444052+00:00
 -- url     : https://prove2.me/theorems/4137b415-1eb4-5d78-95fa-6a627cd7c1a6

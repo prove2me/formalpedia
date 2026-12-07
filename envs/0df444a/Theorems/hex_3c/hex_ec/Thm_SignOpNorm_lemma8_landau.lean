@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ec.Thm_SignOpNorm_lemma8_landau
 -- name    : SignOpNorm.lemma8_landau
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:26:51.49829+00:00
 -- url     : https://prove2.me/theorems/3cecfe6a-419f-5256-876a-085cf51a0fa9

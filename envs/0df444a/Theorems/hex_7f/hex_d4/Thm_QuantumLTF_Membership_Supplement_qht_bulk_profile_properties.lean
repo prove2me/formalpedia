@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d4.Thm_QuantumLTF_Membership_Supplement_qht_bulk_profile_properties
 -- name    : QuantumLTF.Membership.Supplement.qht_bulk_profile_properties
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-07T16:03:56.476951+00:00
 -- url     : https://prove2.me/theorems/7fd4897d-9a63-5a10-9ae1-52a5e3e4e966

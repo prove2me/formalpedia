@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_18.Thm_LubyMIS_Derandomized_lemmaD
 -- name    : LubyMIS.Derandomized.lemmaD
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-26T22:58:55.662986+00:00
 -- url     : https://prove2.me/theorems/b718da6b-19af-433f-a92a-39bdb98df086

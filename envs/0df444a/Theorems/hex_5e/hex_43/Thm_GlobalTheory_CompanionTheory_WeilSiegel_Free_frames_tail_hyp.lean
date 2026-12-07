@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_43.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_frames_tail_hyp
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.frames_tail_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:43:13.091484+00:00
 -- url     : https://prove2.me/theorems/5e43e810-7b2f-5743-a538-bf670719148b

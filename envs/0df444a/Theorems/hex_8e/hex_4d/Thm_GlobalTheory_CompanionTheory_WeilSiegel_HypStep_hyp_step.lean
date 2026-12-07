@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4d.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_hyp_step
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.hyp_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:37:16.650356+00:00
 -- url     : https://prove2.me/theorems/8e4d5c68-f226-539b-9600-2871f5eda4ed

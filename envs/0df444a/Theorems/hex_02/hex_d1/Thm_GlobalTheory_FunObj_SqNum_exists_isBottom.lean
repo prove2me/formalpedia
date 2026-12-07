@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d1.Thm_GlobalTheory_FunObj_SqNum_exists_isBottom
 -- name    : GlobalTheory.FunObj.SqNum.exists_isBottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:17:58.11126+00:00
 -- url     : https://prove2.me/theorems/02d10884-55d4-590b-a2e8-f1cdac320be1

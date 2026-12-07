@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_15.Thm_GlobalTheory_HL_RowCoset_row_coset_sum_norm_sq
 -- name    : GlobalTheory.HL.RowCoset.row_coset_sum_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:05:29.797784+00:00
 -- url     : https://prove2.me/theorems/73151d34-cfa3-51d7-9779-289df771cc6e

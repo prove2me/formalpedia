@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f4.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_lamperti_has_markov_population
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_lamperti_has_markov_population
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T14:52:39.909671+00:00
 -- url     : https://prove2.me/theorems/25f4a2a0-5edf-508e-8825-3bab917006a5

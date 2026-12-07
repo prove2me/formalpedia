@@ -94514,9 +94514,9 @@
 {"parent": "NLogN.zsz_one", "child": "IntMul_Kappa_K_Defs33", "via": ["solution", "statement"]}
 {"parent": "NLogN.zsz_two_pow", "child": "IntMul_Kappa_K_Defs33", "via": ["solution", "statement"]}
 {"parent": "NLogN.zsz_zero", "child": "IntMul_Kappa_K_Defs33", "via": ["solution", "statement"]}
-{"parent": "NMAffExt.LBP.lemma_4_4", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.lemma_4_4", "child": "NMAffExt_LBP_NonMalleable", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.lemma_4_4", "child": "NMAffExt_LBP_SectionDecorrelation", "via": ["statement"]}
+{"parent": "NMAffExt.LBP.lemma_4_4", "child": "NMAffExt_LBP_Basic", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.lemma_4_4", "child": "NMAffExt_LBP_NonMalleable", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.lemma_4_4", "child": "NMAffExt_LBP_SectionDecorrelation", "via": ["solution", "statement"]}
 {"parent": "NMAffExt.LBP.lemma_4_6", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.lemma_4_7", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.lemma_4_7", "child": "QuadExt_Main_Sources", "via": ["statement"]}
@@ -94530,12 +94530,12 @@
 {"parent": "NMAffExt.LBP.theorem_1_6", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.theorem_1_6", "child": "NMAffExt_LBP_NonMalleable", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.theorem_1_6", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.theorem_4_11", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.theorem_4_11", "child": "NMAffExt_LBP_NonMalleable", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.theorem_4_11", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.theorem_4_8", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.theorem_4_8", "child": "NMAffExt_LBP_Program", "via": ["statement"]}
-{"parent": "NMAffExt.LBP.theorem_4_8", "child": "NMAffExt_LBP_SectionDecorrelation", "via": ["statement"]}
+{"parent": "NMAffExt.LBP.theorem_4_11", "child": "NMAffExt_LBP_Basic", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.theorem_4_11", "child": "NMAffExt_LBP_NonMalleable", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.theorem_4_11", "child": "NMAffExt_LBP_Program", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.theorem_4_8", "child": "NMAffExt_LBP_Basic", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.theorem_4_8", "child": "NMAffExt_LBP_Program", "via": ["solution", "statement"]}
+{"parent": "NMAffExt.LBP.theorem_4_8", "child": "NMAffExt_LBP_SectionDecorrelation", "via": ["solution", "statement"]}
 {"parent": "NMAffExt.LBP.theorem_A_4", "child": "NMAffExt_LBP_Basic", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.theorem_A_4", "child": "NMAffExt_LBP_NonMalleable", "via": ["statement"]}
 {"parent": "NMAffExt.LBP.theorem_A_4", "child": "NMAffExt_LBP_Program", "via": ["statement"]}

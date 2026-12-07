@@ -44111,7 +44111,7 @@
 {"parent": "Formalism_SharpRestriction_GrowthBounds_MultisetValuation_TminusLinApply", "child": "Formalism_SharpRestriction_GrowthBounds_MultisetValuation_TheoremOfAlternateForm", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagPotentialBlockDecomposition", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagPotentialBlockDecomposition", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsPeriodOn", "via": ["statement"]}
-{"parent": "GlobalTheory.LevCover.levelMap_finite_etale_surjective_of_laws", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["statement"]}
+{"parent": "GlobalTheory.LevCover.levelMap_finite_etale_surjective_of_laws", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevCover.levelMap_finite_etale_surjective_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSimTrivialOfMult", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevCover.levelMap_finite_etale_surjective_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFormEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevCover.levelMap_finite_etale_surjective_of_laws", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjIsAbelianSchemeDimRigidifiedSym", "via": ["solution", "statement"]}
@@ -62174,7 +62174,7 @@
 {"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
+{"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronValue.value_and_integrability", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralLtTopOfCutoff", "via": ["solution", "statement"]}
@@ -92536,7 +92536,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.HT.level_parametrisation", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionPointsDefinedGeneric", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HT.level_parametrisation", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_IsPolLatticePlane", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HT.level_parametrisation", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_HtatLev", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HT.level_parametrisation", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HT.level_parametrisation", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KB.LocalOverlapAverage.kset_sub", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_HermiteNormalForms_LowbdSmul", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KB.LocalOverlapAverage.kset_sub", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_OverlapG", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KB.LocalOverlapAverage.kset_sub", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_MeasurableSetSimplex", "via": ["solution", "statement"]}

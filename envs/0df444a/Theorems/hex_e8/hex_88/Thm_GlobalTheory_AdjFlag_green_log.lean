@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_88.Thm_GlobalTheory_AdjFlag_green_log
 -- name    : GlobalTheory.AdjFlag.green_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:45:56.625491+00:00
 -- url     : https://prove2.me/theorems/e8885717-49de-5aaf-9b41-ebd769e430dc

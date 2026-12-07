@@ -56442,7 +56442,7 @@
 {"parent": "Formalism.L2.AlgTh.TensorIntegralTorsion.qint_smul_mem", "child": "Formalism_LocalToGlobal_AlgebraicTheory_StatementC", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh", "child": "CompanionTheory_AutomorphicTheory_SchurLimitBounds_ZuckermanDuality_Assemble", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Cut_BPEq", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
+{"parent": "CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_LimBdSh", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_LettersPoly", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_Rg_Sw_Glob_LocCellA_map_one__f2dce806ead2", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
@@ -58406,11 +58406,11 @@
 {"parent": "GlobalTheory.CompanionTheory.RCellInv.pr_neg_left", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaFourierCoefficientWeylIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LastStepIntegralFormLocalCoordsMemIntegralSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LocalBasisRepLatticeIntegralCoordsSpecStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SpanMapNabKDelK", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_InvTrKEmbGLApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MemLocWDelAtrIffStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
+{"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PerQ.Co.latCo_one", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_CoP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefiniteMult.ext_injective", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsDefiniteOfAllPlus", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefiniteMult.ext_injective", "child": "Formalism_LocalToGlobal_LatticeGeometry_CmTypeMeetsConjugatePair", "via": ["solution", "statement"]}
@@ -75594,7 +75594,7 @@
 {"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsIsNabUncond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ReadingEqThP", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsLetterRowWeightDictionary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FockHxDifferentiable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.prod_gen_eq_const_mul_thA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowGeneratorEqConstMulVacuumTheta", "via": ["solution", "statement"]}
@@ -96743,57 +96743,57 @@
 {"parent": "GlobalTheory.EtC.b5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAlgClosedFractionRingOfMonicPolynomialsHaveRooStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.b5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistFinitaryStatement", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_lower_restart_from_truncations", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelsAtRecordCore", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DictionaryComponentFrameMarkingUniformisation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoverValueCore", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaModels_eq_coverDiscreteSeries", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaModels_eq_coverDiscreteSeries", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thetaModels_eq_coverDiscreteSeries", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_BarMatrix", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_57.Thm_GlobalTheory_AdjFlag_two_steps
 -- name    : GlobalTheory.AdjFlag.two_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:45:44.645721+00:00
 -- url     : https://prove2.me/theorems/fc574783-78ce-5fd4-9edb-3dcb57e43bc0

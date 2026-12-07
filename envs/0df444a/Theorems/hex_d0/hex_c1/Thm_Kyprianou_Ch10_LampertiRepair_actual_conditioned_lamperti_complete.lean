@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c1.Thm_Kyprianou_Ch10_LampertiRepair_actual_conditioned_lamperti_complete
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_conditioned_lamperti_complete
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T14:21:02.241772+00:00
 -- url     : https://prove2.me/theorems/d0c1235d-5cd3-523f-895c-25035a39d083

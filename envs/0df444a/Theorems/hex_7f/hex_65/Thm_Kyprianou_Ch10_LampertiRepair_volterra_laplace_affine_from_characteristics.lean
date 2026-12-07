@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_65.Thm_Kyprianou_Ch10_LampertiRepair_volterra_laplace_affine_from_characteristics
 -- name    : Kyprianou.Ch10.LampertiRepair.volterra_laplace_affine_from_characteristics
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T18:21:37.010639+00:00
 -- url     : https://prove2.me/theorems/7f6567fc-a4ed-5af0-a1c2-e2d28460ff86

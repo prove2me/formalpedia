@@ -6866,9 +6866,9 @@
 {"parent": "QFairEx.ralt_wins", "child": "QFairEx_Protocol_ralt", "via": ["statement"]}
 {"parent": "QFairEx.ralt_wins", "child": "QFairEx_SupportedOn", "via": ["statement"]}
 {"parent": "QFairEx.ralt_wins", "child": "QFairEx_winProb", "via": ["statement"]}
-{"parent": "QFairEx.theorem_4_5", "child": "QFairEx_IsCPInstrument", "via": ["statement"]}
-{"parent": "QFairEx.theorem_4_5", "child": "QFairEx_bb84", "via": ["statement"]}
-{"parent": "QFairEx.theorem_4_5", "child": "QFairEx_winProb", "via": ["statement"]}
+{"parent": "QFairEx.theorem_4_5", "child": "QFairEx_IsCPInstrument", "via": ["solution", "statement"]}
+{"parent": "QFairEx.theorem_4_5", "child": "QFairEx_bb84", "via": ["solution", "statement"]}
+{"parent": "QFairEx.theorem_4_5", "child": "QFairEx_winProb", "via": ["solution", "statement"]}
 {"parent": "QFairEx.theorem_4_7", "child": "QFairEx_SupportedOn", "via": ["statement"]}
 {"parent": "QFairEx.theorem_4_7", "child": "QFairEx_bb84", "via": ["statement"]}
 {"parent": "QFairEx.theorem_4_7", "child": "QFairEx_clonedPOVM", "via": ["statement"]}

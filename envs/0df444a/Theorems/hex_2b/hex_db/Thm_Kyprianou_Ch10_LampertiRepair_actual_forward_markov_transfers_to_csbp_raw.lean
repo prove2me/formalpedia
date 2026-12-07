@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_db.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_markov_transfers_to_csbp_raw
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_markov_transfers_to_csbp_raw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:00:04.527591+00:00
 -- url     : https://prove2.me/theorems/2bdb8f0b-5346-56ed-80be-30c6384ed7be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_37.Thm_GlobalTheory_Adelic_HeightExists_exists_isChowForm
 -- name    : GlobalTheory.Adelic.HeightExists.exists_isChowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-07T18:45:51.891928+00:00
 -- url     : https://prove2.me/theorems/64371774-bff0-5539-8977-102fac687d67

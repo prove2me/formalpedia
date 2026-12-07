@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_GlobalTheory_Published_ProperIntersectionLength_holds
 -- name    : GlobalTheory.Published.ProperIntersectionLength_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:45:25.434591+00:00
 -- url     : https://prove2.me/theorems/78dc1059-dcb9-58bd-98b9-a25d296dce2e

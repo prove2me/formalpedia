@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b0.Thm_GlobalTheory_T_induced_metric_shift_element
 -- name    : GlobalTheory.T.induced_metric_shift_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:44:52.454377+00:00
 -- url     : https://prove2.me/theorems/79b0d453-4e69-5f12-8555-0823e3061122

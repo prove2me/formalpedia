@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_94.Thm_GlobalTheory_T_framed_dictionary_bound
 -- name    : GlobalTheory.T.framed_dictionary_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:14.515938+00:00
 -- url     : https://prove2.me/theorems/e694032c-9d6e-5e52-bc3e-fcb1d82fb743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_84.Thm_GlobalTheory_PtId_covAt_of_xiConst
 -- name    : GlobalTheory.PtId.covAt_of_xiConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:09.812266+00:00
 -- url     : https://prove2.me/theorems/a884df96-b282-5f0e-b0a4-1f39ca9d7519

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b8.Thm_TargetedSamplers_lemma_4_8
 -- name    : TargetedSamplers.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T04:09:35.04534+00:00
 -- url     : https://prove2.me/theorems/98b86f9a-1e8c-4507-8bfc-8539759c521b

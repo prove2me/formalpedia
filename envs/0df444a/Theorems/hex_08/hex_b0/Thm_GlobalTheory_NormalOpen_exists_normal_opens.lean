@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b0.Thm_GlobalTheory_NormalOpen_exists_normal_opens
 -- name    : GlobalTheory.NormalOpen.exists_normal_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:45:38.136+00:00
 -- url     : https://prove2.me/theorems/08b06cb6-7f48-5237-8f04-0250b9a86936

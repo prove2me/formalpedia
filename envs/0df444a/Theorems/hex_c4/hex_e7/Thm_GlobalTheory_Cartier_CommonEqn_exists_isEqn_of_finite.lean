@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e7.Thm_GlobalTheory_Cartier_CommonEqn_exists_isEqn_of_finite
 -- name    : GlobalTheory.Cartier.CommonEqn.exists_isEqn_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:39:20.792216+00:00
 -- url     : https://prove2.me/theorems/c4e78f3a-bbd1-5127-ad9f-b6169302f792

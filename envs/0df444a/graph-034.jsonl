@@ -91940,8 +91940,8 @@
 {"parent": "PPSLattice.bgg_hom_eval_efficient", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
 {"parent": "PPSLattice.bgg_hom_eval_v2_efficient", "child": "PPSLattice_BGGHomEvalV2", "via": ["statement"]}
 {"parent": "PPSLattice.bgg_hom_eval_v2_efficient", "child": "PPSLattice_HomEval_Efficient", "via": ["statement"]}
-{"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_BGGHomEvalV2", "via": ["statement"]}
-{"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_HomEval_Valid", "via": ["statement"]}
+{"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_BGGHomEvalV2", "via": ["solution", "statement"]}
+{"parent": "PPSLattice.bgg_hom_eval_v2_valid", "child": "PPSLattice_HomEval_Valid", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circDepth", "via": ["statement"]}
 {"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_circSize", "via": ["statement"]}
 {"parent": "PPSLattice.claim_4_10", "child": "PPSLattice_encvec", "via": ["statement"]}

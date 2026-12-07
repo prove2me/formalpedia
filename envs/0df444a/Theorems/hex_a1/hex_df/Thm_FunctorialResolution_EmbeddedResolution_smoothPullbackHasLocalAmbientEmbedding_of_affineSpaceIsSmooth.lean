@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_a1.hex_df.Thm_FunctorialResolution_EmbeddedResolution_smoothPullbackHasLocalAmbientEmbedding_of_affineSpaceIsSmooth
+-- name    : FunctorialResolution.EmbeddedResolution.smoothPullbackHasLocalAmbientEmbedding_of_affineSpaceIsSmooth
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-07T18:52:38.270478+00:00
+-- url     : https://prove2.me/theorems/a1df947e-398f-5aa1-9657-18ac53b5ef1e
+-- title:
+--   Embedded Resolution: smooth Pullback Has Local Ambient Embedding of affine Space Is Smooth
+-- statement:
+--   The Embedded Resolution construction uses the smooth Pullback Has Local Ambient Embedding of affine Space Is Smooth property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/ResolutionOfSingularities/EmbeddedResolution/ResolutionDescent/AffineResolutionRuleCompatibility.lean#L23-L25
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/ResolutionOfSingularities/EmbeddedResolution/ResolutionDescent/AffineResolutionRuleCompatibility.lean#L23-L25
+
+import Mathlib
+import Definitions.hex_6b.hex_2b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_AffineResolutionRule
+import Definitions.hex_4a.hex_84.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_SmoothPullbackLocalAmbientEmbedding
+import Definitions.hex_35.hex_f0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_IndependenceOfEmbeddingHypotheses
+import Definitions.hex_2f.hex_e8.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_EmbeddedResolutionRuleLocality
+import Definitions.hex_6d.hex_3b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_EmbeddedResolutionRule
+import Definitions.hex_98.hex_f5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_EmbeddedResolutionRuleOfPrincipalization
+import Definitions.hex_19.hex_25.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_GraphChartLocalAmbientEmbedding
+import Definitions.hex_86.hex_ee.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_SmoothPullbackGraphChart
+import Definitions.hex_4d.hex_04.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_PresentedSelection
+import Definitions.hex_06.hex_17.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_PresentedSelectionCompatibility
+import Definitions.hex_58.hex_f1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization
+import Definitions.hex_fc.hex_87.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_EmbeddedBlowupSequence
+import Definitions.hex_3b.hex_b8.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_EmbeddedStrictTransform
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_88.hex_88.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_AffineResolutionRuleCompatibility
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+
+theorem FunctorialResolution.EmbeddedResolution.smoothPullbackHasLocalAmbientEmbedding_of_affineSpaceIsSmooth (hsm : AffineSpaceIsSmooth.{u}) :
+    SmoothPullbackHasLocalAmbientEmbedding.{u} := by sorry

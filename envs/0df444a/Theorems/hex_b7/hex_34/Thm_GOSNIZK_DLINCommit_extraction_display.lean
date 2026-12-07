@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_34.Thm_GOSNIZK_DLINCommit_extraction_display
 -- name    : GOSNIZK.DLINCommit.extraction_display
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:55.738575+00:00
 -- url     : https://prove2.me/theorems/b734fe66-4cc5-4996-9fdc-d255cf33fe12

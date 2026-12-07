@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5d.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalization_principalizationCertificate
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalization_principalizationCertificate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:39:26.275164+00:00
 -- url     : https://prove2.me/theorems/765d441d-681e-5bd9-9696-8d976ba83cf9

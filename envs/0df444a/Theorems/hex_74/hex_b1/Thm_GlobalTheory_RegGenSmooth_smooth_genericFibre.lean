@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b1.Thm_GlobalTheory_RegGenSmooth_smooth_genericFibre
 -- name    : GlobalTheory.RegGenSmooth.smooth_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:40:59.478062+00:00
 -- url     : https://prove2.me/theorems/74b1bf63-9b77-5018-9d17-a0cfff21a447

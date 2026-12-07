@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f0.Thm_AdaptiveRefresh_Main_additive_to_relative
 -- name    : AdaptiveRefresh.Main.additive_to_relative
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:01:10.261655+00:00
 -- url     : https://prove2.me/theorems/61f0e54d-4fbc-4d39-a1d2-e4d106391661

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e9.Thm_GlobalTheory_T_liftingStep_theoremT_of_bhattScholze_fontaine
 -- name    : GlobalTheory.T.liftingStep_theoremT_of_bhattScholze_fontaine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T03:00:41.418619+00:00
 -- url     : https://prove2.me/theorems/53e9b346-8300-5fbf-ac1a-1525f4a88e2a

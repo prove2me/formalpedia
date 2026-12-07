@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_95.Thm_GlobalTheory_T_generic_point_morphism_factorization
 -- name    : GlobalTheory.T.generic_point_morphism_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:45:42.044102+00:00
 -- url     : https://prove2.me/theorems/bf95932a-67e9-5e6d-b1ca-d3ce8f0c2849

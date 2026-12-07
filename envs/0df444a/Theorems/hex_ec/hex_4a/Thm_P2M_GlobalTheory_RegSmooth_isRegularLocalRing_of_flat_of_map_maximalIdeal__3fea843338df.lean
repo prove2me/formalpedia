@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4a.Thm_P2M_GlobalTheory_RegSmooth_isRegularLocalRing_of_flat_of_map_maximalIdeal__3fea843338df
 -- name    : P2M_GlobalTheory_RegSmooth_isRegularLocalRing_of_flat_of_map_maximalIdeal__3fea843338df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:47:55.347058+00:00
 -- url     : https://prove2.me/theorems/ec4af78a-6cfd-56a9-a4c0-29ba374d5b56

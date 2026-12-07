@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_13.Thm_GlobalTheory_TrueGeo_SmallSec_isIntegral_of_points
 -- name    : GlobalTheory.TrueGeo.SmallSec.isIntegral_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:26.811489+00:00
 -- url     : https://prove2.me/theorems/28132018-7bf3-5900-b8f1-95a72375f20f

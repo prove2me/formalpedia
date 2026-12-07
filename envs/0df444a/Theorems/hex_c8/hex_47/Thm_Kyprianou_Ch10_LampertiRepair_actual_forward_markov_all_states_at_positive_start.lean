@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_47.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_markov_all_states_at_positive_start
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_markov_all_states_at_positive_start
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T15:00:37.243315+00:00
 -- url     : https://prove2.me/theorems/c84780c7-61bf-5d45-9471-fdf4a7eb30e2

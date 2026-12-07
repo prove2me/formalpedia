@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b6.Thm_NovyPQZK_Main_lemma_16
 -- name    : NovyPQZK.Main.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:35:53.534079+00:00
 -- url     : https://prove2.me/theorems/5fb6470d-6579-4ce4-825f-3ff781411e19

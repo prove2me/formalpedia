@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d3.Thm_ConstOverheadCompile_Main_Supplement_lemma_18
 -- name    : ConstOverheadCompile.Main.Supplement.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Robin Kothari
 -- created : 2026-12-06T20:40:57.680698+00:00
 -- url     : https://prove2.me/theorems/03d3ade5-a7d1-5807-a5f8-3b9937bcf492

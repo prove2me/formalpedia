@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_74.Thm_GlobalTheory_T_row_doubleCoset_sum_norm_sq_bound
 -- name    : GlobalTheory.T.row_doubleCoset_sum_norm_sq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T16:30:52.790348+00:00
 -- url     : https://prove2.me/theorems/5a74336f-d061-5630-8ef9-70fa0bbcc944

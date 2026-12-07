@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_28.Thm_GlobalTheory_ArcOfPoint_exists_arcIn_of_bad_reduction
 -- name    : GlobalTheory.ArcOfPoint.exists_arcIn_of_bad_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:05:46.660486+00:00
 -- url     : https://prove2.me/theorems/3d281ba6-53ab-5fcf-bf47-f42a15577d38

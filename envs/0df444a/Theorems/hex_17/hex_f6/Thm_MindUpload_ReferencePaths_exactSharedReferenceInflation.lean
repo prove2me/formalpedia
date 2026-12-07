@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f6.Thm_MindUpload_ReferencePaths_exactSharedReferenceInflation
 -- name    : MindUpload.ReferencePaths.exactSharedReferenceInflation
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T14:32:56.980748+00:00
 -- url     : https://prove2.me/theorems/17f6aa60-203f-56ef-b6c2-593d7540a719

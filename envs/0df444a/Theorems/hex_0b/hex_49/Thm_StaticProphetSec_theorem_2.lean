@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_49.Thm_StaticProphetSec_theorem_2
 -- name    : StaticProphetSec.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T04:11:34.200843+00:00
 -- url     : https://prove2.me/theorems/0b49b781-9b03-43ee-84f0-2cc09e9a54d1

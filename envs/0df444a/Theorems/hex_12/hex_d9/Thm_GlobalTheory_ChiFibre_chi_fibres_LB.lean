@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d9.Thm_GlobalTheory_ChiFibre_chi_fibres_LB
 -- name    : GlobalTheory.ChiFibre.chi_fibres_LB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:46:49.842038+00:00
 -- url     : https://prove2.me/theorems/12d91d27-7ce5-5660-b0ea-5859b1e46a63

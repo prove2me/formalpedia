@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_79.Thm_LinearIndependenceOfCarries_GlobalTheory_CompanionTheory_ReadingExt_embeddingAtIndex_injective
 -- name    : LinearIndependenceOfCarries.GlobalTheory.CompanionTheory.ReadingExt.embeddingAtIndex_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:44:20.843759+00:00
 -- url     : https://prove2.me/theorems/1e79c6d8-f4aa-514f-aa69-2455ad0bfed7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2b.Thm_GlobalTheory_T_exists_theta_system_genus_one
 -- name    : GlobalTheory.T.exists_theta_system_genus_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:25.448707+00:00
 -- url     : https://prove2.me/theorems/452b972e-5f94-5174-b823-659bc41e59dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_59.Thm_GOSNIZK_CircuitZK_wi_two_openings
 -- name    : GOSNIZK.CircuitZK.wi_two_openings
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:24:22.534004+00:00
 -- url     : https://prove2.me/theorems/2759abf2-6832-4eaa-a806-10232339b3ae

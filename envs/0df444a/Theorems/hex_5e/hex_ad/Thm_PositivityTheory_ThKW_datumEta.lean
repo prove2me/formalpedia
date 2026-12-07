@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ad.Thm_PositivityTheory_ThKW_datumEta
 -- name    : PositivityTheory.ThKW.datumEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:28:58.17648+00:00
 -- url     : https://prove2.me/theorems/5ead667a-5200-5002-858e-fdd1994190d8

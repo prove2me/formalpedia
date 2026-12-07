@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a5.Thm_FiniteFields_zeta_functional_equation
 -- name    : FiniteFields.zeta_functional_equation
--- status  : Open
+-- status  : Proved
 -- author  : @Idealson
 -- created : 2026-10-20T16:34:35.3537+00:00
 -- url     : https://prove2.me/theorems/05a5ba85-c0f8-4713-acda-686c9a172566

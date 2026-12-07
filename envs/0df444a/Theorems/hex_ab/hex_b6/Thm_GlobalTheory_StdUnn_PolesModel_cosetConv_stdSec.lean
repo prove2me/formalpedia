@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b6.Thm_GlobalTheory_StdUnn_PolesModel_cosetConv_stdSec
 -- name    : GlobalTheory.StdUnn.PolesModel.cosetConv_stdSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:50:32.415235+00:00
 -- url     : https://prove2.me/theorems/abb66564-ece4-5480-bace-060b7bfae007

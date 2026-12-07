@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_69.Thm_UpperTheory_Lit_heckeLAdicCharacterDeRham
 -- name    : UpperTheory.Lit.heckeLAdicCharacterDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:02:22.839285+00:00
 -- url     : https://prove2.me/theorems/d869f6d3-4b82-5830-963b-13719a83e4dd

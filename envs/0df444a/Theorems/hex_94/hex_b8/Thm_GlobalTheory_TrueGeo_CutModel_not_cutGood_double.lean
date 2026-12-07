@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b8.Thm_GlobalTheory_TrueGeo_CutModel_not_cutGood_double
 -- name    : GlobalTheory.TrueGeo.CutModel.not_cutGood_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:42:11.878329+00:00
 -- url     : https://prove2.me/theorems/94b82509-a56c-55c4-aefe-e84fc00a5162

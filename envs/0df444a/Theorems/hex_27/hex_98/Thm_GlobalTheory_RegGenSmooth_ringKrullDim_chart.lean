@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_98.Thm_GlobalTheory_RegGenSmooth_ringKrullDim_chart
 -- name    : GlobalTheory.RegGenSmooth.ringKrullDim_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:41:40.454942+00:00
 -- url     : https://prove2.me/theorems/2798e787-9d83-5fd1-830f-dd37bfe39d6c

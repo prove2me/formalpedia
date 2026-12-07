@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_GOSNIZK_DLINCommit_trapdoor_opening
 -- name    : GOSNIZK.DLINCommit.trapdoor_opening
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:48.028497+00:00
 -- url     : https://prove2.me/theorems/2b0149ec-8833-4958-b7f7-2f341d6d3353

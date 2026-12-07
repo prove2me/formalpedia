@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_94.Thm_SignOpNorm_thm1_k_ge_two_linear
 -- name    : SignOpNorm.thm1_k_ge_two_linear
--- status  : Open
+-- status  : Proved
 -- author  : @mathandai2026
 -- created : 2026-12-07T12:37:34.807857+00:00
 -- url     : https://prove2.me/theorems/489408bc-68d5-5825-897a-ca18fcde2177

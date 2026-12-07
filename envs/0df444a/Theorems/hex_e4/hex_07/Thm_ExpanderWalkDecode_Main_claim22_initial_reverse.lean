@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_07.Thm_ExpanderWalkDecode_Main_claim22_initial_reverse
 -- name    : ExpanderWalkDecode.Main.claim22_initial_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:22:27.533036+00:00
 -- url     : https://prove2.me/theorems/e40742d7-0f98-48fd-96ae-44d004ad56eb

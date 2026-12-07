@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e1.Thm_AdaptiveRefresh_Main_estimated_counter
 -- name    : AdaptiveRefresh.Main.estimated_counter
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:03:16.507867+00:00
 -- url     : https://prove2.me/theorems/d3e10057-a59d-42d9-a86a-f76de8b5da0c

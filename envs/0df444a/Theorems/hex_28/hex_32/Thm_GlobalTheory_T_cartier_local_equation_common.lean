@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_32.Thm_GlobalTheory_T_cartier_local_equation_common
 -- name    : GlobalTheory.T.cartier_local_equation_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:42:20.290679+00:00
 -- url     : https://prove2.me/theorems/283232a4-e201-52fb-8b74-6725aeb3ec75

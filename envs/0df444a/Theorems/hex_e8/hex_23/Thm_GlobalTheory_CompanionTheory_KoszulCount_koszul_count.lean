@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_23.Thm_GlobalTheory_CompanionTheory_KoszulCount_koszul_count
 -- name    : GlobalTheory.CompanionTheory.KoszulCount.koszul_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:47:39.755023+00:00
 -- url     : https://prove2.me/theorems/e823836d-9036-513f-a7a3-bf7c301a278e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0d.Thm_GlobalTheory_AdjFlag_mid_eq
 -- name    : GlobalTheory.AdjFlag.mid_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:46:07.208697+00:00
 -- url     : https://prove2.me/theorems/e00d226f-f99b-5007-bda0-289ecb258f0e

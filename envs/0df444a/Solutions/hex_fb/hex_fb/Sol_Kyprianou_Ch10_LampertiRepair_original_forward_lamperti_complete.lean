@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch10.LampertiRepair.original_forward_lamperti_complete
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-07T14:59:41.987002+00:00
 -- url     : https://prove2.me/submissions/20d600c7-20e1-435b-aa65-215fb947915c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_7d.hex_23.Thm_Kyprianou_Ch10_LampertiRepair_branching_mechanism_negative_part_linear_growth
 import Theorems.hex_26.hex_18.Thm_Kyprianou_Ch10_Grey_branching_psi_continuous_convex

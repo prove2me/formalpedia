@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5a.Thm_FunctorialResolution_EmbeddedResolution_baseChangeCompatible_of_smooth
 -- name    : FunctorialResolution.EmbeddedResolution.baseChangeCompatible_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T18:45:06.988487+00:00
 -- url     : https://prove2.me/theorems/b65a14d5-fe15-54f5-8e02-85106bebd5ee

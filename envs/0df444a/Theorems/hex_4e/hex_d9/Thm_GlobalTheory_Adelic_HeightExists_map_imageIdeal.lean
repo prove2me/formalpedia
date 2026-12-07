@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d9.Thm_GlobalTheory_Adelic_HeightExists_map_imageIdeal
 -- name    : GlobalTheory.Adelic.HeightExists.map_imageIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T18:45:17.540584+00:00
 -- url     : https://prove2.me/theorems/4ed963ae-80db-57e9-ae8c-55c8c279bfb9

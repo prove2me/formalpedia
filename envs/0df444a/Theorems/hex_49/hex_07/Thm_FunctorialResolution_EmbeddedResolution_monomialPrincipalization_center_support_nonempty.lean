@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_07.Thm_FunctorialResolution_EmbeddedResolution_monomialPrincipalization_center_support_nonempty
 -- name    : FunctorialResolution.EmbeddedResolution.monomialPrincipalization_center_support_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:39:36.85864+00:00
 -- url     : https://prove2.me/theorems/4907263c-c8e1-5931-9183-1c7f6f0a76c6

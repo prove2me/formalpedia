@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_cb.Thm_AGProxGap_lemma_3_8
 -- name    : AGProxGap.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:37:38.819205+00:00
 -- url     : https://prove2.me/theorems/58cb2d49-082e-47d6-8394-3a02a99cec56

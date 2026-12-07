@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ac.Thm_GlobalTheory_T_rowTerm_amplitude_eq_mass_mul_phase
 -- name    : GlobalTheory.T.rowTerm_amplitude_eq_mass_mul_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:32:03.882655+00:00
 -- url     : https://prove2.me/theorems/d9acaedd-278b-5d6a-b0fa-adef1a59e6ce

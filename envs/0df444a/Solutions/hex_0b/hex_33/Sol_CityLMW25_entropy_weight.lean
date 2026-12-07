@@ -1,0 +1,559 @@
+-- Prove2me | solution 1 for CityLMW25.entropy_weight
+-- status  : ACCEPTED   (prove)
+-- author  : @axhoover
+-- created : 2026-12-07T19:52:15.120379+00:00
+-- url     : https://prove2.me/submissions/c812edfa-5aae-42d5-9492-c8047a6c6e3d
+
+import Mathlib
+import Definitions.hex_cd.hex_fe.Def_CityLMW25
+
+
+namespace CityLMW25
+
+open Real
+
+lemma log_three_gt : (1.09 : ℝ) < log 3 := by
+  rw [Real.lt_log_iff_exp_lt (by norm_num)]
+  have h1 := Real.exp_one_lt_d9
+  have h2 : exp (0.09 : ℝ) ≤ 1 / 0.91 := by
+    have := Real.add_one_le_exp (-0.09 : ℝ)
+    rw [Real.exp_neg] at this
+    rw [le_div_iff₀ (by norm_num)]
+    have hp := Real.exp_pos (0.09 : ℝ)
+    have : (0.91 : ℝ) ≤ (exp 0.09)⁻¹ := by linarith
+    calc exp 0.09 * 0.91 ≤ exp 0.09 * (exp 0.09)⁻¹ := by gcongr
+      _ = 1 := by field_simp
+  have e : exp (1.09 : ℝ) = exp 1 * exp 0.09 := by rw [← Real.exp_add]; norm_num
+  rw [e]
+  calc exp 1 * exp 0.09 ≤ 2.7182818286 * (1 / 0.91) := by
+        gcongr
+    _ < 3 := by norm_num
+
+lemma log_three_lt : log 3 < (1.1 : ℝ) := by
+  rw [Real.log_lt_iff_lt_exp (by norm_num)]
+  have h1 := Real.exp_one_gt_d9
+  have h2 := Real.quadratic_le_exp_of_nonneg (show (0 : ℝ) ≤ 0.1 by norm_num)
+  have e : exp (1.1 : ℝ) = exp 1 * exp 0.1 := by rw [← Real.exp_add]; norm_num
+  rw [e]
+  calc (3 : ℝ) < 2.7182818283 * (1 + 0.1 + 0.1 ^ 2 / 2) := by norm_num
+    _ ≤ exp 1 * exp 0.1 := by gcongr
+
+/-- Gibbs' inequality for the binary entropy against a sub-probability `(a, b)`. -/
+lemma binEntropy_le_gibbs {p a b : ℝ} (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (ha : 0 < a) (hb : 0 < b)
+    (hab : a + b ≤ 1) : binEntropy p ≤ -p * log a - (1 - p) * log b := by
+  rw [binEntropy_eq_negMulLog_add_negMulLog_one_sub]
+  have key : ∀ x c : ℝ, 0 ≤ x → 0 < c → negMulLog x ≤ -x * log c + (c - x) := by
+    intro x c hx hc
+    rcases hx.lt_or_eq with hx | rfl
+    · rw [negMulLog]
+      have := Real.log_le_sub_one_of_pos (show 0 < c / x by positivity)
+      rw [Real.log_div hc.ne' hx.ne'] at this
+      have h2 : x * (log c - log x) ≤ x * (c / x - 1) := mul_le_mul_of_nonneg_left this hx.le
+      have h3 : x * (c / x) = c := by field_simp
+      rw [mul_sub, mul_sub, h3, mul_one] at h2
+      linarith
+    · simp; linarith
+  have h1 := key p a hp0 ha
+  have h2 := key (1 - p) b (by linarith) hb
+  linarith
+
+lemma hb_le_of_le_two_fifths {p : ℝ} (hp0 : 0 ≤ p) (hp : p ≤ 2 / 5) : hb p ≤ 99 / 100 := by
+  have hl2 := Real.log_two_gt_d9
+  have g := binEntropy_le_gibbs hp0 (by linarith) (show (0:ℝ) < 1/3 by norm_num)
+    (show (0:ℝ) < 2/3 by norm_num) (by norm_num)
+  have e1 : log (1 / 3 : ℝ) = - log 3 := by rw [one_div, Real.log_inv]
+  have e2 : log (2 / 3 : ℝ) = log 2 - log 3 := Real.log_div (by norm_num) (by norm_num)
+  rw [e1, e2] at g
+  have h3 := log_three_lt
+  unfold hb
+  rw [div_le_iff₀ (by positivity)]
+  nlinarith
+
+lemma hb_three_tenths : hb (1 / 10 + 1 / 5) ≤ 9 / 10 := by
+  have hl2 := Real.log_two_lt_d9
+  have hl2' := Real.log_two_gt_d9
+  have g := binEntropy_le_gibbs (p := 1 / 10 + 1 / 5) (by norm_num) (by norm_num)
+    (show (0:ℝ) < 1/4 by norm_num) (show (0:ℝ) < 3/4 by norm_num) (by norm_num)
+  have e1 : log (1 / 4 : ℝ) = - (2 * log 2) := by
+    rw [one_div, Real.log_inv, show (4:ℝ) = 2 ^ 2 by norm_num, Real.log_pow]; norm_num
+  have e2 : log (3 / 4 : ℝ) = log 3 - 2 * log 2 := by
+    rw [Real.log_div (by norm_num) (by norm_num), show (4:ℝ) = 2 ^ 2 by norm_num, Real.log_pow]
+    norm_num
+  rw [e1, e2] at g
+  have h3 := log_three_gt
+  unfold hb
+  rw [div_le_iff₀ (by positivity)]
+  nlinarith
+
+/-! ### Statistical distance basics -/
+
+lemma pmass_nonneg {Ω α : Type*} [Fintype Ω] (X : Ω → α) (a : α) : 0 ≤ pmass X a := by
+  unfold pmass prob; positivity
+
+lemma sum_pmass_le_one {Ω α : Type*} [Fintype Ω] [Fintype α] (X : Ω → α) :
+    ∑ a, pmass X a ≤ 1 := by
+  classical
+  unfold pmass prob
+  rw [← Finset.sum_div]
+  have : (∑ a, ((Finset.univ.filter fun ω => X ω = a).card : ℝ)) = Fintype.card Ω := by
+    rw [← Nat.cast_sum]
+    congr 1
+    symm
+    rw [← Finset.card_univ]
+    exact Finset.card_eq_sum_card_fiberwise (f := X) (t := Finset.univ) (fun _ _ => Finset.mem_univ _)
+  rw [this]
+  rcases Nat.eq_zero_or_pos (Fintype.card Ω) with h | h
+  · rw [h]; simp
+  · rw [div_self (by exact_mod_cast h.ne')]
+
+lemma sd_nonneg {Ω₁ Ω₂ α : Type*} [Fintype Ω₁] [Fintype Ω₂] [Fintype α]
+    (X : Ω₁ → α) (Y : Ω₂ → α) : 0 ≤ sd X Y := by
+  unfold sd; positivity
+
+lemma sd_le_one {Ω₁ Ω₂ α : Type*} [Fintype Ω₁] [Fintype Ω₂] [Fintype α]
+    (X : Ω₁ → α) (Y : Ω₂ → α) : sd X Y ≤ 1 := by
+  unfold sd
+  have h : ∑ a, |pmass X a - pmass Y a| ≤ ∑ a, (pmass X a + pmass Y a) := by
+    apply Finset.sum_le_sum; intro a _
+    rw [abs_le]; constructor <;> linarith [pmass_nonneg X a, pmass_nonneg Y a]
+  rw [Finset.sum_add_distrib] at h
+  linarith [sum_pmass_le_one X, sum_pmass_le_one Y]
+
+end CityLMW25
+
+/-! Finite Shannon entropy toolkit for random variables on uniform finite coins. -/
+
+namespace CityLMW25
+
+open Real Finset
+open scoped Classical
+
+variable {Ω : Type*} [Fintype Ω]
+
+/-- Entropy in nats. -/
+noncomputable def Hn {α : Type*} [Fintype α] (X : Ω → α) : ℝ := ∑ a, negMulLog (pmass X a)
+
+lemma entropy_eq {α : Type*} [Fintype α] (X : Ω → α) : entropy X = Hn X / log 2 := rfl
+
+lemma pmass_eq {α : Type*} (X : Ω → α) (a : α) :
+    pmass X a = (#(univ.filter fun ω => X ω = a) : ℝ) / Fintype.card Ω := by
+  unfold pmass prob; rfl
+
+lemma pmass_le_one {α : Type*} (X : Ω → α) (a : α) : pmass X a ≤ 1 := by
+  rw [pmass_eq]
+  rcases Nat.eq_zero_or_pos (Fintype.card Ω) with h | h
+  · rw [h]; simp
+  · rw [div_le_one (by exact_mod_cast h)]
+    exact_mod_cast (card_filter_le _ _).trans (by rw [card_univ])
+
+lemma sum_pmass {α : Type*} [Fintype α] [Nonempty Ω] (X : Ω → α) : ∑ a, pmass X a = 1 := by
+  simp only [pmass_eq]
+  rw [← Finset.sum_div, ← Nat.cast_sum]
+  have : ∑ a, #(univ.filter fun ω => X ω = a) = Fintype.card Ω := by
+    symm; rw [← Finset.card_univ]
+    exact Finset.card_eq_sum_card_fiberwise (f := X) (t := Finset.univ) (fun _ _ => mem_univ _)
+  rw [this, div_self (by exact_mod_cast Fintype.card_ne_zero)]
+
+/-- Marginalisation. -/
+lemma sum_pmass_pair {α β : Type*} [Fintype β] (X : Ω → α) (Y : Ω → β) (a : α) :
+    ∑ b, pmass (fun ω => (X ω, Y ω)) (a, b) = pmass X a := by
+  simp only [pmass_eq]
+  rw [← Finset.sum_div, ← Nat.cast_sum]
+  congr 2
+  rw [Finset.card_eq_sum_card_fiberwise (f := Y) (t := Finset.univ) (fun _ _ => mem_univ _)]
+  refine Finset.sum_congr rfl fun b _ => ?_
+  rw [Finset.filter_filter]
+  congr 1; ext ω; simp [Prod.ext_iff]
+
+lemma sum_pmass_pair' {α β : Type*} [Fintype α] (X : Ω → α) (Y : Ω → β) (b : β) :
+    ∑ a, pmass (fun ω => (X ω, Y ω)) (a, b) = pmass Y b := by
+  have := sum_pmass_pair Y X b
+  rw [← this]
+  refine Finset.sum_congr rfl fun a _ => ?_
+  simp only [pmass_eq]
+  congr 3; ext ω; simp [Prod.ext_iff, and_comm]
+
+lemma negMulLog_add_le {x y : ℝ} (hx : 0 ≤ x) (hy : 0 ≤ y) :
+    negMulLog (x + y) ≤ negMulLog x + negMulLog y := by
+  rcases hx.lt_or_eq with hx | rfl
+  · rcases hy.lt_or_eq with hy | rfl
+    · simp only [negMulLog]
+      have h1 : log x ≤ log (x + y) := log_le_log hx (by linarith)
+      have h2 : log y ≤ log (x + y) := log_le_log hy (by linarith)
+      nlinarith
+    · simp
+  · simp
+
+lemma negMulLog_sum_le {ι : Type*} (s : Finset ι) (f : ι → ℝ) (hf : ∀ i ∈ s, 0 ≤ f i) :
+    negMulLog (∑ i ∈ s, f i) ≤ ∑ i ∈ s, negMulLog (f i) := by
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert i s hi ih =>
+    rw [sum_insert hi, sum_insert hi]
+    refine (negMulLog_add_le (hf i (mem_insert_self _ _))
+      (sum_nonneg fun j hj => hf j (mem_insert_of_mem hj))).trans ?_
+    gcongr
+    exact ih fun j hj => hf j (mem_insert_of_mem hj)
+
+/-- `H(X) ≤ H(X, Y)`. -/
+lemma Hn_le_pair {α β : Type*} [Fintype α] [Fintype β] (X : Ω → α) (Y : Ω → β) :
+    Hn X ≤ Hn fun ω => (X ω, Y ω) := by
+  unfold Hn
+  rw [Fintype.sum_prod_type]
+  refine sum_le_sum fun a _ => ?_
+  rw [← sum_pmass_pair X Y a]
+  exact negMulLog_sum_le _ _ fun b _ => pmass_nonneg _ _
+
+/-- Per-term Gibbs bound. -/
+lemma negMulLog_le_gibbs {x c : ℝ} (hx : 0 ≤ x) (hc : 0 ≤ c) (hxc : 0 < x → 0 < c) :
+    negMulLog x ≤ -x * log c + (c - x) := by
+  rcases hx.lt_or_eq with hx | rfl
+  · have hc := hxc hx
+    rw [negMulLog]
+    have := Real.log_le_sub_one_of_pos (show 0 < c / x by positivity)
+    rw [Real.log_div hc.ne' hx.ne'] at this
+    have h2 : x * (log c - log x) ≤ x * (c / x - 1) := mul_le_mul_of_nonneg_left this hx.le
+    have h3 : x * (c / x) = c := by field_simp
+    rw [mul_sub, mul_sub, h3, mul_one] at h2
+    linarith
+  · simp; linarith
+
+end CityLMW25
+
+namespace CityLMW25
+
+open Real Finset
+open scoped Classical
+
+variable {Ω : Type*} [Fintype Ω]
+
+lemma sum_prob_and {β : Type*} [Fintype β] (P : Ω → Prop) (Y : Ω → β) :
+    ∑ b, prob (fun ω => P ω ∧ Y ω = b) = prob P := by
+  unfold prob
+  rw [← Finset.sum_div, ← Nat.cast_sum]
+  congr 2
+  rw [Finset.card_eq_sum_card_fiberwise (f := Y) (t := Finset.univ) (fun _ _ => mem_univ _)]
+  refine Finset.sum_congr rfl fun b _ => ?_
+  rw [Finset.filter_filter]
+  congr
+
+lemma prob_congr {P Q : Ω → Prop} (h : ∀ ω, P ω ↔ Q ω) : prob P = prob Q := by
+  have : P = Q := funext fun ω => propext (h ω)
+  rw [this]
+
+lemma prob_nonneg (P : Ω → Prop) : 0 ≤ prob P := by unfold prob; positivity
+
+/-- Abstract submodularity of `∑ negMulLog` for a joint distribution and its marginals. -/
+lemma submod_abstract {α β γ : Type*} [Fintype α] [Fintype β] [Fintype γ]
+    (P : α → β → γ → ℝ) (Pac : α → γ → ℝ) (Pbc : β → γ → ℝ) (Pc : γ → ℝ)
+    (hP : ∀ a b c, 0 ≤ P a b c)
+    (m1 : ∀ a c, ∑ b, P a b c = Pac a c) (m2 : ∀ b c, ∑ a, P a b c = Pbc b c)
+    (m3 : ∀ c, ∑ a, Pac a c = Pc c) (m4 : ∀ c, ∑ b, Pbc b c = Pc c) :
+    (∑ a, ∑ b, ∑ c, negMulLog (P a b c)) + ∑ c, negMulLog (Pc c) ≤
+      (∑ a, ∑ c, negMulLog (Pac a c)) + ∑ b, ∑ c, negMulLog (Pbc b c) := by
+  have hac : ∀ a c, 0 ≤ Pac a c := fun a c => m1 a c ▸ sum_nonneg fun b _ => hP a b c
+  have hbc : ∀ b c, 0 ≤ Pbc b c := fun b c => m2 b c ▸ sum_nonneg fun a _ => hP a b c
+  have hc : ∀ c, 0 ≤ Pc c := fun c => m3 c ▸ sum_nonneg fun a _ => hac a c
+  set q : α → β → γ → ℝ := fun a b c => Pac a c * Pbc b c / Pc c with hq
+  have hqnn : ∀ a b c, 0 ≤ q a b c := fun a b c => by
+    simp only [hq]; exact div_nonneg (mul_nonneg (hac a c) (hbc b c)) (hc c)
+  have hle_ac : ∀ a b c, P a b c ≤ Pac a c := fun a b c => by
+    rw [← m1]; exact single_le_sum (fun b _ => hP a b c) (mem_univ b)
+  have hle_bc : ∀ a b c, P a b c ≤ Pbc b c := fun a b c => by
+    rw [← m2]; exact single_le_sum (fun a _ => hP a b c) (mem_univ a)
+  have hle_c : ∀ a c, Pac a c ≤ Pc c := fun a c => by
+    rw [← m3]; exact single_le_sum (fun a _ => hac a c) (mem_univ a)
+  -- per-term Gibbs
+  have term : ∀ a b c, negMulLog (P a b c) ≤
+      -(P a b c) * (log (Pac a c) + log (Pbc b c) - log (Pc c)) + (q a b c - P a b c) := by
+    intro a b c
+    rcases (hP a b c).lt_or_eq with hp | hp
+    · have h1 : 0 < Pac a c := lt_of_lt_of_le hp (hle_ac a b c)
+      have h2 : 0 < Pbc b c := lt_of_lt_of_le hp (hle_bc a b c)
+      have h3 : 0 < Pc c := lt_of_lt_of_le h1 (hle_c a c)
+      have g := negMulLog_le_gibbs (hP a b c) (hqnn a b c) (fun _ => by simp only [hq]; positivity)
+      have : log (q a b c) = log (Pac a c) + log (Pbc b c) - log (Pc c) := by
+        simp only [hq]; rw [log_div (by positivity) h3.ne', log_mul h1.ne' h2.ne']
+      rw [this] at g; exact g
+    · rw [← hp]; simpa using hqnn a b c
+  have hsum := sum_le_sum fun a (_ : a ∈ univ) => sum_le_sum fun b (_ : b ∈ univ) =>
+    sum_le_sum fun c (_ : c ∈ univ) => term a b c
+  -- evaluate the right-hand side
+  have e1 : ∑ a, ∑ b, ∑ c, -(P a b c) * (log (Pac a c) + log (Pbc b c) - log (Pc c)) =
+      (∑ a, ∑ c, negMulLog (Pac a c)) + (∑ b, ∑ c, negMulLog (Pbc b c)) -
+        ∑ c, negMulLog (Pc c) := by
+    have ea : ∑ a, ∑ b, ∑ c, P a b c * log (Pac a c) = ∑ a, ∑ c, Pac a c * log (Pac a c) := by
+      refine sum_congr rfl fun a _ => ?_
+      rw [sum_comm]; refine sum_congr rfl fun c _ => ?_
+      rw [← sum_mul, m1]
+    have eb : ∑ a, ∑ b, ∑ c, P a b c * log (Pbc b c) = ∑ b, ∑ c, Pbc b c * log (Pbc b c) := by
+      rw [sum_comm]; refine sum_congr rfl fun b _ => ?_
+      rw [sum_comm]; refine sum_congr rfl fun c _ => ?_
+      rw [← sum_mul, m2]
+    have ec : ∑ a, ∑ b, ∑ c, P a b c * log (Pc c) = ∑ c, Pc c * log (Pc c) := by
+      have : ∑ a, ∑ b, ∑ c, P a b c * log (Pc c) = ∑ a, ∑ c, Pac a c * log (Pc c) := by
+        refine sum_congr rfl fun a _ => ?_
+        rw [sum_comm]; refine sum_congr rfl fun c _ => ?_
+        rw [← sum_mul, m1]
+      rw [this, sum_comm]; refine sum_congr rfl fun c _ => ?_
+      rw [← sum_mul, m3]
+    simp only [negMulLog, neg_mul, sum_neg_distrib, mul_add, mul_sub, sum_add_distrib,
+      sum_sub_distrib]
+    rw [ea, eb, ec]
+  have e2 : ∑ a, ∑ b, ∑ c, (q a b c - P a b c) ≤ 0 := by
+    simp only [sum_sub_distrib]
+    have hPc : ∑ a, ∑ b, ∑ c, P a b c = ∑ c, Pc c := by
+      have : ∑ a, ∑ b, ∑ c, P a b c = ∑ a, ∑ c, Pac a c := by
+        refine sum_congr rfl fun a _ => ?_
+        rw [sum_comm]; exact sum_congr rfl fun c _ => m1 a c
+      rw [this, sum_comm]; exact sum_congr rfl fun c _ => m3 c
+    have hq' : ∑ a, ∑ b, ∑ c, q a b c ≤ ∑ c, Pc c := by
+      have : ∑ a, ∑ b, ∑ c, q a b c = ∑ c, (∑ a, Pac a c) * (∑ b, Pbc b c) / Pc c := by
+        have h1 : ∑ a, ∑ b, ∑ c, q a b c = ∑ a, ∑ c, ∑ b, q a b c :=
+          sum_congr rfl fun a _ => sum_comm
+        rw [h1, sum_comm]
+        refine sum_congr rfl fun c _ => ?_
+        rw [Finset.sum_mul_sum, Finset.sum_div]
+        refine sum_congr rfl fun a _ => ?_
+        rw [Finset.sum_div]
+      rw [this]
+      refine sum_le_sum fun c _ => ?_
+      rw [m3, m4]
+      rcases (hc c).lt_or_eq with h | h
+      · rw [mul_div_assoc, div_self h.ne', mul_one]
+      · rw [← h]; simp
+    linarith
+  simp only [sum_add_distrib] at hsum
+  linarith [e1, e2, hsum]
+
+end CityLMW25
+
+namespace CityLMW25
+
+open Real Finset
+open scoped Classical
+
+variable {Ω : Type*} [Fintype Ω]
+
+lemma pmass_triple {α β γ : Type*} (A : Ω → α) (B : Ω → β) (C : Ω → γ) (a : α) (b : β) (c : γ) :
+    pmass (fun ω => (A ω, B ω, C ω)) (a, b, c) = prob fun ω => A ω = a ∧ B ω = b ∧ C ω = c := by
+  unfold pmass; exact prob_congr fun ω => by simp [Prod.ext_iff]
+
+lemma pmass_pair {α β : Type*} (A : Ω → α) (B : Ω → β) (a : α) (b : β) :
+    pmass (fun ω => (A ω, B ω)) (a, b) = prob fun ω => A ω = a ∧ B ω = b := by
+  unfold pmass; exact prob_congr fun ω => by simp [Prod.ext_iff]
+
+/-- Submodularity: `H(A,B,C) + H(C) ≤ H(A,C) + H(B,C)`. -/
+lemma Hn_submod {α β γ : Type*} [Fintype α] [Fintype β] [Fintype γ]
+    (A : Ω → α) (B : Ω → β) (C : Ω → γ) :
+    Hn (fun ω => (A ω, B ω, C ω)) + Hn C ≤
+      Hn (fun ω => (A ω, C ω)) + Hn (fun ω => (B ω, C ω)) := by
+  have h := submod_abstract (fun a b c => pmass (fun ω => (A ω, B ω, C ω)) (a, b, c))
+    (fun a c => pmass (fun ω => (A ω, C ω)) (a, c)) (fun b c => pmass (fun ω => (B ω, C ω)) (b, c))
+    (pmass C) (fun a b c => pmass_nonneg _ _)
+    (fun a c => by
+      simp only [pmass_triple, pmass_pair]
+      rw [← sum_prob_and (fun ω => A ω = a ∧ C ω = c) B]
+      exact sum_congr rfl fun b _ => prob_congr fun ω => by simp only [Prod.mk.injEq]; tauto)
+    (fun b c => by
+      simp only [pmass_triple, pmass_pair]
+      rw [← sum_prob_and (fun ω => B ω = b ∧ C ω = c) A]
+      exact sum_congr rfl fun a _ => prob_congr fun ω => by simp only [Prod.mk.injEq]; tauto)
+    (fun c => sum_pmass_pair' A C c) (fun c => sum_pmass_pair' B C c)
+  unfold Hn
+  simp only [Fintype.sum_prod_type]
+  exact h
+
+/-- Entropy is invariant under injective relabelling. -/
+lemma Hn_comp_injective {α β : Type*} [Fintype α] [Fintype β] (X : Ω → α) (g : α → β)
+    (hg : Function.Injective g) : Hn (g ∘ X) = Hn X := by
+  unfold Hn
+  symm
+  refine Fintype.sum_of_injective g hg _ _ (fun b hb => ?_) (fun a => ?_)
+  · have : pmass (g ∘ X) b = 0 := by
+      unfold pmass prob
+      have : (univ.filter fun ω => (g ∘ X) ω = b) = ∅ := by
+        ext ω; simp only [mem_filter, mem_univ, true_and, Function.comp, Finset.notMem_empty,
+          iff_false]
+        intro h; exact hb ⟨X ω, h⟩
+      rw [this]; simp
+    rw [this, negMulLog_zero]
+  · congr 1; unfold pmass; exact prob_congr fun ω => by simp [hg.eq_iff]
+
+lemma Hn_le_pair' {α β : Type*} [Fintype α] [Fintype β] (X : Ω → α) (Y : Ω → β) :
+    Hn Y ≤ Hn fun ω => (X ω, Y ω) := by
+  have := Hn_le_pair Y X
+  rw [show (fun ω => (X ω, Y ω)) = Prod.swap ∘ (fun ω => (Y ω, X ω)) from rfl,
+    Hn_comp_injective _ _ Prod.swap_injective]
+  exact this
+
+/-- Data processing: `H(f X) ≤ H(X)`. -/
+lemma Hn_comp_le {α β : Type*} [Fintype α] [Fintype β] (X : Ω → α) (f : α → β) :
+    Hn (f ∘ X) ≤ Hn X := by
+  have h1 := Hn_le_pair (f ∘ X) X
+  have h2 : (fun ω => ((f ∘ X) ω, X ω)) = (fun a => (f a, a)) ∘ X := rfl
+  rw [h2, Hn_comp_injective _ _ (fun a b h => (Prod.ext_iff.1 h).2)] at h1
+  exact h1
+
+lemma Hn_congr_of_functions {α β : Type*} [Fintype α] [Fintype β] (X : Ω → α) (Y : Ω → β)
+    (f : α → β) (g : β → α) (hf : ∀ ω, Y ω = f (X ω)) (hg : ∀ ω, X ω = g (Y ω)) :
+    Hn X = Hn Y := by
+  have e1 : Y = f ∘ X := funext hf
+  have e2 : X = g ∘ Y := funext hg
+  apply le_antisymm
+  · conv_lhs => rw [e2]
+    exact Hn_comp_le Y g
+  · conv_lhs => rw [e1]
+    exact Hn_comp_le X f
+
+lemma Hn_const {α : Type*} [Fintype α] (a : α) : Hn (fun _ : Ω => a) = 0 := by
+  unfold Hn
+  refine sum_eq_zero fun b _ => ?_
+  rcases isEmpty_or_nonempty Ω with hΩ | hΩ
+  · unfold pmass prob; simp
+  · by_cases h : b = a
+    · subst h
+      have : pmass (fun _ : Ω => b) b = 1 := by
+        unfold pmass prob; simp [Fintype.card_ne_zero]
+      rw [this, negMulLog_one]
+    · have : pmass (fun _ : Ω => a) b = 0 := by
+        unfold pmass prob; simp [Ne.symm h]
+      rw [this, negMulLog_zero]
+
+/-- Subadditivity: `H(X, Y) ≤ H(X) + H(Y)`. -/
+lemma Hn_pair_le {α β : Type*} [Fintype α] [Fintype β] (X : Ω → α) (Y : Ω → β) :
+    Hn (fun ω => (X ω, Y ω)) ≤ Hn X + Hn Y := by
+  have h := Hn_submod X Y (fun _ => ())
+  rw [Hn_const] at h
+  have e1 : Hn (fun ω => (X ω, Y ω, ())) = Hn (fun ω => (X ω, Y ω)) :=
+    Hn_congr_of_functions _ _ (fun p => (p.1, p.2.1)) (fun p => (p.1, p.2, ())) (fun _ => rfl)
+      (fun _ => rfl)
+  have e2 : Hn (fun ω => (X ω, ())) = Hn X :=
+    Hn_congr_of_functions _ _ Prod.fst (fun a => (a, ())) (fun _ => rfl) (fun _ => rfl)
+  have e3 : Hn (fun ω => (Y ω, ())) = Hn Y :=
+    Hn_congr_of_functions _ _ Prod.fst (fun a => (a, ())) (fun _ => rfl) (fun _ => rfl)
+  linarith
+
+lemma Hn_nonneg {α : Type*} [Fintype α] (X : Ω → α) : 0 ≤ Hn X :=
+  sum_nonneg fun a _ => negMulLog_nonneg (pmass_nonneg _ _) (pmass_le_one _ _)
+
+/-- `H(X) ≤ log |α|`. -/
+lemma Hn_le_log_card {α : Type*} [Fintype α] (X : Ω → α) : Hn X ≤ log (Fintype.card α) := by
+  rcases isEmpty_or_nonempty Ω with hΩ | hΩ
+  · have : Hn X = 0 := by
+      unfold Hn; refine sum_eq_zero fun a _ => ?_; unfold pmass prob; simp
+    rw [this]
+    rcases isEmpty_or_nonempty α with hα | hα
+    · simp
+    · exact log_nonneg (by exact_mod_cast Fintype.card_pos)
+  · have hα : Nonempty α := ⟨X (Classical.arbitrary Ω)⟩
+    have hc : (0 : ℝ) < Fintype.card α := by exact_mod_cast Fintype.card_pos
+    have : ∀ a, negMulLog (pmass X a) ≤ -(pmass X a) * log (1 / Fintype.card α) +
+        (1 / Fintype.card α - pmass X a) :=
+      fun a => negMulLog_le_gibbs (pmass_nonneg _ _) (by positivity) (fun _ => by positivity)
+    have hs := sum_le_sum fun a (_ : a ∈ univ) => this a
+    unfold Hn
+    refine hs.trans (le_of_eq ?_)
+    rw [sum_add_distrib, sum_sub_distrib, sum_pmass, sum_const, card_univ, nsmul_eq_mul]
+    simp only [neg_mul, sum_neg_distrib, ← sum_mul, sum_pmass, one_div, log_inv]
+    field_simp
+    ring
+
+end CityLMW25
+
+namespace CityLMW25
+
+open Real Finset
+open scoped Classical
+
+variable {Ω : Type*} [Fintype Ω]
+
+/-- Subadditivity over the coordinates of a bit string. -/
+lemma Hn_le_sum_coords : ∀ {N : ℕ} (X : Ω → Fin N → Bool),
+    Hn X ≤ ∑ j, Hn fun ω => X ω j
+  | 0, X => by
+    have : X = fun _ => (Fin.elim0 : Fin 0 → Bool) := funext fun ω => funext fun j => j.elim0
+    rw [this, Hn_const]; simp
+  | N + 1, X => by
+    have e : Hn X = Hn fun ω => (X ω 0, Fin.tail (X ω)) :=
+      Hn_congr_of_functions _ _ (fun p => (p 0, Fin.tail p)) (fun q => Fin.cons q.1 q.2)
+        (fun _ => rfl) (fun ω => by simp)
+    rw [e, Fin.sum_univ_succ]
+    refine (Hn_pair_le _ _).trans ?_
+    gcongr
+    exact Hn_le_sum_coords (fun ω => Fin.tail (X ω))
+
+/-- Entropy of a bit. -/
+lemma Hn_bool [Nonempty Ω] (Y : Ω → Bool) : Hn Y = binEntropy (pmass Y true) := by
+  unfold Hn
+  have hs := sum_pmass Y
+  rw [Fintype.sum_bool] at hs
+  rw [Fintype.sum_bool, binEntropy_eq_negMulLog_add_negMulLog_one_sub,
+    show pmass Y false = 1 - pmass Y true by linarith]
+
+lemma binEntropy_mono {p q : ℝ} (hp : 0 ≤ p) (hpq : p ≤ q) (hq : q ≤ 1 / 2) :
+    binEntropy p ≤ binEntropy q :=
+  binEntropy_strictMonoOn.monotoneOn ⟨hp, by linarith⟩ ⟨by linarith, by linarith⟩ hpq
+
+lemma hb_nonneg {p : ℝ} (hp0 : 0 ≤ p) (hp1 : p ≤ 1) : 0 ≤ hb p := by
+  unfold hb; exact div_nonneg (binEntropy_nonneg hp0 hp1) (log_nonneg (by norm_num))
+
+theorem entropy_weight' {Ω : Type} [Fintype Ω] {N : ℕ} (X : Ω → Fin N → Bool) {ε : ℝ}
+    (hε0 : 0 ≤ ε) (hε : ε ≤ 1 / 2)
+    (hw : ∑ ω, (weight (X ω) : ℝ) ≤ ε * N * Fintype.card Ω) :
+    entropy X ≤ hb ε * N := by
+  rcases isEmpty_or_nonempty Ω with hΩ | hΩ
+  · have : Hn X = 0 := by
+      unfold Hn; refine sum_eq_zero fun a _ => ?_; unfold pmass prob; simp
+    rw [entropy_eq, this, zero_div]
+    exact mul_nonneg (hb_nonneg hε0 (by linarith)) (Nat.cast_nonneg _)
+  rcases Nat.eq_zero_or_pos N with hN | hN
+  · subst hN
+    have : Hn X = 0 := by
+      have : X = fun _ => (Fin.elim0 : Fin 0 → Bool) := funext fun ω => funext fun j => j.elim0
+      rw [this, Hn_const]
+    rw [entropy_eq, this]; simp
+  set p : Fin N → ℝ := fun j => pmass (fun ω => X ω j) true with hp
+  have hp01 : ∀ j, p j ∈ Set.Icc (0 : ℝ) 1 := fun j => ⟨pmass_nonneg _ _, pmass_le_one _ _⟩
+  have hcard : (0 : ℝ) < Fintype.card Ω := by exact_mod_cast Fintype.card_pos
+  have hNpos : (0 : ℝ) < N := by exact_mod_cast hN
+  -- sum of the marginals
+  have hsum : ∑ j, p j = (∑ ω, (weight (X ω) : ℝ)) / Fintype.card Ω := by
+    simp only [hp, pmass_eq, ← sum_div, weight]
+    congr 1
+    rw [← Nat.cast_sum, ← Nat.cast_sum]
+    congr 1
+    simp only [card_eq_sum_ones, sum_filter]
+    rw [sum_comm]; congr 1; funext y; congr 1; funext x; split_ifs <;> rfl
+  have hmean : (∑ j, p j) / N ≤ ε := by
+    rw [hsum, div_div, div_le_iff₀ (by positivity)]
+    linarith
+  -- Jensen
+  have hJ := (strictConcave_binEntropy.concaveOn).le_map_sum (t := univ)
+    (w := fun _ => (1 / N : ℝ)) (p := p) (fun _ _ => by positivity)
+    (by rw [sum_const, card_univ, Fintype.card_fin, nsmul_eq_mul]; field_simp)
+    (fun j _ => hp01 j)
+  simp only [smul_eq_mul, ← mul_sum] at hJ
+  have hm0 : 0 ≤ 1 / (N : ℝ) * ∑ j, p j := by
+    have := sum_nonneg fun j (_ : j ∈ univ) => (hp01 j).1; positivity
+  have hmono := binEntropy_mono hm0 (by rw [one_div_mul_eq_div]; exact hmean) hε
+  have hsub := Hn_le_sum_coords X
+  have hbits : ∀ j, Hn (fun ω => X ω j) = binEntropy (p j) := fun j => Hn_bool _
+  simp only [hbits] at hsub
+  rw [entropy_eq]
+  unfold hb
+  rw [div_mul_eq_mul_div, div_le_div_iff_of_pos_right (log_pos (by norm_num))]
+  have : ∑ j, binEntropy (p j) ≤ N * binEntropy ε := by
+    have h2 : 1 / (N : ℝ) * ∑ j, binEntropy (p j) ≤ binEntropy ε := hJ.trans hmono
+    rw [one_div, inv_mul_le_iff₀ hNpos] at h2
+    exact h2
+  linarith
+
+end CityLMW25
+
+open CityLMW25 in
+theorem solution {Ω : Type} [Fintype Ω] {N : ℕ} (X : Ω → Fin N → Bool) {ε : ℝ}
+    (hε0 : 0 ≤ ε) (hε : ε ≤ 1 / 2)
+    (hw : ∑ ω, (weight (X ω) : ℝ) ≤ ε * N * Fintype.card Ω) :
+    entropy X ≤ hb ε * N := by
+  apply CityLMW25.entropy_weight' <;> assumption

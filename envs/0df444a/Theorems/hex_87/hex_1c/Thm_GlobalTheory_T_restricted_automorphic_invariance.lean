@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1c.Thm_GlobalTheory_T_restricted_automorphic_invariance
 -- name    : GlobalTheory.T.restricted_automorphic_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:24:51.255491+00:00
 -- url     : https://prove2.me/theorems/871ceadd-1238-5fed-81f0-e99c90579e00

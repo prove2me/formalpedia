@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e0.Thm_GlobalTheory_NormalGenSmooth_exists_opens_smooth_of_isNormalScheme
 -- name    : GlobalTheory.NormalGenSmooth.exists_opens_smooth_of_isNormalScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-07T18:46:02.646496+00:00
 -- url     : https://prove2.me/theorems/32e09b41-18ff-51eb-8423-6c5a8aa5c2cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_30.Thm_LowErrExt_proposition_6_13
 -- name    : LowErrExt.proposition_6_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:54:18.897228+00:00
 -- url     : https://prove2.me/theorems/0430ff57-7595-4771-a018-e2fb70f0ee6e

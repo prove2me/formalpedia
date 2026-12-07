@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_88.Thm_GlobalTheory_HkAnyField_weilIs_up
 -- name    : GlobalTheory.HkAnyField.weilIs_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:57:07.950556+00:00
 -- url     : https://prove2.me/theorems/1c881337-75bd-523a-9eed-1c6c627bdad4

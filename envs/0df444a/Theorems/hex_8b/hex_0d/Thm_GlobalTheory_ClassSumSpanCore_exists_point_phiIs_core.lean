@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0d.Thm_GlobalTheory_ClassSumSpanCore_exists_point_phiIs_core
 -- name    : GlobalTheory.ClassSumSpanCore.exists_point_phiIs_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:46:57.111223+00:00
 -- url     : https://prove2.me/theorems/8b0dd34f-4231-5d93-98d4-606b0802976d

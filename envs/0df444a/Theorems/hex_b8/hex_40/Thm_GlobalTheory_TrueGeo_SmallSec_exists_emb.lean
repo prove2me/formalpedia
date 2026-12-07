@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_40.Thm_GlobalTheory_TrueGeo_SmallSec_exists_emb
 -- name    : GlobalTheory.TrueGeo.SmallSec.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:23.725404+00:00
 -- url     : https://prove2.me/theorems/b8406287-ebcf-50d5-a140-d8cb2482d92d

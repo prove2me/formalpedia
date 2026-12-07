@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cd.Thm_MindUpload_OrdinalScoring_auditAllNormalizedOrdinalScores
 -- name    : MindUpload.OrdinalScoring.auditAllNormalizedOrdinalScores
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-07T10:35:58.516052+00:00
 -- url     : https://prove2.me/theorems/cecd9011-4c34-5bf4-99f8-b9ab2af9a359

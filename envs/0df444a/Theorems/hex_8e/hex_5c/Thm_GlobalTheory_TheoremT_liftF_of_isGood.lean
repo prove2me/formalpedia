@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5c.Thm_GlobalTheory_TheoremT_liftF_of_isGood
 -- name    : GlobalTheory.TheoremT.liftF_of_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T02:41:41.647829+00:00
 -- url     : https://prove2.me/theorems/8e5c334e-8adc-5737-8ee1-f3fa101ec794

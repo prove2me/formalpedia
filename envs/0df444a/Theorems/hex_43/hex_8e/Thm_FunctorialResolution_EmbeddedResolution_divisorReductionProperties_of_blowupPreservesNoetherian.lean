@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8e.Thm_FunctorialResolution_EmbeddedResolution_divisorReductionProperties_of_blowupPreservesNoetherian
 -- name    : FunctorialResolution.EmbeddedResolution.divisorReductionProperties_of_blowupPreservesNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:36:48.918225+00:00
 -- url     : https://prove2.me/theorems/438e8719-08fe-5602-b70e-5974b12842e0

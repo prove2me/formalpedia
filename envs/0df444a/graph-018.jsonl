@@ -21015,9 +21015,9 @@
 {"parent": "HypercliqueFalse.Supplement.theorem_1_2", "child": "TrulySubcubicAPSP_WordRAM", "via": ["statement"]}
 {"parent": "HypercliqueFalse.base_case_h2", "child": "HypercliqueFalse_SolvedWithin", "via": ["statement"]}
 {"parent": "HypercliqueFalse.base_case_h2", "child": "HypercliqueFalse_hEval", "via": ["statement"]}
-{"parent": "HypercliqueFalse.counting_identity", "child": "HypercliqueFalse_IsHyperclique", "via": ["statement"]}
-{"parent": "HypercliqueFalse.counting_identity", "child": "HypercliqueFalse_edgeIndicator", "via": ["statement"]}
-{"parent": "HypercliqueFalse.counting_identity", "child": "HypercliqueFalse_hyperPoly", "via": ["statement"]}
+{"parent": "HypercliqueFalse.counting_identity", "child": "HypercliqueFalse_IsHyperclique", "via": ["solution", "statement"]}
+{"parent": "HypercliqueFalse.counting_identity", "child": "HypercliqueFalse_edgeIndicator", "via": ["solution", "statement"]}
+{"parent": "HypercliqueFalse.counting_identity", "child": "HypercliqueFalse_hyperPoly", "via": ["solution", "statement"]}
 {"parent": "HypercliqueFalse.inductive_step", "child": "HypercliqueFalse_SolvedWithin", "via": ["statement"]}
 {"parent": "HypercliqueFalse.inductive_step", "child": "HypercliqueFalse_hEval", "via": ["statement"]}
 {"parent": "HypercliqueFalse.lemma_4_1", "child": "HypercliqueFalse_firstCorr", "via": ["statement"]}

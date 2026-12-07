@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ac.Thm_Kyprianou_Ch10_LampertiRepair_actual_forward_laplace_volterra
 -- name    : Kyprianou.Ch10.LampertiRepair.actual_forward_laplace_volterra
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-07T14:54:01.09877+00:00
 -- url     : https://prove2.me/theorems/80ac7246-5b00-51e1-bdcc-206193aab34e

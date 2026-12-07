@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_33.Thm_ShallowSym_eq_4_5_certify
 -- name    : ShallowSym.eq_4_5_certify
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T17:00:47.259756+00:00
 -- url     : https://prove2.me/theorems/69331f21-dd48-4348-ab88-0f11cc1bbb71

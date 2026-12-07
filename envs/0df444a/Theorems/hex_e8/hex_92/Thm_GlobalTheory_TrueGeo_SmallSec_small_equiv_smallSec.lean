@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_TrueGeo_SmallSec_small_equiv_smallSec
 -- name    : GlobalTheory.TrueGeo.SmallSec.small_equiv_smallSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-07T18:45:27.728371+00:00
 -- url     : https://prove2.me/theorems/e89211d1-9ae0-5d3a-a568-6f89aebd09da

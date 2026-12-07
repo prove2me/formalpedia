@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b8.Thm_GlobalTheory_TowerEmbRat_rational_unitary_acts_on_thetaRestriction_smaller_alt
 -- name    : GlobalTheory.TowerEmbRat.rational_unitary_acts_on_thetaRestriction_smaller_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:25.386865+00:00
 -- url     : https://prove2.me/theorems/bcb8a4e5-2b72-59ac-9239-78bd66d3b1e8

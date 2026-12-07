@@ -50565,19 +50565,19 @@
 {"parent": "GlobalTheory.UnipMem.row_mulVec", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipMem.row_mulVec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLeviElementAdapted", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipMem.row_mulVec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramedDictionaryBound", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifOfSpaceEq", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalLevelComponentsDoubleCosetsCongruenceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuAllData", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagDomainDataPrincipalCongruenceLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_MeanLogSupNormLowerBoundCmFrameNonvanishingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Formalism_LocalToGlobal_LatticeGeometry_DegFlLApply", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeEqOfRealUnitaryConjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_MuCardLeTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramedDictionaryBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnifOfSpaceEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalLevelComponentsDoubleCosetsCongruenceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuAllData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagDomainDataPrincipalCongruenceLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_MeanLogSupNormLowerBoundCmFrameNonvanishingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Formalism_LocalToGlobal_LatticeGeometry_DegFlLApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeEqOfRealUnitaryConjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Development_AbelianVarietyTheory_Definitions_RegularCharts_BaseNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_MuCardLeTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevGeo.MassLev.mass_components_le", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelSupport.exists_sum_zero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
 {"parent": "GlobalTheory.LevelSupport.exists_sum_zero", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
 {"parent": "GlobalTheory.LevelSupport.exists_sum_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelFiniteThetaDatumNeZeroFrameAdjointSpec", "via": ["statement"]}

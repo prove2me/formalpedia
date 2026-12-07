@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ed.Thm_LinSysAmp_proposition_4_8_attempts
 -- name    : LinSysAmp.proposition_4_8_attempts
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:00:56.624824+00:00
 -- url     : https://prove2.me/theorems/4fed526f-cbaf-42d6-b793-82ed5ca73785

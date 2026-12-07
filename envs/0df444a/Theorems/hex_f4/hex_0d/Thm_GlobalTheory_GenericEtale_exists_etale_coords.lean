@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0d.Thm_GlobalTheory_GenericEtale_exists_etale_coords
 -- name    : GlobalTheory.GenericEtale.exists_etale_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:46:43.672496+00:00
 -- url     : https://prove2.me/theorems/f40d751a-428c-546a-a621-61e1835d80bf

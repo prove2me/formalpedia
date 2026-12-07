@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_68.Thm_StabExtentRank_lemma_5_5
 -- name    : StabExtentRank.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:34.414304+00:00
 -- url     : https://prove2.me/theorems/a0688cfb-ff6e-5333-9a32-f4259dfdc819
